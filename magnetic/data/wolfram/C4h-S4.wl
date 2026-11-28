@@ -246,6 +246,7 @@ o3m = <|
       "index" -> <|"reason" -> "continuous-group", "value" -> Null|>,
       "symbol" -> "D_infh1'"
     |>,
+    "preimage" -> "magnetic-double/2C4h-S4#",
     "symbol" -> "C_4h(S_4)"
   |>,
   "invariants" -> <|

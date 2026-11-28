@@ -2633,7 +2633,8 @@ def families():
     from .. import names
     if names.CATALOGUE == "magnetic-double":
         return {"conventions": {"CONVENTIONS"}, "references": {"REFERENCES"},
-                "finite": set(names.MAGNETIC_DOUBLE_FINITE), "continuous": set(), "axial": set(),
+                "finite": set(names.MAGNETIC_DOUBLE_FINITE), "continuous": set(names.MAGNETIC_DOUBLE_CONTINUOUS),
+                "axial": set(),
                 "exceptional": set()}
     if names.CATALOGUE == "magnetic":
         return {"conventions": {"CONVENTIONS"}, "references": {"REFERENCES"},

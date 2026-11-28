@@ -2410,6 +2410,9 @@ o3md = {
         'normalizer': {'index': 4, 'symbol': "2D_20h1'"},
         'symbol': '2D_10d(C_10v)'
     },
+    'monomorphism': {
+        'map': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 61, 60, 64, 65, 68, 69, 72, 73, 76, 77, 62, 63, 66, 67, 70, 71, 74, 75, 78, 79]
+    },
     'representative': 20,
     'schema': 'point-group-atlas/magnetic-double/group/1',
     'signs': [

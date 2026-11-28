@@ -528,6 +528,7 @@ o3m := rec(
     ),
     ("magnetic_type") := "III",
     ("normalizer") := rec( ("index") := 2, ("symbol") := "D_infh1'" ),
+    ("preimage") := "magnetic-double/2Dinfh-Cinfv#",
     ("subgroup") := "rotation/Dinfh#/subduction_subgroups/continuous/2",
     ("symbol") := "D_infh(C_infv)"
   ),

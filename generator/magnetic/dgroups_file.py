@@ -3,9 +3,10 @@
 
 One entry for each record, in the catalogue's order: its id (the record's name), its kind (preimage or section), its
 magnetic type, its symbols and the record of Magnetic that it covers or that is its image (M); a preimage also has the
-records of 2G and 2H of Double and the node of 2H in the lattice of 2G, and a section the preimage it lies in.  The
-preimages of the groups of magnetic type I are the double point groups, named by a pointer to their list.  A preimage whose
-M is an alias of data/magnetic_groups.json has the class of another record, and `aliases` maps it to that record."""
+records of 2G and 2H of Double and, for a finite group, the node of 2H in the lattice of 2G, and a section the preimage it
+lies in.  The preimages of the groups of magnetic type I are the double point groups, named by a pointer to their list.  A
+preimage whose M is an alias of data/magnetic_groups.json has the class of another record, and `aliases` maps it to that
+record."""
 from .. import names, serialize
 from . import pointer
 
@@ -32,7 +33,9 @@ def build():
             e = {"id": s, "kind": "preimage", "magnetic_type": g["magnetic_type"], "symbol": g["symbol"],
                  "hermann_mauguin": g["hermann_mauguin"], "M": stem(g["cover_of"]), "G": stem(g["G"])}
             if "H" in g:
-                e["H"], e["node"] = stem(g["H"]), g["node"]
+                e["H"] = stem(g["H"])
+                if "node" in g:
+                    e["node"] = g["node"]
             counts["magnetic_type_" + g["magnetic_type"]] += 1
             m = stem(g["cover_of"])
             if m in alias:

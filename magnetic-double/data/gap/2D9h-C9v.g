@@ -1550,6 +1550,9 @@ o3md := rec(
     ("normalizer") := rec( ("index") := 4, ("symbol") := "2D_18h1'" ),
     ("symbol") := "2D_9h(C_9v)"
   ),
+  ("monomorphism") := rec(
+    ("map") := [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 54, 55, 56, 57, 59, 58, 60, 61, 63, 62, 64, 65, 67, 66, 68, 69, 71, 70 ]
+  ),
   ("representative") := 18,
   ("schema") := "point-group-atlas/magnetic-double/group/1",
   ("signs") := [

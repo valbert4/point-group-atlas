@@ -516,6 +516,7 @@ o3m = <|
     "magnetic_type" -> "III",
     "node" -> "n02",
     "normalizer" -> <|"index" -> 8, "symbol" -> "D_10h1'"|>,
+    "preimage" -> "magnetic-double/2D5-C5#",
     "symbol" -> "D_5(C_5)"
   |>,
   "invariants" -> <|

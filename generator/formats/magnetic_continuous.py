@@ -175,7 +175,7 @@ def orbit_space_cell(space):
 ROWS = (
     ("symbol", "magnetic_type", "G", "H", "subgroup", "antiunitary_character"),
     ("abstract_type",),
-    tuple("images." + key for key, _, _ in IMAGES),
+    tuple("images." + key for key, _, _ in IMAGES) + ("preimage",),
     ("normalizer", "centralizer"),
     ("alternative_names", "gap_smallgroup_id", "hermann_mauguin", "orbit_space"),
 )

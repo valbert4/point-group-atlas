@@ -447,7 +447,7 @@ def same_value(a, b):
 ROWS = (
     ("symbol", "magnetic_type", "G", "H", "node", "antiunitary_character"),
     ("abstract_type",),
-    tuple("images." + key for key, _, _ in IMAGES),
+    tuple("images." + key for key, _, _ in IMAGES) + ("preimage",),
     ("normalizer", "centralizer"),
     ("alternative_names", "gap_smallgroup_id", "hermann_mauguin", "orbifold"),
 )
@@ -489,6 +489,8 @@ def identification_cell(D, k, v):
             return "$%s$, outside the catalogue" % L.grp(v["symbol"])
         return class_linked(target(v["record"])[1]) + (
             "" if identity(v["matrix"]) else ", frame " + D.matrix(v["matrix"]))
+    if k == "preimage":
+        return preimage_linked(v)
     if k == "normalizer":
         return mlinked(v["symbol"]) + (", index %d" % v["index"]
                                        if isinstance(v["index"], int) else "")
@@ -502,6 +504,16 @@ def identification_cell(D, k, v):
             orbifold_cell(follow(follow(v["G"])["symbol"])), rotation_linked(D.G),
             orbifold_cell(follow(follow(v["H"])["symbol"])), rotation_linked(D.H))
     raise ValueError("%s: no cell for the field %s" % (D.name, k))
+
+
+# The documents of the magnetic double point groups (volume IV), relative to magnetic/data/pdf/.
+MAGNETIC_DOUBLE_PDF = "../../../magnetic-double/data/pdf/%s.pdf"
+
+
+def preimage_linked(v):
+    """The preimage 2M of M in Pin^-(3)1' (group.preimage), by the symbol of its record, linked to its document."""
+    _, stem, _ = target(v)
+    return r"\href{%s}{$%s$}" % (MAGNETIC_DOUBLE_PDF % stem, msym(follow(v)["group"]["symbol"]))
 
 
 def condensed_name(symbol):
@@ -535,6 +547,9 @@ def identification_legend(D):
                r"polar or an axial vector, even or odd under time reversal (CONVENTIONS.pdf, "
                r"section 31.2).")
     out.append(D.images_sentence())
+    out.append(r"The field \texttt{preimage} names the magnetic double group %s that covers $%s$, whose document "
+               r"sets its spinor corepresentations (CONVENTIONS.pdf, section 30.4)." % (
+                   preimage_linked(D.stored["group"]["preimage"]), D.sym))
     out.append(r"The fields \texttt{normalizer} and \texttt{centralizer} are taken in $%s$, and "
                r"both groups are of magnetic type II." % PARENT)
     if D.grey:

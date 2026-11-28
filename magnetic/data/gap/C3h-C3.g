@@ -242,6 +242,7 @@ o3m := rec(
       ("index") := rec( ("reason") := "continuous-group", ("value") := fail ),
       ("symbol") := "D_infh1'"
     ),
+    ("preimage") := "magnetic-double/2C3h-C3#",
     ("symbol") := "C_3h(C_3)"
   ),
   ("invariants") := rec(

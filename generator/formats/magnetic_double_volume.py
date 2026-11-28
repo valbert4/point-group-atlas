@@ -23,8 +23,8 @@ from . import volume as V
 
 ROTATION_RECORDS = DV.ROTATION_RECORDS
 OUT = "point-group-atlas-magnetic-double.pdf"
-SUBJECT = ("Point Group Atlas, volume IV: the conventions, the documents of the magnetic double point groups, the "
-           "references and the index of notation")
+SUBJECT = ("Point Group Atlas, volume IV: the conventions, the documents of the 309 magnetic double point groups, "
+           "the references and the index of notation")
 CONVENTIONS_DOCS = ("conventions", "conventionsmagneticdouble")
 ROTATION_CONVENTIONS_ENTRY = "Conventions of the point groups"
 OWN_CONVENTIONS_ENTRY = "Conventions of the magnetic double point groups"

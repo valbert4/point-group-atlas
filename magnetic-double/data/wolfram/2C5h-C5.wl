@@ -587,6 +587,7 @@ o3md = <|
     |>,
     "symbol" -> "2C_5h(C_5)"
   |>,
+  "monomorphism" -> <|"map" -> {0, 1, 2, 3, 4, 5, 6, 7, 8, 9}|>,
   "representative" -> 10,
   "schema" -> "point-group-atlas/magnetic-double/group/1",
   "signs" -> {

@@ -235,6 +235,7 @@ o3m = <|
     |>,
     "magnetic_type" -> "II",
     "normalizer" -> <|"index" -> 4, "symbol" -> "D_infh1'"|>,
+    "preimage" -> "magnetic-double/2Cinf-1p#",
     "symbol" -> "C_inf1'"
   |>,
   "invariants" -> <|

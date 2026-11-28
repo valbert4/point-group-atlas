@@ -503,6 +503,7 @@ o3m = <|
     |>,
     "magnetic_type" -> "II",
     "normalizer" -> <|"index" -> 2, "symbol" -> "D_6h1'"|>,
+    "preimage" -> "magnetic-double/2D3h-1p#",
     "symbol" -> "D_3h1'"
   |>,
   "invariants" -> <|

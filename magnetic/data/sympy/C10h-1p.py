@@ -2573,6 +2573,7 @@ o3m = {
         },
         'magnetic_type': 'II',
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "D_infh1'"},
+        'preimage': 'magnetic-double/2C10h-1p#',
         'symbol': "C_10h1'"
     },
     'invariants': {

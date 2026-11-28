@@ -6030,6 +6030,9 @@ o3md := rec(
     ("normalizer") := rec( ("index") := 4, ("symbol") := "2D_14h1'" ),
     ("symbol") := "2D_7d(S_14)"
   ),
+  ("monomorphism") := rec(
+    ("map") := [ 0, 1, 2, 3, 6, 7, 10, 11, 12, 13, 8, 9, 4, 5, 28, 29, 30, 31, 34, 35, 38, 39, 40, 41, 36, 37, 32, 33 ]
+  ),
   ("representative") := 14,
   ("schema") := "point-group-atlas/magnetic-double/group/1",
   ("signs") := [

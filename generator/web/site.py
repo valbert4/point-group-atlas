@@ -277,9 +277,9 @@ FAVICONS = ("favicon.svg",) + tuple("favicon-%s.svg" % c for c in names.CATALOGU
 # the first digits of its SHA-256, so that a site that keeps a copy of a preview fetches the image
 # again when it changes.  The description stays under 200 characters, which the previews show
 # whole.
-DESCRIPTION = ("Exact tables of the 98 point groups, 116 double point groups and 270 magnetic "
-               "point groups: characters, Clebsch–Gordan coefficients and bases, in JSON, GAP, "
-               "Wolfram Language and SymPy.")
+DESCRIPTION = ("Exact tables of the 98 point groups, 116 double point groups, 270 magnetic point "
+               "groups and 309 magnetic double point groups: characters, Clebsch–Gordan coefficients "
+               "and bases, in JSON, GAP, Wolfram Language and SymPy.")
 CARD = "social.png"
 CARD_ALT = "The mark and the title of the Point Group Atlas"
 LOGO_FILES = FAVICONS + (WORDMARK, CARD)

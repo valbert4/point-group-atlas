@@ -25,7 +25,7 @@ DOCUMENTS = tuple("*|%s|" % k for k in ("title",) + PARTS)
 LOCAL = SECTIONS + DOCUMENTS
 
 # The records of Double that the documents and conventions of this catalogue use.
-FROM_DOUBLE = ("group.pin.minus", "group.preimage", "mark.bar", "mark.section.second", "mark.double",
+FROM_DOUBLE = ("group.pin.minus", "group.preimage", "mark.bar", "mark.section.second", "mark.double", "mark.lift",
                "irrep.spinor.a", "irrep.spinor.e", "irrep.spinor.g", "irrep.spinor.i", "function.section",
                "group.abstract.quaternion", "group.abstract.sl", "group.su2", "matrix.wigner",
                "abbreviation.parent.su2", "matrix.lift.su2", "local.pin.sign")
@@ -40,7 +40,11 @@ MAGNETIC_DOUBLE = (
       r"square $\elt{\barred{E}}$", r"\grp{Pin^{-}(3)1'}", defined=("conv:40.1",)),
     S("matrix.reversal.kets", "matrix", r"U_{\varTheta}",
       r"the matrix of time reversal on the kets $m = J, \dots, -J$", r"U_{\varTheta}", r"U_{\varTheta}^{*}",
-      r"U_{\varTheta}^{-#}", scope=SECTIONS, defined=("conv:41.1",)),
+      r"U_{\varTheta}^{-#}", scope=SECTIONS + ("*|corep_matrices|",), defined=("conv:41.1", "part:corep_matrices")),
+    N.entry("relation.central", "relation", r"\circ",
+            r"the central product of two groups, in which their elements $\elt{\barred{E}}$ are identified",
+            command=r"\centprod{\circ}", defined=("conv:49.1", "part:identification"),
+            pattern=r"<group:\grp{H_{1}}> \centprod <group:\grp{H_{2}}>"),
     S("local.spin.alphabeta", "local", r"\alpha, \beta",
       r"the two spin kets of a cited work", r"\alpha", r"\beta", r"\alpha^{*}", r"\beta^{*}",
       scope=("conventions|conv:41|",), defined=("conv:41.1",)),
@@ -48,8 +52,8 @@ MAGNETIC_DOUBLE = (
       r"an element of $\grp{Pin^{-}(3)}$, the label of an element $(\elt{x}, t)$ of the parent, with $\elt{y}$ a "
       r"second one", "x", "y", "x^{#}", "x^{-#}", scope=LOCAL, defined=("conv:40.2", "part:elements")),
     S("element.antiunitary.any", "element", r"\elt{b}",
-      r"an antiunitary element of the group, in the sum of the indicator", "b", "b^{#}", scope=SECTIONS,
-      defined=("conv:42.1",)),
+      r"an antiunitary element of the group, in the sum of the indicator", "b", "b^{#}",
+      scope=SECTIONS + ("continuous|irreps|",), defined=("conv:42.1", "part:irreps")),
     S("group.abstract.quasidihedral", "group", r"\grp{QD_{\mathnormal{n}}}", r"the quasidihedral group of order $n$",
       r"\grp{QD_{#}}", r"\grp{QD_{\mathnormal{n}}}", defined=("conv:40.5",)),
     N.entry("group.abstract.gl", "group", r"\grp{GL}(2, #1)",
@@ -57,9 +61,15 @@ MAGNETIC_DOUBLE = (
             command=r"\GL[1]{\grp{GL}(2,#1)}", defined="conv:40.5", data_field="group.abstract_type",
             pattern=r"\GL{<integer:3>}"),
     H("head.order.element", "head", "ord", "the order of an element", "ord", defined=("part:elements", "conv:40.2")),
-    H("head.inverse.class", "head", "inverse", "the class of the inverses of the elements of a class", "inverse",
+    H("head.inverse.class", "head", "inverse", "the class of the inverses of the elements of a class (of a continuous "
+      "group, the inverse of each antiunitary element of a component)", "inverse",
       defined=("part:elements", "conv:40.2")),
-    H("head.square.class", "head", "square", "the class of the squares of the elements of a class", "square",
+    H("head.preimage", "head", "preimage", "the preimage of a closed subgroup of the magnetic group, by its record",
+      "preimage", scope=("continuous|subgroups|",), defined=("part:subgroups", "conv:49.6")),
+    H("head.sections", "head", "sections", "the section records over a closed subgroup of the magnetic group",
+      "sections", scope=("continuous|subgroups|",), defined=("part:subgroups", "conv:49.6")),
+    H("head.square.class", "head", "square", "the class of the squares of the elements of a class (of a continuous "
+      "group, the square of each antiunitary element of a component)", "square",
       defined=("part:elements", "conv:40.2")),
     H("head.ambivalent", "head", "ambivalent", "whether each element of a class is conjugate to its inverse",
       "ambivalent", defined=("part:elements", "conv:40.2")),
@@ -132,22 +142,16 @@ def _widened(r):
 # catalogues above, left out of its registry and of its index of notation (found over the whole finite catalogue,
 # pilot/vol4/scripts/unused_records.py).
 DROP_UNUSED = (
-    'angle.omega', 'angle.phi', 'angle.psi', 'arithmetic.directsum', 'class.rotation.angle', 'constant.infinity',
-    'delimiter.bracket', 'element.binary.angle', 'element.mirror.angle', 'element.power', 'element.rotation.axis',
-    'element.rotation.z', 'function.delta', 'function.multiplicity.corep', 'group.abstract.alternating',
-    'group.abstract.quaternion', 'group.abstract.symmetric', 'group.o3', 'group.parent.md', 'group.schoenflies.cinf',
-    'group.schoenflies.cinfh', 'group.schoenflies.cinfv', 'group.schoenflies.dinf', 'group.schoenflies.dinfh',
-    'group.schoenflies.ih', 'group.schoenflies.oh', 'group.so3', 'group.subgroup.point', 'group.timereversal',
-    'head.component', 'head.element', 'head.family.irreps', 'head.index.family', 'head.multipole.electric',
-    'head.multipole.electric.toroidal', 'head.multipole.magnetic', 'head.multipole.magnetic.toroidal',
-    'head.name.property', 'head.parity', 'head.polynomial', 'head.properties', 'head.spaces', 'index.J12',
-    'index.cube', 'index.degree.axial', 'index.family.N', 'index.generating.variable', 'index.rule.k',
-    'irrep.antiunitary', 'irrep.so3', 'label.jahn', 'local.component.axial', 'local.component.polar', 'local.dummy.g',
-    'local.dummy.h', 'local.dummy.m', 'local.dummy.n', 'mark.atom', 'matrix.cg.first', 'matrix.corep.unitary',
-    'matrix.element', 'matrix.wigner', 'operator.determinant', 'operator.intersection', 'operator.restriction',
-    'orbifold.cross', 'orbifold.mirror', 'orbifold.order', 'punctuation.period', 'relation.greaterequal',
-    'relation.less', 'relation.unequal', 'set.cell', 'set.complex', 'set.quaternion', 'set.real',
-    'typography.component', 'typography.orbifold', 'vector.any', 'vector.axis', 'vector.moment',)
+    'angle.phi', 'class.rotation.angle', 'delimiter.bracket', 'element.binary.angle', 'element.mirror.angle',
+    'element.rotation.axis', 'element.rotation.z', 'function.multiplicity.corep', 'group.abstract.alternating',
+    'group.abstract.quaternion', 'group.abstract.symmetric', 'group.parent.md', 'group.timereversal',
+    'head.multipole.electric', 'head.multipole.electric.toroidal', 'head.multipole.magnetic',
+    'head.multipole.magnetic.toroidal', 'head.name.property', 'head.parity', 'head.polynomial', 'head.properties',
+    'head.spaces', 'index.family.N', 'index.rule.k', 'irrep.antiunitary', 'label.jahn', 'local.component.axial',
+    'local.component.polar', 'local.dummy.g', 'local.dummy.h', 'matrix.cg.first', 'matrix.corep.unitary',
+    'matrix.element', 'matrix.wigner',
+    'operator.determinant', 'operator.intersection', 'orbifold.cross', 'orbifold.mirror', 'orbifold.order',
+    'set.cell', 'set.complex', 'set.quaternion', 'typography.orbifold', 'vector.any', 'vector.axis', 'vector.moment',)
 
 
 def records():

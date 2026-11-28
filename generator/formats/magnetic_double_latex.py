@@ -347,16 +347,39 @@ def section_operations(D):
                              if a else ["---"] * 4))
         spec = "llrrlll"
     width = labels_width([head] + rows, 6.0)
-    if width > TEXT_WIDTH and not D.grey:
-        # wider than the text with the long lists of indices of a large class: first the entries simplified, a run of
-        # indices written by its ends (compact_indices), then, if still too wide, the table set tight, as the tables of
-        # matrices are (typeset.TIGHT_TABCOLSEP, up to TIGHT_MARGIN into each margin); an element row is never wrapped
-        short = [r[:1] + [compact_indices(s["elements"])] + r[2:] for r, s in zip(rows, D.stored["signs"])]
-        if short != rows:
-            D.w(r"Where the indices of a class run in steps of 1 or 2, the row gives the first and the last, and in steps of "
-                r"2 also the second, with an ellipsis.")
-            rows = short
-        width = labels_width([head] + rows, 6.0)
+    if width <= TEXT_WIDTH:
+        operations_table(D, head, rows, spec, width)
+        return
+    # wider than the text, with the long lists of indices of a large class: the columns in parts, each with the column
+    # of the classes, as the table of the subduction from the parent is set; a list of indices wider than the text by
+    # itself (2Ih(I)) goes element by element, each index with its class, in a part of its own; an element row is never
+    # wrapped, and a part still wider than the text is set tight
+    alone = labels_width([[head[0], head[1]]] + [[r[0], r[1]] for r in rows], 6.0) > TEXT_WIDTH
+    columns = list(range(1 if not alone else 2, len(head)))
+    parts, cur = [], []
+    for j in columns:
+        trial = cur + [j]
+        if cur and labels_width([[head[0]] + [head[x] for x in trial]] + [[r[0]] + [r[x] for x in trial] for r in rows],
+                                6.0) > TEXT_WIDTH:
+            parts.append(cur)
+            trial = [j]
+        cur = trial
+    parts.append(cur)
+    D.w(r"The table is set in parts, each with the column class%s." % (
+        r"; the indices go element by element, each with its class, in a part of their own" if alone else ""))
+    for part in parts:
+        h = [head[0]] + [head[x] for x in part]
+        rr = [[r[0]] + [r[x] for x in part] for r in rows]
+        operations_table(D, h, rr, "l" + "".join(spec[x] for x in part), labels_width([h] + rr, 6.0))
+    if alone:
+        cells = [[str(k), r[0]] for r, sg in zip(rows, D.stored["signs"]) for k in sg["elements"]]
+        cells.sort(key=lambda c: int(c[0]))
+        operations_table(D, ["$k$", "class"], cells, "rl", labels_width([["$k$", "class"]] + cells, 6.0))
+
+
+def operations_table(D, head, rows, spec, width):
+    """One table of the section Symmetry operations: in copies by snake_plan when it fits the text, set tight (typeset's
+    TIGHT_TABCOLSEP, up to TIGHT_MARGIN into each margin) when it does not."""
     if width > TEXT_WIDTH:
         D.w(r"{\small\setlength{\tabcolsep}{%gpt}\setlength{\LTleft}{-%gpt plus 1fill}\setlength{\LTright}{-%gpt plus "
             r"1fill}\begin{longtable}{@{}%s@{}}\toprule" % (TIGHT_TABCOLSEP, TIGHT_MARGIN, TIGHT_MARGIN, spec))
@@ -366,17 +389,6 @@ def section_operations(D):
     for r in rows:
         D.w(" & ".join(r) + r"\\")
     D.w(r"\bottomrule\end{longtable}}")
-
-
-def compact_indices(ks):
-    """The indices of a class as a row of the table of the Symmetry operations writes them when the full list is too
-    wide: a run of more than six in steps of 1 as its ends with an en dash, in steps of 2 as the first two, an ellipsis
-    and the last; any other list in full."""
-    if len(ks) > 6 and all(b - a == 1 for a, b in zip(ks, ks[1:])):
-        return "%d--%d" % (ks[0], ks[-1])
-    if len(ks) > 6 and all(b - a == 2 for a, b in zip(ks, ks[1:])):
-        return r"%d, %d, \dots, %d" % (ks[0], ks[1], ks[-1])
-    return ", ".join(str(k) for k in ks)
 
 
 # ---------------------------------------------------------------- Representations: the irreps
@@ -905,7 +917,11 @@ PARTS = (
 
 
 def sections(name, rec, on_section=None):
-    """The sections of a document as [(key, text)] (latex.assemble)."""
+    """The sections of a document as [(key, text)] (latex.assemble), of a continuous group those of
+    magnetic_double_continuous."""
+    if rec["schema"] == names.MAGNETIC_DOUBLE_CONTINUOUS_TAG:
+        from . import magnetic_double_continuous
+        return magnetic_double_continuous.sections(name, rec, on_section)
     return L.assemble(Doc(rec, name), PARTS, on_section)
 
 

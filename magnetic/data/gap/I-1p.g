@@ -5910,6 +5910,7 @@ o3m := rec(
     ),
     ("magnetic_type") := "II",
     ("normalizer") := rec( ("index") := 2, ("symbol") := "I_h1'" ),
+    ("preimage") := "magnetic-double/2I-1p#",
     ("symbol") := "I1'"
   ),
   ("invariants") := rec(

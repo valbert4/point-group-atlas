@@ -802,6 +802,7 @@ o3m := rec(
       ("index") := rec( ("reason") := "continuous-group", ("value") := fail ),
       ("symbol") := "D_infh1'"
     ),
+    ("preimage") := "magnetic-double/2C8h-C4h#",
     ("symbol") := "C_8h(C_4h)"
   ),
   ("invariants") := rec(

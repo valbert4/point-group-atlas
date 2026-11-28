@@ -163,6 +163,7 @@ o3md = {
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "2D_infh1'"},
         'symbol': '2D_1d(C_2)'
     },
+    'monomorphism': {'map': [0, 1, 3, 2]},
     'representative': 4,
     'schema': 'point-group-atlas/magnetic-double/group/1',
     'signs': [

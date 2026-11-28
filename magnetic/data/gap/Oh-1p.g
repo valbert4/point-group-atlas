@@ -2035,6 +2035,7 @@ o3m := rec(
     ),
     ("magnetic_type") := "II",
     ("normalizer") := rec( ("index") := 1, ("symbol") := "O_h1'" ),
+    ("preimage") := "magnetic-double/2Oh-1p#",
     ("symbol") := "O_h1'"
   ),
   ("invariants") := rec(

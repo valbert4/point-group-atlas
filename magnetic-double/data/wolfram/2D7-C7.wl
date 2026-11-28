@@ -1590,6 +1590,7 @@ o3md = <|
     "normalizer" -> <|"index" -> 8, "symbol" -> "2D_14h1'"|>,
     "symbol" -> "2D_7(C_7)"
   |>,
+  "monomorphism" -> <|"map" -> {0, 1, 2, 3, 6, 7, 10, 11, 12, 13, 8, 9, 4, 5}|>,
   "representative" -> 14,
   "schema" -> "point-group-atlas/magnetic-double/group/1",
   "signs" -> {

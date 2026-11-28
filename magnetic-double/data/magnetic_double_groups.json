@@ -13,9 +13,9 @@
     "2D1h-C2": "2C2v-C2"
   },
   "counts": {
-    "magnetic_type_II": 91,
-    "magnetic_type_III": 165,
-    "records": 295,
+    "magnetic_type_II": 98,
+    "magnetic_type_III": 172,
+    "records": 309,
     "sections": 39
   },
   "magnetic_type_I": "double/double_groups#",
@@ -3004,6 +3004,139 @@
       "magnetic_type": "III",
       "node": "n29",
       "symbol": "2I_h(I)"
+    },
+    {
+      "G": "2Cinf",
+      "M": "Cinf-1p",
+      "hermann_mauguin": "^dinf1'",
+      "id": "2Cinf-1p",
+      "kind": "preimage",
+      "magnetic_type": "II",
+      "symbol": "2C_inf1'"
+    },
+    {
+      "G": "2Cinfh",
+      "M": "Cinfh-1p",
+      "hermann_mauguin": "^dinf/m1'",
+      "id": "2Cinfh-1p",
+      "kind": "preimage",
+      "magnetic_type": "II",
+      "symbol": "2C_infh1'"
+    },
+    {
+      "G": "2Cinfh",
+      "H": "2Cinf",
+      "M": "Cinfh-Cinf",
+      "hermann_mauguin": "^dinf/m'",
+      "id": "2Cinfh-Cinf",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "symbol": "2C_infh(C_inf)"
+    },
+    {
+      "G": "2Cinfv",
+      "M": "Cinfv-1p",
+      "hermann_mauguin": "^dinfm1'",
+      "id": "2Cinfv-1p",
+      "kind": "preimage",
+      "magnetic_type": "II",
+      "symbol": "2C_infv1'"
+    },
+    {
+      "G": "2Cinfv",
+      "H": "2Cinf",
+      "M": "Cinfv-Cinf",
+      "hermann_mauguin": "^dinfm'",
+      "id": "2Cinfv-Cinf",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "symbol": "2C_infv(C_inf)"
+    },
+    {
+      "G": "2Dinf",
+      "M": "Dinf-1p",
+      "hermann_mauguin": "^dinf21'",
+      "id": "2Dinf-1p",
+      "kind": "preimage",
+      "magnetic_type": "II",
+      "symbol": "2D_inf1'"
+    },
+    {
+      "G": "2Dinf",
+      "H": "2Cinf",
+      "M": "Dinf-Cinf",
+      "hermann_mauguin": "^dinf2'",
+      "id": "2Dinf-Cinf",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "symbol": "2D_inf(C_inf)"
+    },
+    {
+      "G": "2Dinfh",
+      "M": "Dinfh-1p",
+      "hermann_mauguin": "^dinf/mm1'",
+      "id": "2Dinfh-1p",
+      "kind": "preimage",
+      "magnetic_type": "II",
+      "symbol": "2D_infh1'"
+    },
+    {
+      "G": "2Dinfh",
+      "H": "2Dinf",
+      "M": "Dinfh-Dinf",
+      "hermann_mauguin": "^dinf/m'm'",
+      "id": "2Dinfh-Dinf",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "symbol": "2D_infh(D_inf)"
+    },
+    {
+      "G": "2Dinfh",
+      "H": "2Cinfh",
+      "M": "Dinfh-Cinfh",
+      "hermann_mauguin": "^dinf/mm'",
+      "id": "2Dinfh-Cinfh",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "symbol": "2D_infh(C_infh)"
+    },
+    {
+      "G": "2Dinfh",
+      "H": "2Cinfv",
+      "M": "Dinfh-Cinfv",
+      "hermann_mauguin": "^dinf/m'm",
+      "id": "2Dinfh-Cinfv",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "symbol": "2D_infh(C_infv)"
+    },
+    {
+      "G": "SU2",
+      "M": "SO3-1p",
+      "hermann_mauguin": "^dinfinf1'",
+      "id": "2SO3-1p",
+      "kind": "preimage",
+      "magnetic_type": "II",
+      "symbol": "2SO(3)1'"
+    },
+    {
+      "G": "Pinminus3",
+      "M": "O3-1p",
+      "hermann_mauguin": "^dinfinfm1'",
+      "id": "2O3-1p",
+      "kind": "preimage",
+      "magnetic_type": "II",
+      "symbol": "2O(3)1'"
+    },
+    {
+      "G": "Pinminus3",
+      "H": "SU2",
+      "M": "O3-SO3",
+      "hermann_mauguin": "^dinfinfm'",
+      "id": "2O3-SO3",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "symbol": "2O(3)(SO(3))"
     }
   ],
   "schema": "point-group-atlas/magnetic-double/groups/1"

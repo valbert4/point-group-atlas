@@ -2897,6 +2897,7 @@ o3m := rec(
     ("magnetic_type") := "III",
     ("node") := "n31",
     ("normalizer") := rec( ("index") := 4, ("symbol") := "D_16h1'" ),
+    ("preimage") := "magnetic-double/2D8h-C8h#",
     ("symbol") := "D_8h(C_8h)"
   ),
   ("invariants") := rec(

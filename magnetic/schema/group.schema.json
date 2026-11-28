@@ -749,6 +749,10 @@
           ],
           "type": "object"
         },
+        "preimage": {
+          "description": "See CONVENTIONS.md section 30.4.",
+          "type": "string"
+        },
         "symbol": {
           "description": "See CONVENTIONS.md section 30.4.",
           "type": "string"
@@ -763,6 +767,7 @@
         "images",
         "magnetic_type",
         "normalizer",
+        "preimage",
         "symbol"
       ],
       "type": "object"

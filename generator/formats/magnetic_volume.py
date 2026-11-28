@@ -35,6 +35,9 @@ COLUMNS, GAP = 5, "18pt"
 # A link of a Magnetic document to another beside it, and to a document of Rotation.
 MAGNETIC_LINK = re.compile(r"\\href\{([\w-]+)\.pdf\}")
 ROTATION_LINK = DV.ROTATION_LINK
+# a link to the document of a preimage of volume IV (group.preimage), to its PDF on GitHub at the commit of the title sheet
+MAGNETIC_DOUBLE_LINK = re.compile(r"\\href\{\.\./\.\./\.\./magnetic-double/data/pdf/([\w-]+)\.pdf\}")
+MAGNETIC_DOUBLE_PDF_URL = V.REPOSITORY + "/blob/%s/magnetic-double/data/pdf/%s.pdf"
 ROTATION_PDF_URL = DV.ROTATION_PDF_URL
 # The blocks of the contents, those of volume I (V.BLOCKS): a document stands in the block of its
 # point group G.
@@ -80,6 +83,7 @@ def group_document(stem, rec, known, held, ref, reports=None):
         text = text.replace(r"\label{%s:" % kind, r"\label{%s:%s:" % (stem, kind))
         text = text.replace(r"\ref{%s:" % kind, r"\ref{%s:%s:" % (stem, kind))
     text = ROTATION_LINK.sub(lambda m: r"\href{%s}" % (ROTATION_PDF_URL % (ref, m.group(1))), text)
+    text = MAGNETIC_DOUBLE_LINK.sub(lambda m: r"\href{%s}" % (MAGNETIC_DOUBLE_PDF_URL % (ref, m.group(1))), text)
     text = MAGNETIC_LINK.sub(lambda m: (r"\hyperref[doc:%s]" % m.group(1)
                                         if m.group(1) in held else ""), text)
     text = V.CONVENTIONS_REF.sub(V.conventions_reference, text)

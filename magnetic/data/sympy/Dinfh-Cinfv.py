@@ -537,6 +537,7 @@ o3m = {
         },
         'magnetic_type': 'III',
         'normalizer': {'index': 2, 'symbol': "D_infh1'"},
+        'preimage': 'magnetic-double/2Dinfh-Cinfv#',
         'subgroup': 'rotation/Dinfh#/subduction_subgroups/continuous/2',
         'symbol': 'D_infh(C_infv)'
     },

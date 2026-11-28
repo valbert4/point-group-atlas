@@ -296,6 +296,7 @@ o3m = <|
     "magnetic_type" -> "III",
     "node" -> "n10",
     "normalizer" -> <|"index" -> 4, "symbol" -> "O_h1'"|>,
+    "preimage" -> "magnetic-double/2Th-T#",
     "symbol" -> "T_h(T)"
   |>,
   "invariants" -> <|

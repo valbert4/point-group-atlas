@@ -571,6 +571,24 @@
       ],
       "type": "object"
     },
+    "monomorphism": {
+      "additionalProperties": false,
+      "description": "See CONVENTIONS.md section 40.4.",
+      "properties": {
+        "map": {
+          "description": "See CONVENTIONS.md section 40.4.",
+          "items": {
+            "description": "See CONVENTIONS.md section 40.4.",
+            "type": "integer"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "map"
+      ],
+      "type": "object"
+    },
     "representative": {
       "description": "See CONVENTIONS.md section 42.1.",
       "type": "integer"

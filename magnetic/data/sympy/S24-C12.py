@@ -1222,6 +1222,7 @@ o3m = {
         'magnetic_type': 'III',
         'node': 'n06',
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "D_infh1'"},
+        'preimage': 'magnetic-double/2S24-C12#',
         'symbol': 'S_24(C_12)'
     },
     'invariants': {

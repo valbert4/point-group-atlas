@@ -122,6 +122,8 @@ The `group` block of a record of this catalogue has these fields:
 - `normalizer`, `centralizer`: the normalizer and the centralizer of $`\mathsf{M}`$ in the parent, each with its
   `symbol`, and with `index` and `normalizer_index` as in section 2.2.
 - `images`: the four images of section 31.2.
+- `preimage`: the pointer to the record of the magnetic double point group that covers $`\mathsf{M}`$, in the folder
+  `magnetic-double/`, such as `"magnetic-double/2C3v-C3#"`.
 - `allowed_properties` (magnetic type III): the tensor properties odd under time reversal that $`\mathsf{M}`$
   allows (section 35).
 

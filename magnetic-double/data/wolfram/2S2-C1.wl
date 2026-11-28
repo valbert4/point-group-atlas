@@ -141,6 +141,7 @@ o3md = <|
     |>,
     "symbol" -> "2S_2(C_1)"
   |>,
+  "monomorphism" -> <|"map" -> {0, 1}|>,
   "representative" -> 2,
   "schema" -> "point-group-atlas/magnetic-double/group/1",
   "signs" -> {

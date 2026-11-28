@@ -68,6 +68,7 @@
 - Goodman, R., and Wallach, N. R. (2009). *Symmetry, Representations, and Invariants*. Graduate Texts in Mathematics 255. Springer, New York. ISBN 978-0-387-79851-6. https://doi.org/10.1007/978-0-387-79852-3. Supplementary Appendix G: https://sites.math.rutgers.edu/~goodman/pub/symmetry/appg.pdf
 - Griffith, J. S. (1961). *The Theory of Transition-Metal Ions*. Cambridge University Press, Cambridge.
 - Guichard, O. (2018). An introduction to the differential geometry of flat bundles and of Higgs bundles. In *The Geometry, Topology and Physics of Moduli Spaces of Higgs Bundles*, edited by R. Wentworth and G. Wilkin, Lecture Notes Series, Institute for Mathematical Sciences, National University of Singapore 36, 1–63. World Scientific, Singapore. https://doi.org/10.1142/9789813229099_0001
+- Guo, X.-Y., Chan, C.-Y., Sun, Z.-T., and Law, K. T. (2026). Heesch nodal lines in inadmissible achiral antiferromagnets. arXiv:2609.03772 [cond-mat.mtrl-sci]. https://arxiv.org/abs/2609.03772
 - Hamermesh, M. (1962). *Group Theory and Its Application to Physical Problems*. Addison-Wesley Series in Physics. Addison-Wesley, Reading, MA.
 - Harris, C. R., Millman, K. J., van der Walt, S. J., et al. (2020). Array programming with NumPy. *Nature* 585(7825), 357–362. https://doi.org/10.1038/s41586-020-2649-2
 - Harris, D. C., and Bertolucci, M. D. (1978). *Symmetry and Spectroscopy: An Introduction to Vibrational and Electronic Spectroscopy*. Oxford University Press, New York; republished with corrections by Dover Publications, New York, 1989. ISBN 0-486-66144-X.
@@ -131,6 +132,7 @@
 - Skilling, J. (1976). Uniform compounds of uniform polyhedra. *Mathematical Proceedings of the Cambridge Philosophical Society* 79(3), 447–457. https://doi.org/10.1017/S0305004100052440
 - Stapelfeldt, H., and Seideman, T. (2003). Colloquium: Aligning molecules with strong laser pulses. *Reviews of Modern Physics* 75(2), 543–557. https://doi.org/10.1103/RevModPhys.75.543
 - Sugano, S., Tanabe, Y., and Kamimura, H. (1970). *Multiplets of Transition-Metal Ions in Crystals*. Pure and Applied Physics 33. Academic Press, New York. ISBN 0-12-676050-0. https://doi.org/10.1016/B978-0-12-676050-7.X5001-X
+- Sun, Z.-T., Guo, X.-Y., Yu, R.-P., Gao, X.-J., and Law, K. T. (2026). Heesch Weyl fermions in chiral antiferromagnets. *Newton*, 100723. https://doi.org/10.1016/j.newton.2026.100723. arXiv:2305.15876
 - Sylvester, J. J. (1878). Proof of the hitherto undemonstrated fundamental theorem of invariants. *Philosophical Magazine* (5) 5, 178–188.
 - Tang, A.-C., Sun, C.-C., et al. (1979). *Theoretical Method of the Ligand Field Theory*. Science Press, Beijing.
 - Tinkham, M. (1964). *Group Theory and Quantum Mechanics*. McGraw-Hill, New York; republished by Dover Publications, Mineola, NY, 2003. ISBN 0-486-43247-5.

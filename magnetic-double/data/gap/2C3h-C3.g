@@ -288,6 +288,7 @@ o3md := rec(
     ),
     ("symbol") := "2C_3h(C_3)"
   ),
+  ("monomorphism") := rec( ("map") := [ 0, 1, 2, 3, 4, 5 ] ),
   ("representative") := 6,
   ("schema") := "point-group-atlas/magnetic-double/group/1",
   ("signs") := [

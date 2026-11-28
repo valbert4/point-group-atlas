@@ -311,7 +311,7 @@ def data_box(files, stem, rec, group_link, here):
     # group: the records of volumes I and II name them by their classes, a magnetic record by
     # pointers, which its requires also holds
     key, what = (("subgroup_classes", "closed subgroups")
-                 if rec["schema"] == names.MAGNETIC_CONTINUOUS_TAG
+                 if rec["schema"] in (names.MAGNETIC_CONTINUOUS_TAG, names.MAGNETIC_DOUBLE_CONTINUOUS_TAG)
                  else ("subgroup_lattice", "subgroup lattice"))
     of_lattice = set(pointers(rec.get(key)))
     if of_lattice:

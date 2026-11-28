@@ -1266,6 +1266,10 @@
           ],
           "type": "object"
         },
+        "preimage": {
+          "description": "See CONVENTIONS.md section 30.4.",
+          "type": "string"
+        },
         "subgroup": {
           "description": "See CONVENTIONS.md section 37.1.",
           "type": "string"
@@ -1284,6 +1288,7 @@
         "images",
         "magnetic_type",
         "normalizer",
+        "preimage",
         "symbol"
       ],
       "type": "object"

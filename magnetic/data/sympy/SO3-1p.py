@@ -4075,6 +4075,7 @@ o3m = {
         },
         'magnetic_type': 'II',
         'normalizer': {'index': 2, 'symbol': "O(3)1'"},
+        'preimage': 'magnetic-double/2SO3-1p#',
         'symbol': "SO(3)1'"
     },
     'invariants': {

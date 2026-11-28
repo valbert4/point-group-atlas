@@ -158,6 +158,8 @@ def record(stem):
     grp.update(AB.identification(stem, M.grey, g, G.group, G.mt))
     grp["normalizer"], grp["centralizer"] = normalizer_centralizer(M)
     grp["images"], img = images(M)
+    # the preimage of M in Pin^-(3)1', the record 2M of the catalogue Magnetic double (section 30.4)
+    grp["preimage"] = pointer("magnetic-double", "2" + stem)
     if not M.grey:
         grp["allowed_properties"] = TE.allowed(M)
     unitary = h or g

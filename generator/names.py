@@ -125,6 +125,7 @@ MAGNETIC_RECORD_TAG = "point-group-atlas/magnetic/group/1"
 MAGNETIC_CONTINUOUS_TAG = "point-group-atlas/magnetic/group-continuous/1"
 MAGNETIC_DOUBLE_RECORD_TAG = "point-group-atlas/magnetic-double/group/1"
 MAGNETIC_DOUBLE_SECTION_TAG = "point-group-atlas/magnetic-double/section/1"
+MAGNETIC_DOUBLE_CONTINUOUS_TAG = "point-group-atlas/magnetic-double/group-continuous/1"
 MAGNETIC_DOUBLE_GROUPS_TAG = "point-group-atlas/magnetic-double/groups/1"
 MAGNETIC_GROUPS_TAG = "point-group-atlas/magnetic/groups/1"
 # data/pdf/numbers.json, the numbers that the PDFs print (formats/pdf.py)
@@ -334,7 +335,7 @@ def halves(G):
 # The records of Magnetic and of Magnetic double, in the order of each catalogue: for each G of
 # NAMES, G1' then each G(H) in the order of halves.  Magnetic holds the 256 records of the finite
 # groups, 91 of magnetic type II and 165 of magnetic type III, and the 14 of the continuous groups,
-# 7 of each; Magnetic double none so far.
+# 7 of each.
 MAGNETIC_FINITE = tuple(G + "-" + h for G in FINITE for h in ("1p",) + halves(G))
 MAGNETIC_CONTINUOUS = tuple(G + "-" + h for G in CONTINUOUS for h in ("1p",) + halves(G))
 MAGNETIC_NAMES = MAGNETIC_FINITE + MAGNETIC_CONTINUOUS
@@ -367,7 +368,10 @@ def has_inversion(g):
 
 
 MAGNETIC_DOUBLE_FINITE = tuple(x for m in MAGNETIC_FINITE for x in ["2" + m] + magnetic_double_sections(m))
-MAGNETIC_DOUBLE_NAMES = MAGNETIC_DOUBLE_FINITE
+# the preimages of the 14 continuous groups of Magnetic (magnetic-double/CONVENTIONS.md section 49), after the finite
+# records, as Magnetic has its continuous groups after its finite ones
+MAGNETIC_DOUBLE_CONTINUOUS = tuple("2" + m for m in MAGNETIC_CONTINUOUS)
+MAGNETIC_DOUBLE_NAMES = MAGNETIC_DOUBLE_FINITE + MAGNETIC_DOUBLE_CONTINUOUS
 MAGNETIC_DOUBLE_PREIMAGES = tuple(x for x in MAGNETIC_DOUBLE_NAMES if x.startswith("2"))
 
 

@@ -601,6 +601,7 @@ o3m := rec(
     ("magnetic_type") := "III",
     ("node") := "n28",
     ("normalizer") := rec( ("index") := 2, ("symbol") := "D_6h1'" ),
+    ("preimage") := "magnetic-double/2D6h-D3h#",
     ("symbol") := "D_6h(D_3h)"
   ),
   ("invariants") := rec(

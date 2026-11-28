@@ -398,6 +398,7 @@ o3m = {
         'magnetic_type': 'III',
         'node': 'n08',
         'normalizer': {'index': 4, 'symbol': "D_8h1'"},
+        'preimage': 'magnetic-double/2D8-D4#',
         'symbol': 'D_8(D_4)'
     },
     'invariants': {

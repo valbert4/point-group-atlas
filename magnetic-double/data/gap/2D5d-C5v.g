@@ -796,6 +796,9 @@ o3md := rec(
     ("normalizer") := rec( ("index") := 4, ("symbol") := "2D_10h1'" ),
     ("symbol") := "2D_5d(C_5v)"
   ),
+  ("monomorphism") := rec(
+    ("map") := [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 31, 30, 33, 32, 35, 34, 37, 36, 39, 38 ]
+  ),
   ("representative") := 10,
   ("schema") := "point-group-atlas/magnetic-double/group/1",
   ("signs") := [

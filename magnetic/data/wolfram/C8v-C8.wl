@@ -891,6 +891,7 @@ o3m = <|
     "magnetic_type" -> "III",
     "node" -> "n07",
     "normalizer" -> <|"index" -> 8, "symbol" -> "D_16h1'"|>,
+    "preimage" -> "magnetic-double/2C8v-C8#",
     "symbol" -> "C_8v(C_8)"
   |>,
   "invariants" -> <|

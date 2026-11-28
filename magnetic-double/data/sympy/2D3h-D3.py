@@ -393,6 +393,7 @@ o3md = {
         'normalizer': {'index': 4, 'symbol': "2D_6h1'"},
         'symbol': '2D_3h(D_3)'
     },
+    'monomorphism': {'map': [0, 1, 2, 3, 4, 5, 6, 7, 9, 8, 11, 10]},
     'representative': 12,
     'schema': 'point-group-atlas/magnetic-double/group/1',
     'signs': [

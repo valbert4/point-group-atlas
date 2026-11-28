@@ -139,6 +139,7 @@
 \newcommand{\irr}[1]{\text{\normalfont\scshape #1}}
 \newcommand{\conjpair}[1]{{}^{#1}}
 \newcommand{\cls}[1]{\eltfont{#1}}
+\newcommand{\comp}[1]{\eltfont{#1}}
 \newcommand{\elt}[1]{\eltfont{#1}}
 \newcommand{\hmname}[1]{#1}
 \newcommand{\ptag}[1]{\mathrm{#1}}
@@ -148,10 +149,12 @@
 \newcommand{\clsletter}[1]{\,{\scriptsize\color{black!55}#1}}
 \newcommand{\Cyc}[1]{\grp{Z_{#1}}}
 \newcommand{\Dih}[1]{\grp{Dih_{#1}}}
+\newcommand{\restr}[2]{#1\!\downarrow#2}
 \newcommand{\iunit}{\mathrm{i}}
 \newcommand{\expe}{\mathrm{e}}
 \newcommand{\goldenratio}{\varphi}
 \newcommand{\rootunity}[1]{\zeta_{#1}}
+\newcommand{\irrJ}[1]{D^{(#1)}}
 \newcommand{\irrJp}[2]{D^{(#1,#2)}}
 \newcommand{\repD}[1]{D^{#1}}
 \newcommand{\irchar}[1]{\chi_{#1}}
@@ -167,7 +170,9 @@
 \newcommand{\barred}[1]{\bar{#1}}
 \newcommand{\secondclass}{\mathrm{b}}
 \newcommand{\dmark}{{}^{d}}
+\newcommand{\lift}[1]{\tilde{#1}}
 \newcommand{\SL}[1]{\grp{SL}(2,#1)}
+\newcommand{\centprod}{\circ}
 \newcommand{\GL}[1]{\grp{GL}(2,#1)}
 \newcommand{\hairsp}{\mkern1mu}
 \newenvironment{romanlist}{\begin{enumerate}%
@@ -214,35 +219,48 @@ The field \texttt{magnetic\symbol{95}type} is III, so $\grp{2D_{11h}}(\grp{C_{11
 \section{Symmetry operations}\label{s:elements}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.21}{21}, \href{../../../double/CONVENTIONS.pdf\#conv.22}{22}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.30.1}{30.1} and \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2}.
 \leavevmode\label{n:element.label}\label{n:index.label.t}An element of $\grp{2D_{11h}}(\grp{C_{11v}})$ is a pair $(x, t)$ of an element $x$ of $\grp{2D_{11h}}$, its label, and $t = 1$ for an antiunitary element, the product of time reversal and $x$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2}). Two elements multiply as their labels do in the section Symmetry operations of the document of \href{../../../double/data/pdf/2D11h.pdf}{$\grp{2D_{11h}}$}, with the factor $\elt{\barred{E}}$ when both are antiunitary. \label{n:head.order.element}\label{n:head.inverse.class}\label{n:head.square.class}\label{n:head.ambivalent} A row is a class of $\grp{2D_{11h}}$. A row gives the indices $k$ of its elements and the sign $\theta$ of the elements of $\grp{2D_{11h}}(\grp{C_{11v}})$ over them, $-1$ for the antiunitary ones. For an antiunitary class it also gives the order of its elements (ord), the classes of the labels of their inverses and of their squares, and whether each of them is conjugate to its inverse (ambivalent). The unitary elements are those of $\grp{2C_{11v}}$. The antiunitary representative $\elt{a}$ of the corepresentations (\texttt{representative}) has the label of index 22 (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.42.1}{42.1}). The frame of \href{../../../magnetic/data/pdf/D11h-C11v.pdf}{$\grp{D_{11h}}(\grp{C_{11v}})$} (\texttt{frame}) is the identity, so the elements of the record of $\grp{2C_{11v}}$ are those of $\grp{2D_{11h}}$ with the same matrices.
-Where the indices of a class run in steps of 1 or 2, the row gives the first and the last, and in steps of 2 also the second, with an ellipsis.
-{\small\begin{longtable}{@{}llrrlll@{}}\toprule
-class & $k$ & $\theta$ & ord & inverse & square & ambivalent\\\midrule\endhead
+The table is set in parts, each with the column class.
+{\small\begin{longtable}{@{}llrrl@{}}\toprule
+class & $k$ & $\theta$ & ord & inverse\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
-$\cls{E}$ & 0 & $+1$ & --- & --- & --- & ---\\*
-$\cls{\barred{E}}$ & 1 & $+1$ & --- & --- & --- & ---\\
-$\cls{2C_{11}}$ & 2, 4 & $+1$ & --- & --- & --- & ---\\
-$\cls{2\barred{C}_{11}}$ & 3, 5 & $+1$ & --- & --- & --- & ---\\
-$\cls{2C_{11}^{2}}$ & 6, 8 & $+1$ & --- & --- & --- & ---\\
-$\cls{2\barred{C}_{11}^{2}}$ & 7, 9 & $+1$ & --- & --- & --- & ---\\
-$\cls{2C_{11}^{3}}$ & 10, 12 & $+1$ & --- & --- & --- & ---\\
-$\cls{2\barred{C}_{11}^{3}}$ & 11, 13 & $+1$ & --- & --- & --- & ---\\
-$\cls{2C_{11}^{4}}$ & 14, 16 & $+1$ & --- & --- & --- & ---\\
-$\cls{2\barred{C}_{11}^{4}}$ & 15, 17 & $+1$ & --- & --- & --- & ---\\
-$\cls{2C_{11}^{5}}$ & 18, 20 & $+1$ & --- & --- & --- & ---\\
-$\cls{2\barred{C}_{11}^{5}}$ & 19, 21 & $+1$ & --- & --- & --- & ---\\
-$\cls{22C_{2}}$ & 22--43 & $-1$ & 2 & $\cls{22C_{2}}$ & $\cls{E}$ & yes\\
-$\cls{2\sigma_{h}}$ & 44, 45 & $-1$ & 2 & $\cls{2\sigma_{h}}$ & $\cls{E}$ & yes\\
-$\cls{2S_{11}}$ & 46, 48 & $-1$ & 22 & $\cls{2\barred{S}_{11}}$ & $\cls{2C_{11}^{2}}$ & no\\
-$\cls{2\barred{S}_{11}}$ & 47, 49 & $-1$ & 22 & $\cls{2S_{11}}$ & $\cls{2C_{11}^{2}}$ & no\\
-$\cls{2S_{11}^{9}}$ & 50, 52 & $-1$ & 22 & $\cls{2\barred{S}_{11}^{9}}$ & $\cls{2C_{11}^{4}}$ & no\\
-$\cls{2\barred{S}_{11}^{9}}$ & 51, 53 & $-1$ & 22 & $\cls{2S_{11}^{9}}$ & $\cls{2C_{11}^{4}}$ & no\\
-$\cls{2S_{11}^{3}}$ & 54, 56 & $-1$ & 22 & $\cls{2\barred{S}_{11}^{3}}$ & $\cls{2\barred{C}_{11}^{5}}$ & no\\
-$\cls{2\barred{S}_{11}^{3}}$ & 55, 57 & $-1$ & 22 & $\cls{2S_{11}^{3}}$ & $\cls{2\barred{C}_{11}^{5}}$ & no\\
-$\cls{2S_{11}^{7}}$ & 58, 60 & $-1$ & 22 & $\cls{2\barred{S}_{11}^{7}}$ & $\cls{2\barred{C}_{11}^{3}}$ & no\\
-$\cls{2\barred{S}_{11}^{7}}$ & 59, 61 & $-1$ & 22 & $\cls{2S_{11}^{7}}$ & $\cls{2\barred{C}_{11}^{3}}$ & no\\
-$\cls{2S_{11}^{5}}$ & 62, 64 & $-1$ & 22 & $\cls{2\barred{S}_{11}^{5}}$ & $\cls{2\barred{C}_{11}}$ & no\\
-$\cls{2\barred{S}_{11}^{5}}$ & 63, 65 & $-1$ & 22 & $\cls{2S_{11}^{5}}$ & $\cls{2\barred{C}_{11}}$ & no\\*
-$\cls{22\sigma_{v}}$ & 66--87 & $+1$ & --- & --- & --- & ---\\
+$\cls{E}$ & 0 & $+1$ & --- & ---\\*
+$\cls{\barred{E}}$ & 1 & $+1$ & --- & ---\\
+$\cls{2C_{11}}$ & 2, 4 & $+1$ & --- & ---\\
+$\cls{2\barred{C}_{11}}$ & 3, 5 & $+1$ & --- & ---\\
+$\cls{2C_{11}^{2}}$ & 6, 8 & $+1$ & --- & ---\\
+$\cls{2\barred{C}_{11}^{2}}$ & 7, 9 & $+1$ & --- & ---\\
+$\cls{2C_{11}^{3}}$ & 10, 12 & $+1$ & --- & ---\\
+$\cls{2\barred{C}_{11}^{3}}$ & 11, 13 & $+1$ & --- & ---\\
+$\cls{2C_{11}^{4}}$ & 14, 16 & $+1$ & --- & ---\\
+$\cls{2\barred{C}_{11}^{4}}$ & 15, 17 & $+1$ & --- & ---\\
+$\cls{2C_{11}^{5}}$ & 18, 20 & $+1$ & --- & ---\\
+$\cls{2\barred{C}_{11}^{5}}$ & 19, 21 & $+1$ & --- & ---\\
+$\cls{22C_{2}}$ & 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43 & $-1$ & 2 & $\cls{22C_{2}}$\\
+$\cls{2\sigma_{h}}$ & 44, 45 & $-1$ & 2 & $\cls{2\sigma_{h}}$\\
+$\cls{2S_{11}}$ & 46, 48 & $-1$ & 22 & $\cls{2\barred{S}_{11}}$\\
+$\cls{2\barred{S}_{11}}$ & 47, 49 & $-1$ & 22 & $\cls{2S_{11}}$\\
+$\cls{2S_{11}^{9}}$ & 50, 52 & $-1$ & 22 & $\cls{2\barred{S}_{11}^{9}}$\\
+$\cls{2\barred{S}_{11}^{9}}$ & 51, 53 & $-1$ & 22 & $\cls{2S_{11}^{9}}$\\
+$\cls{2S_{11}^{3}}$ & 54, 56 & $-1$ & 22 & $\cls{2\barred{S}_{11}^{3}}$\\
+$\cls{2\barred{S}_{11}^{3}}$ & 55, 57 & $-1$ & 22 & $\cls{2S_{11}^{3}}$\\
+$\cls{2S_{11}^{7}}$ & 58, 60 & $-1$ & 22 & $\cls{2\barred{S}_{11}^{7}}$\\
+$\cls{2\barred{S}_{11}^{7}}$ & 59, 61 & $-1$ & 22 & $\cls{2S_{11}^{7}}$\\
+$\cls{2S_{11}^{5}}$ & 62, 64 & $-1$ & 22 & $\cls{2\barred{S}_{11}^{5}}$\\
+$\cls{2\barred{S}_{11}^{5}}$ & 63, 65 & $-1$ & 22 & $\cls{2S_{11}^{5}}$\\*
+$\cls{22\sigma_{v}}$ & 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87 & $+1$ & --- & ---\\
+\bottomrule\end{longtable}}
+{\small\begin{longtable}{@{}lll@{\hspace{18pt}}lll@{\hspace{18pt}}lll@{}}\toprule
+class & square & ambivalent & class & square & ambivalent & class & square & ambivalent\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\cls{E}$ & --- & --- & $\cls{2\barred{C}_{11}^{4}}$ & --- & --- & $\cls{2S_{11}^{3}}$ & $\cls{2\barred{C}_{11}^{5}}$ & no\\*
+$\cls{\barred{E}}$ & --- & --- & $\cls{2C_{11}^{5}}$ & --- & --- & $\cls{2\barred{S}_{11}^{3}}$ & $\cls{2\barred{C}_{11}^{5}}$ & no\\*
+$\cls{2C_{11}}$ & --- & --- & $\cls{2\barred{C}_{11}^{5}}$ & --- & --- & $\cls{2S_{11}^{7}}$ & $\cls{2\barred{C}_{11}^{3}}$ & no\\*
+$\cls{2\barred{C}_{11}}$ & --- & --- & $\cls{22C_{2}}$ & $\cls{E}$ & yes & $\cls{2\barred{S}_{11}^{7}}$ & $\cls{2\barred{C}_{11}^{3}}$ & no\\*
+$\cls{2C_{11}^{2}}$ & --- & --- & $\cls{2\sigma_{h}}$ & $\cls{E}$ & yes & $\cls{2S_{11}^{5}}$ & $\cls{2\barred{C}_{11}}$ & no\\*
+$\cls{2\barred{C}_{11}^{2}}$ & --- & --- & $\cls{2S_{11}}$ & $\cls{2C_{11}^{2}}$ & no & $\cls{2\barred{S}_{11}^{5}}$ & $\cls{2\barred{C}_{11}}$ & no\\*
+$\cls{2C_{11}^{3}}$ & --- & --- & $\cls{2\barred{S}_{11}}$ & $\cls{2C_{11}^{2}}$ & no & $\cls{22\sigma_{v}}$ & --- & ---\\*
+$\cls{2\barred{C}_{11}^{3}}$ & --- & --- & $\cls{2S_{11}^{9}}$ & $\cls{2C_{11}^{4}}$ & no &  &  & \\*
+$\cls{2C_{11}^{4}}$ & --- & --- & $\cls{2\barred{S}_{11}^{9}}$ & $\cls{2C_{11}^{4}}$ & no &  &  & \\
 \bottomrule\end{longtable}}
 \needspace{171pt}
 \partbox{Representations}

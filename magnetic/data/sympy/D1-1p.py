@@ -116,6 +116,7 @@ o3m = {
         },
         'magnetic_type': 'II',
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "D_infh1'"},
+        'preimage': 'magnetic-double/2D1-1p#',
         'symbol': "D_11'"
     },
     'invariants': {

@@ -106,6 +106,10 @@ def subduction_corepresentations(M, coreps):
 
 
 def record(stem):
+    if stem in names.MAGNETIC_DOUBLE_CONTINUOUS:
+        # a continuous preimage (section 49)
+        from . import dcontinuous
+        return dcontinuous.record(stem)
     m = stem[1:]
     M = DC.MagneticDouble(m)
     g3 = M.M3["group"]
@@ -123,6 +127,8 @@ def record(stem):
     if not M.grey:
         doc["representative"] = M.a
         doc["frame"] = pointer("magnetic", m, "/frame")
+        # the frame transport of section 40.4, element by element: entry k is the index in 2G of 2H's element k
+        doc["monomorphism"] = {"map": list(M.phi)}
     coreps = M.corepresentations()
     entries, n_matrices = [], {}
     for L, case, iota, partner in coreps:

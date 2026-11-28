@@ -2101,6 +2101,7 @@ o3m = {
         },
         'magnetic_type': 'II',
         'normalizer': {'index': 2, 'symbol': "D_18h1'"},
+        'preimage': 'magnetic-double/2D9h-1p#',
         'symbol': "D_9h1'"
     },
     'invariants': {

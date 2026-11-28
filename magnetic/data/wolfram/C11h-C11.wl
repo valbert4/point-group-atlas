@@ -829,6 +829,7 @@ o3m = <|
       "index" -> <|"reason" -> "continuous-group", "value" -> Null|>,
       "symbol" -> "D_infh1'"
     |>,
+    "preimage" -> "magnetic-double/2C11h-C11#",
     "symbol" -> "C_11h(C_11)"
   |>,
   "invariants" -> <|

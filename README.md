@@ -1,8 +1,8 @@
 # Point Group Atlas
 
 The atlas holds the point groups (volume I) in the folder `rotation/`, the double point groups (volume II) in the
-folder `double/` and the magnetic point groups (volume III) in the folder `magnetic/`. The folder `magnetic-double/`
-is for the magnetic double point groups of volume IV, which the atlas does not hold yet.
+folder `double/`, the magnetic point groups (volume III) in the folder `magnetic/` and the magnetic double point
+groups (volume IV) in the folder `magnetic-double/`.
 
 ## Volume I: point groups
 
@@ -181,7 +181,8 @@ The record of each finite group and the files that it names hold these contents,
   polynomials of a polar vector even and an axial vector odd under time reversal.
 
 The record of each continuous group holds the same contents for its families of corepresentations, with their
-indicators as Haar integrals, and its closed subgroups in place of a subgroup lattice.
+indicators as Haar integrals, and its closed subgroups in place of a subgroup lattice. Each record names its
+preimage in volume IV (`group.preimage`).
 
 ### Files of volume III
 
@@ -193,6 +194,54 @@ The files of the magnetic point groups are in the folder `magnetic/`.
 | `magnetic/data/gap/`, `wolfram/`, `sympy/`, `latex/`, `pdf/` | the record in the other formats, as for the point groups (the literal is bound to `o3m`) |
 | `magnetic/data/magnetic_groups.json` | each record with its magnetic type, its symbols, G and H, and the records of one class under two names (`aliases`) |
 | `magnetic/schema/` | JSON Schemas of the finite and the continuous records, and of the other files of the folder |
+
+## Volume IV: magnetic double point groups
+
+The magnetic double point groups are the closed subgroups of the parent Pin⁻(3)1′, the group of the elements of
+Pin⁻(3) and of their products with time reversal Θ, in which Θ² is the element Ē
+(magnetic-double/CONVENTIONS.md, sections 40 to 49). Over each magnetic point group M of volume III lies its
+preimage 2M:
+
+- over G1′, the preimage 2G1′ of magnetic type II (98 records, such as 2C3v-1p);
+- over G(H), the preimage 2G(H) of magnetic type III (172 records, such as 2C3v-C3), whose elements are those of
+  2H and the products of Θ with the other elements of 2G;
+- over a point group G, of magnetic type I, the preimage 2G of volume II.
+
+The 39 sections are the subgroups of magnetic type III that the projection onto O(3)1′ maps one to one onto their
+image, one record for each class of them (such as C3v-C3 and the second class D1d-S2b). The numbering of
+magnetic-double/CONVENTIONS.md continues those of the other three volumes. Of the 309 records, 14 are those of the
+continuous preimages, such as 2Cinfv-Cinf and 2O3-SO3. A record names each value that it takes from a record of
+volumes II and III by a pointer, as `"double/2C3v#<JSON pointer>"` and `"magnetic/C3v-C3#<JSON pointer>"`, and
+stores the values that it derives from them by a rule.
+
+The record of each finite preimage and the files that it names hold these contents, by part of its document:
+
+- The group: the symbols, the magnetic group that it covers, the preimages 2G and 2H, the abstract group and its
+  GAP identifier, the normalizer and the centralizer in Pin⁻(3)1′, the classes with their signs, and the order,
+  inverse and square of the antiunitary elements under the law of Pin⁻(3)1′. In magnetic type III, `frame` and
+  `monomorphism` place the elements of 2H in 2G.
+- Representations: the spinor corepresentations, on which Ē acts as −1, each with its case (a), (b) or (c) and
+  its matrix N, the corepresentation table, the symmetrized powers, and the products with a spinor factor with
+  their Clebsch–Gordan coefficients. The corepresentations on which Ē acts as +1 are those of volume III.
+- Subgroups: the subgroup lattice, the preimages and the sections of 2M, and in magnetic type III the splitting of
+  the spinor corepresentations of 2G1′.
+- Angular momentum: the multiplicities of the spinor corepresentations in the irreps of Pin⁻(3)1′ for J ≤ 13/2.
+
+An element of 2M acts on vectors, tensors and the functions of the directions as its image in M does, so volume
+III sets those contents. A section record holds its lift bits and its identification, and the record of each
+continuous preimage holds the same contents as a finite one for its families of spinor corepresentations, with its
+closed subgroups in place of a subgroup lattice.
+
+### Files of volume IV
+
+The files of the magnetic double point groups are in the folder `magnetic-double/`.
+
+| path | content |
+|---|---|
+| `magnetic-double/data/json/<2M>.json` | the record of each preimage (270), named `2<M>` (2C3v-1p, 2C3v-C3), and of each section (39), named as its image in volume III |
+| `magnetic-double/data/gap/`, `wolfram/`, `sympy/`, `latex/`, `pdf/` | the record in the other formats, as for the point groups (the literal is bound to `o3md`) |
+| `magnetic-double/data/magnetic_double_groups.json` | each record with its kind, its magnetic type, its symbols, the magnetic group that it covers and 2G |
+| `magnetic-double/schema/` | JSON Schemas of the finite, the continuous and the section records, and of the other files of the folder |
 
 ## Groups
 
@@ -212,13 +261,15 @@ and O3. A section keeps the name of its image (C3), with b appended in the secon
 (S6b).
 
 A magnetic point group takes the names of its point groups: `<G>-1p` for G1′ (C3v-1p) and `<G>-<H>` for G(H)
-(C3v-C3, O3-SO3).
+(C3v-C3, O3-SO3). A magnetic double point group takes the name of the magnetic point group M that it covers with
+the prefix 2 (2C3v-1p, 2C3v-C3, 2O3-SO3), and a section takes the name of its image (C3v-C3), with b appended in the
+second class (D1d-S2b).
 
 ## Formats
 
 - JSON: the records, from which every other format is generated.
-- GAP, Wolfram Language, SymPy: each record as one literal bound to `o3t`, to `o3d` in volume II and to `o3m` in
-  volume III (`Read("rotation/data/gap/T.g");`, `Get["rotation/data/wolfram/T.wl"]`,
+- GAP, Wolfram Language, SymPy: each record as one literal bound to `o3t`, to `o3d` in volume II, to `o3m` in
+  volume III and to `o3md` in volume IV (`Read("rotation/data/gap/T.g");`, `Get["rotation/data/wolfram/T.wl"]`,
   `runpy.run_path("rotation/data/sympy/T.py")`).
 - LaTeX and PDF: each record typeset with its subgroups (the subgroup lattice of a finite group as a table and a
   Hasse diagram, and the closed subgroups of a continuous group).
@@ -229,11 +280,12 @@ CONVENTIONS.md section 18 gives the details.
 ## Conventions
 
 The definitions the data need are in rotation/CONVENTIONS.md (sections 0 to 19, the point groups),
-double/CONVENTIONS.md (sections 20 to 29, the double point groups) and magnetic/CONVENTIONS.md (sections 30 to 39,
-the magnetic point groups), each also typeset as a PDF. Section 0 holds the common notation of the documents. The
-index of notation at the end of rotation/CONVENTIONS.md lists this notation and selected symbols of the sections,
-each with the section that defines it. Volumes II and III have their own indexes of notation, at the ends of
-double/CONVENTIONS.md and magnetic/CONVENTIONS.md.
+double/CONVENTIONS.md (sections 20 to 29, the double point groups), magnetic/CONVENTIONS.md (sections 30 to 39,
+the magnetic point groups) and magnetic-double/CONVENTIONS.md (sections 40 to 49, the magnetic double point groups),
+each also typeset as a PDF. Section 0 holds the common notation of the documents. The index of notation at the end
+of rotation/CONVENTIONS.md lists this notation and selected symbols of the sections, each with the section that
+defines it. Volumes II to IV have their own indexes of notation, at the ends of double/CONVENTIONS.md,
+magnetic/CONVENTIONS.md and magnetic-double/CONVENTIONS.md.
 
 A program or an AI agent that reads the records needs these ten conventions first, each with its sections in
 CONVENTIONS.md:
@@ -250,9 +302,9 @@ CONVENTIONS.md:
    order (section 4.3).
 5. In volume II, `matrix` is the transpose of the SU(2) part, and (U, ε) acts on the spinor kets by D^J(U)†, times
    p when ε = −1 (sections 21.2 and 26.1).
-6. Time reversal Θ is the complex conjugation of a function in all three volumes. On the kets Θ|J m⟩ =
-   (−1)^m |J −m⟩, and (−1)^(J−m) |J −m⟩ on the spinor kets. Every block of the symmetry-adapted bases is adapted to
-   it (sections 14, 26.1 and 31).
+6. Time reversal Θ is the complex conjugation of a function in all four volumes. On the kets Θ|J m⟩ =
+   (−1)^m |J −m⟩, and (−1)^(J−m) |J −m⟩ on the spinor kets, where Θ² = Ē. Every block of the symmetry-adapted
+   bases is adapted to it (sections 14, 26.1, 31 and 41.1).
 7. Every value is exact, a q, sqrt or cyc value (section 8). The power-basis sum of a cyc value can cancel up to 17
    digits, so a program evaluates it in high precision.
 8. The copies of an irrep follow the echelon rule from m = −J and are exact in the files. In floating point that
@@ -373,6 +425,16 @@ With `--catalogue magnetic` the stages write in `magnetic/`, from the records of
 The stage `volume --catalogue magnetic` writes `point-group-atlas-magnetic.pdf`, with the conventions of the point
 groups before those of the magnetic point groups and a contents without figures. Its groups come as on the site,
 by their point group G in the order of volume I, each G1′ before the groups G(H).
+
+With `--catalogue magnetic-double` the stages write in `magnetic-double/`, from the records of volumes II and III:
+
+- `records`: all 309 records and `magnetic-double/data/magnetic_double_groups.json` (about 50 min, most of it
+  2Ih-1p and 2Ih-I).
+- `formats`, `pdf` and `schema`: as above.
+
+The stage `volume --catalogue magnetic-double` writes `point-group-atlas-magnetic-double.pdf`, with the conventions
+of the point groups before those of the magnetic double point groups and a contents without figures. Its groups
+come as on the site, in the order of volume III, each preimage followed by the sections over it.
 
 ## References
 

@@ -1055,6 +1055,7 @@ o3md := rec(
     ),
     ("symbol") := "2S_14(C_7)"
   ),
+  ("monomorphism") := rec( ("map") := [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 ] ),
   ("representative") := 14,
   ("schema") := "point-group-atlas/magnetic-double/group/1",
   ("signs") := [

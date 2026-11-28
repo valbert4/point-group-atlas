@@ -463,6 +463,7 @@ o3md := rec(
     ("normalizer") := rec( ("index") := 2, ("symbol") := "2D_4h1'" ),
     ("symbol") := "2D_4h(D_2d)"
   ),
+  ("monomorphism") := rec( ("map") := [ 0, 1, 6, 7, 8, 9, 10, 11, 20, 21, 22, 23, 28, 29, 30, 31 ] ),
   ("representative") := 2,
   ("schema") := "point-group-atlas/magnetic-double/group/1",
   ("signs") := [

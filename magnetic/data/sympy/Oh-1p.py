@@ -1981,6 +1981,7 @@ o3m = {
         },
         'magnetic_type': 'II',
         'normalizer': {'index': 1, 'symbol': "O_h1'"},
+        'preimage': 'magnetic-double/2Oh-1p#',
         'symbol': "O_h1'"
     },
     'invariants': {

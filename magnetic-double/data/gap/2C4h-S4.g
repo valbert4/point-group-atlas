@@ -398,6 +398,7 @@ o3md := rec(
     ),
     ("symbol") := "2C_4h(S_4)"
   ),
+  ("monomorphism") := rec( ("map") := [ 0, 1, 4, 5, 12, 13, 14, 15 ] ),
   ("representative") := 2,
   ("schema") := "point-group-atlas/magnetic-double/group/1",
   ("signs") := [

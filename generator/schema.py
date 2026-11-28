@@ -363,6 +363,7 @@ MAGNETIC_SECTIONS = [
     ("$", "30"),
     ("$.group", "30.4"),
     ("$.group.images", "31.2"),
+    ("$.group.preimage", "30.4"),
     ("$.group.allowed_properties", "35"),
     ("$.frame", "30.3"),
     ("$.orbifold", "30.3"),
@@ -391,6 +392,7 @@ MAGNETIC_CONTINUOUS_SECTIONS = [
     ("$", "37"),
     ("$.group", "37.1"),
     ("$.group.images", "31.2"),
+    ("$.group.preimage", "30.4"),
     ("$.group.allowed_properties", "35"),
     ("$.class_space", "37.1"),
     ("$.frame", "37.1"),
@@ -426,6 +428,7 @@ MAGNETIC_DOUBLE_SECTIONS = [
     ("$.group", "40.5"),
     ("$.representative", "42.1"),
     ("$.frame", "40.4"),
+    ("$.monomorphism", "40.4"),
     ("$.unitary_irreps", "42.1"),
     ("$.vector_corepresentations", "42.1"),
     ("$.corepresentations", "42.1"),
@@ -446,10 +449,39 @@ MAGNETIC_DOUBLE_SECTION_SECTIONS = [
     ("$.group", "47"),
     ("$.elements", "47"),
 ]
+# The continuous preimages (magnetic-double/schema/group-continuous.schema.json, section 49), as volume III's continuous
+# records, with the sections of this catalogue's conventions.
+MAGNETIC_DOUBLE_CONTINUOUS_MAP_PATHS = {
+    "$.corepresentation_table.characters[]",
+}
+MAGNETIC_DOUBLE_CONTINUOUS_SECTIONS = [
+    ("$", "49"),
+    ("$.group", "49.1"),
+    ("$.class_space", "49.1"),
+    ("$.unitary_irreps", "49.1"),
+    ("$.vector_corepresentations", "42.1"),
+    ("$.vector_products", "46"),
+    ("$.representative", "49.2"),
+    ("$.frame", "40.4"),
+    ("$.signs", "49.1"),
+    ("$.antiunitary_components", "49.1"),
+    ("$.corepresentations", "49.2"),
+    ("$.corepresentations[].N", "49.3"),
+    ("$.corepresentation_table", "49.4"),
+    ("$.symmetrized_powers", "49.4"),
+    ("$.splitting", "49.4"),
+    ("$.subduction_corepresentations", "49.4"),
+    ("$.fusion", "49.5"),
+    ("$.clebsch_gordan", "49.5"),
+    ("$.subgroup_classes", "49.6"),
+]
 MAGNETIC_DOUBLE_TITLES = {"group": "Point Group Atlas magnetic double point-group record",
-                          "section": "Point Group Atlas magnetic double point-group record (a section)"}
+                          "section": "Point Group Atlas magnetic double point-group record (a section)",
+                          "group-continuous": "Point Group Atlas magnetic double point-group record "
+                                              "(a continuous group)"}
 MAGNETIC_DOUBLE_TAGS = {"group": names.MAGNETIC_DOUBLE_RECORD_TAG,
-                        "section": names.MAGNETIC_DOUBLE_SECTION_TAG}
+                        "section": names.MAGNETIC_DOUBLE_SECTION_TAG,
+                        "group-continuous": names.MAGNETIC_DOUBLE_CONTINUOUS_TAG}
 
 
 def run_magnetic():
@@ -468,7 +500,9 @@ def run_magnetic():
             mine = [r for r in records if r["schema"] == tag]
             if not mine:
                 continue
-            if double:
+            if double and kind == "group-continuous":
+                MAP_PATHS, SECTIONS = MAGNETIC_DOUBLE_CONTINUOUS_MAP_PATHS, MAGNETIC_DOUBLE_CONTINUOUS_SECTIONS
+            elif double:
                 MAP_PATHS = MAGNETIC_DOUBLE_MAP_PATHS
                 SECTIONS = MAGNETIC_DOUBLE_SECTIONS if kind == "group" else MAGNETIC_DOUBLE_SECTION_SECTIONS
             elif kind == "group-continuous":

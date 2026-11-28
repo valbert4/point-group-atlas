@@ -2412,6 +2412,7 @@ o3m = {
         'magnetic_type': 'III',
         'node': 'n07',
         'normalizer': {'index': 4, 'symbol': "D_14h1'"},
+        'preimage': 'magnetic-double/2D7d-S14#',
         'symbol': 'D_7d(S_14)'
     },
     'invariants': {
