@@ -86,6 +86,9 @@ def placement(catalogue, stem):
     """Where a document stands in its volume: ("family", the family) or ("exceptional", None),
     ("continuous", None) and, in Double, ("sections", None); in Magnetic where its point group G
     stands in volume I."""
+    if catalogue == "magnetic-double":
+        m = stem[1:] if stem.startswith("2") else stem.rstrip("b")
+        return placement("rotation", m.split("-")[0])
     if catalogue == "magnetic":
         return placement("rotation", stem.split("-")[0])
     if catalogue == "double":
@@ -410,7 +413,7 @@ class Site:
             return target
         path, _, frag = target.partition("#")
         repo = posixpath.normpath(posixpath.join(base, path))
-        m = re.fullmatch(r"(rotation|double|magnetic)/%s/([A-Za-z0-9-]+)\.pdf" % names.PDF_DIR,
+        m = re.fullmatch(r"(rotation|double|magnetic-double|magnetic)/%s/([A-Za-z0-9-]+)\.pdf" % names.PDF_DIR,
                          repo)
         if m:
             cat, stem = m.groups()
@@ -428,7 +431,7 @@ class Site:
                 raise Unknown("a link to %s#%s, a label that %s does not have" % (stem, frag,
                                                                                   stem))
             return "%s/%s/%s/#%s" % (cat, stem, key, frag)
-        m = re.fullmatch(r"(rotation|double|magnetic)/CONVENTIONS\.pdf", repo)
+        m = re.fullmatch(r"(rotation|double|magnetic-double|magnetic)/CONVENTIONS\.pdf", repo)
         if m:
             cat = m.group(1)
             n = re.fullmatch(r"conv\.(\d+)(?:\.\d+)*", frag) if frag else None
@@ -504,6 +507,9 @@ def web_parts(name, parts):
         elif names.CATALOGUE == "magnetic":
             from ..formats import magnetic_latex
             t = magnetic_latex.link_conventions(text)
+        elif names.CATALOGUE == "magnetic-double":
+            from ..formats import magnetic_double_latex
+            t = magnetic_double_latex.link_conventions(text)
         else:
             t = latex.link_conventions(latex.link_groups(text, name))
         t = conventions.link_citations(t, r"\href{../../../REFERENCES.pdf\#ref.%s}{%s}")
@@ -788,6 +794,9 @@ class Document:
         if self.site.cat == "magnetic":
             from ..formats import magnetic_latex
             title_tex = magnetic_latex.title_text(self.group)
+        elif self.site.cat == "magnetic-double":
+            from ..formats import magnetic_double_latex
+            title_tex = magnetic_double_latex.title_text(self.group)
         else:
             title_tex = latex.title_text(self.group, self.name)
         heading = tex.Converter(self).inline(title_tex)
@@ -952,6 +961,12 @@ def write_references(site, markdown_text):
 def symbol_of(stem, catalogue="rotation"):
     """The HTML symbol of a document of the catalogue: in Magnetic, G(H) or G1′ by its
     stem."""
+    if catalogue == "magnetic-double":
+        if stem.startswith("2"):
+            inner = re.sub(r'^<span class="grp">|</span>$', "", symbol_of(stem[1:], "magnetic"))
+            return '<span class="grp">2%s</span>' % inner
+        inner = re.sub(r'^<span class="grp">|</span>$', "", symbol_of(stem.rstrip("b"), "magnetic"))
+        return '<span class="grp">%s%s</span>' % (inner, "b" if stem.endswith("b") else "")
     if catalogue == "magnetic":
         g, h = stem.split("-")
         inner = re.sub(r'^<span class="grp">|</span>$', "", symbol_of(g))
@@ -978,7 +993,7 @@ def write_volume(site):
         if stem in site.built:
             return '<a href="%s/">%s</a>' % (stem, symbol_of(stem, cat))
         return '<span class="unbuilt">%s</span>' % symbol_of(stem, cat)
-    if cat == "magnetic":
+    if cat in ("magnetic", "magnetic-double"):
         return write_magnetic_volume(site, cell)
     rows = []
     for family in names.FAMILIES:
@@ -1028,10 +1043,12 @@ def write_magnetic_volume(site, cell):
     G1′ first (built ones linked); the references."""
     from ..formats import magnetic_volume
     cat, here = site.cat, site.cat + "/"
+    double = cat == "magnetic-double"
     blocks = collections.OrderedDict()
-    for stem in names.MAGNETIC_NAMES:
-        rows = blocks.setdefault(magnetic_volume.block_of(stem), collections.OrderedDict())
-        rows.setdefault(stem.split("-")[0], []).append(stem)
+    for stem in (names.MAGNETIC_DOUBLE_NAMES if double else names.MAGNETIC_NAMES):
+        m = (stem[1:] if stem.startswith("2") else stem.rstrip("b")) if double else stem
+        rows = blocks.setdefault(magnetic_volume.block_of(m), collections.OrderedDict())
+        rows.setdefault(m.split("-")[0], []).append(stem)
     lists = []
     for block, rows in blocks.items():
         # the group of magnetic type II first, those of magnetic type III after it
@@ -1047,19 +1064,27 @@ def write_magnetic_volume(site, cell):
                          for stems in rows)))
     groups = "\n".join(lists)
     first = "rotation/conventions/"
-    conventions_line = ('<p><a href="conventions/">Conventions</a>, sections 30 to 39: the '
+    conventions_line = ('<p><a href="conventions/">Conventions</a>, sections %s: the '
                         'records of this volume, with its <a href="conventions/notation/">'
                         'index of notation</a>. Sections 0 to 19 are %s.</p>' % (
+                            "40 to 49" if double else "30 to 39",
                             '<a href="%s">those of volume I</a>' % rel(here, first)
                             if site.exists(first) else "those of volume I"))
-    built, total = len(site.built), len(names.MAGNETIC_NAMES)
-    body = (mark("full", "one head") + '\n<h1 class="title">%s</h1>\n<h2>Conventions</h2>\n'
-            '%s\n<h2>Groups</h2>\n%s<p>A row holds the groups with one point group '
-            '<span class="grp">G</span> of volume I: <span class="grp">G1′</span>, of magnetic '
-            'type II, and then the groups <span class="grp">G(H)</span> of magnetic type III. The '
-            'rows stand in the order of volume I. A group of magnetic type I is a point group, and '
-            'its document is in volume I.</p>\n%s\n%s\n<h2>References</h2>\n'
-            '<p><a href="%s">References</a></p>' % (
+    built, total = len(site.built), len(names.MAGNETIC_DOUBLE_NAMES if double else names.MAGNETIC_NAMES)
+    rows_text = ('A row holds the groups over one point group <span class="grp">G</span> of volume I: the preimage '
+                 '<span class="grp">2G1′</span> of magnetic type II, then the preimages <span class="grp">2G(H)'
+                 '</span> of magnetic type III, each followed by the sections over it. The rows stand in the order of '
+                 'volume I. The preimage of a group of magnetic type I is a double point group, and its document is '
+                 'in volume II.' if double else
+                 'A row holds the groups with one point group '
+                 '<span class="grp">G</span> of volume I: <span class="grp">G1′</span>, of magnetic '
+                 'type II, and then the groups <span class="grp">G(H)</span> of magnetic type III. The '
+                 'rows stand in the order of volume I. A group of magnetic type I is a point group, and '
+                 'its document is in volume I.')
+    template = ('\n<h1 class="title">%s</h1>\n<h2>Conventions</h2>\n%s\n<h2>Groups</h2>\n%s<p>'
+                + rows_text.replace("%", "%%") + '</p>\n%s\n%s\n<h2>References</h2>\n'
+                '<p><a href="%s">References</a></p>')
+    body = (mark("full", "one head") + template % (
                 esc(style.VOLUMES[cat]), conventions_line,
                 "" if built == total else
                 '<p class="note">This build holds %d of the %d groups, and the others are listed '

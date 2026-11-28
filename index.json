@@ -119,7 +119,38 @@
     },
     {
       "catalogue": "magnetic-double",
-      "files": [],
+      "files": [
+        {
+          "bytes": 38420,
+          "format": "markdown",
+          "path": "magnetic-double/CONVENTIONS.md",
+          "sha256": "33b39958ce869d7bf1b61ee482fc3b38ee0cc2e299c0518d121e69d26a9db0d4"
+        },
+        {
+          "bytes": 345392,
+          "format": "pdf",
+          "path": "magnetic-double/CONVENTIONS.pdf",
+          "sha256": "74a91d0ada93ba085b86b580bac64d2fa305aee9ebd87976bedc2132374b9418"
+        },
+        {
+          "bytes": 8241,
+          "format": "json",
+          "path": "magnetic-double/data/magnetic_double_groups.json",
+          "sha256": "b7720c7a17ce372518fe927b0e9aba7aa7bdef0a9cac09484993281388ed20b0"
+        },
+        {
+          "bytes": 27544,
+          "format": "json",
+          "path": "magnetic-double/schema/group.schema.json",
+          "sha256": "fbec933d76b4cbb4181c1131f48811c4ebe8e1feaa597d0da9fe8b286e4a50fc"
+        },
+        {
+          "bytes": 4271,
+          "format": "json",
+          "path": "magnetic-double/schema/section.schema.json",
+          "sha256": "031eaf9c2480a6ae4eb34efc9b1ee1892e1b17121ca387dc7d137a9390a810af"
+        }
+      ],
       "parent": "Pin^-(3)1'",
       "title": "Magnetic double point groups"
     }
@@ -29800,6 +29831,2154 @@
       ],
       "stem": "O3-SO3",
       "symbol": "O(3)(SO(3))",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 9369,
+          "format": "json",
+          "path": "magnetic-double/data/json/2C1-1p.json",
+          "sha256": "fa60008ecba3ea6a73a6e9d1c0c6b6a1d9eeb9257ff8994bb1264f1c5d77b035"
+        },
+        {
+          "bytes": 6590,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2C1-1p.g",
+          "sha256": "939ba7f8dc8528ffd57eb7366fe1ba57630c580935a445e6a7b5842698624508"
+        },
+        {
+          "bytes": 6020,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2C1-1p.wl",
+          "sha256": "d6352d2acd112c3e77e08ecc634371b486713351855217796e381780faab575e"
+        },
+        {
+          "bytes": 7111,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2C1-1p.py",
+          "sha256": "752def7b8fea9319c98b43a29820e6ca654d7a86f0ba778b48e1a19fa2a862c9"
+        },
+        {
+          "bytes": 32100,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2C1-1p.tex",
+          "sha256": "27e725ecb11ba551d604ed405ec7934ec0ff02cb80cf322f3876b94581dab3d1"
+        },
+        {
+          "bytes": 308739,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2C1-1p.pdf",
+          "sha256": "9e5e92963a69135e3c6ba4e27e7fd0942dc10a3900b05e02ca11ff1729d4d84b"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/C1",
+        "magnetic/C1-1p"
+      ],
+      "stem": "2C1-1p",
+      "symbol": "2C_11'",
+      "type": "I"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 6463,
+          "format": "json",
+          "path": "magnetic-double/data/json/2C2-C1.json",
+          "sha256": "4da4db04421c05ed8e9ef99ec00960fe56a537a717fb085d608489d65e8b655c"
+        },
+        {
+          "bytes": 6338,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2C2-C1.g",
+          "sha256": "821ee99cc0e7e07935be3f01f580b3f6d6469d20e8e7b75420b10fd970069382"
+        },
+        {
+          "bytes": 5823,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2C2-C1.wl",
+          "sha256": "69db499ae557819220822c1b19ef4a0eefb9fe76937bd93e7b12d95a0488faa3"
+        },
+        {
+          "bytes": 6360,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2C2-C1.py",
+          "sha256": "9d14c6b1cba9e5054cc04fda765add5ebf711c8361935c25b93eb4d3a8d31c21"
+        },
+        {
+          "bytes": 31262,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2C2-C1.tex",
+          "sha256": "c654ac9289fda7bfee40a716cbc6f2d91da6539cd32506cfb98be4378e6a2b10"
+        },
+        {
+          "bytes": 315592,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2C2-C1.pdf",
+          "sha256": "b4881f850afe5dbc22d373596438b84f21993c7f141e7267694c01d12646dd27"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C2",
+        "double/C1",
+        "magnetic-double/C2-C1",
+        "magnetic/C2-C1"
+      ],
+      "stem": "2C2-C1",
+      "symbol": "2C_2(C_1)",
+      "type": "I"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 318,
+          "format": "json",
+          "path": "magnetic-double/data/json/C2-C1.json",
+          "sha256": "c2ef3d97b309a82598cb4d06614bd0b1af8c34cd5d9fa92741c8ab3edaf6e41b"
+        },
+        {
+          "bytes": 605,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/C2-C1.g",
+          "sha256": "e24d69dd3e2be9cf436e319614c26875cc170725692e5e576f360f0cf30b55bf"
+        },
+        {
+          "bytes": 603,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/C2-C1.wl",
+          "sha256": "733caafb8c07bd1b02518c3352ba505227534dc3e2debe8212b02bb9bc853a20"
+        },
+        {
+          "bytes": 638,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/C2-C1.py",
+          "sha256": "14dc4b2413e023760b304eefa60337124cb6e7f8aacfcc96aba2c4fe4cac1e24"
+        },
+        {
+          "bytes": 13873,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/C2-C1.tex",
+          "sha256": "d449b69e30f2271889643405aff70e102003a682cc5bdb064cf8f909c691834a"
+        },
+        {
+          "bytes": 138723,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/C2-C1.pdf",
+          "sha256": "67e90cac3fee44b71233c3ddd337199ba11e310b0afce57c4f213f113ceb6278"
+        }
+      ],
+      "requires": [
+        "magnetic-double/2C2-C1",
+        "magnetic/C2-C1"
+      ],
+      "stem": "C2-C1",
+      "symbol": "C_2(C_1)",
+      "type": "I"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 22556,
+          "format": "json",
+          "path": "magnetic-double/data/json/2C3-1p.json",
+          "sha256": "478634e9cc1b3fef006e4979d338d7b5e95a65c57c57f70a797665bc2a493750"
+        },
+        {
+          "bytes": 14310,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2C3-1p.g",
+          "sha256": "edac9b8a0b4d4fac587691e1ecf1462e6f50d6f16d0dae7c75dada9ee6adb762"
+        },
+        {
+          "bytes": 13027,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2C3-1p.wl",
+          "sha256": "d460b123839b73f2b92cb1a3aadaf826785f675b6eb9fb7ab423394f58e3766a"
+        },
+        {
+          "bytes": 16214,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2C3-1p.py",
+          "sha256": "3273e96453e6b92439e4666a76ca6cac189be9722d8756c209f6803dc016437b"
+        },
+        {
+          "bytes": 37499,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2C3-1p.tex",
+          "sha256": "2d6fc100da5b49a330bc78a5eb79676845cd614632a19f1b89a2db38edbea53e"
+        },
+        {
+          "bytes": 314341,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2C3-1p.pdf",
+          "sha256": "a93098eda464da2712f7696a7a48286a21dc6f23bedb864f6f38660ecb1c6ceb"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C3",
+        "double/C1",
+        "double/C3",
+        "magnetic-double/2C1-1p",
+        "magnetic/C3-1p"
+      ],
+      "stem": "2C3-1p",
+      "symbol": "2C_31'",
+      "type": "I"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 12565,
+          "format": "json",
+          "path": "magnetic-double/data/json/2C4-C2.json",
+          "sha256": "7aaf5339a06ffe17d7f942f46856a4e0d87c89bb330e86a9873d7735f43317da"
+        },
+        {
+          "bytes": 8862,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2C4-C2.g",
+          "sha256": "474dcef68b99f68c0cc556540564cac9a5e36d811dd9f114d04714110ddee49a"
+        },
+        {
+          "bytes": 8177,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2C4-C2.wl",
+          "sha256": "3a18638644190c5f73169ed468f4507524b6a311685e133f95d7710c91392a87"
+        },
+        {
+          "bytes": 9654,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2C4-C2.py",
+          "sha256": "236076484ad547210dc769f2463b3e7216bb6df01a7c59b8f13649485c2a0473"
+        },
+        {
+          "bytes": 35308,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2C4-C2.tex",
+          "sha256": "232805709a8f8069b213f51bde67f9c3ae4cd1af74e0b72a620ce0ef96662017"
+        },
+        {
+          "bytes": 323299,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2C4-C2.pdf",
+          "sha256": "08513417da6cbcfc3e11ee5c9c7d8b8f3a69043d8f7b7252626a55368ef9e720"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C2",
+        "double/2C4",
+        "double/C1",
+        "magnetic/C4-C2"
+      ],
+      "stem": "2C4-C2",
+      "symbol": "2C_4(C_2)",
+      "type": "I"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 22570,
+          "format": "json",
+          "path": "magnetic-double/data/json/2C6-C3.json",
+          "sha256": "62a5bce5aa97b9bc9efd0cb58df92ebd704d754bff2e26eabceb0946b0a5ebba"
+        },
+        {
+          "bytes": 15732,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2C6-C3.g",
+          "sha256": "b5237f70c6ca116327e109e61d8c4134c162f3b322cdc125888d72c132fa9a2d"
+        },
+        {
+          "bytes": 14408,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2C6-C3.wl",
+          "sha256": "fe0b15665e7e3d701c9dde7d1f3b411fe8128888e9f73cfa4b77d79c1a82ecef"
+        },
+        {
+          "bytes": 17725,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2C6-C3.py",
+          "sha256": "52f72928b695d083599e075303677a77b80ae7f2580cdfe5f2159c55c3ecb684"
+        },
+        {
+          "bytes": 40016,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2C6-C3.tex",
+          "sha256": "d5db3a252dca18bb0aed0a6f4cfef948e31672ba20f0614afd54e2d7270a55e7"
+        },
+        {
+          "bytes": 328829,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2C6-C3.pdf",
+          "sha256": "26180463c8349a1bc3533e190eba24d3886f9a578f2678db2cf737472fb5c4f9"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C3",
+        "double/2C6",
+        "double/C1",
+        "double/C3",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/C2-C1",
+        "magnetic/C6-C3"
+      ],
+      "stem": "2C6-C3",
+      "symbol": "2C_6(C_3)",
+      "type": "I"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 10394,
+          "format": "json",
+          "path": "magnetic-double/data/json/2S2-C1.json",
+          "sha256": "6dc560b640575ff3f227ff67a78ce6f08bc54b85053c0651adf7793df4c8c92c"
+        },
+        {
+          "bytes": 7267,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2S2-C1.g",
+          "sha256": "c4bb7db3d8fb4b4bd2511f2021e208564c3627bf6bcdbd274679c84ea3f43afc"
+        },
+        {
+          "bytes": 6602,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2S2-C1.wl",
+          "sha256": "eeab8f809bf0e9072b4af6683a7994505747f689a695ac08129d1a5db191cf35"
+        },
+        {
+          "bytes": 7655,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2S2-C1.py",
+          "sha256": "4fe24ce6f049db45f87fbbc0ce767b98c95dbe2b49081ea43848bca71929cc79"
+        },
+        {
+          "bytes": 33792,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2S2-C1.tex",
+          "sha256": "9852847039b58f18c37112a7edf90235993e19c5757a11e6b690d872e6f911d8"
+        },
+        {
+          "bytes": 321666,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2S2-C1.pdf",
+          "sha256": "fae2986129459c6c40b9372e1bb598eb8cce67574bd41cf9489d61422a7c3d2c"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2S2",
+        "double/C1",
+        "magnetic/S2-C1"
+      ],
+      "stem": "2S2-C1",
+      "symbol": "2S_2(C_1)",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 24629,
+          "format": "json",
+          "path": "magnetic-double/data/json/2S6-C3.json",
+          "sha256": "646fb7082a6b837e744d076976f8e65979a9014d33bb58383007c1abdc8c01b1"
+        },
+        {
+          "bytes": 15825,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2S6-C3.g",
+          "sha256": "991f9bca9536c1546e7fe0e88155183d8aadecb523cc016e0d94877e5afa02e3"
+        },
+        {
+          "bytes": 14329,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2S6-C3.wl",
+          "sha256": "7a864a76d6b33a639519af5037a347d03a43e5e7a7e92e291976046314bb55c6"
+        },
+        {
+          "bytes": 17392,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2S6-C3.py",
+          "sha256": "4f32d27d9752737539ed979b9eec925f3d1d143f8ecebc8c033858315801e8f5"
+        },
+        {
+          "bytes": 39838,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2S6-C3.tex",
+          "sha256": "fa346aed26e3f03cffbdd0f9be5cf9625ab416369a3827690ff2038142236eb3"
+        },
+        {
+          "bytes": 327945,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2S6-C3.pdf",
+          "sha256": "dec099a3f5e1c2b007941ac093e407c3d04a946e8a266f67fd75d3f74a361551"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C3",
+        "double/2S6",
+        "double/C1",
+        "double/C3",
+        "magnetic-double/2S2-C1",
+        "magnetic/S6-C3"
+      ],
+      "stem": "2S6-C3",
+      "symbol": "2S_6(C_3)",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 15923,
+          "format": "json",
+          "path": "magnetic-double/data/json/2C2h-S2.json",
+          "sha256": "e445f5bb1ed3796ab08cc8a762d181d1e095ca38a4f6bc81f9b8341a98d857aa"
+        },
+        {
+          "bytes": 14932,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2C2h-S2.g",
+          "sha256": "8b0044d1b59c4d0d0192bb2bc794e9edfc2b24043f42ff635da51416b5e88ab4"
+        },
+        {
+          "bytes": 13782,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2C2h-S2.wl",
+          "sha256": "21b35c774f7628a5338ea47c592df35fa8a3e9a2824919f8714ec5a7dad2f843"
+        },
+        {
+          "bytes": 16281,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2C2h-S2.py",
+          "sha256": "66b3b3ca800bfbc181b045c669d778bb55a04043a50a50059ea670d8a41672d0"
+        },
+        {
+          "bytes": 36741,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2C2h-S2.tex",
+          "sha256": "8b45f4b517200dfe81229a946860628ebc3f0a7fe5d74e60fc9e1e8b7bcc8477"
+        },
+        {
+          "bytes": 329281,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2C2h-S2.pdf",
+          "sha256": "71efd92405644cd9231e7f6612e9bc2a805d9062d923786e9fcf7b66e96afdd5"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C2h",
+        "double/2S2",
+        "double/C1",
+        "double/S2",
+        "double/S2b",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/C2-C1",
+        "magnetic-double/C2h-S2",
+        "magnetic-double/C2h-S2b",
+        "magnetic/C2h-S2"
+      ],
+      "stem": "2C2h-S2",
+      "symbol": "2C_2h(S_2)",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 342,
+          "format": "json",
+          "path": "magnetic-double/data/json/C2h-S2.json",
+          "sha256": "4b9c8e38620303b63c7171915ff96f51ccb0b46e1a7f50fb7bc934c972065605"
+        },
+        {
+          "bytes": 620,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/C2h-S2.g",
+          "sha256": "ec4aaecacc7eba81b688fcd5ecc4c66c0e62ad512735512ed969486323400b47"
+        },
+        {
+          "bytes": 618,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/C2h-S2.wl",
+          "sha256": "94c0345153dee5f4651788a1419ae82bf5c1ee4f3b9e4c30814009d55e874028"
+        },
+        {
+          "bytes": 653,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/C2h-S2.py",
+          "sha256": "7592bf4f663e4b9baa155978e016303c8412fb63cd20eb05895539701b93ecd4"
+        },
+        {
+          "bytes": 13900,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/C2h-S2.tex",
+          "sha256": "0938b0360e533c7236c9ca2e18ba9947b8e443190a4f96396e725ddbf364df25"
+        },
+        {
+          "bytes": 146965,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/C2h-S2.pdf",
+          "sha256": "afceefcbaaab69a025e899cd793f5c96b51f346a935ea1eeeeb8debeddb1d4fe"
+        }
+      ],
+      "requires": [
+        "magnetic-double/2C2h-S2",
+        "magnetic/C2h-S2"
+      ],
+      "stem": "C2h-S2",
+      "symbol": "C_2h(S_2)",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 344,
+          "format": "json",
+          "path": "magnetic-double/data/json/C2h-S2b.json",
+          "sha256": "4388aa7ce6c6be2beda23bf9123e5f34c1f12ff0b94e2e24ff18354c8f5bf17b"
+        },
+        {
+          "bytes": 625,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/C2h-S2b.g",
+          "sha256": "02b593f90981f47a0f94b692b4b700969aa7f963d459008b8538ae07b618e1ed"
+        },
+        {
+          "bytes": 623,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/C2h-S2b.wl",
+          "sha256": "8df0afd7fb0a1d60185c63c3b7d9e5963488ff57045eb90e4155a58feec0cc10"
+        },
+        {
+          "bytes": 658,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/C2h-S2b.py",
+          "sha256": "35a745955602bd9d8cfef127c6f1e11d8ca4bad7c1ed19272fde50e3417864fb"
+        },
+        {
+          "bytes": 13953,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/C2h-S2b.tex",
+          "sha256": "aa2c9500ef29469bcf5a50c2e25a6683cb51e8b482aeb886798f48517be4d58b"
+        },
+        {
+          "bytes": 147973,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/C2h-S2b.pdf",
+          "sha256": "2d3a3b05e97bedfabccbeea44162573ba29a6cf3a73075f362ebd86bdf5ebc63"
+        }
+      ],
+      "requires": [
+        "magnetic-double/2C2h-S2",
+        "magnetic/C2h-S2"
+      ],
+      "stem": "C2h-S2b",
+      "symbol": "C_2h(S_2)b",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 34912,
+          "format": "json",
+          "path": "magnetic-double/data/json/2C4h-C2h.json",
+          "sha256": "1f328ccd5ce777abded4b4213b792e1220eebf61e4602a3d75ae5484c264b5ab"
+        },
+        {
+          "bytes": 21662,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2C4h-C2h.g",
+          "sha256": "7a44879ca25ead109a14b003c985108b1bf9910b2b4af3c30abb87d0c363d716"
+        },
+        {
+          "bytes": 19888,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2C4h-C2h.wl",
+          "sha256": "e456bc98c7369089073b91352d261907556e4c4d60598311f8ee272e8cb099c4"
+        },
+        {
+          "bytes": 25883,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2C4h-C2h.py",
+          "sha256": "c5c7432da734f9a8bd9258712b2751f01fbe8eb2bacc107fd794bfdba55c79b2"
+        },
+        {
+          "bytes": 45343,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2C4h-C2h.tex",
+          "sha256": "ae5044f1ca69c0aadd46049471fcbf51b2d848073cd4189b091406b1fc7686c7"
+        },
+        {
+          "bytes": 337523,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2C4h-C2h.pdf",
+          "sha256": "b7c0bd52a4a085a6627b2485d23b3779f4f7e9a5a37492f9a9d8dd31c530656d"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C1v",
+        "double/2C2",
+        "double/2C2h",
+        "double/2C4h",
+        "double/2S2",
+        "double/C1",
+        "double/S2",
+        "double/S2b",
+        "magnetic-double/2C4-C2",
+        "magnetic/C4h-C2h"
+      ],
+      "stem": "2C4h-C2h",
+      "symbol": "2C_4h(C_2h)",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 30013,
+          "format": "json",
+          "path": "magnetic-double/data/json/2C3v-1p.json",
+          "sha256": "eb26995883a49a62535763840a62b22248299799b7c49a290b459cbe2df8bd98"
+        },
+        {
+          "bytes": 20470,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2C3v-1p.g",
+          "sha256": "ecc790b37ee71efc31d583880b18ae5c563d0f9f351e8b8904da99eb286935ce"
+        },
+        {
+          "bytes": 18705,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2C3v-1p.wl",
+          "sha256": "34d07f09ae57014f4b6f3b61b91124c1b641a19d386c43d2991230ca22385408"
+        },
+        {
+          "bytes": 23864,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2C3v-1p.py",
+          "sha256": "660231a7c03584cef708aa7e7dd72af73b892df7bb411779ea2a819b8956529c"
+        },
+        {
+          "bytes": 41403,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2C3v-1p.tex",
+          "sha256": "05a183f25630ae5b6b08ff4a36758a160f46a00e03fdd5c62a1185071ef6f051"
+        },
+        {
+          "bytes": 340541,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2C3v-1p.pdf",
+          "sha256": "e3bc1d4c73ef13f880eaafbc98996b1e193b937b3cfb3337846c1c85493eb7d9"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C1v",
+        "double/2C3",
+        "double/2C3v",
+        "double/C1",
+        "double/C3",
+        "magnetic-double/2C1-1p",
+        "magnetic-double/2C3-1p",
+        "magnetic-double/2C3v-C3",
+        "magnetic-double/C3v-C3",
+        "magnetic/C3v-1p"
+      ],
+      "stem": "2C3v-1p",
+      "symbol": "2C_3v1'",
+      "type": "III"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 19994,
+          "format": "json",
+          "path": "magnetic-double/data/json/2C3v-C3.json",
+          "sha256": "23f3ef0227936b7e3ab1b0a6fadc13d12e6019c5e553240269682c37ad2e5bea"
+        },
+        {
+          "bytes": 16724,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2C3v-C3.g",
+          "sha256": "83b3bbbd30787fc8700a89eb280dfc16183d31b4e6869a949d6c0b2d521fc884"
+        },
+        {
+          "bytes": 15515,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2C3v-C3.wl",
+          "sha256": "868628a097f42afb0d37dce6e928ce18f4438ca026cde028e235a46d261895f2"
+        },
+        {
+          "bytes": 18870,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2C3v-C3.py",
+          "sha256": "ad973a5e798af46c4b263bced9450a2797f062a0e88cc0e350798c4aae2898ec"
+        },
+        {
+          "bytes": 36263,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2C3v-C3.tex",
+          "sha256": "432cc94d6d35296085757364925a2aacb3bfef3096c5fa5d55e794aaa2c7e1f8"
+        },
+        {
+          "bytes": 330982,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2C3v-C3.pdf",
+          "sha256": "a0884c46c30a11c88b475e54267f47202d522c9e62c62f47de9124fcd7eaad0b"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C3",
+        "double/2C3v",
+        "double/C1",
+        "double/C3",
+        "magnetic-double/C3v-C3",
+        "magnetic/C3v-C3"
+      ],
+      "stem": "2C3v-C3",
+      "symbol": "2C_3v(C_3)",
+      "type": "III"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 358,
+          "format": "json",
+          "path": "magnetic-double/data/json/C3v-C3.json",
+          "sha256": "87f11bbea5d730a070f01633149269a89cc93bdf922fa02bf03716f4ff833452"
+        },
+        {
+          "bytes": 624,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/C3v-C3.g",
+          "sha256": "4079a4d7340fadfbfe5d457fcdb23cd3d7364058f5fe70c72671267b6d20552a"
+        },
+        {
+          "bytes": 622,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/C3v-C3.wl",
+          "sha256": "4ecff7978ce538e5fdfb8777d604fd21f62f15ce6e883cd1485339e732f778d4"
+        },
+        {
+          "bytes": 657,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/C3v-C3.py",
+          "sha256": "7ad2a4208f0e83c1d1fc098346d6e877254e056fbc8f3973342b35b71e0d7c96"
+        },
+        {
+          "bytes": 13904,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/C3v-C3.tex",
+          "sha256": "164880f141b428fa92ffdb4f972a6bfb15f36b51e78af1f0f21fe838d47e703d"
+        },
+        {
+          "bytes": 146527,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/C3v-C3.pdf",
+          "sha256": "527d670b95152d30037691e8f42ddafbc11d0fd886d94e0c14731c285f07181a"
+        }
+      ],
+      "requires": [
+        "magnetic-double/2C3v-C3",
+        "magnetic/C3v-C3"
+      ],
+      "stem": "C3v-C3",
+      "symbol": "C_3v(C_3)",
+      "type": "III"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 19924,
+          "format": "json",
+          "path": "magnetic-double/data/json/2D3-C3.json",
+          "sha256": "5daf7973e2ec2ef93fd0200ee8133de75291757173396f5e3db4e96202de9a65"
+        },
+        {
+          "bytes": 16668,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2D3-C3.g",
+          "sha256": "c81f5d26ff4554cc56ef89de093739629a4489611278e022541b6b3b2c73b0be"
+        },
+        {
+          "bytes": 15466,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2D3-C3.wl",
+          "sha256": "1cf931c01057b07e9a51a6380b262afc148c03ced8fd4605fd8490afce0300d2"
+        },
+        {
+          "bytes": 18827,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2D3-C3.py",
+          "sha256": "0d2399fda436973d6ce89089fb4b69794dfe3e18ae104e4ae6fe5a631bd69e3f"
+        },
+        {
+          "bytes": 36302,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2D3-C3.tex",
+          "sha256": "e684bc321b7c2e9f00f53958a2581d30a8e3926383d6d029a7c887c4dd9e24e5"
+        },
+        {
+          "bytes": 324103,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2D3-C3.pdf",
+          "sha256": "227eb54103167acc8dd387aad3191b90c4e550f6a5d077837a4737a54cd86c40"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C3",
+        "double/2D3",
+        "double/C1",
+        "double/C3",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/C2-C1",
+        "magnetic/D3-C3"
+      ],
+      "stem": "2D3-C3",
+      "symbol": "2D_3(C_3)",
+      "type": "I"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 32154,
+          "format": "json",
+          "path": "magnetic-double/data/json/2D4-C4.json",
+          "sha256": "dbb7c168cf2815440011a16298e9157ac06666272ddb5201d1f29d6d19926e40"
+        },
+        {
+          "bytes": 23534,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2D4-C4.g",
+          "sha256": "1fe23eab64045d804691d18d7c24260d48b004cc9d4ea3fea3c10209ac5d312d"
+        },
+        {
+          "bytes": 22248,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2D4-C4.wl",
+          "sha256": "e436e9e4f92d78e6fc509ce59cbfecd8acf6b9f265b5c441b6094c8ea652bd20"
+        },
+        {
+          "bytes": 27019,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2D4-C4.py",
+          "sha256": "72b57955580ca33c82d1d5dfcdd42ee0496de4c755cf1a5b9abf9faf6733c35e"
+        },
+        {
+          "bytes": 38522,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2D4-C4.tex",
+          "sha256": "d5f8d000006154f95a001e43e713d60f26a01715a37a7f31a7600d43d64e3365"
+        },
+        {
+          "bytes": 324845,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2D4-C4.pdf",
+          "sha256": "14079ab09c6e69bece793510a245ceb9560e4b7029c2721a62f7c959f785f184"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C2",
+        "double/2C4",
+        "double/2D4",
+        "double/C1",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/C2-C1",
+        "magnetic/D4-C4"
+      ],
+      "stem": "2D4-C4",
+      "symbol": "2D_4(C_4)",
+      "type": "I"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 17673,
+          "format": "json",
+          "path": "magnetic-double/data/json/2D4-D2.json",
+          "sha256": "71de97283a07a2e4c0e31283563c7ca5914c1be5a97747bdc73064517e104074"
+        },
+        {
+          "bytes": 12167,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2D4-D2.g",
+          "sha256": "5c1ddd0c803a29ff3d5ee329cfcea35f2b629de938243221bb38acbf1432d142"
+        },
+        {
+          "bytes": 11245,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2D4-D2.wl",
+          "sha256": "0ccff1f2f87ff5a265a171474d7c2b354e9a453bb288bb834a073c3ca4eba1d4"
+        },
+        {
+          "bytes": 13796,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2D4-D2.py",
+          "sha256": "742c561cc9b200bf916a580642fc39e40edad7eacf026119e09fd8f017d9dadd"
+        },
+        {
+          "bytes": 36205,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2D4-D2.tex",
+          "sha256": "1a81ae444fd5ad0ebbef5455d74ae895dbd1e44ef36061078fffceb6aae1528a"
+        },
+        {
+          "bytes": 333527,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2D4-D2.pdf",
+          "sha256": "81587e6fef248dfe3b3352541148920ced54511513e9889c6017b8b78e4bfd6d"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C2",
+        "double/2D2",
+        "double/2D4",
+        "double/C1",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/2C4-C2",
+        "magnetic-double/C2-C1",
+        "magnetic/D4-D2"
+      ],
+      "stem": "2D4-D2",
+      "symbol": "2D_4(D_2)",
+      "type": "I"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 33227,
+          "format": "json",
+          "path": "magnetic-double/data/json/2D6-D3.json",
+          "sha256": "d9989e8b8498688a8368b3633038664b43903890d9dacf35e0f605b55e608ab3"
+        },
+        {
+          "bytes": 22632,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2D6-D3.g",
+          "sha256": "82044f692ece677ae0d21e10a8392399c77aaa9ec17f5defb107bad94ee717df"
+        },
+        {
+          "bytes": 20939,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2D6-D3.wl",
+          "sha256": "17ffde7f3eb30542377cf04c571cff6f0438a49f2cdaa7a4bc7c9ce5e92faf5e"
+        },
+        {
+          "bytes": 27308,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2D6-D3.py",
+          "sha256": "36acec1e5d6fd8f1c105c8725dbcacd69b5dd5a355e0d96b2b4bfb4869154528"
+        },
+        {
+          "bytes": 42123,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2D6-D3.tex",
+          "sha256": "891c09351397f8b4514cf739b952bfc6e1a8d3a8e3a293861e8cbfec6b5ce16c"
+        },
+        {
+          "bytes": 342190,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2D6-D3.pdf",
+          "sha256": "09d8906ed856f58f991a74b3fc8fad558de40e396cdf093dc38d05383587dbcb"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C2",
+        "double/2C3",
+        "double/2D3",
+        "double/2D6",
+        "double/C1",
+        "double/C3",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/2C6-C3",
+        "magnetic-double/2D3-C3",
+        "magnetic-double/C2-C1",
+        "magnetic/D6-D3"
+      ],
+      "stem": "2D6-D3",
+      "symbol": "2D_6(D_3)",
+      "type": "I"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 54920,
+          "format": "json",
+          "path": "magnetic-double/data/json/2D2h-1p.json",
+          "sha256": "badd31f7f175e6c7a2bc7725c1afee36074f522e01342ff8c76143ce03e5a920"
+        },
+        {
+          "bytes": 53340,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2D2h-1p.g",
+          "sha256": "f2c43d28bf3ede6409216a60728c89ce2bf2064d50c045663acdc284f578798f"
+        },
+        {
+          "bytes": 49572,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2D2h-1p.wl",
+          "sha256": "8cafda755b697e2151923c35423cebd6d20148a933e0507ee92503faf0791405"
+        },
+        {
+          "bytes": 60215,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2D2h-1p.py",
+          "sha256": "8717a62144801026476281288331591031de698d70f14d380c979ecda95bb5aa"
+        },
+        {
+          "bytes": 44007,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2D2h-1p.tex",
+          "sha256": "d1a4479e41a4c06c60b2f95811f4472808d66b1e24ab7e7c73e6d72c45fac5e4"
+        },
+        {
+          "bytes": 334225,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2D2h-1p.pdf",
+          "sha256": "d5b881159ea8a1e9fb0460792c102daa1a5b6d0da088d4a062370c001ed2bde5"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C1v",
+        "double/2C2",
+        "double/2C2h",
+        "double/2C2v",
+        "double/2D2",
+        "double/2D2h",
+        "double/2S2",
+        "double/C1",
+        "double/S2",
+        "double/S2b",
+        "magnetic-double/2C1-1p",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/2C2h-S2",
+        "magnetic-double/2D2h-C2h",
+        "magnetic-double/2D2h-C2v",
+        "magnetic-double/2D2h-D2",
+        "magnetic-double/2S2-C1",
+        "magnetic-double/C2-C1",
+        "magnetic-double/C2h-S2",
+        "magnetic-double/C2h-S2b",
+        "magnetic/D2h-1p"
+      ],
+      "stem": "2D2h-1p",
+      "symbol": "2D_2h1'",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 17562,
+          "format": "json",
+          "path": "magnetic-double/data/json/2D2h-D2.json",
+          "sha256": "eaefc0414fbdc3ded1c7a1df8bb09bcadc50c59e07e9de837f8ace780b114126"
+        },
+        {
+          "bytes": 16618,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2D2h-D2.g",
+          "sha256": "e337b91e2ad9f995ddd2daf0823e72a80db79aa7e5886275dd0c662127729c2d"
+        },
+        {
+          "bytes": 15339,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2D2h-D2.wl",
+          "sha256": "5e5c0a8d24777937d2ac99083eada02393d3616a38b53617e1314eadfa60081a"
+        },
+        {
+          "bytes": 17702,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2D2h-D2.py",
+          "sha256": "8a2561975d1eb0ca2f9f08e26365e88d3f1fe44e91dec13f0ab35807a6dac631"
+        },
+        {
+          "bytes": 37271,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2D2h-D2.tex",
+          "sha256": "ce2af3f7a46e1735c5a54dde0bdc6859f87523a55e00ca24a1fdfc3404a278e0"
+        },
+        {
+          "bytes": 341163,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2D2h-D2.pdf",
+          "sha256": "52c78121371c8bae5a8fe9164a4497733c368b042db8ee3ec6b526608db7e6ae"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C2",
+        "double/2D2",
+        "double/2D2h",
+        "double/C1",
+        "magnetic-double/2S2-C1",
+        "magnetic/D2h-D2"
+      ],
+      "stem": "2D2h-D2",
+      "symbol": "2D_2h(D_2)",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 36741,
+          "format": "json",
+          "path": "magnetic-double/data/json/2D2h-C2h.json",
+          "sha256": "1d2432a2baa6a55c2be7790235193a09cbc932b86720039108b685ce259ef9ed"
+        },
+        {
+          "bytes": 31088,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2D2h-C2h.g",
+          "sha256": "5513fef04f63e44030d74fa2f615d376d968dbd4f51c45708f85b78f2b787336"
+        },
+        {
+          "bytes": 28913,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2D2h-C2h.wl",
+          "sha256": "77ca1e2f00d0f64effff03056fcc47928ba211c6db209fc373088d1781fea015"
+        },
+        {
+          "bytes": 35928,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2D2h-C2h.py",
+          "sha256": "6587b35b009bf8353cd07ffb8d102abdcd9a31a942cc51ff92c28af97fb1115e"
+        },
+        {
+          "bytes": 45427,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2D2h-C2h.tex",
+          "sha256": "6cdd473a0266c83d1c5388c44e947e7224be2e8dc261952849e2d85887b24ea9"
+        },
+        {
+          "bytes": 334836,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2D2h-C2h.pdf",
+          "sha256": "467cc2fd511bd0a8a5041aeb070485c5ef4d55dee61590e9a89c1785c3ea8e36"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C1v",
+        "double/2C2",
+        "double/2C2h",
+        "double/2D2h",
+        "double/2S2",
+        "double/C1",
+        "double/S2",
+        "double/S2b",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/2C2h-S2",
+        "magnetic-double/C2-C1",
+        "magnetic-double/C2h-S2",
+        "magnetic-double/C2h-S2b",
+        "magnetic/D2h-C2h"
+      ],
+      "stem": "2D2h-C2h",
+      "symbol": "2D_2h(C_2h)",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 17369,
+          "format": "json",
+          "path": "magnetic-double/data/json/2D2h-C2v.json",
+          "sha256": "d0d97c4609a964006aba609e974ce23fe9a56e2630f760908cef0d16f2ff08f7"
+        },
+        {
+          "bytes": 16496,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2D2h-C2v.g",
+          "sha256": "d51c3e010154e979169a49238d1bae33037c70d5af8e6b6bef194cf75691265c"
+        },
+        {
+          "bytes": 15245,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2D2h-C2v.wl",
+          "sha256": "d1a7f29eea4e21fc9bb6869dc3af3b5bf68207a0313850499082482d79a20c23"
+        },
+        {
+          "bytes": 17632,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2D2h-C2v.py",
+          "sha256": "525c86b8cac055528afe17b8f8fd19940efc3e7361e34712b6c1971e3af4cd42"
+        },
+        {
+          "bytes": 37257,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2D2h-C2v.tex",
+          "sha256": "8c4fb4de33e5aeb228a3947c251c332ff25af77cd9cad96c24d51248c17399b7"
+        },
+        {
+          "bytes": 341453,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2D2h-C2v.pdf",
+          "sha256": "c775cf9daef1a94cf18efd49fee3e46f137ac1671849ee3ef75204436d76a907"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C1v",
+        "double/2C2",
+        "double/2C2v",
+        "double/2D2h",
+        "double/C1",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/2S2-C1",
+        "magnetic-double/C2-C1",
+        "magnetic/D2h-C2v"
+      ],
+      "stem": "2D2h-C2v",
+      "symbol": "2D_2h(C_2v)",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 109003,
+          "format": "json",
+          "path": "magnetic-double/data/json/2D4h-1p.json",
+          "sha256": "896b9a88df1de939a0d795f5b75ddda1f1d438887dab0009c4b99cc4335a424f"
+        },
+        {
+          "bytes": 100641,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2D4h-1p.g",
+          "sha256": "e1ab8b472e9cc0ff93becc05cc2961b8e7f3a077f4b3b0ce643de581b37a55c1"
+        },
+        {
+          "bytes": 94653,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2D4h-1p.wl",
+          "sha256": "db87a48f112b47ea47aac1187a90b138409e53432841b030271212bfcd6eceab"
+        },
+        {
+          "bytes": 116440,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2D4h-1p.py",
+          "sha256": "dd0d0baa89e01e38b0530add57ff85f5a38043155203bb8311cb28587418e937"
+        },
+        {
+          "bytes": 57486,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2D4h-1p.tex",
+          "sha256": "7e56a4a44ea6145c1211a6c23081fa224a4299ad8f47f256cfef379da69c2616"
+        },
+        {
+          "bytes": 341985,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2D4h-1p.pdf",
+          "sha256": "6668d17ce01283f97651b3f57bd8b949ded9f7b1c5469ab099cbdd0d56a67ab8"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C1v",
+        "double/2C2",
+        "double/2C2h",
+        "double/2C2v",
+        "double/2C4",
+        "double/2C4h",
+        "double/2C4v",
+        "double/2D2",
+        "double/2D2d",
+        "double/2D2h",
+        "double/2D4",
+        "double/2D4h",
+        "double/2S2",
+        "double/2S4",
+        "double/C1",
+        "double/S2",
+        "double/S2b",
+        "magnetic-double/2C1-1p",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/2C2h-S2",
+        "magnetic-double/2C4-C2",
+        "magnetic-double/2C4h-C2h",
+        "magnetic-double/2D2h-1p",
+        "magnetic-double/2D2h-C2h",
+        "magnetic-double/2D2h-C2v",
+        "magnetic-double/2D2h-D2",
+        "magnetic-double/2D4-C4",
+        "magnetic-double/2D4-D2",
+        "magnetic-double/2D4h-C4h",
+        "magnetic-double/2D4h-C4v",
+        "magnetic-double/2D4h-D2d",
+        "magnetic-double/2D4h-D2h",
+        "magnetic-double/2D4h-D4",
+        "magnetic-double/2S2-C1",
+        "magnetic-double/C2-C1",
+        "magnetic-double/C2h-S2",
+        "magnetic-double/C2h-S2b",
+        "magnetic/D4h-1p"
+      ],
+      "stem": "2D4h-1p",
+      "symbol": "2D_4h1'",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 32303,
+          "format": "json",
+          "path": "magnetic-double/data/json/2D4h-D4.json",
+          "sha256": "05e9f0bf691e3c87b7ab16aaa3b06c7325567fc752483127f33848e0a2448431"
+        },
+        {
+          "bytes": 28840,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2D4h-D4.g",
+          "sha256": "c66e489ff9dfc01fe27d227f3b4ebe05aec5130e429b460572de1e2792377200"
+        },
+        {
+          "bytes": 26890,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2D4h-D4.wl",
+          "sha256": "4fa44595610621bfc9066a980c5f4ed63bce86d2a27cc701d7db2c446cf86dd0"
+        },
+        {
+          "bytes": 32019,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2D4h-D4.py",
+          "sha256": "882adcc6383c1ec8b9780a8db8c5086e868e583b35bc7a5480fbca142f212321"
+        },
+        {
+          "bytes": 43039,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2D4h-D4.tex",
+          "sha256": "c175649bf6a522fe3a9645134f3b573ec028e5425995694bbf9ca4e834812340"
+        },
+        {
+          "bytes": 345582,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2D4h-D4.pdf",
+          "sha256": "ee7ed2477a2f70bc7ec82b160a73f428c57dd372410cb92349a87b17e50c5bb2"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C2",
+        "double/2C4",
+        "double/2D2",
+        "double/2D4",
+        "double/2D4h",
+        "double/C1",
+        "magnetic-double/2D2h-D2",
+        "magnetic-double/2S2-C1",
+        "magnetic/D4h-D4"
+      ],
+      "stem": "2D4h-D4",
+      "symbol": "2D_4h(D_4)",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 109801,
+          "format": "json",
+          "path": "magnetic-double/data/json/2D4h-C4h.json",
+          "sha256": "ef5f96451dc784c0b74e3304ac971b5663451f02625f973a0799dcdeeffcbb6e"
+        },
+        {
+          "bytes": 79740,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2D4h-C4h.g",
+          "sha256": "69cf98837a9385f14648a72eb1cbdddfc29c19fd6e3d364439dcbd3d297b54ab"
+        },
+        {
+          "bytes": 75021,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2D4h-C4h.wl",
+          "sha256": "083cbaceddef8f15bc4d00742bf91674619b3ebfb908e5b40b9d3343ac7d0062"
+        },
+        {
+          "bytes": 96448,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2D4h-C4h.py",
+          "sha256": "74880526077f2370c800d55ddcbba075e73672f9471084f999312d9801a5c814"
+        },
+        {
+          "bytes": 62510,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2D4h-C4h.tex",
+          "sha256": "2199dada16e1565b15462f9f1b2af80b2620826112e115bfe5e6bb2046c91796"
+        },
+        {
+          "bytes": 342754,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2D4h-C4h.pdf",
+          "sha256": "cfffd0ec2e31b899b8582b077f81c53f6644a4458be33e48f86eda2fe808d7fd"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C1v",
+        "double/2C2",
+        "double/2C2h",
+        "double/2C4",
+        "double/2C4h",
+        "double/2D4h",
+        "double/2S2",
+        "double/2S4",
+        "double/C1",
+        "double/S2",
+        "double/S2b",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/2C2h-S2",
+        "magnetic-double/2D2h-C2h",
+        "magnetic-double/2D4-C4",
+        "magnetic-double/C2-C1",
+        "magnetic-double/C2h-S2",
+        "magnetic-double/C2h-S2b",
+        "magnetic/D4h-C4h"
+      ],
+      "stem": "2D4h-C4h",
+      "symbol": "2D_4h(C_4h)",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 32069,
+          "format": "json",
+          "path": "magnetic-double/data/json/2D4h-C4v.json",
+          "sha256": "3cc8ece1200e58305c00812f1616ef78f5e66b33318adba29b954c53711fc2ac"
+        },
+        {
+          "bytes": 28694,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2D4h-C4v.g",
+          "sha256": "39bc0c37a3f25d5584084215a708bb96754f4409fba53e898bd98cb07ef17b2f"
+        },
+        {
+          "bytes": 26779,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2D4h-C4v.wl",
+          "sha256": "0dee7e08f8c5bee7bd5695128f79d3efb9c56c139c607b574ade83992af5d1c2"
+        },
+        {
+          "bytes": 31938,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2D4h-C4v.py",
+          "sha256": "ad7bf92e9efa528fb87ed479fd2d0c58cce1d0881c3b40bf678ec1237c5bb601"
+        },
+        {
+          "bytes": 43002,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2D4h-C4v.tex",
+          "sha256": "2387a82f824981f3696ed766eae992e5eaf54f2f5f9ec792eb10956ff60f15a8"
+        },
+        {
+          "bytes": 345839,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2D4h-C4v.pdf",
+          "sha256": "4fe7d2b4606c963f2c03aa5d651ebb289b52b249ec2531494162db442fe4ca04"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C1v",
+        "double/2C2",
+        "double/2C2v",
+        "double/2C4",
+        "double/2C4v",
+        "double/2D4h",
+        "double/C1",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/2D2h-C2v",
+        "magnetic-double/2D4-C4",
+        "magnetic-double/2S2-C1",
+        "magnetic-double/C2-C1",
+        "magnetic/D4h-C4v"
+      ],
+      "stem": "2D4h-C4v",
+      "symbol": "2D_4h(C_4v)",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 54903,
+          "format": "json",
+          "path": "magnetic-double/data/json/2D4h-D2h.json",
+          "sha256": "0c94ea9e5adc347e125090a77164c2530b88eb0e1a74de1af1182d0a24c45a48"
+        },
+        {
+          "bytes": 35526,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2D4h-D2h.g",
+          "sha256": "caac6edc5ac076c4678722eedf24905851e76ae96fd4e5460b46c2ecc0d240ce"
+        },
+        {
+          "bytes": 32875,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2D4h-D2h.wl",
+          "sha256": "92c569c04751ff82b0ffb36bb34c22681e7946e4471b0efcc5606923551b9286"
+        },
+        {
+          "bytes": 42878,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2D4h-D2h.py",
+          "sha256": "64e86df09ead3f8ccc0bd0a06eb889c1df195cb7d241d0200e4f74573fcf6336"
+        },
+        {
+          "bytes": 51269,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2D4h-D2h.tex",
+          "sha256": "30eebac9ae3087d645a3a449691c63aa0dc2654780a0c530c0b843656246ac18"
+        },
+        {
+          "bytes": 350977,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2D4h-D2h.pdf",
+          "sha256": "4156dde46e2dc49afb25779678ff408ff57c0a055ca8c00d57e14476ab1f17e8"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C1v",
+        "double/2C2",
+        "double/2C2h",
+        "double/2C2v",
+        "double/2D2",
+        "double/2D2h",
+        "double/2D4h",
+        "double/2S2",
+        "double/C1",
+        "double/S2",
+        "double/S2b",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/2C2h-S2",
+        "magnetic-double/2C4-C2",
+        "magnetic-double/2C4h-C2h",
+        "magnetic-double/2D2h-C2h",
+        "magnetic-double/2D4-D2",
+        "magnetic-double/C2-C1",
+        "magnetic-double/C2h-S2",
+        "magnetic-double/C2h-S2b",
+        "magnetic/D4h-D2h"
+      ],
+      "stem": "2D4h-D2h",
+      "symbol": "2D_4h(D_2h)",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 45608,
+          "format": "json",
+          "path": "magnetic-double/data/json/2D4h-D2d.json",
+          "sha256": "7ee438c78e7472b5da0e5c4763b9ea7af566b0b20c11a8652f8b871d55fddb02"
+        },
+        {
+          "bytes": 30696,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2D4h-D2d.g",
+          "sha256": "b53f5f1038d3efbe276cdc0d6ed0291cc625f63d9c3ee03ed2d22d1a8ae90450"
+        },
+        {
+          "bytes": 28688,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2D4h-D2d.wl",
+          "sha256": "ccb948e1afefb079fffc302b5ac31ee59fef69a1f56b7a411f2c0b46398c9fd3"
+        },
+        {
+          "bytes": 37727,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2D4h-D2d.py",
+          "sha256": "b62b4d65d5cca9a95d0f414bec04f8fbc2ac1571f39ab22ff3f15a920eeb9416"
+        },
+        {
+          "bytes": 47182,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2D4h-D2d.tex",
+          "sha256": "bc504425e62c8b6a728425d6ad8023732b5bf190a5a073657b0b279861eca766"
+        },
+        {
+          "bytes": 351063,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2D4h-D2d.pdf",
+          "sha256": "f708c75a79c7accfbe23c6051dde07c551aafae3a7d70f804261b06b852bf4d7"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C1v",
+        "double/2C2",
+        "double/2C2v",
+        "double/2D2",
+        "double/2D2d",
+        "double/2D4h",
+        "double/2S4",
+        "double/C1",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/2C4-C2",
+        "magnetic-double/2D2h-C2v",
+        "magnetic-double/2D2h-D2",
+        "magnetic-double/2D4-D2",
+        "magnetic-double/2S2-C1",
+        "magnetic-double/C2-C1",
+        "magnetic/D4h-D2d"
+      ],
+      "stem": "2D4h-D2d",
+      "symbol": "2D_4h(D_2d)",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 88912,
+          "format": "json",
+          "path": "magnetic-double/data/json/2Th-T.json",
+          "sha256": "00d1398b3f41a009c5063c3ebc95b7ca92c0b39ee615f847d856692f43b0709a"
+        },
+        {
+          "bytes": 33295,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2Th-T.g",
+          "sha256": "ed7d268c50b46f0620f3528af0685f7d70937934e932012349689e91b6fef2a7"
+        },
+        {
+          "bytes": 31158,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2Th-T.wl",
+          "sha256": "e8e43025a685a2339191b14ac60bcadb1b002f3ddbcce6faab2504f6075fe3fe"
+        },
+        {
+          "bytes": 44277,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2Th-T.py",
+          "sha256": "beff754c5f00a08e619c02b1044c6b113feed8765a180828e7ee890e6410542c"
+        },
+        {
+          "bytes": 48302,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2Th-T.tex",
+          "sha256": "5fa79f8cacc08040c0a4598cb45de029e40d19079f22e386e0a58048138a3ed4"
+        },
+        {
+          "bytes": 352455,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2Th-T.pdf",
+          "sha256": "88745d11359b44a676572ee0fe33b4e7decaf0a3ddb2dd4ee5c165206c437bed"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C2",
+        "double/2C3",
+        "double/2D2",
+        "double/2T",
+        "double/2Th",
+        "double/C1",
+        "double/C3",
+        "magnetic-double/2D2h-D2",
+        "magnetic-double/2S2-C1",
+        "magnetic-double/2S6-C3",
+        "magnetic/Th-T"
+      ],
+      "stem": "2Th-T",
+      "symbol": "2T_h(T)",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 42528,
+          "format": "json",
+          "path": "magnetic-double/data/json/2O-1p.json",
+          "sha256": "1d23a0580555c9bfbcf832a4b61e09de89ee01376c8dbd2ef84c99fecef877cd"
+        },
+        {
+          "bytes": 40230,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2O-1p.g",
+          "sha256": "81b600b9f78bd2851f61cc055fd4e3f09d0cfe5eeb2b8f07eb95479fc22411a6"
+        },
+        {
+          "bytes": 37719,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2O-1p.wl",
+          "sha256": "fc6fcc3868d4f74cfeae28c903cdc446037a0f6379b56a61bb90e623b4e0058c"
+        },
+        {
+          "bytes": 46172,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2O-1p.py",
+          "sha256": "fcaf7a5948bdf639155d67ab200fb3272f7291e858676eea3035d6320f896e09"
+        },
+        {
+          "bytes": 45345,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2O-1p.tex",
+          "sha256": "41a89d6ead41856d9e19b0c38b869a64387805d9ae8df6b1ee1ded98072746f7"
+        },
+        {
+          "bytes": 336992,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2O-1p.pdf",
+          "sha256": "dd0ee05872c685c6cd5f8bcf471a37954f57d494acfc9a4654a51b8a23b6abe5"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C2",
+        "double/2C3",
+        "double/2C4",
+        "double/2D2",
+        "double/2D3",
+        "double/2D4",
+        "double/2O",
+        "double/2T",
+        "double/C1",
+        "double/C3",
+        "magnetic-double/2C1-1p",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/2C3-1p",
+        "magnetic-double/2C4-C2",
+        "magnetic-double/2D3-C3",
+        "magnetic-double/2D4-C4",
+        "magnetic-double/2D4-D2",
+        "magnetic-double/2O-T",
+        "magnetic-double/C2-C1",
+        "magnetic/O-1p"
+      ],
+      "stem": "2O-1p",
+      "symbol": "2O1'",
+      "type": "I"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 88281,
+          "format": "json",
+          "path": "magnetic-double/data/json/2O-T.json",
+          "sha256": "1e7a42f7bf8b2a6f692a97f3030c4b1f34f3b87bddadf635ae74d540f3fbeb51"
+        },
+        {
+          "bytes": 34648,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2O-T.g",
+          "sha256": "322a5de1448d6165b8d0b77dbb21886b81e0957e3599940abb3ed359dbaf0c70"
+        },
+        {
+          "bytes": 34120,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2O-T.wl",
+          "sha256": "9d06075955e5e89c57521298f00d79ca9b49c142d68131dd2e60c91fa448699d"
+        },
+        {
+          "bytes": 53419,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2O-T.py",
+          "sha256": "2245c3184b7550341a2e3b34c99b4d78e70ac2edcb6997ffa63332eb8604eb3a"
+        },
+        {
+          "bytes": 46996,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2O-T.tex",
+          "sha256": "0fe70adef5a50fec14f43a3c6671b69a337ec8c6cede5ce63b13378f29c1f483"
+        },
+        {
+          "bytes": 342063,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2O-T.pdf",
+          "sha256": "04c1bbde16b65eb40e6a42051a67fc67102475403296752c2cd9ecb1eddc33b4"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C2",
+        "double/2C3",
+        "double/2D2",
+        "double/2O",
+        "double/2T",
+        "double/C1",
+        "double/C3",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/2C4-C2",
+        "magnetic-double/2D3-C3",
+        "magnetic-double/2D4-D2",
+        "magnetic-double/C2-C1",
+        "magnetic/O-T"
+      ],
+      "stem": "2O-T",
+      "symbol": "2O(T)",
+      "type": "I"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 157701,
+          "format": "json",
+          "path": "magnetic-double/data/json/2Oh-1p.json",
+          "sha256": "e961603ca784f8eed0f9f944b6653aaa2b01efad7bb9700c987956482b7ee30f"
+        },
+        {
+          "bytes": 147468,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2Oh-1p.g",
+          "sha256": "479067816f6aed827728c64b9c521c1b888326be8fc0b6c2896783526a7725b4"
+        },
+        {
+          "bytes": 137942,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2Oh-1p.wl",
+          "sha256": "6c9fa872b4afcf03402fbc9e62084a313d6b5254b3370b6789762dfb5e43954b"
+        },
+        {
+          "bytes": 171829,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2Oh-1p.py",
+          "sha256": "eafe13b604d8649915099ac177e7c17ad1afee919c387d1f30823696a96c532d"
+        },
+        {
+          "bytes": 73834,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2Oh-1p.tex",
+          "sha256": "d3ad839998c994f42ec10cca0f3f76b0592bbbc4d8f9001a2969e2b56c738e43"
+        },
+        {
+          "bytes": 349957,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2Oh-1p.pdf",
+          "sha256": "9ec4bfbde5946e69beeed4156dcf704722b10ccf0f2f93385d5f38dfaffa21ca"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C1v",
+        "double/2C2",
+        "double/2C2h",
+        "double/2C2v",
+        "double/2C3",
+        "double/2C3v",
+        "double/2C4",
+        "double/2C4h",
+        "double/2C4v",
+        "double/2D2",
+        "double/2D2d",
+        "double/2D2h",
+        "double/2D3",
+        "double/2D3d",
+        "double/2D4",
+        "double/2D4h",
+        "double/2O",
+        "double/2Oh",
+        "double/2S2",
+        "double/2S4",
+        "double/2S6",
+        "double/2T",
+        "double/2Td",
+        "double/2Th",
+        "double/C1",
+        "double/C3",
+        "double/S2",
+        "double/S2b",
+        "double/S6",
+        "double/S6b",
+        "magnetic-double/2C1-1p",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/2C2h-S2",
+        "magnetic-double/2C3-1p",
+        "magnetic-double/2C3v-1p",
+        "magnetic-double/2C3v-C3",
+        "magnetic-double/2C4-C2",
+        "magnetic-double/2C4h-C2h",
+        "magnetic-double/2D2h-1p",
+        "magnetic-double/2D2h-C2h",
+        "magnetic-double/2D2h-C2v",
+        "magnetic-double/2D2h-D2",
+        "magnetic-double/2D3-C3",
+        "magnetic-double/2D4-C4",
+        "magnetic-double/2D4-D2",
+        "magnetic-double/2D4h-1p",
+        "magnetic-double/2D4h-C4h",
+        "magnetic-double/2D4h-C4v",
+        "magnetic-double/2D4h-D2d",
+        "magnetic-double/2D4h-D2h",
+        "magnetic-double/2D4h-D4",
+        "magnetic-double/2O-1p",
+        "magnetic-double/2O-T",
+        "magnetic-double/2Oh-O",
+        "magnetic-double/2Oh-Td",
+        "magnetic-double/2Oh-Th",
+        "magnetic-double/2S2-C1",
+        "magnetic-double/2S6-C3",
+        "magnetic-double/2Th-T",
+        "magnetic-double/C2-C1",
+        "magnetic-double/C2h-S2",
+        "magnetic-double/C2h-S2b",
+        "magnetic-double/C3v-C3",
+        "magnetic/Oh-1p"
+      ],
+      "stem": "2Oh-1p",
+      "symbol": "2O_h1'",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 49734,
+          "format": "json",
+          "path": "magnetic-double/data/json/2Oh-O.json",
+          "sha256": "f0dd8862f44f6d33964438fc201eae06ff5f5fb9aad05c2b4aa98cb7433a06db"
+        },
+        {
+          "bytes": 43021,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2Oh-O.g",
+          "sha256": "d5aee42daaed75d34f5ead1238b58647cb6a9facc63a0284d7b69dd5805273ec"
+        },
+        {
+          "bytes": 40088,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2Oh-O.wl",
+          "sha256": "b65d6c4bf022a352bc8066a95c24b3b7259b15285df3862ef95f6aea0f3e2af5"
+        },
+        {
+          "bytes": 48885,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2Oh-O.py",
+          "sha256": "dee51cf57812947bb717546b0412e701240d8901dc8567c1e02c711f091eb9fe"
+        },
+        {
+          "bytes": 49266,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2Oh-O.tex",
+          "sha256": "1cb6dd5131c2ecaf02f768abf5a484733a28ebe18d48107d10b3ea50e26fe345"
+        },
+        {
+          "bytes": 351645,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2Oh-O.pdf",
+          "sha256": "d4a4d53db0a25daac7a38240a0be2ae60efa8dfc5c3ba3645e8c4488fb67e2c2"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C2",
+        "double/2C3",
+        "double/2C4",
+        "double/2D2",
+        "double/2D3",
+        "double/2D4",
+        "double/2O",
+        "double/2Oh",
+        "double/2T",
+        "double/C1",
+        "double/C3",
+        "magnetic-double/2C3v-C3",
+        "magnetic-double/2D2h-D2",
+        "magnetic-double/2D4h-D4",
+        "magnetic-double/2S2-C1",
+        "magnetic-double/2S6-C3",
+        "magnetic-double/2Th-T",
+        "magnetic-double/C3v-C3",
+        "magnetic/Oh-O"
+      ],
+      "stem": "2Oh-O",
+      "symbol": "2O_h(O)",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 311400,
+          "format": "json",
+          "path": "magnetic-double/data/json/2Oh-Th.json",
+          "sha256": "045a1d3334c6e7d868d03f41ee720fe9b0d9d976e37ea827485a3097ea31a097"
+        },
+        {
+          "bytes": 116064,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2Oh-Th.g",
+          "sha256": "ffc83572b0bcfd9a3686ca9d9a6a4e75bac8ccbfa815c535d6d94b62b4c53a0e"
+        },
+        {
+          "bytes": 115136,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2Oh-Th.wl",
+          "sha256": "2518829577c234f5386b462106a4fa591d443676df71945a48832cece74ba642"
+        },
+        {
+          "bytes": 186627,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2Oh-Th.py",
+          "sha256": "3c0b9111bc0fc0d5e949d489522322f908d7345feba0c9c134ebfc9d2166b977"
+        },
+        {
+          "bytes": 94014,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2Oh-Th.tex",
+          "sha256": "ef8019e5a06493d591d529fcde6007f7692934296cab1aa73df5903ae2c36579"
+        },
+        {
+          "bytes": 372581,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2Oh-Th.pdf",
+          "sha256": "990afbb5bde10a834a096db0d5f246437f91dab3ddc03501baddf707fbee0725"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C1v",
+        "double/2C2",
+        "double/2C2h",
+        "double/2C2v",
+        "double/2C3",
+        "double/2D2",
+        "double/2D2h",
+        "double/2Oh",
+        "double/2S2",
+        "double/2S6",
+        "double/2T",
+        "double/2Th",
+        "double/C1",
+        "double/C3",
+        "double/S2",
+        "double/S2b",
+        "double/S6",
+        "double/S6b",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/2C2h-S2",
+        "magnetic-double/2C3v-C3",
+        "magnetic-double/2C4-C2",
+        "magnetic-double/2C4h-C2h",
+        "magnetic-double/2D2h-C2h",
+        "magnetic-double/2D3-C3",
+        "magnetic-double/2D4-D2",
+        "magnetic-double/2D4h-D2h",
+        "magnetic-double/2O-T",
+        "magnetic-double/C2-C1",
+        "magnetic-double/C2h-S2",
+        "magnetic-double/C2h-S2b",
+        "magnetic-double/C3v-C3",
+        "magnetic/Oh-Th"
+      ],
+      "stem": "2Oh-Th",
+      "symbol": "2O_h(T_h)",
+      "type": "II"
+    },
+    {
+      "catalogue": "magnetic-double",
+      "files": [
+        {
+          "bytes": 183684,
+          "format": "json",
+          "path": "magnetic-double/data/json/2Oh-Td.json",
+          "sha256": "3075cde2329b4323ecb2ee8f8c5a28dcf4d22b8b77616932608ff87d8ec6f03c"
+        },
+        {
+          "bytes": 66244,
+          "format": "gap",
+          "path": "magnetic-double/data/gap/2Oh-Td.g",
+          "sha256": "433c067e5b18e6647f2de099e650eb1046c5a43e06eecca3cc0723202a8e9d87"
+        },
+        {
+          "bytes": 70896,
+          "format": "wolfram",
+          "path": "magnetic-double/data/wolfram/2Oh-Td.wl",
+          "sha256": "896a26981f65c1707a847a610b1e5e0049f574616304c684341f08fda17b5371"
+        },
+        {
+          "bytes": 104129,
+          "format": "sympy",
+          "path": "magnetic-double/data/sympy/2Oh-Td.py",
+          "sha256": "dc37fde0e7fb4cb260dfe55a4de342cdcce4d5b77e3941c3b9448ea1626e0d50"
+        },
+        {
+          "bytes": 70929,
+          "format": "latex",
+          "path": "magnetic-double/data/latex/2Oh-Td.tex",
+          "sha256": "2eb8764266d89de8a6d4df7af7a5ba8a1a103099859034f3892b1ff8f262c860"
+        },
+        {
+          "bytes": 362977,
+          "format": "pdf",
+          "path": "magnetic-double/data/pdf/2Oh-Td.pdf",
+          "sha256": "c6eadfe3e1986e3619131fe0e42295a0541a006cc5048750063378af62c21a5e"
+        }
+      ],
+      "requires": [
+        "double/2C1",
+        "double/2C1v",
+        "double/2C2",
+        "double/2C2v",
+        "double/2C3",
+        "double/2C3v",
+        "double/2D2",
+        "double/2D2d",
+        "double/2Oh",
+        "double/2S4",
+        "double/2T",
+        "double/2Td",
+        "double/C1",
+        "double/C3",
+        "magnetic-double/2C2-C1",
+        "magnetic-double/2C4-C2",
+        "magnetic-double/2D2h-C2v",
+        "magnetic-double/2D2h-D2",
+        "magnetic-double/2D3-C3",
+        "magnetic-double/2D4-D2",
+        "magnetic-double/2D4h-D2d",
+        "magnetic-double/2O-T",
+        "magnetic-double/2S2-C1",
+        "magnetic-double/2S6-C3",
+        "magnetic-double/2Th-T",
+        "magnetic-double/C2-C1",
+        "magnetic/Oh-Td"
+      ],
+      "stem": "2Oh-Td",
+      "symbol": "2O_h(T_d)",
       "type": "II"
     }
   ],

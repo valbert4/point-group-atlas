@@ -36,6 +36,9 @@ def registry():
     elif names.CATALOGUE == "magnetic":
         from . import magnetic_notation
         notation.activate(magnetic_notation.records())
+    elif names.CATALOGUE == "magnetic-double":
+        from . import magnetic_double_notation
+        notation.activate(magnetic_double_notation.records())
 
 
 def run_double(args):
@@ -92,6 +95,9 @@ def run_magnetic(args):
         serialize.write_text(names.sympy_path(name), sympy.render(name, rec))
         if names.CATALOGUE == "magnetic":
             serialize.write_text(names.latex_path(name), magnetic_latex.render(name, rec, reports))
+        elif names.CATALOGUE == "magnetic-double":
+            from . import magnetic_double_latex
+            serialize.write_text(names.latex_path(name), magnetic_double_latex.render(name, rec, reports))
     md = names.path("CONVENTIONS.md")
     if not os.path.exists(md):
         print("%s: no CONVENTIONS.md" % names.CATALOGUE)

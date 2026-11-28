@@ -1,0 +1,21 @@
+{
+  "elements": {
+    "count": 6,
+    "lift_bits": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "group": {
+    "hermann_mauguin": "3m'",
+    "image": "magnetic/C3v-C3#",
+    "magnetic_type": "III",
+    "section_of": "magnetic-double/2C3v-C3#",
+    "symbol": "C_3v(C_3)"
+  },
+  "schema": "point-group-atlas/magnetic-double/section/1"
+}

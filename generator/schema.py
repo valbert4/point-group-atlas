@@ -415,6 +415,40 @@ MAGNETIC_TITLES = {"group": "Point Group Atlas magnetic point-group record",
                                        "(a continuous group)"}
 MAGNETIC_TAGS = {"group": names.MAGNETIC_RECORD_TAG,
                  "group-continuous": names.MAGNETIC_CONTINUOUS_TAG}
+# The Magnetic double catalogue (magnetic-double/schema/group.schema.json for the finite preimages, section.schema.json
+# for the sections), as the Magnetic catalogue's, with the sections of its conventions (40 to 48).
+MAGNETIC_DOUBLE_MAP_PATHS = {
+    "$.subduction_corepresentations.g[]",
+    "$.subduction_corepresentations.u[]",
+}
+MAGNETIC_DOUBLE_SECTIONS = [
+    ("$", "40"),
+    ("$.group", "40.5"),
+    ("$.representative", "42.1"),
+    ("$.unitary_irreps", "42.1"),
+    ("$.vector_corepresentations", "42.1"),
+    ("$.corepresentations", "42.1"),
+    ("$.corepresentations[].N", "42.2"),
+    ("$.corepresentation_table", "43"),
+    ("$.antiunitary_classes", "40.2"),
+    ("$.signs", "40.2"),
+    ("$.splitting", "44.1"),
+    ("$.subduction_corepresentations", "44.2"),
+    ("$.symmetrized_powers", "45"),
+    ("$.fusion", "46"),
+    ("$.vector_products", "46"),
+    ("$.clebsch_gordan", "46"),
+    ("$.subgroup_lattice", "48"),
+]
+MAGNETIC_DOUBLE_SECTION_SECTIONS = [
+    ("$", "47"),
+    ("$.group", "47"),
+    ("$.elements", "47"),
+]
+MAGNETIC_DOUBLE_TITLES = {"group": "Point Group Atlas magnetic double point-group record",
+                          "section": "Point Group Atlas magnetic double point-group record (a section)"}
+MAGNETIC_DOUBLE_TAGS = {"group": names.MAGNETIC_DOUBLE_RECORD_TAG,
+                        "section": names.MAGNETIC_DOUBLE_SECTION_TAG}
 
 
 def run_magnetic():
@@ -426,11 +460,17 @@ def run_magnetic():
     try:
         present = [n for n in names.catalogue_names() if os.path.exists(names.record_path(n))]
         records = [serialize.read_json(names.record_path(n)) for n in present]
-        for kind, tag in MAGNETIC_TAGS.items():
+        double = names.CATALOGUE == "magnetic-double"
+        tags = MAGNETIC_DOUBLE_TAGS if double else MAGNETIC_TAGS
+        titles = MAGNETIC_DOUBLE_TITLES if double else MAGNETIC_TITLES
+        for kind, tag in tags.items():
             mine = [r for r in records if r["schema"] == tag]
             if not mine:
                 continue
-            if kind == "group-continuous":
+            if double:
+                MAP_PATHS = MAGNETIC_DOUBLE_MAP_PATHS
+                SECTIONS = MAGNETIC_DOUBLE_SECTIONS if kind == "group" else MAGNETIC_DOUBLE_SECTION_SECTIONS
+            elif kind == "group-continuous":
                 MAP_PATHS, SECTIONS = MAGNETIC_CONTINUOUS_MAP_PATHS, MAGNETIC_CONTINUOUS_SECTIONS
             else:
                 MAP_PATHS, SECTIONS = MAGNETIC_MAP_PATHS, MAGNETIC_SECTIONS
@@ -441,10 +481,10 @@ def run_magnetic():
             sch["properties"]["schema"] = {"const": tag, "description": description("$.schema")}
             out = {"$schema": "https://json-schema.org/draft/2020-12/schema",
                    "$defs": definitions("sqrt" in exact_forms(root), MAGNETIC_NULL_REASONS),
-                   "title": MAGNETIC_TITLES[kind]}
+                   "title": titles[kind]}
             out.update(sch)
             serialize.write_json(names.path("schema/%s.schema.json" % kind), out)
-        if len(records) != sum(r["schema"] in MAGNETIC_TAGS.values() for r in records):
+        if len(records) != sum(r["schema"] in tags.values() for r in records):
             raise ValueError("a record of %s with another schema" % names.CATALOGUE)
     finally:
         MAP_PATHS, SECTIONS = saved
@@ -477,7 +517,9 @@ FILE_FORMATS = {
     "magnetic/groups": ("Point Group Atlas list of the magnetic point groups of the records",
                         "30.5", {"$.aliases"}),
     "magnetic-double/pdf-numbers": ("Point Group Atlas numbers of the sections and displays of "
-                                    "the PDFs", "18", {"$.documents", "$.documents.*"}),
+                                    "the PDFs", "40.6", {"$.documents", "$.documents.*"}),
+    "magnetic-double/groups": ("Point Group Atlas list of the magnetic double point groups of the "
+                               "records", "40.6", {"$.aliases"}),
 }
 
 

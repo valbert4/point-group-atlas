@@ -1,0 +1,19 @@
+{
+  "elements": {
+    "count": 4,
+    "lift_bits": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "group": {
+    "hermann_mauguin": "2'/m'",
+    "image": "magnetic/C2h-S2#",
+    "magnetic_type": "III",
+    "section_of": "magnetic-double/2C2h-S2#",
+    "symbol": "C_2h(S_2)"
+  },
+  "schema": "point-group-atlas/magnetic-double/section/1"
+}

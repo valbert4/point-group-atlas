@@ -76,6 +76,10 @@ def linked_nodes(tikz, catalogue, built, own, exists=None):
     """The TikZ with the group of each node, a formula of that group alone, linked to the
     group's contents when the build holds it and it is not the document's own; a point group of a
     diagram of Magnetic when the site holds its contents (`exists`, of a path)."""
+    if catalogue == "magnetic-double":
+        # the nodes of a diagram of Magnetic double name preimages and sections of four catalogues: the table under
+        # the diagram links each class to its record
+        return tikz
     if catalogue == "magnetic":
         def one(m):
             cat, stem = magnetic_place(m)

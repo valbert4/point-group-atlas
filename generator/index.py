@@ -91,6 +91,14 @@ def record_entry(catalogue, name):
     requires |= {r for r in pointers(rec) if r != "%s/%s" % (catalogue, name)}
     if catalogue == "rotation":
         symbol, kind = rec["group"]["schoenflies"], rec["group"]["type"]
+    elif catalogue == "magnetic-double":
+        # a magnetic double record's type is the point group G's of the magnetic record it covers (a section: of its image)
+        g = rec["group"]
+        symbol = g["symbol"]
+        m = POINTER.match(g.get("cover_of") or g["image"]).group(2)
+        m3 = serialize.read_json(names.catalogue_path("magnetic", "%s/%s.json" % (names.RECORDS_DIR, m)))
+        kind = serialize.read_json(names.rotation_record_path(
+            POINTER.match(m3["group"]["G"]).group(2)))["group"]["type"]
     elif catalogue in names.MAGNETIC:
         # a magnetic record's type is its point group G's; its magnetic type is its own
         g = rec["group"]
@@ -118,6 +126,7 @@ def catalogue_entry(catalogue):
         lattice = "data/%s_groups.json" % catalogue.replace("-", "_")
         files = [p for p in (names.path("CONVENTIONS.md"), names.path("CONVENTIONS.pdf"),
                              names.path(lattice), names.path("schema/group.schema.json"),
+                             names.path("schema/section.schema.json"),
                              names.path("schema/group-continuous.schema.json"))
                  if os.path.exists(p)]
     else:

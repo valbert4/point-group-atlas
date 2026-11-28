@@ -2631,6 +2631,10 @@ def _expand_md(tex):
 # The documents of the scopes of the local records (lint.covers).
 def families():
     from .. import names
+    if names.CATALOGUE == "magnetic-double":
+        return {"conventions": {"CONVENTIONS"}, "references": {"REFERENCES"},
+                "finite": set(names.MAGNETIC_DOUBLE_FINITE), "continuous": set(), "axial": set(),
+                "exceptional": set()}
     if names.CATALOGUE == "magnetic":
         return {"conventions": {"CONVENTIONS"}, "references": {"REFERENCES"},
                 "finite": set(names.MAGNETIC_FINITE),

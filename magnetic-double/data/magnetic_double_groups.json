@@ -1,0 +1,387 @@
+{
+  "aliases": {},
+  "counts": {
+    "magnetic_type_II": 7,
+    "magnetic_type_III": 25,
+    "records": 36,
+    "sections": 4
+  },
+  "magnetic_type_I": "double/double_groups#",
+  "records": [
+    {
+      "G": "2C1",
+      "M": "C1-1p",
+      "hermann_mauguin": "^d11'",
+      "id": "2C1-1p",
+      "kind": "preimage",
+      "magnetic_type": "II",
+      "symbol": "2C_11'"
+    },
+    {
+      "G": "2C2",
+      "H": "2C1",
+      "M": "C2-C1",
+      "hermann_mauguin": "^d2'",
+      "id": "2C2-C1",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n01",
+      "symbol": "2C_2(C_1)"
+    },
+    {
+      "M": "C2-C1",
+      "hermann_mauguin": "2'",
+      "id": "C2-C1",
+      "kind": "section",
+      "magnetic_type": "III",
+      "section_of": "2C2-C1",
+      "symbol": "C_2(C_1)"
+    },
+    {
+      "G": "2C3",
+      "M": "C3-1p",
+      "hermann_mauguin": "^d31'",
+      "id": "2C3-1p",
+      "kind": "preimage",
+      "magnetic_type": "II",
+      "symbol": "2C_31'"
+    },
+    {
+      "G": "2C4",
+      "H": "2C2",
+      "M": "C4-C2",
+      "hermann_mauguin": "^d4'",
+      "id": "2C4-C2",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n02",
+      "symbol": "2C_4(C_2)"
+    },
+    {
+      "G": "2C6",
+      "H": "2C3",
+      "M": "C6-C3",
+      "hermann_mauguin": "^d6'",
+      "id": "2C6-C3",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n04",
+      "symbol": "2C_6(C_3)"
+    },
+    {
+      "G": "2S2",
+      "H": "2C1",
+      "M": "S2-C1",
+      "hermann_mauguin": "^d-1'",
+      "id": "2S2-C1",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n01",
+      "symbol": "2S_2(C_1)"
+    },
+    {
+      "G": "2S6",
+      "H": "2C3",
+      "M": "S6-C3",
+      "hermann_mauguin": "^d-3'",
+      "id": "2S6-C3",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n06",
+      "symbol": "2S_6(C_3)"
+    },
+    {
+      "G": "2C2h",
+      "H": "2S2",
+      "M": "C2h-S2",
+      "hermann_mauguin": "^d2'/m'",
+      "id": "2C2h-S2",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n05",
+      "symbol": "2C_2h(S_2)"
+    },
+    {
+      "M": "C2h-S2",
+      "hermann_mauguin": "2'/m'",
+      "id": "C2h-S2",
+      "kind": "section",
+      "magnetic_type": "III",
+      "section_of": "2C2h-S2",
+      "symbol": "C_2h(S_2)"
+    },
+    {
+      "M": "C2h-S2",
+      "hermann_mauguin": "2'/m'b",
+      "id": "C2h-S2b",
+      "kind": "section",
+      "magnetic_type": "III",
+      "section_of": "2C2h-S2",
+      "symbol": "C_2h(S_2)b"
+    },
+    {
+      "G": "2C4h",
+      "H": "2C2h",
+      "M": "C4h-C2h",
+      "hermann_mauguin": "^d4'/m",
+      "id": "2C4h-C2h",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n08",
+      "symbol": "2C_4h(C_2h)"
+    },
+    {
+      "G": "2C3v",
+      "M": "C3v-1p",
+      "hermann_mauguin": "^d3m1'",
+      "id": "2C3v-1p",
+      "kind": "preimage",
+      "magnetic_type": "II",
+      "symbol": "2C_3v1'"
+    },
+    {
+      "G": "2C3v",
+      "H": "2C3",
+      "M": "C3v-C3",
+      "hermann_mauguin": "^d3m'",
+      "id": "2C3v-C3",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n04",
+      "symbol": "2C_3v(C_3)"
+    },
+    {
+      "M": "C3v-C3",
+      "hermann_mauguin": "3m'",
+      "id": "C3v-C3",
+      "kind": "section",
+      "magnetic_type": "III",
+      "section_of": "2C3v-C3",
+      "symbol": "C_3v(C_3)"
+    },
+    {
+      "G": "2D3",
+      "H": "2C3",
+      "M": "D3-C3",
+      "hermann_mauguin": "^d32'",
+      "id": "2D3-C3",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n04",
+      "symbol": "2D_3(C_3)"
+    },
+    {
+      "G": "2D4",
+      "H": "2C4",
+      "M": "D4-C4",
+      "hermann_mauguin": "^d42'2'",
+      "id": "2D4-C4",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n05",
+      "symbol": "2D_4(C_4)"
+    },
+    {
+      "G": "2D4",
+      "H": "2D2",
+      "M": "D4-D2",
+      "hermann_mauguin": "^d4'22'",
+      "id": "2D4-D2",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n06",
+      "symbol": "2D_4(D_2)"
+    },
+    {
+      "G": "2D6",
+      "H": "2D3",
+      "M": "D6-D3",
+      "hermann_mauguin": "^d6'22'",
+      "id": "2D6-D3",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n09",
+      "symbol": "2D_6(D_3)"
+    },
+    {
+      "G": "2D2h",
+      "M": "D2h-1p",
+      "hermann_mauguin": "^dmmm1'",
+      "id": "2D2h-1p",
+      "kind": "preimage",
+      "magnetic_type": "II",
+      "symbol": "2D_2h1'"
+    },
+    {
+      "G": "2D2h",
+      "H": "2D2",
+      "M": "D2h-D2",
+      "hermann_mauguin": "^dm'm'm'",
+      "id": "2D2h-D2",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n11",
+      "symbol": "2D_2h(D_2)"
+    },
+    {
+      "G": "2D2h",
+      "H": "2C2h",
+      "M": "D2h-C2h",
+      "hermann_mauguin": "^dm'm'm",
+      "id": "2D2h-C2h",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n12",
+      "symbol": "2D_2h(C_2h)"
+    },
+    {
+      "G": "2D2h",
+      "H": "2C2v",
+      "M": "D2h-C2v",
+      "hermann_mauguin": "^dm'mm",
+      "id": "2D2h-C2v",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n13",
+      "symbol": "2D_2h(C_2v)"
+    },
+    {
+      "G": "2D4h",
+      "M": "D4h-1p",
+      "hermann_mauguin": "^d4/mmm1'",
+      "id": "2D4h-1p",
+      "kind": "preimage",
+      "magnetic_type": "II",
+      "symbol": "2D_4h1'"
+    },
+    {
+      "G": "2D4h",
+      "H": "2D4",
+      "M": "D4h-D4",
+      "hermann_mauguin": "^d4/m'm'm'",
+      "id": "2D4h-D4",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n22",
+      "symbol": "2D_4h(D_4)"
+    },
+    {
+      "G": "2D4h",
+      "H": "2C4h",
+      "M": "D4h-C4h",
+      "hermann_mauguin": "^d4/mm'm'",
+      "id": "2D4h-C4h",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n23",
+      "symbol": "2D_4h(C_4h)"
+    },
+    {
+      "G": "2D4h",
+      "H": "2C4v",
+      "M": "D4h-C4v",
+      "hermann_mauguin": "^d4/m'mm",
+      "id": "2D4h-C4v",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n24",
+      "symbol": "2D_4h(C_4v)"
+    },
+    {
+      "G": "2D4h",
+      "H": "2D2h",
+      "M": "D4h-D2h",
+      "hermann_mauguin": "^d4'/mm'm",
+      "id": "2D4h-D2h",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n25",
+      "symbol": "2D_4h(D_2h)"
+    },
+    {
+      "G": "2D4h",
+      "H": "2D2d",
+      "M": "D4h-D2d",
+      "hermann_mauguin": "^d4'/m'm'm",
+      "id": "2D4h-D2d",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n26",
+      "symbol": "2D_4h(D_2d)"
+    },
+    {
+      "G": "2Th",
+      "H": "2T",
+      "M": "Th-T",
+      "hermann_mauguin": "^dm'-3'",
+      "id": "2Th-T",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n16",
+      "symbol": "2T_h(T)"
+    },
+    {
+      "G": "2O",
+      "M": "O-1p",
+      "hermann_mauguin": "^d4321'",
+      "id": "2O-1p",
+      "kind": "preimage",
+      "magnetic_type": "II",
+      "symbol": "2O1'"
+    },
+    {
+      "G": "2O",
+      "H": "2T",
+      "M": "O-T",
+      "hermann_mauguin": "^d4'32'",
+      "id": "2O-T",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n11",
+      "symbol": "2O(T)"
+    },
+    {
+      "G": "2Oh",
+      "M": "Oh-1p",
+      "hermann_mauguin": "^dm-3m1'",
+      "id": "2Oh-1p",
+      "kind": "preimage",
+      "magnetic_type": "II",
+      "symbol": "2O_h1'"
+    },
+    {
+      "G": "2Oh",
+      "H": "2O",
+      "M": "Oh-O",
+      "hermann_mauguin": "^dm'-3'm'",
+      "id": "2Oh-O",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n35",
+      "symbol": "2O_h(O)"
+    },
+    {
+      "G": "2Oh",
+      "H": "2Th",
+      "M": "Oh-Th",
+      "hermann_mauguin": "^dm-3m'",
+      "id": "2Oh-Th",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n36",
+      "symbol": "2O_h(T_h)"
+    },
+    {
+      "G": "2Oh",
+      "H": "2Td",
+      "M": "Oh-Td",
+      "hermann_mauguin": "^dm'-3'm",
+      "id": "2Oh-Td",
+      "kind": "preimage",
+      "magnetic_type": "III",
+      "node": "n37",
+      "symbol": "2O_h(T_d)"
+    }
+  ],
+  "schema": "point-group-atlas/magnetic-double/groups/1"
+}

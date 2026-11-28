@@ -1,6 +1,6 @@
 """The records stage of the two magnetic catalogues, magnetic/ and magnetic-double/: the records of
 names.MAGNETIC_NAMES (magnetic/CONVENTIONS.md sections 30 to 37) in data/json/, then
-data/magnetic_groups.json; the catalogue magnetic-double has none so far.  This module makes the
+data/magnetic_groups.json; those of the catalogue magnetic-double are drecords.py's.  This module makes the
 records of the finite groups, and continuous.py those of the continuous ones.
 
 A record of magnetic type III, <G>-<H>, stores what no record of the point groups holds: its
@@ -293,7 +293,11 @@ def invariants(M, img):
 
 
 def run(args):
-    """Write the records of the catalogue being built, then data/magnetic_groups.json."""
+    """Write the records of the catalogue being built, then data/magnetic_groups.json; those of magnetic-double by
+    drecords.py."""
+    if names.CATALOGUE == "magnetic-double":
+        from . import drecords
+        return drecords.run(args)
     stems = names.catalogue_names()
     if not stems:
         print("%s: no records" % names.CATALOGUE)

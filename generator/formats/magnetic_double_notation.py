@@ -1,0 +1,170 @@
+r"""The notation of the Magnetic double catalogue: the records of Rotation's registry (notation.py) that the Magnetic
+catalogue uses, the records of the Magnetic catalogue (magnetic_notation.MAGNETIC), the records of the Double catalogue
+that the spinor corepresentations need (the parent Pin^-(3), the preimages, the bar of an element, the spinor irreps, the
+bits of a section), and the records of this catalogue, added through notation.extend().  records() is the registry of a
+build of the catalogue magnetic-double; the formats stage makes it the registry (notation.activate) before it renders the
+catalogue's conventions.
+
+The files of conventions are numbered as one, so a record keeps the section of the conventions that defines it, in
+whichever file: a record of Magnetic defined in section 32.1 is defined there for this catalogue too.  The records whose
+scope is the sections of the conventions of Magnetic or of Double hold in this catalogue's sections (40 to 49) as well,
+and those local to the parts of a document hold in the parts of this catalogue's documents, which have the same keys.
+"""
+from . import double_notation as DN
+from . import magnetic_notation as MN
+from . import notation as N
+
+S = N.entry
+H = N.entry
+# The sections of the conventions of this catalogue, 40 to 49.
+SECTIONS = tuple("conventions|conv:%d|" % n for n in range(40, 50))
+# The parts of the documents of this catalogue (magnetic_double_latex.PARTS).
+PARTS = ("identification", "elements", "irreps", "character_table", "corep_matrices", "symmetrized_powers", "fusion",
+         "clebsch_gordan", "subgroups", "subduction", "subduction_parent")
+DOCUMENTS = tuple("*|%s|" % k for k in ("title",) + PARTS)
+LOCAL = SECTIONS + DOCUMENTS
+
+# The records of Double that the documents and conventions of this catalogue use.
+FROM_DOUBLE = ("group.pin.minus", "group.preimage", "mark.bar", "mark.section.second", "mark.double",
+               "irrep.spinor.a", "irrep.spinor.e", "irrep.spinor.g", "irrep.spinor.i", "function.section",
+               "group.abstract.quaternion", "group.abstract.sl", "group.su2", "matrix.wigner",
+               "abbreviation.parent.su2")
+# The records of Rotation that this catalogue uses beyond those of Magnetic.
+USED_MORE = ("group.su2", "matrix.wigner", "group.abstract.dihedral", "group.abstract.cyclic", "relation.semidirect")
+
+MAGNETIC_DOUBLE = (
+    S("group.parent.md", "group", r"\grp{Pin^{-}(3)1'}",
+      r"the parent: the elements of $\grp{Pin^{-}(3)}$ and their products with time reversal $\varTheta$, of "
+      r"square $\elt{\barred{E}}$", r"\grp{Pin^{-}(3)1'}", defined=("conv:40.1",)),
+    S("matrix.reversal.kets", "matrix", r"U_{\varTheta}",
+      r"the matrix of time reversal on the kets $m = J, \dots, -J$", r"U_{\varTheta}", r"U_{\varTheta}^{*}",
+      r"U_{\varTheta}^{-#}", scope=SECTIONS, defined=("conv:41.1",)),
+    S("local.spin.alphabeta", "local", r"\alpha, \beta",
+      r"the two spin kets of a cited work", r"\alpha", r"\beta", r"\alpha^{*}", r"\beta^{*}",
+      scope=("conventions|conv:41|",), defined=("conv:41.1",)),
+    S("element.label", "element", r"\elt{x}",
+      r"an element of $\grp{Pin^{-}(3)}$, the label of an element $(\elt{x}, t)$ of the parent, with $\elt{y}$ a "
+      r"second one", "x", "y", "x^{#}", "x^{-#}", scope=LOCAL, defined=("conv:40.2", "part:elements")),
+    S("element.antiunitary.any", "element", r"\elt{b}",
+      r"an antiunitary element of the group, in the sum of the indicator", "b", "b^{#}", scope=SECTIONS,
+      defined=("conv:42.1",)),
+    S("group.abstract.quasidihedral", "group", r"\grp{QD_{\mathnormal{n}}}", r"the quasidihedral group of order $n$",
+      r"\grp{QD_{#}}", r"\grp{QD_{\mathnormal{n}}}", defined=("conv:40.5",)),
+    N.entry("group.abstract.gl", "group", r"\grp{GL}(2, #1)",
+            r"the group of the invertible $2 \times 2$ matrices over the field of 3 elements",
+            command=r"\GL[1]{\grp{GL}(2,#1)}", defined="conv:40.5", data_field="group.abstract_type",
+            pattern=r"\GL{<integer:3>}"),
+    H("head.order.element", "head", "ord", "the order of an element", "ord", defined=("part:elements", "conv:40.2")),
+    H("head.inverse.class", "head", "inverse", "the class of the inverses of the elements of a class", "inverse",
+      defined=("part:elements", "conv:40.2")),
+    H("head.square.class", "head", "square", "the class of the squares of the elements of a class", "square",
+      defined=("part:elements", "conv:40.2")),
+    H("head.ambivalent", "head", "ambivalent", "whether each element of a class is conjugate to its inverse",
+      "ambivalent", defined=("part:elements", "conv:40.2")),
+    S("index.label.t", "index", "t",
+      r"the label of an element $(\elt{x}, t)$ of the parent: 0 for a unitary element, 1 for an antiunitary one, with "
+      r"$u$ a second one", "t", "u", scope=LOCAL, defined=("conv:40.2", "part:elements")),
+)
+
+
+# The places of the conventions of Double and Magnetic that this catalogue's sections take up: a record of theirs that
+# this catalogue uses is defined where its own sections define the object again (the lint reads only the headings of
+# the conventions of the point groups and of this catalogue).
+PLACES = {"conv:20": "conv:40.1", "conv:20.1": "conv:40.1", "conv:20.2": "conv:40.3", "conv:20.4": "conv:40.5",
+          "conv:21": "conv:40.1", "conv:21.2": "conv:40.2", "conv:22": "conv:40.2", "conv:23": "conv:42.3",
+          "conv:23.1": "conv:42.1", "conv:23.2": "conv:42.3", "conv:23.3": "conv:42.2", "conv:24": "conv:46",
+          "conv:25": "conv:44.2", "conv:25.1": "conv:44.2", "conv:26": "conv:41.1", "conv:26.1": "conv:41.1",
+          "conv:27": "conv:47", "conv:28": "conv:48", "conv:28.1": "conv:48",
+          "conv:30": "conv:40", "conv:30.1": "conv:40.1", "conv:30.2": "conv:40.3", "conv:30.4": "conv:40.5",
+          "conv:31.1": "conv:41.1", "conv:32": "conv:42", "conv:32.1": "conv:42.1", "conv:32.2": "conv:42.2",
+          "conv:32.3": "conv:42.3", "conv:33": "conv:43", "conv:33.1": "conv:44.1", "conv:34": "conv:45",
+          "conv:36": "conv:48", "conv:38": "conv:46", "conv:38.1": "conv:46", "conv:38.2": "conv:46"}
+# The records of Magnetic and Double read with this catalogue's meaning.
+MEANING = {
+    "group.magnetic": r"a magnetic point group, a closed subgroup of the parent $\grp{O(3)1'}$, whose preimage a record "
+                      r"of this catalogue holds",
+    "group.magnetic.gray": r"the preimage $\grp{2G1'}$ of a group $\grp{G1'}$ of magnetic type II, and the parent "
+                           r"$\grp{Pin^{-}(3)1'}$",
+    "group.magnetic.blackwhite": r"the preimage $\grp{2G}(\grp{H}) = \grp{2H} \cup \varTheta(\grp{2G} \setminus \grp{2H})$ "
+                                 r"of a group $\grp{G}(\grp{H})$ of magnetic type III",
+    "element.antiunitary": r"the antiunitary representative of the record: $\varTheta$ in magnetic type II, and in "
+                           r"magnetic type III the antiunitary element whose label is the canonical lift of the "
+                           r"representative of $\grp{M}$",
+    "irrep.conjugate.antiunitary": r"the conjugate irrep of a spinor irrep $\Lambda$, of matrices "
+                                   r"$D^{\Lambda}(\elt{a}\elt{h}\elt{a}^{-1})^{*}$",
+    "index.indicator.magnetic": r"the indicator of a spinor irrep of $\grp{2H}$: $+1$, $-1$ or $0$ in the cases (a), (b) "
+                                r"and (c)",
+}
+
+
+# The records whose place in this catalogue's conventions is set here.
+DEFINED = {"function.section": ("conv:47",), "group.su2": ("conv:41.1",)}
+
+
+def _placed(r):
+    """A record of Double or Magnetic defined at this catalogue's places (PLACES); places of a document stay."""
+    defined = tuple(dict.fromkeys(PLACES.get(d, d) if d.startswith("conv:") and int(d[5:].split(".")[0]) >= 20 else d
+                                  for d in r.defined
+                                  if not (d.startswith("conv:") and int(d[5:].split(".")[0]) >= 20 and d not in PLACES)))
+    out = r._replace(defined=DEFINED.get(r.id, defined or r.defined))
+    if r.id in MEANING:
+        out = out._replace(meaning=MEANING[r.id])
+    return out
+
+
+def _widened(r):
+    """A record of Magnetic or Double whose scope names the sections of their conventions or the parts of their
+    documents, with this catalogue's sections and parts added."""
+    if not isinstance(r.scope, tuple):
+        return r
+    scope = r.scope
+    if any(s.startswith("conventions|conv:") for s in scope):
+        scope = scope + SECTIONS
+    if any(s.startswith("*|") for s in scope):
+        scope = scope + DOCUMENTS
+    return r._replace(scope=tuple(dict.fromkeys(scope)))
+
+
+# The records that no document or conventions of this catalogue uses (lint rule L5), of Rotation's registry and of the
+# catalogues above, left out of its registry and of its index of notation.
+DROP_UNUSED = (
+    'abbreviation.crossing', 'angle.omega', 'angle.phi', 'angle.psi', 'arithmetic.directsum', 'class.rotation.angle',
+    'constant.golden', 'constant.infinity', 'delimiter.bracket', 'element.binary.angle', 'element.mirror.angle',
+    'element.mirror.icosahedral', 'element.power', 'element.rotation.axis', 'element.rotation.z', 'function.delta',
+    'function.multiplicity.corep', 'group.abstract.alternating', 'group.abstract.quaternion', 'group.abstract.sl',
+    'group.abstract.symmetric', 'group.o3', 'group.parent.md', 'group.schoenflies.cinf', 'group.schoenflies.cinfh',
+    'group.schoenflies.cinfv', 'group.schoenflies.dinf', 'group.schoenflies.dinfh', 'group.schoenflies.i',
+    'group.schoenflies.ih', 'group.schoenflies.oh', 'group.so3', 'group.subgroup.point', 'group.timereversal',
+    'head.component', 'head.element', 'head.family.irreps', 'head.index.family', 'head.multipole.electric',
+    'head.multipole.electric.toroidal', 'head.multipole.magnetic', 'head.multipole.magnetic.toroidal',
+    'head.name.property', 'head.parity', 'head.polynomial', 'head.properties', 'head.spaces', 'index.J12', 'index.cube',
+    'index.degree.axial', 'index.family.N', 'index.generating.variable', 'index.rule.k', 'irrep.antiunitary',
+    'irrep.letter.h', 'irrep.so3', 'irrep.spinor.i', 'label.jahn', 'local.component.axial', 'local.component.polar',
+    'local.dummy.g', 'local.dummy.h', 'local.dummy.m', 'local.dummy.n', 'mark.atom', 'matrix.cg.first',
+    'matrix.element', 'matrix.frame', 'operator.cosine', 'operator.determinant', 'operator.intersection',
+    'operator.restriction', 'operator.sine', 'orbifold.cross', 'orbifold.mirror', 'orbifold.order',
+    'punctuation.period', 'relation.greaterequal', 'relation.less', 'relation.unequal', 'set.cell', 'set.complex',
+    'set.quaternion', 'set.real', 'typography.component', 'typography.orbifold', 'vector.any', 'vector.axis',
+    'vector.moment', 'index.degree.polar', 'matrix.wigner', 'matrix.corep.unitary')
+
+
+def records():
+    """The registry of this catalogue."""
+    double = {r.id: r for r in DN.DOUBLE + DN.CONVENTIONS_ONLY}
+    drop = set(DROP_UNUSED)
+    extra = tuple(_placed(_widened(r)) for r in MN.MAGNETIC if r.id not in drop) + tuple(
+        _placed(_widened(double[i])) for i in FROM_DOUBLE if i in double and i not in drop) + tuple(
+        r for r in MAGNETIC_DOUBLE if r.id not in drop)
+    used = (set(MN.USED) | set(USED_MORE)) - drop
+    replace = dict(MN.REPLACE)
+    for key in ("index.J", "index.parity", "irrep.o3", "irrep.so3", "vector.ket", "matrix.wigner", "group.su2",
+                "arithmetic.fraction"):
+        replace[key] = DN.REPLACE[key]
+    base = {r.id: r for r in N.BASE_RECORDS}
+    for key in list(replace):
+        if key in base and "defined" in replace[key]:
+            replace[key] = dict(replace[key], defined=_placed(base[key]._replace(
+                defined=tuple(replace[key]["defined"]))).defined)
+    out, _ = N.extend(extra, drop=tuple(r.id for r in N.BASE_RECORDS if r.id not in used and r.id not in double),
+                      replace={k: v for k, v in replace.items() if k in base and k in used})
+    return out

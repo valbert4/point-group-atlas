@@ -28,9 +28,15 @@ MAGNETIC_CONVENTION_LINE = ("Matrices of elements act on row vectors, a product 
                             "sections 4.3 and 32.2).")
 
 
+# The line of the catalogue magnetic-double, whose corepresentations are those of its conventions' section 42.2.
+MAGNETIC_DOUBLE_CONVENTION_LINE = MAGNETIC_CONVENTION_LINE.replace("32.2", "42.2")
+
+
 def convention_line(catalogue):
     """The second comment line of a literal file of the catalogue."""
     from .. import names
+    if catalogue == "magnetic-double":
+        return MAGNETIC_DOUBLE_CONVENTION_LINE
     return MAGNETIC_CONVENTION_LINE if catalogue in names.MAGNETIC else CONVENTION_LINE
 
 ONE_LINE_WIDTH = 78

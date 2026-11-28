@@ -1,0 +1,274 @@
+"""The records stage of the catalogue magnetic-double/: the records of names.MAGNETIC_DOUBLE_NAMES
+(magnetic-double/CONVENTIONS.md sections 40 to 47) in data/json/, then data/magnetic_double_groups.json.
+
+A record 2<M> of a finite preimage stores what no record of volumes I to III holds: its symbols, magnetic type, the node of
+2H in 2G, its abstract type and identifier where they are not 2G's, its normalizer and centralizer, the representative a,
+the case, indicator, partner and N of each spinor corepresentation, the merged classes, constituents and characters of the
+corepresentation table, the derived values of the antiunitary classes under the law of section 40.2, the signs of 2G's
+classes (magnetic type III), the decompositions of the symmetrized powers and of the products with a spinor factor, their
+Clebsch-Gordan coefficients where they are not volume II's blocks times 1 or i, the multiplicities in D^(J,p) of
+Pin^-(3)1' for half-integer J <= TWOJ_MAX/2, the splitting table of the spinor corepresentations of 2G1' and its subgroup
+lattice.  It names every other value by a pointer: volume III's record M that it covers, 2G and 2H of volume II, the
+spinor irreps of 2H, M's corepresentations (those on which E-bar acts as +1), M's products, the grey N (2G's block).
+
+A section record over a group M of magnetic type III stores its lift bits, the least of its class, and its identification,
+and points to M and to its preimage 2M (section 47)."""
+import itertools
+import os
+
+from .. import names, serialize
+from ..exact.cyclo import Cyc
+from . import pointer
+from . import clebsch_gordan as CGM
+from . import dclebsch_gordan as DCG
+from . import dcoreps as DC
+from . import dlattice as DL
+from . import dpoint as DP
+from . import point as PT
+
+# The multiplicities of the spinor corepresentations in D^(J,p) that the records hold (section 44), 2J <= TWOJ_MAX.
+TWOJ_MAX = 13
+_IDS = {}
+
+
+def _null(reason):
+    return {"reason": reason, "value": None}
+
+
+def identification(stem, M):
+    """abstract_type and gap_smallgroup_id of 2M (GAP, generator/data/magnetic_double_identification.json, computed once
+    from the law of section 40.2), each equal to 2G's a pointer to it."""
+    from ..double.records import o3_notation
+    if not _IDS:
+        _IDS.update(serialize.read_json(names.repository_path(names.MAGNETIC_DOUBLE_IDENTIFICATION_TABLE)))
+    ident = _IDS[stem]
+    order = M.G.n * (2 if M.grey else 1)
+    if ident["gap_smallgroup_id"][0] != order:
+        raise ValueError("%s: GAP's identifier %s is not of the order %d" % (stem, ident["gap_smallgroup_id"], order))
+    out = {"abstract_type": o3_notation(ident["structure_description"]),
+           "gap_smallgroup_id": list(ident["gap_smallgroup_id"])}
+    G2 = M.G.group
+    for k in ("abstract_type", "gap_smallgroup_id"):
+        if out[k] == G2[k]:
+            out[k] = pointer("double", M.G.stem, "/group/" + k)
+    return out
+
+
+def normalizer_centralizer(M):
+    """The normalizer of 2M in Pin^-(3)1', the preimage of M's (volume III), of the same index; its centralizer, the
+    group C(2G)1' (Theta and E-bar are central, so an element commutes with 2M when its part in Pin^-(3) commutes with
+    2G), of index [N(M) : C(M)] [N(2G) : C(2G)] / [N(G) : C(G)] in the normalizer."""
+    n3, c3 = M.M3["group"]["normalizer"], M.M3["group"]["centralizer"]
+    c2 = M.G.group["centralizer"]
+    c1 = M.G.G.group["centralizer"]
+    idx = [c3["normalizer_index"], c2["normalizer_index"], c1["normalizer_index"]]
+    if all(isinstance(x, int) for x in idx):
+        q = idx[0] * idx[1]
+        if q % idx[2]:
+            raise AssertionError("%s: the index of the centralizer is not a whole number" % M.m)
+        ni = q // idx[2]
+    else:
+        ni = _null("continuous-group")
+    return ({"index": n3["index"], "symbol": "2" + n3["symbol"]},
+            {"normalizer_index": ni, "symbol": c2["symbol"] + "1'"})
+
+
+def characters(M, merged, rows):
+    """The character of each spinor corepresentation on each merged class of 2H (section 43)."""
+    from ..exact.cyclo import csum
+    return [[csum([M.H.chi_class(L)[col[0]] for L in row]).to_json() for col in merged] for row in rows]
+
+
+def subduction_corepresentations(M, coreps):
+    """The multiplicity of each spinor corepresentation in D^(J,p) of Pin^-(3)1' restricted to 2M, 2J = 1, 3, ...,
+    TWOJ_MAX, at both parities: the multiplicity of its first irrep in 2H's subduction from Pin^-(3) (volume II), half of it
+    in case (b) (section 44)."""
+    sp = M.H.rec["subduction_parent"]["parities"]
+    out = {"twoJ_max": TWOJ_MAX}
+    for par in ("g", "u"):
+        table = sp[par]["table"]
+        rows = []
+        for k in range((TWOJ_MAX + 1) // 2):
+            row = table[k]
+            entry = {}
+            for L, case, _, partner in coreps:
+                m = row.get(L, 0)
+                if case == "c" and row.get(partner, 0) != m:
+                    raise AssertionError("%s: a decomposition not invariant under the antiunitary half" % M.m)
+                if case == "b":
+                    if m % 2:
+                        raise AssertionError("%s: an odd multiplicity of a case (b) irrep" % M.m)
+                    m //= 2
+                entry[L] = m
+            rows.append(entry)
+        out[par] = rows
+    return out
+
+
+def record(stem):
+    m = stem[1:]
+    M = DC.MagneticDouble(m)
+    g3 = M.M3["group"]
+    grp = {"symbol": "2" + g3["symbol"], "hermann_mauguin": "^d" + g3["hermann_mauguin"],
+           "magnetic_type": g3["magnetic_type"], "cover_of": pointer("magnetic", m),
+           "G": pointer("double", M.G.stem)}
+    if not M.grey:
+        grp.update({"H": pointer("double", M.H.stem), "node": M.node})
+    grp.update(identification(stem, M))
+    grp["normalizer"], grp["centralizer"] = normalizer_centralizer(M)
+    doc = {"schema": names.MAGNETIC_DOUBLE_RECORD_TAG, "group": grp,
+           "unitary_irreps": pointer("double", M.H.stem, "/character_table/irreps"),
+           "vector_corepresentations": pointer("magnetic", m, "/corepresentations"),
+           "vector_products": pointer("magnetic", m, "/fusion")}
+    if not M.grey:
+        doc["representative"] = M.a
+    coreps = M.corepresentations()
+    entries, n_matrices = [], {}
+    for L, case, iota, partner in coreps:
+        e = {"irrep": L, "case": case}
+        if not M.grey:
+            e["indicator"] = iota
+        if case == "c":
+            e["partner"] = partner
+        elif M.grey:
+            path, N = M.grey_N(L)
+            e["N"] = pointer("double", M.G.stem, path)
+            n_matrices[L] = N
+        else:
+            E, Nn = M.intertwiner(L)
+            e["N"] = {"matrix": PT.as_json(E), "N": Nn.to_json()}
+            n_matrices[L] = PT.scal(Cyc.rational(1 / CGM.rational_sqrt(Nn.as_fraction())), E)
+        entries.append(e)
+    doc["corepresentations"] = entries
+    merged = M.merged_classes()
+    rows = [M.constituents(x) for x in coreps]
+    doc["corepresentation_table"] = {"classes": merged, "rows": rows, "characters": characters(M, merged, rows)}
+    doc["antiunitary_classes"] = M.antiunitary_classes()
+    if not M.grey:
+        doc["signs"] = M.signs()
+        doc["splitting"] = M.splitting(coreps)
+    doc["symmetrized_powers"] = M.symmetrized_powers(coreps, M.vector_corepresentations())
+    doc["fusion"], doc["clebsch_gordan"] = DCG.tables(M, coreps, n_matrices)
+    doc["subduction_corepresentations"] = subduction_corepresentations(M, coreps)
+    doc["subgroup_lattice"] = DL.subgroup_lattice(M)
+    return doc
+
+
+# ---------------------------------------------------------------- the sections (section 47)
+def solve_sections(M):
+    """[bit vector over the elements of G] of every section over the type III group M: the bits b(g) with
+    b_g + b_h + c(g, h) + t_g t_h = b_gh over GF(2), c read from 2G's table (the element (g, b) has the index 2k + b)."""
+    G = M.G
+    n = G.n // 2
+    t = [M.t(2 * k) for k in range(n)]
+    piv = {}
+    for g, h in itertools.product(range(n), repeat=2):
+        prod = G.mt[2 * g][2 * h]
+        v = (1 << g) ^ (1 << h) ^ (1 << (prod // 2))
+        rhs = (prod % 2) ^ (t[g] & t[h])
+        while v:
+            k = v.bit_length() - 1
+            if k not in piv:
+                piv[k] = (v, rhs)
+                break
+            q, b = piv[k]
+            v ^= q
+            rhs ^= b
+        if not v and rhs:
+            return []
+    free = [i for i in range(n) if i not in piv]
+    out = []
+    for bits in itertools.product((0, 1), repeat=len(free)):
+        b = sum(x << i for x, i in zip(bits, free))
+        for k, (v, rhs) in sorted(piv.items()):
+            b |= (rhs ^ (bin(v & b).count("1") % 2)) << k
+        vec = tuple((b >> i) & 1 for i in range(n))
+        S = {2 * i + vec[i] for i in range(n)}
+        if any(M.mul(x, y) not in S for x in S for y in S):
+            raise AssertionError("%s: a section that is not closed" % M.m)
+        out.append(vec)
+    return out
+
+
+def half_turn_conjugations(M):
+    """The permutations of 2G's elements by conjugation with the lifts of the half turns about x and z, as SU(2) matrices
+    [[0, -i], [-i, 0]] and diag(-i, i), that carry 2G to itself and keep the labels t (section 47)."""
+    G = M.G
+    i = Cyc.zeta(4)
+    mats = [PT.transpose(PT.matrix(it["matrix"])) for it in G.items]
+    keys = {}
+    for x, u in enumerate(mats):
+        keys[(PT.key(u), G.items[x]["parity"])] = x
+    out = []
+    for q in ([[Cyc.zero(), -i], [-i, Cyc.zero()]], [[-i, Cyc.zero()], [Cyc.zero(), i]]):
+        qd = PT.transpose(PT.conj(q))
+        perm = []
+        for x, u in enumerate(mats):
+            y = keys.get((PT.key(PT.mat_mul(PT.mat_mul(q, u), qd)), G.items[x]["parity"]))
+            if y is None:
+                break
+            perm.append(y)
+        if len(perm) == G.n and all(M.t(x) == M.t(perm[x]) for x in range(G.n)):
+            out.append(perm)
+    return out
+
+
+def section_classes(M):
+    """[least bit vector of each class] of the sections over M, the classes the orbits under half_turn_conjugations: one
+    class over a group with H = C_n, and two with H = S_2n, told apart by the lift of the inversion, which is central;
+    the class with the inversion's bit 0 first."""
+    sols = solve_sections(M)
+    if not sols:
+        return []
+    perms = half_turn_conjugations(M)
+    remaining, classes = set(sols), []
+    while remaining:
+        orbit = {min(remaining)}
+        size = -1
+        while len(orbit) != size:
+            size = len(orbit)
+            for v in list(orbit):
+                S = {2 * k + v[k] for k in range(len(v))}
+                for p in perms:
+                    T = sorted(p[x] for x in S)
+                    orbit.add(tuple(x % 2 for x in T))
+        if not orbit <= set(sols):
+            raise AssertionError("%s: a conjugate of a section is no section" % M.m)
+        remaining -= orbit
+        classes.append(min(orbit))
+    h = M.M3["group"]["H"].split("#")[0].split("/")[1]
+    if len(classes) != (2 if h.startswith("S") else 1):
+        raise AssertionError("%s: %d classes of sections over H = %s" % (M.m, len(classes), h))
+    ki = next((k for k in range(M.G.G.n) if DL._is_inversion(M.G.G, k)), None)
+    if len(classes) == 2 and (ki is None or classes[0][ki] == classes[1][ki]):
+        raise AssertionError("%s: the two classes of sections have one lift of the inversion" % M.m)
+    return sorted(classes, key=lambda v: (v[ki] if ki is not None else 0, v))
+
+
+def section_record(sname):
+    m = sname[:-1] if sname.endswith("b") else sname
+    M = DC.MagneticDouble(m)
+    classes = section_classes(M)
+    k = 1 if sname.endswith("b") else 0
+    g3 = M.M3["group"]
+    suffix = "b" if k else ""
+    return {"schema": names.MAGNETIC_DOUBLE_SECTION_TAG,
+            "group": {"symbol": g3["symbol"] + suffix, "hermann_mauguin": g3["hermann_mauguin"] + suffix,
+                      "magnetic_type": "III", "image": pointer("magnetic", m),
+                      "section_of": pointer(names.CATALOGUE if names.CATALOGUE == "magnetic-double" else
+                                            "magnetic-double", "2" + m)},
+            "elements": {"count": len(classes[k]), "lift_bits": list(classes[k])}}
+
+
+def run(args):
+    """Write the records of the catalogue, then data/magnetic_double_groups.json."""
+    from . import dgroups_file
+    stems = names.catalogue_names()
+    os.makedirs(names.path(names.RECORDS_DIR), exist_ok=True)
+    for stem in stems:
+        rec = record(stem) if stem in names.MAGNETIC_DOUBLE_PREIMAGES else section_record(stem)
+        serialize.write_json(names.record_path(stem), rec)
+        print("wrote", names.relative(names.record_path(stem)), flush=True)
+    dgroups_file.write()
+    print("wrote", names.relative(names.path(dgroups_file.PATH)))
+    return 0

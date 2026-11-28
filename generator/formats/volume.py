@@ -430,9 +430,9 @@ def run(args):
     if names.CATALOGUE == "magnetic":
         from . import magnetic_volume
         return magnetic_volume.run(args)
-    if names.CATALOGUE in names.MAGNETIC:
-        raise SystemExit("volume: the volume of the catalogue %s is not built yet"
-                         % names.CATALOGUE)
+    if names.CATALOGUE == "magnetic-double":
+        from . import magnetic_double_volume
+        return magnetic_double_volume.run(args)
     out = os.path.abspath(args.out or OUT)
     tex, figures = render()
     runs = compile_volume(tex, out, figures)

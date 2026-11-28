@@ -1,0 +1,539 @@
+(* 2D2h-C2v (2D_2h(C_2v)): data/json/2D2h-C2v.json as a Wolfram Language association. *)
+(* Matrices of elements act on row vectors, a product of elements applies its left factor first, and a corepresentation is written in the order of operators (CONVENTIONS.md, sections 4.3 and 42.2). *)
+o3md = <|
+  "antiunitary_classes" -> {
+    <|
+      "ambivalent" -> True,
+      "class" -> "C2p",
+      "element_order" -> 2,
+      "inverse_class" -> "C2p",
+      "power_map" -> "E"
+    |>,
+    <|
+      "ambivalent" -> True,
+      "class" -> "C2pp",
+      "element_order" -> 2,
+      "inverse_class" -> "C2pp",
+      "power_map" -> "E"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "i",
+      "element_order" -> 4,
+      "inverse_class" -> "bi",
+      "power_map" -> "bE"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "bi",
+      "element_order" -> 4,
+      "inverse_class" -> "i",
+      "power_map" -> "bE"
+    |>,
+    <|
+      "ambivalent" -> True,
+      "class" -> "sh",
+      "element_order" -> 2,
+      "inverse_class" -> "sh",
+      "power_map" -> "E"
+    |>
+  },
+  "clebsch_gordan" -> <|
+    "corepresentations" -> {"A1", "A2", "B1", "B2", "E1h"},
+    "kind" -> "table",
+    "products" -> {
+      <|
+        "a" -> "A1",
+        "b" -> "E1h",
+        "couplings" -> {
+          <|
+            "c" -> "E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C2v#/clebsch_gordan/products/0/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "A2",
+        "b" -> "E1h",
+        "couplings" -> {
+          <|
+            "c" -> "E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C2v#/clebsch_gordan/products/1/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "B1",
+        "b" -> "E1h",
+        "couplings" -> {
+          <|
+            "c" -> "E1h",
+            "kappa" -> 1,
+            "phase" -> "i",
+            "pointer" -> "double/2C2v#/clebsch_gordan/products/2/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "B2",
+        "b" -> "E1h",
+        "couplings" -> {
+          <|
+            "c" -> "E1h",
+            "kappa" -> 1,
+            "phase" -> "i",
+            "pointer" -> "double/2C2v#/clebsch_gordan/products/3/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "E1h",
+        "b" -> "E1h",
+        "couplings" -> {
+          <|
+            "c" -> "A1",
+            "kappa" -> 1,
+            "phase" -> "i",
+            "pointer" -> "double/2C2v#/clebsch_gordan/products/4/couplings/0",
+            "separation" -> "unique"
+          |>,
+          <|
+            "c" -> "A2",
+            "kappa" -> 1,
+            "phase" -> "i",
+            "pointer" -> "double/2C2v#/clebsch_gordan/products/4/couplings/1",
+            "separation" -> "unique"
+          |>,
+          <|
+            "c" -> "B1",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C2v#/clebsch_gordan/products/4/couplings/2",
+            "separation" -> "unique"
+          |>,
+          <|
+            "c" -> "B2",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C2v#/clebsch_gordan/products/4/couplings/3",
+            "separation" -> "unique"
+          |>
+        }
+      |>
+    }
+  |>,
+  "corepresentation_table" -> <|
+    "characters" -> {{2, -2, 0, 0, 0}},
+    "classes" -> {{"E"}, {"bE"}, {"C2"}, {"sv"}, {"sd"}},
+    "rows" -> {{"E1h"}}
+  |>,
+  "corepresentations" -> {
+    <|
+      "N" -> <|"N" -> 1, "matrix" -> {{1, 0}, {0, -1}}|>,
+      "case" -> "a",
+      "indicator" -> 1,
+      "irrep" -> "E1h"
+    |>
+  },
+  "fusion" -> <|
+    "corepresentations" -> {"A1", "A2", "B1", "B2", "E1h"},
+    "products" -> {
+      <|
+        "a" -> "A1",
+        "b" -> "E1h",
+        "terms" -> {<|"corepresentation" -> "E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "A2",
+        "b" -> "E1h",
+        "terms" -> {<|"corepresentation" -> "E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "B1",
+        "b" -> "E1h",
+        "terms" -> {<|"corepresentation" -> "E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "B2",
+        "b" -> "E1h",
+        "terms" -> {<|"corepresentation" -> "E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "E1h",
+        "b" -> "E1h",
+        "terms" -> {
+          <|"corepresentation" -> "A1", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "A2", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "B1", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "B2", "multiplicity" -> 1|>
+        }
+      |>
+    }
+  |>,
+  "group" -> <|
+    "G" -> "double/2D2h#",
+    "H" -> "double/2C2v#",
+    "abstract_type" -> "(Z_4 x Z_2) : Z_2",
+    "centralizer" -> <|"normalizer_index" -> 8, "symbol" -> "2C_i1'"|>,
+    "cover_of" -> "magnetic/D2h-C2v#",
+    "gap_smallgroup_id" -> {16, 13},
+    "hermann_mauguin" -> "^dm'mm",
+    "magnetic_type" -> "III",
+    "node" -> "n13",
+    "normalizer" -> <|"index" -> 4, "symbol" -> "2D_4h1'"|>,
+    "symbol" -> "2D_2h(C_2v)"
+  |>,
+  "representative" -> 4,
+  "schema" -> "point-group-atlas/magnetic-double/group/1",
+  "signs" -> {
+    <|"class" -> "E", "elements" -> {0}, "sign" -> 1|>,
+    <|"class" -> "bE", "elements" -> {1}, "sign" -> 1|>,
+    <|"class" -> "C2", "elements" -> {2, 3}, "sign" -> 1|>,
+    <|"class" -> "C2p", "elements" -> {4, 5}, "sign" -> -1|>,
+    <|"class" -> "C2pp", "elements" -> {6, 7}, "sign" -> -1|>,
+    <|"class" -> "i", "elements" -> {8}, "sign" -> -1|>,
+    <|"class" -> "bi", "elements" -> {9}, "sign" -> -1|>,
+    <|"class" -> "sh", "elements" -> {10, 11}, "sign" -> -1|>,
+    <|"class" -> "sv", "elements" -> {12, 13}, "sign" -> 1|>,
+    <|"class" -> "sd", "elements" -> {14, 15}, "sign" -> 1|>
+  },
+  "splitting" -> {
+    <|
+      "irrep" -> "E1hg",
+      "terms" -> {<|"corepresentation" -> "E1h", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "irrep" -> "E1hu",
+      "terms" -> {<|"corepresentation" -> "E1h", "multiplicity" -> 1|>}
+    |>
+  },
+  "subduction_corepresentations" -> <|
+    "g" -> {
+      <|"E1h" -> 1|>,
+      <|"E1h" -> 2|>,
+      <|"E1h" -> 3|>,
+      <|"E1h" -> 4|>,
+      <|"E1h" -> 5|>,
+      <|"E1h" -> 6|>,
+      <|"E1h" -> 7|>
+    },
+    "twoJ_max" -> 13,
+    "u" -> {
+      <|"E1h" -> 1|>,
+      <|"E1h" -> 2|>,
+      <|"E1h" -> 3|>,
+      <|"E1h" -> 4|>,
+      <|"E1h" -> 5|>,
+      <|"E1h" -> 6|>,
+      <|"E1h" -> 7|>
+    }
+  |>,
+  "subgroup_lattice" -> <|
+    "lattice" -> "magnetic/D2h-C2v#/subgroup_lattice",
+    "nodes" -> {
+      <|
+        "centralizer" -> "n19",
+        "class_size" -> 1,
+        "covers" -> {},
+        "id" -> "n00",
+        "kind" -> "section",
+        "magnetic_type" -> "I",
+        "node" -> "n00",
+        "normal" -> True,
+        "normalizer" -> "n19",
+        "order" -> 1,
+        "record" -> "double/C1#",
+        "symbol" -> "C_1"
+      |>,
+      <|
+        "centralizer" -> "n19",
+        "class_size" -> 1,
+        "covers" -> {"n00"},
+        "id" -> "n01",
+        "kind" -> "preimage",
+        "magnetic_type" -> "I",
+        "node" -> "n00",
+        "normal" -> True,
+        "normalizer" -> "n19",
+        "order" -> 2,
+        "record" -> "double/2C1#",
+        "symbol" -> "2C_1"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 2,
+        "covers" -> {"n00"},
+        "id" -> "n02",
+        "kind" -> "section",
+        "magnetic_type" -> "III",
+        "node" -> "n02",
+        "normal" -> False,
+        "normalizer" -> "n15",
+        "order" -> 2,
+        "record" -> "magnetic-double/C2-C1#",
+        "symbol" -> "C_2(C_1)"
+      |>,
+      <|
+        "centralizer" -> "n17",
+        "class_size" -> 2,
+        "covers" -> {"n00"},
+        "id" -> "n03",
+        "kind" -> "section",
+        "magnetic_type" -> "III",
+        "node" -> "n03",
+        "normal" -> False,
+        "normalizer" -> "n17",
+        "order" -> 2,
+        "record" -> "magnetic-double/C2-C1#",
+        "symbol" -> "C_2(C_1)"
+      |>,
+      <|
+        "centralizer" -> "n13",
+        "class_size" -> 2,
+        "covers" -> {"n00"},
+        "id" -> "n04",
+        "kind" -> "section",
+        "magnetic_type" -> "III",
+        "node" -> "n05",
+        "normal" -> False,
+        "normalizer" -> "n13",
+        "order" -> 2,
+        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "symbol" -> "C_1v(C_1)"
+      |>,
+      <|
+        "centralizer" -> "n13",
+        "class_size" -> 1,
+        "covers" -> {"n01"},
+        "id" -> "n05",
+        "kind" -> "preimage",
+        "magnetic_type" -> "I",
+        "node" -> "n01",
+        "normal" -> True,
+        "normalizer" -> "n19",
+        "order" -> 4,
+        "record" -> "double/2C2#",
+        "symbol" -> "2C_2"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {"n01", "n02"},
+        "id" -> "n06",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n02",
+        "normal" -> True,
+        "normalizer" -> "n19",
+        "order" -> 4,
+        "record" -> "magnetic-double/2C2-C1#",
+        "symbol" -> "2C_2(C_1)"
+      |>,
+      <|
+        "centralizer" -> "n17",
+        "class_size" -> 1,
+        "covers" -> {"n01", "n03"},
+        "id" -> "n07",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n03",
+        "normal" -> True,
+        "normalizer" -> "n19",
+        "order" -> 4,
+        "record" -> "magnetic-double/2C2-C1#",
+        "symbol" -> "2C_2(C_1)"
+      |>,
+      <|
+        "centralizer" -> "n19",
+        "class_size" -> 1,
+        "covers" -> {"n01"},
+        "id" -> "n08",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n04",
+        "normal" -> True,
+        "normalizer" -> "n19",
+        "order" -> 4,
+        "record" -> "magnetic-double/2S2-C1#",
+        "symbol" -> "2S_2(C_1)"
+      |>,
+      <|
+        "centralizer" -> "n13",
+        "class_size" -> 1,
+        "covers" -> {"n01", "n04"},
+        "id" -> "n09",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n05",
+        "normal" -> True,
+        "normalizer" -> "n19",
+        "order" -> 4,
+        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "symbol" -> "2C_1v(C_1)"
+      |>,
+      <|
+        "centralizer" -> "n17",
+        "class_size" -> 1,
+        "covers" -> {"n01"},
+        "id" -> "n10",
+        "kind" -> "preimage",
+        "magnetic_type" -> "I",
+        "node" -> "n06",
+        "normal" -> True,
+        "normalizer" -> "n19",
+        "order" -> 4,
+        "record" -> "double/2C1v#",
+        "symbol" -> "2C_1v"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {"n01"},
+        "id" -> "n11",
+        "kind" -> "preimage",
+        "magnetic_type" -> "I",
+        "node" -> "n07",
+        "normal" -> True,
+        "normalizer" -> "n19",
+        "order" -> 4,
+        "record" -> "double/2C1v#",
+        "symbol" -> "2C_1v"
+      |>,
+      <|
+        "centralizer" -> "n08",
+        "class_size" -> 1,
+        "covers" -> {"n05", "n06", "n07"},
+        "id" -> "n12",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n08",
+        "normal" -> True,
+        "normalizer" -> "n19",
+        "order" -> 8,
+        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "symbol" -> "2D_2(C_2)"
+      |>,
+      <|
+        "centralizer" -> "n13",
+        "class_size" -> 1,
+        "covers" -> {"n05", "n08", "n09"},
+        "id" -> "n13",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n09",
+        "normal" -> True,
+        "normalizer" -> "n19",
+        "order" -> 8,
+        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "symbol" -> "2C_2h(C_2)"
+      |>,
+      <|
+        "centralizer" -> "n08",
+        "class_size" -> 1,
+        "covers" -> {"n05", "n10", "n11"},
+        "id" -> "n14",
+        "kind" -> "preimage",
+        "magnetic_type" -> "I",
+        "node" -> "n10",
+        "normal" -> True,
+        "normalizer" -> "n19",
+        "order" -> 8,
+        "record" -> "double/2C2v#",
+        "symbol" -> "2C_2v"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {"n06", "n08", "n11"},
+        "id" -> "n15",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n11",
+        "normal" -> True,
+        "normalizer" -> "n19",
+        "order" -> 8,
+        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "symbol" -> "2C_2h(C_1v)"
+      |>,
+      <|
+        "centralizer" -> "n08",
+        "class_size" -> 1,
+        "covers" -> {"n06", "n09", "n10"},
+        "id" -> "n16",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n12",
+        "normal" -> True,
+        "normalizer" -> "n19",
+        "order" -> 8,
+        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "symbol" -> "2C_2v(C_1v)"
+      |>,
+      <|
+        "centralizer" -> "n17",
+        "class_size" -> 1,
+        "covers" -> {"n07", "n08", "n10"},
+        "id" -> "n17",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n13",
+        "normal" -> True,
+        "normalizer" -> "n19",
+        "order" -> 8,
+        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "symbol" -> "2C_2h(C_1v)"
+      |>,
+      <|
+        "centralizer" -> "n08",
+        "class_size" -> 1,
+        "covers" -> {"n07", "n09", "n11"},
+        "id" -> "n18",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n14",
+        "normal" -> True,
+        "normalizer" -> "n19",
+        "order" -> 8,
+        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "symbol" -> "2C_2v(C_1v)"
+      |>,
+      <|
+        "centralizer" -> "n08",
+        "class_size" -> 1,
+        "covers" -> {"n12", "n13", "n14", "n15", "n16", "n17", "n18"},
+        "id" -> "n19",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n15",
+        "normal" -> True,
+        "normalizer" -> "n19",
+        "order" -> 16,
+        "record" -> "magnetic-double/2D2h-C2v#",
+        "symbol" -> "2D_2h(C_2v)"
+      |>
+    }
+  |>,
+  "symmetrized_powers" -> {
+    <|
+      "antisymmetrized_square" -> {<|"corepresentation" -> "A1", "multiplicity" -> 1|>},
+      "corepresentation" -> "E1h",
+      "symmetrized_cube" -> {<|"corepresentation" -> "E1h", "multiplicity" -> 2|>},
+      "symmetrized_square" -> {
+        <|"corepresentation" -> "A2", "multiplicity" -> 1|>,
+        <|"corepresentation" -> "B1", "multiplicity" -> 1|>,
+        <|"corepresentation" -> "B2", "multiplicity" -> 1|>
+      }
+    |>
+  },
+  "unitary_irreps" -> "double/2C2v#/character_table/irreps",
+  "vector_corepresentations" -> "magnetic/D2h-C2v#/corepresentations",
+  "vector_products" -> "magnetic/D2h-C2v#/fusion"
+|>;

@@ -98,16 +98,23 @@
   },
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "additionalProperties": false,
-  "description": "See CONVENTIONS.md section 18.",
+  "description": "See CONVENTIONS.md section 40.6.",
   "properties": {
     "documents": {
-      "description": "See CONVENTIONS.md section 18.",
-      "maxProperties": 0,
+      "additionalProperties": {
+        "additionalProperties": {
+          "description": "See CONVENTIONS.md section 40.6.",
+          "type": "string"
+        },
+        "description": "See CONVENTIONS.md section 40.6.",
+        "type": "object"
+      },
+      "description": "See CONVENTIONS.md section 40.6.",
       "type": "object"
     },
     "schema": {
       "const": "point-group-atlas/magnetic-double/pdf-numbers/1",
-      "description": "See CONVENTIONS.md section 18."
+      "description": "See CONVENTIONS.md section 40.6."
     }
   },
   "required": [

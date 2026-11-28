@@ -1,0 +1,911 @@
+{
+  "$defs": {
+    "exact": {
+      "description": "An exact value. See CONVENTIONS.md section 8.",
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "f": {
+              "const": "q"
+            },
+            "v": {
+              "items": false,
+              "minItems": 2,
+              "prefixItems": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "minimum": 1,
+                  "type": "integer"
+                }
+              ],
+              "type": "array"
+            }
+          },
+          "required": [
+            "f",
+            "v"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "M": {
+              "minimum": 3,
+              "type": "integer"
+            },
+            "c": {
+              "items": {
+                "items": false,
+                "minItems": 2,
+                "prefixItems": [
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "minimum": 1,
+                    "type": "integer"
+                  }
+                ],
+                "type": "array"
+              },
+              "minItems": 1,
+              "type": "array"
+            },
+            "f": {
+              "const": "cyc"
+            }
+          },
+          "required": [
+            "f",
+            "M",
+            "c"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "null": {
+      "additionalProperties": false,
+      "description": "A structured null. See CONVENTIONS.md section 8.",
+      "properties": {
+        "reason": {
+          "enum": [
+            "continuous-group",
+            "depends-on-the-point",
+            "no-mirror",
+            "not-a-named-shape",
+            "not-a-rational-turn",
+            "not-a-regular-compound",
+            "not-defined-for-family",
+            "not-in-source",
+            "one-class-under-the-rotations",
+            "outside-the-catalogue"
+          ]
+        },
+        "value": {
+          "type": "null"
+        }
+      },
+      "required": [
+        "reason",
+        "value"
+      ],
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "See CONVENTIONS.md section 40.",
+  "properties": {
+    "antiunitary_classes": {
+      "description": "See CONVENTIONS.md section 40.2.",
+      "items": {
+        "additionalProperties": false,
+        "description": "See CONVENTIONS.md section 40.2.",
+        "properties": {
+          "ambivalent": {
+            "description": "See CONVENTIONS.md section 40.2.",
+            "type": "boolean"
+          },
+          "class": {
+            "description": "See CONVENTIONS.md section 40.2.",
+            "type": "string"
+          },
+          "element_order": {
+            "description": "See CONVENTIONS.md section 40.2.",
+            "type": "integer"
+          },
+          "inverse_class": {
+            "description": "See CONVENTIONS.md section 40.2.",
+            "type": "string"
+          },
+          "power_map": {
+            "description": "See CONVENTIONS.md section 40.2.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "ambivalent",
+          "class",
+          "element_order",
+          "inverse_class",
+          "power_map"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "clebsch_gordan": {
+      "additionalProperties": false,
+      "description": "See CONVENTIONS.md section 46.",
+      "properties": {
+        "corepresentations": {
+          "description": "See CONVENTIONS.md section 46.",
+          "items": {
+            "description": "See CONVENTIONS.md section 46.",
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "kind": {
+          "description": "See CONVENTIONS.md section 46.",
+          "type": "string"
+        },
+        "products": {
+          "description": "See CONVENTIONS.md section 46.",
+          "items": {
+            "additionalProperties": false,
+            "description": "See CONVENTIONS.md section 46.",
+            "properties": {
+              "a": {
+                "description": "See CONVENTIONS.md section 46.",
+                "type": "string"
+              },
+              "b": {
+                "description": "See CONVENTIONS.md section 46.",
+                "type": "string"
+              },
+              "couplings": {
+                "description": "See CONVENTIONS.md section 46.",
+                "items": {
+                  "additionalProperties": false,
+                  "description": "See CONVENTIONS.md section 46.",
+                  "properties": {
+                    "N": {
+                      "$ref": "#/$defs/exact",
+                      "description": "See CONVENTIONS.md section 46."
+                    },
+                    "c": {
+                      "description": "See CONVENTIONS.md section 46.",
+                      "type": "string"
+                    },
+                    "kappa": {
+                      "description": "See CONVENTIONS.md section 46.",
+                      "type": "integer"
+                    },
+                    "parent_twoJ": {
+                      "description": "See CONVENTIONS.md section 46.",
+                      "type": "integer"
+                    },
+                    "partners": {
+                      "description": "See CONVENTIONS.md section 46.",
+                      "items": {
+                        "additionalProperties": false,
+                        "description": "See CONVENTIONS.md section 46.",
+                        "properties": {
+                          "mu": {
+                            "description": "See CONVENTIONS.md section 46.",
+                            "type": "integer"
+                          },
+                          "terms": {
+                            "description": "See CONVENTIONS.md section 46.",
+                            "items": {
+                              "additionalProperties": false,
+                              "description": "See CONVENTIONS.md section 46.",
+                              "properties": {
+                                "e": {
+                                  "$ref": "#/$defs/exact",
+                                  "description": "See CONVENTIONS.md section 46."
+                                },
+                                "i": {
+                                  "description": "See CONVENTIONS.md section 46.",
+                                  "type": "integer"
+                                },
+                                "k": {
+                                  "description": "See CONVENTIONS.md section 46.",
+                                  "type": "integer"
+                                }
+                              },
+                              "required": [
+                                "e",
+                                "i",
+                                "k"
+                              ],
+                              "type": "object"
+                            },
+                            "type": "array"
+                          }
+                        },
+                        "required": [
+                          "mu",
+                          "terms"
+                        ],
+                        "type": "object"
+                      },
+                      "type": "array"
+                    },
+                    "phase": {
+                      "description": "See CONVENTIONS.md section 46.",
+                      "type": "string"
+                    },
+                    "pointer": {
+                      "description": "See CONVENTIONS.md section 46.",
+                      "type": "string"
+                    },
+                    "separation": {
+                      "description": "See CONVENTIONS.md section 46.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "c",
+                    "kappa",
+                    "separation"
+                  ],
+                  "type": "object"
+                },
+                "type": "array"
+              }
+            },
+            "required": [
+              "a",
+              "b",
+              "couplings"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "corepresentations",
+        "kind",
+        "products"
+      ],
+      "type": "object"
+    },
+    "corepresentation_table": {
+      "additionalProperties": false,
+      "description": "See CONVENTIONS.md section 43.",
+      "properties": {
+        "characters": {
+          "description": "See CONVENTIONS.md section 43.",
+          "items": {
+            "description": "See CONVENTIONS.md section 43.",
+            "items": {
+              "$ref": "#/$defs/exact",
+              "description": "See CONVENTIONS.md section 43."
+            },
+            "type": "array"
+          },
+          "type": "array"
+        },
+        "classes": {
+          "description": "See CONVENTIONS.md section 43.",
+          "items": {
+            "description": "See CONVENTIONS.md section 43.",
+            "items": {
+              "description": "See CONVENTIONS.md section 43.",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "type": "array"
+        },
+        "rows": {
+          "description": "See CONVENTIONS.md section 43.",
+          "items": {
+            "description": "See CONVENTIONS.md section 43.",
+            "items": {
+              "description": "See CONVENTIONS.md section 43.",
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "characters",
+        "classes",
+        "rows"
+      ],
+      "type": "object"
+    },
+    "corepresentations": {
+      "description": "See CONVENTIONS.md section 42.1.",
+      "items": {
+        "additionalProperties": false,
+        "description": "See CONVENTIONS.md section 42.1.",
+        "properties": {
+          "N": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "N": {
+                    "$ref": "#/$defs/exact",
+                    "description": "See CONVENTIONS.md section 42.2."
+                  },
+                  "matrix": {
+                    "description": "See CONVENTIONS.md section 42.2.",
+                    "items": {
+                      "description": "See CONVENTIONS.md section 42.2.",
+                      "items": {
+                        "$ref": "#/$defs/exact",
+                        "description": "See CONVENTIONS.md section 42.2."
+                      },
+                      "type": "array"
+                    },
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "N",
+                  "matrix"
+                ],
+                "type": "object"
+              }
+            ],
+            "description": "See CONVENTIONS.md section 42.2."
+          },
+          "case": {
+            "description": "See CONVENTIONS.md section 42.1.",
+            "type": "string"
+          },
+          "indicator": {
+            "description": "See CONVENTIONS.md section 42.1.",
+            "type": "integer"
+          },
+          "irrep": {
+            "description": "See CONVENTIONS.md section 42.1.",
+            "type": "string"
+          },
+          "partner": {
+            "description": "See CONVENTIONS.md section 42.1.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "case",
+          "irrep"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "fusion": {
+      "additionalProperties": false,
+      "description": "See CONVENTIONS.md section 46.",
+      "properties": {
+        "corepresentations": {
+          "description": "See CONVENTIONS.md section 46.",
+          "items": {
+            "description": "See CONVENTIONS.md section 46.",
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "products": {
+          "description": "See CONVENTIONS.md section 46.",
+          "items": {
+            "additionalProperties": false,
+            "description": "See CONVENTIONS.md section 46.",
+            "properties": {
+              "a": {
+                "description": "See CONVENTIONS.md section 46.",
+                "type": "string"
+              },
+              "b": {
+                "description": "See CONVENTIONS.md section 46.",
+                "type": "string"
+              },
+              "terms": {
+                "description": "See CONVENTIONS.md section 46.",
+                "items": {
+                  "additionalProperties": false,
+                  "description": "See CONVENTIONS.md section 46.",
+                  "properties": {
+                    "corepresentation": {
+                      "description": "See CONVENTIONS.md section 46.",
+                      "type": "string"
+                    },
+                    "multiplicity": {
+                      "description": "See CONVENTIONS.md section 46.",
+                      "type": "integer"
+                    }
+                  },
+                  "required": [
+                    "corepresentation",
+                    "multiplicity"
+                  ],
+                  "type": "object"
+                },
+                "type": "array"
+              }
+            },
+            "required": [
+              "a",
+              "b",
+              "terms"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "corepresentations",
+        "products"
+      ],
+      "type": "object"
+    },
+    "group": {
+      "additionalProperties": false,
+      "description": "See CONVENTIONS.md section 40.5.",
+      "properties": {
+        "G": {
+          "description": "See CONVENTIONS.md section 40.5.",
+          "type": "string"
+        },
+        "H": {
+          "description": "See CONVENTIONS.md section 40.5.",
+          "type": "string"
+        },
+        "abstract_type": {
+          "description": "See CONVENTIONS.md section 40.5.",
+          "type": "string"
+        },
+        "centralizer": {
+          "additionalProperties": false,
+          "description": "See CONVENTIONS.md section 40.5.",
+          "properties": {
+            "normalizer_index": {
+              "description": "See CONVENTIONS.md section 40.5.",
+              "type": "integer"
+            },
+            "symbol": {
+              "description": "See CONVENTIONS.md section 40.5.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "normalizer_index",
+            "symbol"
+          ],
+          "type": "object"
+        },
+        "cover_of": {
+          "description": "See CONVENTIONS.md section 40.5.",
+          "type": "string"
+        },
+        "gap_smallgroup_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "items": {
+                "description": "See CONVENTIONS.md section 40.5.",
+                "type": "integer"
+              },
+              "type": "array"
+            }
+          ],
+          "description": "See CONVENTIONS.md section 40.5."
+        },
+        "hermann_mauguin": {
+          "description": "See CONVENTIONS.md section 40.5.",
+          "type": "string"
+        },
+        "magnetic_type": {
+          "description": "See CONVENTIONS.md section 40.5.",
+          "type": "string"
+        },
+        "node": {
+          "description": "See CONVENTIONS.md section 40.5.",
+          "type": "string"
+        },
+        "normalizer": {
+          "additionalProperties": false,
+          "description": "See CONVENTIONS.md section 40.5.",
+          "properties": {
+            "index": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/null"
+                },
+                {
+                  "type": "integer"
+                }
+              ],
+              "description": "See CONVENTIONS.md section 40.5."
+            },
+            "symbol": {
+              "description": "See CONVENTIONS.md section 40.5.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "index",
+            "symbol"
+          ],
+          "type": "object"
+        },
+        "symbol": {
+          "description": "See CONVENTIONS.md section 40.5.",
+          "type": "string"
+        }
+      },
+      "required": [
+        "G",
+        "abstract_type",
+        "centralizer",
+        "cover_of",
+        "gap_smallgroup_id",
+        "hermann_mauguin",
+        "magnetic_type",
+        "normalizer",
+        "symbol"
+      ],
+      "type": "object"
+    },
+    "representative": {
+      "description": "See CONVENTIONS.md section 42.1.",
+      "type": "integer"
+    },
+    "schema": {
+      "const": "point-group-atlas/magnetic-double/group/1",
+      "description": "See CONVENTIONS.md section 40."
+    },
+    "signs": {
+      "description": "See CONVENTIONS.md section 40.2.",
+      "items": {
+        "additionalProperties": false,
+        "description": "See CONVENTIONS.md section 40.2.",
+        "properties": {
+          "class": {
+            "description": "See CONVENTIONS.md section 40.2.",
+            "type": "string"
+          },
+          "elements": {
+            "description": "See CONVENTIONS.md section 40.2.",
+            "items": {
+              "description": "See CONVENTIONS.md section 40.2.",
+              "type": "integer"
+            },
+            "type": "array"
+          },
+          "sign": {
+            "description": "See CONVENTIONS.md section 40.2.",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "class",
+          "elements",
+          "sign"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "splitting": {
+      "description": "See CONVENTIONS.md section 44.1.",
+      "items": {
+        "additionalProperties": false,
+        "description": "See CONVENTIONS.md section 44.1.",
+        "properties": {
+          "irrep": {
+            "description": "See CONVENTIONS.md section 44.1.",
+            "type": "string"
+          },
+          "terms": {
+            "description": "See CONVENTIONS.md section 44.1.",
+            "items": {
+              "additionalProperties": false,
+              "description": "See CONVENTIONS.md section 44.1.",
+              "properties": {
+                "corepresentation": {
+                  "description": "See CONVENTIONS.md section 44.1.",
+                  "type": "string"
+                },
+                "multiplicity": {
+                  "description": "See CONVENTIONS.md section 44.1.",
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "corepresentation",
+                "multiplicity"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "irrep",
+          "terms"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "subduction_corepresentations": {
+      "additionalProperties": false,
+      "description": "See CONVENTIONS.md section 44.2.",
+      "properties": {
+        "g": {
+          "description": "See CONVENTIONS.md section 44.2.",
+          "items": {
+            "additionalProperties": {
+              "description": "See CONVENTIONS.md section 44.2.",
+              "type": "integer"
+            },
+            "description": "See CONVENTIONS.md section 44.2.",
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "twoJ_max": {
+          "description": "See CONVENTIONS.md section 44.2.",
+          "type": "integer"
+        },
+        "u": {
+          "description": "See CONVENTIONS.md section 44.2.",
+          "items": {
+            "additionalProperties": {
+              "description": "See CONVENTIONS.md section 44.2.",
+              "type": "integer"
+            },
+            "description": "See CONVENTIONS.md section 44.2.",
+            "type": "object"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "g",
+        "twoJ_max",
+        "u"
+      ],
+      "type": "object"
+    },
+    "subgroup_lattice": {
+      "additionalProperties": false,
+      "description": "See CONVENTIONS.md section 48.",
+      "properties": {
+        "lattice": {
+          "description": "See CONVENTIONS.md section 48.",
+          "type": "string"
+        },
+        "nodes": {
+          "description": "See CONVENTIONS.md section 48.",
+          "items": {
+            "additionalProperties": false,
+            "description": "See CONVENTIONS.md section 48.",
+            "properties": {
+              "centralizer": {
+                "description": "See CONVENTIONS.md section 48.",
+                "type": "string"
+              },
+              "class_size": {
+                "description": "See CONVENTIONS.md section 48.",
+                "type": "integer"
+              },
+              "covers": {
+                "description": "See CONVENTIONS.md section 48.",
+                "items": {
+                  "description": "See CONVENTIONS.md section 48.",
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "id": {
+                "description": "See CONVENTIONS.md section 48.",
+                "type": "string"
+              },
+              "kind": {
+                "description": "See CONVENTIONS.md section 48.",
+                "type": "string"
+              },
+              "magnetic_type": {
+                "description": "See CONVENTIONS.md section 48.",
+                "type": "string"
+              },
+              "node": {
+                "description": "See CONVENTIONS.md section 48.",
+                "type": "string"
+              },
+              "normal": {
+                "description": "See CONVENTIONS.md section 48.",
+                "type": "boolean"
+              },
+              "normalizer": {
+                "description": "See CONVENTIONS.md section 48.",
+                "type": "string"
+              },
+              "order": {
+                "description": "See CONVENTIONS.md section 48.",
+                "type": "integer"
+              },
+              "record": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/null"
+                  },
+                  {
+                    "type": "string"
+                  }
+                ],
+                "description": "See CONVENTIONS.md section 48."
+              },
+              "symbol": {
+                "description": "See CONVENTIONS.md section 48.",
+                "type": "string"
+              }
+            },
+            "required": [
+              "centralizer",
+              "class_size",
+              "covers",
+              "id",
+              "kind",
+              "magnetic_type",
+              "node",
+              "normal",
+              "normalizer",
+              "order",
+              "record",
+              "symbol"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "lattice",
+        "nodes"
+      ],
+      "type": "object"
+    },
+    "symmetrized_powers": {
+      "description": "See CONVENTIONS.md section 45.",
+      "items": {
+        "additionalProperties": false,
+        "description": "See CONVENTIONS.md section 45.",
+        "properties": {
+          "antisymmetrized_square": {
+            "description": "See CONVENTIONS.md section 45.",
+            "items": {
+              "additionalProperties": false,
+              "description": "See CONVENTIONS.md section 45.",
+              "properties": {
+                "corepresentation": {
+                  "description": "See CONVENTIONS.md section 45.",
+                  "type": "string"
+                },
+                "multiplicity": {
+                  "description": "See CONVENTIONS.md section 45.",
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "corepresentation",
+                "multiplicity"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "corepresentation": {
+            "description": "See CONVENTIONS.md section 45.",
+            "type": "string"
+          },
+          "symmetrized_cube": {
+            "description": "See CONVENTIONS.md section 45.",
+            "items": {
+              "additionalProperties": false,
+              "description": "See CONVENTIONS.md section 45.",
+              "properties": {
+                "corepresentation": {
+                  "description": "See CONVENTIONS.md section 45.",
+                  "type": "string"
+                },
+                "multiplicity": {
+                  "description": "See CONVENTIONS.md section 45.",
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "corepresentation",
+                "multiplicity"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "symmetrized_square": {
+            "description": "See CONVENTIONS.md section 45.",
+            "items": {
+              "additionalProperties": false,
+              "description": "See CONVENTIONS.md section 45.",
+              "properties": {
+                "corepresentation": {
+                  "description": "See CONVENTIONS.md section 45.",
+                  "type": "string"
+                },
+                "multiplicity": {
+                  "description": "See CONVENTIONS.md section 45.",
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "corepresentation",
+                "multiplicity"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "antisymmetrized_square",
+          "corepresentation",
+          "symmetrized_cube",
+          "symmetrized_square"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "unitary_irreps": {
+      "description": "See CONVENTIONS.md section 42.1.",
+      "type": "string"
+    },
+    "vector_corepresentations": {
+      "description": "See CONVENTIONS.md section 42.1.",
+      "type": "string"
+    },
+    "vector_products": {
+      "description": "See CONVENTIONS.md section 46.",
+      "type": "string"
+    }
+  },
+  "required": [
+    "antiunitary_classes",
+    "clebsch_gordan",
+    "corepresentation_table",
+    "corepresentations",
+    "fusion",
+    "group",
+    "schema",
+    "subduction_corepresentations",
+    "subgroup_lattice",
+    "symmetrized_powers",
+    "unitary_irreps",
+    "vector_corepresentations",
+    "vector_products"
+  ],
+  "title": "Point Group Atlas magnetic double point-group record",
+  "type": "object"
+}
