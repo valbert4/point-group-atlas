@@ -402,6 +402,7 @@ o3md = {
         {'case': 'c', 'indicator': 0, 'irrep': '1E1hg', 'partner': '2E1hg'},
         {'case': 'c', 'indicator': 0, 'irrep': '1E1hu', 'partner': '2E1hu'}
     ],
+    'frame': 'magnetic/C4h-C2h#/frame',
     'fusion': {
         'corepresentations': ['Ag', 'Bg', 'Au', 'Bu', '1E1hg', '1E1hu'],
         'products': [
@@ -671,7 +672,7 @@ o3md = {
                 'normal': True,
                 'normalizer': 'n10',
                 'order': 8,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2S4-C2#',
                 'symbol': '2S_4(C_2)'
             },
             {

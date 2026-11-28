@@ -391,6 +391,10 @@
       },
       "type": "array"
     },
+    "frame": {
+      "description": "See CONVENTIONS.md section 40.4.",
+      "type": "string"
+    },
     "fusion": {
       "additionalProperties": false,
       "description": "See CONVENTIONS.md section 46.",
@@ -748,15 +752,8 @@
                 "type": "integer"
               },
               "record": {
-                "anyOf": [
-                  {
-                    "$ref": "#/$defs/null"
-                  },
-                  {
-                    "type": "string"
-                  }
-                ],
-                "description": "See CONVENTIONS.md section 48."
+                "description": "See CONVENTIONS.md section 48.",
+                "type": "string"
               },
               "symbol": {
                 "description": "See CONVENTIONS.md section 48.",

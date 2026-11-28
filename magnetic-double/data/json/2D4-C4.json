@@ -1042,6 +1042,7 @@
       "irrep": "2E3h"
     }
   ],
+  "frame": "magnetic/D4-C4#/frame",
   "fusion": {
     "corepresentations": [
       "A",
@@ -1664,10 +1665,7 @@
         "normal": true,
         "normalizer": "n10",
         "order": 8,
-        "record": {
-          "reason": "outside-the-catalogue",
-          "value": null
-        },
+        "record": "magnetic-double/2D2-C2#",
         "symbol": "2D_2(C_2)"
       },
       {
@@ -1684,10 +1682,7 @@
         "normal": true,
         "normalizer": "n10",
         "order": 8,
-        "record": {
-          "reason": "outside-the-catalogue",
-          "value": null
-        },
+        "record": "magnetic-double/2D2-C2#",
         "symbol": "2D_2(C_2)"
       },
       {

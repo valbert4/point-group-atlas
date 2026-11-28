@@ -271,6 +271,7 @@ o3md = {
         },
         {'case': 'c', 'indicator': 0, 'irrep': '1E1h', 'partner': '2E1h'}
     ],
+    'frame': 'magnetic/S6-C3#/frame',
     'fusion': {
         'corepresentations': ['A', '1E1', 'A3h', '1E1h'],
         'products': [

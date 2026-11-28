@@ -159,6 +159,7 @@ o3md = <|
       "irrep" -> "E1h"
     |>
   },
+  "frame" -> "magnetic/D4-D2#/frame",
   "fusion" -> <|
     "corepresentations" -> {"A", "B1", "B2", "E1h"},
     "products" -> {
@@ -369,7 +370,7 @@ o3md = <|
         "normal" -> True,
         "normalizer" -> "n09",
         "order" -> 8,
-        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "record" -> "magnetic-double/2D2-C2#",
         "symbol" -> "2D_2(C_2)"
       |>,
       <|

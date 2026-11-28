@@ -247,6 +247,7 @@ o3md = <|
       "irrep" -> "2E1h"
     |>
   },
+  "frame" -> "magnetic/D3-C3#/frame",
   "fusion" -> <|
     "corepresentations" -> {"A", "1E1", "2E1", "A3h", "1E1h", "2E1h"},
     "products" -> {
@@ -496,7 +497,7 @@ o3md = <|
         "normal" -> True,
         "normalizer" -> "n09",
         "order" -> 6,
-        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "record" -> "magnetic-double/D3-C3#",
         "symbol" -> "D_3(C_3)"
       |>,
       <|
@@ -510,7 +511,7 @@ o3md = <|
         "normal" -> True,
         "normalizer" -> "n09",
         "order" -> 6,
-        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "record" -> "magnetic-double/D3-C3#",
         "symbol" -> "D_3(C_3)"
       |>,
       <|

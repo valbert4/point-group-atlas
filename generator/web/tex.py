@@ -386,6 +386,14 @@ class Converter:
             self.code -= 1
         return j
 
+    def c_parbox(self, tex, j, out):
+        """\\parbox{width}{body}: the body as text, the width the print layout's (a heading of a table of Clebsch-Gordan
+        blocks wider than the column, representations.coupling_table); the browser wraps the line itself."""
+        _, j = argument(tex, j)
+        body, j = argument(tex, j)
+        out.append(("text", self.inline(body)))
+        return j
+
     def c_symbol(self, tex, j, out):
         code, j = argument(tex, j)
         if code not in SYMBOLS:

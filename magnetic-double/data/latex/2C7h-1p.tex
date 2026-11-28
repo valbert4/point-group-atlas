@@ -1,0 +1,1009 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=-1
+\documentclass[10pt,a4paper]{article}
+\usepackage{cmap}
+\usepackage[margin=1.8cm,headheight=14pt,headsep=10pt]{geometry}
+\usepackage[leqno]{amsmath}
+\usepackage{amssymb,booktabs,longtable,array,ragged2e,multicol,multirow,xcolor,fancyhdr,tikz}
+\definecolor{linkblue}{rgb}{0.08,0.33,0.58}
+\usepackage[colorlinks=true,linkcolor=linkblue,urlcolor=linkblue,citecolor=linkblue,
+  filecolor=linkblue,linktoc=all,pdfborder={0 0 0},bookmarksnumbered=true]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\setcounter{secnumdepth}{2}\setcounter{tocdepth}{2}
+\definecolor{partshade}{gray}{0.9}
+\usepackage{nicefrac}
+\definecolor{parttitle}{HTML}{9B690B}
+\definecolor{parttitlelight}{HTML}{F2A618}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}{-3ex plus -1ex minus -.2ex}%
+  {1.2ex plus .2ex}{\normalfont\large\sffamily\bfseries\color{parttitle}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{-2.5ex plus -1ex minus -.2ex}%
+  {.8ex plus .2ex}{\normalfont\sffamily\bfseries\color{parttitle}}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}{-2ex plus -1ex minus -.2ex}%
+  {.6ex plus .2ex}{\normalfont\small\sffamily\bfseries\color{parttitle}}}
+\renewcommand\paragraph{\@startsection{paragraph}{4}{\z@}{1.5ex plus .5ex minus .2ex}{-1em}%
+  {\normalfont\small\sffamily\bfseries\color{parttitle}}}
+\renewcommand\tagform@[1]{\maketag@@@{\textsf{\bfseries\footnotesize (#1)}}}
+\renewcommand*\l@part[2]{\par\addvspace{1.6ex}\noindent{\sffamily\bfseries #1}\hfill
+  {\sffamily\bfseries #2}\par\nobreak}
+\newcommand\tocnumber{1.8em}
+\newcommand\tocline[4]{\par{\rightskip \tocnumber plus 1fil\relax\parfillskip -\rightskip
+  \noindent\hangindent\dimexpr#1+#2\relax\hspace*{#1}%
+  \@tempdima #2{\sffamily\small #3}\nobreak\leaders\hbox{$\m@th\mkern 4.5mu\hbox{.}%
+  \mkern 4.5mu$}\hfill\nobreak\hbox to \tocnumber{\hfil\sffamily\small #4}\par}}
+\renewcommand*\l@section[2]{\tocline{0em}{2.2em}{#1}{#2}}
+\renewcommand*\l@subsection[2]{\tocline{2.2em}{2.6em}{#1}{#2}}
+\newcommand\contentspage{{\setlength{\columnsep}{24pt}\begin{multicols}{2}\@starttoc{toc}%
+  \end{multicols}}}
+\newcounter{docpart}\@addtoreset{section}{docpart}
+\renewcommand\thesection{\ifnum\value{docpart}>0 \arabic{docpart}.\fi\arabic{section}}
+\renewcommand\theHsection{\arabic{docpart}.\arabic{section}}
+\newcommand\partnumber[1]{#1\enspace}
+\pdfstringdefDisableCommands{\def\partnumber#1{#1 }}
+\newcommand{\partbox}[1]{\par\addvspace{12pt}\refstepcounter{docpart}\phantomsection
+  \addcontentsline{toc}{part}{\protect\partnumber{\thedocpart}#1}%
+  \noindent\colorbox{partshade}{\makebox[%
+  \dimexpr\textwidth-2\fboxsep\relax]{\rule[-6pt]{0pt}{20pt}\Large\sffamily\bfseries%
+  \textcolor{parttitle}{\thedocpart\quad #1}}}\par\nobreak\@nobreaktrue\addvspace{2pt}}
+\newmarks\LTstartmarks\newcount\LTstartcount
+\let\LT@startplain\LT@start
+\def\LT@start{\global\advance\LTstartcount\@ne\LT@startplain
+  \marks\LTstartmarks{\the\LTstartcount}}
+\newmarks\LTgroupmarks
+\newcount\LTspacebreak\LTspacebreak=-1
+\newcount\LTrulebreak\LTrulebreak=-2
+\def\grouprule#1#2{\noalign{\marks\LTgroupmarks{\the\belowrulesep}\nobreak\vskip#1%
+  \vskip\aboverulesep}\multispan\LT@cols\unskip{\leaders\hrule\@height#2\hfill\kern\z@}\cr
+  \noalign{\penalty\LTrulebreak\vskip\belowrulesep\global\@lastruleclass\z@}}
+\def\groupspace#1{\noalign{\marks\LTgroupmarks{\the\dimexpr#1\relax}\penalty\LTspacebreak
+  \vskip#1\global\@lastruleclass\z@}}
+\def\LT@unskips{\unskip\unpenalty\unskip\unpenalty\unskip\unpenalty\unskip\unpenalty}
+\def\LT@groupcut{\ifnum\outputpenalty=\LTrulebreak
+  \setbox\@cclv\vbox{\unvbox\@cclv\setbox\z@\lastbox\LT@unskips}\fi}
+\def\LT@groupjoin{\ifnum\outputpenalty=\LTspacebreak\vskip-\botmarks\LTgroupmarks\relax\fi
+  \ifnum\outputpenalty=\LTrulebreak\vskip-\botmarks\LTgroupmarks\relax\fi}
+\let\LT@outputplain\LT@output
+\def\LT@output{\ifnum\outputpenalty<-\@Mi\LT@outputplain\else
+  \edef\LT@marka{\botmarks\LTstartmarks}\edef\LT@markb{\the\LTstartcount}%
+  \ifx\LT@marka\LT@markb\LT@groupcut\LT@outputplain\LT@groupjoin
+  \else\setbox\LT@head\box\voidb@x\LT@outputplain\fi\fi}
+\makeatother
+\newcommand{\needspace}[1]{\par\penalty-100\begingroup\dimen0=#1\relax\dimen2=\pagegoal
+  \advance\dimen2-\pagetotal\ifdim\dimen0>\dimen2\relax\ifdim\dimen2>0pt\vfil\break\fi\fi
+  \endgroup}
+\numberwithin{equation}{section}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\enspace #1}}
+\renewcommand{\subsectionmark}[1]{}
+\fancyhead[R]{\small\textsc{\rightmark}\quad\thepage}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}}
+\definecolor{atlasI}{HTML}{991A1A}\definecolor{atlasIl}{HTML}{EC6B60}
+\definecolor{atlasII}{HTML}{295A2C}\definecolor{atlasIIl}{HTML}{6C9F6D}
+\definecolor{atlasIII}{HTML}{7A1466}\definecolor{atlasIIIl}{HTML}{D66EBC}
+\definecolor{atlasIV}{HTML}{9B690B}\definecolor{atlasIVl}{HTML}{F2A618}
+\makeatletter
+\newcommand\atlas@full{%
+\fill[atlasIII] (0.0394,0.0163) -- (0.3978,0.0163) arc[start angle=0.668, end angle=13.836, radius=1.3979] -- cycle;
+\fill[atlasI] (-0.0163,0.0394) -- (-0.0163,0.3978) arc[start angle=90.668, end angle=103.836, radius=1.3979] -- cycle;
+\fill[atlasIV] (-0.0394,-0.0163) -- (-0.3978,-0.0163) arc[start angle=-179.332, end angle=-166.164, radius=1.3979] -- cycle;
+\fill[atlasII] (0.0163,-0.0394) -- (0.0163,-0.3978) arc[start angle=-89.332, end angle=-76.164, radius=1.3979] -- cycle;
+\fill[atlasIIIl] (0.0163,0.0394) -- (0.3343,0.3573) arc[start angle=76.164, end angle=89.332, radius=1.3979] -- cycle;
+\fill[atlasIl] (-0.0394,0.0163) -- (-0.3573,0.3343) arc[start angle=166.164, end angle=179.332, radius=1.3979] -- cycle;
+\fill[atlasIVl] (-0.0163,-0.0394) -- (-0.3343,-0.3573) arc[start angle=-103.836, end angle=-90.668, radius=1.3979] -- cycle;
+\fill[atlasIIl] (0.0394,-0.0163) -- (0.3573,-0.3343) arc[start angle=-13.836, end angle=-0.668, radius=1.3979] -- cycle;
+\fill[atlasIIIl] (0.4304,0.0163) -- (0.9598,0.0163) arc[start angle=46.637, end angle=73.849, radius=1.3979] arc[start angle=13.862, end angle=0.653, radius=1.4305] -- cycle;
+\fill[atlasIl] (-0.0163,0.4304) -- (-0.0163,0.9598) arc[start angle=136.637, end angle=163.849, radius=1.3979] arc[start angle=103.862, end angle=90.653, radius=1.4305] -- cycle;
+\fill[atlasIVl] (-0.4304,-0.0163) -- (-0.9598,-0.0163) arc[start angle=-133.363, end angle=-106.151, radius=1.3979] arc[start angle=-166.138, end angle=-179.347, radius=1.4305] -- cycle;
+\fill[atlasIIl] (0.0163,-0.4304) -- (0.0163,-0.9598) arc[start angle=-43.363, end angle=-16.151, radius=1.3979] arc[start angle=-76.138, end angle=-89.347, radius=1.4305] -- cycle;
+\fill[atlasIII] (0.0163,0.4304) arc[start angle=89.347, end angle=76.138, radius=1.4305] arc[start angle=16.151, end angle=43.363, radius=1.3979] -- cycle;
+\fill[atlasI] (-0.4304,0.0163) arc[start angle=179.347, end angle=166.138, radius=1.4305] arc[start angle=106.151, end angle=133.363, radius=1.3979] -- cycle;
+\fill[atlasIV] (-0.0163,-0.4304) arc[start angle=-90.653, end angle=-103.862, radius=1.4305] arc[start angle=-163.849, end angle=-136.637, radius=1.3979] -- cycle;
+\fill[atlasII] (0.4304,-0.0163) arc[start angle=-0.653, end angle=-13.862, radius=1.4305] arc[start angle=-73.849, end angle=-46.637, radius=1.3979] -- cycle;
+\fill[atlasIII] (0.9997,0.0232) arc[start angle=1.329, end angle=44.066, radius=1] -- (0.3973,0.3742) arc[start angle=73.875, end angle=45.664, radius=1.4305] -- cycle;
+\fill[atlasI] (-0.0232,0.9997) arc[start angle=91.329, end angle=134.066, radius=1] -- (-0.3742,0.3973) arc[start angle=163.875, end angle=135.664, radius=1.4305] -- cycle;
+\fill[atlasIV] (-0.9997,-0.0232) arc[start angle=-178.671, end angle=-135.934, radius=1] -- (-0.3973,-0.3742) arc[start angle=-106.125, end angle=-134.336, radius=1.4305] -- cycle;
+\fill[atlasII] (0.0232,-0.9997) arc[start angle=-88.671, end angle=-45.934, radius=1] -- (0.3742,-0.3973) arc[start angle=-16.125, end angle=-44.336, radius=1.4305] -- cycle;
+\fill[atlasIIIl] (0.0232,0.9997) arc[start angle=44.336, end angle=16.125, radius=1.4305] -- (0.6955,0.7185) arc[start angle=45.934, end angle=88.671, radius=1] -- cycle;
+\fill[atlasIl] (-0.9997,0.0232) arc[start angle=134.336, end angle=106.125, radius=1.4305] -- (-0.7185,0.6955) arc[start angle=135.934, end angle=178.671, radius=1] -- cycle;
+\fill[atlasIVl] (-0.0232,-0.9997) arc[start angle=-135.664, end angle=-163.875, radius=1.4305] -- (-0.6955,-0.7185) arc[start angle=-134.066, end angle=-91.329, radius=1] -- cycle;
+\fill[atlasIIl] (0.9997,-0.0232) arc[start angle=-45.664, end angle=-73.875, radius=1.4305] -- (0.7185,-0.6955) arc[start angle=-44.066, end angle=-1.329, radius=1] -- cycle;
+}
+\newcommand\atlas@draw[2]{\begin{tikzpicture}[x=\dimexpr(#1)/2\relax,y=\dimexpr(#1)/2\relax]
+\useasboundingbox (-1,-1) rectangle (1,1);#2\end{tikzpicture}}
+\newcommand\atlas@volume[1]{{%
+\colorlet{atlasI}{parttitle}\colorlet{atlasIl}{parttitlelight}%
+\colorlet{atlasII}{parttitle}\colorlet{atlasIIl}{parttitlelight}%
+\colorlet{atlasIII}{parttitle}\colorlet{atlasIIIl}{parttitlelight}%
+\colorlet{atlasIV}{parttitle}\colorlet{atlasIVl}{parttitlelight}%
+#1}}
+\newcommand\atlasmark[1]{\atlas@draw{#1}{\atlas@full}}
+\newcommand\volumemark[1]{\atlas@volume{\atlasmark{#1}}}
+\makeatother
+\fancypagestyle{opening}{\fancyhf{}\fancyfoot[C]{\small\thepage}%
+  \fancyhead[L]{\smash{\raisebox{-9.5mm}{\volumemark{12mm}}}}}
+\hypersetup{pdftitle={2C7h-1p: Point Group Atlas, volume IV: magnetic double point groups}, pdfsubject={Point Group Atlas magnetic double record 2C7h-1p, schema point-group-atlas/magnetic-double/group/1}}
+\fancyhead[L]{\small $\grp{2C_{7h}1'}$}
+\DeclareMathAlphabet{\mathelt}{OT1}{cmss}{m}{sl}
+\DeclareSymbolFont{eltgreek}{OML}{cmssm}{m}{it}
+\DeclareMathSymbol{\eltsigma}{\mathord}{eltgreek}{"1B}
+\DeclareSymbolFont{eltletters}{OT1}{cmss}{m}{sl}
+\DeclareMathSymbol{g}{\mathalpha}{eltletters}{`g}
+\DeclareMathSymbol{h}{\mathalpha}{eltletters}{`h}
+\DeclareMathSymbol{Q}{\mathalpha}{eltletters}{`Q}
+\DeclareMathSymbol{R}{\mathalpha}{eltletters}{`R}
+\DeclareMathSymbol{\xi}{\mathord}{eltgreek}{"18}
+\newcommand{\eltfont}[1]{{\let\sigma\eltsigma\mathelt{#1}}}
+\newcommand{\grp}[1]{\mathsf{#1}}
+\newcommand{\irr}[1]{\text{\normalfont\scshape #1}}
+\newcommand{\conjpair}[1]{{}^{#1}}
+\newcommand{\cls}[1]{\eltfont{#1}}
+\newcommand{\elt}[1]{\eltfont{#1}}
+\newcommand{\hmname}[1]{#1}
+\newcommand{\ptag}[1]{\mathrm{#1}}
+\newcommand{\dirprod}{\times}
+\newcommand{\sdprod}{\rtimes}
+\newcommand{\nconj}[1]{{\scriptsize$\times#1$}}
+\newcommand{\clsletter}[1]{\,{\scriptsize\color{black!55}#1}}
+\newcommand{\Cyc}[1]{\grp{Z_{#1}}}
+\newcommand{\Dih}[1]{\grp{Dih_{#1}}}
+\newcommand{\iunit}{\mathrm{i}}
+\newcommand{\expe}{\mathrm{e}}
+\newcommand{\goldenratio}{\varphi}
+\newcommand{\rootunity}[1]{\zeta_{#1}}
+\newcommand{\irrJp}[2]{D^{(#1,#2)}}
+\newcommand{\repD}[1]{D^{#1}}
+\newcommand{\irchar}[1]{\chi_{#1}}
+\newcommand{\fsind}{\nu_{\mathrm{FS}}}
+\newcommand{\irrprod}{\otimes}
+\newcommand{\mult}{\kappa}
+\newcommand{\intx}{\mu}
+\newcommand{\cgnorm}{\mathcal{N}}
+\newcommand{\jm}[2]{\bigl\lvert{}^{#1}_{\,#2}\bigr\rangle}
+\newcommand{\prodket}[2]{\lvert {#1}\,{#2}\rangle}
+\newcommand{\sympow}[2]{[#1^{#2}]}
+\newcommand{\altpow}[2]{\{#1^{#2}\}}
+\newcommand{\barred}[1]{\bar{#1}}
+\newcommand{\secondclass}{\mathrm{b}}
+\newcommand{\dmark}{{}^{d}}
+\newcommand{\SL}[1]{\grp{SL}(2,#1)}
+\newcommand{\GL}[1]{\grp{GL}(2,#1)}
+\newcommand{\hairsp}{\mkern1mu}
+\newenvironment{romanlist}{\begin{enumerate}%
+\renewcommand{\labelenumi}{(\roman{enumi})}}%
+  {\end{enumerate}}
+\makeatletter
+\newenvironment{irmatrix}[1]{\null\,\vcenter\bgroup\Let@\restore@math@cr\default@tag
+  \baselineskip8\ex@ \lineskip3\ex@ \lineskiplimit\lineskip
+  \ialign\bgroup\hfil$\m@th\scriptstyle##$\hfil&&\hskip#1\hfil$\m@th\scriptstyle##$\hfil\crcr}%
+  {\crcr\egroup\egroup\,}
+\makeatother
+\newlength{\fillwidth}\newlength{\cellwidth}\newlength{\colwidth}
+\newcommand{\cellmax}[1]{\settowidth{\cellwidth}{#1}%
+  \ifdim\cellwidth>\colwidth\setlength{\colwidth}{\cellwidth}\fi}
+\newcommand{\fillcap}{\ifdim\colwidth<\fillwidth\setlength{\fillwidth}{\colwidth}\fi}
+\newcommand{\signbreak}{\penalty100\relax}
+\begin{document}
+\thispagestyle{opening}
+\begin{center}
+{\LARGE\sffamily\bfseries\color{parttitle}The $\grp{2C_{7h}1'}$ subgroup of $\grp{Pin^{-}(3)1'}$}
+\end{center}
+\contentspage
+\needspace{194pt}
+\partbox{The group}
+\section{Names and structure}\label{s:identification}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.0.1}{0.1}, \href{../../../rotation/CONVENTIONS.pdf\#conv.2}{2}, \href{../../../double/CONVENTIONS.pdf\#conv.20.4}{20.4}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.30.4}{30.4} and \href{../../CONVENTIONS.pdf\#conv.40.5}{40.5}.
+{\small\begin{longtable}{@{}ll@{}}\toprule
+\texttt{symbol} & $\grp{2C_{7h}1'}$\\
+\texttt{magnetic\symbol{95}type} & II\\
+\texttt{cover\symbol{95}of} & \href{../../../magnetic/data/pdf/C7h-1p.pdf}{$\grp{C_{7h}1'}$}\\
+\texttt{G} & \href{../../../double/data/pdf/2C7h.pdf}{$\grp{2C_{7h}}$}\\
+\grouprule{0pt}{\lightrulewidth}
+\texttt{abstract\symbol{95}type} & $\Cyc{28}\dirprod \Cyc{2}$\\
+\texttt{gap\symbol{95}smallgroup\symbol{95}id} & [56, 8]\\
+\grouprule{0pt}{\lightrulewidth}
+\texttt{normalizer} & $\grp{2D_{\infty h}1'}$\\
+\texttt{centralizer} & $\grp{2C_{\infty h}1'}$, index 2 in the normalizer\\
+\grouprule{0pt}{\lightrulewidth}
+\texttt{hermann\symbol{95}mauguin} & $\dmark\hmname{\overline{141}'}$\\
+\bottomrule\end{longtable}}
+The field \texttt{magnetic\symbol{95}type} is II, so $\grp{2C_{7h}1'}$ contains the elements of $\grp{2C_{7h}}$ and their products with time reversal $\varTheta$, whose square is $\elt{\barred{E}}$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.1}{40.1}). The field \texttt{cover\symbol{95}of} names the magnetic group \href{../../../magnetic/data/pdf/C7h-1p.pdf}{$\grp{C_{7h}1'}$} that it covers, and \texttt{G} name the preimages of its groups (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.4}{40.4}). The fields \texttt{normalizer} and \texttt{centralizer} are taken in $\grp{Pin^{-}(3)1'}$. An element of $\grp{2C_{7h}1'}$ acts on vectors, tensors and the functions of the directions as its image in $\grp{C_{7h}1'}$ does (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.5}{40.5}). The document of \href{../../../magnetic/data/pdf/C7h-1p.pdf}{$\grp{C_{7h}1'}$} sets its images, tensor properties, multipoles and invariants.
+\needspace{103pt}
+\section{Symmetry operations}\label{s:elements}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.21}{21}, \href{../../../double/CONVENTIONS.pdf\#conv.22}{22}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.30.1}{30.1} and \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2}.
+\leavevmode\label{n:element.label}\label{n:index.label.t}An element of $\grp{2C_{7h}1'}$ is a pair $(x, t)$ of an element $x$ of $\grp{2C_{7h}}$, its label, and $t = 1$ for an antiunitary element, the product of time reversal and $x$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2}). Two elements multiply as their labels do in the section Symmetry operations of the document of \href{../../../double/data/pdf/2C7h.pdf}{$\grp{2C_{7h}}$}, with the factor $\elt{\barred{E}}$ when both are antiunitary. \label{n:head.order.element}\label{n:head.inverse.class}\label{n:head.square.class}\label{n:head.ambivalent} Each label occurs with both values of $t$. A row is a class of $\grp{2C_{7h}}$. A row gives the order of the antiunitary elements of its labels (ord), the classes of their inverses and of their squares, and whether each of them is conjugate to its inverse (ambivalent). The unitary elements are those of $\grp{2C_{7h}}$.
+{\small\begin{longtable}{@{}lrlll@{\hspace{18pt}}lrlll@{}}\toprule
+class & ord & inverse & square & ambivalent & class & ord & inverse & square & ambivalent\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\cls{E}$ & 4 & $\cls{\barred{E}}$ & $\cls{\barred{E}}$ & no & $\cls{\barred{C}_{7}^{3}}$ & 28 & $\cls{C_{7}^{4}}$ & $\cls{C_{7}^{6}}$ & no\\*
+$\cls{\barred{E}}$ & 4 & $\cls{E}$ & $\cls{\barred{E}}$ & no & $\cls{C_{7}^{4}}$ & 28 & $\cls{\barred{C}_{7}^{3}}$ & $\cls{C_{7}}$ & no\\*
+$\cls{C_{7}}$ & 28 & $\cls{\barred{C}_{7}^{6}}$ & $\cls{\barred{C}_{7}^{2}}$ & no & $\cls{\barred{C}_{7}^{4}}$ & 28 & $\cls{C_{7}^{3}}$ & $\cls{C_{7}}$ & no\\*
+$\cls{\barred{C}_{7}}$ & 28 & $\cls{C_{7}^{6}}$ & $\cls{\barred{C}_{7}^{2}}$ & no & $\cls{C_{7}^{5}}$ & 28 & $\cls{\barred{C}_{7}^{2}}$ & $\cls{C_{7}^{3}}$ & no\\*
+$\cls{C_{7}^{2}}$ & 28 & $\cls{\barred{C}_{7}^{5}}$ & $\cls{C_{7}^{4}}$ & no & $\cls{\barred{C}_{7}^{5}}$ & 28 & $\cls{C_{7}^{2}}$ & $\cls{C_{7}^{3}}$ & no\\*
+$\cls{\barred{C}_{7}^{2}}$ & 28 & $\cls{C_{7}^{5}}$ & $\cls{C_{7}^{4}}$ & no & $\cls{C_{7}^{6}}$ & 28 & $\cls{\barred{C}_{7}}$ & $\cls{\barred{C}_{7}^{5}}$ & no\\*
+$\cls{C_{7}^{3}}$ & 28 & $\cls{\barred{C}_{7}^{4}}$ & $\cls{C_{7}^{6}}$ & no & $\cls{\barred{C}_{7}^{6}}$ & 28 & $\cls{C_{7}}$ & $\cls{\barred{C}_{7}^{5}}$ & no\\
+\grouprule{0pt}{\heavyrulewidth}
+$\cls{\sigma_{h}}$ & 2 & $\cls{\sigma_{h}}$ & $\cls{E}$ & yes & $\cls{\barred{S}_{7}^{3}}$ & 14 & $\cls{S_{7}^{11}}$ & $\cls{\barred{C}_{7}^{6}}$ & no\\*
+$\cls{\barred{\sigma}_{h}}$ & 2 & $\cls{\barred{\sigma}_{h}}$ & $\cls{E}$ & yes & $\cls{S_{7}^{11}}$ & 14 & $\cls{\barred{S}_{7}^{3}}$ & $\cls{\barred{C}_{7}}$ & no\\*
+$\cls{S_{7}}$ & 14 & $\cls{\barred{S}_{7}^{13}}$ & $\cls{C_{7}^{2}}$ & no & $\cls{\barred{S}_{7}^{11}}$ & 14 & $\cls{S_{7}^{3}}$ & $\cls{\barred{C}_{7}}$ & no\\*
+$\cls{\barred{S}_{7}}$ & 14 & $\cls{S_{7}^{13}}$ & $\cls{C_{7}^{2}}$ & no & $\cls{S_{7}^{5}}$ & 14 & $\cls{\barred{S}_{7}^{9}}$ & $\cls{\barred{C}_{7}^{3}}$ & no\\*
+$\cls{S_{7}^{9}}$ & 14 & $\cls{\barred{S}_{7}^{5}}$ & $\cls{\barred{C}_{7}^{4}}$ & no & $\cls{\barred{S}_{7}^{5}}$ & 14 & $\cls{S_{7}^{9}}$ & $\cls{\barred{C}_{7}^{3}}$ & no\\*
+$\cls{\barred{S}_{7}^{9}}$ & 14 & $\cls{S_{7}^{5}}$ & $\cls{\barred{C}_{7}^{4}}$ & no & $\cls{S_{7}^{13}}$ & 14 & $\cls{\barred{S}_{7}}$ & $\cls{C_{7}^{5}}$ & no\\*
+$\cls{S_{7}^{3}}$ & 14 & $\cls{\barred{S}_{7}^{11}}$ & $\cls{\barred{C}_{7}^{6}}$ & no & $\cls{\barred{S}_{7}^{13}}$ & 14 & $\cls{S_{7}}$ & $\cls{C_{7}^{5}}$ & no\\
+\bottomrule\end{longtable}}
+\needspace{171pt}
+\partbox{Representations}
+\section{Irreducible representations}\label{s:irreps}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.7}{7}, \href{../../../double/CONVENTIONS.pdf\#conv.23}{23}, \href{../../CONVENTIONS.pdf\#conv.42.1}{42.1} and \href{../../CONVENTIONS.pdf\#conv.42.3}{42.3}.
+\leavevmode\label{n:irrep.Delta}A row is a spinor irrep $\Lambda$ of $\grp{2C_{7h}}$, the preimage of the subgroup of the unitary elements of $\grp{C_{7h}1'}$, in the order of the section Irreducible representations of the document of \href{../../../double/data/pdf/2C7h.pdf}{$\grp{2C_{7h}}$}. \label{n:index.dimension}\label{n:index.frobenius}\label{n:head.irrep}\label{n:head.reality}\label{n:head.conjugate}A row gives its dimension $d$, its Frobenius--Schur indicator $\fsind$, its reality and its complex conjugate (conjugate, a dash for the others), as in that section. \label{n:head.case.corep}\label{n:head.corep}A row also gives the case of $\Lambda$ and the corepresentation that contains it (corep), named by its irreps. In magnetic type II the indicator of a spinor irrep is $-\fsind$, so a pseudoreal irrep alone is of case (a), two copies of a real irrep form a corepresentation of case (b), and a complex irrep forms one of case (c) with its conjugate.
+\setlength{\emergencystretch}{2em}\par\setlength{\emergencystretch}{0pt}
+{\small\begin{longtable}{@{}lllllll@{}}\toprule
+irrep & $d$ & $\fsind$ & reality & conjugate & case & corep\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irr{e}_{1/2}'$ & 1 & $0$ & complex & $\irr{e}_{1/2}''$ & (c) & $\irr{e}_{1/2}'\,\irr{e}_{1/2}''$\\*
+$\irr{e}_{3/2}'$ & 1 & $0$ & complex & $\irr{e}_{3/2}''$ & (c) & $\irr{e}_{3/2}'\,\irr{e}_{3/2}''$\\
+$\irr{e}_{5/2}'$ & 1 & $0$ & complex & $\irr{e}_{5/2}''$ & (c) & $\irr{e}_{5/2}'\,\irr{e}_{5/2}''$\\
+$\irr{e}_{7/2}'$ & 1 & $0$ & complex & $\irr{e}_{7/2}''$ & (c) & $\irr{e}_{7/2}'\,\irr{e}_{7/2}''$\\
+$\irr{e}_{9/2}'$ & 1 & $0$ & complex & $\irr{e}_{9/2}''$ & (c) & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$\\
+$\irr{e}_{11/2}'$ & 1 & $0$ & complex & $\irr{e}_{11/2}''$ & (c) & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$\\
+$\irr{e}_{13/2}'$ & 1 & $0$ & complex & $\irr{e}_{13/2}''$ & (c) & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\
+$\irr{e}_{1/2}''$ & 1 & $0$ & complex & $\irr{e}_{1/2}'$ & (c) & $\irr{e}_{1/2}'\,\irr{e}_{1/2}''$\\
+$\irr{e}_{3/2}''$ & 1 & $0$ & complex & $\irr{e}_{3/2}'$ & (c) & $\irr{e}_{3/2}'\,\irr{e}_{3/2}''$\\
+$\irr{e}_{5/2}''$ & 1 & $0$ & complex & $\irr{e}_{5/2}'$ & (c) & $\irr{e}_{5/2}'\,\irr{e}_{5/2}''$\\
+$\irr{e}_{7/2}''$ & 1 & $0$ & complex & $\irr{e}_{7/2}'$ & (c) & $\irr{e}_{7/2}'\,\irr{e}_{7/2}''$\\
+$\irr{e}_{9/2}''$ & 1 & $0$ & complex & $\irr{e}_{9/2}'$ & (c) & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$\\
+$\irr{e}_{11/2}''$ & 1 & $0$ & complex & $\irr{e}_{11/2}'$ & (c) & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$\\*
+$\irr{e}_{13/2}''$ & 1 & $0$ & complex & $\irr{e}_{13/2}'$ & (c) & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\
+\bottomrule\end{longtable}}
+\needspace{103pt}
+\section{Corepresentation table}\label{s:character_table}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.22}{22}, \href{../../CONVENTIONS.pdf\#conv.42.3}{42.3} and \href{../../CONVENTIONS.pdf\#conv.43}{43}.
+A row is a spinor corepresentation of $\grp{2C_{7h}1'}$, named by its irreps (section~\ref{s:irreps}). A column is a merged class of $\grp{2C_{7h}}$, the union of a class and of the class of the inverses of its elements. The entry of a row is the character of its corepresentation on the class, the sum of the characters of its irreps. The rows on which $\elt{\barred{E}}$ acts as $+1$ are those of the corepresentation table of \href{../../../magnetic/data/pdf/C7h-1p.pdf}{$\grp{C_{7h}1'}$}, read on the elements over its classes (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.43}{43}).
+{\small\setlength{\tabcolsep}{4pt}{\renewcommand{\arraystretch}{1.3}\begin{longtable}{@{}lcccccccc@{}}\toprule
+$\grp{2C_{7h}1'}$ & $\cls{E}$ & $\cls{\barred{E}}$ & $\cls{C_{7}} \cup \cls{C_{7}^{6}}$ & $\cls{\barred{C}_{7}} \cup \cls{\barred{C}_{7}^{6}}$ & $\cls{C_{7}^{2}} \cup \cls{C_{7}^{5}}$ & $\cls{\barred{C}_{7}^{2}} \cup \cls{\barred{C}_{7}^{5}}$ & $\cls{C_{7}^{3}} \cup \cls{C_{7}^{4}}$ & $\cls{\barred{C}_{7}^{3}} \cup \cls{\barred{C}_{7}^{4}}$\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $2$ & $-2$ & $-2\cos\tfrac{6\pi}{7}$ & $2\cos\tfrac{6\pi}{7}$ & $2\cos\tfrac{2\pi}{7}$ & $-2\cos\tfrac{2\pi}{7}$ & $-2\cos\tfrac{4\pi}{7}$ & $2\cos\tfrac{4\pi}{7}$\\*
+$\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $2$ & $-2$ & $-2\cos\tfrac{4\pi}{7}$ & $2\cos\tfrac{4\pi}{7}$ & $2\cos\tfrac{6\pi}{7}$ & $-2\cos\tfrac{6\pi}{7}$ & $-2\cos\tfrac{2\pi}{7}$ & $2\cos\tfrac{2\pi}{7}$\\*
+$\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $2$ & $-2$ & $-2\cos\tfrac{2\pi}{7}$ & $2\cos\tfrac{2\pi}{7}$ & $2\cos\tfrac{4\pi}{7}$ & $-2\cos\tfrac{4\pi}{7}$ & $-2\cos\tfrac{6\pi}{7}$ & $2\cos\tfrac{6\pi}{7}$\\*
+$\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $2$ & $-2$ & $-2$ & $2$ & $2$ & $-2$ & $-2$ & $2$\\*
+$\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $2$ & $-2$ & $-2\cos\tfrac{2\pi}{7}$ & $2\cos\tfrac{2\pi}{7}$ & $2\cos\tfrac{4\pi}{7}$ & $-2\cos\tfrac{4\pi}{7}$ & $-2\cos\tfrac{6\pi}{7}$ & $2\cos\tfrac{6\pi}{7}$\\*
+$\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $2$ & $-2$ & $-2\cos\tfrac{4\pi}{7}$ & $2\cos\tfrac{4\pi}{7}$ & $2\cos\tfrac{6\pi}{7}$ & $-2\cos\tfrac{6\pi}{7}$ & $-2\cos\tfrac{2\pi}{7}$ & $2\cos\tfrac{2\pi}{7}$\\*
+$\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $2$ & $-2$ & $-2\cos\tfrac{6\pi}{7}$ & $2\cos\tfrac{6\pi}{7}$ & $2\cos\tfrac{2\pi}{7}$ & $-2\cos\tfrac{2\pi}{7}$ & $-2\cos\tfrac{4\pi}{7}$ & $2\cos\tfrac{4\pi}{7}$\\
+\bottomrule\end{longtable}}}
+{\small\setlength{\tabcolsep}{4pt}{\renewcommand{\arraystretch}{1.3}\begin{longtable}{@{}lccccccc@{}}\toprule
+$\grp{2C_{7h}1'}$ & $\cls{\sigma_{h}} \cup \cls{\barred{\sigma}_{h}}$ & $\cls{S_{7}} \cup \cls{S_{7}^{13}}$ & $\cls{\barred{S}_{7}} \cup \cls{\barred{S}_{7}^{13}}$ & $\cls{S_{7}^{9}} \cup \cls{S_{7}^{5}}$ & $\cls{\barred{S}_{7}^{9}} \cup \cls{\barred{S}_{7}^{5}}$ & $\cls{S_{7}^{3}} \cup \cls{S_{7}^{11}}$ & $\cls{\barred{S}_{7}^{3}} \cup \cls{\barred{S}_{7}^{11}}$\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $0$ & $2\sin\tfrac{6\pi}{7}$ & $-2\sin\tfrac{6\pi}{7}$ & $2\sin\tfrac{2\pi}{7}$ & $-2\sin\tfrac{2\pi}{7}$ & $2\sin\tfrac{4\pi}{7}$ & $-2\sin\tfrac{4\pi}{7}$\\*
+$\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $0$ & $-2\sin\tfrac{4\pi}{7}$ & $2\sin\tfrac{4\pi}{7}$ & $-2\sin\tfrac{6\pi}{7}$ & $2\sin\tfrac{6\pi}{7}$ & $2\sin\tfrac{2\pi}{7}$ & $-2\sin\tfrac{2\pi}{7}$\\*
+$\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $0$ & $2\sin\tfrac{2\pi}{7}$ & $-2\sin\tfrac{2\pi}{7}$ & $-2\sin\tfrac{4\pi}{7}$ & $2\sin\tfrac{4\pi}{7}$ & $2\sin\tfrac{6\pi}{7}$ & $-2\sin\tfrac{6\pi}{7}$\\*
+$\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $0$ & $0$ & $0$ & $0$ & $0$ & $0$ & $0$\\*
+$\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $0$ & $-2\sin\tfrac{2\pi}{7}$ & $2\sin\tfrac{2\pi}{7}$ & $2\sin\tfrac{4\pi}{7}$ & $-2\sin\tfrac{4\pi}{7}$ & $-2\sin\tfrac{6\pi}{7}$ & $2\sin\tfrac{6\pi}{7}$\\*
+$\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $0$ & $2\sin\tfrac{4\pi}{7}$ & $-2\sin\tfrac{4\pi}{7}$ & $2\sin\tfrac{6\pi}{7}$ & $-2\sin\tfrac{6\pi}{7}$ & $-2\sin\tfrac{2\pi}{7}$ & $2\sin\tfrac{2\pi}{7}$\\*
+$\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $0$ & $-2\sin\tfrac{6\pi}{7}$ & $2\sin\tfrac{6\pi}{7}$ & $-2\sin\tfrac{2\pi}{7}$ & $2\sin\tfrac{2\pi}{7}$ & $-2\sin\tfrac{4\pi}{7}$ & $2\sin\tfrac{4\pi}{7}$\\
+\bottomrule\end{longtable}}}
+\needspace{103pt}
+\section{Corepresentation matrices}\label{s:corep_matrices}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.23.3}{23.3} and \href{../../CONVENTIONS.pdf\#conv.42.2}{42.2}.
+A unitary element $h$ acts in a spinor corepresentation $\mathcal{D}$ by the transposes $D^{\Lambda}(h)^{\top}$ of the matrices of its irreps $\Lambda$ (the section Representation matrices of the document of \href{../../../double/data/pdf/2C7h.pdf}{$\grp{2C_{7h}}$}). The representative $\elt{a} = \varTheta$ acts by a unitary matrix times the complex conjugation $K$.
+In case (a), $\mathcal{D}(\elt{a}) = NK$. In case (b), $\mathcal{D}(\elt{a}) = \left(\begin{smallmatrix} 0 & N \\ -N & 0 \end{smallmatrix}\right) K$. In case (c), $\mathcal{D}(\elt{a}) = \left(\begin{smallmatrix} 0 & D^{\Lambda}(\elt{a}^2)^{\top} \\ 1 & 0 \end{smallmatrix}\right) K$, with $\elt{a}^2 = \elt{\barred{E}}$, so that $D^{\Lambda}(\elt{a}^2)^{\top} = -1$, and no matrix $N$.
+In magnetic type II, $N$ is $\sqrt{d}$ times the block of $\Lambda \irrprod \Lambda$ into the trivial irrep of the section Clebsch--Gordan coefficients of the document of \href{../../../double/data/pdf/2C7h.pdf}{$\grp{2C_{7h}}$}, with row $(\intx_1, \intx_2)$ of the block as row $\intx_1$ and column $\intx_2$ of $N$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.42.2}{42.2}). The blocks of the bases at half-integer $J$ in that document are adapted to this matrix.
+Where a function moves with the points (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../../rotation/CONVENTIONS.pdf\#conv.4.3}{4.3}), the corepresentation on the same kets is the complex conjugate of $\mathcal{D}$: a unitary element $h$ acts by $D^{\Lambda}(h)^{\dagger}$, and $N^{*}$ replaces $N$.
+A row is a spinor corepresentation, by its irreps. A row gives its case and its matrix $N$ (a dash in case (c)).
+{\small\begin{longtable}{@{}lll@{}}\toprule
+corep & case & $N$\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & (c) & ---\\*
+$\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & (c) & ---\\*
+$\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & (c) & ---\\*
+$\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & (c) & ---\\*
+$\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & (c) & ---\\*
+$\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & (c) & ---\\*
+$\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & (c) & ---\\
+\bottomrule\end{longtable}}
+\needspace{219pt}
+\section{Symmetrized powers}\label{s:symmetrized_powers}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../magnetic/CONVENTIONS.pdf\#conv.34}{34}, \href{../../CONVENTIONS.pdf\#conv.42.3}{42.3} and \href{../../CONVENTIONS.pdf\#conv.45}{45}.
+A row is a spinor corepresentation $\mathcal{D}$ of $\grp{2C_{7h}1'}$, named by its irreps. \label{n:operator.power.symmetrized}\label{n:operator.power.antisymmetrized}A row gives the decompositions of its symmetrized square $\sympow{\mathcal{D}}{2}$ and of its antisymmetrized square $\altpow{\mathcal{D}}{2}$ into the corepresentations of \href{../../../magnetic/data/pdf/C7h-1p.pdf}{$\grp{C_{7h}1'}$}, on which $\elt{\barred{E}}$ acts as $+1$. It also gives that of its symmetrized cube $\sympow{\mathcal{D}}{3}$ into spinor corepresentations. A power of dimension 0 has the entry 0.
+{\small\begin{longtable}{@{}llll@{}}\toprule
+corep & $\sympow{\mathcal{D}}{2}$ & $\altpow{\mathcal{D}}{2}$ & $\sympow{\mathcal{D}}{3}$\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{a}' \oplus \conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$ & $\irr{a}'$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}'' \oplus \irr{e}_{3/2}'\,\irr{e}_{3/2}''$\\*
+$\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\irr{a}' \oplus \conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$ & $\irr{a}'$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}'' \oplus \irr{e}_{9/2}'\,\irr{e}_{9/2}''$\\*
+$\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\irr{a}' \oplus \conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$ & $\irr{a}'$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}'' \oplus \irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\*
+$\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\irr{a}' \oplus 2\,\irr{a}''$ & $\irr{a}'$ & $2\,\irr{e}_{7/2}'\,\irr{e}_{7/2}''$\\*
+$\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\irr{a}' \oplus \conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$ & $\irr{a}'$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}'' \oplus \irr{e}_{9/2}'\,\irr{e}_{9/2}''$\\*
+$\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\irr{a}' \oplus \conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$ & $\irr{a}'$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}'' \oplus \irr{e}_{11/2}'\,\irr{e}_{11/2}''$\\*
+$\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $\irr{a}' \oplus \conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$ & $\irr{a}'$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}'' \oplus \irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\
+\bottomrule\end{longtable}}
+\needspace{153pt}
+\section{Products of corepresentations}\label{s:fusion}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../magnetic/CONVENTIONS.pdf\#conv.34}{34}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.38}{38} and \href{../../CONVENTIONS.pdf\#conv.46}{46}.
+The products of two corepresentations of \href{../../../magnetic/data/pdf/C7h-1p.pdf}{$\grp{C_{7h}1'}$} are those of its document. \label{n:matrix.corep.factors}A row is a product $\mathcal{D}_1\irrprod\mathcal{D}_2$ with a spinor factor, $\mathcal{D}_1 \le \mathcal{D}_2$ in the order of the corepresentations of the corepresentation table of the magnetic group, then the order of section~\ref{s:character_table}. A row gives its factors and the product, a square with its antisymmetric part in braces.
+{\small\begin{longtable}{@{}lll@{}}\toprule
+$\mathcal{D}_1$ & $\mathcal{D}_2$ & $\mathcal{D}_1 \irrprod \mathcal{D}_2$\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irr{a}'$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}''$\\*
+$\irr{a}'$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}''$\\
+$\irr{a}'$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}''$\\
+$\irr{a}'$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}''$\\
+$\irr{a}'$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$\\
+$\irr{a}'$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$\\
+$\irr{a}'$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\
+$\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}'' \oplus \irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\
+$\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}'' \oplus \irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\
+$\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}'' \oplus \irr{e}_{11/2}'\,\irr{e}_{11/2}''$\\
+$\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}'' \oplus \irr{e}_{9/2}'\,\irr{e}_{9/2}''$\\
+$\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}'' \oplus \irr{e}_{7/2}'\,\irr{e}_{7/2}''$\\
+$\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}'' \oplus \irr{e}_{5/2}'\,\irr{e}_{5/2}''$\\
+$\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}'' \oplus \irr{e}_{3/2}'\,\irr{e}_{3/2}''$\\
+$\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}'' \oplus \irr{e}_{5/2}'\,\irr{e}_{5/2}''$\\
+$\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}'' \oplus \irr{e}_{7/2}'\,\irr{e}_{7/2}''$\\
+$\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}'' \oplus \irr{e}_{9/2}'\,\irr{e}_{9/2}''$\\
+$\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}'' \oplus \irr{e}_{11/2}'\,\irr{e}_{11/2}''$\\
+$\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}'' \oplus \irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\
+$\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}'' \oplus \irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\
+$\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}'' \oplus \irr{e}_{11/2}'\,\irr{e}_{11/2}''$\\
+$\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}'' \oplus \irr{e}_{9/2}'\,\irr{e}_{9/2}''$\\
+$\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}'' \oplus \irr{e}_{11/2}'\,\irr{e}_{11/2}''$\\
+$\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}'' \oplus \irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\
+$\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}'' \oplus \irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\
+$\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}'' \oplus \irr{e}_{11/2}'\,\irr{e}_{11/2}''$\\
+$\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}'' \oplus \irr{e}_{9/2}'\,\irr{e}_{9/2}''$\\
+$\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}'' \oplus \irr{e}_{7/2}'\,\irr{e}_{7/2}''$\\
+$\irr{a}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\
+$\irr{a}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$\\
+$\irr{a}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$\\
+$\irr{a}''$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}''$\\
+$\irr{a}''$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}''$\\
+$\irr{a}''$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}''$\\
+$\irr{a}''$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}''$\\
+$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}'' \oplus \irr{e}_{3/2}'\,\irr{e}_{3/2}''$\\
+$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}'' \oplus \irr{e}_{5/2}'\,\irr{e}_{5/2}''$\\
+$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}'' \oplus \irr{e}_{7/2}'\,\irr{e}_{7/2}''$\\
+$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}'' \oplus \irr{e}_{9/2}'\,\irr{e}_{9/2}''$\\
+$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}'' \oplus \irr{e}_{11/2}'\,\irr{e}_{11/2}''$\\
+$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}'' \oplus \irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\
+$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}'' \oplus \irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\
+$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}'' \oplus \irr{e}_{11/2}'\,\irr{e}_{11/2}''$\\
+$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}'' \oplus \irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\
+$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}'' \oplus \irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\
+$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}'' \oplus \irr{e}_{11/2}'\,\irr{e}_{11/2}''$\\
+$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}'' \oplus \irr{e}_{9/2}'\,\irr{e}_{9/2}''$\\
+$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}'' \oplus \irr{e}_{7/2}'\,\irr{e}_{7/2}''$\\
+$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}'' \oplus \irr{e}_{5/2}'\,\irr{e}_{5/2}''$\\
+$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}'' \oplus \irr{e}_{7/2}'\,\irr{e}_{7/2}''$\\
+$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}'' \oplus \irr{e}_{9/2}'\,\irr{e}_{9/2}''$\\
+$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}'' \oplus \irr{e}_{11/2}'\,\irr{e}_{11/2}''$\\
+$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}'' \oplus \irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\
+$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}'' \oplus \irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\
+$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}'' \oplus \irr{e}_{11/2}'\,\irr{e}_{11/2}''$\\
+$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}'' \oplus \irr{e}_{9/2}'\,\irr{e}_{9/2}''$\\
+$\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{a}' \oplus \{\irr{a}'\} \oplus \conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$\\
+$\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}' \oplus \conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$\\
+$\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}' \oplus \conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$\\
+$\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}' \oplus \conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$\\
+$\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}' \oplus \conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$\\
+$\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}' \oplus \conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$\\
+$\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}' \oplus 2\,\irr{a}''$\\
+$\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\irr{a}' \oplus \{\irr{a}'\} \oplus \conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$\\
+$\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}' \oplus \conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$\\
+$\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}' \oplus \conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$\\
+$\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}' \oplus \conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$\\
+$\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}' \oplus 2\,\irr{a}''$\\
+$\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}' \oplus \conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$\\
+$\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\irr{a}' \oplus \{\irr{a}'\} \oplus \conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$\\
+$\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}' \oplus \conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$\\
+$\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}' \oplus 2\,\irr{a}''$\\
+$\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}' \oplus \conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$\\
+$\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}' \oplus \conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$\\
+$\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\irr{a}' \oplus \{\irr{a}'\} \oplus 2\,\irr{a}''$\\
+$\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}' \oplus \conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$\\
+$\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}' \oplus \conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$\\
+$\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}' \oplus \conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$\\
+$\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\irr{a}' \oplus \{\irr{a}'\} \oplus \conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$\\
+$\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}' \oplus \conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$\\
+$\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}' \oplus \conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$\\
+$\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\irr{a}' \oplus \{\irr{a}'\} \oplus \conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$\\
+$\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}' \oplus \conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$\\*
+$\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$ & $\irr{a}' \oplus \{\irr{a}'\} \oplus \conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$\\
+\bottomrule\end{longtable}}
+\needspace{103pt}
+\section{Clebsch--Gordan coefficients}\label{s:clebsch_gordan}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.24}{24}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.38}{38} and \href{../../CONVENTIONS.pdf\#conv.46}{46}.
+\leavevmode\label{n:index.copy}\label{n:matrix.cg.stored}A copy $\mult$ of a corepresentation $\mathcal{D}$ in $\mathcal{D}_1\irrprod\mathcal{D}_2$ is a block $C$ of Clebsch--Gordan coefficients that satisfies two equations (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../magnetic/CONVENTIONS.pdf\#conv.38}{38} and \href{../../CONVENTIONS.pdf\#conv.46}{46}). \label{n:index.cg}It has a row for each pair $(\intx_1, \intx_2)$ of partners of $\mathcal{D}_1$ and $\mathcal{D}_2$, in Kronecker order, and a column for each partner $\intx$ of $\mathcal{D}$.
+The constant $\iunit$ is the imaginary unit.
+A copy whose columns of the first irrep of $\mathcal{D}$ are a block of the table of $\grp{2C_{7h}}$ times 1 or $\iunit$ is named by a pointer to that block (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.46}{46}). That block is the copy $\mult$ of the first irrep of $\mathcal{D}$ in the product of the first irreps of $\mathcal{D}_1$ and $\mathcal{D}_2$, in the section Clebsch--Gordan coefficients of the document of \href{../../../double/data/pdf/2C7h.pdf}{$\grp{2C_{7h}}$}. Each such copy has the phase 1. The table below sets every other copy.
+Each block is headed $\mathcal{D}_1\irrprod\mathcal{D}_2\to\mathcal{D}$, then $\mult$ where $\mathcal{D}$ occurs more than once in $\mathcal{D}_1\irrprod\mathcal{D}_2$, and a normalization $\cgnorm$. Row $\intx$ gives the nonzero entries of column $\intx$ of $\sqrt{\cgnorm}\,C$, so that their squared moduli sum to $\cgnorm$. \label{n:vector.ket.product}Each entry is written before $\prodket{\intx_1}{\intx_2}$, the product of the partners $\intx_1$ of $\mathcal{D}_1$ and $\intx_2$ of $\mathcal{D}_2$. Only $\mathcal{D}_1 \le \mathcal{D}_2$ is listed ($\mathcal{D}_2\irrprod\mathcal{D}_1$ exchanges $\intx_1$ and $\intx_2$).
+Where $\mathcal{D}$ occurs more than once, $\mult$ is followed by the rule that separates its copies (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.10.4}{10.4}, \href{../../../double/CONVENTIONS.pdf\#conv.24}{24} and \href{../../../magnetic/CONVENTIONS.pdf\#conv.38.1}{38.1}). \label{n:abbreviation.exchange}The copies labeled exch.\ sym.\ and exch.\ anti.\ are symmetric and antisymmetric under the exchange of the two factors. The copies labeled row order are selected by the projection rule, in row order.
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}r@{\hspace{8pt}}l@{}}\toprule
+$\intx$ & $\sqrt{\cgnorm}\,C$\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'\irrprod \irr{e}_{1/2}'\,\irr{e}_{1/2}'' \to \irr{e}_{13/2}'\,\irr{e}_{13/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'\irrprod \irr{e}_{3/2}'\,\irr{e}_{3/2}'' \to \irr{e}_{9/2}'\,\irr{e}_{9/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'\irrprod \irr{e}_{5/2}'\,\irr{e}_{5/2}'' \to \irr{e}_{11/2}'\,\irr{e}_{11/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \irr{e}_{5/2}'\,\irr{e}_{5/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \irr{e}_{7/2}'\,\irr{e}_{7/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \irr{e}_{1/2}'\,\irr{e}_{1/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \irr{e}_{3/2}'\,\irr{e}_{3/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'\irrprod \irr{e}_{1/2}'\,\irr{e}_{1/2}'' \to \irr{e}_{3/2}'\,\irr{e}_{3/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'\irrprod \irr{e}_{3/2}'\,\irr{e}_{3/2}'' \to \irr{e}_{7/2}'\,\irr{e}_{7/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'\irrprod \irr{e}_{5/2}'\,\irr{e}_{5/2}'' \to \irr{e}_{1/2}'\,\irr{e}_{1/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \irr{e}_{11/2}'\,\irr{e}_{11/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \irr{e}_{5/2}'\,\irr{e}_{5/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \irr{e}_{13/2}'\,\irr{e}_{13/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \irr{e}_{9/2}'\,\irr{e}_{9/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'\irrprod \irr{e}_{1/2}'\,\irr{e}_{1/2}'' \to \irr{e}_{9/2}'\,\irr{e}_{9/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'\irrprod \irr{e}_{3/2}'\,\irr{e}_{3/2}'' \to \irr{e}_{5/2}'\,\irr{e}_{5/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'\irrprod \irr{e}_{5/2}'\,\irr{e}_{5/2}'' \to \irr{e}_{13/2}'\,\irr{e}_{13/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \irr{e}_{1/2}'\,\irr{e}_{1/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \irr{e}_{11/2}'\,\irr{e}_{11/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \irr{e}_{3/2}'\,\irr{e}_{3/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \irr{e}_{7/2}'\,\irr{e}_{7/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{a}''\irrprod \irr{e}_{1/2}'\,\irr{e}_{1/2}'' \to \irr{e}_{13/2}'\,\irr{e}_{13/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{a}''\irrprod \irr{e}_{3/2}'\,\irr{e}_{3/2}'' \to \irr{e}_{11/2}'\,\irr{e}_{11/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{a}''\irrprod \irr{e}_{5/2}'\,\irr{e}_{5/2}'' \to \irr{e}_{9/2}'\,\irr{e}_{9/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{a}''\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \irr{e}_{7/2}'\,\irr{e}_{7/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{a}''\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \irr{e}_{5/2}'\,\irr{e}_{5/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{a}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \irr{e}_{3/2}'\,\irr{e}_{3/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{a}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \irr{e}_{1/2}'\,\irr{e}_{1/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''\irrprod \irr{e}_{1/2}'\,\irr{e}_{1/2}'' \to \irr{e}_{1/2}'\,\irr{e}_{1/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''\irrprod \irr{e}_{1/2}'\,\irr{e}_{1/2}'' \to \irr{e}_{3/2}'\,\irr{e}_{3/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''\irrprod \irr{e}_{3/2}'\,\irr{e}_{3/2}'' \to \irr{e}_{1/2}'\,\irr{e}_{1/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''\irrprod \irr{e}_{3/2}'\,\irr{e}_{3/2}'' \to \irr{e}_{5/2}'\,\irr{e}_{5/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''\irrprod \irr{e}_{5/2}'\,\irr{e}_{5/2}'' \to \irr{e}_{3/2}'\,\irr{e}_{3/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''\irrprod \irr{e}_{5/2}'\,\irr{e}_{5/2}'' \to \irr{e}_{7/2}'\,\irr{e}_{7/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \irr{e}_{5/2}'\,\irr{e}_{5/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \irr{e}_{9/2}'\,\irr{e}_{9/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \irr{e}_{7/2}'\,\irr{e}_{7/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \irr{e}_{11/2}'\,\irr{e}_{11/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \irr{e}_{9/2}'\,\irr{e}_{9/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \irr{e}_{13/2}'\,\irr{e}_{13/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \irr{e}_{11/2}'\,\irr{e}_{11/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \irr{e}_{13/2}'\,\irr{e}_{13/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''\irrprod \irr{e}_{1/2}'\,\irr{e}_{1/2}'' \to \irr{e}_{9/2}'\,\irr{e}_{9/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''\irrprod \irr{e}_{1/2}'\,\irr{e}_{1/2}'' \to \irr{e}_{11/2}'\,\irr{e}_{11/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''\irrprod \irr{e}_{3/2}'\,\irr{e}_{3/2}'' \to \irr{e}_{7/2}'\,\irr{e}_{7/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''\irrprod \irr{e}_{3/2}'\,\irr{e}_{3/2}'' \to \irr{e}_{13/2}'\,\irr{e}_{13/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''\irrprod \irr{e}_{5/2}'\,\irr{e}_{5/2}'' \to \irr{e}_{5/2}'\,\irr{e}_{5/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''\irrprod \irr{e}_{5/2}'\,\irr{e}_{5/2}'' \to \irr{e}_{13/2}'\,\irr{e}_{13/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \irr{e}_{3/2}'\,\irr{e}_{3/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \irr{e}_{11/2}'\,\irr{e}_{11/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \irr{e}_{1/2}'\,\irr{e}_{1/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \irr{e}_{9/2}'\,\irr{e}_{9/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \irr{e}_{1/2}'\,\irr{e}_{1/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \irr{e}_{7/2}'\,\irr{e}_{7/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \irr{e}_{3/2}'\,\irr{e}_{3/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \irr{e}_{5/2}'\,\irr{e}_{5/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''\irrprod \irr{e}_{1/2}'\,\irr{e}_{1/2}'' \to \irr{e}_{5/2}'\,\irr{e}_{5/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''\irrprod \irr{e}_{1/2}'\,\irr{e}_{1/2}'' \to \irr{e}_{7/2}'\,\irr{e}_{7/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''\irrprod \irr{e}_{3/2}'\,\irr{e}_{3/2}'' \to \irr{e}_{3/2}'\,\irr{e}_{3/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''\irrprod \irr{e}_{3/2}'\,\irr{e}_{3/2}'' \to \irr{e}_{9/2}'\,\irr{e}_{9/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''\irrprod \irr{e}_{5/2}'\,\irr{e}_{5/2}'' \to \irr{e}_{1/2}'\,\irr{e}_{1/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''\irrprod \irr{e}_{5/2}'\,\irr{e}_{5/2}'' \to \irr{e}_{11/2}'\,\irr{e}_{11/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \irr{e}_{1/2}'\,\irr{e}_{1/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \irr{e}_{13/2}'\,\irr{e}_{13/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \irr{e}_{3/2}'\,\irr{e}_{3/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \irr{e}_{13/2}'\,\irr{e}_{13/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \irr{e}_{5/2}'\,\irr{e}_{5/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \irr{e}_{11/2}'\,\irr{e}_{11/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \irr{e}_{7/2}'\,\irr{e}_{7/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \irr{e}_{9/2}'\,\irr{e}_{9/2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $-1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{1/2}'\,\irr{e}_{1/2}''\irrprod \irr{e}_{1/2}'\,\irr{e}_{1/2}'' \to \irr{a}'$, $\mult = 1$ (exch.\ sym.), \quad $\cgnorm = 2$}\\*
+1 & $\iunit{}\,\prodket{1}{2}$ $+$ $\iunit{}\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{1/2}'\,\irr{e}_{1/2}''\irrprod \irr{e}_{1/2}'\,\irr{e}_{1/2}'' \to \irr{a}'$, $\mult = 2$ (exch.\ anti.), \quad $\cgnorm = 2$}\\*
+1 & $1\,\prodket{1}{2}$ $-1\,\prodket{2}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{1/2}'\,\irr{e}_{1/2}''\irrprod \irr{e}_{3/2}'\,\irr{e}_{3/2}'' \to \conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{1/2}'\,\irr{e}_{1/2}''\irrprod \irr{e}_{3/2}'\,\irr{e}_{3/2}'' \to \conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{1/2}'\,\irr{e}_{1/2}''\irrprod \irr{e}_{5/2}'\,\irr{e}_{5/2}'' \to \conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $-1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{1/2}'\,\irr{e}_{1/2}''\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $-1\,\prodket{1}{2}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{1/2}'\,\irr{e}_{1/2}''\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{1/2}'\,\irr{e}_{1/2}''\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{1/2}'\,\irr{e}_{1/2}''\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{1/2}'\,\irr{e}_{1/2}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $-1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{1/2}'\,\irr{e}_{1/2}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{1/2}'\,\irr{e}_{1/2}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \irr{a}''$, $\mult = 1$ (row order), \quad $\cgnorm = 2$}\\*
+1 & $1\,\prodket{1}{1}$ $+$ $1\,\prodket{2}{2}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{1/2}'\,\irr{e}_{1/2}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \irr{a}''$, $\mult = 2$ (row order), \quad $\cgnorm = 2$}\\*
+1 & $\iunit{}\,\prodket{1}{1}$ $-\iunit{}\,\prodket{2}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{3/2}'\,\irr{e}_{3/2}''\irrprod \irr{e}_{3/2}'\,\irr{e}_{3/2}'' \to \irr{a}'$, $\mult = 1$ (exch.\ sym.), \quad $\cgnorm = 2$}\\*
+1 & $\iunit{}\,\prodket{1}{2}$ $+$ $\iunit{}\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{3/2}'\,\irr{e}_{3/2}''\irrprod \irr{e}_{3/2}'\,\irr{e}_{3/2}'' \to \irr{a}'$, $\mult = 2$ (exch.\ anti.), \quad $\cgnorm = 2$}\\*
+1 & $1\,\prodket{1}{2}$ $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{3/2}'\,\irr{e}_{3/2}''\irrprod \irr{e}_{3/2}'\,\irr{e}_{3/2}'' \to \conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{3/2}'\,\irr{e}_{3/2}''\irrprod \irr{e}_{5/2}'\,\irr{e}_{5/2}'' \to \conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{3/2}'\,\irr{e}_{3/2}''\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{3/2}'\,\irr{e}_{3/2}''\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{3/2}'\,\irr{e}_{3/2}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $-1\,\prodket{1}{2}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{3/2}'\,\irr{e}_{3/2}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \irr{a}''$, $\mult = 1$ (row order), \quad $\cgnorm = 2$}\\*
+1 & $1\,\prodket{1}{1}$ $+$ $1\,\prodket{2}{2}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{3/2}'\,\irr{e}_{3/2}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \irr{a}''$, $\mult = 2$ (row order), \quad $\cgnorm = 2$}\\*
+1 & $\iunit{}\,\prodket{1}{1}$ $-\iunit{}\,\prodket{2}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{3/2}'\,\irr{e}_{3/2}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $-1\,\prodket{1}{2}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{3/2}'\,\irr{e}_{3/2}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{5/2}'\,\irr{e}_{5/2}''\irrprod \irr{e}_{5/2}'\,\irr{e}_{5/2}'' \to \irr{a}'$, $\mult = 1$ (exch.\ sym.), \quad $\cgnorm = 2$}\\*
+1 & $\iunit{}\,\prodket{1}{2}$ $+$ $\iunit{}\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{5/2}'\,\irr{e}_{5/2}''\irrprod \irr{e}_{5/2}'\,\irr{e}_{5/2}'' \to \irr{a}'$, $\mult = 2$ (exch.\ anti.), \quad $\cgnorm = 2$}\\*
+1 & $1\,\prodket{1}{2}$ $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{5/2}'\,\irr{e}_{5/2}''\irrprod \irr{e}_{5/2}'\,\irr{e}_{5/2}'' \to \conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{5/2}'\,\irr{e}_{5/2}''\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $-1\,\prodket{1}{2}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{5/2}'\,\irr{e}_{5/2}''\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{5/2}'\,\irr{e}_{5/2}''\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $-1\,\prodket{1}{2}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{5/2}'\,\irr{e}_{5/2}''\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \irr{a}''$, $\mult = 1$ (row order), \quad $\cgnorm = 2$}\\*
+1 & $1\,\prodket{1}{1}$ $+$ $1\,\prodket{2}{2}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{5/2}'\,\irr{e}_{5/2}''\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \irr{a}''$, $\mult = 2$ (row order), \quad $\cgnorm = 2$}\\*
+1 & $\iunit{}\,\prodket{1}{1}$ $-\iunit{}\,\prodket{2}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{5/2}'\,\irr{e}_{5/2}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{5/2}'\,\irr{e}_{5/2}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{5/2}'\,\irr{e}_{5/2}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{7/2}'\,\irr{e}_{7/2}''\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \irr{a}'$, $\mult = 1$ (exch.\ sym.), \quad $\cgnorm = 2$}\\*
+1 & $\iunit{}\,\prodket{1}{2}$ $+$ $\iunit{}\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{7/2}'\,\irr{e}_{7/2}''\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \irr{a}'$, $\mult = 2$ (exch.\ anti.), \quad $\cgnorm = 2$}\\*
+1 & $1\,\prodket{1}{2}$ $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{7/2}'\,\irr{e}_{7/2}''\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \irr{a}''$, $\mult = 1$ (exch.\ sym., row order), \quad $\cgnorm = 2$}\\*
+1 & $1\,\prodket{1}{1}$ $+$ $1\,\prodket{2}{2}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{7/2}'\,\irr{e}_{7/2}''\irrprod \irr{e}_{7/2}'\,\irr{e}_{7/2}'' \to \irr{a}''$, $\mult = 2$ (exch.\ sym., row order), \quad $\cgnorm = 2$}\\*
+1 & $\iunit{}\,\prodket{1}{1}$ $-\iunit{}\,\prodket{2}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{7/2}'\,\irr{e}_{7/2}''\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \conjpair{1}\irr{e}_{1}'\,\conjpair{2}\irr{e}_{1}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $-1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{7/2}'\,\irr{e}_{7/2}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{7/2}'\,\irr{e}_{7/2}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \conjpair{1}\irr{e}_{2}''\,\conjpair{2}\irr{e}_{2}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{7/2}'\,\irr{e}_{7/2}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $-1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{9/2}'\,\irr{e}_{9/2}''\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \irr{a}'$, $\mult = 1$ (exch.\ sym.), \quad $\cgnorm = 2$}\\*
+1 & $\iunit{}\,\prodket{1}{2}$ $+$ $\iunit{}\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{9/2}'\,\irr{e}_{9/2}''\irrprod \irr{e}_{9/2}'\,\irr{e}_{9/2}'' \to \irr{a}'$, $\mult = 2$ (exch.\ anti.), \quad $\cgnorm = 2$}\\*
+1 & $1\,\prodket{1}{2}$ $-1\,\prodket{2}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{9/2}'\,\irr{e}_{9/2}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \conjpair{1}\irr{e}_{3}'\,\conjpair{2}\irr{e}_{3}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{9/2}'\,\irr{e}_{9/2}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{9/2}'\,\irr{e}_{9/2}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $-1\,\prodket{1}{2}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{9/2}'\,\irr{e}_{9/2}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \conjpair{1}\irr{e}_{3}''\,\conjpair{2}\irr{e}_{3}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $1\,\prodket{1}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{11/2}'\,\irr{e}_{11/2}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \irr{a}'$, $\mult = 1$ (exch.\ sym.), \quad $\cgnorm = 2$}\\*
+1 & $\iunit{}\,\prodket{1}{2}$ $+$ $\iunit{}\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{11/2}'\,\irr{e}_{11/2}''\irrprod \irr{e}_{11/2}'\,\irr{e}_{11/2}'' \to \irr{a}'$, $\mult = 2$ (exch.\ anti.), \quad $\cgnorm = 2$}\\*
+1 & $1\,\prodket{1}{2}$ $-1\,\prodket{2}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{11/2}'\,\irr{e}_{11/2}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \conjpair{1}\irr{e}_{2}'\,\conjpair{2}\irr{e}_{2}'$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{2}$\\*
+2 & $-1\,\prodket{2}{1}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{13/2}'\,\irr{e}_{13/2}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \irr{a}'$, $\mult = 1$ (exch.\ sym.), \quad $\cgnorm = 2$}\\*
+1 & $\iunit{}\,\prodket{1}{2}$ $+$ $\iunit{}\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{13/2}'\,\irr{e}_{13/2}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \irr{a}'$, $\mult = 2$ (exch.\ anti.), \quad $\cgnorm = 2$}\\*
+1 & $1\,\prodket{1}{2}$ $-1\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{13/2}'\,\irr{e}_{13/2}''\irrprod \irr{e}_{13/2}'\,\irr{e}_{13/2}'' \to \conjpair{1}\irr{e}_{1}''\,\conjpair{2}\irr{e}_{1}''$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{2}$\\*
+2 & $1\,\prodket{1}{1}$\\*
+\addlinespace[2pt]
+\bottomrule\end{longtable}}
+\needspace{171pt}
+\partbox{Subgroups}
+\section{Subgroup lattice}\label{s:subgroups}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.15}{15}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.36}{36} and \href{../../CONVENTIONS.pdf\#conv.48}{48}.
+The diagram shows the conjugacy classes of subgroups, each joined to the classes of its maximal subgroups, and the orders increase upward. \label{n:index.conjugates.c}A normal subgroup is framed, and ${\times}c$ is the number $c > 1$ of conjugate subgroups. \label{n:mark.letter}A gray letter after a symbol distinguishes the classes of subgroups with that symbol, which are not conjugate in $\grp{2C_{7h}1'}$. The table uses the same letters. A class of subgroups that contains $\elt{\barred{E}}$ is the preimage of a class of subgroups of \href{../../../magnetic/data/pdf/C7h-1p.pdf}{$\grp{C_{7h}1'}$}, and any other is a class of sections over one (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.48}{48}). The table lists the classes by order, a preimage before the sections over its class. \label{n:head.subgroup}\label{n:head.magnetic.type}\label{n:head.order}\label{n:head.conjugates}\label{n:head.normal}A row gives the representative of a class of subgroups (subgrp), its magnetic type (type), its order, the number of subgroups in the class (conjugates) and whether the representative is normal. \label{n:head.normalizer}\label{n:head.centralizer}It also gives its normalizer and its centralizer in $\grp{2C_{7h}1'}$, by their classes. 
+\begin{center}
+\begin{tikzpicture}[x=1cm, y=1.500cm,
+  every node/.style={fill=white, font=\footnotesize, inner xsep=1.5pt, inner ysep=1.2pt, text height=5.6pt, text depth=1.6pt},
+  normal/.style={draw, line width=0.4pt}, cover/.style={black!50, line width=0.4pt}]
+\draw[cover] (0.00,0) -- (0.65,1);
+\draw[cover] (0.00,0) -- (-2.79,1);
+\draw[cover] (0.00,0) -- (-1.39,1);
+\draw[cover] (0.65,1) -- (1.20,2);
+\draw[cover] (0.65,1) -- (2.13,2);
+\draw[cover] (0.65,1) -- (-0.66,2);
+\draw[cover] (-2.79,1) -- (-0.66,2);
+\draw[cover] (-1.39,1) -- (-0.66,2);
+\draw[cover] (0.00,0) -- (-0.02,3);
+\draw[cover] (1.20,2) -- (2.38,4);
+\draw[cover] (2.13,2) -- (2.38,4);
+\draw[cover] (-0.66,2) -- (2.38,4);
+\draw[cover] (0.65,1) -- (0.15,5);
+\draw[cover] (-0.02,3) -- (0.15,5);
+\draw[cover] (-2.79,1) -- (-2.64,5);
+\draw[cover] (-0.02,3) -- (-2.64,5);
+\draw[cover] (-1.39,1) -- (-1.11,5);
+\draw[cover] (-0.02,3) -- (-1.11,5);
+\draw[cover] (1.20,2) -- (-0.79,6);
+\draw[cover] (0.15,5) -- (-0.79,6);
+\draw[cover] (2.13,2) -- (0.20,6);
+\draw[cover] (0.15,5) -- (0.20,6);
+\draw[cover] (-0.66,2) -- (-4.43,6);
+\draw[cover] (0.15,5) -- (-4.43,6);
+\draw[cover] (-2.64,5) -- (-4.43,6);
+\draw[cover] (-1.11,5) -- (-4.43,6);
+\draw[cover] (2.38,4) -- (0.00,7);
+\draw[cover] (-0.79,6) -- (0.00,7);
+\draw[cover] (0.20,6) -- (0.00,7);
+\draw[cover] (-4.43,6) -- (0.00,7);
+\node[normal] (n00) at (0.00,0) {$\grp{C_{1}}$};
+\node[normal] (n01) at (0.65,1) {$\grp{2C_{1}}$};
+\node[normal] (n02) at (-2.79,1) {$\grp{C_{s}}(\grp{C_{1}})$\clsletter{a}};
+\node[normal] (n03) at (-1.39,1) {$\grp{C_{s}}(\grp{C_{1}})$\clsletter{b}};
+\node[normal] (n04) at (1.20,2) {$\grp{2C_{s}}$};
+\node[normal] (n05) at (2.13,2) {$\grp{2C_{1}1'}$};
+\node[normal] (n06) at (-0.66,2) {$\grp{2C_{s}}(\grp{C_{1}})$};
+\node[normal] (n07) at (-0.02,3) {$\grp{C_{7}}$};
+\node[normal] (n08) at (2.38,4) {$\grp{2C_{s}1'}$};
+\node[normal] (n09) at (0.15,5) {$\grp{2C_{7}}$};
+\node[normal] (n10) at (-2.64,5) {$\grp{C_{7h}}(\grp{C_{7}})$\clsletter{a}};
+\node[normal] (n11) at (-1.11,5) {$\grp{C_{7h}}(\grp{C_{7}})$\clsletter{b}};
+\node[normal] (n12) at (-0.79,6) {$\grp{2C_{7h}}$};
+\node[normal] (n13) at (0.20,6) {$\grp{2C_{7}1'}$};
+\node[normal] (n14) at (-4.43,6) {$\grp{2C_{7h}}(\grp{C_{7}})$};
+\node[normal] (n15) at (0.00,7) {$\grp{2C_{7h}1'}$};
+\end{tikzpicture}
+\end{center}
+{\small\begin{longtable}{@{}llrrlll@{}}\toprule
+subgrp & type & order & conjugates & normal & normalizer & centralizer\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+\href{../../../double/data/pdf/C1.pdf}{$\grp{C_{1}}$} & I & 1 & 1 & yes & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$} & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$}\\*
+\href{../../../double/data/pdf/2C1.pdf}{$\grp{2C_{1}}$} & I & 2 & 1 & yes & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$} & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$}\\
+\href{C1v-C1.pdf}{$\grp{C_{s}}(\grp{C_{1}})$}\clsletter{a} & III & 2 & 1 & yes & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$} & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$}\\
+\href{C1v-C1.pdf}{$\grp{C_{s}}(\grp{C_{1}})$}\clsletter{b} & III & 2 & 1 & yes & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$} & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$}\\
+\href{../../../double/data/pdf/2C1v.pdf}{$\grp{2C_{s}}$} & I & 4 & 1 & yes & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$} & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$}\\
+\href{2C1-1p.pdf}{$\grp{2C_{1}1'}$} & II & 4 & 1 & yes & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$} & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$}\\
+\href{2C1v-C1.pdf}{$\grp{2C_{s}}(\grp{C_{1}})$} & III & 4 & 1 & yes & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$} & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$}\\
+\href{../../../double/data/pdf/C7.pdf}{$\grp{C_{7}}$} & I & 7 & 1 & yes & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$} & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$}\\
+\href{2C1v-1p.pdf}{$\grp{2C_{s}1'}$} & II & 8 & 1 & yes & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$} & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$}\\
+\href{../../../double/data/pdf/2C7.pdf}{$\grp{2C_{7}}$} & I & 14 & 1 & yes & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$} & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$}\\
+\href{C7h-C7.pdf}{$\grp{C_{7h}}(\grp{C_{7}})$}\clsletter{a} & III & 14 & 1 & yes & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$} & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$}\\
+\href{C7h-C7.pdf}{$\grp{C_{7h}}(\grp{C_{7}})$}\clsletter{b} & III & 14 & 1 & yes & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$} & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$}\\
+\href{../../../double/data/pdf/2C7h.pdf}{$\grp{2C_{7h}}$} & I & 28 & 1 & yes & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$} & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$}\\
+\href{2C7-1p.pdf}{$\grp{2C_{7}1'}$} & II & 28 & 1 & yes & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$} & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$}\\
+\href{2C7h-C7.pdf}{$\grp{2C_{7h}}(\grp{C_{7}})$} & III & 28 & 1 & yes & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$} & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$}\\*
+\href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$} & II & 56 & 1 & yes & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$} & \href{2C7h-1p.pdf}{$\grp{2C_{7h}1'}$}\\
+\bottomrule\end{longtable}}
+\needspace{171pt}
+\partbox{Angular momentum}
+\section{Subduction from \texorpdfstring{$\grp{Pin^{-}(3)1'}$}{Pin\unichar{8315}(3)1\unichar{8242}}}\label{s:subduction_parent}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.25.1}{25.1}, \href{../../CONVENTIONS.pdf\#conv.41.1}{41.1} and \href{../../CONVENTIONS.pdf\#conv.44.2}{44.2}.
+\leavevmode\label{n:index.J}\label{n:index.parity}The irrep $\irrJp{J}{p}$ of $\grp{Pin^{-}(3)}$ has angular momentum $J$ and parity $p$ ($\ptag{g}$ for $p = +1$, $\ptag{u}$ for $p = -1$), and time reversal acts on its kets as in \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.41.1}{41.1}. A row is a half-integer angular momentum $J \le 13/2$. A row gives the multiplicity of each spinor corepresentation of $\grp{2C_{7h}1'}$ in the restriction of $\irrJp{J}{p}$ to $\grp{2C_{7h}1'}$. A corepresentation occurs as often as its first irrep occurs in the restriction to $\grp{2C_{7h}}$ (the section Subduction from $\grp{Pin^{-}(3)}$ of the document of \href{../../../double/data/pdf/2C7h.pdf}{$\grp{2C_{7h}}$}), half as often in case (b).
+\needspace{188pt}
+\paragraph{Parity $\ptag{g}$ ($p = +1$).}
+{\small{\renewcommand{\arraystretch}{1.3}\begin{longtable}{@{}rrrrrrrr@{}}\toprule
+$J$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\tfrac{1}{2}$ & 1 & 0 & 0 & 0 & 0 & 0 & 0\\*
+$\tfrac{3}{2}$ & 1 & 1 & 0 & 0 & 0 & 0 & 0\\*
+$\tfrac{5}{2}$ & 1 & 1 & 1 & 0 & 0 & 0 & 0\\*
+$\tfrac{7}{2}$ & 1 & 1 & 1 & 1 & 0 & 0 & 0\\*
+$\tfrac{9}{2}$ & 1 & 1 & 1 & 1 & 1 & 0 & 0\\*
+$\tfrac{11}{2}$ & 1 & 1 & 1 & 1 & 1 & 1 & 0\\*
+$\tfrac{13}{2}$ & 1 & 1 & 1 & 1 & 1 & 1 & 1\\
+\bottomrule\end{longtable}}}
+\needspace{188pt}
+\paragraph{Parity $\ptag{u}$ ($p = -1$).}
+{\small{\renewcommand{\arraystretch}{1.3}\begin{longtable}{@{}rrrrrrrr@{}}\toprule
+$J$ & $\irr{e}_{1/2}'\,\irr{e}_{1/2}''$ & $\irr{e}_{3/2}'\,\irr{e}_{3/2}''$ & $\irr{e}_{5/2}'\,\irr{e}_{5/2}''$ & $\irr{e}_{7/2}'\,\irr{e}_{7/2}''$ & $\irr{e}_{9/2}'\,\irr{e}_{9/2}''$ & $\irr{e}_{11/2}'\,\irr{e}_{11/2}''$ & $\irr{e}_{13/2}'\,\irr{e}_{13/2}''$\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\tfrac{1}{2}$ & 0 & 0 & 0 & 0 & 0 & 0 & 1\\*
+$\tfrac{3}{2}$ & 0 & 0 & 0 & 0 & 0 & 1 & 1\\*
+$\tfrac{5}{2}$ & 0 & 0 & 0 & 0 & 1 & 1 & 1\\*
+$\tfrac{7}{2}$ & 0 & 0 & 0 & 1 & 1 & 1 & 1\\*
+$\tfrac{9}{2}$ & 0 & 0 & 1 & 1 & 1 & 1 & 1\\*
+$\tfrac{11}{2}$ & 0 & 1 & 1 & 1 & 1 & 1 & 1\\*
+$\tfrac{13}{2}$ & 1 & 1 & 1 & 1 & 1 & 1 & 1\\
+\bottomrule\end{longtable}}}
+\end{document}

@@ -162,6 +162,7 @@ o3md := rec(
       ("irrep") := "E1h"
     )
   ],
+  ("frame") := "magnetic/D4-D2#/frame",
   ("fusion") := rec(
     ("corepresentations") := [ "A", "B1", "B2", "E1h" ],
     ("products") := [
@@ -372,7 +373,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n09",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2-C2#",
         ("symbol") := "2D_2(C_2)"
       ),
       rec(

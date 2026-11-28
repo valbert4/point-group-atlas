@@ -150,6 +150,7 @@
 \newcommand{\Dih}[1]{\grp{Dih_{#1}}}
 \newcommand{\iunit}{\mathrm{i}}
 \newcommand{\expe}{\mathrm{e}}
+\newcommand{\goldenratio}{\varphi}
 \newcommand{\rootunity}[1]{\zeta_{#1}}
 \newcommand{\irrJp}[2]{D^{(#1,#2)}}
 \newcommand{\repD}[1]{D^{#1}}
@@ -166,6 +167,7 @@
 \newcommand{\barred}[1]{\bar{#1}}
 \newcommand{\secondclass}{\mathrm{b}}
 \newcommand{\dmark}{{}^{d}}
+\newcommand{\SL}[1]{\grp{SL}(2,#1)}
 \newcommand{\GL}[1]{\grp{GL}(2,#1)}
 \newcommand{\hairsp}{\mkern1mu}
 \newenvironment{romanlist}{\begin{enumerate}%
@@ -441,41 +443,41 @@ subgrp & type & order & conjugates & normal & normalizer & centralizer\\\midrule
 \bottomrule\endfoot\endlastfoot
 \href{../../../double/data/pdf/C1.pdf}{$\grp{C_{1}}$} & I & 1 & 1 & yes & \href{2O-1p.pdf}{$\grp{2O1'}$} & \href{2O-1p.pdf}{$\grp{2O1'}$}\\*
 \href{../../../double/data/pdf/2C1.pdf}{$\grp{2C_{1}}$} & I & 2 & 1 & yes & \href{2O-1p.pdf}{$\grp{2O1'}$} & \href{2O-1p.pdf}{$\grp{2O1'}$}\\
-\href{C2-C1.pdf}{$\grp{C_{2}}(\grp{C_{1}})$}\clsletter{a} & III & 2 & 6 & no & $\grp{2C_{4}1'}$ & $\grp{2C_{4}1'}$\\
-\href{C2-C1.pdf}{$\grp{C_{2}}(\grp{C_{1}})$}\clsletter{b} & III & 2 & 12 & no & $\grp{2C_{2}1'}$\clsletter{b} & $\grp{2C_{2}1'}$\clsletter{b}\\
-\href{../../../double/data/pdf/C3.pdf}{$\grp{C_{3}}$} & I & 3 & 4 & no & $\grp{2D_{3}1'}$ & \href{2C3-1p.pdf}{$\grp{2C_{3}1'}$}\\
-\href{../../../double/data/pdf/2C2.pdf}{$\grp{2C_{2}}$}\clsletter{a} & I & 4 & 3 & no & $\grp{2D_{4}1'}$ & $\grp{2C_{4}1'}$\\
-\href{../../../double/data/pdf/2C2.pdf}{$\grp{2C_{2}}$}\clsletter{b} & I & 4 & 6 & no & $\grp{2D_{2}1'}$\clsletter{b} & $\grp{2C_{2}1'}$\clsletter{b}\\
+\href{C2-C1.pdf}{$\grp{C_{2}}(\grp{C_{1}})$}\clsletter{a} & III & 2 & 6 & no & \href{2C4-1p.pdf}{$\grp{2C_{4}1'}$} & \href{2C4-1p.pdf}{$\grp{2C_{4}1'}$}\\
+\href{C2-C1.pdf}{$\grp{C_{2}}(\grp{C_{1}})$}\clsletter{b} & III & 2 & 12 & no & \href{2C2-1p.pdf}{$\grp{2C_{2}1'}$}\clsletter{b} & \href{2C2-1p.pdf}{$\grp{2C_{2}1'}$}\clsletter{b}\\
+\href{../../../double/data/pdf/C3.pdf}{$\grp{C_{3}}$} & I & 3 & 4 & no & \href{2D3-1p.pdf}{$\grp{2D_{3}1'}$} & \href{2C3-1p.pdf}{$\grp{2C_{3}1'}$}\\
+\href{../../../double/data/pdf/2C2.pdf}{$\grp{2C_{2}}$}\clsletter{a} & I & 4 & 3 & no & \href{2D4-1p.pdf}{$\grp{2D_{4}1'}$} & \href{2C4-1p.pdf}{$\grp{2C_{4}1'}$}\\
+\href{../../../double/data/pdf/2C2.pdf}{$\grp{2C_{2}}$}\clsletter{b} & I & 4 & 6 & no & \href{2D2-1p.pdf}{$\grp{2D_{2}1'}$}\clsletter{b} & \href{2C2-1p.pdf}{$\grp{2C_{2}1'}$}\clsletter{b}\\
 \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$} & II & 4 & 1 & yes & \href{2O-1p.pdf}{$\grp{2O1'}$} & \href{2O-1p.pdf}{$\grp{2O1'}$}\\
-\href{2C2-C1.pdf}{$\grp{2C_{2}}(\grp{C_{1}})$}\clsletter{a} & III & 4 & 3 & no & $\grp{2D_{4}1'}$ & $\grp{2C_{4}1'}$\\
-\href{2C2-C1.pdf}{$\grp{2C_{2}}(\grp{C_{1}})$}\clsletter{b} & III & 4 & 6 & no & $\grp{2D_{2}1'}$\clsletter{b} & $\grp{2C_{2}1'}$\clsletter{b}\\
-\href{../../../double/data/pdf/2C3.pdf}{$\grp{2C_{3}}$} & I & 6 & 4 & no & $\grp{2D_{3}1'}$ & \href{2C3-1p.pdf}{$\grp{2C_{3}1'}$}\\
-$\grp{D_{3}}(\grp{C_{3}})$\clsletter{a} & III & 6 & 4 & no & $\grp{2D_{3}1'}$ & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
-$\grp{D_{3}}(\grp{C_{3}})$\clsletter{b} & III & 6 & 4 & no & $\grp{2D_{3}1'}$ & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
-\href{../../../double/data/pdf/2C4.pdf}{$\grp{2C_{4}}$} & I & 8 & 3 & no & $\grp{2D_{4}1'}$ & $\grp{2C_{4}1'}$\\
+\href{2C2-C1.pdf}{$\grp{2C_{2}}(\grp{C_{1}})$}\clsletter{a} & III & 4 & 3 & no & \href{2D4-1p.pdf}{$\grp{2D_{4}1'}$} & \href{2C4-1p.pdf}{$\grp{2C_{4}1'}$}\\
+\href{2C2-C1.pdf}{$\grp{2C_{2}}(\grp{C_{1}})$}\clsletter{b} & III & 4 & 6 & no & \href{2D2-1p.pdf}{$\grp{2D_{2}1'}$}\clsletter{b} & \href{2C2-1p.pdf}{$\grp{2C_{2}1'}$}\clsletter{b}\\
+\href{../../../double/data/pdf/2C3.pdf}{$\grp{2C_{3}}$} & I & 6 & 4 & no & \href{2D3-1p.pdf}{$\grp{2D_{3}1'}$} & \href{2C3-1p.pdf}{$\grp{2C_{3}1'}$}\\
+\href{D3-C3.pdf}{$\grp{D_{3}}(\grp{C_{3}})$}\clsletter{a} & III & 6 & 4 & no & \href{2D3-1p.pdf}{$\grp{2D_{3}1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
+\href{D3-C3.pdf}{$\grp{D_{3}}(\grp{C_{3}})$}\clsletter{b} & III & 6 & 4 & no & \href{2D3-1p.pdf}{$\grp{2D_{3}1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
+\href{../../../double/data/pdf/2C4.pdf}{$\grp{2C_{4}}$} & I & 8 & 3 & no & \href{2D4-1p.pdf}{$\grp{2D_{4}1'}$} & \href{2C4-1p.pdf}{$\grp{2C_{4}1'}$}\\
 \href{../../../double/data/pdf/2D2.pdf}{$\grp{2D_{2}}$}\clsletter{a} & I & 8 & 1 & yes & \href{2O-1p.pdf}{$\grp{2O1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
-\href{../../../double/data/pdf/2D2.pdf}{$\grp{2D_{2}}$}\clsletter{b} & I & 8 & 3 & no & $\grp{2D_{4}1'}$ & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
-$\grp{2C_{2}1'}$\clsletter{a} & II & 8 & 3 & no & $\grp{2D_{4}1'}$ & $\grp{2C_{4}1'}$\\
-$\grp{2C_{2}1'}$\clsletter{b} & II & 8 & 6 & no & $\grp{2D_{2}1'}$\clsletter{b} & $\grp{2C_{2}1'}$\clsletter{b}\\
-\href{2C4-C2.pdf}{$\grp{2C_{4}}(\grp{C_{2}})$} & III & 8 & 3 & no & $\grp{2D_{4}1'}$ & $\grp{2C_{4}1'}$\\
-$\grp{2D_{2}}(\grp{C_{2}})$\clsletter{a} & III & 8 & 3 & no & $\grp{2D_{4}1'}$ & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
-$\grp{2D_{2}}(\grp{C_{2}})$\clsletter{b} & III & 8 & 3 & no & $\grp{2D_{4}1'}$ & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
-$\grp{2D_{2}}(\grp{C_{2}})$\clsletter{c} & III & 8 & 6 & no & $\grp{2D_{2}1'}$\clsletter{b} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
-\href{../../../double/data/pdf/2D3.pdf}{$\grp{2D_{3}}$} & I & 12 & 4 & no & $\grp{2D_{3}1'}$ & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
-\href{2C3-1p.pdf}{$\grp{2C_{3}1'}$} & II & 12 & 4 & no & $\grp{2D_{3}1'}$ & \href{2C3-1p.pdf}{$\grp{2C_{3}1'}$}\\
-\href{2D3-C3.pdf}{$\grp{2D_{3}}(\grp{C_{3}})$} & III & 12 & 4 & no & $\grp{2D_{3}1'}$ & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
-\href{../../../double/data/pdf/2D4.pdf}{$\grp{2D_{4}}$} & I & 16 & 3 & no & $\grp{2D_{4}1'}$ & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
-$\grp{2C_{4}1'}$ & II & 16 & 3 & no & $\grp{2D_{4}1'}$ & $\grp{2C_{4}1'}$\\
-$\grp{2D_{2}1'}$\clsletter{a} & II & 16 & 1 & yes & \href{2O-1p.pdf}{$\grp{2O1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
-$\grp{2D_{2}1'}$\clsletter{b} & II & 16 & 3 & no & $\grp{2D_{4}1'}$ & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
-\href{2D4-C4.pdf}{$\grp{2D_{4}}(\grp{C_{4}})$} & III & 16 & 3 & no & $\grp{2D_{4}1'}$ & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
-\href{2D4-D2.pdf}{$\grp{2D_{4}}(\grp{D_{2}})$}\clsletter{a} & III & 16 & 3 & no & $\grp{2D_{4}1'}$ & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
-\href{2D4-D2.pdf}{$\grp{2D_{4}}(\grp{D_{2}})$}\clsletter{b} & III & 16 & 3 & no & $\grp{2D_{4}1'}$ & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
+\href{../../../double/data/pdf/2D2.pdf}{$\grp{2D_{2}}$}\clsletter{b} & I & 8 & 3 & no & \href{2D4-1p.pdf}{$\grp{2D_{4}1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
+\href{2C2-1p.pdf}{$\grp{2C_{2}1'}$}\clsletter{a} & II & 8 & 3 & no & \href{2D4-1p.pdf}{$\grp{2D_{4}1'}$} & \href{2C4-1p.pdf}{$\grp{2C_{4}1'}$}\\
+\href{2C2-1p.pdf}{$\grp{2C_{2}1'}$}\clsletter{b} & II & 8 & 6 & no & \href{2D2-1p.pdf}{$\grp{2D_{2}1'}$}\clsletter{b} & \href{2C2-1p.pdf}{$\grp{2C_{2}1'}$}\clsletter{b}\\
+\href{2C4-C2.pdf}{$\grp{2C_{4}}(\grp{C_{2}})$} & III & 8 & 3 & no & \href{2D4-1p.pdf}{$\grp{2D_{4}1'}$} & \href{2C4-1p.pdf}{$\grp{2C_{4}1'}$}\\
+\href{2D2-C2.pdf}{$\grp{2D_{2}}(\grp{C_{2}})$}\clsletter{a} & III & 8 & 3 & no & \href{2D4-1p.pdf}{$\grp{2D_{4}1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
+\href{2D2-C2.pdf}{$\grp{2D_{2}}(\grp{C_{2}})$}\clsletter{b} & III & 8 & 3 & no & \href{2D4-1p.pdf}{$\grp{2D_{4}1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
+\href{2D2-C2.pdf}{$\grp{2D_{2}}(\grp{C_{2}})$}\clsletter{c} & III & 8 & 6 & no & \href{2D2-1p.pdf}{$\grp{2D_{2}1'}$}\clsletter{b} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
+\href{../../../double/data/pdf/2D3.pdf}{$\grp{2D_{3}}$} & I & 12 & 4 & no & \href{2D3-1p.pdf}{$\grp{2D_{3}1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
+\href{2C3-1p.pdf}{$\grp{2C_{3}1'}$} & II & 12 & 4 & no & \href{2D3-1p.pdf}{$\grp{2D_{3}1'}$} & \href{2C3-1p.pdf}{$\grp{2C_{3}1'}$}\\
+\href{2D3-C3.pdf}{$\grp{2D_{3}}(\grp{C_{3}})$} & III & 12 & 4 & no & \href{2D3-1p.pdf}{$\grp{2D_{3}1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
+\href{../../../double/data/pdf/2D4.pdf}{$\grp{2D_{4}}$} & I & 16 & 3 & no & \href{2D4-1p.pdf}{$\grp{2D_{4}1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
+\href{2C4-1p.pdf}{$\grp{2C_{4}1'}$} & II & 16 & 3 & no & \href{2D4-1p.pdf}{$\grp{2D_{4}1'}$} & \href{2C4-1p.pdf}{$\grp{2C_{4}1'}$}\\
+\href{2D2-1p.pdf}{$\grp{2D_{2}1'}$}\clsletter{a} & II & 16 & 1 & yes & \href{2O-1p.pdf}{$\grp{2O1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
+\href{2D2-1p.pdf}{$\grp{2D_{2}1'}$}\clsletter{b} & II & 16 & 3 & no & \href{2D4-1p.pdf}{$\grp{2D_{4}1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
+\href{2D4-C4.pdf}{$\grp{2D_{4}}(\grp{C_{4}})$} & III & 16 & 3 & no & \href{2D4-1p.pdf}{$\grp{2D_{4}1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
+\href{2D4-D2.pdf}{$\grp{2D_{4}}(\grp{D_{2}})$}\clsletter{a} & III & 16 & 3 & no & \href{2D4-1p.pdf}{$\grp{2D_{4}1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
+\href{2D4-D2.pdf}{$\grp{2D_{4}}(\grp{D_{2}})$}\clsletter{b} & III & 16 & 3 & no & \href{2D4-1p.pdf}{$\grp{2D_{4}1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
 \href{../../../double/data/pdf/2T.pdf}{$\grp{2T}$} & I & 24 & 1 & yes & \href{2O-1p.pdf}{$\grp{2O1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
-$\grp{2D_{3}1'}$ & II & 24 & 4 & no & $\grp{2D_{3}1'}$ & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
-$\grp{2D_{4}1'}$ & II & 32 & 3 & no & $\grp{2D_{4}1'}$ & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
+\href{2D3-1p.pdf}{$\grp{2D_{3}1'}$} & II & 24 & 4 & no & \href{2D3-1p.pdf}{$\grp{2D_{3}1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
+\href{2D4-1p.pdf}{$\grp{2D_{4}1'}$} & II & 32 & 3 & no & \href{2D4-1p.pdf}{$\grp{2D_{4}1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
 \href{../../../double/data/pdf/2O.pdf}{$\grp{2O}$} & I & 48 & 1 & yes & \href{2O-1p.pdf}{$\grp{2O1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
-$\grp{2T1'}$ & II & 48 & 1 & yes & \href{2O-1p.pdf}{$\grp{2O1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
+\href{2T-1p.pdf}{$\grp{2T1'}$} & II & 48 & 1 & yes & \href{2O-1p.pdf}{$\grp{2O1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
 \href{2O-T.pdf}{$\grp{2O}(\grp{T})$} & III & 48 & 1 & yes & \href{2O-1p.pdf}{$\grp{2O1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\*
 \href{2O-1p.pdf}{$\grp{2O1'}$} & II & 96 & 1 & yes & \href{2O-1p.pdf}{$\grp{2O1'}$} & \href{2C1-1p.pdf}{$\grp{2C_{1}1'}$}\\
 \bottomrule\end{longtable}}

@@ -127,6 +127,7 @@ o3md := rec(
   ("corepresentations") := [
     rec( ("case") := "c", ("indicator") := 0, ("irrep") := "1E1h", ("partner") := "2E1h" )
   ],
+  ("frame") := "magnetic/C4-C2#/frame",
   ("fusion") := rec(
     ("corepresentations") := [ "A", "B", "1E1h" ],
     ("products") := [

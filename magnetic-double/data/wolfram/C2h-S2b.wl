@@ -3,9 +3,14 @@
 o3md = <|
   "elements" -> <|"count" -> 4, "lift_bits" -> {0, 0, 1, 1}|>,
   "group" -> <|
+    "centralizer" -> <|"normalizer_index" -> 1, "symbol" -> "2C_infh1'"|>,
     "hermann_mauguin" -> "2'/m'b",
     "image" -> "magnetic/C2h-S2#",
     "magnetic_type" -> "III",
+    "normalizer" -> <|
+      "index" -> <|"reason" -> "continuous-group", "value" -> Null|>,
+      "symbol" -> "2C_infh1'"
+    |>,
     "section_of" -> "magnetic-double/2C2h-S2#",
     "symbol" -> "C_2h(S_2)b"
   |>,

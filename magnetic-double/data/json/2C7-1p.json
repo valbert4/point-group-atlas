@@ -1,0 +1,3570 @@
+{
+  "antiunitary_classes": [
+    {
+      "ambivalent": false,
+      "class": "E",
+      "element_order": 4,
+      "inverse_class": "bE",
+      "power_map": "bE"
+    },
+    {
+      "ambivalent": false,
+      "class": "bE",
+      "element_order": 4,
+      "inverse_class": "E",
+      "power_map": "bE"
+    },
+    {
+      "ambivalent": false,
+      "class": "C7",
+      "element_order": 28,
+      "inverse_class": "bC76",
+      "power_map": "bC72"
+    },
+    {
+      "ambivalent": false,
+      "class": "bC7",
+      "element_order": 28,
+      "inverse_class": "C76",
+      "power_map": "bC72"
+    },
+    {
+      "ambivalent": false,
+      "class": "C72",
+      "element_order": 28,
+      "inverse_class": "bC75",
+      "power_map": "C74"
+    },
+    {
+      "ambivalent": false,
+      "class": "bC72",
+      "element_order": 28,
+      "inverse_class": "C75",
+      "power_map": "C74"
+    },
+    {
+      "ambivalent": false,
+      "class": "C73",
+      "element_order": 28,
+      "inverse_class": "bC74",
+      "power_map": "C76"
+    },
+    {
+      "ambivalent": false,
+      "class": "bC73",
+      "element_order": 28,
+      "inverse_class": "C74",
+      "power_map": "C76"
+    },
+    {
+      "ambivalent": false,
+      "class": "C74",
+      "element_order": 28,
+      "inverse_class": "bC73",
+      "power_map": "C7"
+    },
+    {
+      "ambivalent": false,
+      "class": "bC74",
+      "element_order": 28,
+      "inverse_class": "C73",
+      "power_map": "C7"
+    },
+    {
+      "ambivalent": false,
+      "class": "C75",
+      "element_order": 28,
+      "inverse_class": "bC72",
+      "power_map": "C73"
+    },
+    {
+      "ambivalent": false,
+      "class": "bC75",
+      "element_order": 28,
+      "inverse_class": "C72",
+      "power_map": "C73"
+    },
+    {
+      "ambivalent": false,
+      "class": "C76",
+      "element_order": 28,
+      "inverse_class": "bC7",
+      "power_map": "bC75"
+    },
+    {
+      "ambivalent": false,
+      "class": "bC76",
+      "element_order": 28,
+      "inverse_class": "C7",
+      "power_map": "bC75"
+    }
+  ],
+  "clebsch_gordan": {
+    "corepresentations": [
+      "A",
+      "1E1",
+      "1E2",
+      "1E3",
+      "A7h",
+      "1E1h",
+      "1E3h",
+      "1E5h"
+    ],
+    "kind": "table",
+    "products": [
+      {
+        "a": "A",
+        "b": "A7h",
+        "couplings": [
+          {
+            "c": "A7h",
+            "kappa": 1,
+            "phase": "1",
+            "pointer": "double/2C7#/clebsch_gordan/products/0/couplings/0",
+            "separation": "unique"
+          }
+        ]
+      },
+      {
+        "a": "A",
+        "b": "1E1h",
+        "couplings": [
+          {
+            "c": "1E1h",
+            "kappa": 1,
+            "phase": "1",
+            "pointer": "double/2C7#/clebsch_gordan/products/1/couplings/0",
+            "separation": "unique"
+          }
+        ]
+      },
+      {
+        "a": "A",
+        "b": "1E3h",
+        "couplings": [
+          {
+            "c": "1E3h",
+            "kappa": 1,
+            "phase": "1",
+            "pointer": "double/2C7#/clebsch_gordan/products/3/couplings/0",
+            "separation": "unique"
+          }
+        ]
+      },
+      {
+        "a": "A",
+        "b": "1E5h",
+        "couplings": [
+          {
+            "c": "1E5h",
+            "kappa": 1,
+            "phase": "1",
+            "pointer": "double/2C7#/clebsch_gordan/products/5/couplings/0",
+            "separation": "unique"
+          }
+        ]
+      },
+      {
+        "a": "1E1",
+        "b": "A7h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E5h",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  }
+                ]
+              }
+            ],
+            "separation": "row order"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E5h",
+            "kappa": 2,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "row order"
+          }
+        ]
+      },
+      {
+        "a": "1E1",
+        "b": "1E1h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E1h",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "unique"
+          },
+          {
+            "c": "1E3h",
+            "kappa": 1,
+            "phase": "1",
+            "pointer": "double/2C7#/clebsch_gordan/products/8/couplings/0",
+            "separation": "unique"
+          }
+        ]
+      },
+      {
+        "a": "1E1",
+        "b": "1E3h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E1h",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  }
+                ]
+              }
+            ],
+            "separation": "unique"
+          },
+          {
+            "c": "1E5h",
+            "kappa": 1,
+            "phase": "1",
+            "pointer": "double/2C7#/clebsch_gordan/products/10/couplings/0",
+            "separation": "unique"
+          }
+        ]
+      },
+      {
+        "a": "1E1",
+        "b": "1E5h",
+        "couplings": [
+          {
+            "c": "A7h",
+            "kappa": 1,
+            "phase": "1",
+            "pointer": "double/2C7#/clebsch_gordan/products/12/couplings/0",
+            "separation": "unique"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E3h",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  }
+                ]
+              }
+            ],
+            "separation": "unique"
+          }
+        ]
+      },
+      {
+        "a": "1E2",
+        "b": "A7h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E3h",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  }
+                ]
+              }
+            ],
+            "separation": "row order"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E3h",
+            "kappa": 2,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "row order"
+          }
+        ]
+      },
+      {
+        "a": "1E2",
+        "b": "1E1h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E3h",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "unique"
+          },
+          {
+            "c": "1E5h",
+            "kappa": 1,
+            "phase": "1",
+            "pointer": "double/2C7#/clebsch_gordan/products/22/couplings/0",
+            "separation": "unique"
+          }
+        ]
+      },
+      {
+        "a": "1E2",
+        "b": "1E3h",
+        "couplings": [
+          {
+            "c": "A7h",
+            "kappa": 1,
+            "phase": "1",
+            "pointer": "double/2C7#/clebsch_gordan/products/24/couplings/0",
+            "separation": "unique"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E1h",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "unique"
+          }
+        ]
+      },
+      {
+        "a": "1E2",
+        "b": "1E5h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E1h",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  }
+                ]
+              }
+            ],
+            "separation": "unique"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E5h",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "unique"
+          }
+        ]
+      },
+      {
+        "a": "1E3",
+        "b": "A7h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E1h",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  }
+                ]
+              }
+            ],
+            "separation": "row order"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E1h",
+            "kappa": 2,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "row order"
+          }
+        ]
+      },
+      {
+        "a": "1E3",
+        "b": "1E1h",
+        "couplings": [
+          {
+            "c": "A7h",
+            "kappa": 1,
+            "phase": "1",
+            "pointer": "double/2C7#/clebsch_gordan/products/36/couplings/0",
+            "separation": "unique"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E5h",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "unique"
+          }
+        ]
+      },
+      {
+        "a": "1E3",
+        "b": "1E3h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E3h",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "unique"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E5h",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "unique"
+          }
+        ]
+      },
+      {
+        "a": "1E3",
+        "b": "1E5h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E1h",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "unique"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E3h",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "unique"
+          }
+        ]
+      },
+      {
+        "a": "A7h",
+        "b": "A7h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                2,
+                1
+              ]
+            },
+            "c": "A",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 1
+                  },
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 2
+                  }
+                ]
+              }
+            ],
+            "separation": "exchange-symmetric, row order"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                2,
+                1
+              ]
+            },
+            "c": "A",
+            "kappa": 2,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "M": 4,
+                      "c": [
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ]
+                      ],
+                      "f": "cyc"
+                    },
+                    "i": 1,
+                    "k": 1
+                  },
+                  {
+                    "e": {
+                      "M": 4,
+                      "c": [
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          -1,
+                          1
+                        ]
+                      ],
+                      "f": "cyc"
+                    },
+                    "i": 2,
+                    "k": 2
+                  }
+                ]
+              }
+            ],
+            "separation": "exchange-symmetric, row order"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                2,
+                1
+              ]
+            },
+            "c": "A",
+            "kappa": 3,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "M": 4,
+                      "c": [
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ]
+                      ],
+                      "f": "cyc"
+                    },
+                    "i": 1,
+                    "k": 2
+                  },
+                  {
+                    "e": {
+                      "M": 4,
+                      "c": [
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ]
+                      ],
+                      "f": "cyc"
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "exchange-symmetric, row order"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                2,
+                1
+              ]
+            },
+            "c": "A",
+            "kappa": 4,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  },
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "exchange-antisymmetric"
+          }
+        ]
+      },
+      {
+        "a": "A7h",
+        "b": "1E1h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E3",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "row order"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E3",
+            "kappa": 2,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "row order"
+          }
+        ]
+      },
+      {
+        "a": "A7h",
+        "b": "1E3h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E2",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "row order"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E2",
+            "kappa": 2,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "row order"
+          }
+        ]
+      },
+      {
+        "a": "A7h",
+        "b": "1E5h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E1",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "row order"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E1",
+            "kappa": 2,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "row order"
+          }
+        ]
+      },
+      {
+        "a": "1E1h",
+        "b": "1E1h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                2,
+                1
+              ]
+            },
+            "c": "A",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "M": 4,
+                      "c": [
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ]
+                      ],
+                      "f": "cyc"
+                    },
+                    "i": 1,
+                    "k": 2
+                  },
+                  {
+                    "e": {
+                      "M": 4,
+                      "c": [
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ]
+                      ],
+                      "f": "cyc"
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "exchange-symmetric"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                2,
+                1
+              ]
+            },
+            "c": "A",
+            "kappa": 2,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  },
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "exchange-antisymmetric"
+          },
+          {
+            "c": "1E1",
+            "kappa": 1,
+            "phase": "1",
+            "pointer": "double/2C7#/clebsch_gordan/products/56/couplings/0",
+            "separation": "unique"
+          }
+        ]
+      },
+      {
+        "a": "1E1h",
+        "b": "1E3h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E1",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  }
+                ]
+              }
+            ],
+            "separation": "unique"
+          },
+          {
+            "c": "1E2",
+            "kappa": 1,
+            "phase": "1",
+            "pointer": "double/2C7#/clebsch_gordan/products/58/couplings/0",
+            "separation": "unique"
+          }
+        ]
+      },
+      {
+        "a": "1E1h",
+        "b": "1E5h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E2",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  }
+                ]
+              }
+            ],
+            "separation": "unique"
+          },
+          {
+            "c": "1E3",
+            "kappa": 1,
+            "phase": "1",
+            "pointer": "double/2C7#/clebsch_gordan/products/60/couplings/0",
+            "separation": "unique"
+          }
+        ]
+      },
+      {
+        "a": "1E3h",
+        "b": "1E3h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                2,
+                1
+              ]
+            },
+            "c": "A",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "M": 4,
+                      "c": [
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ]
+                      ],
+                      "f": "cyc"
+                    },
+                    "i": 1,
+                    "k": 2
+                  },
+                  {
+                    "e": {
+                      "M": 4,
+                      "c": [
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ]
+                      ],
+                      "f": "cyc"
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "exchange-symmetric"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                2,
+                1
+              ]
+            },
+            "c": "A",
+            "kappa": 2,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  },
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "exchange-antisymmetric"
+          },
+          {
+            "c": "1E3",
+            "kappa": 1,
+            "phase": "1",
+            "pointer": "double/2C7#/clebsch_gordan/products/67/couplings/0",
+            "separation": "unique"
+          }
+        ]
+      },
+      {
+        "a": "1E3h",
+        "b": "1E5h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E1",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  }
+                ]
+              }
+            ],
+            "separation": "unique"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E3",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "unique"
+          }
+        ]
+      },
+      {
+        "a": "1E5h",
+        "b": "1E5h",
+        "couplings": [
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                2,
+                1
+              ]
+            },
+            "c": "A",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "M": 4,
+                      "c": [
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ]
+                      ],
+                      "f": "cyc"
+                    },
+                    "i": 1,
+                    "k": 2
+                  },
+                  {
+                    "e": {
+                      "M": 4,
+                      "c": [
+                        [
+                          0,
+                          1
+                        ],
+                        [
+                          1,
+                          1
+                        ]
+                      ],
+                      "f": "cyc"
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "exchange-symmetric"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                2,
+                1
+              ]
+            },
+            "c": "A",
+            "kappa": 2,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 2
+                  },
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        -1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "exchange-antisymmetric"
+          },
+          {
+            "N": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            },
+            "c": "1E2",
+            "kappa": 1,
+            "partners": [
+              {
+                "mu": 1,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 2,
+                    "k": 2
+                  }
+                ]
+              },
+              {
+                "mu": 2,
+                "terms": [
+                  {
+                    "e": {
+                      "f": "q",
+                      "v": [
+                        1,
+                        1
+                      ]
+                    },
+                    "i": 1,
+                    "k": 1
+                  }
+                ]
+              }
+            ],
+            "separation": "unique"
+          }
+        ]
+      }
+    ]
+  },
+  "corepresentation_table": {
+    "characters": [
+      [
+        {
+          "f": "q",
+          "v": [
+            2,
+            1
+          ]
+        },
+        {
+          "f": "q",
+          "v": [
+            -2,
+            1
+          ]
+        },
+        {
+          "f": "q",
+          "v": [
+            -2,
+            1
+          ]
+        },
+        {
+          "f": "q",
+          "v": [
+            2,
+            1
+          ]
+        },
+        {
+          "f": "q",
+          "v": [
+            2,
+            1
+          ]
+        },
+        {
+          "f": "q",
+          "v": [
+            -2,
+            1
+          ]
+        },
+        {
+          "f": "q",
+          "v": [
+            -2,
+            1
+          ]
+        },
+        {
+          "f": "q",
+          "v": [
+            2,
+            1
+          ]
+        }
+      ],
+      [
+        {
+          "f": "q",
+          "v": [
+            2,
+            1
+          ]
+        },
+        {
+          "f": "q",
+          "v": [
+            -2,
+            1
+          ]
+        },
+        {
+          "M": 7,
+          "c": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "f": "cyc"
+        },
+        {
+          "M": 7,
+          "c": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "f": "cyc"
+        },
+        {
+          "M": 7,
+          "c": [
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          "f": "cyc"
+        },
+        {
+          "M": 7,
+          "c": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "f": "cyc"
+        },
+        {
+          "M": 7,
+          "c": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          "f": "cyc"
+        },
+        {
+          "M": 7,
+          "c": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "f": "cyc"
+        }
+      ],
+      [
+        {
+          "f": "q",
+          "v": [
+            2,
+            1
+          ]
+        },
+        {
+          "f": "q",
+          "v": [
+            -2,
+            1
+          ]
+        },
+        {
+          "M": 7,
+          "c": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          "f": "cyc"
+        },
+        {
+          "M": 7,
+          "c": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "f": "cyc"
+        },
+        {
+          "M": 7,
+          "c": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "f": "cyc"
+        },
+        {
+          "M": 7,
+          "c": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "f": "cyc"
+        },
+        {
+          "M": 7,
+          "c": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "f": "cyc"
+        },
+        {
+          "M": 7,
+          "c": [
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          "f": "cyc"
+        }
+      ],
+      [
+        {
+          "f": "q",
+          "v": [
+            2,
+            1
+          ]
+        },
+        {
+          "f": "q",
+          "v": [
+            -2,
+            1
+          ]
+        },
+        {
+          "M": 7,
+          "c": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "f": "cyc"
+        },
+        {
+          "M": 7,
+          "c": [
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          "f": "cyc"
+        },
+        {
+          "M": 7,
+          "c": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "f": "cyc"
+        },
+        {
+          "M": 7,
+          "c": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          "f": "cyc"
+        },
+        {
+          "M": 7,
+          "c": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "f": "cyc"
+        },
+        {
+          "M": 7,
+          "c": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "f": "cyc"
+        }
+      ]
+    ],
+    "classes": [
+      [
+        "E"
+      ],
+      [
+        "bE"
+      ],
+      [
+        "C7",
+        "C76"
+      ],
+      [
+        "bC7",
+        "bC76"
+      ],
+      [
+        "C72",
+        "C75"
+      ],
+      [
+        "bC72",
+        "bC75"
+      ],
+      [
+        "C73",
+        "C74"
+      ],
+      [
+        "bC73",
+        "bC74"
+      ]
+    ],
+    "rows": [
+      [
+        "A7h",
+        "A7h"
+      ],
+      [
+        "1E1h",
+        "2E1h"
+      ],
+      [
+        "1E3h",
+        "2E3h"
+      ],
+      [
+        "1E5h",
+        "2E5h"
+      ]
+    ]
+  },
+  "corepresentations": [
+    {
+      "N": "double/2C7#/clebsch_gordan/products/49/couplings/0",
+      "case": "b",
+      "irrep": "A7h"
+    },
+    {
+      "case": "c",
+      "irrep": "1E1h",
+      "partner": "2E1h"
+    },
+    {
+      "case": "c",
+      "irrep": "1E3h",
+      "partner": "2E3h"
+    },
+    {
+      "case": "c",
+      "irrep": "1E5h",
+      "partner": "2E5h"
+    }
+  ],
+  "fusion": {
+    "corepresentations": [
+      "A",
+      "1E1",
+      "1E2",
+      "1E3",
+      "A7h",
+      "1E1h",
+      "1E3h",
+      "1E5h"
+    ],
+    "products": [
+      {
+        "a": "A",
+        "b": "A7h",
+        "terms": [
+          {
+            "corepresentation": "A7h",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "a": "A",
+        "b": "1E1h",
+        "terms": [
+          {
+            "corepresentation": "1E1h",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "a": "A",
+        "b": "1E3h",
+        "terms": [
+          {
+            "corepresentation": "1E3h",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "a": "A",
+        "b": "1E5h",
+        "terms": [
+          {
+            "corepresentation": "1E5h",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "a": "1E1",
+        "b": "A7h",
+        "terms": [
+          {
+            "corepresentation": "1E5h",
+            "multiplicity": 2
+          }
+        ]
+      },
+      {
+        "a": "1E1",
+        "b": "1E1h",
+        "terms": [
+          {
+            "corepresentation": "1E1h",
+            "multiplicity": 1
+          },
+          {
+            "corepresentation": "1E3h",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "a": "1E1",
+        "b": "1E3h",
+        "terms": [
+          {
+            "corepresentation": "1E1h",
+            "multiplicity": 1
+          },
+          {
+            "corepresentation": "1E5h",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "a": "1E1",
+        "b": "1E5h",
+        "terms": [
+          {
+            "corepresentation": "A7h",
+            "multiplicity": 1
+          },
+          {
+            "corepresentation": "1E3h",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "a": "1E2",
+        "b": "A7h",
+        "terms": [
+          {
+            "corepresentation": "1E3h",
+            "multiplicity": 2
+          }
+        ]
+      },
+      {
+        "a": "1E2",
+        "b": "1E1h",
+        "terms": [
+          {
+            "corepresentation": "1E3h",
+            "multiplicity": 1
+          },
+          {
+            "corepresentation": "1E5h",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "a": "1E2",
+        "b": "1E3h",
+        "terms": [
+          {
+            "corepresentation": "A7h",
+            "multiplicity": 1
+          },
+          {
+            "corepresentation": "1E1h",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "a": "1E2",
+        "b": "1E5h",
+        "terms": [
+          {
+            "corepresentation": "1E1h",
+            "multiplicity": 1
+          },
+          {
+            "corepresentation": "1E5h",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "a": "1E3",
+        "b": "A7h",
+        "terms": [
+          {
+            "corepresentation": "1E1h",
+            "multiplicity": 2
+          }
+        ]
+      },
+      {
+        "a": "1E3",
+        "b": "1E1h",
+        "terms": [
+          {
+            "corepresentation": "A7h",
+            "multiplicity": 1
+          },
+          {
+            "corepresentation": "1E5h",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "a": "1E3",
+        "b": "1E3h",
+        "terms": [
+          {
+            "corepresentation": "1E3h",
+            "multiplicity": 1
+          },
+          {
+            "corepresentation": "1E5h",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "a": "1E3",
+        "b": "1E5h",
+        "terms": [
+          {
+            "corepresentation": "1E1h",
+            "multiplicity": 1
+          },
+          {
+            "corepresentation": "1E3h",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "a": "A7h",
+        "b": "A7h",
+        "terms": [
+          {
+            "corepresentation": "A",
+            "multiplicity": 4
+          }
+        ]
+      },
+      {
+        "a": "A7h",
+        "b": "1E1h",
+        "terms": [
+          {
+            "corepresentation": "1E3",
+            "multiplicity": 2
+          }
+        ]
+      },
+      {
+        "a": "A7h",
+        "b": "1E3h",
+        "terms": [
+          {
+            "corepresentation": "1E2",
+            "multiplicity": 2
+          }
+        ]
+      },
+      {
+        "a": "A7h",
+        "b": "1E5h",
+        "terms": [
+          {
+            "corepresentation": "1E1",
+            "multiplicity": 2
+          }
+        ]
+      },
+      {
+        "a": "1E1h",
+        "b": "1E1h",
+        "terms": [
+          {
+            "corepresentation": "A",
+            "multiplicity": 2
+          },
+          {
+            "corepresentation": "1E1",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "a": "1E1h",
+        "b": "1E3h",
+        "terms": [
+          {
+            "corepresentation": "1E1",
+            "multiplicity": 1
+          },
+          {
+            "corepresentation": "1E2",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "a": "1E1h",
+        "b": "1E5h",
+        "terms": [
+          {
+            "corepresentation": "1E2",
+            "multiplicity": 1
+          },
+          {
+            "corepresentation": "1E3",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "a": "1E3h",
+        "b": "1E3h",
+        "terms": [
+          {
+            "corepresentation": "A",
+            "multiplicity": 2
+          },
+          {
+            "corepresentation": "1E3",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "a": "1E3h",
+        "b": "1E5h",
+        "terms": [
+          {
+            "corepresentation": "1E1",
+            "multiplicity": 1
+          },
+          {
+            "corepresentation": "1E3",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "a": "1E5h",
+        "b": "1E5h",
+        "terms": [
+          {
+            "corepresentation": "A",
+            "multiplicity": 2
+          },
+          {
+            "corepresentation": "1E2",
+            "multiplicity": 1
+          }
+        ]
+      }
+    ]
+  },
+  "group": {
+    "G": "double/2C7#",
+    "abstract_type": "Z_28",
+    "centralizer": {
+      "normalizer_index": 2,
+      "symbol": "2C_infh1'"
+    },
+    "cover_of": "magnetic/C7-1p#",
+    "gap_smallgroup_id": [
+      28,
+      2
+    ],
+    "hermann_mauguin": "^d71'",
+    "magnetic_type": "II",
+    "normalizer": {
+      "index": {
+        "reason": "continuous-group",
+        "value": null
+      },
+      "symbol": "2D_infh1'"
+    },
+    "symbol": "2C_71'"
+  },
+  "schema": "point-group-atlas/magnetic-double/group/1",
+  "subduction_corepresentations": {
+    "g": [
+      {
+        "1E1h": 1,
+        "1E3h": 0,
+        "1E5h": 0,
+        "A7h": 0
+      },
+      {
+        "1E1h": 1,
+        "1E3h": 1,
+        "1E5h": 0,
+        "A7h": 0
+      },
+      {
+        "1E1h": 1,
+        "1E3h": 1,
+        "1E5h": 1,
+        "A7h": 0
+      },
+      {
+        "1E1h": 1,
+        "1E3h": 1,
+        "1E5h": 1,
+        "A7h": 1
+      },
+      {
+        "1E1h": 1,
+        "1E3h": 1,
+        "1E5h": 2,
+        "A7h": 1
+      },
+      {
+        "1E1h": 1,
+        "1E3h": 2,
+        "1E5h": 2,
+        "A7h": 1
+      },
+      {
+        "1E1h": 2,
+        "1E3h": 2,
+        "1E5h": 2,
+        "A7h": 1
+      }
+    ],
+    "twoJ_max": 13,
+    "u": [
+      {
+        "1E1h": 1,
+        "1E3h": 0,
+        "1E5h": 0,
+        "A7h": 0
+      },
+      {
+        "1E1h": 1,
+        "1E3h": 1,
+        "1E5h": 0,
+        "A7h": 0
+      },
+      {
+        "1E1h": 1,
+        "1E3h": 1,
+        "1E5h": 1,
+        "A7h": 0
+      },
+      {
+        "1E1h": 1,
+        "1E3h": 1,
+        "1E5h": 1,
+        "A7h": 1
+      },
+      {
+        "1E1h": 1,
+        "1E3h": 1,
+        "1E5h": 2,
+        "A7h": 1
+      },
+      {
+        "1E1h": 1,
+        "1E3h": 2,
+        "1E5h": 2,
+        "A7h": 1
+      },
+      {
+        "1E1h": 2,
+        "1E3h": 2,
+        "1E5h": 2,
+        "A7h": 1
+      }
+    ]
+  },
+  "subgroup_lattice": {
+    "lattice": "magnetic/C7-1p#/subgroup_lattice",
+    "nodes": [
+      {
+        "centralizer": "n05",
+        "class_size": 1,
+        "covers": [],
+        "id": "n00",
+        "kind": "section",
+        "magnetic_type": "I",
+        "node": "n00",
+        "normal": true,
+        "normalizer": "n05",
+        "order": 1,
+        "record": "double/C1#",
+        "symbol": "C_1"
+      },
+      {
+        "centralizer": "n05",
+        "class_size": 1,
+        "covers": [
+          "n00"
+        ],
+        "id": "n01",
+        "kind": "preimage",
+        "magnetic_type": "I",
+        "node": "n00",
+        "normal": true,
+        "normalizer": "n05",
+        "order": 2,
+        "record": "double/2C1#",
+        "symbol": "2C_1"
+      },
+      {
+        "centralizer": "n05",
+        "class_size": 1,
+        "covers": [
+          "n01"
+        ],
+        "id": "n02",
+        "kind": "preimage",
+        "magnetic_type": "II",
+        "node": "n01",
+        "normal": true,
+        "normalizer": "n05",
+        "order": 4,
+        "record": "magnetic-double/2C1-1p#",
+        "symbol": "2C_11'"
+      },
+      {
+        "centralizer": "n05",
+        "class_size": 1,
+        "covers": [
+          "n00"
+        ],
+        "id": "n03",
+        "kind": "section",
+        "magnetic_type": "I",
+        "node": "n02",
+        "normal": true,
+        "normalizer": "n05",
+        "order": 7,
+        "record": "double/C7#",
+        "symbol": "C_7"
+      },
+      {
+        "centralizer": "n05",
+        "class_size": 1,
+        "covers": [
+          "n01",
+          "n03"
+        ],
+        "id": "n04",
+        "kind": "preimage",
+        "magnetic_type": "I",
+        "node": "n02",
+        "normal": true,
+        "normalizer": "n05",
+        "order": 14,
+        "record": "double/2C7#",
+        "symbol": "2C_7"
+      },
+      {
+        "centralizer": "n05",
+        "class_size": 1,
+        "covers": [
+          "n02",
+          "n04"
+        ],
+        "id": "n05",
+        "kind": "preimage",
+        "magnetic_type": "II",
+        "node": "n03",
+        "normal": true,
+        "normalizer": "n05",
+        "order": 28,
+        "record": "magnetic-double/2C7-1p#",
+        "symbol": "2C_71'"
+      }
+    ]
+  },
+  "symmetrized_powers": [
+    {
+      "antisymmetrized_square": [
+        {
+          "corepresentation": "A",
+          "multiplicity": 1
+        }
+      ],
+      "corepresentation": "A7h",
+      "symmetrized_cube": [
+        {
+          "corepresentation": "A7h",
+          "multiplicity": 2
+        }
+      ],
+      "symmetrized_square": [
+        {
+          "corepresentation": "A",
+          "multiplicity": 3
+        }
+      ]
+    },
+    {
+      "antisymmetrized_square": [
+        {
+          "corepresentation": "A",
+          "multiplicity": 1
+        }
+      ],
+      "corepresentation": "1E1h",
+      "symmetrized_cube": [
+        {
+          "corepresentation": "1E1h",
+          "multiplicity": 1
+        },
+        {
+          "corepresentation": "1E3h",
+          "multiplicity": 1
+        }
+      ],
+      "symmetrized_square": [
+        {
+          "corepresentation": "A",
+          "multiplicity": 1
+        },
+        {
+          "corepresentation": "1E1",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "antisymmetrized_square": [
+        {
+          "corepresentation": "A",
+          "multiplicity": 1
+        }
+      ],
+      "corepresentation": "1E3h",
+      "symmetrized_cube": [
+        {
+          "corepresentation": "1E3h",
+          "multiplicity": 1
+        },
+        {
+          "corepresentation": "1E5h",
+          "multiplicity": 1
+        }
+      ],
+      "symmetrized_square": [
+        {
+          "corepresentation": "A",
+          "multiplicity": 1
+        },
+        {
+          "corepresentation": "1E3",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "antisymmetrized_square": [
+        {
+          "corepresentation": "A",
+          "multiplicity": 1
+        }
+      ],
+      "corepresentation": "1E5h",
+      "symmetrized_cube": [
+        {
+          "corepresentation": "1E1h",
+          "multiplicity": 1
+        },
+        {
+          "corepresentation": "1E5h",
+          "multiplicity": 1
+        }
+      ],
+      "symmetrized_square": [
+        {
+          "corepresentation": "A",
+          "multiplicity": 1
+        },
+        {
+          "corepresentation": "1E2",
+          "multiplicity": 1
+        }
+      ]
+    }
+  ],
+  "unitary_irreps": "double/2C7#/character_table/irreps",
+  "vector_corepresentations": "magnetic/C7-1p#/corepresentations",
+  "vector_products": "magnetic/C7-1p#/fusion"
+}

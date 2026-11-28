@@ -425,6 +425,7 @@ MAGNETIC_DOUBLE_SECTIONS = [
     ("$", "40"),
     ("$.group", "40.5"),
     ("$.representative", "42.1"),
+    ("$.frame", "40.4"),
     ("$.unitary_irreps", "42.1"),
     ("$.vector_corepresentations", "42.1"),
     ("$.corepresentations", "42.1"),

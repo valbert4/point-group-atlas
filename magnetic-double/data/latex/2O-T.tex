@@ -150,6 +150,7 @@
 \newcommand{\Dih}[1]{\grp{Dih_{#1}}}
 \newcommand{\iunit}{\mathrm{i}}
 \newcommand{\expe}{\mathrm{e}}
+\newcommand{\goldenratio}{\varphi}
 \newcommand{\rootunity}[1]{\zeta_{#1}}
 \newcommand{\irrJp}[2]{D^{(#1,#2)}}
 \newcommand{\repD}[1]{D^{#1}}
@@ -166,6 +167,7 @@
 \newcommand{\barred}[1]{\bar{#1}}
 \newcommand{\secondclass}{\mathrm{b}}
 \newcommand{\dmark}{{}^{d}}
+\newcommand{\SL}[1]{\grp{SL}(2,#1)}
 \newcommand{\GL}[1]{\grp{GL}(2,#1)}
 \newcommand{\hairsp}{\mkern1mu}
 \newenvironment{romanlist}{\begin{enumerate}%
@@ -211,7 +213,7 @@ The field \texttt{magnetic\symbol{95}type} is III, so $\grp{2O}(\grp{T})$ contai
 \needspace{103pt}
 \section{Symmetry operations}\label{s:elements}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.21}{21}, \href{../../../double/CONVENTIONS.pdf\#conv.22}{22}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.30.1}{30.1} and \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2}.
-\leavevmode\label{n:element.label}\label{n:index.label.t}An element of $\grp{2O}(\grp{T})$ is a pair $(x, t)$ of an element $x$ of $\grp{2O}$, its label, and $t = 1$ for an antiunitary element, the product of time reversal and $x$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2}). Two elements multiply as their labels do in the section Symmetry operations of the document of \href{../../../double/data/pdf/2O.pdf}{$\grp{2O}$}, with the factor $\elt{\barred{E}}$ when both are antiunitary. \label{n:head.order.element}\label{n:head.inverse.class}\label{n:head.square.class}\label{n:head.ambivalent} A row is a class of $\grp{2O}$. A row gives the indices $k$ of its elements and the sign $\theta$ of the elements of $\grp{2O}(\grp{T})$ over them, $-1$ for the antiunitary ones. For an antiunitary class it also gives the order of its elements (ord), the classes of the labels of their inverses and of their squares, and whether each of them is conjugate to its inverse (ambivalent). The unitary elements are those of $\grp{2T}$. The antiunitary representative $\elt{a}$ of the corepresentations (\texttt{representative}) has the label of index 2 (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.42.1}{42.1}).
+\leavevmode\label{n:element.label}\label{n:index.label.t}An element of $\grp{2O}(\grp{T})$ is a pair $(x, t)$ of an element $x$ of $\grp{2O}$, its label, and $t = 1$ for an antiunitary element, the product of time reversal and $x$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2}). Two elements multiply as their labels do in the section Symmetry operations of the document of \href{../../../double/data/pdf/2O.pdf}{$\grp{2O}$}, with the factor $\elt{\barred{E}}$ when both are antiunitary. \label{n:head.order.element}\label{n:head.inverse.class}\label{n:head.square.class}\label{n:head.ambivalent} A row is a class of $\grp{2O}$. A row gives the indices $k$ of its elements and the sign $\theta$ of the elements of $\grp{2O}(\grp{T})$ over them, $-1$ for the antiunitary ones. For an antiunitary class it also gives the order of its elements (ord), the classes of the labels of their inverses and of their squares, and whether each of them is conjugate to its inverse (ambivalent). The unitary elements are those of $\grp{2T}$. The antiunitary representative $\elt{a}$ of the corepresentations (\texttt{representative}) has the label of index 2 (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.42.1}{42.1}). The frame of \href{../../../magnetic/data/pdf/O-T.pdf}{$\grp{O}(\grp{T})$} (\texttt{frame}) is the identity, so the elements of the record of $\grp{2T}$ are those of $\grp{2O}$ with the same matrices.
 {\small\begin{longtable}{@{}llrrlll@{}}\toprule
 class & $k$ & $\theta$ & ord & inverse & square & ambivalent\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
@@ -444,13 +446,13 @@ subgrp & type & order & conjugates & normal & normalizer & centralizer\\\midrule
 \href{C2-C1.pdf}{$\grp{C_{2}}(\grp{C_{1}})$} & III & 2 & 12 & no & \href{2C2-C1.pdf}{$\grp{2C_{2}}(\grp{C_{1}})$} & \href{2C2-C1.pdf}{$\grp{2C_{2}}(\grp{C_{1}})$}\\
 \href{../../../double/data/pdf/C3.pdf}{$\grp{C_{3}}$} & I & 3 & 4 & no & \href{2D3-C3.pdf}{$\grp{2D_{3}}(\grp{C_{3}})$} & \href{../../../double/data/pdf/2C3.pdf}{$\grp{2C_{3}}$}\\
 \href{../../../double/data/pdf/2C2.pdf}{$\grp{2C_{2}}$} & I & 4 & 3 & no & \href{2D4-D2.pdf}{$\grp{2D_{4}}(\grp{D_{2}})$} & \href{2C4-C2.pdf}{$\grp{2C_{4}}(\grp{C_{2}})$}\\
-\href{2C2-C1.pdf}{$\grp{2C_{2}}(\grp{C_{1}})$} & III & 4 & 6 & no & $\grp{2D_{2}}(\grp{C_{2}})$ & \href{2C2-C1.pdf}{$\grp{2C_{2}}(\grp{C_{1}})$}\\
+\href{2C2-C1.pdf}{$\grp{2C_{2}}(\grp{C_{1}})$} & III & 4 & 6 & no & \href{2D2-C2.pdf}{$\grp{2D_{2}}(\grp{C_{2}})$} & \href{2C2-C1.pdf}{$\grp{2C_{2}}(\grp{C_{1}})$}\\
 \href{../../../double/data/pdf/2C3.pdf}{$\grp{2C_{3}}$} & I & 6 & 4 & no & \href{2D3-C3.pdf}{$\grp{2D_{3}}(\grp{C_{3}})$} & \href{../../../double/data/pdf/2C3.pdf}{$\grp{2C_{3}}$}\\
-$\grp{D_{3}}(\grp{C_{3}})$\clsletter{a} & III & 6 & 4 & no & \href{2D3-C3.pdf}{$\grp{2D_{3}}(\grp{C_{3}})$} & \href{../../../double/data/pdf/2C1.pdf}{$\grp{2C_{1}}$}\\
-$\grp{D_{3}}(\grp{C_{3}})$\clsletter{b} & III & 6 & 4 & no & \href{2D3-C3.pdf}{$\grp{2D_{3}}(\grp{C_{3}})$} & \href{../../../double/data/pdf/2C1.pdf}{$\grp{2C_{1}}$}\\
+\href{D3-C3.pdf}{$\grp{D_{3}}(\grp{C_{3}})$}\clsletter{a} & III & 6 & 4 & no & \href{2D3-C3.pdf}{$\grp{2D_{3}}(\grp{C_{3}})$} & \href{../../../double/data/pdf/2C1.pdf}{$\grp{2C_{1}}$}\\
+\href{D3-C3.pdf}{$\grp{D_{3}}(\grp{C_{3}})$}\clsletter{b} & III & 6 & 4 & no & \href{2D3-C3.pdf}{$\grp{2D_{3}}(\grp{C_{3}})$} & \href{../../../double/data/pdf/2C1.pdf}{$\grp{2C_{1}}$}\\
 \href{2C4-C2.pdf}{$\grp{2C_{4}}(\grp{C_{2}})$} & III & 8 & 3 & no & \href{2D4-D2.pdf}{$\grp{2D_{4}}(\grp{D_{2}})$} & \href{2C4-C2.pdf}{$\grp{2C_{4}}(\grp{C_{2}})$}\\
 \href{../../../double/data/pdf/2D2.pdf}{$\grp{2D_{2}}$} & I & 8 & 1 & yes & \href{2O-T.pdf}{$\grp{2O}(\grp{T})$} & \href{../../../double/data/pdf/2C1.pdf}{$\grp{2C_{1}}$}\\
-$\grp{2D_{2}}(\grp{C_{2}})$ & III & 8 & 3 & no & \href{2D4-D2.pdf}{$\grp{2D_{4}}(\grp{D_{2}})$} & \href{../../../double/data/pdf/2C1.pdf}{$\grp{2C_{1}}$}\\
+\href{2D2-C2.pdf}{$\grp{2D_{2}}(\grp{C_{2}})$} & III & 8 & 3 & no & \href{2D4-D2.pdf}{$\grp{2D_{4}}(\grp{D_{2}})$} & \href{../../../double/data/pdf/2C1.pdf}{$\grp{2C_{1}}$}\\
 \href{2D3-C3.pdf}{$\grp{2D_{3}}(\grp{C_{3}})$} & III & 12 & 4 & no & \href{2D3-C3.pdf}{$\grp{2D_{3}}(\grp{C_{3}})$} & \href{../../../double/data/pdf/2C1.pdf}{$\grp{2C_{1}}$}\\
 \href{2D4-D2.pdf}{$\grp{2D_{4}}(\grp{D_{2}})$} & III & 16 & 3 & no & \href{2D4-D2.pdf}{$\grp{2D_{4}}(\grp{D_{2}})$} & \href{../../../double/data/pdf/2C1.pdf}{$\grp{2C_{1}}$}\\
 \href{../../../double/data/pdf/2T.pdf}{$\grp{2T}$} & I & 24 & 1 & yes & \href{2O-T.pdf}{$\grp{2O}(\grp{T})$} & \href{../../../double/data/pdf/2C1.pdf}{$\grp{2C_{1}}$}\\*

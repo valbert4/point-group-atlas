@@ -359,6 +359,7 @@ o3md := rec(
     rec( ("case") := "c", ("indicator") := 0, ("irrep") := "1E1hg", ("partner") := "2E1hg" ),
     rec( ("case") := "c", ("indicator") := 0, ("irrep") := "1E1hu", ("partner") := "2E1hu" )
   ],
+  ("frame") := "magnetic/C4h-C2h#/frame",
   ("fusion") := rec(
     ("corepresentations") := [ "Ag", "Bg", "Au", "Bu", "1E1hg", "1E1hu" ],
     ("products") := [
@@ -643,7 +644,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n10",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2S4-C2#",
         ("symbol") := "2S_4(C_2)"
       ),
       rec(

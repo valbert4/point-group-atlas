@@ -152,6 +152,7 @@ o3md = {
             'irrep': 'A1hu'
         }
     ],
+    'frame': 'magnetic/C2h-S2#/frame',
     'fusion': {
         'corepresentations': ['Ag', 'Au', 'A1hg', 'A1hu'],
         'products': [
@@ -340,7 +341,7 @@ o3md = {
                 'normal': True,
                 'normalizer': 'n15',
                 'order': 2,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/C1v-C1#',
                 'symbol': 'C_1v(C_1)'
             },
             {
@@ -354,7 +355,7 @@ o3md = {
                 'normal': True,
                 'normalizer': 'n15',
                 'order': 2,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/C1v-C1#',
                 'symbol': 'C_1v(C_1)'
             },
             {
@@ -396,7 +397,7 @@ o3md = {
                 'normal': True,
                 'normalizer': 'n15',
                 'order': 4,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2C1v-C1#',
                 'symbol': '2C_1v(C_1)'
             },
             {

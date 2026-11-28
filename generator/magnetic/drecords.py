@@ -122,6 +122,7 @@ def record(stem):
            "vector_products": pointer("magnetic", m, "/fusion")}
     if not M.grey:
         doc["representative"] = M.a
+        doc["frame"] = pointer("magnetic", m, "/frame")
     coreps = M.corepresentations()
     entries, n_matrices = [], {}
     for L, case, iota, partner in coreps:
@@ -245,6 +246,63 @@ def section_classes(M):
     return sorted(classes, key=lambda v: (v[ki] if ki is not None else 0, v))
 
 
+def section_normalizer_centralizer(M, bits):
+    """The normalizer and the centralizer of the section of lift bits `bits` over M in Pin^-(3)1' (section 47), in the form
+    of volume II's section records: {symbol, index} and {symbol, normalizer_index}.  Conjugation by (y, s) carries (x, t)
+    to (y x y^-1, t), so both hold Theta and E-bar: the normalizer is N'1', N' the elements of Pin^-(3) whose conjugation
+    keeps the set of pairs (label, t), and the centralizer is that of 2G with Theta, since the labels and their products
+    with E-bar fill 2G.  N' is found among the lifts of the normalizer N(G) of G in O(3) that volume I's record of G names
+    (classification._lift_set, as volume II finds the normalizer of its sections).  Where N(G) is D_infh, G is axial: the
+    lifts of the rotations about the axis and of the inversion commute with every label, and the lift of a perpendicular
+    half turn carries the label x of an antiunitary element to x^-1, while the section holds E-bar x^-1, so N' is the
+    preimage of C_infh."""
+    import re
+    from ..double import classification as CL
+    from ..double import double_group as DG
+    G1 = M.G.G
+    gstem = M.M3["group"]["G"].split("#")[0].split("/")[1]
+    N0 = CL.o3_name(G1.group["normalizer"]["schoenflies"])
+    C0 = CL.o3_name(G1.group["centralizer"]["schoenflies"])
+    P = DG.PinGroup(gstem)
+    if P.mt != M.G.mt:
+        raise AssertionError("%s: volume II's table is not the lifts' table" % M.m)
+    labels = [2 * k + b for k, b in enumerate(bits)]
+    S = [((P.det[x], P.su2(x)), M.t(x)) for x in labels]
+    keys = {(CL._key(e), t) for e, t in S}
+    if N0 in names.FINITE or re.fullmatch(r"D\d+h", N0):
+        cand = CL._lift_set(N0)
+        if not {CL._key(e) for e, _ in S} <= {CL._key(x) for x in cand}:
+            raise AssertionError("%s: the section does not lie in the lifts of %s" % (M.m, N0))
+        norm = [x for x in cand if {(CL._key(CL._conj(x, e)), t) for e, t in S} == keys]
+        n_name, n_size = CL._image_name(norm)
+        index = 4 * n_size // len(labels)
+        whole = M.M3["group"]["normalizer"]["index"]
+        if 4 * n_size * 2 != whole * 2 * len(labels):
+            raise AssertionError("%s: the section's normalizer is not of index 2 in the preimage's" % M.m)
+    elif N0 in ("Dinfh", "Cinfh"):
+        n_name, n_size, index = "Cinfh", None, _null("continuous-group")
+    else:
+        raise NotImplementedError("%s: the normalizer of a section in %s" % (M.m, N0))
+    if C0 in names.FINITE:
+        elems = [(P.det[x], P.su2(x)) for x in range(P.order)]
+        cent = [x for x in CL._lift_set(C0) if all(CL._commutes(x, y) == 1 for y in elems)]
+        c_name, c_size = CL._image_name(cent)
+    else:
+        c_name, c_size = ("Cinfh" if C0 == "Dinfh" else C0), None
+    if CL.preimage_symbol(c_name) != M.G.group["centralizer"]["symbol"]:
+        raise AssertionError("%s: the centralizer %s is not 2G's" % (M.m, c_name))
+    if n_size is not None and c_size is not None:
+        if n_size % c_size:
+            raise AssertionError("%s: [N : C] is not a whole number" % M.m)
+        nidx = n_size // c_size
+    elif n_size is None and c_size is None and n_name == c_name:
+        nidx = 1
+    else:
+        raise NotImplementedError("%s: [%s : %s]" % (M.m, n_name, c_name))
+    return ({"index": index, "symbol": CL.preimage_symbol(n_name) + "1'"},
+            {"normalizer_index": nidx, "symbol": CL.preimage_symbol(c_name) + "1'"})
+
+
 def section_record(sname):
     m = sname[:-1] if sname.endswith("b") else sname
     M = DC.MagneticDouble(m)
@@ -252,11 +310,13 @@ def section_record(sname):
     k = 1 if sname.endswith("b") else 0
     g3 = M.M3["group"]
     suffix = "b" if k else ""
+    normalizer, centralizer = section_normalizer_centralizer(M, classes[k])
     return {"schema": names.MAGNETIC_DOUBLE_SECTION_TAG,
             "group": {"symbol": g3["symbol"] + suffix, "hermann_mauguin": g3["hermann_mauguin"] + suffix,
                       "magnetic_type": "III", "image": pointer("magnetic", m),
                       "section_of": pointer(names.CATALOGUE if names.CATALOGUE == "magnetic-double" else
-                                            "magnetic-double", "2" + m)},
+                                            "magnetic-double", "2" + m),
+                      "normalizer": normalizer, "centralizer": centralizer},
             "elements": {"count": len(classes[k]), "lift_bits": list(classes[k])}}
 
 

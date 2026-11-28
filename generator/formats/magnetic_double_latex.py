@@ -31,8 +31,8 @@ from . import magnetic_latex as ML
 from . import representations as R
 from .double_latex import follow, half_frac, record_of, target
 from .subgroups import gray_letter, lattice_diagram, row_gives, also_gives
-from .typeset import (CONSTANTS, ROTATION_PDF, SNAKE_MIN_ROWS, SNAKE_OFF, abstract_type, label_width, labels_width,
-                      listed, mathify, multiple, row_end, snake_mark)
+from .typeset import (CONSTANTS, ROTATION_PDF, SNAKE_MIN_ROWS, SNAKE_OFF, TEXT_WIDTH, TIGHT_MARGIN, TIGHT_TABCOLSEP,
+                      abstract_type, label_width, labels_width, listed, mathify, multiple, row_end, snake_mark)
 
 # The parent, the group Pin^-(3)1' (CONVENTIONS.md section 40.1), and its text in the outline of a PDF.
 PARENT, PARENT_TEXT = r"\grp{Pin^{-}(3)1'}", r"Pin\unichar{8315}(3)1\unichar{8242}"
@@ -215,11 +215,8 @@ def section_identification(D):
             elif k == "gap_smallgroup_id":
                 v = follow(v) if isinstance(v, str) else v
                 cell = "[%s]" % ", ".join(str(x) for x in v)
-            elif k == "normalizer":
-                cell = "$%s$" % msym(v["symbol"]) + (", index %d" % v["index"] if isinstance(v["index"], int) else "")
-            elif k == "centralizer":
-                cell = "$%s$" % msym(v["symbol"]) + (", index %d in the normalizer" % v["normalizer_index"]
-                                                    if isinstance(v["normalizer_index"], int) else "")
+            elif k in ("normalizer", "centralizer"):
+                cell = group_cells(v, k)
             elif k == "hermann_mauguin":
                 cell = r"$\dmark%s$" % ML.hm_magnetic(v[2:])[1:-1]
             rows.append((k, cell))
@@ -251,18 +248,30 @@ def section_identification(D):
     D.w(" ".join(out))
 
 
+def group_cells(v, key):
+    """The cell of a normalizer or a centralizer: its symbol, with its index (in the normalizer) when finite."""
+    if key == "normalizer":
+        return "$%s$" % msym(v["symbol"]) + (", index %d" % v["index"] if isinstance(v["index"], int) else "")
+    return "$%s$" % msym(v["symbol"]) + (", index %d in the normalizer" % v["normalizer_index"]
+                                        if isinstance(v["normalizer_index"], int) else "")
+
+
 def section_identification_of_section(D):
     """A section record: its group block and lift bits, the image whose corepresentations it holds."""
     g = D.stored["group"]
-    rows = [("symbol", "$%s$" % D.sym), ("magnetic_type", g["magnetic_type"]),
-            ("image", magnetic_linked(D.M)),
-            ("section_of", own_linked(target(g["section_of"])[1], "2" + D.M3["group"]["symbol"])),
-            ("hermann_mauguin", ML.hm_magnetic(g["hermann_mauguin"].rstrip("b")) + (r"\,b" if
-                                                                                     g["hermann_mauguin"].endswith("b")
-                                                                                     else ""))]
+    rows = [[("symbol", "$%s$" % D.sym), ("magnetic_type", g["magnetic_type"]),
+             ("image", magnetic_linked(D.M)),
+             ("section_of", own_linked(target(g["section_of"])[1], "2" + D.M3["group"]["symbol"]))],
+            [("normalizer", group_cells(g["normalizer"], "normalizer")),
+             ("centralizer", group_cells(g["centralizer"], "centralizer"))],
+            [("hermann_mauguin", ML.hm_magnetic(g["hermann_mauguin"].rstrip("b")) + (
+                r"\,b" if g["hermann_mauguin"].endswith("b") else ""))]]
     D.w(r"{\small%s\begin{longtable}{@{}ll@{}}\toprule" % SNAKE_OFF)
-    for k, cell in rows:
-        D.w(r"%s & %s\\" % (L.code(k), cell))
+    for i, theme in enumerate(rows):
+        if i:
+            D.w(r"\midrule")
+        for k, cell in theme:
+            D.w(r"%s & %s\\" % (L.code(k), cell))
     D.w(r"\bottomrule\end{longtable}}")
     items = D.Grot["elements"]["items"]
     bits = D.stored["elements"]["lift_bits"]
@@ -271,7 +280,10 @@ def section_identification_of_section(D):
         r"to one onto %s, so its corepresentations are those of %s." % (
             D.sym, magnetic_linked(D.M), PARENT, magnetic_linked(D.M), magnetic_linked(D.M))
         + r" Its element over the element of index $k$ of %s is labeled $(g, b(g))$, with the bits $b(g) = %s$ in the "
-          r"order of $k$, the least bits of its class." % (L.rotation_linked(D.Gstem), ", ".join(str(b) for b in bits)))
+          r"order of $k$, the least bits of its class." % (L.rotation_linked(D.Gstem), ", ".join(str(b) for b in bits))
+        + r" The fields \texttt{normalizer} and \texttt{centralizer} are taken in $%s$. The centralizer is that of the "
+          r"preimage, and the normalizer the half of the preimage's that carries the section to itself (CONVENTIONS.pdf, "
+          r"section 47)." % PARENT)
 
 
 # ---------------------------------------------------------------- The group: Symmetry operations
@@ -305,6 +317,15 @@ def section_operations(D):
                    r"(ambivalent). The unitary elements are those of $%s$." % D.H2sym)
         out.append(r"The antiunitary representative $\elt{a}$ of the corepresentations (\texttt{representative}) has "
                    r"the label of index %d (CONVENTIONS.pdf, section 42.1)." % D.stored["representative"])
+        frame = follow(D.stored["frame"])["matrix"]
+        if ML.identity(frame):
+            out.append(r"The frame of %s (\texttt{frame}) is the identity, so the elements of the record of $%s$ are "
+                       r"those of $%s$ with the same matrices." % (magnetic_linked(D.M), D.H2sym, D.G2sym))
+        else:
+            out.append(D.define("matrix.frame") + r"The frame of %s (\texttt{frame}) is the rotation $F = %s$, which "
+                       r"with its lift to $\grp{SU(2)}$ carries the elements of the record of $%s$ to their images in "
+                       r"$%s$ (CONVENTIONS.pdf, section 40.4)." % (magnetic_linked(D.M), D.display_matrix(frame),
+                                                                  D.H2sym, D.G2sym))
     D.w(" ".join(out))
     rows = []
     if D.grey:
@@ -325,11 +346,37 @@ def section_operations(D):
                              r"$\cls{%s}$" % D.gclass[a["power_map"]], "yes" if a["ambivalent"] else "no"]
                              if a else ["---"] * 4))
         spec = "llrrlll"
-    D.w(r"{\small%s\begin{longtable}{@{}%s@{}}\toprule" % (snake_mark(6.0, labels_width([head] + rows, 6.0)), spec))
+    width = labels_width([head] + rows, 6.0)
+    if width > TEXT_WIDTH and not D.grey:
+        # wider than the text with the long lists of indices of a large class: first the entries simplified, a run of
+        # indices written by its ends (compact_indices), then, if still too wide, the table set tight, as the tables of
+        # matrices are (typeset.TIGHT_TABCOLSEP, up to TIGHT_MARGIN into each margin); an element row is never wrapped
+        short = [r[:1] + [compact_indices(s["elements"])] + r[2:] for r, s in zip(rows, D.stored["signs"])]
+        if short != rows:
+            D.w(r"Where the indices of a class run in steps of 1 or 2, the row gives the first and the last, and in steps of "
+                r"2 also the second, with an ellipsis.")
+            rows = short
+        width = labels_width([head] + rows, 6.0)
+    if width > TEXT_WIDTH:
+        D.w(r"{\small\setlength{\tabcolsep}{%gpt}\setlength{\LTleft}{-%gpt plus 1fill}\setlength{\LTright}{-%gpt plus "
+            r"1fill}\begin{longtable}{@{}%s@{}}\toprule" % (TIGHT_TABCOLSEP, TIGHT_MARGIN, TIGHT_MARGIN, spec))
+    else:
+        D.w(r"{\small%s\begin{longtable}{@{}%s@{}}\toprule" % (snake_mark(6.0, width), spec))
     D.w(" & ".join(head) + r"\\\midrule\endhead")
     for r in rows:
         D.w(" & ".join(r) + r"\\")
     D.w(r"\bottomrule\end{longtable}}")
+
+
+def compact_indices(ks):
+    """The indices of a class as a row of the table of the Symmetry operations writes them when the full list is too
+    wide: a run of more than six in steps of 1 as its ends with an en dash, in steps of 2 as the first two, an ellipsis
+    and the last; any other list in full."""
+    if len(ks) > 6 and all(b - a == 1 for a, b in zip(ks, ks[1:])):
+        return "%d--%d" % (ks[0], ks[-1])
+    if len(ks) > 6 and all(b - a == 2 for a, b in zip(ks, ks[1:])):
+        return r"%d, %d, \dots, %d" % (ks[0], ks[1], ks[-1])
+    return ", ".join(str(k) for k in ks)
 
 
 # ---------------------------------------------------------------- Representations: the irreps
@@ -421,23 +468,40 @@ def section_corep_table(D):
     columns = table["classes"]
     heads = [merged_display(D, col) for col in columns]
     cells = [[D.val(x) for x in row] for row in table["characters"]]
-    widths = [max(max(L.visible(r[j]) for r in cells), L.visible(heads[j]) + 4 * (len(columns[j]) - 1)) + 3
+    # the widths as volume II estimates a preimage's characters (representations.character_width: a cos or a sin counts
+    # more than its visible characters)
+    widths = [max(max(R.character_width(r[j]) for r in cells), L.visible(heads[j]) + 4 * (len(columns[j]) - 1)) + 3
               for j in range(len(columns))]
-    for n in range(1, len(columns) + 1):
-        parts = L.chunks(list(range(len(columns))), -(-len(columns) // n))
-        if all(sum(widths[j] for j in part) + 8 <= R.CHARACTER_GRID_MAX_WIDTH for part in parts):
-            break
     coreps = [D.corep_of[row[0]] for row in table["rows"]]
     m_head = [r"$2m \bmod %d$" % modulus] if residues else []
     m_cells = [[R.residues_text(residues[c["irrep"]]) if c["irrep"] in residues else "---"] for c in coreps]
+    # the column of the residues stands after the classes of the last part, and counts in its width, as does the column
+    # of the labels, headed by the group's symbol
+    m_width = (max([len("2m mod %d" % modulus)] + [L.visible(m[0]) for m in m_cells]) + 3) if residues else 0
+    label_w = max([L.visible(D.sym)] + [L.visible(D.corep_label(c)) for c in coreps]) + 3
+    for n in range(1, len(columns) + 1):
+        parts = L.chunks(list(range(len(columns))), -(-len(columns) // n))
+        if all(sum(widths[j] for j in part) + label_w + (m_width if k == len(parts) - 1 else 0)
+               <= R.CHARACTER_GRID_MAX_WIDTH for k, part in enumerate(parts)):
+            break
     for k, part in enumerate(parts):
         last = m_head if k == len(parts) - 1 else []
-        D.w(r"{\small\setlength{\tabcolsep}{4pt}%s\begin{longtable}{@{}l%s%s@{}}\toprule" % (
-            SNAKE_OFF, "c" * len(part), "l" * len(last)))
+        # a part whose estimate comes within TIGHT_SLACK of the limit is set tight, as the tables of matrices are
+        # (typeset.TIGHT_TABCOLSEP, up to TIGHT_MARGIN into each margin): the estimate is not exact
+        est = sum(widths[j] for j in part) + label_w + (m_width if last else 0)
+        tight = est > R.CHARACTER_GRID_MAX_WIDTH - TIGHT_SLACK
+        setting = (r"\setlength{\tabcolsep}{%gpt}\setlength{\LTleft}{-%gpt plus 1fill}\setlength{\LTright}{-%gpt plus "
+                   r"1fill}" % (TIGHT_TABCOLSEP, TIGHT_MARGIN, TIGHT_MARGIN)) if tight else r"\setlength{\tabcolsep}{4pt}"
+        D.w(r"{\small%s%s\begin{longtable}{@{}l%s%s@{}}\toprule" % (
+            setting, SNAKE_OFF, "c" * len(part), "l" * len(last)))
         D.w(r"$%s$ & %s\\\midrule\endhead" % (D.sym, " & ".join(["$%s$" % heads[j] for j in part] + last)))
         for c, row, m in zip(coreps, cells, m_cells):
             D.w(r"$%s$ & %s\\" % (D.corep_label(c), " & ".join(["$%s$" % row[j] for j in part] + (m if last else []))))
         D.w(r"\bottomrule\end{longtable}}")
+
+
+# The corepresentation table: a part whose estimated width comes within this many characters of the limit is set tight.
+TIGHT_SLACK = 6
 
 
 def corep_residues(D):
@@ -773,6 +837,10 @@ def section_splitting(D):
 
 
 # ---------------------------------------------------------------- Angular momentum
+# The table of the subduction from the parent is set in parts when its estimate exceeds this share of the text width.
+SUBDUCTION_SLACK = 0.95
+
+
 def section_subduction_parent(D):
     """The multiplicities of the spinor corepresentations in D^(J,p) of Pin^-(3)1', 2J <= TWOJ_SHOWN, the record's
     (CONVENTIONS.md section 44.2)."""
@@ -805,15 +873,24 @@ def section_subduction_parent(D):
         if same:
             D.w(r"Every element of $%s$ covers a rotation, so one table gives both parities." % D.H2sym)
         cols = [c for c in D.coreps if any(r[c["irrep"]] for r in rows)]
-        head = ["$J$"] + ["$%s$" % D.corep_label(c) for c in cols]
-        cells = [head] + [[r"$\tfrac{%d}{2}$" % (2 * k + 1)] + ["%d" % r[c["irrep"]] for c in cols]
-                          for k, r in enumerate(rows)]
-        D.w(r"{\small%s\begin{longtable}{@{}r%s@{}}\toprule" % (snake_mark(6.0, labels_width(cells, 6.0)),
-                                                               "r" * len(cols)))
-        D.w(" & ".join(head) + r"\\\midrule\endhead")
-        for row in cells[1:]:
-            D.w(" & ".join(row) + r"\\")
-        D.w(r"\bottomrule\end{longtable}}")
+        # the fewest parts of the columns, each with the column J, whose estimated widths fit the text
+        for n in range(1, len(cols) + 1):
+            parts = L.chunks(cols, -(-len(cols) // n))
+            tables = []
+            for part in parts:
+                head = ["$J$"] + ["$%s$" % D.corep_label(c) for c in part]
+                tables.append([head] + [[r"$\tfrac{%d}{2}$" % (2 * k + 1)] + ["%d" % r[c["irrep"]] for c in part]
+                                        for k, r in enumerate(rows)])
+            # (the estimate of a row of labels runs a few per cent short of the typeset width: SUBDUCTION_SLACK)
+            if all(labels_width(cells, 6.0) <= SUBDUCTION_SLACK * TEXT_WIDTH for cells in tables) or n == len(cols):
+                break
+        for cells in tables:
+            D.w(r"{\small%s\begin{longtable}{@{}r%s@{}}\toprule" % (snake_mark(6.0, labels_width(cells, 6.0)),
+                                                                   "r" * (len(cells[0]) - 1)))
+            D.w(" & ".join(cells[0]) + r"\\\midrule\endhead")
+            for row in cells[1:]:
+                D.w(" & ".join(row) + r"\\")
+            D.w(r"\bottomrule\end{longtable}}")
 
 
 # ---------------------------------------------------------------- assembly

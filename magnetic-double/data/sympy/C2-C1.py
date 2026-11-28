@@ -5,9 +5,11 @@ from sympy import I, Rational, S, exp, pi
 o3md = {
     'elements': {'count': 2, 'lift_bits': [0, 0]},
     'group': {
+        'centralizer': {'normalizer_index': 1, 'symbol': "2C_infh1'"},
         'hermann_mauguin': "2'",
         'image': 'magnetic/C2-C1#',
         'magnetic_type': 'III',
+        'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "2C_infh1'"},
         'section_of': 'magnetic-double/2C2-C1#',
         'symbol': 'C_2(C_1)'
     },

@@ -901,7 +901,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n33",
         ("order") := 6,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/D3-C3#",
         ("symbol") := "D_3(C_3)"
       ),
       rec(
@@ -915,7 +915,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n33",
         ("order") := 6,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/D3-C3#",
         ("symbol") := "D_3(C_3)"
       ),
       rec(
@@ -971,7 +971,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n34",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2-1p#",
         ("symbol") := "2C_21'"
       ),
       rec(
@@ -985,7 +985,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n28",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2-1p#",
         ("symbol") := "2C_21'"
       ),
       rec(
@@ -1013,7 +1013,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n34",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2-C2#",
         ("symbol") := "2D_2(C_2)"
       ),
       rec(
@@ -1027,7 +1027,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n34",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2-C2#",
         ("symbol") := "2D_2(C_2)"
       ),
       rec(
@@ -1041,7 +1041,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n28",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2-C2#",
         ("symbol") := "2D_2(C_2)"
       ),
       rec(
@@ -1111,7 +1111,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n34",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C4-1p#",
         ("symbol") := "2C_41'"
       ),
       rec(
@@ -1125,7 +1125,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n38",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2-1p#",
         ("symbol") := "2D_21'"
       ),
       rec(
@@ -1139,7 +1139,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n34",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2-1p#",
         ("symbol") := "2D_21'"
       ),
       rec(
@@ -1209,7 +1209,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n33",
         ("order") := 24,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D3-1p#",
         ("symbol") := "2D_31'"
       ),
       rec(
@@ -1223,7 +1223,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n34",
         ("order") := 32,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D4-1p#",
         ("symbol") := "2D_41'"
       ),
       rec(
@@ -1251,7 +1251,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n38",
         ("order") := 48,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2T-1p#",
         ("symbol") := "2T1'"
       ),
       rec(

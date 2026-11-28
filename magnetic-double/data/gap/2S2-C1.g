@@ -115,6 +115,7 @@ o3md := rec(
       ("irrep") := "A1h"
     )
   ],
+  ("frame") := "magnetic/S2-C1#/frame",
   ("fusion") := rec(
     ("corepresentations") := [ "A", "A1h" ],
     ("products") := [

@@ -128,6 +128,25 @@
       "additionalProperties": false,
       "description": "See CONVENTIONS.md section 47.",
       "properties": {
+        "centralizer": {
+          "additionalProperties": false,
+          "description": "See CONVENTIONS.md section 47.",
+          "properties": {
+            "normalizer_index": {
+              "description": "See CONVENTIONS.md section 47.",
+              "type": "integer"
+            },
+            "symbol": {
+              "description": "See CONVENTIONS.md section 47.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "normalizer_index",
+            "symbol"
+          ],
+          "type": "object"
+        },
         "hermann_mauguin": {
           "description": "See CONVENTIONS.md section 47.",
           "type": "string"
@@ -140,6 +159,32 @@
           "description": "See CONVENTIONS.md section 47.",
           "type": "string"
         },
+        "normalizer": {
+          "additionalProperties": false,
+          "description": "See CONVENTIONS.md section 47.",
+          "properties": {
+            "index": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/null"
+                },
+                {
+                  "type": "integer"
+                }
+              ],
+              "description": "See CONVENTIONS.md section 47."
+            },
+            "symbol": {
+              "description": "See CONVENTIONS.md section 47.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "index",
+            "symbol"
+          ],
+          "type": "object"
+        },
         "section_of": {
           "description": "See CONVENTIONS.md section 47.",
           "type": "string"
@@ -150,9 +195,11 @@
         }
       },
       "required": [
+        "centralizer",
         "hermann_mauguin",
         "image",
         "magnetic_type",
+        "normalizer",
         "section_of",
         "symbol"
       ],

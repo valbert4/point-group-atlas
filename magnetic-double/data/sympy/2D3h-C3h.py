@@ -1,0 +1,1541 @@
+# 2D3h-C3h (2D_3h(C_3h)): data/json/2D3h-C3h.json as a Python dict of SymPy values.
+# Matrices of elements act on row vectors, a product of elements applies its left factor first, and a corepresentation is written in the order of operators (CONVENTIONS.md, sections 4.3 and 42.2).
+from sympy import I, Rational, S, exp, pi
+
+o3md = {
+    'antiunitary_classes': [
+        {
+            'ambivalent': True,
+            'class': 'C2',
+            'element_order': 2,
+            'inverse_class': 'C2',
+            'power_map': 'E'
+        },
+        {
+            'ambivalent': True,
+            'class': 'sv',
+            'element_order': 2,
+            'inverse_class': 'sv',
+            'power_map': 'E'
+        }
+    ],
+    'clebsch_gordan': {
+        'corepresentations': ['Ap', '1E1p', '2E1p', 'App', '1E1pp', '2E1pp', 'E1hp', 'E3hp', 'E5hp', 'E1hpp', 'E3hpp', 'E5hpp'],
+        'kind': 'table',
+        'products': [
+            {
+                'a': 'Ap',
+                'b': 'E1hp',
+                'couplings': [
+                    {
+                        'c': 'E1hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/0/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'Ap',
+                'b': 'E3hp',
+                'couplings': [
+                    {
+                        'c': 'E3hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/1/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'Ap',
+                'b': 'E5hp',
+                'couplings': [
+                    {
+                        'c': 'E5hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/2/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'Ap',
+                'b': 'E1hpp',
+                'couplings': [
+                    {
+                        'c': 'E1hpp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/3/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'Ap',
+                'b': 'E3hpp',
+                'couplings': [
+                    {
+                        'c': 'E3hpp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/4/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'Ap',
+                'b': 'E5hpp',
+                'couplings': [
+                    {
+                        'c': 'E5hpp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/5/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '1E1p',
+                'b': 'E1hp',
+                'couplings': [
+                    {
+                        'c': 'E3hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/6/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '1E1p',
+                'b': 'E3hp',
+                'couplings': [
+                    {
+                        'c': 'E5hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/7/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '1E1p',
+                'b': 'E5hp',
+                'couplings': [
+                    {
+                        'c': 'E1hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/8/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '1E1p',
+                'b': 'E1hpp',
+                'couplings': [
+                    {
+                        'c': 'E5hpp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/9/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '1E1p',
+                'b': 'E3hpp',
+                'couplings': [
+                    {
+                        'c': 'E1hpp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/10/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '1E1p',
+                'b': 'E5hpp',
+                'couplings': [
+                    {
+                        'c': 'E3hpp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/11/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '2E1p',
+                'b': 'E1hp',
+                'couplings': [
+                    {
+                        'c': 'E5hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/12/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '2E1p',
+                'b': 'E3hp',
+                'couplings': [
+                    {
+                        'c': 'E1hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/13/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '2E1p',
+                'b': 'E5hp',
+                'couplings': [
+                    {
+                        'c': 'E3hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/14/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '2E1p',
+                'b': 'E1hpp',
+                'couplings': [
+                    {
+                        'c': 'E3hpp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/15/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '2E1p',
+                'b': 'E3hpp',
+                'couplings': [
+                    {
+                        'c': 'E5hpp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/16/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '2E1p',
+                'b': 'E5hpp',
+                'couplings': [
+                    {
+                        'c': 'E1hpp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/17/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'App',
+                'b': 'E1hp',
+                'couplings': [
+                    {
+                        'c': 'E5hpp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/18/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'App',
+                'b': 'E3hp',
+                'couplings': [
+                    {
+                        'c': 'E3hpp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/19/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'App',
+                'b': 'E5hp',
+                'couplings': [
+                    {
+                        'c': 'E1hpp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/20/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'App',
+                'b': 'E1hpp',
+                'couplings': [
+                    {
+                        'c': 'E5hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/21/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'App',
+                'b': 'E3hpp',
+                'couplings': [
+                    {
+                        'c': 'E3hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/22/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'App',
+                'b': 'E5hpp',
+                'couplings': [
+                    {
+                        'c': 'E1hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/23/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '1E1pp',
+                'b': 'E1hp',
+                'couplings': [
+                    {
+                        'c': 'E3hpp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/24/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '1E1pp',
+                'b': 'E3hp',
+                'couplings': [
+                    {
+                        'c': 'E1hpp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/25/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '1E1pp',
+                'b': 'E5hp',
+                'couplings': [
+                    {
+                        'c': 'E5hpp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/26/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '1E1pp',
+                'b': 'E1hpp',
+                'couplings': [
+                    {
+                        'c': 'E1hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/27/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '1E1pp',
+                'b': 'E3hpp',
+                'couplings': [
+                    {
+                        'c': 'E5hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/28/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '1E1pp',
+                'b': 'E5hpp',
+                'couplings': [
+                    {
+                        'c': 'E3hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/29/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '2E1pp',
+                'b': 'E1hp',
+                'couplings': [
+                    {
+                        'c': 'E1hpp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/30/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '2E1pp',
+                'b': 'E3hp',
+                'couplings': [
+                    {
+                        'c': 'E5hpp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/31/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '2E1pp',
+                'b': 'E5hp',
+                'couplings': [
+                    {
+                        'c': 'E3hpp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/32/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '2E1pp',
+                'b': 'E1hpp',
+                'couplings': [
+                    {
+                        'c': 'E3hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/33/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '2E1pp',
+                'b': 'E3hpp',
+                'couplings': [
+                    {
+                        'c': 'E1hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/34/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '2E1pp',
+                'b': 'E5hpp',
+                'couplings': [
+                    {
+                        'c': 'E5hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/35/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E1hp',
+                'b': 'E1hp',
+                'couplings': [
+                    {
+                        'c': '1E1pp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/36/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E1hp',
+                'b': 'E3hp',
+                'couplings': [
+                    {
+                        'c': '2E1pp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/37/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E1hp',
+                'b': 'E5hp',
+                'couplings': [
+                    {
+                        'c': 'App',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/38/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E1hp',
+                'b': 'E1hpp',
+                'couplings': [
+                    {
+                        'c': 'Ap',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/39/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E1hp',
+                'b': 'E3hpp',
+                'couplings': [
+                    {
+                        'c': '2E1p',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/40/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E1hp',
+                'b': 'E5hpp',
+                'couplings': [
+                    {
+                        'c': '1E1p',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/41/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E3hp',
+                'b': 'E3hp',
+                'couplings': [
+                    {
+                        'c': 'App',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/42/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E3hp',
+                'b': 'E5hp',
+                'couplings': [
+                    {
+                        'c': '1E1pp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/43/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E3hp',
+                'b': 'E1hpp',
+                'couplings': [
+                    {
+                        'c': '1E1p',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/44/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E3hp',
+                'b': 'E3hpp',
+                'couplings': [
+                    {
+                        'c': 'Ap',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/45/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E3hp',
+                'b': 'E5hpp',
+                'couplings': [
+                    {
+                        'c': '2E1p',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/46/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E5hp',
+                'b': 'E5hp',
+                'couplings': [
+                    {
+                        'c': '2E1pp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/47/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E5hp',
+                'b': 'E1hpp',
+                'couplings': [
+                    {
+                        'c': '2E1p',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/48/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E5hp',
+                'b': 'E3hpp',
+                'couplings': [
+                    {
+                        'c': '1E1p',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/49/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E5hp',
+                'b': 'E5hpp',
+                'couplings': [
+                    {
+                        'c': 'Ap',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/50/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E1hpp',
+                'b': 'E1hpp',
+                'couplings': [
+                    {
+                        'c': '2E1pp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/51/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E1hpp',
+                'b': 'E3hpp',
+                'couplings': [
+                    {
+                        'c': '1E1pp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/52/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E1hpp',
+                'b': 'E5hpp',
+                'couplings': [
+                    {
+                        'c': 'App',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/53/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E3hpp',
+                'b': 'E3hpp',
+                'couplings': [
+                    {
+                        'c': 'App',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/54/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E3hpp',
+                'b': 'E5hpp',
+                'couplings': [
+                    {
+                        'c': '2E1pp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/55/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E5hpp',
+                'b': 'E5hpp',
+                'couplings': [
+                    {
+                        'c': '1E1pp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/56/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            }
+        ]
+    },
+    'corepresentation_table': {
+        'characters': [
+            [
+                Rational(1,1),
+                Rational(-1,1),
+                (Rational(1,1) + Rational(1,1)*exp(2*pi*I*Rational(1,3))),
+                (Rational(-1,1) + Rational(-1,1)*exp(2*pi*I*Rational(1,3))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,3))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,3))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,4))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,4))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,12)) + Rational(-1,1)*exp(2*pi*I*Rational(3,12))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,12)) + Rational(1,1)*exp(2*pi*I*Rational(3,12))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,12))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,12)))
+            ],
+            [
+                Rational(1,1),
+                Rational(-1,1),
+                Rational(-1,1),
+                Rational(1,1),
+                Rational(-1,1),
+                Rational(1,1),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,4))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,4))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,4))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,4))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,4))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,4)))
+            ],
+            [
+                Rational(1,1),
+                Rational(-1,1),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,3))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,3))),
+                (Rational(1,1) + Rational(1,1)*exp(2*pi*I*Rational(1,3))),
+                (Rational(-1,1) + Rational(-1,1)*exp(2*pi*I*Rational(1,3))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,4))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,4))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,12))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,12))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,12)) + Rational(1,1)*exp(2*pi*I*Rational(3,12))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,12)) + Rational(-1,1)*exp(2*pi*I*Rational(3,12)))
+            ],
+            [
+                Rational(1,1),
+                Rational(-1,1),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,3))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,3))),
+                (Rational(1,1) + Rational(1,1)*exp(2*pi*I*Rational(1,3))),
+                (Rational(-1,1) + Rational(-1,1)*exp(2*pi*I*Rational(1,3))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,4))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,4))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,12))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,12))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,12)) + Rational(-1,1)*exp(2*pi*I*Rational(3,12))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,12)) + Rational(1,1)*exp(2*pi*I*Rational(3,12)))
+            ],
+            [
+                Rational(1,1),
+                Rational(-1,1),
+                Rational(-1,1),
+                Rational(1,1),
+                Rational(-1,1),
+                Rational(1,1),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,4))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,4))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,4))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,4))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,4))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,4)))
+            ],
+            [
+                Rational(1,1),
+                Rational(-1,1),
+                (Rational(1,1) + Rational(1,1)*exp(2*pi*I*Rational(1,3))),
+                (Rational(-1,1) + Rational(-1,1)*exp(2*pi*I*Rational(1,3))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,3))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,3))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,4))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,4))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,12)) + Rational(1,1)*exp(2*pi*I*Rational(3,12))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,12)) + Rational(-1,1)*exp(2*pi*I*Rational(3,12))),
+                (Rational(-1,1)*exp(2*pi*I*Rational(1,12))),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,12)))
+            ]
+        ],
+        'classes': [
+            ['E'],
+            ['bE'],
+            ['C3'],
+            ['bC3'],
+            ['C32'],
+            ['bC32'],
+            ['sh'],
+            ['bsh'],
+            ['S3'],
+            ['bS3'],
+            ['S35'],
+            ['bS35']
+        ],
+        'rows': [['E1hp'], ['E3hp'], ['E5hp'], ['E1hpp'], ['E3hpp'], ['E5hpp']]
+    },
+    'corepresentations': [
+        {
+            'N': {'N': Rational(1,1), 'matrix': [[Rational(1,1)]]},
+            'case': 'a',
+            'indicator': 1,
+            'irrep': 'E1hp'
+        },
+        {
+            'N': {'N': Rational(1,1), 'matrix': [[Rational(1,1)]]},
+            'case': 'a',
+            'indicator': 1,
+            'irrep': 'E3hp'
+        },
+        {
+            'N': {'N': Rational(1,1), 'matrix': [[Rational(1,1)]]},
+            'case': 'a',
+            'indicator': 1,
+            'irrep': 'E5hp'
+        },
+        {
+            'N': {'N': Rational(1,1), 'matrix': [[Rational(1,1)]]},
+            'case': 'a',
+            'indicator': 1,
+            'irrep': 'E1hpp'
+        },
+        {
+            'N': {'N': Rational(1,1), 'matrix': [[Rational(1,1)]]},
+            'case': 'a',
+            'indicator': 1,
+            'irrep': 'E3hpp'
+        },
+        {
+            'N': {'N': Rational(1,1), 'matrix': [[Rational(1,1)]]},
+            'case': 'a',
+            'indicator': 1,
+            'irrep': 'E5hpp'
+        }
+    ],
+    'frame': 'magnetic/D3h-C3h#/frame',
+    'fusion': {
+        'corepresentations': ['Ap', '1E1p', '2E1p', 'App', '1E1pp', '2E1pp', 'E1hp', 'E3hp', 'E5hp', 'E1hpp', 'E3hpp', 'E5hpp'],
+        'products': [
+            {
+                'a': 'Ap',
+                'b': 'E1hp',
+                'terms': [{'corepresentation': 'E1hp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'Ap',
+                'b': 'E3hp',
+                'terms': [{'corepresentation': 'E3hp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'Ap',
+                'b': 'E5hp',
+                'terms': [{'corepresentation': 'E5hp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'Ap',
+                'b': 'E1hpp',
+                'terms': [{'corepresentation': 'E1hpp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'Ap',
+                'b': 'E3hpp',
+                'terms': [{'corepresentation': 'E3hpp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'Ap',
+                'b': 'E5hpp',
+                'terms': [{'corepresentation': 'E5hpp', 'multiplicity': 1}]
+            },
+            {
+                'a': '1E1p',
+                'b': 'E1hp',
+                'terms': [{'corepresentation': 'E3hp', 'multiplicity': 1}]
+            },
+            {
+                'a': '1E1p',
+                'b': 'E3hp',
+                'terms': [{'corepresentation': 'E5hp', 'multiplicity': 1}]
+            },
+            {
+                'a': '1E1p',
+                'b': 'E5hp',
+                'terms': [{'corepresentation': 'E1hp', 'multiplicity': 1}]
+            },
+            {
+                'a': '1E1p',
+                'b': 'E1hpp',
+                'terms': [{'corepresentation': 'E5hpp', 'multiplicity': 1}]
+            },
+            {
+                'a': '1E1p',
+                'b': 'E3hpp',
+                'terms': [{'corepresentation': 'E1hpp', 'multiplicity': 1}]
+            },
+            {
+                'a': '1E1p',
+                'b': 'E5hpp',
+                'terms': [{'corepresentation': 'E3hpp', 'multiplicity': 1}]
+            },
+            {
+                'a': '2E1p',
+                'b': 'E1hp',
+                'terms': [{'corepresentation': 'E5hp', 'multiplicity': 1}]
+            },
+            {
+                'a': '2E1p',
+                'b': 'E3hp',
+                'terms': [{'corepresentation': 'E1hp', 'multiplicity': 1}]
+            },
+            {
+                'a': '2E1p',
+                'b': 'E5hp',
+                'terms': [{'corepresentation': 'E3hp', 'multiplicity': 1}]
+            },
+            {
+                'a': '2E1p',
+                'b': 'E1hpp',
+                'terms': [{'corepresentation': 'E3hpp', 'multiplicity': 1}]
+            },
+            {
+                'a': '2E1p',
+                'b': 'E3hpp',
+                'terms': [{'corepresentation': 'E5hpp', 'multiplicity': 1}]
+            },
+            {
+                'a': '2E1p',
+                'b': 'E5hpp',
+                'terms': [{'corepresentation': 'E1hpp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'App',
+                'b': 'E1hp',
+                'terms': [{'corepresentation': 'E5hpp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'App',
+                'b': 'E3hp',
+                'terms': [{'corepresentation': 'E3hpp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'App',
+                'b': 'E5hp',
+                'terms': [{'corepresentation': 'E1hpp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'App',
+                'b': 'E1hpp',
+                'terms': [{'corepresentation': 'E5hp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'App',
+                'b': 'E3hpp',
+                'terms': [{'corepresentation': 'E3hp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'App',
+                'b': 'E5hpp',
+                'terms': [{'corepresentation': 'E1hp', 'multiplicity': 1}]
+            },
+            {
+                'a': '1E1pp',
+                'b': 'E1hp',
+                'terms': [{'corepresentation': 'E3hpp', 'multiplicity': 1}]
+            },
+            {
+                'a': '1E1pp',
+                'b': 'E3hp',
+                'terms': [{'corepresentation': 'E1hpp', 'multiplicity': 1}]
+            },
+            {
+                'a': '1E1pp',
+                'b': 'E5hp',
+                'terms': [{'corepresentation': 'E5hpp', 'multiplicity': 1}]
+            },
+            {
+                'a': '1E1pp',
+                'b': 'E1hpp',
+                'terms': [{'corepresentation': 'E1hp', 'multiplicity': 1}]
+            },
+            {
+                'a': '1E1pp',
+                'b': 'E3hpp',
+                'terms': [{'corepresentation': 'E5hp', 'multiplicity': 1}]
+            },
+            {
+                'a': '1E1pp',
+                'b': 'E5hpp',
+                'terms': [{'corepresentation': 'E3hp', 'multiplicity': 1}]
+            },
+            {
+                'a': '2E1pp',
+                'b': 'E1hp',
+                'terms': [{'corepresentation': 'E1hpp', 'multiplicity': 1}]
+            },
+            {
+                'a': '2E1pp',
+                'b': 'E3hp',
+                'terms': [{'corepresentation': 'E5hpp', 'multiplicity': 1}]
+            },
+            {
+                'a': '2E1pp',
+                'b': 'E5hp',
+                'terms': [{'corepresentation': 'E3hpp', 'multiplicity': 1}]
+            },
+            {
+                'a': '2E1pp',
+                'b': 'E1hpp',
+                'terms': [{'corepresentation': 'E3hp', 'multiplicity': 1}]
+            },
+            {
+                'a': '2E1pp',
+                'b': 'E3hpp',
+                'terms': [{'corepresentation': 'E1hp', 'multiplicity': 1}]
+            },
+            {
+                'a': '2E1pp',
+                'b': 'E5hpp',
+                'terms': [{'corepresentation': 'E5hp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E1hp',
+                'b': 'E1hp',
+                'terms': [{'corepresentation': '1E1pp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E1hp',
+                'b': 'E3hp',
+                'terms': [{'corepresentation': '2E1pp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E1hp',
+                'b': 'E5hp',
+                'terms': [{'corepresentation': 'App', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E1hp',
+                'b': 'E1hpp',
+                'terms': [{'corepresentation': 'Ap', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E1hp',
+                'b': 'E3hpp',
+                'terms': [{'corepresentation': '2E1p', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E1hp',
+                'b': 'E5hpp',
+                'terms': [{'corepresentation': '1E1p', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E3hp',
+                'b': 'E3hp',
+                'terms': [{'corepresentation': 'App', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E3hp',
+                'b': 'E5hp',
+                'terms': [{'corepresentation': '1E1pp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E3hp',
+                'b': 'E1hpp',
+                'terms': [{'corepresentation': '1E1p', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E3hp',
+                'b': 'E3hpp',
+                'terms': [{'corepresentation': 'Ap', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E3hp',
+                'b': 'E5hpp',
+                'terms': [{'corepresentation': '2E1p', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E5hp',
+                'b': 'E5hp',
+                'terms': [{'corepresentation': '2E1pp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E5hp',
+                'b': 'E1hpp',
+                'terms': [{'corepresentation': '2E1p', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E5hp',
+                'b': 'E3hpp',
+                'terms': [{'corepresentation': '1E1p', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E5hp',
+                'b': 'E5hpp',
+                'terms': [{'corepresentation': 'Ap', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E1hpp',
+                'b': 'E1hpp',
+                'terms': [{'corepresentation': '2E1pp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E1hpp',
+                'b': 'E3hpp',
+                'terms': [{'corepresentation': '1E1pp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E1hpp',
+                'b': 'E5hpp',
+                'terms': [{'corepresentation': 'App', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E3hpp',
+                'b': 'E3hpp',
+                'terms': [{'corepresentation': 'App', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E3hpp',
+                'b': 'E5hpp',
+                'terms': [{'corepresentation': '2E1pp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'E5hpp',
+                'b': 'E5hpp',
+                'terms': [{'corepresentation': '1E1pp', 'multiplicity': 1}]
+            }
+        ]
+    },
+    'group': {
+        'G': 'double/2D3h#',
+        'H': 'double/2C3h#',
+        'abstract_type': 'Dih(24)',
+        'centralizer': {'normalizer_index': 12, 'symbol': "2C_i1'"},
+        'cover_of': 'magnetic/D3h-C3h#',
+        'gap_smallgroup_id': [24, 6],
+        'hermann_mauguin': "^d-6m'2'",
+        'magnetic_type': 'III',
+        'node': 'n09',
+        'normalizer': {'index': 4, 'symbol': "2D_6h1'"},
+        'symbol': '2D_3h(C_3h)'
+    },
+    'representative': 6,
+    'schema': 'point-group-atlas/magnetic-double/group/1',
+    'signs': [
+        {'class': 'E', 'elements': [0], 'sign': 1},
+        {'class': 'bE', 'elements': [1], 'sign': 1},
+        {'class': 'C3', 'elements': [2, 4], 'sign': 1},
+        {'class': 'bC3', 'elements': [3, 5], 'sign': 1},
+        {'class': 'C2', 'elements': [6, 7, 8, 9, 10, 11], 'sign': -1},
+        {'class': 'sh', 'elements': [12, 13], 'sign': 1},
+        {'class': 'S3', 'elements': [14, 16], 'sign': 1},
+        {'class': 'bS3', 'elements': [15, 17], 'sign': 1},
+        {'class': 'sv', 'elements': [18, 19, 20, 21, 22, 23], 'sign': -1}
+    ],
+    'splitting': [
+        {
+            'irrep': 'E1h',
+            'terms': [
+                {'corepresentation': 'E1hp', 'multiplicity': 1},
+                {'corepresentation': 'E1hpp', 'multiplicity': 1}
+            ]
+        },
+        {
+            'irrep': 'E3h',
+            'terms': [
+                {'corepresentation': 'E3hp', 'multiplicity': 1},
+                {'corepresentation': 'E3hpp', 'multiplicity': 1}
+            ]
+        },
+        {
+            'irrep': 'E5h',
+            'terms': [
+                {'corepresentation': 'E5hp', 'multiplicity': 1},
+                {'corepresentation': 'E5hpp', 'multiplicity': 1}
+            ]
+        }
+    ],
+    'subduction_corepresentations': {
+        'g': [
+            {'E1hp': 1, 'E1hpp': 1, 'E3hp': 0, 'E3hpp': 0, 'E5hp': 0, 'E5hpp': 0},
+            {'E1hp': 1, 'E1hpp': 1, 'E3hp': 1, 'E3hpp': 1, 'E5hp': 0, 'E5hpp': 0},
+            {'E1hp': 1, 'E1hpp': 1, 'E3hp': 1, 'E3hpp': 1, 'E5hp': 1, 'E5hpp': 1},
+            {'E1hp': 1, 'E1hpp': 1, 'E3hp': 1, 'E3hpp': 1, 'E5hp': 2, 'E5hpp': 2},
+            {'E1hp': 1, 'E1hpp': 1, 'E3hp': 2, 'E3hpp': 2, 'E5hp': 2, 'E5hpp': 2},
+            {'E1hp': 2, 'E1hpp': 2, 'E3hp': 2, 'E3hpp': 2, 'E5hp': 2, 'E5hpp': 2},
+            {'E1hp': 3, 'E1hpp': 3, 'E3hp': 2, 'E3hpp': 2, 'E5hp': 2, 'E5hpp': 2}
+        ],
+        'twoJ_max': 13,
+        'u': [
+            {'E1hp': 0, 'E1hpp': 0, 'E3hp': 0, 'E3hpp': 0, 'E5hp': 1, 'E5hpp': 1},
+            {'E1hp': 0, 'E1hpp': 0, 'E3hp': 1, 'E3hpp': 1, 'E5hp': 1, 'E5hpp': 1},
+            {'E1hp': 1, 'E1hpp': 1, 'E3hp': 1, 'E3hpp': 1, 'E5hp': 1, 'E5hpp': 1},
+            {'E1hp': 2, 'E1hpp': 2, 'E3hp': 1, 'E3hpp': 1, 'E5hp': 1, 'E5hpp': 1},
+            {'E1hp': 2, 'E1hpp': 2, 'E3hp': 2, 'E3hpp': 2, 'E5hp': 1, 'E5hpp': 1},
+            {'E1hp': 2, 'E1hpp': 2, 'E3hp': 2, 'E3hpp': 2, 'E5hp': 2, 'E5hpp': 2},
+            {'E1hp': 2, 'E1hpp': 2, 'E3hp': 2, 'E3hpp': 2, 'E5hp': 3, 'E5hpp': 3}
+        ]
+    },
+    'subgroup_lattice': {
+        'lattice': 'magnetic/D3h-C3h#/subgroup_lattice',
+        'nodes': [
+            {
+                'centralizer': 'n15',
+                'class_size': 1,
+                'covers': [],
+                'id': 'n00',
+                'kind': 'section',
+                'magnetic_type': 'I',
+                'node': 'n00',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 1,
+                'record': 'double/C1#',
+                'symbol': 'C_1'
+            },
+            {
+                'centralizer': 'n15',
+                'class_size': 1,
+                'covers': ['n00'],
+                'id': 'n01',
+                'kind': 'preimage',
+                'magnetic_type': 'I',
+                'node': 'n00',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 2,
+                'record': 'double/2C1#',
+                'symbol': '2C_1'
+            },
+            {
+                'centralizer': 'n05',
+                'class_size': 6,
+                'covers': ['n00'],
+                'id': 'n02',
+                'kind': 'section',
+                'magnetic_type': 'III',
+                'node': 'n01',
+                'normal': False,
+                'normalizer': 'n05',
+                'order': 2,
+                'record': 'magnetic-double/C2-C1#',
+                'symbol': 'C_2(C_1)'
+            },
+            {
+                'centralizer': 'n07',
+                'class_size': 6,
+                'covers': ['n00'],
+                'id': 'n03',
+                'kind': 'section',
+                'magnetic_type': 'III',
+                'node': 'n03',
+                'normal': False,
+                'normalizer': 'n07',
+                'order': 2,
+                'record': 'magnetic-double/C1v-C1#',
+                'symbol': 'C_1v(C_1)'
+            },
+            {
+                'centralizer': 'n13',
+                'class_size': 1,
+                'covers': ['n00'],
+                'id': 'n04',
+                'kind': 'section',
+                'magnetic_type': 'I',
+                'node': 'n04',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 3,
+                'record': 'double/C3#',
+                'symbol': 'C_3'
+            },
+            {
+                'centralizer': 'n05',
+                'class_size': 3,
+                'covers': ['n01', 'n02'],
+                'id': 'n05',
+                'kind': 'preimage',
+                'magnetic_type': 'III',
+                'node': 'n01',
+                'normal': False,
+                'normalizer': 'n11',
+                'order': 4,
+                'record': 'magnetic-double/2C2-C1#',
+                'symbol': '2C_2(C_1)'
+            },
+            {
+                'centralizer': 'n13',
+                'class_size': 1,
+                'covers': ['n01'],
+                'id': 'n06',
+                'kind': 'preimage',
+                'magnetic_type': 'I',
+                'node': 'n02',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 4,
+                'record': 'double/2C1v#',
+                'symbol': '2C_1v'
+            },
+            {
+                'centralizer': 'n07',
+                'class_size': 3,
+                'covers': ['n01', 'n03'],
+                'id': 'n07',
+                'kind': 'preimage',
+                'magnetic_type': 'III',
+                'node': 'n03',
+                'normal': False,
+                'normalizer': 'n11',
+                'order': 4,
+                'record': 'magnetic-double/2C1v-C1#',
+                'symbol': '2C_1v(C_1)'
+            },
+            {
+                'centralizer': 'n13',
+                'class_size': 1,
+                'covers': ['n01', 'n04'],
+                'id': 'n08',
+                'kind': 'preimage',
+                'magnetic_type': 'I',
+                'node': 'n04',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 6,
+                'record': 'double/2C3#',
+                'symbol': '2C_3'
+            },
+            {
+                'centralizer': 'n01',
+                'class_size': 2,
+                'covers': ['n02', 'n04'],
+                'id': 'n09',
+                'kind': 'section',
+                'magnetic_type': 'III',
+                'node': 'n06',
+                'normal': False,
+                'normalizer': 'n12',
+                'order': 6,
+                'record': 'magnetic-double/D3-C3#',
+                'symbol': 'D_3(C_3)'
+            },
+            {
+                'centralizer': 'n01',
+                'class_size': 2,
+                'covers': ['n03', 'n04'],
+                'id': 'n10',
+                'kind': 'section',
+                'magnetic_type': 'III',
+                'node': 'n08',
+                'normal': False,
+                'normalizer': 'n14',
+                'order': 6,
+                'record': 'magnetic-double/C3v-C3#',
+                'symbol': 'C_3v(C_3)'
+            },
+            {
+                'centralizer': 'n01',
+                'class_size': 3,
+                'covers': ['n05', 'n06', 'n07'],
+                'id': 'n11',
+                'kind': 'preimage',
+                'magnetic_type': 'III',
+                'node': 'n05',
+                'normal': False,
+                'normalizer': 'n11',
+                'order': 8,
+                'record': 'magnetic-double/2C2v-C1v#',
+                'symbol': '2C_2v(C_1v)'
+            },
+            {
+                'centralizer': 'n01',
+                'class_size': 1,
+                'covers': ['n05', 'n08', 'n09'],
+                'id': 'n12',
+                'kind': 'preimage',
+                'magnetic_type': 'III',
+                'node': 'n06',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 12,
+                'record': 'magnetic-double/2D3-C3#',
+                'symbol': '2D_3(C_3)'
+            },
+            {
+                'centralizer': 'n13',
+                'class_size': 1,
+                'covers': ['n06', 'n08'],
+                'id': 'n13',
+                'kind': 'preimage',
+                'magnetic_type': 'I',
+                'node': 'n07',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 12,
+                'record': 'double/2C3h#',
+                'symbol': '2C_3h'
+            },
+            {
+                'centralizer': 'n01',
+                'class_size': 1,
+                'covers': ['n07', 'n08', 'n10'],
+                'id': 'n14',
+                'kind': 'preimage',
+                'magnetic_type': 'III',
+                'node': 'n08',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 12,
+                'record': 'magnetic-double/2C3v-C3#',
+                'symbol': '2C_3v(C_3)'
+            },
+            {
+                'centralizer': 'n01',
+                'class_size': 1,
+                'covers': ['n11', 'n12', 'n13', 'n14'],
+                'id': 'n15',
+                'kind': 'preimage',
+                'magnetic_type': 'III',
+                'node': 'n09',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 24,
+                'record': 'magnetic-double/2D3h-C3h#',
+                'symbol': '2D_3h(C_3h)'
+            }
+        ]
+    },
+    'symmetrized_powers': [
+        {
+            'antisymmetrized_square': [],
+            'corepresentation': 'E1hp',
+            'symmetrized_cube': [{'corepresentation': 'E3hpp', 'multiplicity': 1}],
+            'symmetrized_square': [{'corepresentation': '1E1pp', 'multiplicity': 1}]
+        },
+        {
+            'antisymmetrized_square': [],
+            'corepresentation': 'E3hp',
+            'symmetrized_cube': [{'corepresentation': 'E3hpp', 'multiplicity': 1}],
+            'symmetrized_square': [{'corepresentation': 'App', 'multiplicity': 1}]
+        },
+        {
+            'antisymmetrized_square': [],
+            'corepresentation': 'E5hp',
+            'symmetrized_cube': [{'corepresentation': 'E3hpp', 'multiplicity': 1}],
+            'symmetrized_square': [{'corepresentation': '2E1pp', 'multiplicity': 1}]
+        },
+        {
+            'antisymmetrized_square': [],
+            'corepresentation': 'E1hpp',
+            'symmetrized_cube': [{'corepresentation': 'E3hp', 'multiplicity': 1}],
+            'symmetrized_square': [{'corepresentation': '2E1pp', 'multiplicity': 1}]
+        },
+        {
+            'antisymmetrized_square': [],
+            'corepresentation': 'E3hpp',
+            'symmetrized_cube': [{'corepresentation': 'E3hp', 'multiplicity': 1}],
+            'symmetrized_square': [{'corepresentation': 'App', 'multiplicity': 1}]
+        },
+        {
+            'antisymmetrized_square': [],
+            'corepresentation': 'E5hpp',
+            'symmetrized_cube': [{'corepresentation': 'E3hp', 'multiplicity': 1}],
+            'symmetrized_square': [{'corepresentation': '1E1pp', 'multiplicity': 1}]
+        }
+    ],
+    'unitary_irreps': 'double/2C3h#/character_table/irreps',
+    'vector_corepresentations': 'magnetic/D3h-C3h#/corepresentations',
+    'vector_products': 'magnetic/D3h-C3h#/fusion'
+}

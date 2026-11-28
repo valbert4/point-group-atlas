@@ -150,6 +150,7 @@
 \newcommand{\Dih}[1]{\grp{Dih_{#1}}}
 \newcommand{\iunit}{\mathrm{i}}
 \newcommand{\expe}{\mathrm{e}}
+\newcommand{\goldenratio}{\varphi}
 \newcommand{\rootunity}[1]{\zeta_{#1}}
 \newcommand{\irrJp}[2]{D^{(#1,#2)}}
 \newcommand{\repD}[1]{D^{#1}}
@@ -166,6 +167,7 @@
 \newcommand{\barred}[1]{\bar{#1}}
 \newcommand{\secondclass}{\mathrm{b}}
 \newcommand{\dmark}{{}^{d}}
+\newcommand{\SL}[1]{\grp{SL}(2,#1)}
 \newcommand{\GL}[1]{\grp{GL}(2,#1)}
 \newcommand{\hairsp}{\mkern1mu}
 \newenvironment{romanlist}{\begin{enumerate}%
@@ -211,7 +213,7 @@ The field \texttt{magnetic\symbol{95}type} is III, so $\grp{2D_{4h}}(\grp{C_{4h}
 \needspace{103pt}
 \section{Symmetry operations}\label{s:elements}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.21}{21}, \href{../../../double/CONVENTIONS.pdf\#conv.22}{22}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.30.1}{30.1} and \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2}.
-\leavevmode\label{n:element.label}\label{n:index.label.t}An element of $\grp{2D_{4h}}(\grp{C_{4h}})$ is a pair $(x, t)$ of an element $x$ of $\grp{2D_{4h}}$, its label, and $t = 1$ for an antiunitary element, the product of time reversal and $x$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2}). Two elements multiply as their labels do in the section Symmetry operations of the document of \href{../../../double/data/pdf/2D4h.pdf}{$\grp{2D_{4h}}$}, with the factor $\elt{\barred{E}}$ when both are antiunitary. \label{n:head.order.element}\label{n:head.inverse.class}\label{n:head.square.class}\label{n:head.ambivalent} A row is a class of $\grp{2D_{4h}}$. A row gives the indices $k$ of its elements and the sign $\theta$ of the elements of $\grp{2D_{4h}}(\grp{C_{4h}})$ over them, $-1$ for the antiunitary ones. For an antiunitary class it also gives the order of its elements (ord), the classes of the labels of their inverses and of their squares, and whether each of them is conjugate to its inverse (ambivalent). The unitary elements are those of $\grp{2C_{4h}}$. The antiunitary representative $\elt{a}$ of the corepresentations (\texttt{representative}) has the label of index 8 (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.42.1}{42.1}).
+\leavevmode\label{n:element.label}\label{n:index.label.t}An element of $\grp{2D_{4h}}(\grp{C_{4h}})$ is a pair $(x, t)$ of an element $x$ of $\grp{2D_{4h}}$, its label, and $t = 1$ for an antiunitary element, the product of time reversal and $x$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2}). Two elements multiply as their labels do in the section Symmetry operations of the document of \href{../../../double/data/pdf/2D4h.pdf}{$\grp{2D_{4h}}$}, with the factor $\elt{\barred{E}}$ when both are antiunitary. \label{n:head.order.element}\label{n:head.inverse.class}\label{n:head.square.class}\label{n:head.ambivalent} A row is a class of $\grp{2D_{4h}}$. A row gives the indices $k$ of its elements and the sign $\theta$ of the elements of $\grp{2D_{4h}}(\grp{C_{4h}})$ over them, $-1$ for the antiunitary ones. For an antiunitary class it also gives the order of its elements (ord), the classes of the labels of their inverses and of their squares, and whether each of them is conjugate to its inverse (ambivalent). The unitary elements are those of $\grp{2C_{4h}}$. The antiunitary representative $\elt{a}$ of the corepresentations (\texttt{representative}) has the label of index 8 (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.42.1}{42.1}). The frame of \href{../../../magnetic/data/pdf/D4h-C4h.pdf}{$\grp{D_{4h}}(\grp{C_{4h}})$} (\texttt{frame}) is the identity, so the elements of the record of $\grp{2C_{4h}}$ are those of $\grp{2D_{4h}}$ with the same matrices.
 {\small\begin{longtable}{@{}llrrlll@{}}\toprule
 class & $k$ & $\theta$ & ord & inverse & square & ambivalent\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
@@ -512,37 +514,37 @@ subgrp & type & order & conjugates & normal & normalizer & centralizer\\\midrule
 \href{C2-C1.pdf}{$\grp{C_{2}}(\grp{C_{1}})$}\clsletter{b} & III & 2 & 4 & no & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{b} & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{b}\\
 \href{../../../double/data/pdf/S2.pdf}{$\grp{C_{i}}$} & I & 2 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$}\\
 \href{../../../double/data/pdf/S2b.pdf}{$\grp{C_{i}}\secondclass$} & I & 2 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$}\\
-$\grp{C_{s}}(\grp{C_{1}})$\clsletter{a} & III & 2 & 4 & no & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{a} & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{a}\\
-$\grp{C_{s}}(\grp{C_{1}})$\clsletter{b} & III & 2 & 4 & no & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{b} & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{b}\\
+\href{C1v-C1.pdf}{$\grp{C_{s}}(\grp{C_{1}})$}\clsletter{a} & III & 2 & 4 & no & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{a} & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{a}\\
+\href{C1v-C1.pdf}{$\grp{C_{s}}(\grp{C_{1}})$}\clsletter{b} & III & 2 & 4 & no & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{b} & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{b}\\
 \href{../../../double/data/pdf/2C2.pdf}{$\grp{2C_{2}}$} & I & 4 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2C4h.pdf}{$\grp{2C_{4h}}$}\\
 \href{2C2-C1.pdf}{$\grp{2C_{2}}(\grp{C_{1}})$}\clsletter{a} & III & 4 & 2 & no & \href{2D2h-C2h.pdf}{$\grp{2D_{2h}}(\grp{C_{2h}})$}\clsletter{a} & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{a}\\
 \href{2C2-C1.pdf}{$\grp{2C_{2}}(\grp{C_{1}})$}\clsletter{b} & III & 4 & 2 & no & \href{2D2h-C2h.pdf}{$\grp{2D_{2h}}(\grp{C_{2h}})$}\clsletter{b} & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{b}\\
 \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$} & I & 4 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$}\\
 \href{../../../double/data/pdf/2C1v.pdf}{$\grp{2C_{s}}$} & I & 4 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2C4h.pdf}{$\grp{2C_{4h}}$}\\
-$\grp{2C_{s}}(\grp{C_{1}})$\clsletter{a} & III & 4 & 2 & no & \href{2D2h-C2h.pdf}{$\grp{2D_{2h}}(\grp{C_{2h}})$}\clsletter{a} & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{a}\\
-$\grp{2C_{s}}(\grp{C_{1}})$\clsletter{b} & III & 4 & 2 & no & \href{2D2h-C2h.pdf}{$\grp{2D_{2h}}(\grp{C_{2h}})$}\clsletter{b} & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{b}\\
+\href{2C1v-C1.pdf}{$\grp{2C_{s}}(\grp{C_{1}})$}\clsletter{a} & III & 4 & 2 & no & \href{2D2h-C2h.pdf}{$\grp{2D_{2h}}(\grp{C_{2h}})$}\clsletter{a} & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{a}\\
+\href{2C1v-C1.pdf}{$\grp{2C_{s}}(\grp{C_{1}})$}\clsletter{b} & III & 4 & 2 & no & \href{2D2h-C2h.pdf}{$\grp{2D_{2h}}(\grp{C_{2h}})$}\clsletter{b} & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{b}\\
 \href{C2h-S2.pdf}{$\grp{C_{2h}}(\grp{C_{i}})$}\clsletter{a} & III & 4 & 4 & no & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{a} & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{a}\\
 \href{C2h-S2b.pdf}{$\grp{C_{2h}}(\grp{C_{i}})\secondclass$}\clsletter{a} & III & 4 & 4 & no & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{a} & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{a}\\
 \href{C2h-S2.pdf}{$\grp{C_{2h}}(\grp{C_{i}})$}\clsletter{b} & III & 4 & 4 & no & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{b} & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{b}\\
 \href{C2h-S2b.pdf}{$\grp{C_{2h}}(\grp{C_{i}})\secondclass$}\clsletter{b} & III & 4 & 4 & no & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{b} & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{b}\\
 \href{../../../double/data/pdf/2C4.pdf}{$\grp{2C_{4}}$} & I & 8 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2C4h.pdf}{$\grp{2C_{4h}}$}\\
-$\grp{2D_{2}}(\grp{C_{2}})$\clsletter{a} & III & 8 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
-$\grp{2D_{2}}(\grp{C_{2}})$\clsletter{b} & III & 8 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
+\href{2D2-C2.pdf}{$\grp{2D_{2}}(\grp{C_{2}})$}\clsletter{a} & III & 8 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
+\href{2D2-C2.pdf}{$\grp{2D_{2}}(\grp{C_{2}})$}\clsletter{b} & III & 8 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
 \href{../../../double/data/pdf/2C2h.pdf}{$\grp{2C_{2h}}$} & I & 8 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2C4h.pdf}{$\grp{2C_{4h}}$}\\
 \href{../../../double/data/pdf/2S4.pdf}{$\grp{2S_{4}}$} & I & 8 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2C4h.pdf}{$\grp{2C_{4h}}$}\\
-$\grp{2C_{2v}}(\grp{C_{2}})$\clsletter{a} & III & 8 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
-$\grp{2C_{2v}}(\grp{C_{2}})$\clsletter{b} & III & 8 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
+\href{2C2v-C2.pdf}{$\grp{2C_{2v}}(\grp{C_{2}})$}\clsletter{a} & III & 8 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
+\href{2C2v-C2.pdf}{$\grp{2C_{2v}}(\grp{C_{2}})$}\clsletter{b} & III & 8 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
 \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{a} & III & 8 & 2 & no & \href{2D2h-C2h.pdf}{$\grp{2D_{2h}}(\grp{C_{2h}})$}\clsletter{a} & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{a}\\
-$\grp{2C_{2v}}(\grp{C_{s}})$\clsletter{a} & III & 8 & 2 & no & \href{2D2h-C2h.pdf}{$\grp{2D_{2h}}(\grp{C_{2h}})$}\clsletter{a} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
+\href{2C2v-C1v.pdf}{$\grp{2C_{2v}}(\grp{C_{s}})$}\clsletter{a} & III & 8 & 2 & no & \href{2D2h-C2h.pdf}{$\grp{2D_{2h}}(\grp{C_{2h}})$}\clsletter{a} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
 \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{b} & III & 8 & 2 & no & \href{2D2h-C2h.pdf}{$\grp{2D_{2h}}(\grp{C_{2h}})$}\clsletter{b} & \href{2C2h-S2.pdf}{$\grp{2C_{2h}}(\grp{C_{i}})$}\clsletter{b}\\
-$\grp{2C_{2v}}(\grp{C_{s}})$\clsletter{b} & III & 8 & 2 & no & \href{2D2h-C2h.pdf}{$\grp{2D_{2h}}(\grp{C_{2h}})$}\clsletter{b} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
+\href{2C2v-C1v.pdf}{$\grp{2C_{2v}}(\grp{C_{s}})$}\clsletter{b} & III & 8 & 2 & no & \href{2D2h-C2h.pdf}{$\grp{2D_{2h}}(\grp{C_{2h}})$}\clsletter{b} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
 \href{2D4-C4.pdf}{$\grp{2D_{4}}(\grp{C_{4}})$} & III & 16 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
 \href{../../../double/data/pdf/2C4h.pdf}{$\grp{2C_{4h}}$} & I & 16 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2C4h.pdf}{$\grp{2C_{4h}}$}\\
-$\grp{2C_{4v}}(\grp{C_{4}})$ & III & 16 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
+\href{2C4v-C4.pdf}{$\grp{2C_{4v}}(\grp{C_{4}})$} & III & 16 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
 \href{2D2h-C2h.pdf}{$\grp{2D_{2h}}(\grp{C_{2h}})$}\clsletter{a} & III & 16 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
-$\grp{2D_{2d}}(\grp{S_{4}})$\clsletter{a} & III & 16 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
+\href{2D2d-S4.pdf}{$\grp{2D_{2d}}(\grp{S_{4}})$}\clsletter{a} & III & 16 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
 \href{2D2h-C2h.pdf}{$\grp{2D_{2h}}(\grp{C_{2h}})$}\clsletter{b} & III & 16 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
-$\grp{2D_{2d}}(\grp{S_{4}})$\clsletter{b} & III & 16 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\*
+\href{2D2d-S4.pdf}{$\grp{2D_{2d}}(\grp{S_{4}})$}\clsletter{b} & III & 16 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\*
 \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & III & 32 & 1 & yes & \href{2D4h-C4h.pdf}{$\grp{2D_{4h}}(\grp{C_{4h}})$} & \href{../../../double/data/pdf/2S2.pdf}{$\grp{2C_{i}}$}\\
 \bottomrule\end{longtable}}
 \needspace{103pt}

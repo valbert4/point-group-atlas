@@ -1464,7 +1464,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n119",
         ("order") := 2,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/C1v-C1#",
         ("symbol") := "C_1v(C_1)"
       ),
       rec(
@@ -1478,7 +1478,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n88",
         ("order") := 2,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/C1v-C1#",
         ("symbol") := "C_1v(C_1)"
       ),
       rec(
@@ -1492,7 +1492,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n90",
         ("order") := 2,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/C1v-C1#",
         ("symbol") := "C_1v(C_1)"
       ),
       rec(
@@ -1674,7 +1674,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 4,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C1v-C1#",
         ("symbol") := "2C_1v(C_1)"
       ),
       rec(
@@ -1688,7 +1688,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n121",
         ("order") := 4,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C1v-C1#",
         ("symbol") := "2C_1v(C_1)"
       ),
       rec(
@@ -1702,7 +1702,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n123",
         ("order") := 4,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C1v-C1#",
         ("symbol") := "2C_1v(C_1)"
       ),
       rec(
@@ -1954,7 +1954,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2-1p#",
         ("symbol") := "2C_21'"
       ),
       rec(
@@ -1968,7 +1968,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n121",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2-1p#",
         ("symbol") := "2C_21'"
       ),
       rec(
@@ -1982,7 +1982,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n123",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2-1p#",
         ("symbol") := "2C_21'"
       ),
       rec(
@@ -1996,7 +1996,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2S2-1p#",
         ("symbol") := "2S_21'"
       ),
       rec(
@@ -2010,7 +2010,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C1v-1p#",
         ("symbol") := "2C_1v1'"
       ),
       rec(
@@ -2024,7 +2024,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n121",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C1v-1p#",
         ("symbol") := "2C_1v1'"
       ),
       rec(
@@ -2038,7 +2038,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n123",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C1v-1p#",
         ("symbol") := "2C_1v1'"
       ),
       rec(
@@ -2066,7 +2066,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2-C2#",
         ("symbol") := "2D_2(C_2)"
       ),
       rec(
@@ -2080,7 +2080,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n121",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2-C2#",
         ("symbol") := "2D_2(C_2)"
       ),
       rec(
@@ -2094,7 +2094,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2-C2#",
         ("symbol") := "2D_2(C_2)"
       ),
       rec(
@@ -2108,7 +2108,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n123",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2-C2#",
         ("symbol") := "2D_2(C_2)"
       ),
       rec(
@@ -2122,7 +2122,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2h-C2#",
         ("symbol") := "2C_2h(C_2)"
       ),
       rec(
@@ -2150,7 +2150,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2h-C1v#",
         ("symbol") := "2C_2h(C_1v)"
       ),
       rec(
@@ -2164,7 +2164,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2S4-C2#",
         ("symbol") := "2S_4(C_2)"
       ),
       rec(
@@ -2178,7 +2178,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2v-C2#",
         ("symbol") := "2C_2v(C_2)"
       ),
       rec(
@@ -2192,7 +2192,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n121",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2v-C1v#",
         ("symbol") := "2C_2v(C_1v)"
       ),
       rec(
@@ -2206,7 +2206,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2v-C2#",
         ("symbol") := "2C_2v(C_2)"
       ),
       rec(
@@ -2220,7 +2220,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n123",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2v-C1v#",
         ("symbol") := "2C_2v(C_1v)"
       ),
       rec(
@@ -2234,7 +2234,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n121",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2h-C2#",
         ("symbol") := "2C_2h(C_2)"
       ),
       rec(
@@ -2262,7 +2262,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n121",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2h-C1v#",
         ("symbol") := "2C_2h(C_1v)"
       ),
       rec(
@@ -2276,7 +2276,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n121",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2v-C2#",
         ("symbol") := "2C_2v(C_2)"
       ),
       rec(
@@ -2290,7 +2290,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n121",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2v-C1v#",
         ("symbol") := "2C_2v(C_1v)"
       ),
       rec(
@@ -2304,7 +2304,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n121",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2v-C1v#",
         ("symbol") := "2C_2v(C_1v)"
       ),
       rec(
@@ -2318,7 +2318,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n123",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2h-C2#",
         ("symbol") := "2C_2h(C_2)"
       ),
       rec(
@@ -2346,7 +2346,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n123",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2h-C1v#",
         ("symbol") := "2C_2h(C_1v)"
       ),
       rec(
@@ -2360,7 +2360,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n123",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2v-C2#",
         ("symbol") := "2C_2v(C_2)"
       ),
       rec(
@@ -2374,7 +2374,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n123",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2v-C1v#",
         ("symbol") := "2C_2v(C_1v)"
       ),
       rec(
@@ -2388,7 +2388,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n123",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2v-C1v#",
         ("symbol") := "2C_2v(C_1v)"
       ),
       rec(
@@ -2500,7 +2500,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C4-1p#",
         ("symbol") := "2C_41'"
       ),
       rec(
@@ -2514,7 +2514,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2-1p#",
         ("symbol") := "2D_21'"
       ),
       rec(
@@ -2528,7 +2528,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2-1p#",
         ("symbol") := "2D_21'"
       ),
       rec(
@@ -2542,7 +2542,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2h-1p#",
         ("symbol") := "2C_2h1'"
       ),
       rec(
@@ -2556,7 +2556,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2S4-1p#",
         ("symbol") := "2S_41'"
       ),
       rec(
@@ -2570,7 +2570,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2v-1p#",
         ("symbol") := "2C_2v1'"
       ),
       rec(
@@ -2584,7 +2584,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2v-1p#",
         ("symbol") := "2C_2v1'"
       ),
       rec(
@@ -2598,7 +2598,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n121",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2h-1p#",
         ("symbol") := "2C_2h1'"
       ),
       rec(
@@ -2612,7 +2612,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n121",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2v-1p#",
         ("symbol") := "2C_2v1'"
       ),
       rec(
@@ -2626,7 +2626,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n123",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2h-1p#",
         ("symbol") := "2C_2h1'"
       ),
       rec(
@@ -2640,7 +2640,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n123",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2v-1p#",
         ("symbol") := "2C_2v1'"
       ),
       rec(
@@ -2696,7 +2696,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C4h-C4#",
         ("symbol") := "2C_4h(C_4)"
       ),
       rec(
@@ -2724,7 +2724,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C4h-S4#",
         ("symbol") := "2C_4h(S_4)"
       ),
       rec(
@@ -2738,7 +2738,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C4v-C4#",
         ("symbol") := "2C_4v(C_4)"
       ),
       rec(
@@ -2752,7 +2752,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C4v-C2v#",
         ("symbol") := "2C_4v(C_2v)"
       ),
       rec(
@@ -2766,7 +2766,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C4v-C2v#",
         ("symbol") := "2C_4v(C_2v)"
       ),
       rec(
@@ -2850,7 +2850,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2d-D2#",
         ("symbol") := "2D_2d(D_2)"
       ),
       rec(
@@ -2864,7 +2864,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2d-S4#",
         ("symbol") := "2D_2d(S_4)"
       ),
       rec(
@@ -2878,7 +2878,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2d-C2v#",
         ("symbol") := "2D_2d(C_2v)"
       ),
       rec(
@@ -2962,7 +2962,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2d-D2#",
         ("symbol") := "2D_2d(D_2)"
       ),
       rec(
@@ -2976,7 +2976,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2d-S4#",
         ("symbol") := "2D_2d(S_4)"
       ),
       rec(
@@ -2990,7 +2990,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 16,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2d-C2v#",
         ("symbol") := "2D_2d(C_2v)"
       ),
       rec(
@@ -3018,7 +3018,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 32,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D4-1p#",
         ("symbol") := "2D_41'"
       ),
       rec(
@@ -3032,7 +3032,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 32,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C4h-1p#",
         ("symbol") := "2C_4h1'"
       ),
       rec(
@@ -3046,7 +3046,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 32,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C4v-1p#",
         ("symbol") := "2C_4v1'"
       ),
       rec(
@@ -3074,7 +3074,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 32,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2d-1p#",
         ("symbol") := "2D_2d1'"
       ),
       rec(
@@ -3102,7 +3102,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n132",
         ("order") := 32,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2D2d-1p#",
         ("symbol") := "2D_2d1'"
       ),
       rec(

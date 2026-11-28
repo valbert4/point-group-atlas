@@ -853,6 +853,7 @@ o3md = {
             'irrep': '2G3h'
         }
     ],
+    'frame': 'magnetic/O-T#/frame',
     'fusion': {
         'corepresentations': ['A', '1E', '2E', 'T', 'E1h', '1G3h', '2G3h'],
         'products': [
@@ -1123,7 +1124,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n12',
                 'order': 6,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/D3-C3#',
                 'symbol': 'D_3(C_3)'
             },
             {
@@ -1137,7 +1138,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n12',
                 'order': 6,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/D3-C3#',
                 'symbol': 'D_3(C_3)'
             },
             {
@@ -1179,7 +1180,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n13',
                 'order': 8,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2D2-C2#',
                 'symbol': '2D_2(C_2)'
             },
             {

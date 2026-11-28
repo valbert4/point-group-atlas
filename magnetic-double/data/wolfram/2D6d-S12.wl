@@ -1,0 +1,5185 @@
+(* 2D6d-S12 (2D_6d(S_12)): data/json/2D6d-S12.json as a Wolfram Language association. *)
+(* Matrices of elements act on row vectors, a product of elements applies its left factor first, and a corepresentation is written in the order of operators (CONVENTIONS.md, sections 4.3 and 42.2). *)
+o3md = <|
+  "antiunitary_classes" -> {
+    <|
+      "ambivalent" -> True,
+      "class" -> "C2p",
+      "element_order" -> 2,
+      "inverse_class" -> "C2p",
+      "power_map" -> "E"
+    |>,
+    <|
+      "ambivalent" -> True,
+      "class" -> "sd",
+      "element_order" -> 2,
+      "inverse_class" -> "sd",
+      "power_map" -> "E"
+    |>
+  },
+  "clebsch_gordan" -> <|
+    "corepresentations" -> {
+      "A",
+      "B",
+      "1E1",
+      "2E1",
+      "1E2",
+      "2E2",
+      "1E3",
+      "2E3",
+      "1E4",
+      "2E4",
+      "1E5",
+      "2E5",
+      "1E1h",
+      "2E1h",
+      "1E3h",
+      "2E3h",
+      "1E5h",
+      "2E5h",
+      "1E7h",
+      "2E7h",
+      "1E9h",
+      "2E9h",
+      "1E11h",
+      "2E11h"
+    },
+    "kind" -> "table",
+    "products" -> {
+      <|
+        "a" -> "A",
+        "b" -> "1E1h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/0/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "2E1h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/1/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "1E3h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/2/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "2E3h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/3/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "1E5h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/4/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "2E5h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/5/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "1E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/6/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "2E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/7/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/8/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/9/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/10/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/11/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "1E1h",
+        "couplings" -> {
+          <|
+            "c" -> "1E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/12/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "2E1h",
+        "couplings" -> {
+          <|
+            "c" -> "2E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/13/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "1E3h",
+        "couplings" -> {
+          <|
+            "c" -> "1E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/14/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "2E3h",
+        "couplings" -> {
+          <|
+            "c" -> "2E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/15/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "1E5h",
+        "couplings" -> {
+          <|
+            "c" -> "1E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/16/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "2E5h",
+        "couplings" -> {
+          <|
+            "c" -> "2E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/17/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/18/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/19/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/20/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/21/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/22/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/23/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "1E1h",
+        "couplings" -> {
+          <|
+            "c" -> "1E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/24/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "2E1h",
+        "couplings" -> {
+          <|
+            "c" -> "1E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/25/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "1E3h",
+        "couplings" -> {
+          <|
+            "c" -> "1E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/26/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "2E3h",
+        "couplings" -> {
+          <|
+            "c" -> "2E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/27/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "1E5h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/28/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "2E5h",
+        "couplings" -> {
+          <|
+            "c" -> "2E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/29/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "2E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/30/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/31/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/32/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/33/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/34/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/35/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "1E1h",
+        "couplings" -> {
+          <|
+            "c" -> "2E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/36/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "2E1h",
+        "couplings" -> {
+          <|
+            "c" -> "2E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/37/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "1E3h",
+        "couplings" -> {
+          <|
+            "c" -> "1E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/38/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "2E3h",
+        "couplings" -> {
+          <|
+            "c" -> "2E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/39/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "1E5h",
+        "couplings" -> {
+          <|
+            "c" -> "1E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/40/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "2E5h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/41/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/42/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "1E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/43/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/44/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/45/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/46/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/47/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "1E1h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/48/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "2E1h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/49/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "1E3h",
+        "couplings" -> {
+          <|
+            "c" -> "2E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/50/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "2E3h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/51/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "1E5h",
+        "couplings" -> {
+          <|
+            "c" -> "2E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/52/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "2E5h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/53/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/54/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "2E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/55/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/56/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/57/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/58/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/59/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "1E1h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/60/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "2E1h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/61/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "1E3h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/62/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "2E3h",
+        "couplings" -> {
+          <|
+            "c" -> "1E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/63/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "1E5h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/64/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "2E5h",
+        "couplings" -> {
+          <|
+            "c" -> "1E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/65/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "1E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/66/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/67/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/68/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/69/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/70/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/71/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "1E1h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/72/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "2E1h",
+        "couplings" -> {
+          <|
+            "c" -> "1E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/73/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "1E3h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/74/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "2E3h",
+        "couplings" -> {
+          <|
+            "c" -> "1E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/75/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "1E5h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/76/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "2E5h",
+        "couplings" -> {
+          <|
+            "c" -> "1E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/77/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "2E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/78/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/79/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/80/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/81/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/82/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/83/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "1E1h",
+        "couplings" -> {
+          <|
+            "c" -> "2E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/84/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "2E1h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/85/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "1E3h",
+        "couplings" -> {
+          <|
+            "c" -> "2E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/86/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "2E3h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/87/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "1E5h",
+        "couplings" -> {
+          <|
+            "c" -> "2E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/88/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "2E5h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/89/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/90/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "1E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/91/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/92/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/93/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/94/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/95/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "1E1h",
+        "couplings" -> {
+          <|
+            "c" -> "2E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/96/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "2E1h",
+        "couplings" -> {
+          <|
+            "c" -> "2E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/97/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "1E3h",
+        "couplings" -> {
+          <|
+            "c" -> "2E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/98/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "2E3h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/99/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "1E5h",
+        "couplings" -> {
+          <|
+            "c" -> "1E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/100/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "2E5h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/101/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/102/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "1E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/103/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/104/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/105/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/106/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/107/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "1E1h",
+        "couplings" -> {
+          <|
+            "c" -> "1E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/108/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "2E1h",
+        "couplings" -> {
+          <|
+            "c" -> "1E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/109/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "1E3h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/110/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "2E3h",
+        "couplings" -> {
+          <|
+            "c" -> "1E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/111/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "1E5h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/112/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "2E5h",
+        "couplings" -> {
+          <|
+            "c" -> "2E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/113/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "2E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/114/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/115/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/116/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/117/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/118/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/119/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "1E1h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/120/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "2E1h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/121/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "1E3h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/122/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "2E3h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/123/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "1E5h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/124/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "2E5h",
+        "couplings" -> {
+          <|
+            "c" -> "1E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/125/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "1E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/126/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/127/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/128/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/129/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/130/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/131/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "1E1h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/132/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "2E1h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/133/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "1E3h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/134/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "2E3h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/135/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "1E5h",
+        "couplings" -> {
+          <|
+            "c" -> "2E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/136/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "2E5h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/137/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/138/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "2E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/139/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E7h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/140/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/141/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E9h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/142/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E11h",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/143/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "1E1h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/144/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "2E1h",
+        "couplings" -> {
+          <|
+            "c" -> "A",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/145/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "1E3h",
+        "couplings" -> {
+          <|
+            "c" -> "1E2",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/146/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "2E3h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/147/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "1E5h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/148/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "2E5h",
+        "couplings" -> {
+          <|
+            "c" -> "2E2",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/149/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/150/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "1E4",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/151/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E4",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/152/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/153/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/154/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "B",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/155/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "2E1h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/156/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "1E3h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/157/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "2E3h",
+        "couplings" -> {
+          <|
+            "c" -> "2E2",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/158/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "1E5h",
+        "couplings" -> {
+          <|
+            "c" -> "1E2",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/159/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "2E5h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/160/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "2E4",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/161/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/162/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/163/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E4",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/164/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "B",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/165/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/166/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "1E3h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/167/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "2E3h",
+        "couplings" -> {
+          <|
+            "c" -> "A",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/168/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "1E5h",
+        "couplings" -> {
+          <|
+            "c" -> "1E4",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/169/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "2E5h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/170/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "2E2",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/171/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/172/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/173/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "B",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/174/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E4",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/175/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/176/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3h",
+        "b" -> "2E3h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/177/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3h",
+        "b" -> "1E5h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/178/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3h",
+        "b" -> "2E5h",
+        "couplings" -> {
+          <|
+            "c" -> "2E4",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/179/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3h",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/180/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3h",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "1E2",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/181/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3h",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "B",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/182/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3h",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/183/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3h",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/184/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E3h",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E4",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/185/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5h",
+        "b" -> "1E5h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/186/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5h",
+        "b" -> "2E5h",
+        "couplings" -> {
+          <|
+            "c" -> "A",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/187/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5h",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/188/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5h",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "B",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/189/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5h",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E2",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/190/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5h",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/191/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5h",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/192/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E5h",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E4",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/193/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5h",
+        "b" -> "2E5h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/194/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5h",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "B",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/195/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5h",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/196/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5h",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/197/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5h",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E2",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/198/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5h",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E4",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/199/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E5h",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/200/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E7h",
+        "b" -> "1E7h",
+        "couplings" -> {
+          <|
+            "c" -> "2E1",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/201/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E7h",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "A",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/202/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E7h",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E4",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/203/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E7h",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/204/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E7h",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/205/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E7h",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E2",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/206/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E7h",
+        "b" -> "2E7h",
+        "couplings" -> {
+          <|
+            "c" -> "1E1",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/207/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E7h",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/208/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E7h",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E4",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/209/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E7h",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E2",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/210/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E7h",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/211/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E9h",
+        "b" -> "1E9h",
+        "couplings" -> {
+          <|
+            "c" -> "2E3",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/212/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E9h",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "A",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/213/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E9h",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E2",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/214/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E9h",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/215/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E9h",
+        "b" -> "2E9h",
+        "couplings" -> {
+          <|
+            "c" -> "1E3",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/216/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E9h",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/217/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E9h",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E2",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/218/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E11h",
+        "b" -> "1E11h",
+        "couplings" -> {
+          <|
+            "c" -> "2E5",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/219/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E11h",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "A",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/220/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "2E11h",
+        "b" -> "2E11h",
+        "couplings" -> {
+          <|
+            "c" -> "1E5",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2S12#/clebsch_gordan/products/221/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>
+    }
+  |>,
+  "corepresentation_table" -> <|
+    "characters" -> {
+      {
+        1,
+        -1,
+        Exp[2 Pi I/12],
+        -1 Exp[2 Pi I/12],
+        (1 + Exp[2 Pi I/3]),
+        (-1 + -1 Exp[2 Pi I/3]),
+        Exp[2 Pi I/4],
+        -1 Exp[2 Pi I/4],
+        -1 Exp[2 Pi I/3],
+        Exp[2 Pi I/3],
+        (Exp[2 Pi I/12] + -1 Exp[2 Pi I 3/12]),
+        (-1 Exp[2 Pi I/12] + Exp[2 Pi I 3/12]),
+        -1 Exp[2 Pi I 7/24],
+        Exp[2 Pi I 7/24],
+        -1 Exp[2 Pi I 3/8],
+        Exp[2 Pi I 3/8],
+        (Exp[2 Pi I 3/24] + -1 Exp[2 Pi I 7/24]),
+        (-1 Exp[2 Pi I 3/24] + Exp[2 Pi I 7/24]),
+        Exp[2 Pi I/24],
+        -1 Exp[2 Pi I/24],
+        Exp[2 Pi I/8],
+        -1 Exp[2 Pi I/8],
+        Exp[2 Pi I 5/24],
+        -1 Exp[2 Pi I 5/24]
+      },
+      {
+        1,
+        -1,
+        (Exp[2 Pi I/12] + -1 Exp[2 Pi I 3/12]),
+        (-1 Exp[2 Pi I/12] + Exp[2 Pi I 3/12]),
+        -1 Exp[2 Pi I/3],
+        Exp[2 Pi I/3],
+        -1 Exp[2 Pi I/4],
+        Exp[2 Pi I/4],
+        (1 + Exp[2 Pi I/3]),
+        (-1 + -1 Exp[2 Pi I/3]),
+        Exp[2 Pi I/12],
+        -1 Exp[2 Pi I/12],
+        Exp[2 Pi I 5/24],
+        -1 Exp[2 Pi I 5/24],
+        Exp[2 Pi I/8],
+        -1 Exp[2 Pi I/8],
+        Exp[2 Pi I/24],
+        -1 Exp[2 Pi I/24],
+        (Exp[2 Pi I 3/24] + -1 Exp[2 Pi I 7/24]),
+        (-1 Exp[2 Pi I 3/24] + Exp[2 Pi I 7/24]),
+        -1 Exp[2 Pi I 3/8],
+        Exp[2 Pi I 3/8],
+        -1 Exp[2 Pi I 7/24],
+        Exp[2 Pi I 7/24]
+      },
+      {
+        1,
+        -1,
+        Exp[2 Pi I/4],
+        -1 Exp[2 Pi I/4],
+        -1,
+        1,
+        -1 Exp[2 Pi I/4],
+        Exp[2 Pi I/4],
+        -1,
+        1,
+        -1 Exp[2 Pi I/4],
+        Exp[2 Pi I/4],
+        Exp[2 Pi I 3/8],
+        -1 Exp[2 Pi I 3/8],
+        -1 Exp[2 Pi I/8],
+        Exp[2 Pi I/8],
+        -1 Exp[2 Pi I 3/8],
+        Exp[2 Pi I 3/8],
+        Exp[2 Pi I/8],
+        -1 Exp[2 Pi I/8],
+        Exp[2 Pi I 3/8],
+        -1 Exp[2 Pi I 3/8],
+        -1 Exp[2 Pi I/8],
+        Exp[2 Pi I/8]
+      },
+      {
+        1,
+        -1,
+        -1 Exp[2 Pi I/4],
+        Exp[2 Pi I/4],
+        -1,
+        1,
+        Exp[2 Pi I/4],
+        -1 Exp[2 Pi I/4],
+        -1,
+        1,
+        Exp[2 Pi I/4],
+        -1 Exp[2 Pi I/4],
+        -1 Exp[2 Pi I/8],
+        Exp[2 Pi I/8],
+        Exp[2 Pi I 3/8],
+        -1 Exp[2 Pi I 3/8],
+        Exp[2 Pi I/8],
+        -1 Exp[2 Pi I/8],
+        -1 Exp[2 Pi I 3/8],
+        Exp[2 Pi I 3/8],
+        -1 Exp[2 Pi I/8],
+        Exp[2 Pi I/8],
+        Exp[2 Pi I 3/8],
+        -1 Exp[2 Pi I 3/8]
+      },
+      {
+        1,
+        -1,
+        (-1 Exp[2 Pi I/12] + Exp[2 Pi I 3/12]),
+        (Exp[2 Pi I/12] + -1 Exp[2 Pi I 3/12]),
+        -1 Exp[2 Pi I/3],
+        Exp[2 Pi I/3],
+        Exp[2 Pi I/4],
+        -1 Exp[2 Pi I/4],
+        (1 + Exp[2 Pi I/3]),
+        (-1 + -1 Exp[2 Pi I/3]),
+        -1 Exp[2 Pi I/12],
+        Exp[2 Pi I/12],
+        (Exp[2 Pi I 3/24] + -1 Exp[2 Pi I 7/24]),
+        (-1 Exp[2 Pi I 3/24] + Exp[2 Pi I 7/24]),
+        Exp[2 Pi I 3/8],
+        -1 Exp[2 Pi I 3/8],
+        -1 Exp[2 Pi I 7/24],
+        Exp[2 Pi I 7/24],
+        Exp[2 Pi I 5/24],
+        -1 Exp[2 Pi I 5/24],
+        -1 Exp[2 Pi I/8],
+        Exp[2 Pi I/8],
+        Exp[2 Pi I/24],
+        -1 Exp[2 Pi I/24]
+      },
+      {
+        1,
+        -1,
+        -1 Exp[2 Pi I/12],
+        Exp[2 Pi I/12],
+        (1 + Exp[2 Pi I/3]),
+        (-1 + -1 Exp[2 Pi I/3]),
+        -1 Exp[2 Pi I/4],
+        Exp[2 Pi I/4],
+        -1 Exp[2 Pi I/3],
+        Exp[2 Pi I/3],
+        (-1 Exp[2 Pi I/12] + Exp[2 Pi I 3/12]),
+        (Exp[2 Pi I/12] + -1 Exp[2 Pi I 3/12]),
+        Exp[2 Pi I/24],
+        -1 Exp[2 Pi I/24],
+        -1 Exp[2 Pi I/8],
+        Exp[2 Pi I/8],
+        Exp[2 Pi I 5/24],
+        -1 Exp[2 Pi I 5/24],
+        -1 Exp[2 Pi I 7/24],
+        Exp[2 Pi I 7/24],
+        Exp[2 Pi I 3/8],
+        -1 Exp[2 Pi I 3/8],
+        (Exp[2 Pi I 3/24] + -1 Exp[2 Pi I 7/24]),
+        (-1 Exp[2 Pi I 3/24] + Exp[2 Pi I 7/24])
+      },
+      {
+        1,
+        -1,
+        (-1 Exp[2 Pi I/12] + Exp[2 Pi I 3/12]),
+        (Exp[2 Pi I/12] + -1 Exp[2 Pi I 3/12]),
+        -1 Exp[2 Pi I/3],
+        Exp[2 Pi I/3],
+        Exp[2 Pi I/4],
+        -1 Exp[2 Pi I/4],
+        (1 + Exp[2 Pi I/3]),
+        (-1 + -1 Exp[2 Pi I/3]),
+        -1 Exp[2 Pi I/12],
+        Exp[2 Pi I/12],
+        (-1 Exp[2 Pi I 3/24] + Exp[2 Pi I 7/24]),
+        (Exp[2 Pi I 3/24] + -1 Exp[2 Pi I 7/24]),
+        -1 Exp[2 Pi I 3/8],
+        Exp[2 Pi I 3/8],
+        Exp[2 Pi I 7/24],
+        -1 Exp[2 Pi I 7/24],
+        -1 Exp[2 Pi I 5/24],
+        Exp[2 Pi I 5/24],
+        Exp[2 Pi I/8],
+        -1 Exp[2 Pi I/8],
+        -1 Exp[2 Pi I/24],
+        Exp[2 Pi I/24]
+      },
+      {
+        1,
+        -1,
+        -1 Exp[2 Pi I/12],
+        Exp[2 Pi I/12],
+        (1 + Exp[2 Pi I/3]),
+        (-1 + -1 Exp[2 Pi I/3]),
+        -1 Exp[2 Pi I/4],
+        Exp[2 Pi I/4],
+        -1 Exp[2 Pi I/3],
+        Exp[2 Pi I/3],
+        (-1 Exp[2 Pi I/12] + Exp[2 Pi I 3/12]),
+        (Exp[2 Pi I/12] + -1 Exp[2 Pi I 3/12]),
+        -1 Exp[2 Pi I/24],
+        Exp[2 Pi I/24],
+        Exp[2 Pi I/8],
+        -1 Exp[2 Pi I/8],
+        -1 Exp[2 Pi I 5/24],
+        Exp[2 Pi I 5/24],
+        Exp[2 Pi I 7/24],
+        -1 Exp[2 Pi I 7/24],
+        -1 Exp[2 Pi I 3/8],
+        Exp[2 Pi I 3/8],
+        (-1 Exp[2 Pi I 3/24] + Exp[2 Pi I 7/24]),
+        (Exp[2 Pi I 3/24] + -1 Exp[2 Pi I 7/24])
+      },
+      {
+        1,
+        -1,
+        Exp[2 Pi I/4],
+        -1 Exp[2 Pi I/4],
+        -1,
+        1,
+        -1 Exp[2 Pi I/4],
+        Exp[2 Pi I/4],
+        -1,
+        1,
+        -1 Exp[2 Pi I/4],
+        Exp[2 Pi I/4],
+        -1 Exp[2 Pi I 3/8],
+        Exp[2 Pi I 3/8],
+        Exp[2 Pi I/8],
+        -1 Exp[2 Pi I/8],
+        Exp[2 Pi I 3/8],
+        -1 Exp[2 Pi I 3/8],
+        -1 Exp[2 Pi I/8],
+        Exp[2 Pi I/8],
+        -1 Exp[2 Pi I 3/8],
+        Exp[2 Pi I 3/8],
+        Exp[2 Pi I/8],
+        -1 Exp[2 Pi I/8]
+      },
+      {
+        1,
+        -1,
+        -1 Exp[2 Pi I/4],
+        Exp[2 Pi I/4],
+        -1,
+        1,
+        Exp[2 Pi I/4],
+        -1 Exp[2 Pi I/4],
+        -1,
+        1,
+        Exp[2 Pi I/4],
+        -1 Exp[2 Pi I/4],
+        Exp[2 Pi I/8],
+        -1 Exp[2 Pi I/8],
+        -1 Exp[2 Pi I 3/8],
+        Exp[2 Pi I 3/8],
+        -1 Exp[2 Pi I/8],
+        Exp[2 Pi I/8],
+        Exp[2 Pi I 3/8],
+        -1 Exp[2 Pi I 3/8],
+        Exp[2 Pi I/8],
+        -1 Exp[2 Pi I/8],
+        -1 Exp[2 Pi I 3/8],
+        Exp[2 Pi I 3/8]
+      },
+      {
+        1,
+        -1,
+        Exp[2 Pi I/12],
+        -1 Exp[2 Pi I/12],
+        (1 + Exp[2 Pi I/3]),
+        (-1 + -1 Exp[2 Pi I/3]),
+        Exp[2 Pi I/4],
+        -1 Exp[2 Pi I/4],
+        -1 Exp[2 Pi I/3],
+        Exp[2 Pi I/3],
+        (Exp[2 Pi I/12] + -1 Exp[2 Pi I 3/12]),
+        (-1 Exp[2 Pi I/12] + Exp[2 Pi I 3/12]),
+        Exp[2 Pi I 7/24],
+        -1 Exp[2 Pi I 7/24],
+        Exp[2 Pi I 3/8],
+        -1 Exp[2 Pi I 3/8],
+        (-1 Exp[2 Pi I 3/24] + Exp[2 Pi I 7/24]),
+        (Exp[2 Pi I 3/24] + -1 Exp[2 Pi I 7/24]),
+        -1 Exp[2 Pi I/24],
+        Exp[2 Pi I/24],
+        -1 Exp[2 Pi I/8],
+        Exp[2 Pi I/8],
+        -1 Exp[2 Pi I 5/24],
+        Exp[2 Pi I 5/24]
+      },
+      {
+        1,
+        -1,
+        (Exp[2 Pi I/12] + -1 Exp[2 Pi I 3/12]),
+        (-1 Exp[2 Pi I/12] + Exp[2 Pi I 3/12]),
+        -1 Exp[2 Pi I/3],
+        Exp[2 Pi I/3],
+        -1 Exp[2 Pi I/4],
+        Exp[2 Pi I/4],
+        (1 + Exp[2 Pi I/3]),
+        (-1 + -1 Exp[2 Pi I/3]),
+        Exp[2 Pi I/12],
+        -1 Exp[2 Pi I/12],
+        -1 Exp[2 Pi I 5/24],
+        Exp[2 Pi I 5/24],
+        -1 Exp[2 Pi I/8],
+        Exp[2 Pi I/8],
+        -1 Exp[2 Pi I/24],
+        Exp[2 Pi I/24],
+        (-1 Exp[2 Pi I 3/24] + Exp[2 Pi I 7/24]),
+        (Exp[2 Pi I 3/24] + -1 Exp[2 Pi I 7/24]),
+        Exp[2 Pi I 3/8],
+        -1 Exp[2 Pi I 3/8],
+        Exp[2 Pi I 7/24],
+        -1 Exp[2 Pi I 7/24]
+      }
+    },
+    "classes" -> {
+      {"E"},
+      {"bE"},
+      {"C6"},
+      {"bC6"},
+      {"C3"},
+      {"bC3"},
+      {"C2"},
+      {"bC2"},
+      {"C32"},
+      {"bC32"},
+      {"C65"},
+      {"bC65"},
+      {"S12"},
+      {"bS12"},
+      {"S4"},
+      {"bS4"},
+      {"S125"},
+      {"bS125"},
+      {"S127"},
+      {"bS127"},
+      {"S43"},
+      {"bS43"},
+      {"S1211"},
+      {"bS1211"}
+    },
+    "rows" -> {
+      {"1E1h"},
+      {"2E1h"},
+      {"1E3h"},
+      {"2E3h"},
+      {"1E5h"},
+      {"2E5h"},
+      {"1E7h"},
+      {"2E7h"},
+      {"1E9h"},
+      {"2E9h"},
+      {"1E11h"},
+      {"2E11h"}
+    }
+  |>,
+  "corepresentations" -> {
+    <|
+      "N" -> <|"N" -> 1, "matrix" -> {{1}}|>,
+      "case" -> "a",
+      "indicator" -> 1,
+      "irrep" -> "1E1h"
+    |>,
+    <|
+      "N" -> <|"N" -> 1, "matrix" -> {{1}}|>,
+      "case" -> "a",
+      "indicator" -> 1,
+      "irrep" -> "2E1h"
+    |>,
+    <|
+      "N" -> <|"N" -> 1, "matrix" -> {{1}}|>,
+      "case" -> "a",
+      "indicator" -> 1,
+      "irrep" -> "1E3h"
+    |>,
+    <|
+      "N" -> <|"N" -> 1, "matrix" -> {{1}}|>,
+      "case" -> "a",
+      "indicator" -> 1,
+      "irrep" -> "2E3h"
+    |>,
+    <|
+      "N" -> <|"N" -> 1, "matrix" -> {{1}}|>,
+      "case" -> "a",
+      "indicator" -> 1,
+      "irrep" -> "1E5h"
+    |>,
+    <|
+      "N" -> <|"N" -> 1, "matrix" -> {{1}}|>,
+      "case" -> "a",
+      "indicator" -> 1,
+      "irrep" -> "2E5h"
+    |>,
+    <|
+      "N" -> <|"N" -> 1, "matrix" -> {{1}}|>,
+      "case" -> "a",
+      "indicator" -> 1,
+      "irrep" -> "1E7h"
+    |>,
+    <|
+      "N" -> <|"N" -> 1, "matrix" -> {{1}}|>,
+      "case" -> "a",
+      "indicator" -> 1,
+      "irrep" -> "2E7h"
+    |>,
+    <|
+      "N" -> <|"N" -> 1, "matrix" -> {{1}}|>,
+      "case" -> "a",
+      "indicator" -> 1,
+      "irrep" -> "1E9h"
+    |>,
+    <|
+      "N" -> <|"N" -> 1, "matrix" -> {{1}}|>,
+      "case" -> "a",
+      "indicator" -> 1,
+      "irrep" -> "2E9h"
+    |>,
+    <|
+      "N" -> <|"N" -> 1, "matrix" -> {{1}}|>,
+      "case" -> "a",
+      "indicator" -> 1,
+      "irrep" -> "1E11h"
+    |>,
+    <|
+      "N" -> <|"N" -> 1, "matrix" -> {{1}}|>,
+      "case" -> "a",
+      "indicator" -> 1,
+      "irrep" -> "2E11h"
+    |>
+  },
+  "frame" -> "magnetic/D6d-S12#/frame",
+  "fusion" -> <|
+    "corepresentations" -> {
+      "A",
+      "B",
+      "1E1",
+      "2E1",
+      "1E2",
+      "2E2",
+      "1E3",
+      "2E3",
+      "1E4",
+      "2E4",
+      "1E5",
+      "2E5",
+      "1E1h",
+      "2E1h",
+      "1E3h",
+      "2E3h",
+      "1E5h",
+      "2E5h",
+      "1E7h",
+      "2E7h",
+      "1E9h",
+      "2E9h",
+      "1E11h",
+      "2E11h"
+    },
+    "products" -> {
+      <|
+        "a" -> "A",
+        "b" -> "1E1h",
+        "terms" -> {<|"corepresentation" -> "1E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "2E1h",
+        "terms" -> {<|"corepresentation" -> "2E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "1E3h",
+        "terms" -> {<|"corepresentation" -> "1E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "2E3h",
+        "terms" -> {<|"corepresentation" -> "2E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "1E5h",
+        "terms" -> {<|"corepresentation" -> "1E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "2E5h",
+        "terms" -> {<|"corepresentation" -> "2E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "1E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "2E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "1E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "2E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "1E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "A",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "2E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "1E1h",
+        "terms" -> {<|"corepresentation" -> "1E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "2E1h",
+        "terms" -> {<|"corepresentation" -> "2E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "1E3h",
+        "terms" -> {<|"corepresentation" -> "1E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "2E3h",
+        "terms" -> {<|"corepresentation" -> "2E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "1E5h",
+        "terms" -> {<|"corepresentation" -> "1E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "2E5h",
+        "terms" -> {<|"corepresentation" -> "2E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "1E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "2E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "1E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "2E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "1E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "B",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "2E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "1E1h",
+        "terms" -> {<|"corepresentation" -> "1E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "2E1h",
+        "terms" -> {<|"corepresentation" -> "1E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "1E3h",
+        "terms" -> {<|"corepresentation" -> "1E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "2E3h",
+        "terms" -> {<|"corepresentation" -> "2E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "1E5h",
+        "terms" -> {<|"corepresentation" -> "2E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "2E5h",
+        "terms" -> {<|"corepresentation" -> "2E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "2E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "2E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "1E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "2E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "1E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "1E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "1E1h",
+        "terms" -> {<|"corepresentation" -> "2E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "2E1h",
+        "terms" -> {<|"corepresentation" -> "2E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "1E3h",
+        "terms" -> {<|"corepresentation" -> "1E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "2E3h",
+        "terms" -> {<|"corepresentation" -> "2E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "1E5h",
+        "terms" -> {<|"corepresentation" -> "1E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "2E5h",
+        "terms" -> {<|"corepresentation" -> "1E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "1E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "1E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "1E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "2E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "2E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "2E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "1E1h",
+        "terms" -> {<|"corepresentation" -> "1E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "2E1h",
+        "terms" -> {<|"corepresentation" -> "1E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "1E3h",
+        "terms" -> {<|"corepresentation" -> "2E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "2E3h",
+        "terms" -> {<|"corepresentation" -> "1E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "1E5h",
+        "terms" -> {<|"corepresentation" -> "2E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "2E5h",
+        "terms" -> {<|"corepresentation" -> "2E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "2E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "2E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "2E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "1E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "1E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E2",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "1E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "1E1h",
+        "terms" -> {<|"corepresentation" -> "2E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "2E1h",
+        "terms" -> {<|"corepresentation" -> "2E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "1E3h",
+        "terms" -> {<|"corepresentation" -> "2E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "2E3h",
+        "terms" -> {<|"corepresentation" -> "1E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "1E5h",
+        "terms" -> {<|"corepresentation" -> "1E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "2E5h",
+        "terms" -> {<|"corepresentation" -> "1E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "1E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "1E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "2E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "1E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "2E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E2",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "2E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "1E1h",
+        "terms" -> {<|"corepresentation" -> "2E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "2E1h",
+        "terms" -> {<|"corepresentation" -> "1E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "1E3h",
+        "terms" -> {<|"corepresentation" -> "2E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "2E3h",
+        "terms" -> {<|"corepresentation" -> "1E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "1E5h",
+        "terms" -> {<|"corepresentation" -> "2E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "2E5h",
+        "terms" -> {<|"corepresentation" -> "1E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "2E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "1E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "2E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "1E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "2E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "1E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "1E1h",
+        "terms" -> {<|"corepresentation" -> "2E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "2E1h",
+        "terms" -> {<|"corepresentation" -> "1E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "1E3h",
+        "terms" -> {<|"corepresentation" -> "2E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "2E3h",
+        "terms" -> {<|"corepresentation" -> "1E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "1E5h",
+        "terms" -> {<|"corepresentation" -> "2E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "2E5h",
+        "terms" -> {<|"corepresentation" -> "1E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "2E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "1E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "2E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "1E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "2E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "1E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "1E1h",
+        "terms" -> {<|"corepresentation" -> "2E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "2E1h",
+        "terms" -> {<|"corepresentation" -> "2E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "1E3h",
+        "terms" -> {<|"corepresentation" -> "2E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "2E3h",
+        "terms" -> {<|"corepresentation" -> "1E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "1E5h",
+        "terms" -> {<|"corepresentation" -> "1E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "2E5h",
+        "terms" -> {<|"corepresentation" -> "1E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "1E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "1E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "2E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "1E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "2E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E4",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "2E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "1E1h",
+        "terms" -> {<|"corepresentation" -> "1E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "2E1h",
+        "terms" -> {<|"corepresentation" -> "1E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "1E3h",
+        "terms" -> {<|"corepresentation" -> "2E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "2E3h",
+        "terms" -> {<|"corepresentation" -> "1E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "1E5h",
+        "terms" -> {<|"corepresentation" -> "2E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "2E5h",
+        "terms" -> {<|"corepresentation" -> "2E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "2E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "2E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "2E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "1E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "1E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E4",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "1E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "1E1h",
+        "terms" -> {<|"corepresentation" -> "2E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "2E1h",
+        "terms" -> {<|"corepresentation" -> "2E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "1E3h",
+        "terms" -> {<|"corepresentation" -> "1E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "2E3h",
+        "terms" -> {<|"corepresentation" -> "2E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "1E5h",
+        "terms" -> {<|"corepresentation" -> "1E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "2E5h",
+        "terms" -> {<|"corepresentation" -> "1E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "1E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "1E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "1E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "2E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "2E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "2E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "1E1h",
+        "terms" -> {<|"corepresentation" -> "1E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "2E1h",
+        "terms" -> {<|"corepresentation" -> "1E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "1E3h",
+        "terms" -> {<|"corepresentation" -> "1E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "2E3h",
+        "terms" -> {<|"corepresentation" -> "2E1h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "1E5h",
+        "terms" -> {<|"corepresentation" -> "2E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "2E5h",
+        "terms" -> {<|"corepresentation" -> "2E3h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "2E5h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "2E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "1E7h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "2E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "1E9h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "1E11h", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "1E1h",
+        "terms" -> {<|"corepresentation" -> "2E5", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "2E1h",
+        "terms" -> {<|"corepresentation" -> "A", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "1E3h",
+        "terms" -> {<|"corepresentation" -> "1E2", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "2E3h",
+        "terms" -> {<|"corepresentation" -> "1E5", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "1E5h",
+        "terms" -> {<|"corepresentation" -> "2E3", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "2E5h",
+        "terms" -> {<|"corepresentation" -> "2E2", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "1E3", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "1E4", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "2E4", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "2E1", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "1E1", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1h",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "B", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "2E1h",
+        "terms" -> {<|"corepresentation" -> "1E5", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "1E3h",
+        "terms" -> {<|"corepresentation" -> "2E5", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "2E3h",
+        "terms" -> {<|"corepresentation" -> "2E2", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "1E5h",
+        "terms" -> {<|"corepresentation" -> "1E2", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "2E5h",
+        "terms" -> {<|"corepresentation" -> "1E3", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "2E4", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "2E3", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "1E1", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "1E4", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "B", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E1h",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "2E1", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "1E3h",
+        "terms" -> {<|"corepresentation" -> "2E3", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "2E3h",
+        "terms" -> {<|"corepresentation" -> "A", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "1E5h",
+        "terms" -> {<|"corepresentation" -> "1E4", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "2E5h",
+        "terms" -> {<|"corepresentation" -> "1E5", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "2E2", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "2E1", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "1E3", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "B", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "2E4", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E3h",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "1E1", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3h",
+        "b" -> "2E3h",
+        "terms" -> {<|"corepresentation" -> "1E3", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3h",
+        "b" -> "1E5h",
+        "terms" -> {<|"corepresentation" -> "2E5", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3h",
+        "b" -> "2E5h",
+        "terms" -> {<|"corepresentation" -> "2E4", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3h",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "1E1", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3h",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "1E2", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3h",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "B", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3h",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "2E3", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3h",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "2E1", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E3h",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "1E4", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5h",
+        "b" -> "1E5h",
+        "terms" -> {<|"corepresentation" -> "2E1", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5h",
+        "b" -> "2E5h",
+        "terms" -> {<|"corepresentation" -> "A", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5h",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "1E5", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5h",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "B", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5h",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "2E2", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5h",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "1E1", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5h",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "1E3", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E5h",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "2E4", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5h",
+        "b" -> "2E5h",
+        "terms" -> {<|"corepresentation" -> "1E1", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5h",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "B", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5h",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "2E5", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5h",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "2E1", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5h",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "1E2", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5h",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "1E4", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E5h",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "2E3", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E7h",
+        "b" -> "1E7h",
+        "terms" -> {<|"corepresentation" -> "2E1", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E7h",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "A", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E7h",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "1E4", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E7h",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "2E5", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E7h",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "2E3", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E7h",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "1E2", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E7h",
+        "b" -> "2E7h",
+        "terms" -> {<|"corepresentation" -> "1E1", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E7h",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "1E5", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E7h",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "2E4", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E7h",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "2E2", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E7h",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "1E3", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E9h",
+        "b" -> "1E9h",
+        "terms" -> {<|"corepresentation" -> "2E3", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E9h",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "A", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E9h",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "1E2", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E9h",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "2E5", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E9h",
+        "b" -> "2E9h",
+        "terms" -> {<|"corepresentation" -> "1E3", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E9h",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "1E5", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E9h",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "2E2", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E11h",
+        "b" -> "1E11h",
+        "terms" -> {<|"corepresentation" -> "2E5", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E11h",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "A", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "2E11h",
+        "b" -> "2E11h",
+        "terms" -> {<|"corepresentation" -> "1E5", "multiplicity" -> 1|>}
+      |>
+    }
+  |>,
+  "group" -> <|
+    "G" -> "double/2D6d#",
+    "H" -> "double/2S12#",
+    "abstract_type" -> "Dih(48)",
+    "centralizer" -> <|"normalizer_index" -> 24, "symbol" -> "2C_i1'"|>,
+    "cover_of" -> "magnetic/D6d-S12#",
+    "gap_smallgroup_id" -> {48, 7},
+    "hermann_mauguin" -> "^d-122'm'",
+    "magnetic_type" -> "III",
+    "node" -> "n15",
+    "normalizer" -> <|"index" -> 4, "symbol" -> "2D_12h1'"|>,
+    "symbol" -> "2D_6d(S_12)"
+  |>,
+  "representative" -> 12,
+  "schema" -> "point-group-atlas/magnetic-double/group/1",
+  "signs" -> {
+    <|"class" -> "E", "elements" -> {0}, "sign" -> 1|>,
+    <|"class" -> "bE", "elements" -> {1}, "sign" -> 1|>,
+    <|"class" -> "C6", "elements" -> {2, 4}, "sign" -> 1|>,
+    <|"class" -> "bC6", "elements" -> {3, 5}, "sign" -> 1|>,
+    <|"class" -> "C3", "elements" -> {6, 8}, "sign" -> 1|>,
+    <|"class" -> "bC3", "elements" -> {7, 9}, "sign" -> 1|>,
+    <|"class" -> "C2", "elements" -> {10, 11}, "sign" -> 1|>,
+    <|
+      "class" -> "C2p",
+      "elements" -> {12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23},
+      "sign" -> -1
+    |>,
+    <|"class" -> "S12", "elements" -> {24, 26}, "sign" -> 1|>,
+    <|"class" -> "bS12", "elements" -> {25, 27}, "sign" -> 1|>,
+    <|"class" -> "S4", "elements" -> {28, 30}, "sign" -> 1|>,
+    <|"class" -> "bS4", "elements" -> {29, 31}, "sign" -> 1|>,
+    <|"class" -> "S125", "elements" -> {32, 34}, "sign" -> 1|>,
+    <|"class" -> "bS125", "elements" -> {33, 35}, "sign" -> 1|>,
+    <|
+      "class" -> "sd",
+      "elements" -> {36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47},
+      "sign" -> -1
+    |>
+  },
+  "splitting" -> {
+    <|
+      "irrep" -> "E1h",
+      "terms" -> {
+        <|"corepresentation" -> "1E1h", "multiplicity" -> 1|>,
+        <|"corepresentation" -> "2E1h", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "irrep" -> "E3h",
+      "terms" -> {
+        <|"corepresentation" -> "1E3h", "multiplicity" -> 1|>,
+        <|"corepresentation" -> "2E3h", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "irrep" -> "E5h",
+      "terms" -> {
+        <|"corepresentation" -> "1E5h", "multiplicity" -> 1|>,
+        <|"corepresentation" -> "2E5h", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "irrep" -> "E7h",
+      "terms" -> {
+        <|"corepresentation" -> "1E7h", "multiplicity" -> 1|>,
+        <|"corepresentation" -> "2E7h", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "irrep" -> "E9h",
+      "terms" -> {
+        <|"corepresentation" -> "1E9h", "multiplicity" -> 1|>,
+        <|"corepresentation" -> "2E9h", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "irrep" -> "E11h",
+      "terms" -> {
+        <|"corepresentation" -> "1E11h", "multiplicity" -> 1|>,
+        <|"corepresentation" -> "2E11h", "multiplicity" -> 1|>
+      }
+    |>
+  },
+  "subduction_corepresentations" -> <|
+    "g" -> {
+      <|
+        "1E11h" -> 0,
+        "1E1h" -> 1,
+        "1E3h" -> 0,
+        "1E5h" -> 0,
+        "1E7h" -> 0,
+        "1E9h" -> 0,
+        "2E11h" -> 0,
+        "2E1h" -> 1,
+        "2E3h" -> 0,
+        "2E5h" -> 0,
+        "2E7h" -> 0,
+        "2E9h" -> 0
+      |>,
+      <|
+        "1E11h" -> 0,
+        "1E1h" -> 1,
+        "1E3h" -> 1,
+        "1E5h" -> 0,
+        "1E7h" -> 0,
+        "1E9h" -> 0,
+        "2E11h" -> 0,
+        "2E1h" -> 1,
+        "2E3h" -> 1,
+        "2E5h" -> 0,
+        "2E7h" -> 0,
+        "2E9h" -> 0
+      |>,
+      <|
+        "1E11h" -> 0,
+        "1E1h" -> 1,
+        "1E3h" -> 1,
+        "1E5h" -> 1,
+        "1E7h" -> 0,
+        "1E9h" -> 0,
+        "2E11h" -> 0,
+        "2E1h" -> 1,
+        "2E3h" -> 1,
+        "2E5h" -> 1,
+        "2E7h" -> 0,
+        "2E9h" -> 0
+      |>,
+      <|
+        "1E11h" -> 0,
+        "1E1h" -> 1,
+        "1E3h" -> 1,
+        "1E5h" -> 1,
+        "1E7h" -> 1,
+        "1E9h" -> 0,
+        "2E11h" -> 0,
+        "2E1h" -> 1,
+        "2E3h" -> 1,
+        "2E5h" -> 1,
+        "2E7h" -> 1,
+        "2E9h" -> 0
+      |>,
+      <|
+        "1E11h" -> 0,
+        "1E1h" -> 1,
+        "1E3h" -> 1,
+        "1E5h" -> 1,
+        "1E7h" -> 1,
+        "1E9h" -> 1,
+        "2E11h" -> 0,
+        "2E1h" -> 1,
+        "2E3h" -> 1,
+        "2E5h" -> 1,
+        "2E7h" -> 1,
+        "2E9h" -> 1
+      |>,
+      <|
+        "1E11h" -> 1,
+        "1E1h" -> 1,
+        "1E3h" -> 1,
+        "1E5h" -> 1,
+        "1E7h" -> 1,
+        "1E9h" -> 1,
+        "2E11h" -> 1,
+        "2E1h" -> 1,
+        "2E3h" -> 1,
+        "2E5h" -> 1,
+        "2E7h" -> 1,
+        "2E9h" -> 1
+      |>,
+      <|
+        "1E11h" -> 2,
+        "1E1h" -> 1,
+        "1E3h" -> 1,
+        "1E5h" -> 1,
+        "1E7h" -> 1,
+        "1E9h" -> 1,
+        "2E11h" -> 2,
+        "2E1h" -> 1,
+        "2E3h" -> 1,
+        "2E5h" -> 1,
+        "2E7h" -> 1,
+        "2E9h" -> 1
+      |>
+    },
+    "twoJ_max" -> 13,
+    "u" -> {
+      <|
+        "1E11h" -> 1,
+        "1E1h" -> 0,
+        "1E3h" -> 0,
+        "1E5h" -> 0,
+        "1E7h" -> 0,
+        "1E9h" -> 0,
+        "2E11h" -> 1,
+        "2E1h" -> 0,
+        "2E3h" -> 0,
+        "2E5h" -> 0,
+        "2E7h" -> 0,
+        "2E9h" -> 0
+      |>,
+      <|
+        "1E11h" -> 1,
+        "1E1h" -> 0,
+        "1E3h" -> 0,
+        "1E5h" -> 0,
+        "1E7h" -> 0,
+        "1E9h" -> 1,
+        "2E11h" -> 1,
+        "2E1h" -> 0,
+        "2E3h" -> 0,
+        "2E5h" -> 0,
+        "2E7h" -> 0,
+        "2E9h" -> 1
+      |>,
+      <|
+        "1E11h" -> 1,
+        "1E1h" -> 0,
+        "1E3h" -> 0,
+        "1E5h" -> 0,
+        "1E7h" -> 1,
+        "1E9h" -> 1,
+        "2E11h" -> 1,
+        "2E1h" -> 0,
+        "2E3h" -> 0,
+        "2E5h" -> 0,
+        "2E7h" -> 1,
+        "2E9h" -> 1
+      |>,
+      <|
+        "1E11h" -> 1,
+        "1E1h" -> 0,
+        "1E3h" -> 0,
+        "1E5h" -> 1,
+        "1E7h" -> 1,
+        "1E9h" -> 1,
+        "2E11h" -> 1,
+        "2E1h" -> 0,
+        "2E3h" -> 0,
+        "2E5h" -> 1,
+        "2E7h" -> 1,
+        "2E9h" -> 1
+      |>,
+      <|
+        "1E11h" -> 1,
+        "1E1h" -> 0,
+        "1E3h" -> 1,
+        "1E5h" -> 1,
+        "1E7h" -> 1,
+        "1E9h" -> 1,
+        "2E11h" -> 1,
+        "2E1h" -> 0,
+        "2E3h" -> 1,
+        "2E5h" -> 1,
+        "2E7h" -> 1,
+        "2E9h" -> 1
+      |>,
+      <|
+        "1E11h" -> 1,
+        "1E1h" -> 1,
+        "1E3h" -> 1,
+        "1E5h" -> 1,
+        "1E7h" -> 1,
+        "1E9h" -> 1,
+        "2E11h" -> 1,
+        "2E1h" -> 1,
+        "2E3h" -> 1,
+        "2E5h" -> 1,
+        "2E7h" -> 1,
+        "2E9h" -> 1
+      |>,
+      <|
+        "1E11h" -> 1,
+        "1E1h" -> 2,
+        "1E3h" -> 1,
+        "1E5h" -> 1,
+        "1E7h" -> 1,
+        "1E9h" -> 1,
+        "2E11h" -> 1,
+        "2E1h" -> 2,
+        "2E3h" -> 1,
+        "2E5h" -> 1,
+        "2E7h" -> 1,
+        "2E9h" -> 1
+      |>
+    }
+  |>,
+  "subgroup_lattice" -> <|
+    "lattice" -> "magnetic/D6d-S12#/subgroup_lattice",
+    "nodes" -> {
+      <|
+        "centralizer" -> "n21",
+        "class_size" -> 1,
+        "covers" -> {},
+        "id" -> "n00",
+        "kind" -> "section",
+        "magnetic_type" -> "I",
+        "node" -> "n00",
+        "normal" -> True,
+        "normalizer" -> "n21",
+        "order" -> 1,
+        "record" -> "double/C1#",
+        "symbol" -> "C_1"
+      |>,
+      <|
+        "centralizer" -> "n21",
+        "class_size" -> 1,
+        "covers" -> {"n00"},
+        "id" -> "n01",
+        "kind" -> "preimage",
+        "magnetic_type" -> "I",
+        "node" -> "n00",
+        "normal" -> True,
+        "normalizer" -> "n21",
+        "order" -> 2,
+        "record" -> "double/2C1#",
+        "symbol" -> "2C_1"
+      |>,
+      <|
+        "centralizer" -> "n06",
+        "class_size" -> 12,
+        "covers" -> {"n00"},
+        "id" -> "n02",
+        "kind" -> "section",
+        "magnetic_type" -> "III",
+        "node" -> "n02",
+        "normal" -> False,
+        "normalizer" -> "n06",
+        "order" -> 2,
+        "record" -> "magnetic-double/C2-C1#",
+        "symbol" -> "C_2(C_1)"
+      |>,
+      <|
+        "centralizer" -> "n07",
+        "class_size" -> 12,
+        "covers" -> {"n00"},
+        "id" -> "n03",
+        "kind" -> "section",
+        "magnetic_type" -> "III",
+        "node" -> "n03",
+        "normal" -> False,
+        "normalizer" -> "n07",
+        "order" -> 2,
+        "record" -> "magnetic-double/C1v-C1#",
+        "symbol" -> "C_1v(C_1)"
+      |>,
+      <|
+        "centralizer" -> "n19",
+        "class_size" -> 1,
+        "covers" -> {"n00"},
+        "id" -> "n04",
+        "kind" -> "section",
+        "magnetic_type" -> "I",
+        "node" -> "n04",
+        "normal" -> True,
+        "normalizer" -> "n21",
+        "order" -> 3,
+        "record" -> "double/C3#",
+        "symbol" -> "C_3"
+      |>,
+      <|
+        "centralizer" -> "n19",
+        "class_size" -> 1,
+        "covers" -> {"n01"},
+        "id" -> "n05",
+        "kind" -> "preimage",
+        "magnetic_type" -> "I",
+        "node" -> "n01",
+        "normal" -> True,
+        "normalizer" -> "n21",
+        "order" -> 4,
+        "record" -> "double/2C2#",
+        "symbol" -> "2C_2"
+      |>,
+      <|
+        "centralizer" -> "n06",
+        "class_size" -> 6,
+        "covers" -> {"n01", "n02"},
+        "id" -> "n06",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n02",
+        "normal" -> False,
+        "normalizer" -> "n11",
+        "order" -> 4,
+        "record" -> "magnetic-double/2C2-C1#",
+        "symbol" -> "2C_2(C_1)"
+      |>,
+      <|
+        "centralizer" -> "n07",
+        "class_size" -> 6,
+        "covers" -> {"n01", "n03"},
+        "id" -> "n07",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n03",
+        "normal" -> False,
+        "normalizer" -> "n13",
+        "order" -> 4,
+        "record" -> "magnetic-double/2C1v-C1#",
+        "symbol" -> "2C_1v(C_1)"
+      |>,
+      <|
+        "centralizer" -> "n19",
+        "class_size" -> 1,
+        "covers" -> {"n01", "n04"},
+        "id" -> "n08",
+        "kind" -> "preimage",
+        "magnetic_type" -> "I",
+        "node" -> "n04",
+        "normal" -> True,
+        "normalizer" -> "n21",
+        "order" -> 6,
+        "record" -> "double/2C3#",
+        "symbol" -> "2C_3"
+      |>,
+      <|
+        "centralizer" -> "n01",
+        "class_size" -> 4,
+        "covers" -> {"n02", "n04"},
+        "id" -> "n09",
+        "kind" -> "section",
+        "magnetic_type" -> "III",
+        "node" -> "n09",
+        "normal" -> False,
+        "normalizer" -> "n15",
+        "order" -> 6,
+        "record" -> "magnetic-double/D3-C3#",
+        "symbol" -> "D_3(C_3)"
+      |>,
+      <|
+        "centralizer" -> "n01",
+        "class_size" -> 4,
+        "covers" -> {"n03", "n04"},
+        "id" -> "n10",
+        "kind" -> "section",
+        "magnetic_type" -> "III",
+        "node" -> "n10",
+        "normal" -> False,
+        "normalizer" -> "n16",
+        "order" -> 6,
+        "record" -> "magnetic-double/C3v-C3#",
+        "symbol" -> "C_3v(C_3)"
+      |>,
+      <|
+        "centralizer" -> "n01",
+        "class_size" -> 3,
+        "covers" -> {"n05", "n06"},
+        "id" -> "n11",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n05",
+        "normal" -> False,
+        "normalizer" -> "n17",
+        "order" -> 8,
+        "record" -> "magnetic-double/2D2-C2#",
+        "symbol" -> "2D_2(C_2)"
+      |>,
+      <|
+        "centralizer" -> "n19",
+        "class_size" -> 1,
+        "covers" -> {"n05"},
+        "id" -> "n12",
+        "kind" -> "preimage",
+        "magnetic_type" -> "I",
+        "node" -> "n06",
+        "normal" -> True,
+        "normalizer" -> "n21",
+        "order" -> 8,
+        "record" -> "double/2S4#",
+        "symbol" -> "2S_4"
+      |>,
+      <|
+        "centralizer" -> "n01",
+        "class_size" -> 3,
+        "covers" -> {"n05", "n07"},
+        "id" -> "n13",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n07",
+        "normal" -> False,
+        "normalizer" -> "n17",
+        "order" -> 8,
+        "record" -> "magnetic-double/2C2v-C2#",
+        "symbol" -> "2C_2v(C_2)"
+      |>,
+      <|
+        "centralizer" -> "n19",
+        "class_size" -> 1,
+        "covers" -> {"n05", "n08"},
+        "id" -> "n14",
+        "kind" -> "preimage",
+        "magnetic_type" -> "I",
+        "node" -> "n08",
+        "normal" -> True,
+        "normalizer" -> "n21",
+        "order" -> 12,
+        "record" -> "double/2C6#",
+        "symbol" -> "2C_6"
+      |>,
+      <|
+        "centralizer" -> "n01",
+        "class_size" -> 2,
+        "covers" -> {"n06", "n08", "n09"},
+        "id" -> "n15",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n09",
+        "normal" -> False,
+        "normalizer" -> "n18",
+        "order" -> 12,
+        "record" -> "magnetic-double/2D3-C3#",
+        "symbol" -> "2D_3(C_3)"
+      |>,
+      <|
+        "centralizer" -> "n01",
+        "class_size" -> 2,
+        "covers" -> {"n07", "n08", "n10"},
+        "id" -> "n16",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n10",
+        "normal" -> False,
+        "normalizer" -> "n20",
+        "order" -> 12,
+        "record" -> "magnetic-double/2C3v-C3#",
+        "symbol" -> "2C_3v(C_3)"
+      |>,
+      <|
+        "centralizer" -> "n01",
+        "class_size" -> 3,
+        "covers" -> {"n11", "n12", "n13"},
+        "id" -> "n17",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n11",
+        "normal" -> False,
+        "normalizer" -> "n17",
+        "order" -> 16,
+        "record" -> "magnetic-double/2D2d-S4#",
+        "symbol" -> "2D_2d(S_4)"
+      |>,
+      <|
+        "centralizer" -> "n01",
+        "class_size" -> 1,
+        "covers" -> {"n11", "n14", "n15"},
+        "id" -> "n18",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n12",
+        "normal" -> True,
+        "normalizer" -> "n21",
+        "order" -> 24,
+        "record" -> "magnetic-double/2D6-C6#",
+        "symbol" -> "2D_6(C_6)"
+      |>,
+      <|
+        "centralizer" -> "n19",
+        "class_size" -> 1,
+        "covers" -> {"n12", "n14"},
+        "id" -> "n19",
+        "kind" -> "preimage",
+        "magnetic_type" -> "I",
+        "node" -> "n13",
+        "normal" -> True,
+        "normalizer" -> "n21",
+        "order" -> 24,
+        "record" -> "double/2S12#",
+        "symbol" -> "2S_12"
+      |>,
+      <|
+        "centralizer" -> "n01",
+        "class_size" -> 1,
+        "covers" -> {"n13", "n14", "n16"},
+        "id" -> "n20",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n14",
+        "normal" -> True,
+        "normalizer" -> "n21",
+        "order" -> 24,
+        "record" -> "magnetic-double/2C6v-C6#",
+        "symbol" -> "2C_6v(C_6)"
+      |>,
+      <|
+        "centralizer" -> "n01",
+        "class_size" -> 1,
+        "covers" -> {"n17", "n18", "n19", "n20"},
+        "id" -> "n21",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n15",
+        "normal" -> True,
+        "normalizer" -> "n21",
+        "order" -> 48,
+        "record" -> "magnetic-double/2D6d-S12#",
+        "symbol" -> "2D_6d(S_12)"
+      |>
+    }
+  |>,
+  "symmetrized_powers" -> {
+    <|
+      "antisymmetrized_square" -> {},
+      "corepresentation" -> "1E1h",
+      "symmetrized_cube" -> {<|"corepresentation" -> "1E3h", "multiplicity" -> 1|>},
+      "symmetrized_square" -> {<|"corepresentation" -> "2E5", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "antisymmetrized_square" -> {},
+      "corepresentation" -> "2E1h",
+      "symmetrized_cube" -> {<|"corepresentation" -> "2E3h", "multiplicity" -> 1|>},
+      "symmetrized_square" -> {<|"corepresentation" -> "1E5", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "antisymmetrized_square" -> {},
+      "corepresentation" -> "1E3h",
+      "symmetrized_cube" -> {<|"corepresentation" -> "2E9h", "multiplicity" -> 1|>},
+      "symmetrized_square" -> {<|"corepresentation" -> "2E3", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "antisymmetrized_square" -> {},
+      "corepresentation" -> "2E3h",
+      "symmetrized_cube" -> {<|"corepresentation" -> "1E9h", "multiplicity" -> 1|>},
+      "symmetrized_square" -> {<|"corepresentation" -> "1E3", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "antisymmetrized_square" -> {},
+      "corepresentation" -> "1E5h",
+      "symmetrized_cube" -> {<|"corepresentation" -> "1E9h", "multiplicity" -> 1|>},
+      "symmetrized_square" -> {<|"corepresentation" -> "2E1", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "antisymmetrized_square" -> {},
+      "corepresentation" -> "2E5h",
+      "symmetrized_cube" -> {<|"corepresentation" -> "2E9h", "multiplicity" -> 1|>},
+      "symmetrized_square" -> {<|"corepresentation" -> "1E1", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "antisymmetrized_square" -> {},
+      "corepresentation" -> "1E7h",
+      "symmetrized_cube" -> {<|"corepresentation" -> "1E3h", "multiplicity" -> 1|>},
+      "symmetrized_square" -> {<|"corepresentation" -> "2E1", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "antisymmetrized_square" -> {},
+      "corepresentation" -> "2E7h",
+      "symmetrized_cube" -> {<|"corepresentation" -> "2E3h", "multiplicity" -> 1|>},
+      "symmetrized_square" -> {<|"corepresentation" -> "1E1", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "antisymmetrized_square" -> {},
+      "corepresentation" -> "1E9h",
+      "symmetrized_cube" -> {<|"corepresentation" -> "2E3h", "multiplicity" -> 1|>},
+      "symmetrized_square" -> {<|"corepresentation" -> "2E3", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "antisymmetrized_square" -> {},
+      "corepresentation" -> "2E9h",
+      "symmetrized_cube" -> {<|"corepresentation" -> "1E3h", "multiplicity" -> 1|>},
+      "symmetrized_square" -> {<|"corepresentation" -> "1E3", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "antisymmetrized_square" -> {},
+      "corepresentation" -> "1E11h",
+      "symmetrized_cube" -> {<|"corepresentation" -> "1E9h", "multiplicity" -> 1|>},
+      "symmetrized_square" -> {<|"corepresentation" -> "2E5", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "antisymmetrized_square" -> {},
+      "corepresentation" -> "2E11h",
+      "symmetrized_cube" -> {<|"corepresentation" -> "2E9h", "multiplicity" -> 1|>},
+      "symmetrized_square" -> {<|"corepresentation" -> "1E5", "multiplicity" -> 1|>}
+    |>
+  },
+  "unitary_irreps" -> "double/2S12#/character_table/irreps",
+  "vector_corepresentations" -> "magnetic/D6d-S12#/corepresentations",
+  "vector_products" -> "magnetic/D6d-S12#/fusion"
+|>;

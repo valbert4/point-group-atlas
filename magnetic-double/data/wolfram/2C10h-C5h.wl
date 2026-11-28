@@ -1,0 +1,2265 @@
+(* 2C10h-C5h (2C_10h(C_5h)): data/json/2C10h-C5h.json as a Wolfram Language association. *)
+(* Matrices of elements act on row vectors, a product of elements applies its left factor first, and a corepresentation is written in the order of operators (CONVENTIONS.md, sections 4.3 and 42.2). *)
+o3md = <|
+  "antiunitary_classes" -> {
+    <|
+      "ambivalent" -> False,
+      "class" -> "C10",
+      "element_order" -> 10,
+      "inverse_class" -> "bC109",
+      "power_map" -> "bC5"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "bC10",
+      "element_order" -> 10,
+      "inverse_class" -> "C109",
+      "power_map" -> "bC5"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "C103",
+      "element_order" -> 10,
+      "inverse_class" -> "bC107",
+      "power_map" -> "C53"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "bC103",
+      "element_order" -> 10,
+      "inverse_class" -> "C107",
+      "power_map" -> "C53"
+    |>,
+    <|
+      "ambivalent" -> True,
+      "class" -> "C2",
+      "element_order" -> 2,
+      "inverse_class" -> "C2",
+      "power_map" -> "E"
+    |>,
+    <|
+      "ambivalent" -> True,
+      "class" -> "bC2",
+      "element_order" -> 2,
+      "inverse_class" -> "bC2",
+      "power_map" -> "E"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "C107",
+      "element_order" -> 10,
+      "inverse_class" -> "bC103",
+      "power_map" -> "C52"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "bC107",
+      "element_order" -> 10,
+      "inverse_class" -> "C103",
+      "power_map" -> "C52"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "C109",
+      "element_order" -> 10,
+      "inverse_class" -> "bC10",
+      "power_map" -> "bC54"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "bC109",
+      "element_order" -> 10,
+      "inverse_class" -> "C10",
+      "power_map" -> "bC54"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "i",
+      "element_order" -> 4,
+      "inverse_class" -> "bi",
+      "power_map" -> "bE"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "bi",
+      "element_order" -> 4,
+      "inverse_class" -> "i",
+      "power_map" -> "bE"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "S10",
+      "element_order" -> 20,
+      "inverse_class" -> "bS109",
+      "power_map" -> "C5"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "bS10",
+      "element_order" -> 20,
+      "inverse_class" -> "S109",
+      "power_map" -> "C5"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "S103",
+      "element_order" -> 20,
+      "inverse_class" -> "bS107",
+      "power_map" -> "bC53"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "bS103",
+      "element_order" -> 20,
+      "inverse_class" -> "S107",
+      "power_map" -> "bC53"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "S107",
+      "element_order" -> 20,
+      "inverse_class" -> "bS103",
+      "power_map" -> "bC52"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "bS107",
+      "element_order" -> 20,
+      "inverse_class" -> "S103",
+      "power_map" -> "bC52"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "S109",
+      "element_order" -> 20,
+      "inverse_class" -> "bS10",
+      "power_map" -> "C54"
+    |>,
+    <|
+      "ambivalent" -> False,
+      "class" -> "bS109",
+      "element_order" -> 20,
+      "inverse_class" -> "S10",
+      "power_map" -> "C54"
+    |>
+  },
+  "clebsch_gordan" -> <|
+    "corepresentations" -> {"Ap", "1E1p", "1E2p", "App", "1E1pp", "1E2pp", "E1hp", "E3hp", "E5hp", "E7hp", "E9hp"},
+    "kind" -> "table",
+    "products" -> {
+      <|
+        "a" -> "Ap",
+        "b" -> "E1hp",
+        "couplings" -> {
+          <|
+            "c" -> "E1hp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/0/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "Ap",
+        "b" -> "E3hp",
+        "couplings" -> {
+          <|
+            "c" -> "E3hp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/1/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "Ap",
+        "b" -> "E5hp",
+        "couplings" -> {
+          <|
+            "c" -> "E5hp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/2/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "Ap",
+        "b" -> "E7hp",
+        "couplings" -> {
+          <|
+            "c" -> "E7hp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/3/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "Ap",
+        "b" -> "E9hp",
+        "couplings" -> {
+          <|
+            "c" -> "E9hp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/4/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1p",
+        "b" -> "E1hp",
+        "couplings" -> {
+          <|
+            "c" -> "E7hp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/10/couplings/0",
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "E9hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 1|>}|>,
+              <|
+                "mu" -> 2,
+                "terms" -> {
+                  <|
+                    "e" -> (-1 + -1 Exp[2 Pi I/5] + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+                    "i" -> 1,
+                    "k" -> 2
+                  |>
+                }
+              |>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1p",
+        "b" -> "E3hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E5hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 1|>}|>,
+              <|
+                "mu" -> 2,
+                "terms" -> {
+                  <|
+                    "e" -> (-1 + -1 Exp[2 Pi I/5] + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+                    "i" -> 1,
+                    "k" -> 2
+                  |>
+                }
+              |>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "c" -> "E9hp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/11/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1p",
+        "b" -> "E5hp",
+        "couplings" -> {
+          <|
+            "c" -> "E3hp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/12/couplings/0",
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "E7hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 1|>}|>,
+              <|
+                "mu" -> 2,
+                "terms" -> {
+                  <|
+                    "e" -> (-1 + -1 Exp[2 Pi I/5] + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+                    "i" -> 1,
+                    "k" -> 2
+                  |>
+                }
+              |>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1p",
+        "b" -> "E7hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E1hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 1|>}|>,
+              <|
+                "mu" -> 2,
+                "terms" -> {
+                  <|
+                    "e" -> (-1 + -1 Exp[2 Pi I/5] + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+                    "i" -> 1,
+                    "k" -> 2
+                  |>
+                }
+              |>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "c" -> "E5hp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/13/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1p",
+        "b" -> "E9hp",
+        "couplings" -> {
+          <|
+            "c" -> "E1hp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/14/couplings/0",
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "E3hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 1|>}|>,
+              <|
+                "mu" -> 2,
+                "terms" -> {
+                  <|
+                    "e" -> (-1 + -1 Exp[2 Pi I/5] + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+                    "i" -> 1,
+                    "k" -> 2
+                  |>
+                }
+              |>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2p",
+        "b" -> "E1hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E3hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 1|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 3/5], "i" -> 1, "k" -> 2|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "c" -> "E5hp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/30/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2p",
+        "b" -> "E3hp",
+        "couplings" -> {
+          <|
+            "c" -> "E1hp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/31/couplings/0",
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "E7hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 1|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 3/5], "i" -> 1, "k" -> 2|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2p",
+        "b" -> "E5hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E1hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 1|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 3/5], "i" -> 1, "k" -> 2|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "c" -> "E9hp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/32/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2p",
+        "b" -> "E7hp",
+        "couplings" -> {
+          <|
+            "c" -> "E3hp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/33/couplings/0",
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "E9hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 1|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 3/5], "i" -> 1, "k" -> 2|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2p",
+        "b" -> "E9hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E5hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 1|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 3/5], "i" -> 1, "k" -> 2|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "c" -> "E7hp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/34/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "App",
+        "b" -> "E1hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E9hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 2/5], "i" -> 1, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "App",
+        "b" -> "E3hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E7hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|
+                "mu" -> 2,
+                "terms" -> {
+                  <|
+                    "e" -> (-1 + -1 Exp[2 Pi I/5] + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+                    "i" -> 1,
+                    "k" -> 1
+                  |>
+                }
+              |>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "App",
+        "b" -> "E5hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E5hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "App",
+        "b" -> "E7hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E3hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/5], "i" -> 1, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "App",
+        "b" -> "E9hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E1hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 3/5], "i" -> 1, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1pp",
+        "b" -> "E1hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E1hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 2/5], "i" -> 2, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "E3hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/5], "i" -> 1, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1pp",
+        "b" -> "E3hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E1hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 3/5], "i" -> 1, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "E5hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|
+                "mu" -> 2,
+                "terms" -> {
+                  <|
+                    "e" -> (-1 + -1 Exp[2 Pi I/5] + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+                    "i" -> 2,
+                    "k" -> 1
+                  |>
+                }
+              |>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1pp",
+        "b" -> "E5hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E3hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "E7hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 2|>}|>,
+              <|
+                "mu" -> 2,
+                "terms" -> {
+                  <|
+                    "e" -> (-1 + -1 Exp[2 Pi I/5] + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+                    "i" -> 1,
+                    "k" -> 1
+                  |>
+                }
+              |>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1pp",
+        "b" -> "E7hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E5hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "E9hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/5], "i" -> 2, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E1pp",
+        "b" -> "E9hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E7hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 3/5], "i" -> 2, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "E9hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 2/5], "i" -> 1, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2pp",
+        "b" -> "E1hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E5hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "E7hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 2/5], "i" -> 2, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2pp",
+        "b" -> "E3hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E3hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|
+                "mu" -> 2,
+                "terms" -> {
+                  <|
+                    "e" -> (-1 + -1 Exp[2 Pi I/5] + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+                    "i" -> 2,
+                    "k" -> 1
+                  |>
+                }
+              |>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "E9hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 2/5], "i" -> 1, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2pp",
+        "b" -> "E5hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E1hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 3/5], "i" -> 1, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "E9hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2pp",
+        "b" -> "E7hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E1hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/5], "i" -> 2, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "E7hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 2|>}|>,
+              <|
+                "mu" -> 2,
+                "terms" -> {
+                  <|
+                    "e" -> (-1 + -1 Exp[2 Pi I/5] + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+                    "i" -> 1,
+                    "k" -> 1
+                  |>
+                }
+              |>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "1E2pp",
+        "b" -> "E9hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "E3hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/5], "i" -> 1, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "E5hp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 3/5], "i" -> 2, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "E1hp",
+        "b" -> "E1hp",
+        "couplings" -> {
+          <|
+            "N" -> (4 + 2 Exp[2 Pi I 2/5] + 2 Exp[2 Pi I 3/5]),
+            "c" -> "Ap",
+            "kappa" -> 1,
+            "partners" -> {
+              <|
+                "mu" -> 1,
+                "terms" -> {
+                  <|"e" -> (1 + Exp[2 Pi I 2/5]), "i" -> 1, "k" -> 2|>,
+                  <|"e" -> (1 + Exp[2 Pi I 2/5]), "i" -> 2, "k" -> 1|>
+                }
+              |>
+            },
+            "separation" -> "exchange-symmetric"
+          |>,
+          <|
+            "N" -> (4 + -2 Exp[2 Pi I 2/5] + -2 Exp[2 Pi I 3/5]),
+            "c" -> "Ap",
+            "kappa" -> 2,
+            "partners" -> {
+              <|
+                "mu" -> 1,
+                "terms" -> {
+                  <|"e" -> (1 + -1 Exp[2 Pi I 2/5]), "i" -> 1, "k" -> 2|>,
+                  <|"e" -> (-1 + Exp[2 Pi I 2/5]), "i" -> 2, "k" -> 1|>
+                }
+              |>
+            },
+            "separation" -> "exchange-antisymmetric"
+          |>,
+          <|
+            "c" -> "1E1pp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/100/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "E1hp",
+        "b" -> "E3hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "1E2p",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|
+                "mu" -> 2,
+                "terms" -> {
+                  <|
+                    "e" -> (-1 + -1 Exp[2 Pi I/5] + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+                    "i" -> 2,
+                    "k" -> 1
+                  |>
+                }
+              |>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "1E1pp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/5], "i" -> 1, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "E1hp",
+        "b" -> "E5hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "1E2p",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 1|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 2/5], "i" -> 1, "k" -> 2|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "1E2pp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 2/5], "i" -> 1, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "E1hp",
+        "b" -> "E7hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "1E1p",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 1|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 2/5], "i" -> 1, "k" -> 2|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "c" -> "1E2pp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/103/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "E1hp",
+        "b" -> "E9hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "1E1p",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 3/5], "i" -> 2, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 2,
+            "c" -> "App",
+            "kappa" -> 1,
+            "partners" -> {
+              <|
+                "mu" -> 1,
+                "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 1|>, <|"e" -> 1, "i" -> 2, "k" -> 2|>}
+              |>
+            },
+            "separation" -> "row order"
+          |>,
+          <|
+            "N" -> 2,
+            "c" -> "App",
+            "kappa" -> 2,
+            "partners" -> {
+              <|
+                "mu" -> 1,
+                "terms" -> {
+                  <|"e" -> Exp[2 Pi I/4], "i" -> 1, "k" -> 1|>,
+                  <|"e" -> -1 Exp[2 Pi I/4], "i" -> 2, "k" -> 2|>
+                }
+              |>
+            },
+            "separation" -> "row order"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "E3hp",
+        "b" -> "E3hp",
+        "couplings" -> {
+          <|
+            "N" -> (2 + -2 Exp[2 Pi I 2/5] + -2 Exp[2 Pi I 3/5]),
+            "c" -> "Ap",
+            "kappa" -> 1,
+            "partners" -> {
+              <|
+                "mu" -> 1,
+                "terms" -> {
+                  <|
+                    "e" -> (-1 Exp[2 Pi I/5] + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+                    "i" -> 1,
+                    "k" -> 2
+                  |>,
+                  <|
+                    "e" -> (-1 Exp[2 Pi I/5] + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+                    "i" -> 2,
+                    "k" -> 1
+                  |>
+                }
+              |>
+            },
+            "separation" -> "exchange-symmetric"
+          |>,
+          <|
+            "N" -> (6 + 2 Exp[2 Pi I 2/5] + 2 Exp[2 Pi I 3/5]),
+            "c" -> "Ap",
+            "kappa" -> 2,
+            "partners" -> {
+              <|
+                "mu" -> 1,
+                "terms" -> {
+                  <|
+                    "e" -> (2 + Exp[2 Pi I/5] + Exp[2 Pi I 2/5] + Exp[2 Pi I 3/5]),
+                    "i" -> 1,
+                    "k" -> 2
+                  |>,
+                  <|
+                    "e" -> (-2 + -1 Exp[2 Pi I/5] + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+                    "i" -> 2,
+                    "k" -> 1
+                  |>
+                }
+              |>
+            },
+            "separation" -> "exchange-antisymmetric"
+          |>,
+          <|
+            "c" -> "1E2pp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/110/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "E3hp",
+        "b" -> "E5hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "1E1p",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "c" -> "1E1pp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/111/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "E3hp",
+        "b" -> "E7hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "1E2p",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/5], "i" -> 2, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 2,
+            "c" -> "App",
+            "kappa" -> 1,
+            "partners" -> {
+              <|
+                "mu" -> 1,
+                "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 1|>, <|"e" -> 1, "i" -> 2, "k" -> 2|>}
+              |>
+            },
+            "separation" -> "row order"
+          |>,
+          <|
+            "N" -> 2,
+            "c" -> "App",
+            "kappa" -> 2,
+            "partners" -> {
+              <|
+                "mu" -> 1,
+                "terms" -> {
+                  <|"e" -> Exp[2 Pi I/4], "i" -> 1, "k" -> 1|>,
+                  <|"e" -> -1 Exp[2 Pi I/4], "i" -> 2, "k" -> 2|>
+                }
+              |>
+            },
+            "separation" -> "row order"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "E3hp",
+        "b" -> "E9hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "1E1p",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 1|>}|>,
+              <|
+                "mu" -> 2,
+                "terms" -> {
+                  <|
+                    "e" -> (-1 + -1 Exp[2 Pi I/5] + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+                    "i" -> 1,
+                    "k" -> 2
+                  |>
+                }
+              |>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "1E2pp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 2/5], "i" -> 1, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "E5hp",
+        "b" -> "E5hp",
+        "couplings" -> {
+          <|
+            "N" -> 2,
+            "c" -> "Ap",
+            "kappa" -> 1,
+            "partners" -> {
+              <|
+                "mu" -> 1,
+                "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>, <|"e" -> 1, "i" -> 2, "k" -> 1|>}
+              |>
+            },
+            "separation" -> "exchange-symmetric"
+          |>,
+          <|
+            "N" -> 2,
+            "c" -> "Ap",
+            "kappa" -> 2,
+            "partners" -> {
+              <|
+                "mu" -> 1,
+                "terms" -> {
+                  <|"e" -> Exp[2 Pi I/4], "i" -> 1, "k" -> 2|>,
+                  <|"e" -> -1 Exp[2 Pi I/4], "i" -> 2, "k" -> 1|>
+                }
+              |>
+            },
+            "separation" -> "exchange-antisymmetric"
+          |>,
+          <|
+            "N" -> 2,
+            "c" -> "App",
+            "kappa" -> 1,
+            "partners" -> {
+              <|
+                "mu" -> 1,
+                "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 1|>, <|"e" -> 1, "i" -> 2, "k" -> 2|>}
+              |>
+            },
+            "separation" -> "exchange-symmetric, row order"
+          |>,
+          <|
+            "N" -> 2,
+            "c" -> "App",
+            "kappa" -> 2,
+            "partners" -> {
+              <|
+                "mu" -> 1,
+                "terms" -> {
+                  <|"e" -> Exp[2 Pi I/4], "i" -> 1, "k" -> 1|>,
+                  <|"e" -> -1 Exp[2 Pi I/4], "i" -> 2, "k" -> 2|>
+                }
+              |>
+            },
+            "separation" -> "exchange-symmetric, row order"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "E5hp",
+        "b" -> "E7hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "1E1p",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/5], "i" -> 2, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "1E1pp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/5], "i" -> 1, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "E5hp",
+        "b" -> "E9hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "1E2p",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 1|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "c" -> "1E2pp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/121/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "E7hp",
+        "b" -> "E7hp",
+        "couplings" -> {
+          <|
+            "N" -> (2 + -2 Exp[2 Pi I 2/5] + -2 Exp[2 Pi I 3/5]),
+            "c" -> "Ap",
+            "kappa" -> 1,
+            "partners" -> {
+              <|
+                "mu" -> 1,
+                "terms" -> {
+                  <|"e" -> (1 + Exp[2 Pi I/5]), "i" -> 1, "k" -> 2|>,
+                  <|"e" -> (1 + Exp[2 Pi I/5]), "i" -> 2, "k" -> 1|>
+                }
+              |>
+            },
+            "separation" -> "exchange-symmetric"
+          |>,
+          <|
+            "N" -> (6 + 2 Exp[2 Pi I 2/5] + 2 Exp[2 Pi I 3/5]),
+            "c" -> "Ap",
+            "kappa" -> 2,
+            "partners" -> {
+              <|
+                "mu" -> 1,
+                "terms" -> {
+                  <|"e" -> (1 + -1 Exp[2 Pi I/5]), "i" -> 1, "k" -> 2|>,
+                  <|"e" -> (-1 + Exp[2 Pi I/5]), "i" -> 2, "k" -> 1|>
+                }
+              |>
+            },
+            "separation" -> "exchange-antisymmetric"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "1E2pp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 2/5], "i" -> 1, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "E7hp",
+        "b" -> "E9hp",
+        "couplings" -> {
+          <|
+            "N" -> 1,
+            "c" -> "1E2p",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I 3/5], "i" -> 2, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>,
+          <|
+            "c" -> "1E1pp",
+            "kappa" -> 1,
+            "phase" -> "1",
+            "pointer" -> "double/2C5h#/clebsch_gordan/products/128/couplings/0",
+            "separation" -> "unique"
+          |>
+        }
+      |>,
+      <|
+        "a" -> "E9hp",
+        "b" -> "E9hp",
+        "couplings" -> {
+          <|
+            "N" -> (4 + 2 Exp[2 Pi I 2/5] + 2 Exp[2 Pi I 3/5]),
+            "c" -> "Ap",
+            "kappa" -> 1,
+            "partners" -> {
+              <|
+                "mu" -> 1,
+                "terms" -> {
+                  <|"e" -> (1 + Exp[2 Pi I 3/5]), "i" -> 1, "k" -> 2|>,
+                  <|"e" -> (1 + Exp[2 Pi I 3/5]), "i" -> 2, "k" -> 1|>
+                }
+              |>
+            },
+            "separation" -> "exchange-symmetric"
+          |>,
+          <|
+            "N" -> (4 + -2 Exp[2 Pi I 2/5] + -2 Exp[2 Pi I 3/5]),
+            "c" -> "Ap",
+            "kappa" -> 2,
+            "partners" -> {
+              <|
+                "mu" -> 1,
+                "terms" -> {
+                  <|"e" -> (1 + -1 Exp[2 Pi I 3/5]), "i" -> 1, "k" -> 2|>,
+                  <|"e" -> (-1 + Exp[2 Pi I 3/5]), "i" -> 2, "k" -> 1|>
+                }
+              |>
+            },
+            "separation" -> "exchange-antisymmetric"
+          |>,
+          <|
+            "N" -> 1,
+            "c" -> "1E1pp",
+            "kappa" -> 1,
+            "partners" -> {
+              <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2, "k" -> 2|>}|>,
+              <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/5], "i" -> 1, "k" -> 1|>}|>
+            },
+            "separation" -> "unique"
+          |>
+        }
+      |>
+    }
+  |>,
+  "corepresentation_table" -> <|
+    "characters" -> {
+      {
+        2,
+        -2,
+        (-1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+        (Exp[2 Pi I 2/5] + Exp[2 Pi I 3/5]),
+        (-1 + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+        (1 + Exp[2 Pi I 2/5] + Exp[2 Pi I 3/5]),
+        0,
+        (Exp[2 Pi I 3/20] + -1 Exp[2 Pi I 7/20]),
+        (-1 Exp[2 Pi I 3/20] + Exp[2 Pi I 7/20]),
+        (2 Exp[2 Pi I/20] + -1 Exp[2 Pi I 3/20] + Exp[2 Pi I 5/20] + -1 Exp[2 Pi I 7/20]),
+        (-2 Exp[2 Pi I/20] + Exp[2 Pi I 3/20] + -1 Exp[2 Pi I 5/20] + Exp[2 Pi I 7/20])
+      },
+      {
+        2,
+        -2,
+        (1 + Exp[2 Pi I 2/5] + Exp[2 Pi I 3/5]),
+        (-1 + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+        (Exp[2 Pi I 2/5] + Exp[2 Pi I 3/5]),
+        (-1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+        0,
+        (-2 Exp[2 Pi I/20] + Exp[2 Pi I 3/20] + -1 Exp[2 Pi I 5/20] + Exp[2 Pi I 7/20]),
+        (2 Exp[2 Pi I/20] + -1 Exp[2 Pi I 3/20] + Exp[2 Pi I 5/20] + -1 Exp[2 Pi I 7/20]),
+        (Exp[2 Pi I 3/20] + -1 Exp[2 Pi I 7/20]),
+        (-1 Exp[2 Pi I 3/20] + Exp[2 Pi I 7/20])
+      },
+      {2, -2, -2, 2, 2, -2, 0, 0, 0, 0, 0},
+      {
+        2,
+        -2,
+        (1 + Exp[2 Pi I 2/5] + Exp[2 Pi I 3/5]),
+        (-1 + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+        (Exp[2 Pi I 2/5] + Exp[2 Pi I 3/5]),
+        (-1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+        0,
+        (2 Exp[2 Pi I/20] + -1 Exp[2 Pi I 3/20] + Exp[2 Pi I 5/20] + -1 Exp[2 Pi I 7/20]),
+        (-2 Exp[2 Pi I/20] + Exp[2 Pi I 3/20] + -1 Exp[2 Pi I 5/20] + Exp[2 Pi I 7/20]),
+        (-1 Exp[2 Pi I 3/20] + Exp[2 Pi I 7/20]),
+        (Exp[2 Pi I 3/20] + -1 Exp[2 Pi I 7/20])
+      },
+      {
+        2,
+        -2,
+        (-1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+        (Exp[2 Pi I 2/5] + Exp[2 Pi I 3/5]),
+        (-1 + -1 Exp[2 Pi I 2/5] + -1 Exp[2 Pi I 3/5]),
+        (1 + Exp[2 Pi I 2/5] + Exp[2 Pi I 3/5]),
+        0,
+        (-1 Exp[2 Pi I 3/20] + Exp[2 Pi I 7/20]),
+        (Exp[2 Pi I 3/20] + -1 Exp[2 Pi I 7/20]),
+        (-2 Exp[2 Pi I/20] + Exp[2 Pi I 3/20] + -1 Exp[2 Pi I 5/20] + Exp[2 Pi I 7/20]),
+        (2 Exp[2 Pi I/20] + -1 Exp[2 Pi I 3/20] + Exp[2 Pi I 5/20] + -1 Exp[2 Pi I 7/20])
+      }
+    },
+    "classes" -> {
+      {"E"},
+      {"bE"},
+      {"C5", "C54"},
+      {"bC5", "bC54"},
+      {"C52", "C53"},
+      {"bC52", "bC53"},
+      {"sh", "bsh"},
+      {"S5", "S59"},
+      {"bS5", "bS59"},
+      {"S57", "S53"},
+      {"bS57", "bS53"}
+    },
+    "rows" -> {
+      {"E1hp", "E1hpp"},
+      {"E3hp", "E3hpp"},
+      {"E5hp", "E5hpp"},
+      {"E7hp", "E7hpp"},
+      {"E9hp", "E9hpp"}
+    }
+  |>,
+  "corepresentations" -> {
+    <|"case" -> "c", "indicator" -> 0, "irrep" -> "E1hp", "partner" -> "E1hpp"|>,
+    <|"case" -> "c", "indicator" -> 0, "irrep" -> "E3hp", "partner" -> "E3hpp"|>,
+    <|"case" -> "c", "indicator" -> 0, "irrep" -> "E5hp", "partner" -> "E5hpp"|>,
+    <|"case" -> "c", "indicator" -> 0, "irrep" -> "E7hp", "partner" -> "E7hpp"|>,
+    <|"case" -> "c", "indicator" -> 0, "irrep" -> "E9hp", "partner" -> "E9hpp"|>
+  },
+  "frame" -> "magnetic/C10h-C5h#/frame",
+  "fusion" -> <|
+    "corepresentations" -> {"Ap", "1E1p", "1E2p", "App", "1E1pp", "1E2pp", "E1hp", "E3hp", "E5hp", "E7hp", "E9hp"},
+    "products" -> {
+      <|
+        "a" -> "Ap",
+        "b" -> "E1hp",
+        "terms" -> {<|"corepresentation" -> "E1hp", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "Ap",
+        "b" -> "E3hp",
+        "terms" -> {<|"corepresentation" -> "E3hp", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "Ap",
+        "b" -> "E5hp",
+        "terms" -> {<|"corepresentation" -> "E5hp", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "Ap",
+        "b" -> "E7hp",
+        "terms" -> {<|"corepresentation" -> "E7hp", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "Ap",
+        "b" -> "E9hp",
+        "terms" -> {<|"corepresentation" -> "E9hp", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1p",
+        "b" -> "E1hp",
+        "terms" -> {
+          <|"corepresentation" -> "E7hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E9hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "1E1p",
+        "b" -> "E3hp",
+        "terms" -> {
+          <|"corepresentation" -> "E5hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E9hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "1E1p",
+        "b" -> "E5hp",
+        "terms" -> {
+          <|"corepresentation" -> "E3hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E7hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "1E1p",
+        "b" -> "E7hp",
+        "terms" -> {
+          <|"corepresentation" -> "E1hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E5hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "1E1p",
+        "b" -> "E9hp",
+        "terms" -> {
+          <|"corepresentation" -> "E1hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E3hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "1E2p",
+        "b" -> "E1hp",
+        "terms" -> {
+          <|"corepresentation" -> "E3hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E5hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "1E2p",
+        "b" -> "E3hp",
+        "terms" -> {
+          <|"corepresentation" -> "E1hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E7hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "1E2p",
+        "b" -> "E5hp",
+        "terms" -> {
+          <|"corepresentation" -> "E1hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E9hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "1E2p",
+        "b" -> "E7hp",
+        "terms" -> {
+          <|"corepresentation" -> "E3hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E9hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "1E2p",
+        "b" -> "E9hp",
+        "terms" -> {
+          <|"corepresentation" -> "E5hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E7hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "App",
+        "b" -> "E1hp",
+        "terms" -> {<|"corepresentation" -> "E9hp", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "App",
+        "b" -> "E3hp",
+        "terms" -> {<|"corepresentation" -> "E7hp", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "App",
+        "b" -> "E5hp",
+        "terms" -> {<|"corepresentation" -> "E5hp", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "App",
+        "b" -> "E7hp",
+        "terms" -> {<|"corepresentation" -> "E3hp", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "App",
+        "b" -> "E9hp",
+        "terms" -> {<|"corepresentation" -> "E1hp", "multiplicity" -> 1|>}
+      |>,
+      <|
+        "a" -> "1E1pp",
+        "b" -> "E1hp",
+        "terms" -> {
+          <|"corepresentation" -> "E1hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E3hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "1E1pp",
+        "b" -> "E3hp",
+        "terms" -> {
+          <|"corepresentation" -> "E1hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E5hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "1E1pp",
+        "b" -> "E5hp",
+        "terms" -> {
+          <|"corepresentation" -> "E3hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E7hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "1E1pp",
+        "b" -> "E7hp",
+        "terms" -> {
+          <|"corepresentation" -> "E5hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E9hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "1E1pp",
+        "b" -> "E9hp",
+        "terms" -> {
+          <|"corepresentation" -> "E7hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E9hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "1E2pp",
+        "b" -> "E1hp",
+        "terms" -> {
+          <|"corepresentation" -> "E5hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E7hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "1E2pp",
+        "b" -> "E3hp",
+        "terms" -> {
+          <|"corepresentation" -> "E3hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E9hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "1E2pp",
+        "b" -> "E5hp",
+        "terms" -> {
+          <|"corepresentation" -> "E1hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E9hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "1E2pp",
+        "b" -> "E7hp",
+        "terms" -> {
+          <|"corepresentation" -> "E1hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E7hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "1E2pp",
+        "b" -> "E9hp",
+        "terms" -> {
+          <|"corepresentation" -> "E3hp", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "E5hp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "E1hp",
+        "b" -> "E1hp",
+        "terms" -> {
+          <|"corepresentation" -> "Ap", "multiplicity" -> 2|>,
+          <|"corepresentation" -> "1E1pp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "E1hp",
+        "b" -> "E3hp",
+        "terms" -> {
+          <|"corepresentation" -> "1E2p", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "1E1pp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "E1hp",
+        "b" -> "E5hp",
+        "terms" -> {
+          <|"corepresentation" -> "1E2p", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "1E2pp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "E1hp",
+        "b" -> "E7hp",
+        "terms" -> {
+          <|"corepresentation" -> "1E1p", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "1E2pp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "E1hp",
+        "b" -> "E9hp",
+        "terms" -> {
+          <|"corepresentation" -> "1E1p", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "App", "multiplicity" -> 2|>
+        }
+      |>,
+      <|
+        "a" -> "E3hp",
+        "b" -> "E3hp",
+        "terms" -> {
+          <|"corepresentation" -> "Ap", "multiplicity" -> 2|>,
+          <|"corepresentation" -> "1E2pp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "E3hp",
+        "b" -> "E5hp",
+        "terms" -> {
+          <|"corepresentation" -> "1E1p", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "1E1pp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "E3hp",
+        "b" -> "E7hp",
+        "terms" -> {
+          <|"corepresentation" -> "1E2p", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "App", "multiplicity" -> 2|>
+        }
+      |>,
+      <|
+        "a" -> "E3hp",
+        "b" -> "E9hp",
+        "terms" -> {
+          <|"corepresentation" -> "1E1p", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "1E2pp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "E5hp",
+        "b" -> "E5hp",
+        "terms" -> {
+          <|"corepresentation" -> "Ap", "multiplicity" -> 2|>,
+          <|"corepresentation" -> "App", "multiplicity" -> 2|>
+        }
+      |>,
+      <|
+        "a" -> "E5hp",
+        "b" -> "E7hp",
+        "terms" -> {
+          <|"corepresentation" -> "1E1p", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "1E1pp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "E5hp",
+        "b" -> "E9hp",
+        "terms" -> {
+          <|"corepresentation" -> "1E2p", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "1E2pp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "E7hp",
+        "b" -> "E7hp",
+        "terms" -> {
+          <|"corepresentation" -> "Ap", "multiplicity" -> 2|>,
+          <|"corepresentation" -> "1E2pp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "E7hp",
+        "b" -> "E9hp",
+        "terms" -> {
+          <|"corepresentation" -> "1E2p", "multiplicity" -> 1|>,
+          <|"corepresentation" -> "1E1pp", "multiplicity" -> 1|>
+        }
+      |>,
+      <|
+        "a" -> "E9hp",
+        "b" -> "E9hp",
+        "terms" -> {
+          <|"corepresentation" -> "Ap", "multiplicity" -> 2|>,
+          <|"corepresentation" -> "1E1pp", "multiplicity" -> 1|>
+        }
+      |>
+    }
+  |>,
+  "group" -> <|
+    "G" -> "double/2C10h#",
+    "H" -> "double/2C5h#",
+    "abstract_type" -> "double/2C10h#/group/abstract_type",
+    "centralizer" -> <|"normalizer_index" -> 2, "symbol" -> "2C_infh1'"|>,
+    "cover_of" -> "magnetic/C10h-C5h#",
+    "gap_smallgroup_id" -> "double/2C10h#/group/gap_smallgroup_id",
+    "hermann_mauguin" -> "^d10'/m",
+    "magnetic_type" -> "III",
+    "node" -> "n14",
+    "normalizer" -> <|
+      "index" -> <|"reason" -> "continuous-group", "value" -> Null|>,
+      "symbol" -> "2D_infh1'"
+    |>,
+    "symbol" -> "2C_10h(C_5h)"
+  |>,
+  "representative" -> 2,
+  "schema" -> "point-group-atlas/magnetic-double/group/1",
+  "signs" -> {
+    <|"class" -> "E", "elements" -> {0}, "sign" -> 1|>,
+    <|"class" -> "bE", "elements" -> {1}, "sign" -> 1|>,
+    <|"class" -> "C10", "elements" -> {2}, "sign" -> -1|>,
+    <|"class" -> "bC10", "elements" -> {3}, "sign" -> -1|>,
+    <|"class" -> "C5", "elements" -> {4}, "sign" -> 1|>,
+    <|"class" -> "bC5", "elements" -> {5}, "sign" -> 1|>,
+    <|"class" -> "C103", "elements" -> {6}, "sign" -> -1|>,
+    <|"class" -> "bC103", "elements" -> {7}, "sign" -> -1|>,
+    <|"class" -> "C52", "elements" -> {8}, "sign" -> 1|>,
+    <|"class" -> "bC52", "elements" -> {9}, "sign" -> 1|>,
+    <|"class" -> "C2", "elements" -> {10}, "sign" -> -1|>,
+    <|"class" -> "bC2", "elements" -> {11}, "sign" -> -1|>,
+    <|"class" -> "C53", "elements" -> {12}, "sign" -> 1|>,
+    <|"class" -> "bC53", "elements" -> {13}, "sign" -> 1|>,
+    <|"class" -> "C107", "elements" -> {14}, "sign" -> -1|>,
+    <|"class" -> "bC107", "elements" -> {15}, "sign" -> -1|>,
+    <|"class" -> "C54", "elements" -> {16}, "sign" -> 1|>,
+    <|"class" -> "bC54", "elements" -> {17}, "sign" -> 1|>,
+    <|"class" -> "C109", "elements" -> {18}, "sign" -> -1|>,
+    <|"class" -> "bC109", "elements" -> {19}, "sign" -> -1|>,
+    <|"class" -> "i", "elements" -> {20}, "sign" -> -1|>,
+    <|"class" -> "bi", "elements" -> {21}, "sign" -> -1|>,
+    <|"class" -> "sh", "elements" -> {22}, "sign" -> 1|>,
+    <|"class" -> "bsh", "elements" -> {23}, "sign" -> 1|>,
+    <|"class" -> "S10", "elements" -> {24}, "sign" -> -1|>,
+    <|"class" -> "bS10", "elements" -> {25}, "sign" -> -1|>,
+    <|"class" -> "S5", "elements" -> {26}, "sign" -> 1|>,
+    <|"class" -> "bS5", "elements" -> {27}, "sign" -> 1|>,
+    <|"class" -> "S103", "elements" -> {28}, "sign" -> -1|>,
+    <|"class" -> "bS103", "elements" -> {29}, "sign" -> -1|>,
+    <|"class" -> "S57", "elements" -> {30}, "sign" -> 1|>,
+    <|"class" -> "bS57", "elements" -> {31}, "sign" -> 1|>,
+    <|"class" -> "S53", "elements" -> {32}, "sign" -> 1|>,
+    <|"class" -> "bS53", "elements" -> {33}, "sign" -> 1|>,
+    <|"class" -> "S107", "elements" -> {34}, "sign" -> -1|>,
+    <|"class" -> "bS107", "elements" -> {35}, "sign" -> -1|>,
+    <|"class" -> "S59", "elements" -> {36}, "sign" -> 1|>,
+    <|"class" -> "bS59", "elements" -> {37}, "sign" -> 1|>,
+    <|"class" -> "S109", "elements" -> {38}, "sign" -> -1|>,
+    <|"class" -> "bS109", "elements" -> {39}, "sign" -> -1|>
+  },
+  "splitting" -> {
+    <|
+      "irrep" -> "1E1hg",
+      "terms" -> {<|"corepresentation" -> "E1hp", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "irrep" -> "1E3hg",
+      "terms" -> {<|"corepresentation" -> "E3hp", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "irrep" -> "1E5hg",
+      "terms" -> {<|"corepresentation" -> "E5hp", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "irrep" -> "1E7hg",
+      "terms" -> {<|"corepresentation" -> "E7hp", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "irrep" -> "1E9hg",
+      "terms" -> {<|"corepresentation" -> "E9hp", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "irrep" -> "1E1hu",
+      "terms" -> {<|"corepresentation" -> "E9hp", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "irrep" -> "1E3hu",
+      "terms" -> {<|"corepresentation" -> "E7hp", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "irrep" -> "1E5hu",
+      "terms" -> {<|"corepresentation" -> "E5hp", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "irrep" -> "1E7hu",
+      "terms" -> {<|"corepresentation" -> "E3hp", "multiplicity" -> 1|>}
+    |>,
+    <|
+      "irrep" -> "1E9hu",
+      "terms" -> {<|"corepresentation" -> "E1hp", "multiplicity" -> 1|>}
+    |>
+  },
+  "subduction_corepresentations" -> <|
+    "g" -> {
+      <|"E1hp" -> 1, "E3hp" -> 0, "E5hp" -> 0, "E7hp" -> 0, "E9hp" -> 0|>,
+      <|"E1hp" -> 1, "E3hp" -> 1, "E5hp" -> 0, "E7hp" -> 0, "E9hp" -> 0|>,
+      <|"E1hp" -> 1, "E3hp" -> 1, "E5hp" -> 1, "E7hp" -> 0, "E9hp" -> 0|>,
+      <|"E1hp" -> 1, "E3hp" -> 1, "E5hp" -> 1, "E7hp" -> 1, "E9hp" -> 0|>,
+      <|"E1hp" -> 1, "E3hp" -> 1, "E5hp" -> 1, "E7hp" -> 1, "E9hp" -> 1|>,
+      <|"E1hp" -> 1, "E3hp" -> 1, "E5hp" -> 1, "E7hp" -> 1, "E9hp" -> 2|>,
+      <|"E1hp" -> 1, "E3hp" -> 1, "E5hp" -> 1, "E7hp" -> 2, "E9hp" -> 2|>
+    },
+    "twoJ_max" -> 13,
+    "u" -> {
+      <|"E1hp" -> 0, "E3hp" -> 0, "E5hp" -> 0, "E7hp" -> 0, "E9hp" -> 1|>,
+      <|"E1hp" -> 0, "E3hp" -> 0, "E5hp" -> 0, "E7hp" -> 1, "E9hp" -> 1|>,
+      <|"E1hp" -> 0, "E3hp" -> 0, "E5hp" -> 1, "E7hp" -> 1, "E9hp" -> 1|>,
+      <|"E1hp" -> 0, "E3hp" -> 1, "E5hp" -> 1, "E7hp" -> 1, "E9hp" -> 1|>,
+      <|"E1hp" -> 1, "E3hp" -> 1, "E5hp" -> 1, "E7hp" -> 1, "E9hp" -> 1|>,
+      <|"E1hp" -> 2, "E3hp" -> 1, "E5hp" -> 1, "E7hp" -> 1, "E9hp" -> 1|>,
+      <|"E1hp" -> 2, "E3hp" -> 2, "E5hp" -> 1, "E7hp" -> 1, "E9hp" -> 1|>
+    }
+  |>,
+  "subgroup_lattice" -> <|
+    "lattice" -> "magnetic/C10h-C5h#/subgroup_lattice",
+    "nodes" -> {
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {},
+        "id" -> "n00",
+        "kind" -> "section",
+        "magnetic_type" -> "I",
+        "node" -> "n00",
+        "normal" -> True,
+        "normalizer" -> "n15",
+        "order" -> 1,
+        "record" -> "double/C1#",
+        "symbol" -> "C_1"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {"n00"},
+        "id" -> "n01",
+        "kind" -> "preimage",
+        "magnetic_type" -> "I",
+        "node" -> "n00",
+        "normal" -> True,
+        "normalizer" -> "n15",
+        "order" -> 2,
+        "record" -> "double/2C1#",
+        "symbol" -> "2C_1"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {"n00"},
+        "id" -> "n02",
+        "kind" -> "section",
+        "magnetic_type" -> "III",
+        "node" -> "n01",
+        "normal" -> True,
+        "normalizer" -> "n15",
+        "order" -> 2,
+        "record" -> "magnetic-double/C2-C1#",
+        "symbol" -> "C_2(C_1)"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {"n00"},
+        "id" -> "n03",
+        "kind" -> "section",
+        "magnetic_type" -> "III",
+        "node" -> "n01",
+        "normal" -> True,
+        "normalizer" -> "n15",
+        "order" -> 2,
+        "record" -> "magnetic-double/C2-C1#",
+        "symbol" -> "C_2(C_1)"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {"n01", "n02", "n03"},
+        "id" -> "n04",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n01",
+        "normal" -> True,
+        "normalizer" -> "n15",
+        "order" -> 4,
+        "record" -> "magnetic-double/2C2-C1#",
+        "symbol" -> "2C_2(C_1)"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {"n01"},
+        "id" -> "n05",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n02",
+        "normal" -> True,
+        "normalizer" -> "n15",
+        "order" -> 4,
+        "record" -> "magnetic-double/2S2-C1#",
+        "symbol" -> "2S_2(C_1)"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {"n01"},
+        "id" -> "n06",
+        "kind" -> "preimage",
+        "magnetic_type" -> "I",
+        "node" -> "n03",
+        "normal" -> True,
+        "normalizer" -> "n15",
+        "order" -> 4,
+        "record" -> "double/2C1v#",
+        "symbol" -> "2C_1v"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {"n00"},
+        "id" -> "n07",
+        "kind" -> "section",
+        "magnetic_type" -> "I",
+        "node" -> "n05",
+        "normal" -> True,
+        "normalizer" -> "n15",
+        "order" -> 5,
+        "record" -> "double/C5#",
+        "symbol" -> "C_5"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {"n04", "n05", "n06"},
+        "id" -> "n08",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n04",
+        "normal" -> True,
+        "normalizer" -> "n15",
+        "order" -> 8,
+        "record" -> "magnetic-double/2C2h-C1v#",
+        "symbol" -> "2C_2h(C_1v)"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {"n01", "n07"},
+        "id" -> "n09",
+        "kind" -> "preimage",
+        "magnetic_type" -> "I",
+        "node" -> "n05",
+        "normal" -> True,
+        "normalizer" -> "n15",
+        "order" -> 10,
+        "record" -> "double/2C5#",
+        "symbol" -> "2C_5"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {"n02", "n07"},
+        "id" -> "n10",
+        "kind" -> "section",
+        "magnetic_type" -> "III",
+        "node" -> "n06",
+        "normal" -> True,
+        "normalizer" -> "n15",
+        "order" -> 10,
+        "record" -> "magnetic-double/C10-C5#",
+        "symbol" -> "C_10(C_5)"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {"n03", "n07"},
+        "id" -> "n11",
+        "kind" -> "section",
+        "magnetic_type" -> "III",
+        "node" -> "n06",
+        "normal" -> True,
+        "normalizer" -> "n15",
+        "order" -> 10,
+        "record" -> "magnetic-double/C10-C5#",
+        "symbol" -> "C_10(C_5)"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {"n04", "n09", "n10", "n11"},
+        "id" -> "n12",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n06",
+        "normal" -> True,
+        "normalizer" -> "n15",
+        "order" -> 20,
+        "record" -> "magnetic-double/2C10-C5#",
+        "symbol" -> "2C_10(C_5)"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {"n05", "n09"},
+        "id" -> "n13",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n07",
+        "normal" -> True,
+        "normalizer" -> "n15",
+        "order" -> 20,
+        "record" -> "magnetic-double/2S10-C5#",
+        "symbol" -> "2S_10(C_5)"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {"n06", "n09"},
+        "id" -> "n14",
+        "kind" -> "preimage",
+        "magnetic_type" -> "I",
+        "node" -> "n08",
+        "normal" -> True,
+        "normalizer" -> "n15",
+        "order" -> 20,
+        "record" -> "double/2C5h#",
+        "symbol" -> "2C_5h"
+      |>,
+      <|
+        "centralizer" -> "n15",
+        "class_size" -> 1,
+        "covers" -> {"n08", "n12", "n13", "n14"},
+        "id" -> "n15",
+        "kind" -> "preimage",
+        "magnetic_type" -> "III",
+        "node" -> "n09",
+        "normal" -> True,
+        "normalizer" -> "n15",
+        "order" -> 40,
+        "record" -> "magnetic-double/2C10h-C5h#",
+        "symbol" -> "2C_10h(C_5h)"
+      |>
+    }
+  |>,
+  "symmetrized_powers" -> {
+    <|
+      "antisymmetrized_square" -> {<|"corepresentation" -> "Ap", "multiplicity" -> 1|>},
+      "corepresentation" -> "E1hp",
+      "symmetrized_cube" -> {
+        <|"corepresentation" -> "E1hp", "multiplicity" -> 1|>,
+        <|"corepresentation" -> "E3hp", "multiplicity" -> 1|>
+      },
+      "symmetrized_square" -> {
+        <|"corepresentation" -> "Ap", "multiplicity" -> 1|>,
+        <|"corepresentation" -> "1E1pp", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "antisymmetrized_square" -> {<|"corepresentation" -> "Ap", "multiplicity" -> 1|>},
+      "corepresentation" -> "E3hp",
+      "symmetrized_cube" -> {
+        <|"corepresentation" -> "E3hp", "multiplicity" -> 1|>,
+        <|"corepresentation" -> "E9hp", "multiplicity" -> 1|>
+      },
+      "symmetrized_square" -> {
+        <|"corepresentation" -> "Ap", "multiplicity" -> 1|>,
+        <|"corepresentation" -> "1E2pp", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "antisymmetrized_square" -> {<|"corepresentation" -> "Ap", "multiplicity" -> 1|>},
+      "corepresentation" -> "E5hp",
+      "symmetrized_cube" -> {<|"corepresentation" -> "E5hp", "multiplicity" -> 2|>},
+      "symmetrized_square" -> {
+        <|"corepresentation" -> "Ap", "multiplicity" -> 1|>,
+        <|"corepresentation" -> "App", "multiplicity" -> 2|>
+      }
+    |>,
+    <|
+      "antisymmetrized_square" -> {<|"corepresentation" -> "Ap", "multiplicity" -> 1|>},
+      "corepresentation" -> "E7hp",
+      "symmetrized_cube" -> {
+        <|"corepresentation" -> "E1hp", "multiplicity" -> 1|>,
+        <|"corepresentation" -> "E7hp", "multiplicity" -> 1|>
+      },
+      "symmetrized_square" -> {
+        <|"corepresentation" -> "Ap", "multiplicity" -> 1|>,
+        <|"corepresentation" -> "1E2pp", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "antisymmetrized_square" -> {<|"corepresentation" -> "Ap", "multiplicity" -> 1|>},
+      "corepresentation" -> "E9hp",
+      "symmetrized_cube" -> {
+        <|"corepresentation" -> "E7hp", "multiplicity" -> 1|>,
+        <|"corepresentation" -> "E9hp", "multiplicity" -> 1|>
+      },
+      "symmetrized_square" -> {
+        <|"corepresentation" -> "Ap", "multiplicity" -> 1|>,
+        <|"corepresentation" -> "1E1pp", "multiplicity" -> 1|>
+      }
+    |>
+  },
+  "unitary_irreps" -> "double/2C5h#/character_table/irreps",
+  "vector_corepresentations" -> "magnetic/C10h-C5h#/corepresentations",
+  "vector_products" -> "magnetic/C10h-C5h#/fusion"
+|>;

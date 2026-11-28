@@ -872,6 +872,7 @@
       "irrep": "2E1hu"
     }
   ],
+  "frame": "magnetic/D2h-C2h#/frame",
   "fusion": {
     "corepresentations": [
       "Ag",
@@ -1477,10 +1478,7 @@
         "normal": false,
         "normalizer": "n24",
         "order": 2,
-        "record": {
-          "reason": "outside-the-catalogue",
-          "value": null
-        },
+        "record": "magnetic-double/C1v-C1#",
         "symbol": "C_1v(C_1)"
       },
       {
@@ -1496,10 +1494,7 @@
         "normal": false,
         "normalizer": "n22",
         "order": 2,
-        "record": {
-          "reason": "outside-the-catalogue",
-          "value": null
-        },
+        "record": "magnetic-double/C1v-C1#",
         "symbol": "C_1v(C_1)"
       },
       {
@@ -1600,10 +1595,7 @@
         "normal": true,
         "normalizer": "n26",
         "order": 4,
-        "record": {
-          "reason": "outside-the-catalogue",
-          "value": null
-        },
+        "record": "magnetic-double/2C1v-C1#",
         "symbol": "2C_1v(C_1)"
       },
       {
@@ -1620,10 +1612,7 @@
         "normal": true,
         "normalizer": "n26",
         "order": 4,
-        "record": {
-          "reason": "outside-the-catalogue",
-          "value": null
-        },
+        "record": "magnetic-double/2C1v-C1#",
         "symbol": "2C_1v(C_1)"
       },
       {
@@ -1713,10 +1702,7 @@
         "normal": true,
         "normalizer": "n26",
         "order": 8,
-        "record": {
-          "reason": "outside-the-catalogue",
-          "value": null
-        },
+        "record": "magnetic-double/2D2-C2#",
         "symbol": "2D_2(C_2)"
       },
       {
@@ -1752,10 +1738,7 @@
         "normal": true,
         "normalizer": "n26",
         "order": 8,
-        "record": {
-          "reason": "outside-the-catalogue",
-          "value": null
-        },
+        "record": "magnetic-double/2C2v-C2#",
         "symbol": "2C_2v(C_2)"
       },
       {
@@ -1793,10 +1776,7 @@
         "normal": true,
         "normalizer": "n26",
         "order": 8,
-        "record": {
-          "reason": "outside-the-catalogue",
-          "value": null
-        },
+        "record": "magnetic-double/2C2v-C1v#",
         "symbol": "2C_2v(C_1v)"
       },
       {
@@ -1834,10 +1814,7 @@
         "normal": true,
         "normalizer": "n26",
         "order": 8,
-        "record": {
-          "reason": "outside-the-catalogue",
-          "value": null
-        },
+        "record": "magnetic-double/2C2v-C1v#",
         "symbol": "2C_2v(C_1v)"
       },
       {

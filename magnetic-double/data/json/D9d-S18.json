@@ -1,0 +1,59 @@
+{
+  "elements": {
+    "count": 36,
+    "lift_bits": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "group": {
+    "centralizer": {
+      "normalizer_index": 18,
+      "symbol": "2C_i1'"
+    },
+    "hermann_mauguin": "-9m'",
+    "image": "magnetic/D9d-S18#",
+    "magnetic_type": "III",
+    "normalizer": {
+      "index": 4,
+      "symbol": "2D_9d1'"
+    },
+    "section_of": "magnetic-double/2D9d-S18#",
+    "symbol": "D_9d(S_18)"
+  },
+  "schema": "point-group-atlas/magnetic-double/section/1"
+}

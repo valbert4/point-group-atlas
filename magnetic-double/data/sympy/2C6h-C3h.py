@@ -1,0 +1,1141 @@
+# 2C6h-C3h (2C_6h(C_3h)): data/json/2C6h-C3h.json as a Python dict of SymPy values.
+# Matrices of elements act on row vectors, a product of elements applies its left factor first, and a corepresentation is written in the order of operators (CONVENTIONS.md, sections 4.3 and 42.2).
+from sympy import I, Rational, S, exp, pi
+
+o3md = {
+    'antiunitary_classes': [
+        {
+            'ambivalent': False,
+            'class': 'C6',
+            'element_order': 6,
+            'inverse_class': 'bC65',
+            'power_map': 'bC3'
+        },
+        {
+            'ambivalent': False,
+            'class': 'bC6',
+            'element_order': 6,
+            'inverse_class': 'C65',
+            'power_map': 'bC3'
+        },
+        {
+            'ambivalent': True,
+            'class': 'C2',
+            'element_order': 2,
+            'inverse_class': 'C2',
+            'power_map': 'E'
+        },
+        {
+            'ambivalent': True,
+            'class': 'bC2',
+            'element_order': 2,
+            'inverse_class': 'bC2',
+            'power_map': 'E'
+        },
+        {
+            'ambivalent': False,
+            'class': 'C65',
+            'element_order': 6,
+            'inverse_class': 'bC6',
+            'power_map': 'bC32'
+        },
+        {
+            'ambivalent': False,
+            'class': 'bC65',
+            'element_order': 6,
+            'inverse_class': 'C6',
+            'power_map': 'bC32'
+        },
+        {
+            'ambivalent': False,
+            'class': 'i',
+            'element_order': 4,
+            'inverse_class': 'bi',
+            'power_map': 'bE'
+        },
+        {
+            'ambivalent': False,
+            'class': 'bi',
+            'element_order': 4,
+            'inverse_class': 'i',
+            'power_map': 'bE'
+        },
+        {
+            'ambivalent': False,
+            'class': 'S6',
+            'element_order': 12,
+            'inverse_class': 'bS65',
+            'power_map': 'C3'
+        },
+        {
+            'ambivalent': False,
+            'class': 'bS6',
+            'element_order': 12,
+            'inverse_class': 'S65',
+            'power_map': 'C3'
+        },
+        {
+            'ambivalent': False,
+            'class': 'S65',
+            'element_order': 12,
+            'inverse_class': 'bS6',
+            'power_map': 'C32'
+        },
+        {
+            'ambivalent': False,
+            'class': 'bS65',
+            'element_order': 12,
+            'inverse_class': 'S6',
+            'power_map': 'C32'
+        }
+    ],
+    'clebsch_gordan': {
+        'corepresentations': ['Ap', '1E1p', 'App', '1E1pp', 'E1hp', 'E3hp', 'E5hp'],
+        'kind': 'table',
+        'products': [
+            {
+                'a': 'Ap',
+                'b': 'E1hp',
+                'couplings': [
+                    {
+                        'c': 'E1hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/0/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'Ap',
+                'b': 'E3hp',
+                'couplings': [
+                    {
+                        'c': 'E3hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/1/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'Ap',
+                'b': 'E5hp',
+                'couplings': [
+                    {
+                        'c': 'E5hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/2/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '1E1p',
+                'b': 'E1hp',
+                'couplings': [
+                    {
+                        'c': 'E3hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/6/couplings/0',
+                        'separation': 'unique'
+                    },
+                    {
+                        'N': Rational(1,1),
+                        'c': 'E5hp',
+                        'kappa': 1,
+                        'partners': [
+                            {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 2, 'k': 1}]},
+                            {
+                                'mu': 2,
+                                'terms': [
+                                    {'e': (Rational(-1,1) + Rational(-1,1)*exp(2*pi*I*Rational(1,3))), 'i': 1, 'k': 2}
+                                ]
+                            }
+                        ],
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '1E1p',
+                'b': 'E3hp',
+                'couplings': [
+                    {
+                        'N': Rational(1,1),
+                        'c': 'E1hp',
+                        'kappa': 1,
+                        'partners': [
+                            {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 2, 'k': 1}]},
+                            {
+                                'mu': 2,
+                                'terms': [
+                                    {'e': (Rational(-1,1) + Rational(-1,1)*exp(2*pi*I*Rational(1,3))), 'i': 1, 'k': 2}
+                                ]
+                            }
+                        ],
+                        'separation': 'unique'
+                    },
+                    {
+                        'c': 'E5hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/7/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '1E1p',
+                'b': 'E5hp',
+                'couplings': [
+                    {
+                        'c': 'E1hp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/8/couplings/0',
+                        'separation': 'unique'
+                    },
+                    {
+                        'N': Rational(1,1),
+                        'c': 'E3hp',
+                        'kappa': 1,
+                        'partners': [
+                            {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 2, 'k': 1}]},
+                            {
+                                'mu': 2,
+                                'terms': [
+                                    {'e': (Rational(-1,1) + Rational(-1,1)*exp(2*pi*I*Rational(1,3))), 'i': 1, 'k': 2}
+                                ]
+                            }
+                        ],
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'App',
+                'b': 'E1hp',
+                'couplings': [
+                    {
+                        'N': Rational(1,1),
+                        'c': 'E5hp',
+                        'kappa': 1,
+                        'partners': [
+                            {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 1, 'k': 2}]},
+                            {
+                                'mu': 2,
+                                'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,3))), 'i': 1, 'k': 1}]
+                            }
+                        ],
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'App',
+                'b': 'E3hp',
+                'couplings': [
+                    {
+                        'N': Rational(1,1),
+                        'c': 'E3hp',
+                        'kappa': 1,
+                        'partners': [
+                            {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 1, 'k': 2}]},
+                            {'mu': 2, 'terms': [{'e': Rational(1,1), 'i': 1, 'k': 1}]}
+                        ],
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'App',
+                'b': 'E5hp',
+                'couplings': [
+                    {
+                        'N': Rational(1,1),
+                        'c': 'E1hp',
+                        'kappa': 1,
+                        'partners': [
+                            {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 1, 'k': 2}]},
+                            {
+                                'mu': 2,
+                                'terms': [
+                                    {'e': (Rational(-1,1) + Rational(-1,1)*exp(2*pi*I*Rational(1,3))), 'i': 1, 'k': 1}
+                                ]
+                            }
+                        ],
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '1E1pp',
+                'b': 'E1hp',
+                'couplings': [
+                    {
+                        'N': Rational(1,1),
+                        'c': 'E1hp',
+                        'kappa': 1,
+                        'partners': [
+                            {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 1, 'k': 2}]},
+                            {
+                                'mu': 2,
+                                'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,3))), 'i': 2, 'k': 1}]
+                            }
+                        ],
+                        'separation': 'unique'
+                    },
+                    {
+                        'N': Rational(1,1),
+                        'c': 'E3hp',
+                        'kappa': 1,
+                        'partners': [
+                            {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 2, 'k': 2}]},
+                            {'mu': 2, 'terms': [{'e': Rational(1,1), 'i': 1, 'k': 1}]}
+                        ],
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '1E1pp',
+                'b': 'E3hp',
+                'couplings': [
+                    {
+                        'N': Rational(1,1),
+                        'c': 'E1hp',
+                        'kappa': 1,
+                        'partners': [
+                            {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 2, 'k': 2}]},
+                            {
+                                'mu': 2,
+                                'terms': [
+                                    {'e': (Rational(-1,1) + Rational(-1,1)*exp(2*pi*I*Rational(1,3))), 'i': 1, 'k': 1}
+                                ]
+                            }
+                        ],
+                        'separation': 'unique'
+                    },
+                    {
+                        'N': Rational(1,1),
+                        'c': 'E5hp',
+                        'kappa': 1,
+                        'partners': [
+                            {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 1, 'k': 2}]},
+                            {'mu': 2, 'terms': [{'e': Rational(1,1), 'i': 2, 'k': 1}]}
+                        ],
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': '1E1pp',
+                'b': 'E5hp',
+                'couplings': [
+                    {
+                        'N': Rational(1,1),
+                        'c': 'E3hp',
+                        'kappa': 1,
+                        'partners': [
+                            {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 1, 'k': 2}]},
+                            {
+                                'mu': 2,
+                                'terms': [
+                                    {'e': (Rational(-1,1) + Rational(-1,1)*exp(2*pi*I*Rational(1,3))), 'i': 2, 'k': 1}
+                                ]
+                            }
+                        ],
+                        'separation': 'unique'
+                    },
+                    {
+                        'N': Rational(1,1),
+                        'c': 'E5hp',
+                        'kappa': 1,
+                        'partners': [
+                            {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 2, 'k': 2}]},
+                            {
+                                'mu': 2,
+                                'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,3))), 'i': 1, 'k': 1}]
+                            }
+                        ],
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E1hp',
+                'b': 'E1hp',
+                'couplings': [
+                    {
+                        'N': Rational(2,1),
+                        'c': 'Ap',
+                        'kappa': 1,
+                        'partners': [
+                            {
+                                'mu': 1,
+                                'terms': [
+                                    {'e': (Rational(1,1) + Rational(1,1)*exp(2*pi*I*Rational(1,3))), 'i': 1, 'k': 2},
+                                    {'e': (Rational(1,1) + Rational(1,1)*exp(2*pi*I*Rational(1,3))), 'i': 2, 'k': 1}
+                                ]
+                            }
+                        ],
+                        'separation': 'exchange-symmetric'
+                    },
+                    {
+                        'N': Rational(6,1),
+                        'c': 'Ap',
+                        'kappa': 2,
+                        'partners': [
+                            {
+                                'mu': 1,
+                                'terms': [
+                                    {'e': (Rational(1,1) + Rational(-1,1)*exp(2*pi*I*Rational(1,3))), 'i': 1, 'k': 2},
+                                    {'e': (Rational(-1,1) + Rational(1,1)*exp(2*pi*I*Rational(1,3))), 'i': 2, 'k': 1}
+                                ]
+                            }
+                        ],
+                        'separation': 'exchange-antisymmetric'
+                    },
+                    {
+                        'c': '1E1pp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/36/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E1hp',
+                'b': 'E3hp',
+                'couplings': [
+                    {
+                        'N': Rational(1,1),
+                        'c': '1E1p',
+                        'kappa': 1,
+                        'partners': [
+                            {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 2, 'k': 1}]},
+                            {
+                                'mu': 2,
+                                'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,3))), 'i': 1, 'k': 2}]
+                            }
+                        ],
+                        'separation': 'unique'
+                    },
+                    {
+                        'N': Rational(1,1),
+                        'c': '1E1pp',
+                        'kappa': 1,
+                        'partners': [
+                            {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 2, 'k': 2}]},
+                            {
+                                'mu': 2,
+                                'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,3))), 'i': 1, 'k': 1}]
+                            }
+                        ],
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E1hp',
+                'b': 'E5hp',
+                'couplings': [
+                    {
+                        'N': Rational(1,1),
+                        'c': '1E1p',
+                        'kappa': 1,
+                        'partners': [
+                            {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 1, 'k': 2}]},
+                            {
+                                'mu': 2,
+                                'terms': [
+                                    {'e': (Rational(-1,1) + Rational(-1,1)*exp(2*pi*I*Rational(1,3))), 'i': 2, 'k': 1}
+                                ]
+                            }
+                        ],
+                        'separation': 'unique'
+                    },
+                    {
+                        'N': Rational(2,1),
+                        'c': 'App',
+                        'kappa': 1,
+                        'partners': [
+                            {
+                                'mu': 1,
+                                'terms': [{'e': Rational(1,1), 'i': 1, 'k': 1}, {'e': Rational(1,1), 'i': 2, 'k': 2}]
+                            }
+                        ],
+                        'separation': 'row order'
+                    },
+                    {
+                        'N': Rational(2,1),
+                        'c': 'App',
+                        'kappa': 2,
+                        'partners': [
+                            {
+                                'mu': 1,
+                                'terms': [
+                                    {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 1, 'k': 1},
+                                    {'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,4))), 'i': 2, 'k': 2}
+                                ]
+                            }
+                        ],
+                        'separation': 'row order'
+                    }
+                ]
+            },
+            {
+                'a': 'E3hp',
+                'b': 'E3hp',
+                'couplings': [
+                    {
+                        'N': Rational(2,1),
+                        'c': 'Ap',
+                        'kappa': 1,
+                        'partners': [
+                            {
+                                'mu': 1,
+                                'terms': [{'e': Rational(1,1), 'i': 1, 'k': 2}, {'e': Rational(1,1), 'i': 2, 'k': 1}]
+                            }
+                        ],
+                        'separation': 'exchange-symmetric'
+                    },
+                    {
+                        'N': Rational(2,1),
+                        'c': 'Ap',
+                        'kappa': 2,
+                        'partners': [
+                            {
+                                'mu': 1,
+                                'terms': [
+                                    {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 1, 'k': 2},
+                                    {'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,4))), 'i': 2, 'k': 1}
+                                ]
+                            }
+                        ],
+                        'separation': 'exchange-antisymmetric'
+                    },
+                    {
+                        'N': Rational(2,1),
+                        'c': 'App',
+                        'kappa': 1,
+                        'partners': [
+                            {
+                                'mu': 1,
+                                'terms': [{'e': Rational(1,1), 'i': 1, 'k': 1}, {'e': Rational(1,1), 'i': 2, 'k': 2}]
+                            }
+                        ],
+                        'separation': 'exchange-symmetric, row order'
+                    },
+                    {
+                        'N': Rational(2,1),
+                        'c': 'App',
+                        'kappa': 2,
+                        'partners': [
+                            {
+                                'mu': 1,
+                                'terms': [
+                                    {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 1, 'k': 1},
+                                    {'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,4))), 'i': 2, 'k': 2}
+                                ]
+                            }
+                        ],
+                        'separation': 'exchange-symmetric, row order'
+                    }
+                ]
+            },
+            {
+                'a': 'E3hp',
+                'b': 'E5hp',
+                'couplings': [
+                    {
+                        'N': Rational(1,1),
+                        'c': '1E1p',
+                        'kappa': 1,
+                        'partners': [
+                            {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 2, 'k': 1}]},
+                            {'mu': 2, 'terms': [{'e': Rational(1,1), 'i': 1, 'k': 2}]}
+                        ],
+                        'separation': 'unique'
+                    },
+                    {
+                        'c': '1E1pp',
+                        'kappa': 1,
+                        'phase': '1',
+                        'pointer': 'double/2C3h#/clebsch_gordan/products/43/couplings/0',
+                        'separation': 'unique'
+                    }
+                ]
+            },
+            {
+                'a': 'E5hp',
+                'b': 'E5hp',
+                'couplings': [
+                    {
+                        'N': Rational(2,1),
+                        'c': 'Ap',
+                        'kappa': 1,
+                        'partners': [
+                            {
+                                'mu': 1,
+                                'terms': [
+                                    {'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,3))), 'i': 1, 'k': 2},
+                                    {'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,3))), 'i': 2, 'k': 1}
+                                ]
+                            }
+                        ],
+                        'separation': 'exchange-symmetric'
+                    },
+                    {
+                        'N': Rational(6,1),
+                        'c': 'Ap',
+                        'kappa': 2,
+                        'partners': [
+                            {
+                                'mu': 1,
+                                'terms': [
+                                    {'e': (Rational(2,1) + Rational(1,1)*exp(2*pi*I*Rational(1,3))), 'i': 1, 'k': 2},
+                                    {'e': (Rational(-2,1) + Rational(-1,1)*exp(2*pi*I*Rational(1,3))), 'i': 2, 'k': 1}
+                                ]
+                            }
+                        ],
+                        'separation': 'exchange-antisymmetric'
+                    },
+                    {
+                        'N': Rational(1,1),
+                        'c': '1E1pp',
+                        'kappa': 1,
+                        'partners': [
+                            {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 2, 'k': 2}]},
+                            {
+                                'mu': 2,
+                                'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,3))), 'i': 1, 'k': 1}]
+                            }
+                        ],
+                        'separation': 'unique'
+                    }
+                ]
+            }
+        ]
+    },
+    'corepresentation_table': {
+        'characters': [
+            [
+                Rational(2,1),
+                Rational(-2,1),
+                Rational(1,1),
+                Rational(-1,1),
+                Rational(0,1),
+                (Rational(2,1)*exp(2*pi*I*Rational(1,12)) + Rational(-1,1)*exp(2*pi*I*Rational(3,12))),
+                (Rational(-2,1)*exp(2*pi*I*Rational(1,12)) + Rational(1,1)*exp(2*pi*I*Rational(3,12)))
+            ],
+            [
+                Rational(2,1),
+                Rational(-2,1),
+                Rational(-2,1),
+                Rational(2,1),
+                Rational(0,1),
+                Rational(0,1),
+                Rational(0,1)
+            ],
+            [
+                Rational(2,1),
+                Rational(-2,1),
+                Rational(1,1),
+                Rational(-1,1),
+                Rational(0,1),
+                (Rational(-2,1)*exp(2*pi*I*Rational(1,12)) + Rational(1,1)*exp(2*pi*I*Rational(3,12))),
+                (Rational(2,1)*exp(2*pi*I*Rational(1,12)) + Rational(-1,1)*exp(2*pi*I*Rational(3,12)))
+            ]
+        ],
+        'classes': [
+            ['E'],
+            ['bE'],
+            ['C3', 'C32'],
+            ['bC3', 'bC32'],
+            ['sh', 'bsh'],
+            ['S3', 'S35'],
+            ['bS3', 'bS35']
+        ],
+        'rows': [['E1hp', 'E1hpp'], ['E3hp', 'E3hpp'], ['E5hp', 'E5hpp']]
+    },
+    'corepresentations': [
+        {'case': 'c', 'indicator': 0, 'irrep': 'E1hp', 'partner': 'E1hpp'},
+        {'case': 'c', 'indicator': 0, 'irrep': 'E3hp', 'partner': 'E3hpp'},
+        {'case': 'c', 'indicator': 0, 'irrep': 'E5hp', 'partner': 'E5hpp'}
+    ],
+    'frame': 'magnetic/C6h-C3h#/frame',
+    'fusion': {
+        'corepresentations': ['Ap', '1E1p', 'App', '1E1pp', 'E1hp', 'E3hp', 'E5hp'],
+        'products': [
+            {
+                'a': 'Ap',
+                'b': 'E1hp',
+                'terms': [{'corepresentation': 'E1hp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'Ap',
+                'b': 'E3hp',
+                'terms': [{'corepresentation': 'E3hp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'Ap',
+                'b': 'E5hp',
+                'terms': [{'corepresentation': 'E5hp', 'multiplicity': 1}]
+            },
+            {
+                'a': '1E1p',
+                'b': 'E1hp',
+                'terms': [
+                    {'corepresentation': 'E3hp', 'multiplicity': 1},
+                    {'corepresentation': 'E5hp', 'multiplicity': 1}
+                ]
+            },
+            {
+                'a': '1E1p',
+                'b': 'E3hp',
+                'terms': [
+                    {'corepresentation': 'E1hp', 'multiplicity': 1},
+                    {'corepresentation': 'E5hp', 'multiplicity': 1}
+                ]
+            },
+            {
+                'a': '1E1p',
+                'b': 'E5hp',
+                'terms': [
+                    {'corepresentation': 'E1hp', 'multiplicity': 1},
+                    {'corepresentation': 'E3hp', 'multiplicity': 1}
+                ]
+            },
+            {
+                'a': 'App',
+                'b': 'E1hp',
+                'terms': [{'corepresentation': 'E5hp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'App',
+                'b': 'E3hp',
+                'terms': [{'corepresentation': 'E3hp', 'multiplicity': 1}]
+            },
+            {
+                'a': 'App',
+                'b': 'E5hp',
+                'terms': [{'corepresentation': 'E1hp', 'multiplicity': 1}]
+            },
+            {
+                'a': '1E1pp',
+                'b': 'E1hp',
+                'terms': [
+                    {'corepresentation': 'E1hp', 'multiplicity': 1},
+                    {'corepresentation': 'E3hp', 'multiplicity': 1}
+                ]
+            },
+            {
+                'a': '1E1pp',
+                'b': 'E3hp',
+                'terms': [
+                    {'corepresentation': 'E1hp', 'multiplicity': 1},
+                    {'corepresentation': 'E5hp', 'multiplicity': 1}
+                ]
+            },
+            {
+                'a': '1E1pp',
+                'b': 'E5hp',
+                'terms': [
+                    {'corepresentation': 'E3hp', 'multiplicity': 1},
+                    {'corepresentation': 'E5hp', 'multiplicity': 1}
+                ]
+            },
+            {
+                'a': 'E1hp',
+                'b': 'E1hp',
+                'terms': [
+                    {'corepresentation': 'Ap', 'multiplicity': 2},
+                    {'corepresentation': '1E1pp', 'multiplicity': 1}
+                ]
+            },
+            {
+                'a': 'E1hp',
+                'b': 'E3hp',
+                'terms': [
+                    {'corepresentation': '1E1p', 'multiplicity': 1},
+                    {'corepresentation': '1E1pp', 'multiplicity': 1}
+                ]
+            },
+            {
+                'a': 'E1hp',
+                'b': 'E5hp',
+                'terms': [
+                    {'corepresentation': '1E1p', 'multiplicity': 1},
+                    {'corepresentation': 'App', 'multiplicity': 2}
+                ]
+            },
+            {
+                'a': 'E3hp',
+                'b': 'E3hp',
+                'terms': [
+                    {'corepresentation': 'Ap', 'multiplicity': 2},
+                    {'corepresentation': 'App', 'multiplicity': 2}
+                ]
+            },
+            {
+                'a': 'E3hp',
+                'b': 'E5hp',
+                'terms': [
+                    {'corepresentation': '1E1p', 'multiplicity': 1},
+                    {'corepresentation': '1E1pp', 'multiplicity': 1}
+                ]
+            },
+            {
+                'a': 'E5hp',
+                'b': 'E5hp',
+                'terms': [
+                    {'corepresentation': 'Ap', 'multiplicity': 2},
+                    {'corepresentation': '1E1pp', 'multiplicity': 1}
+                ]
+            }
+        ]
+    },
+    'group': {
+        'G': 'double/2C6h#',
+        'H': 'double/2C3h#',
+        'abstract_type': 'double/2C6h#/group/abstract_type',
+        'centralizer': {'normalizer_index': 2, 'symbol': "2C_infh1'"},
+        'cover_of': 'magnetic/C6h-C3h#',
+        'gap_smallgroup_id': 'double/2C6h#/group/gap_smallgroup_id',
+        'hermann_mauguin': "^d6'/m",
+        'magnetic_type': 'III',
+        'node': 'n14',
+        'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "2D_infh1'"},
+        'symbol': '2C_6h(C_3h)'
+    },
+    'representative': 2,
+    'schema': 'point-group-atlas/magnetic-double/group/1',
+    'signs': [
+        {'class': 'E', 'elements': [0], 'sign': 1},
+        {'class': 'bE', 'elements': [1], 'sign': 1},
+        {'class': 'C6', 'elements': [2], 'sign': -1},
+        {'class': 'bC6', 'elements': [3], 'sign': -1},
+        {'class': 'C3', 'elements': [4], 'sign': 1},
+        {'class': 'bC3', 'elements': [5], 'sign': 1},
+        {'class': 'C2', 'elements': [6], 'sign': -1},
+        {'class': 'bC2', 'elements': [7], 'sign': -1},
+        {'class': 'C32', 'elements': [8], 'sign': 1},
+        {'class': 'bC32', 'elements': [9], 'sign': 1},
+        {'class': 'C65', 'elements': [10], 'sign': -1},
+        {'class': 'bC65', 'elements': [11], 'sign': -1},
+        {'class': 'i', 'elements': [12], 'sign': -1},
+        {'class': 'bi', 'elements': [13], 'sign': -1},
+        {'class': 'sh', 'elements': [14], 'sign': 1},
+        {'class': 'bsh', 'elements': [15], 'sign': 1},
+        {'class': 'S6', 'elements': [16], 'sign': -1},
+        {'class': 'bS6', 'elements': [17], 'sign': -1},
+        {'class': 'S3', 'elements': [18], 'sign': 1},
+        {'class': 'bS3', 'elements': [19], 'sign': 1},
+        {'class': 'S35', 'elements': [20], 'sign': 1},
+        {'class': 'bS35', 'elements': [21], 'sign': 1},
+        {'class': 'S65', 'elements': [22], 'sign': -1},
+        {'class': 'bS65', 'elements': [23], 'sign': -1}
+    ],
+    'splitting': [
+        {'irrep': '1E1hg', 'terms': [{'corepresentation': 'E1hp', 'multiplicity': 1}]},
+        {'irrep': '1E3hg', 'terms': [{'corepresentation': 'E3hp', 'multiplicity': 1}]},
+        {'irrep': '1E5hg', 'terms': [{'corepresentation': 'E5hp', 'multiplicity': 1}]},
+        {'irrep': '1E1hu', 'terms': [{'corepresentation': 'E5hp', 'multiplicity': 1}]},
+        {'irrep': '1E3hu', 'terms': [{'corepresentation': 'E3hp', 'multiplicity': 1}]},
+        {'irrep': '1E5hu', 'terms': [{'corepresentation': 'E1hp', 'multiplicity': 1}]}
+    ],
+    'subduction_corepresentations': {
+        'g': [
+            {'E1hp': 1, 'E3hp': 0, 'E5hp': 0},
+            {'E1hp': 1, 'E3hp': 1, 'E5hp': 0},
+            {'E1hp': 1, 'E3hp': 1, 'E5hp': 1},
+            {'E1hp': 1, 'E3hp': 1, 'E5hp': 2},
+            {'E1hp': 1, 'E3hp': 2, 'E5hp': 2},
+            {'E1hp': 2, 'E3hp': 2, 'E5hp': 2},
+            {'E1hp': 3, 'E3hp': 2, 'E5hp': 2}
+        ],
+        'twoJ_max': 13,
+        'u': [
+            {'E1hp': 0, 'E3hp': 0, 'E5hp': 1},
+            {'E1hp': 0, 'E3hp': 1, 'E5hp': 1},
+            {'E1hp': 1, 'E3hp': 1, 'E5hp': 1},
+            {'E1hp': 2, 'E3hp': 1, 'E5hp': 1},
+            {'E1hp': 2, 'E3hp': 2, 'E5hp': 1},
+            {'E1hp': 2, 'E3hp': 2, 'E5hp': 2},
+            {'E1hp': 2, 'E3hp': 2, 'E5hp': 3}
+        ]
+    },
+    'subgroup_lattice': {
+        'lattice': 'magnetic/C6h-C3h#/subgroup_lattice',
+        'nodes': [
+            {
+                'centralizer': 'n15',
+                'class_size': 1,
+                'covers': [],
+                'id': 'n00',
+                'kind': 'section',
+                'magnetic_type': 'I',
+                'node': 'n00',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 1,
+                'record': 'double/C1#',
+                'symbol': 'C_1'
+            },
+            {
+                'centralizer': 'n15',
+                'class_size': 1,
+                'covers': ['n00'],
+                'id': 'n01',
+                'kind': 'preimage',
+                'magnetic_type': 'I',
+                'node': 'n00',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 2,
+                'record': 'double/2C1#',
+                'symbol': '2C_1'
+            },
+            {
+                'centralizer': 'n15',
+                'class_size': 1,
+                'covers': ['n00'],
+                'id': 'n02',
+                'kind': 'section',
+                'magnetic_type': 'III',
+                'node': 'n01',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 2,
+                'record': 'magnetic-double/C2-C1#',
+                'symbol': 'C_2(C_1)'
+            },
+            {
+                'centralizer': 'n15',
+                'class_size': 1,
+                'covers': ['n00'],
+                'id': 'n03',
+                'kind': 'section',
+                'magnetic_type': 'III',
+                'node': 'n01',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 2,
+                'record': 'magnetic-double/C2-C1#',
+                'symbol': 'C_2(C_1)'
+            },
+            {
+                'centralizer': 'n15',
+                'class_size': 1,
+                'covers': ['n00'],
+                'id': 'n04',
+                'kind': 'section',
+                'magnetic_type': 'I',
+                'node': 'n04',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 3,
+                'record': 'double/C3#',
+                'symbol': 'C_3'
+            },
+            {
+                'centralizer': 'n15',
+                'class_size': 1,
+                'covers': ['n01', 'n02', 'n03'],
+                'id': 'n05',
+                'kind': 'preimage',
+                'magnetic_type': 'III',
+                'node': 'n01',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 4,
+                'record': 'magnetic-double/2C2-C1#',
+                'symbol': '2C_2(C_1)'
+            },
+            {
+                'centralizer': 'n15',
+                'class_size': 1,
+                'covers': ['n01'],
+                'id': 'n06',
+                'kind': 'preimage',
+                'magnetic_type': 'III',
+                'node': 'n02',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 4,
+                'record': 'magnetic-double/2S2-C1#',
+                'symbol': '2S_2(C_1)'
+            },
+            {
+                'centralizer': 'n15',
+                'class_size': 1,
+                'covers': ['n01'],
+                'id': 'n07',
+                'kind': 'preimage',
+                'magnetic_type': 'I',
+                'node': 'n03',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 4,
+                'record': 'double/2C1v#',
+                'symbol': '2C_1v'
+            },
+            {
+                'centralizer': 'n15',
+                'class_size': 1,
+                'covers': ['n01', 'n04'],
+                'id': 'n08',
+                'kind': 'preimage',
+                'magnetic_type': 'I',
+                'node': 'n04',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 6,
+                'record': 'double/2C3#',
+                'symbol': '2C_3'
+            },
+            {
+                'centralizer': 'n15',
+                'class_size': 1,
+                'covers': ['n03', 'n04'],
+                'id': 'n09',
+                'kind': 'section',
+                'magnetic_type': 'III',
+                'node': 'n06',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 6,
+                'record': 'magnetic-double/C6-C3#',
+                'symbol': 'C_6(C_3)'
+            },
+            {
+                'centralizer': 'n15',
+                'class_size': 1,
+                'covers': ['n02', 'n04'],
+                'id': 'n10',
+                'kind': 'section',
+                'magnetic_type': 'III',
+                'node': 'n06',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 6,
+                'record': 'magnetic-double/C6-C3#',
+                'symbol': 'C_6(C_3)'
+            },
+            {
+                'centralizer': 'n15',
+                'class_size': 1,
+                'covers': ['n05', 'n06', 'n07'],
+                'id': 'n11',
+                'kind': 'preimage',
+                'magnetic_type': 'III',
+                'node': 'n05',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 8,
+                'record': 'magnetic-double/2C2h-C1v#',
+                'symbol': '2C_2h(C_1v)'
+            },
+            {
+                'centralizer': 'n15',
+                'class_size': 1,
+                'covers': ['n05', 'n08', 'n09', 'n10'],
+                'id': 'n12',
+                'kind': 'preimage',
+                'magnetic_type': 'III',
+                'node': 'n06',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 12,
+                'record': 'magnetic-double/2C6-C3#',
+                'symbol': '2C_6(C_3)'
+            },
+            {
+                'centralizer': 'n15',
+                'class_size': 1,
+                'covers': ['n06', 'n08'],
+                'id': 'n13',
+                'kind': 'preimage',
+                'magnetic_type': 'III',
+                'node': 'n07',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 12,
+                'record': 'magnetic-double/2S6-C3#',
+                'symbol': '2S_6(C_3)'
+            },
+            {
+                'centralizer': 'n15',
+                'class_size': 1,
+                'covers': ['n07', 'n08'],
+                'id': 'n14',
+                'kind': 'preimage',
+                'magnetic_type': 'I',
+                'node': 'n08',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 12,
+                'record': 'double/2C3h#',
+                'symbol': '2C_3h'
+            },
+            {
+                'centralizer': 'n15',
+                'class_size': 1,
+                'covers': ['n11', 'n12', 'n13', 'n14'],
+                'id': 'n15',
+                'kind': 'preimage',
+                'magnetic_type': 'III',
+                'node': 'n09',
+                'normal': True,
+                'normalizer': 'n15',
+                'order': 24,
+                'record': 'magnetic-double/2C6h-C3h#',
+                'symbol': '2C_6h(C_3h)'
+            }
+        ]
+    },
+    'symmetrized_powers': [
+        {
+            'antisymmetrized_square': [{'corepresentation': 'Ap', 'multiplicity': 1}],
+            'corepresentation': 'E1hp',
+            'symmetrized_cube': [
+                {'corepresentation': 'E1hp', 'multiplicity': 1},
+                {'corepresentation': 'E3hp', 'multiplicity': 1}
+            ],
+            'symmetrized_square': [
+                {'corepresentation': 'Ap', 'multiplicity': 1},
+                {'corepresentation': '1E1pp', 'multiplicity': 1}
+            ]
+        },
+        {
+            'antisymmetrized_square': [{'corepresentation': 'Ap', 'multiplicity': 1}],
+            'corepresentation': 'E3hp',
+            'symmetrized_cube': [{'corepresentation': 'E3hp', 'multiplicity': 2}],
+            'symmetrized_square': [
+                {'corepresentation': 'Ap', 'multiplicity': 1},
+                {'corepresentation': 'App', 'multiplicity': 2}
+            ]
+        },
+        {
+            'antisymmetrized_square': [{'corepresentation': 'Ap', 'multiplicity': 1}],
+            'corepresentation': 'E5hp',
+            'symmetrized_cube': [
+                {'corepresentation': 'E3hp', 'multiplicity': 1},
+                {'corepresentation': 'E5hp', 'multiplicity': 1}
+            ],
+            'symmetrized_square': [
+                {'corepresentation': 'Ap', 'multiplicity': 1},
+                {'corepresentation': '1E1pp', 'multiplicity': 1}
+            ]
+        }
+    ],
+    'unitary_irreps': 'double/2C3h#/character_table/irreps',
+    'vector_corepresentations': 'magnetic/C6h-C3h#/corepresentations',
+    'vector_products': 'magnetic/C6h-C3h#/fusion'
+}

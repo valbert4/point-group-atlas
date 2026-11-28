@@ -125,6 +125,7 @@ o3md = <|
     "rows" -> {{"1E1h", "2E1h"}}
   |>,
   "corepresentations" -> {<|"case" -> "c", "indicator" -> 0, "irrep" -> "1E1h", "partner" -> "2E1h"|>},
+  "frame" -> "magnetic/C4-C2#/frame",
   "fusion" -> <|
     "corepresentations" -> {"A", "B", "1E1h"},
     "products" -> {

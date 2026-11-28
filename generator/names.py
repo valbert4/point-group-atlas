@@ -338,26 +338,19 @@ def halves(G):
 MAGNETIC_FINITE = tuple(G + "-" + h for G in FINITE for h in ("1p",) + halves(G))
 MAGNETIC_CONTINUOUS = tuple(G + "-" + h for G in CONTINUOUS for h in ("1p",) + halves(G))
 MAGNETIC_NAMES = MAGNETIC_FINITE + MAGNETIC_CONTINUOUS
-# Magnetic double: the preimage 2<M> of each record M of Magnetic, and one section record for each class of the sections
-# over the groups of magnetic type III with H = C_n or S_2n, n odd (magnetic-double/CONVENTIONS.md section 47), named by
-# its magnetic name, the second class over S_2n with b appended; none over the N = 1 aliases, whose classes are another
-# record's.  The catalogue holds so far these preimages and sections, each in the catalogue's order: the preimages of 19
-# records of Magnetic, of the groups whose corepresentations the earlier tables of the Pin+ groups give, of the two groups
-# with a spinor corepresentation of case (b), and 2C2h-S2, under its sections.
-MAGNETIC_DOUBLE_PILOT = frozenset([
-    "2C3v-1p", "2C3v-C3", "2D2h-1p", "2D2h-C2h", "2D2h-C2v", "2D2h-D2", "2D4h-1p", "2D4h-C4h", "2D4h-D4",
-    "2D4h-C4v", "2D4h-D2h", "2D4h-D2d", "2Oh-1p", "2Oh-O", "2Oh-Th", "2Oh-Td", "2C4-C2", "2C4h-C2h", "2Th-T",
-    "2C1-1p", "2C2-C1", "2D3-C3", "2D4-C4", "2D4-D2", "2C6-C3", "2C3-1p", "2D6-D3", "2O-T", "2O-1p",
-    "2S2-C1", "2S6-C3", "2C2h-S2",
-    "C2-C1", "C3v-C3", "C2h-S2", "C2h-S2b"])
+# Magnetic double: the preimage 2<M> of each finite record M of Magnetic, and one section record for each class of the
+# sections over the groups of magnetic type III with H = C_n or S_2n, n odd (magnetic-double/CONVENTIONS.md section 47),
+# named by its magnetic name, the second class over S_2n with b appended; a setting of its own (C1h, D1, D1d) has its own
+# records, as in Magnetic.  Each preimage is followed by its sections, in the catalogue's order.
 
 
 def magnetic_double_sections(m):
     """The section records over the record m of Magnetic (magnetic-double/CONVENTIONS.md section 47): [m] over a group
     G(C_n) with n odd whose G holds no inversion, [m, mb] over a group G(S_2n) with n odd (the inversion of S_2n lifted to
-    (i, 0) or to (i, 1)); none over a group of magnetic type II, an N = 1 alias or any other group."""
+    (i, 0) or to (i, 1)); none over a group of magnetic type II or any other group.  A setting of its own (C1h, D1, D1d
+    beside C1v, C2, C2h) has its own records, as Magnetic gives it its own record."""
     g, _, h = m.partition("-")
-    if h == "1p" or g in CLASS_RECORD or g in CONTINUOUS or h not in SECTION_GROUPS:
+    if h == "1p" or g in CONTINUOUS or h not in SECTION_GROUPS:
         return []
     if h.startswith("S"):
         return [m, m + "b"]
@@ -374,7 +367,7 @@ def has_inversion(g):
 
 
 MAGNETIC_DOUBLE_FINITE = tuple(x for m in MAGNETIC_FINITE for x in ["2" + m] + magnetic_double_sections(m))
-MAGNETIC_DOUBLE_NAMES = tuple(x for x in MAGNETIC_DOUBLE_FINITE if x in MAGNETIC_DOUBLE_PILOT)
+MAGNETIC_DOUBLE_NAMES = MAGNETIC_DOUBLE_FINITE
 MAGNETIC_DOUBLE_PREIMAGES = tuple(x for x in MAGNETIC_DOUBLE_NAMES if x.startswith("2"))
 
 

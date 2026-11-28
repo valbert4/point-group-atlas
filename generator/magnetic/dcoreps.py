@@ -32,6 +32,77 @@ def magnetic_record(stem):
     return serialize.read_json(names.catalogue_path("magnetic", "%s/%s.json" % (names.RECORDS_DIR, stem)))
 
 
+# ---------------------------------------------------------------- 2H carried into 2G by the frame (section 40.4)
+_PAULI = ([[0, 1], [1, 0]], [[0, -1j], [1j, 0]], [[1, 0], [0, -1]])
+
+
+def _mm(A, B):
+    return [[sum(A[i][k] * B[k][j] for k in range(2)) for j in range(2)] for i in range(2)]
+
+
+def _dagger(A):
+    return [[A[j][i].conjugate() for j in range(2)] for i in range(2)]
+
+
+def _rotation(U):
+    """The rotation R_ij = tr(s_i U s_j U^+) / 2 of an SU(2) matrix (floating point)."""
+    Ud = _dagger(U)
+    return [[(0.5 * sum(_mm(_mm(_mm(_PAULI[i], U), _PAULI[j]), Ud)[k][k] for k in range(2))).real
+             for j in range(3)] for i in range(3)]
+
+
+def _near(A, B, tol=1e-9):
+    return all(abs(A[i][j] - B[i][j]) < tol for i in range(len(A)) for j in range(len(A[0])))
+
+
+def _lift(R):
+    """An SU(2) matrix V with _rotation(V) = R (either sign), from the quaternion of the rotation R."""
+    w = max(0.0, 1 + R[0][0] + R[1][1] + R[2][2]) ** 0.5 / 2
+    if w > 1e-6:
+        x, y, z = (R[2][1] - R[1][2]) / (4 * w), (R[0][2] - R[2][0]) / (4 * w), (R[1][0] - R[0][1]) / (4 * w)
+    else:
+        k = max(range(3), key=lambda i: R[i][i])
+        col = [(R[i][k] + (1 if i == k else 0)) / 2 for i in range(3)]
+        x, y, z = (c / col[k] ** 0.5 for c in col)
+    for sign in (1, -1):
+        V = [[w - 1j * sign * z, -1j * sign * x - sign * y], [-1j * sign * x + sign * y, w + 1j * sign * z]]
+        if _near(_rotation(V), R):
+            return V
+    raise AssertionError("no lift of the frame")
+
+
+def transported(frame, G, H, phi_node, m):
+    """The monomorphism 2H -> 2G of section 40.4, as indices: the element h of 2H, of SU(2) matrix U(h) and parity p(h)
+    in volume II's record, goes to the element of 2G of matrix U_F U(h) U_F^-1 and parity p(h), U_F a lift of the frame F
+    of volume III's record of M.  Volume II's matrices cover volume I's as P(g) = R(conj U(g)), R the rotation of an SU(2)
+    matrix, so U_F = conj V with R(V) = F.  It covers volume I's monomorphism, as the node's (phi_node) does, and differs
+    from it at most by E-bar on some elements; floating point tells the two lifts apart, and the map must then be a
+    monomorphism onto the node's elements, or this function raises."""
+    F = [[PT.exact(x).to_float().real for x in row] for row in frame]
+    UF = [[v.conjugate() for v in row] for row in _lift(F)]
+    UFd = _dagger(UF)
+    mats = lambda P: [[[PT.exact(x).to_float() for x in row] for row in it["matrix"]] for it in P.items]
+    UG, UH = mats(G), mats(H)
+    phi = []
+    for x in range(H.n):
+        T = _mm(_mm(UF, UH[x]), UFd)
+        y = phi_node[x]
+        partner = G.mt[G.z][y]
+        if G.items[y]["parity"] != H.items[x]["parity"]:
+            raise AssertionError("%s: the node's image of element %d of 2H has another parity" % (m, x))
+        if _near(UG[y], T):
+            phi.append(y)
+        elif _near(UG[partner], T):
+            phi.append(partner)
+        else:
+            raise AssertionError("%s: the frame does not carry element %d of 2H to the node's image" % (m, x))
+    if sorted(phi) != sorted(phi_node):
+        raise AssertionError("%s: the transported elements of 2H are not the node's" % m)
+    if any(phi[H.mt[x][y]] != G.mt[phi[x]][phi[y]] for x in range(H.n) for y in range(H.n)):
+        raise AssertionError("%s: the transported map of 2H is no homomorphism" % m)
+    return phi
+
+
 class MagneticDouble:
     """The group 2M of the record 2<M>: 2G and 2H (Dpoint), phi (2H's index -> 2G's), the labels of the antiunitary
     elements, the representative a (a label of 2G), the conjugation, a^2 and the squares of the antiunitary elements as
@@ -63,10 +134,11 @@ class MagneticDouble:
             raise AssertionError("%s: the node %s of 2G is of class %s" % (m, self.node,
                                                                         self.G.emb[self.node]["subgroup"]["double_class"]))
         self.H = DP.point("2" + hstem)
-        self.phi = self.G.node_map(self.node)
-        if any(self.phi[x] // 2 != phi1[x // 2] or self.G.base[self.phi[x]] != phi1[self.H.base[x]]
+        self.phi_node = self.G.node_map(self.node)
+        if any(self.phi_node[x] // 2 != phi1[x // 2] or self.G.base[self.phi_node[x]] != phi1[self.H.base[x]]
                for x in range(self.H.n)):
             raise AssertionError("%s: the monomorphism of 2H does not cover volume I's" % m)
+        self.phi = transported(self.M3["frame"]["matrix"], self.G, self.H, self.phi_node, m)
         self.inv_phi = {x: i for i, x in enumerate(self.phi)}
         self.coset = [x for x in range(self.G.n) if x not in self.inv_phi]
         G = self.G

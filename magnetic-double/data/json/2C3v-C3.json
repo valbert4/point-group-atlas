@@ -523,6 +523,7 @@
       "irrep": "2E1h"
     }
   ],
+  "frame": "magnetic/C3v-C3#/frame",
   "fusion": {
     "corepresentations": [
       "A",
@@ -906,10 +907,7 @@
         "normal": false,
         "normalizer": "n05",
         "order": 2,
-        "record": {
-          "reason": "outside-the-catalogue",
-          "value": null
-        },
+        "record": "magnetic-double/C1v-C1#",
         "symbol": "C_1v(C_1)"
       },
       {
@@ -925,10 +923,7 @@
         "normal": false,
         "normalizer": "n05",
         "order": 2,
-        "record": {
-          "reason": "outside-the-catalogue",
-          "value": null
-        },
+        "record": "magnetic-double/C1v-C1#",
         "symbol": "C_1v(C_1)"
       },
       {
@@ -962,10 +957,7 @@
         "normal": false,
         "normalizer": "n05",
         "order": 4,
-        "record": {
-          "reason": "outside-the-catalogue",
-          "value": null
-        },
+        "record": "magnetic-double/2C1v-C1#",
         "symbol": "2C_1v(C_1)"
       },
       {

@@ -147,6 +147,7 @@ o3md := rec(
       ("irrep") := "A1hu"
     )
   ],
+  ("frame") := "magnetic/C2h-S2#/frame",
   ("fusion") := rec(
     ("corepresentations") := [ "Ag", "Au", "A1hg", "A1hu" ],
     ("products") := [
@@ -344,7 +345,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n15",
         ("order") := 2,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/C1v-C1#",
         ("symbol") := "C_1v(C_1)"
       ),
       rec(
@@ -358,7 +359,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n15",
         ("order") := 2,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/C1v-C1#",
         ("symbol") := "C_1v(C_1)"
       ),
       rec(
@@ -400,7 +401,7 @@ o3md := rec(
         ("normal") := true,
         ("normalizer") := "n15",
         ("order") := 4,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C1v-C1#",
         ("symbol") := "2C_1v(C_1)"
       ),
       rec(

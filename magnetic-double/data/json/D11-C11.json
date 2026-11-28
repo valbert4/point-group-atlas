@@ -1,0 +1,45 @@
+{
+  "elements": {
+    "count": 22,
+    "lift_bits": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "group": {
+    "centralizer": {
+      "normalizer_index": 22,
+      "symbol": "2C_i1'"
+    },
+    "hermann_mauguin": "112'",
+    "image": "magnetic/D11-C11#",
+    "magnetic_type": "III",
+    "normalizer": {
+      "index": 8,
+      "symbol": "2D_11d1'"
+    },
+    "section_of": "magnetic-double/2D11-C11#",
+    "symbol": "D_11(C_11)"
+  },
+  "schema": "point-group-atlas/magnetic-double/section/1"
+}

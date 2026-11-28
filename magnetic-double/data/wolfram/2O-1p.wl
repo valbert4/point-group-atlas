@@ -919,7 +919,7 @@ o3md = <|
         "normal" -> False,
         "normalizer" -> "n33",
         "order" -> 6,
-        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "record" -> "magnetic-double/D3-C3#",
         "symbol" -> "D_3(C_3)"
       |>,
       <|
@@ -933,7 +933,7 @@ o3md = <|
         "normal" -> False,
         "normalizer" -> "n33",
         "order" -> 6,
-        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "record" -> "magnetic-double/D3-C3#",
         "symbol" -> "D_3(C_3)"
       |>,
       <|
@@ -989,7 +989,7 @@ o3md = <|
         "normal" -> False,
         "normalizer" -> "n34",
         "order" -> 8,
-        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "record" -> "magnetic-double/2C2-1p#",
         "symbol" -> "2C_21'"
       |>,
       <|
@@ -1003,7 +1003,7 @@ o3md = <|
         "normal" -> False,
         "normalizer" -> "n28",
         "order" -> 8,
-        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "record" -> "magnetic-double/2C2-1p#",
         "symbol" -> "2C_21'"
       |>,
       <|
@@ -1031,7 +1031,7 @@ o3md = <|
         "normal" -> False,
         "normalizer" -> "n34",
         "order" -> 8,
-        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "record" -> "magnetic-double/2D2-C2#",
         "symbol" -> "2D_2(C_2)"
       |>,
       <|
@@ -1045,7 +1045,7 @@ o3md = <|
         "normal" -> False,
         "normalizer" -> "n34",
         "order" -> 8,
-        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "record" -> "magnetic-double/2D2-C2#",
         "symbol" -> "2D_2(C_2)"
       |>,
       <|
@@ -1059,7 +1059,7 @@ o3md = <|
         "normal" -> False,
         "normalizer" -> "n28",
         "order" -> 8,
-        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "record" -> "magnetic-double/2D2-C2#",
         "symbol" -> "2D_2(C_2)"
       |>,
       <|
@@ -1129,7 +1129,7 @@ o3md = <|
         "normal" -> False,
         "normalizer" -> "n34",
         "order" -> 16,
-        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "record" -> "magnetic-double/2C4-1p#",
         "symbol" -> "2C_41'"
       |>,
       <|
@@ -1143,7 +1143,7 @@ o3md = <|
         "normal" -> True,
         "normalizer" -> "n38",
         "order" -> 16,
-        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "record" -> "magnetic-double/2D2-1p#",
         "symbol" -> "2D_21'"
       |>,
       <|
@@ -1157,7 +1157,7 @@ o3md = <|
         "normal" -> False,
         "normalizer" -> "n34",
         "order" -> 16,
-        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "record" -> "magnetic-double/2D2-1p#",
         "symbol" -> "2D_21'"
       |>,
       <|
@@ -1227,7 +1227,7 @@ o3md = <|
         "normal" -> False,
         "normalizer" -> "n33",
         "order" -> 24,
-        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "record" -> "magnetic-double/2D3-1p#",
         "symbol" -> "2D_31'"
       |>,
       <|
@@ -1241,7 +1241,7 @@ o3md = <|
         "normal" -> False,
         "normalizer" -> "n34",
         "order" -> 32,
-        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "record" -> "magnetic-double/2D4-1p#",
         "symbol" -> "2D_41'"
       |>,
       <|
@@ -1269,7 +1269,7 @@ o3md = <|
         "normal" -> True,
         "normalizer" -> "n38",
         "order" -> 48,
-        "record" -> <|"reason" -> "outside-the-catalogue", "value" -> Null|>,
+        "record" -> "magnetic-double/2T-1p#",
         "symbol" -> "2T1'"
       |>,
       <|

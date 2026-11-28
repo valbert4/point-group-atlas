@@ -148,6 +148,7 @@ o3md = {
             'irrep': 'E1h'
         }
     ],
+    'frame': 'magnetic/D2h-C2v#/frame',
     'fusion': {
         'corepresentations': ['A1', 'A2', 'B1', 'B2', 'E1h'],
         'products': [
@@ -273,7 +274,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n13',
                 'order': 2,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/C1v-C1#',
                 'symbol': 'C_1v(C_1)'
             },
             {
@@ -343,7 +344,7 @@ o3md = {
                 'normal': True,
                 'normalizer': 'n19',
                 'order': 4,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2C1v-C1#',
                 'symbol': '2C_1v(C_1)'
             },
             {
@@ -385,7 +386,7 @@ o3md = {
                 'normal': True,
                 'normalizer': 'n19',
                 'order': 8,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2D2-C2#',
                 'symbol': '2D_2(C_2)'
             },
             {
@@ -399,7 +400,7 @@ o3md = {
                 'normal': True,
                 'normalizer': 'n19',
                 'order': 8,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2C2h-C2#',
                 'symbol': '2C_2h(C_2)'
             },
             {
@@ -427,7 +428,7 @@ o3md = {
                 'normal': True,
                 'normalizer': 'n19',
                 'order': 8,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2C2h-C1v#',
                 'symbol': '2C_2h(C_1v)'
             },
             {
@@ -441,7 +442,7 @@ o3md = {
                 'normal': True,
                 'normalizer': 'n19',
                 'order': 8,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2C2v-C1v#',
                 'symbol': '2C_2v(C_1v)'
             },
             {
@@ -455,7 +456,7 @@ o3md = {
                 'normal': True,
                 'normalizer': 'n19',
                 'order': 8,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2C2h-C1v#',
                 'symbol': '2C_2h(C_1v)'
             },
             {
@@ -469,7 +470,7 @@ o3md = {
                 'normal': True,
                 'normalizer': 'n19',
                 'order': 8,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2C2v-C1v#',
                 'symbol': '2C_2v(C_1v)'
             },
             {

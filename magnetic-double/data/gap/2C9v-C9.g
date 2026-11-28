@@ -1,0 +1,3096 @@
+# 2C9v-C9 (2C_9v(C_9)): data/json/2C9v-C9.json as a GAP record.
+# Matrices of elements act on row vectors, a product of elements applies its left factor first, and a corepresentation is written in the order of operators (CONVENTIONS.md, sections 4.3 and 42.2).
+o3md := rec(
+  ("antiunitary_classes") := [
+    rec(
+      ("ambivalent") := true,
+      ("class") := "sv",
+      ("element_order") := 2,
+      ("inverse_class") := "sv",
+      ("power_map") := "E"
+    ),
+    rec(
+      ("ambivalent") := true,
+      ("class") := "bsv",
+      ("element_order") := 2,
+      ("inverse_class") := "bsv",
+      ("power_map") := "E"
+    )
+  ],
+  ("clebsch_gordan") := rec(
+    ("corepresentations") := [
+      "A",
+      "1E1",
+      "2E1",
+      "1E2",
+      "2E2",
+      "1E3",
+      "2E3",
+      "1E4",
+      "2E4",
+      "A9h",
+      "1E1h",
+      "2E1h",
+      "1E3h",
+      "2E3h",
+      "1E5h",
+      "2E5h",
+      "1E7h",
+      "2E7h"
+    ],
+    ("kind") := "table",
+    ("products") := [
+      rec(
+        ("a") := "A",
+        ("b") := "A9h",
+        ("couplings") := [
+          rec(
+            ("c") := "A9h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/0/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "A",
+        ("b") := "1E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E1h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/1/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "A",
+        ("b") := "2E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E1h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/2/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "A",
+        ("b") := "1E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E3h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/3/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "A",
+        ("b") := "2E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E3h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/4/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "A",
+        ("b") := "1E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E5h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/5/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "A",
+        ("b") := "2E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E5h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/6/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "A",
+        ("b") := "1E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E7h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/7/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "A",
+        ("b") := "2E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E7h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/8/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E1",
+        ("b") := "A9h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E7h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/9/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E1",
+        ("b") := "1E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E3h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/10/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E1",
+        ("b") := "2E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E1h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/11/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E1",
+        ("b") := "1E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E5h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/12/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E1",
+        ("b") := "2E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E1h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/13/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E1",
+        ("b") := "1E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E7h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/14/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E1",
+        ("b") := "2E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E3h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/15/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E1",
+        ("b") := "1E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "A9h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/16/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E1",
+        ("b") := "2E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E5h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/17/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E1",
+        ("b") := "A9h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E7h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/18/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E1",
+        ("b") := "1E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E1h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/19/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E1",
+        ("b") := "2E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E3h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/20/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E1",
+        ("b") := "1E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E1h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/21/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E1",
+        ("b") := "2E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E5h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/22/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E1",
+        ("b") := "1E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E3h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/23/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E1",
+        ("b") := "2E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E7h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/24/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E1",
+        ("b") := "1E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E5h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/25/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E1",
+        ("b") := "2E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "A9h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/26/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E2",
+        ("b") := "A9h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E5h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/27/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E2",
+        ("b") := "1E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E5h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/28/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E2",
+        ("b") := "2E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E3h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/29/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E2",
+        ("b") := "1E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E7h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/30/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E2",
+        ("b") := "2E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E1h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/31/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E2",
+        ("b") := "1E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "A9h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/32/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E2",
+        ("b") := "2E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E1h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/33/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E2",
+        ("b") := "1E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E7h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/34/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E2",
+        ("b") := "2E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E3h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/35/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E2",
+        ("b") := "A9h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E5h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/36/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E2",
+        ("b") := "1E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E3h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/37/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E2",
+        ("b") := "2E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E5h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/38/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E2",
+        ("b") := "1E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E1h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/39/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E2",
+        ("b") := "2E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E7h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/40/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E2",
+        ("b") := "1E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E1h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/41/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E2",
+        ("b") := "2E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "A9h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/42/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E2",
+        ("b") := "1E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E3h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/43/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E2",
+        ("b") := "2E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E7h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/44/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E3",
+        ("b") := "A9h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E3h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/45/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E3",
+        ("b") := "1E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E7h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/46/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E3",
+        ("b") := "2E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E5h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/47/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E3",
+        ("b") := "1E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "A9h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/48/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E3",
+        ("b") := "2E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E3h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/49/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E3",
+        ("b") := "1E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E7h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/50/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E3",
+        ("b") := "2E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E1h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/51/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E3",
+        ("b") := "1E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E5h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/52/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E3",
+        ("b") := "2E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E1h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/53/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E3",
+        ("b") := "A9h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E3h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/54/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E3",
+        ("b") := "1E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E5h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/55/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E3",
+        ("b") := "2E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E7h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/56/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E3",
+        ("b") := "1E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E3h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/57/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E3",
+        ("b") := "2E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "A9h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/58/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E3",
+        ("b") := "1E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E1h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/59/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E3",
+        ("b") := "2E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E7h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/60/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E3",
+        ("b") := "1E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E1h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/61/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E3",
+        ("b") := "2E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E5h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/62/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E4",
+        ("b") := "A9h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E1h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/63/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E4",
+        ("b") := "1E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "A9h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/64/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E4",
+        ("b") := "2E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E7h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/65/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E4",
+        ("b") := "1E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E7h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/66/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E4",
+        ("b") := "2E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E5h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/67/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E4",
+        ("b") := "1E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E5h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/68/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E4",
+        ("b") := "2E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E3h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/69/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E4",
+        ("b") := "1E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E3h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/70/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E4",
+        ("b") := "2E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E1h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/71/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E4",
+        ("b") := "A9h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E1h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/72/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E4",
+        ("b") := "1E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E7h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/73/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E4",
+        ("b") := "2E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "A9h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/74/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E4",
+        ("b") := "1E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E5h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/75/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E4",
+        ("b") := "2E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E7h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/76/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E4",
+        ("b") := "1E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E3h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/77/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E4",
+        ("b") := "2E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E5h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/78/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E4",
+        ("b") := "1E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E1h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/79/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E4",
+        ("b") := "2E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E3h",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/80/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "A9h",
+        ("b") := "A9h",
+        ("couplings") := [
+          rec(
+            ("c") := "A",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/81/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "A9h",
+        ("b") := "1E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E4",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/82/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "A9h",
+        ("b") := "2E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E4",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/83/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "A9h",
+        ("b") := "1E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E3",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/84/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "A9h",
+        ("b") := "2E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E3",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/85/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "A9h",
+        ("b") := "1E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E2",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/86/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "A9h",
+        ("b") := "2E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E2",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/87/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "A9h",
+        ("b") := "1E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E1",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/88/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "A9h",
+        ("b") := "2E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E1",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/89/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E1h",
+        ("b") := "1E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E1",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/90/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E1h",
+        ("b") := "2E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "A",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/91/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E1h",
+        ("b") := "1E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E2",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/92/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E1h",
+        ("b") := "2E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E1",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/93/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E1h",
+        ("b") := "1E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E3",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/94/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E1h",
+        ("b") := "2E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E2",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/95/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E1h",
+        ("b") := "1E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E4",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/96/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E1h",
+        ("b") := "2E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E3",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/97/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E1h",
+        ("b") := "2E1h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E1",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/98/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E1h",
+        ("b") := "1E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E1",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/99/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E1h",
+        ("b") := "2E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E2",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/100/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E1h",
+        ("b") := "1E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E2",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/101/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E1h",
+        ("b") := "2E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E3",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/102/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E1h",
+        ("b") := "1E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E3",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/103/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E1h",
+        ("b") := "2E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E4",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/104/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E3h",
+        ("b") := "1E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E3",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/105/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E3h",
+        ("b") := "2E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "A",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/106/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E3h",
+        ("b") := "1E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E4",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/107/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E3h",
+        ("b") := "2E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E1",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/108/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E3h",
+        ("b") := "1E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E4",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/109/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E3h",
+        ("b") := "2E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E2",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/110/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E3h",
+        ("b") := "2E3h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E3",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/111/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E3h",
+        ("b") := "1E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E1",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/112/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E3h",
+        ("b") := "2E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E4",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/113/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E3h",
+        ("b") := "1E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E2",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/114/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E3h",
+        ("b") := "2E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E4",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/115/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E5h",
+        ("b") := "1E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E4",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/116/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E5h",
+        ("b") := "2E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "A",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/117/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E5h",
+        ("b") := "1E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E3",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/118/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E5h",
+        ("b") := "2E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E1",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/119/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E5h",
+        ("b") := "2E5h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E4",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/120/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E5h",
+        ("b") := "1E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E1",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/121/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E5h",
+        ("b") := "2E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E3",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/122/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E7h",
+        ("b") := "1E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "2E2",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/123/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "1E7h",
+        ("b") := "2E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "A",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/124/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      ),
+      rec(
+        ("a") := "2E7h",
+        ("b") := "2E7h",
+        ("couplings") := [
+          rec(
+            ("c") := "1E2",
+            ("kappa") := 1,
+            ("phase") := "1",
+            ("pointer") := "double/2C9#/clebsch_gordan/products/125/couplings/0",
+            ("separation") := "unique"
+          )
+        ]
+      )
+    ]
+  ),
+  ("corepresentation_table") := rec(
+    ("characters") := [
+      [ 1, -1, -1, 1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1 ],
+      [
+        1,
+        -1,
+        -1*E(9)^5,
+        E(9)^5,
+        E(9),
+        -1*E(9),
+        1+E(3),
+        -1+-1*E(3),
+        E(9)^2,
+        -1*E(9)^2,
+        -1*E(9)+-1*E(9)^4,
+        E(9)+E(9)^4,
+        -1*E(3),
+        E(3),
+        -1*E(9)^2+-1*E(9)^5,
+        E(9)^2+E(9)^5,
+        -1*E(9)^4,
+        E(9)^4
+      ],
+      [
+        1,
+        -1,
+        -1*E(9)^4,
+        E(9)^4,
+        -1*E(9)^2+-1*E(9)^5,
+        E(9)^2+E(9)^5,
+        -1*E(3),
+        E(3),
+        -1*E(9)+-1*E(9)^4,
+        E(9)+E(9)^4,
+        E(9)^2,
+        -1*E(9)^2,
+        1+E(3),
+        -1+-1*E(3),
+        E(9),
+        -1*E(9),
+        -1*E(9)^5,
+        E(9)^5
+      ],
+      [
+        1,
+        -1,
+        1+E(3),
+        -1+-1*E(3),
+        E(3),
+        -1*E(3),
+        -1,
+        1,
+        -1+-1*E(3),
+        1+E(3),
+        E(3),
+        -1*E(3),
+        -1,
+        1,
+        -1+-1*E(3),
+        1+E(3),
+        -1*E(3),
+        E(3)
+      ],
+      [
+        1,
+        -1,
+        -1*E(3),
+        E(3),
+        -1+-1*E(3),
+        1+E(3),
+        -1,
+        1,
+        E(3),
+        -1*E(3),
+        -1+-1*E(3),
+        1+E(3),
+        -1,
+        1,
+        E(3),
+        -1*E(3),
+        1+E(3),
+        -1+-1*E(3)
+      ],
+      [
+        1,
+        -1,
+        E(9)+E(9)^4,
+        -1*E(9)+-1*E(9)^4,
+        E(9)^5,
+        -1*E(9)^5,
+        -1*E(3),
+        E(3),
+        E(9),
+        -1*E(9),
+        -1*E(9)^2+-1*E(9)^5,
+        E(9)^2+E(9)^5,
+        1+E(3),
+        -1+-1*E(3),
+        E(9)^4,
+        -1*E(9)^4,
+        -1*E(9)^2,
+        E(9)^2
+      ],
+      [
+        1,
+        -1,
+        -1*E(9)^2,
+        E(9)^2,
+        E(9)^4,
+        -1*E(9)^4,
+        1+E(3),
+        -1+-1*E(3),
+        -1*E(9)^2+-1*E(9)^5,
+        E(9)^2+E(9)^5,
+        E(9),
+        -1*E(9),
+        -1*E(3),
+        E(3),
+        E(9)^5,
+        -1*E(9)^5,
+        E(9)+E(9)^4,
+        -1*E(9)+-1*E(9)^4
+      ],
+      [
+        1,
+        -1,
+        E(9)^2+E(9)^5,
+        -1*E(9)^2+-1*E(9)^5,
+        -1*E(9)+-1*E(9)^4,
+        E(9)+E(9)^4,
+        1+E(3),
+        -1+-1*E(3),
+        E(9)^5,
+        -1*E(9)^5,
+        E(9)^4,
+        -1*E(9)^4,
+        -1*E(3),
+        E(3),
+        E(9)^2,
+        -1*E(9)^2,
+        -1*E(9),
+        E(9)
+      ],
+      [
+        1,
+        -1,
+        -1*E(9),
+        E(9),
+        E(9)^2,
+        -1*E(9)^2,
+        -1*E(3),
+        E(3),
+        E(9)^4,
+        -1*E(9)^4,
+        E(9)^5,
+        -1*E(9)^5,
+        1+E(3),
+        -1+-1*E(3),
+        -1*E(9)+-1*E(9)^4,
+        E(9)+E(9)^4,
+        E(9)^2+E(9)^5,
+        -1*E(9)^2+-1*E(9)^5
+      ]
+    ],
+    ("classes") := [
+      [ "E" ],
+      [ "bE" ],
+      [ "C9" ],
+      [ "bC9" ],
+      [ "C92" ],
+      [ "bC92" ],
+      [ "C3" ],
+      [ "bC3" ],
+      [ "C94" ],
+      [ "bC94" ],
+      [ "C95" ],
+      [ "bC95" ],
+      [ "C32" ],
+      [ "bC32" ],
+      [ "C97" ],
+      [ "bC97" ],
+      [ "C98" ],
+      [ "bC98" ]
+    ],
+    ("rows") := [
+      [ "A9h" ],
+      [ "1E1h" ],
+      [ "2E1h" ],
+      [ "1E3h" ],
+      [ "2E3h" ],
+      [ "1E5h" ],
+      [ "2E5h" ],
+      [ "1E7h" ],
+      [ "2E7h" ]
+    ]
+  ),
+  ("corepresentations") := [
+    rec(
+      ("N") := rec( ("N") := 1, ("matrix") := [ [ 1 ] ] ),
+      ("case") := "a",
+      ("indicator") := 1,
+      ("irrep") := "A9h"
+    ),
+    rec(
+      ("N") := rec( ("N") := 1, ("matrix") := [ [ 1 ] ] ),
+      ("case") := "a",
+      ("indicator") := 1,
+      ("irrep") := "1E1h"
+    ),
+    rec(
+      ("N") := rec( ("N") := 1, ("matrix") := [ [ 1 ] ] ),
+      ("case") := "a",
+      ("indicator") := 1,
+      ("irrep") := "2E1h"
+    ),
+    rec(
+      ("N") := rec( ("N") := 1, ("matrix") := [ [ 1 ] ] ),
+      ("case") := "a",
+      ("indicator") := 1,
+      ("irrep") := "1E3h"
+    ),
+    rec(
+      ("N") := rec( ("N") := 1, ("matrix") := [ [ 1 ] ] ),
+      ("case") := "a",
+      ("indicator") := 1,
+      ("irrep") := "2E3h"
+    ),
+    rec(
+      ("N") := rec( ("N") := 1, ("matrix") := [ [ 1 ] ] ),
+      ("case") := "a",
+      ("indicator") := 1,
+      ("irrep") := "1E5h"
+    ),
+    rec(
+      ("N") := rec( ("N") := 1, ("matrix") := [ [ 1 ] ] ),
+      ("case") := "a",
+      ("indicator") := 1,
+      ("irrep") := "2E5h"
+    ),
+    rec(
+      ("N") := rec( ("N") := 1, ("matrix") := [ [ 1 ] ] ),
+      ("case") := "a",
+      ("indicator") := 1,
+      ("irrep") := "1E7h"
+    ),
+    rec(
+      ("N") := rec( ("N") := 1, ("matrix") := [ [ 1 ] ] ),
+      ("case") := "a",
+      ("indicator") := 1,
+      ("irrep") := "2E7h"
+    )
+  ],
+  ("frame") := "magnetic/C9v-C9#/frame",
+  ("fusion") := rec(
+    ("corepresentations") := [
+      "A",
+      "1E1",
+      "2E1",
+      "1E2",
+      "2E2",
+      "1E3",
+      "2E3",
+      "1E4",
+      "2E4",
+      "A9h",
+      "1E1h",
+      "2E1h",
+      "1E3h",
+      "2E3h",
+      "1E5h",
+      "2E5h",
+      "1E7h",
+      "2E7h"
+    ],
+    ("products") := [
+      rec(
+        ("a") := "A",
+        ("b") := "A9h",
+        ("terms") := [ rec( ("corepresentation") := "A9h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "A",
+        ("b") := "1E1h",
+        ("terms") := [ rec( ("corepresentation") := "1E1h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "A",
+        ("b") := "2E1h",
+        ("terms") := [ rec( ("corepresentation") := "2E1h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "A",
+        ("b") := "1E3h",
+        ("terms") := [ rec( ("corepresentation") := "1E3h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "A",
+        ("b") := "2E3h",
+        ("terms") := [ rec( ("corepresentation") := "2E3h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "A",
+        ("b") := "1E5h",
+        ("terms") := [ rec( ("corepresentation") := "1E5h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "A",
+        ("b") := "2E5h",
+        ("terms") := [ rec( ("corepresentation") := "2E5h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "A",
+        ("b") := "1E7h",
+        ("terms") := [ rec( ("corepresentation") := "1E7h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "A",
+        ("b") := "2E7h",
+        ("terms") := [ rec( ("corepresentation") := "2E7h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E1",
+        ("b") := "A9h",
+        ("terms") := [ rec( ("corepresentation") := "2E7h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E1",
+        ("b") := "1E1h",
+        ("terms") := [ rec( ("corepresentation") := "1E3h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E1",
+        ("b") := "2E1h",
+        ("terms") := [ rec( ("corepresentation") := "1E1h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E1",
+        ("b") := "1E3h",
+        ("terms") := [ rec( ("corepresentation") := "1E5h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E1",
+        ("b") := "2E3h",
+        ("terms") := [ rec( ("corepresentation") := "2E1h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E1",
+        ("b") := "1E5h",
+        ("terms") := [ rec( ("corepresentation") := "1E7h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E1",
+        ("b") := "2E5h",
+        ("terms") := [ rec( ("corepresentation") := "2E3h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E1",
+        ("b") := "1E7h",
+        ("terms") := [ rec( ("corepresentation") := "A9h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E1",
+        ("b") := "2E7h",
+        ("terms") := [ rec( ("corepresentation") := "2E5h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E1",
+        ("b") := "A9h",
+        ("terms") := [ rec( ("corepresentation") := "1E7h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E1",
+        ("b") := "1E1h",
+        ("terms") := [ rec( ("corepresentation") := "2E1h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E1",
+        ("b") := "2E1h",
+        ("terms") := [ rec( ("corepresentation") := "2E3h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E1",
+        ("b") := "1E3h",
+        ("terms") := [ rec( ("corepresentation") := "1E1h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E1",
+        ("b") := "2E3h",
+        ("terms") := [ rec( ("corepresentation") := "2E5h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E1",
+        ("b") := "1E5h",
+        ("terms") := [ rec( ("corepresentation") := "1E3h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E1",
+        ("b") := "2E5h",
+        ("terms") := [ rec( ("corepresentation") := "2E7h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E1",
+        ("b") := "1E7h",
+        ("terms") := [ rec( ("corepresentation") := "1E5h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E1",
+        ("b") := "2E7h",
+        ("terms") := [ rec( ("corepresentation") := "A9h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E2",
+        ("b") := "A9h",
+        ("terms") := [ rec( ("corepresentation") := "2E5h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E2",
+        ("b") := "1E1h",
+        ("terms") := [ rec( ("corepresentation") := "1E5h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E2",
+        ("b") := "2E1h",
+        ("terms") := [ rec( ("corepresentation") := "1E3h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E2",
+        ("b") := "1E3h",
+        ("terms") := [ rec( ("corepresentation") := "1E7h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E2",
+        ("b") := "2E3h",
+        ("terms") := [ rec( ("corepresentation") := "1E1h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E2",
+        ("b") := "1E5h",
+        ("terms") := [ rec( ("corepresentation") := "A9h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E2",
+        ("b") := "2E5h",
+        ("terms") := [ rec( ("corepresentation") := "2E1h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E2",
+        ("b") := "1E7h",
+        ("terms") := [ rec( ("corepresentation") := "2E7h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E2",
+        ("b") := "2E7h",
+        ("terms") := [ rec( ("corepresentation") := "2E3h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E2",
+        ("b") := "A9h",
+        ("terms") := [ rec( ("corepresentation") := "1E5h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E2",
+        ("b") := "1E1h",
+        ("terms") := [ rec( ("corepresentation") := "2E3h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E2",
+        ("b") := "2E1h",
+        ("terms") := [ rec( ("corepresentation") := "2E5h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E2",
+        ("b") := "1E3h",
+        ("terms") := [ rec( ("corepresentation") := "2E1h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E2",
+        ("b") := "2E3h",
+        ("terms") := [ rec( ("corepresentation") := "2E7h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E2",
+        ("b") := "1E5h",
+        ("terms") := [ rec( ("corepresentation") := "1E1h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E2",
+        ("b") := "2E5h",
+        ("terms") := [ rec( ("corepresentation") := "A9h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E2",
+        ("b") := "1E7h",
+        ("terms") := [ rec( ("corepresentation") := "1E3h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E2",
+        ("b") := "2E7h",
+        ("terms") := [ rec( ("corepresentation") := "1E7h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E3",
+        ("b") := "A9h",
+        ("terms") := [ rec( ("corepresentation") := "2E3h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E3",
+        ("b") := "1E1h",
+        ("terms") := [ rec( ("corepresentation") := "1E7h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E3",
+        ("b") := "2E1h",
+        ("terms") := [ rec( ("corepresentation") := "1E5h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E3",
+        ("b") := "1E3h",
+        ("terms") := [ rec( ("corepresentation") := "A9h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E3",
+        ("b") := "2E3h",
+        ("terms") := [ rec( ("corepresentation") := "1E3h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E3",
+        ("b") := "1E5h",
+        ("terms") := [ rec( ("corepresentation") := "2E7h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E3",
+        ("b") := "2E5h",
+        ("terms") := [ rec( ("corepresentation") := "1E1h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E3",
+        ("b") := "1E7h",
+        ("terms") := [ rec( ("corepresentation") := "2E5h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E3",
+        ("b") := "2E7h",
+        ("terms") := [ rec( ("corepresentation") := "2E1h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E3",
+        ("b") := "A9h",
+        ("terms") := [ rec( ("corepresentation") := "1E3h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E3",
+        ("b") := "1E1h",
+        ("terms") := [ rec( ("corepresentation") := "2E5h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E3",
+        ("b") := "2E1h",
+        ("terms") := [ rec( ("corepresentation") := "2E7h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E3",
+        ("b") := "1E3h",
+        ("terms") := [ rec( ("corepresentation") := "2E3h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E3",
+        ("b") := "2E3h",
+        ("terms") := [ rec( ("corepresentation") := "A9h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E3",
+        ("b") := "1E5h",
+        ("terms") := [ rec( ("corepresentation") := "2E1h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E3",
+        ("b") := "2E5h",
+        ("terms") := [ rec( ("corepresentation") := "1E7h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E3",
+        ("b") := "1E7h",
+        ("terms") := [ rec( ("corepresentation") := "1E1h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E3",
+        ("b") := "2E7h",
+        ("terms") := [ rec( ("corepresentation") := "1E5h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E4",
+        ("b") := "A9h",
+        ("terms") := [ rec( ("corepresentation") := "2E1h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E4",
+        ("b") := "1E1h",
+        ("terms") := [ rec( ("corepresentation") := "A9h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E4",
+        ("b") := "2E1h",
+        ("terms") := [ rec( ("corepresentation") := "1E7h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E4",
+        ("b") := "1E3h",
+        ("terms") := [ rec( ("corepresentation") := "2E7h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E4",
+        ("b") := "2E3h",
+        ("terms") := [ rec( ("corepresentation") := "1E5h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E4",
+        ("b") := "1E5h",
+        ("terms") := [ rec( ("corepresentation") := "2E5h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E4",
+        ("b") := "2E5h",
+        ("terms") := [ rec( ("corepresentation") := "1E3h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E4",
+        ("b") := "1E7h",
+        ("terms") := [ rec( ("corepresentation") := "2E3h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E4",
+        ("b") := "2E7h",
+        ("terms") := [ rec( ("corepresentation") := "1E1h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E4",
+        ("b") := "A9h",
+        ("terms") := [ rec( ("corepresentation") := "1E1h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E4",
+        ("b") := "1E1h",
+        ("terms") := [ rec( ("corepresentation") := "2E7h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E4",
+        ("b") := "2E1h",
+        ("terms") := [ rec( ("corepresentation") := "A9h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E4",
+        ("b") := "1E3h",
+        ("terms") := [ rec( ("corepresentation") := "2E5h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E4",
+        ("b") := "2E3h",
+        ("terms") := [ rec( ("corepresentation") := "1E7h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E4",
+        ("b") := "1E5h",
+        ("terms") := [ rec( ("corepresentation") := "2E3h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E4",
+        ("b") := "2E5h",
+        ("terms") := [ rec( ("corepresentation") := "1E5h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E4",
+        ("b") := "1E7h",
+        ("terms") := [ rec( ("corepresentation") := "2E1h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E4",
+        ("b") := "2E7h",
+        ("terms") := [ rec( ("corepresentation") := "1E3h", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "A9h",
+        ("b") := "A9h",
+        ("terms") := [ rec( ("corepresentation") := "A", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "A9h",
+        ("b") := "1E1h",
+        ("terms") := [ rec( ("corepresentation") := "2E4", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "A9h",
+        ("b") := "2E1h",
+        ("terms") := [ rec( ("corepresentation") := "1E4", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "A9h",
+        ("b") := "1E3h",
+        ("terms") := [ rec( ("corepresentation") := "2E3", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "A9h",
+        ("b") := "2E3h",
+        ("terms") := [ rec( ("corepresentation") := "1E3", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "A9h",
+        ("b") := "1E5h",
+        ("terms") := [ rec( ("corepresentation") := "2E2", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "A9h",
+        ("b") := "2E5h",
+        ("terms") := [ rec( ("corepresentation") := "1E2", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "A9h",
+        ("b") := "1E7h",
+        ("terms") := [ rec( ("corepresentation") := "2E1", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "A9h",
+        ("b") := "2E7h",
+        ("terms") := [ rec( ("corepresentation") := "1E1", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E1h",
+        ("b") := "1E1h",
+        ("terms") := [ rec( ("corepresentation") := "1E1", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E1h",
+        ("b") := "2E1h",
+        ("terms") := [ rec( ("corepresentation") := "A", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E1h",
+        ("b") := "1E3h",
+        ("terms") := [ rec( ("corepresentation") := "1E2", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E1h",
+        ("b") := "2E3h",
+        ("terms") := [ rec( ("corepresentation") := "2E1", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E1h",
+        ("b") := "1E5h",
+        ("terms") := [ rec( ("corepresentation") := "1E3", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E1h",
+        ("b") := "2E5h",
+        ("terms") := [ rec( ("corepresentation") := "2E2", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E1h",
+        ("b") := "1E7h",
+        ("terms") := [ rec( ("corepresentation") := "1E4", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E1h",
+        ("b") := "2E7h",
+        ("terms") := [ rec( ("corepresentation") := "2E3", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E1h",
+        ("b") := "2E1h",
+        ("terms") := [ rec( ("corepresentation") := "2E1", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E1h",
+        ("b") := "1E3h",
+        ("terms") := [ rec( ("corepresentation") := "1E1", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E1h",
+        ("b") := "2E3h",
+        ("terms") := [ rec( ("corepresentation") := "2E2", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E1h",
+        ("b") := "1E5h",
+        ("terms") := [ rec( ("corepresentation") := "1E2", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E1h",
+        ("b") := "2E5h",
+        ("terms") := [ rec( ("corepresentation") := "2E3", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E1h",
+        ("b") := "1E7h",
+        ("terms") := [ rec( ("corepresentation") := "1E3", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E1h",
+        ("b") := "2E7h",
+        ("terms") := [ rec( ("corepresentation") := "2E4", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E3h",
+        ("b") := "1E3h",
+        ("terms") := [ rec( ("corepresentation") := "1E3", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E3h",
+        ("b") := "2E3h",
+        ("terms") := [ rec( ("corepresentation") := "A", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E3h",
+        ("b") := "1E5h",
+        ("terms") := [ rec( ("corepresentation") := "1E4", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E3h",
+        ("b") := "2E5h",
+        ("terms") := [ rec( ("corepresentation") := "2E1", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E3h",
+        ("b") := "1E7h",
+        ("terms") := [ rec( ("corepresentation") := "2E4", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E3h",
+        ("b") := "2E7h",
+        ("terms") := [ rec( ("corepresentation") := "2E2", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E3h",
+        ("b") := "2E3h",
+        ("terms") := [ rec( ("corepresentation") := "2E3", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E3h",
+        ("b") := "1E5h",
+        ("terms") := [ rec( ("corepresentation") := "1E1", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E3h",
+        ("b") := "2E5h",
+        ("terms") := [ rec( ("corepresentation") := "2E4", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E3h",
+        ("b") := "1E7h",
+        ("terms") := [ rec( ("corepresentation") := "1E2", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E3h",
+        ("b") := "2E7h",
+        ("terms") := [ rec( ("corepresentation") := "1E4", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E5h",
+        ("b") := "1E5h",
+        ("terms") := [ rec( ("corepresentation") := "2E4", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E5h",
+        ("b") := "2E5h",
+        ("terms") := [ rec( ("corepresentation") := "A", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E5h",
+        ("b") := "1E7h",
+        ("terms") := [ rec( ("corepresentation") := "2E3", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E5h",
+        ("b") := "2E7h",
+        ("terms") := [ rec( ("corepresentation") := "2E1", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E5h",
+        ("b") := "2E5h",
+        ("terms") := [ rec( ("corepresentation") := "1E4", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E5h",
+        ("b") := "1E7h",
+        ("terms") := [ rec( ("corepresentation") := "1E1", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E5h",
+        ("b") := "2E7h",
+        ("terms") := [ rec( ("corepresentation") := "1E3", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E7h",
+        ("b") := "1E7h",
+        ("terms") := [ rec( ("corepresentation") := "2E2", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "1E7h",
+        ("b") := "2E7h",
+        ("terms") := [ rec( ("corepresentation") := "A", ("multiplicity") := 1 ) ]
+      ),
+      rec(
+        ("a") := "2E7h",
+        ("b") := "2E7h",
+        ("terms") := [ rec( ("corepresentation") := "1E2", ("multiplicity") := 1 ) ]
+      )
+    ]
+  ),
+  ("group") := rec(
+    ("G") := "double/2C9v#",
+    ("H") := "double/2C9#",
+    ("abstract_type") := "Dih(36)",
+    ("centralizer") := rec( ("normalizer_index") := 36, ("symbol") := "2C_i1'" ),
+    ("cover_of") := "magnetic/C9v-C9#",
+    ("gap_smallgroup_id") := [ 36, 4 ],
+    ("hermann_mauguin") := "^d9m'",
+    ("magnetic_type") := "III",
+    ("node") := "n07",
+    ("normalizer") := rec( ("index") := 8, ("symbol") := "2D_18h1'" ),
+    ("symbol") := "2C_9v(C_9)"
+  ),
+  ("representative") := 18,
+  ("schema") := "point-group-atlas/magnetic-double/group/1",
+  ("signs") := [
+    rec( ("class") := "E", ("elements") := [ 0 ], ("sign") := 1 ),
+    rec( ("class") := "bE", ("elements") := [ 1 ], ("sign") := 1 ),
+    rec( ("class") := "C9", ("elements") := [ 2, 4 ], ("sign") := 1 ),
+    rec( ("class") := "bC9", ("elements") := [ 3, 5 ], ("sign") := 1 ),
+    rec( ("class") := "C92", ("elements") := [ 6, 8 ], ("sign") := 1 ),
+    rec( ("class") := "bC92", ("elements") := [ 7, 9 ], ("sign") := 1 ),
+    rec( ("class") := "C3", ("elements") := [ 10, 12 ], ("sign") := 1 ),
+    rec( ("class") := "bC3", ("elements") := [ 11, 13 ], ("sign") := 1 ),
+    rec( ("class") := "C94", ("elements") := [ 14, 16 ], ("sign") := 1 ),
+    rec( ("class") := "bC94", ("elements") := [ 15, 17 ], ("sign") := 1 ),
+    rec(
+      ("class") := "sv",
+      ("elements") := [ 18, 20, 22, 24, 26, 28, 30, 32, 34 ],
+      ("sign") := -1
+    ),
+    rec(
+      ("class") := "bsv",
+      ("elements") := [ 19, 21, 23, 25, 27, 29, 31, 33, 35 ],
+      ("sign") := -1
+    )
+  ],
+  ("splitting") := [
+    rec(
+      ("irrep") := "E1h",
+      ("terms") := [
+        rec( ("corepresentation") := "1E1h", ("multiplicity") := 1 ),
+        rec( ("corepresentation") := "2E1h", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("irrep") := "E3h",
+      ("terms") := [
+        rec( ("corepresentation") := "1E3h", ("multiplicity") := 1 ),
+        rec( ("corepresentation") := "2E3h", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("irrep") := "E5h",
+      ("terms") := [
+        rec( ("corepresentation") := "1E5h", ("multiplicity") := 1 ),
+        rec( ("corepresentation") := "2E5h", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("irrep") := "E7h",
+      ("terms") := [
+        rec( ("corepresentation") := "1E7h", ("multiplicity") := 1 ),
+        rec( ("corepresentation") := "2E7h", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("irrep") := "1E9h",
+      ("terms") := [ rec( ("corepresentation") := "A9h", ("multiplicity") := 2 ) ]
+    )
+  ],
+  ("subduction_corepresentations") := rec(
+    ("g") := [
+      rec(
+        ("1E1h") := 1,
+        ("1E3h") := 0,
+        ("1E5h") := 0,
+        ("1E7h") := 0,
+        ("2E1h") := 1,
+        ("2E3h") := 0,
+        ("2E5h") := 0,
+        ("2E7h") := 0,
+        ("A9h") := 0
+      ),
+      rec(
+        ("1E1h") := 1,
+        ("1E3h") := 1,
+        ("1E5h") := 0,
+        ("1E7h") := 0,
+        ("2E1h") := 1,
+        ("2E3h") := 1,
+        ("2E5h") := 0,
+        ("2E7h") := 0,
+        ("A9h") := 0
+      ),
+      rec(
+        ("1E1h") := 1,
+        ("1E3h") := 1,
+        ("1E5h") := 1,
+        ("1E7h") := 0,
+        ("2E1h") := 1,
+        ("2E3h") := 1,
+        ("2E5h") := 1,
+        ("2E7h") := 0,
+        ("A9h") := 0
+      ),
+      rec(
+        ("1E1h") := 1,
+        ("1E3h") := 1,
+        ("1E5h") := 1,
+        ("1E7h") := 1,
+        ("2E1h") := 1,
+        ("2E3h") := 1,
+        ("2E5h") := 1,
+        ("2E7h") := 1,
+        ("A9h") := 0
+      ),
+      rec(
+        ("1E1h") := 1,
+        ("1E3h") := 1,
+        ("1E5h") := 1,
+        ("1E7h") := 1,
+        ("2E1h") := 1,
+        ("2E3h") := 1,
+        ("2E5h") := 1,
+        ("2E7h") := 1,
+        ("A9h") := 2
+      ),
+      rec(
+        ("1E1h") := 1,
+        ("1E3h") := 1,
+        ("1E5h") := 1,
+        ("1E7h") := 2,
+        ("2E1h") := 1,
+        ("2E3h") := 1,
+        ("2E5h") := 1,
+        ("2E7h") := 2,
+        ("A9h") := 2
+      ),
+      rec(
+        ("1E1h") := 1,
+        ("1E3h") := 1,
+        ("1E5h") := 2,
+        ("1E7h") := 2,
+        ("2E1h") := 1,
+        ("2E3h") := 1,
+        ("2E5h") := 2,
+        ("2E7h") := 2,
+        ("A9h") := 2
+      )
+    ],
+    ("twoJ_max") := 13,
+    ("u") := [
+      rec(
+        ("1E1h") := 1,
+        ("1E3h") := 0,
+        ("1E5h") := 0,
+        ("1E7h") := 0,
+        ("2E1h") := 1,
+        ("2E3h") := 0,
+        ("2E5h") := 0,
+        ("2E7h") := 0,
+        ("A9h") := 0
+      ),
+      rec(
+        ("1E1h") := 1,
+        ("1E3h") := 1,
+        ("1E5h") := 0,
+        ("1E7h") := 0,
+        ("2E1h") := 1,
+        ("2E3h") := 1,
+        ("2E5h") := 0,
+        ("2E7h") := 0,
+        ("A9h") := 0
+      ),
+      rec(
+        ("1E1h") := 1,
+        ("1E3h") := 1,
+        ("1E5h") := 1,
+        ("1E7h") := 0,
+        ("2E1h") := 1,
+        ("2E3h") := 1,
+        ("2E5h") := 1,
+        ("2E7h") := 0,
+        ("A9h") := 0
+      ),
+      rec(
+        ("1E1h") := 1,
+        ("1E3h") := 1,
+        ("1E5h") := 1,
+        ("1E7h") := 1,
+        ("2E1h") := 1,
+        ("2E3h") := 1,
+        ("2E5h") := 1,
+        ("2E7h") := 1,
+        ("A9h") := 0
+      ),
+      rec(
+        ("1E1h") := 1,
+        ("1E3h") := 1,
+        ("1E5h") := 1,
+        ("1E7h") := 1,
+        ("2E1h") := 1,
+        ("2E3h") := 1,
+        ("2E5h") := 1,
+        ("2E7h") := 1,
+        ("A9h") := 2
+      ),
+      rec(
+        ("1E1h") := 1,
+        ("1E3h") := 1,
+        ("1E5h") := 1,
+        ("1E7h") := 2,
+        ("2E1h") := 1,
+        ("2E3h") := 1,
+        ("2E5h") := 1,
+        ("2E7h") := 2,
+        ("A9h") := 2
+      ),
+      rec(
+        ("1E1h") := 1,
+        ("1E3h") := 1,
+        ("1E5h") := 2,
+        ("1E7h") := 2,
+        ("2E1h") := 1,
+        ("2E3h") := 1,
+        ("2E5h") := 2,
+        ("2E7h") := 2,
+        ("A9h") := 2
+      )
+    ]
+  ),
+  ("subgroup_lattice") := rec(
+    ("lattice") := "magnetic/C9v-C9#/subgroup_lattice",
+    ("nodes") := [
+      rec(
+        ("centralizer") := "n14",
+        ("class_size") := 1,
+        ("covers") := [],
+        ("id") := "n00",
+        ("kind") := "section",
+        ("magnetic_type") := "I",
+        ("node") := "n00",
+        ("normal") := true,
+        ("normalizer") := "n14",
+        ("order") := 1,
+        ("record") := "double/C1#",
+        ("symbol") := "C_1"
+      ),
+      rec(
+        ("centralizer") := "n14",
+        ("class_size") := 1,
+        ("covers") := [ "n00" ],
+        ("id") := "n01",
+        ("kind") := "preimage",
+        ("magnetic_type") := "I",
+        ("node") := "n00",
+        ("normal") := true,
+        ("normalizer") := "n14",
+        ("order") := 2,
+        ("record") := "double/2C1#",
+        ("symbol") := "2C_1"
+      ),
+      rec(
+        ("centralizer") := "n05",
+        ("class_size") := 9,
+        ("covers") := [ "n00" ],
+        ("id") := "n02",
+        ("kind") := "section",
+        ("magnetic_type") := "III",
+        ("node") := "n01",
+        ("normal") := false,
+        ("normalizer") := "n05",
+        ("order") := 2,
+        ("record") := "magnetic-double/C1v-C1#",
+        ("symbol") := "C_1v(C_1)"
+      ),
+      rec(
+        ("centralizer") := "n05",
+        ("class_size") := 9,
+        ("covers") := [ "n00" ],
+        ("id") := "n03",
+        ("kind") := "section",
+        ("magnetic_type") := "III",
+        ("node") := "n01",
+        ("normal") := false,
+        ("normalizer") := "n05",
+        ("order") := 2,
+        ("record") := "magnetic-double/C1v-C1#",
+        ("symbol") := "C_1v(C_1)"
+      ),
+      rec(
+        ("centralizer") := "n11",
+        ("class_size") := 1,
+        ("covers") := [ "n00" ],
+        ("id") := "n04",
+        ("kind") := "section",
+        ("magnetic_type") := "I",
+        ("node") := "n02",
+        ("normal") := true,
+        ("normalizer") := "n14",
+        ("order") := 3,
+        ("record") := "double/C3#",
+        ("symbol") := "C_3"
+      ),
+      rec(
+        ("centralizer") := "n05",
+        ("class_size") := 9,
+        ("covers") := [ "n01", "n02", "n03" ],
+        ("id") := "n05",
+        ("kind") := "preimage",
+        ("magnetic_type") := "III",
+        ("node") := "n01",
+        ("normal") := false,
+        ("normalizer") := "n05",
+        ("order") := 4,
+        ("record") := "magnetic-double/2C1v-C1#",
+        ("symbol") := "2C_1v(C_1)"
+      ),
+      rec(
+        ("centralizer") := "n11",
+        ("class_size") := 1,
+        ("covers") := [ "n01", "n04" ],
+        ("id") := "n06",
+        ("kind") := "preimage",
+        ("magnetic_type") := "I",
+        ("node") := "n02",
+        ("normal") := true,
+        ("normalizer") := "n14",
+        ("order") := 6,
+        ("record") := "double/2C3#",
+        ("symbol") := "2C_3"
+      ),
+      rec(
+        ("centralizer") := "n01",
+        ("class_size") := 3,
+        ("covers") := [ "n02", "n04" ],
+        ("id") := "n07",
+        ("kind") := "section",
+        ("magnetic_type") := "III",
+        ("node") := "n03",
+        ("normal") := false,
+        ("normalizer") := "n10",
+        ("order") := 6,
+        ("record") := "magnetic-double/C3v-C3#",
+        ("symbol") := "C_3v(C_3)"
+      ),
+      rec(
+        ("centralizer") := "n01",
+        ("class_size") := 3,
+        ("covers") := [ "n03", "n04" ],
+        ("id") := "n08",
+        ("kind") := "section",
+        ("magnetic_type") := "III",
+        ("node") := "n03",
+        ("normal") := false,
+        ("normalizer") := "n10",
+        ("order") := 6,
+        ("record") := "magnetic-double/C3v-C3#",
+        ("symbol") := "C_3v(C_3)"
+      ),
+      rec(
+        ("centralizer") := "n11",
+        ("class_size") := 1,
+        ("covers") := [ "n04" ],
+        ("id") := "n09",
+        ("kind") := "section",
+        ("magnetic_type") := "I",
+        ("node") := "n04",
+        ("normal") := true,
+        ("normalizer") := "n14",
+        ("order") := 9,
+        ("record") := "double/C9#",
+        ("symbol") := "C_9"
+      ),
+      rec(
+        ("centralizer") := "n01",
+        ("class_size") := 3,
+        ("covers") := [ "n05", "n06", "n07", "n08" ],
+        ("id") := "n10",
+        ("kind") := "preimage",
+        ("magnetic_type") := "III",
+        ("node") := "n03",
+        ("normal") := false,
+        ("normalizer") := "n10",
+        ("order") := 12,
+        ("record") := "magnetic-double/2C3v-C3#",
+        ("symbol") := "2C_3v(C_3)"
+      ),
+      rec(
+        ("centralizer") := "n11",
+        ("class_size") := 1,
+        ("covers") := [ "n06", "n09" ],
+        ("id") := "n11",
+        ("kind") := "preimage",
+        ("magnetic_type") := "I",
+        ("node") := "n04",
+        ("normal") := true,
+        ("normalizer") := "n14",
+        ("order") := 18,
+        ("record") := "double/2C9#",
+        ("symbol") := "2C_9"
+      ),
+      rec(
+        ("centralizer") := "n01",
+        ("class_size") := 1,
+        ("covers") := [ "n07", "n09" ],
+        ("id") := "n12",
+        ("kind") := "section",
+        ("magnetic_type") := "III",
+        ("node") := "n05",
+        ("normal") := true,
+        ("normalizer") := "n14",
+        ("order") := 18,
+        ("record") := "magnetic-double/C9v-C9#",
+        ("symbol") := "C_9v(C_9)"
+      ),
+      rec(
+        ("centralizer") := "n01",
+        ("class_size") := 1,
+        ("covers") := [ "n08", "n09" ],
+        ("id") := "n13",
+        ("kind") := "section",
+        ("magnetic_type") := "III",
+        ("node") := "n05",
+        ("normal") := true,
+        ("normalizer") := "n14",
+        ("order") := 18,
+        ("record") := "magnetic-double/C9v-C9#",
+        ("symbol") := "C_9v(C_9)"
+      ),
+      rec(
+        ("centralizer") := "n01",
+        ("class_size") := 1,
+        ("covers") := [ "n10", "n11", "n12", "n13" ],
+        ("id") := "n14",
+        ("kind") := "preimage",
+        ("magnetic_type") := "III",
+        ("node") := "n05",
+        ("normal") := true,
+        ("normalizer") := "n14",
+        ("order") := 36,
+        ("record") := "magnetic-double/2C9v-C9#",
+        ("symbol") := "2C_9v(C_9)"
+      )
+    ]
+  ),
+  ("symmetrized_powers") := [
+    rec(
+      ("antisymmetrized_square") := [],
+      ("corepresentation") := "A9h",
+      ("symmetrized_cube") := [ rec( ("corepresentation") := "A9h", ("multiplicity") := 1 ) ],
+      ("symmetrized_square") := [ rec( ("corepresentation") := "A", ("multiplicity") := 1 ) ]
+    ),
+    rec(
+      ("antisymmetrized_square") := [],
+      ("corepresentation") := "1E1h",
+      ("symmetrized_cube") := [ rec( ("corepresentation") := "1E3h", ("multiplicity") := 1 ) ],
+      ("symmetrized_square") := [ rec( ("corepresentation") := "1E1", ("multiplicity") := 1 ) ]
+    ),
+    rec(
+      ("antisymmetrized_square") := [],
+      ("corepresentation") := "2E1h",
+      ("symmetrized_cube") := [ rec( ("corepresentation") := "2E3h", ("multiplicity") := 1 ) ],
+      ("symmetrized_square") := [ rec( ("corepresentation") := "2E1", ("multiplicity") := 1 ) ]
+    ),
+    rec(
+      ("antisymmetrized_square") := [],
+      ("corepresentation") := "1E3h",
+      ("symmetrized_cube") := [ rec( ("corepresentation") := "A9h", ("multiplicity") := 1 ) ],
+      ("symmetrized_square") := [ rec( ("corepresentation") := "1E3", ("multiplicity") := 1 ) ]
+    ),
+    rec(
+      ("antisymmetrized_square") := [],
+      ("corepresentation") := "2E3h",
+      ("symmetrized_cube") := [ rec( ("corepresentation") := "A9h", ("multiplicity") := 1 ) ],
+      ("symmetrized_square") := [ rec( ("corepresentation") := "2E3", ("multiplicity") := 1 ) ]
+    ),
+    rec(
+      ("antisymmetrized_square") := [],
+      ("corepresentation") := "1E5h",
+      ("symmetrized_cube") := [ rec( ("corepresentation") := "2E3h", ("multiplicity") := 1 ) ],
+      ("symmetrized_square") := [ rec( ("corepresentation") := "2E4", ("multiplicity") := 1 ) ]
+    ),
+    rec(
+      ("antisymmetrized_square") := [],
+      ("corepresentation") := "2E5h",
+      ("symmetrized_cube") := [ rec( ("corepresentation") := "1E3h", ("multiplicity") := 1 ) ],
+      ("symmetrized_square") := [ rec( ("corepresentation") := "1E4", ("multiplicity") := 1 ) ]
+    ),
+    rec(
+      ("antisymmetrized_square") := [],
+      ("corepresentation") := "1E7h",
+      ("symmetrized_cube") := [ rec( ("corepresentation") := "1E3h", ("multiplicity") := 1 ) ],
+      ("symmetrized_square") := [ rec( ("corepresentation") := "2E2", ("multiplicity") := 1 ) ]
+    ),
+    rec(
+      ("antisymmetrized_square") := [],
+      ("corepresentation") := "2E7h",
+      ("symmetrized_cube") := [ rec( ("corepresentation") := "2E3h", ("multiplicity") := 1 ) ],
+      ("symmetrized_square") := [ rec( ("corepresentation") := "1E2", ("multiplicity") := 1 ) ]
+    )
+  ],
+  ("unitary_irreps") := "double/2C9#/character_table/irreps",
+  ("vector_corepresentations") := "magnetic/C9v-C9#/corepresentations",
+  ("vector_products") := "magnetic/C9v-C9#/fusion"
+);

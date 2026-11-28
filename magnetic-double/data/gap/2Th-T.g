@@ -611,6 +611,7 @@ o3md := rec(
     ),
     rec( ("case") := "c", ("indicator") := 0, ("irrep") := "1G3h", ("partner") := "2G3h" )
   ],
+  ("frame") := "magnetic/Th-T#/frame",
   ("fusion") := rec(
     ("corepresentations") := [ "A", "1E", "T", "E1h", "1G3h" ],
     ("products") := [
@@ -792,7 +793,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n09",
         ("order") := 2,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/C1v-C1#",
         ("symbol") := "C_1v(C_1)"
       ),
       rec(
@@ -848,7 +849,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n12",
         ("order") := 4,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C1v-C1#",
         ("symbol") := "2C_1v(C_1)"
       ),
       rec(
@@ -890,7 +891,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n12",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2h-C2#",
         ("symbol") := "2C_2h(C_2)"
       ),
       rec(
@@ -904,7 +905,7 @@ o3md := rec(
         ("normal") := false,
         ("normalizer") := "n12",
         ("order") := 8,
-        ("record") := rec( ("reason") := "outside-the-catalogue", ("value") := fail ),
+        ("record") := "magnetic-double/2C2v-C2#",
         ("symbol") := "2C_2v(C_2)"
       ),
       rec(

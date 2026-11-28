@@ -1063,6 +1063,7 @@
       "partner": "2E1hu"
     }
   ],
+  "frame": "magnetic/C4h-C2h#/frame",
   "fusion": {
     "corepresentations": [
       "Ag",
@@ -1598,10 +1599,7 @@
         "normal": true,
         "normalizer": "n10",
         "order": 8,
-        "record": {
-          "reason": "outside-the-catalogue",
-          "value": null
-        },
+        "record": "magnetic-double/2S4-C2#",
         "symbol": "2S_4(C_2)"
       },
       {

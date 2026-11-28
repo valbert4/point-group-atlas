@@ -28,7 +28,9 @@ LOCAL = SECTIONS + DOCUMENTS
 FROM_DOUBLE = ("group.pin.minus", "group.preimage", "mark.bar", "mark.section.second", "mark.double",
                "irrep.spinor.a", "irrep.spinor.e", "irrep.spinor.g", "irrep.spinor.i", "function.section",
                "group.abstract.quaternion", "group.abstract.sl", "group.su2", "matrix.wigner",
-               "abbreviation.parent.su2")
+               "abbreviation.parent.su2", "matrix.lift.su2", "local.pin.sign")
+# Forms that this catalogue's text adds to a record of Double: the conjugation of 2H's matrices by a lift of the frame.
+MORE_FORMS = {"matrix.lift.su2": (r"V^{\dagger}",)}
 # The records of Rotation that this catalogue uses beyond those of Magnetic.
 USED_MORE = ("group.su2", "matrix.wigner", "group.abstract.dihedral", "group.abstract.cyclic", "relation.semidirect")
 
@@ -98,7 +100,8 @@ MEANING = {
 
 
 # The records whose place in this catalogue's conventions is set here.
-DEFINED = {"function.section": ("conv:47",), "group.su2": ("conv:41.1",)}
+DEFINED = {"function.section": ("conv:47",), "group.su2": ("conv:40.4",), "matrix.lift.su2": ("conv:40.4",),
+           "local.pin.sign": ("conv:40.4",), "matrix.frame": ("conv:40.4", "part:elements")}
 
 
 def _placed(r):
@@ -106,7 +109,7 @@ def _placed(r):
     defined = tuple(dict.fromkeys(PLACES.get(d, d) if d.startswith("conv:") and int(d[5:].split(".")[0]) >= 20 else d
                                   for d in r.defined
                                   if not (d.startswith("conv:") and int(d[5:].split(".")[0]) >= 20 and d not in PLACES)))
-    out = r._replace(defined=DEFINED.get(r.id, defined or r.defined))
+    out = r._replace(defined=DEFINED.get(r.id, defined or r.defined), forms=r.forms + MORE_FORMS.get(r.id, ()))
     if r.id in MEANING:
         out = out._replace(meaning=MEANING[r.id])
     return out
@@ -126,26 +129,25 @@ def _widened(r):
 
 
 # The records that no document or conventions of this catalogue uses (lint rule L5), of Rotation's registry and of the
-# catalogues above, left out of its registry and of its index of notation.
+# catalogues above, left out of its registry and of its index of notation (found over the whole finite catalogue,
+# pilot/vol4/scripts/unused_records.py).
 DROP_UNUSED = (
-    'abbreviation.crossing', 'angle.omega', 'angle.phi', 'angle.psi', 'arithmetic.directsum', 'class.rotation.angle',
-    'constant.golden', 'constant.infinity', 'delimiter.bracket', 'element.binary.angle', 'element.mirror.angle',
-    'element.mirror.icosahedral', 'element.power', 'element.rotation.axis', 'element.rotation.z', 'function.delta',
-    'function.multiplicity.corep', 'group.abstract.alternating', 'group.abstract.quaternion', 'group.abstract.sl',
-    'group.abstract.symmetric', 'group.o3', 'group.parent.md', 'group.schoenflies.cinf', 'group.schoenflies.cinfh',
-    'group.schoenflies.cinfv', 'group.schoenflies.dinf', 'group.schoenflies.dinfh', 'group.schoenflies.i',
+    'angle.omega', 'angle.phi', 'angle.psi', 'arithmetic.directsum', 'class.rotation.angle', 'constant.infinity',
+    'delimiter.bracket', 'element.binary.angle', 'element.mirror.angle', 'element.power', 'element.rotation.axis',
+    'element.rotation.z', 'function.delta', 'function.multiplicity.corep', 'group.abstract.alternating',
+    'group.abstract.quaternion', 'group.abstract.symmetric', 'group.o3', 'group.parent.md', 'group.schoenflies.cinf',
+    'group.schoenflies.cinfh', 'group.schoenflies.cinfv', 'group.schoenflies.dinf', 'group.schoenflies.dinfh',
     'group.schoenflies.ih', 'group.schoenflies.oh', 'group.so3', 'group.subgroup.point', 'group.timereversal',
     'head.component', 'head.element', 'head.family.irreps', 'head.index.family', 'head.multipole.electric',
     'head.multipole.electric.toroidal', 'head.multipole.magnetic', 'head.multipole.magnetic.toroidal',
-    'head.name.property', 'head.parity', 'head.polynomial', 'head.properties', 'head.spaces', 'index.J12', 'index.cube',
-    'index.degree.axial', 'index.family.N', 'index.generating.variable', 'index.rule.k', 'irrep.antiunitary',
-    'irrep.letter.h', 'irrep.so3', 'irrep.spinor.i', 'label.jahn', 'local.component.axial', 'local.component.polar',
-    'local.dummy.g', 'local.dummy.h', 'local.dummy.m', 'local.dummy.n', 'mark.atom', 'matrix.cg.first',
-    'matrix.element', 'matrix.frame', 'operator.cosine', 'operator.determinant', 'operator.intersection',
-    'operator.restriction', 'operator.sine', 'orbifold.cross', 'orbifold.mirror', 'orbifold.order',
-    'punctuation.period', 'relation.greaterequal', 'relation.less', 'relation.unequal', 'set.cell', 'set.complex',
-    'set.quaternion', 'set.real', 'typography.component', 'typography.orbifold', 'vector.any', 'vector.axis',
-    'vector.moment', 'index.degree.polar', 'matrix.wigner', 'matrix.corep.unitary')
+    'head.name.property', 'head.parity', 'head.polynomial', 'head.properties', 'head.spaces', 'index.J12',
+    'index.cube', 'index.degree.axial', 'index.family.N', 'index.generating.variable', 'index.rule.k',
+    'irrep.antiunitary', 'irrep.so3', 'label.jahn', 'local.component.axial', 'local.component.polar', 'local.dummy.g',
+    'local.dummy.h', 'local.dummy.m', 'local.dummy.n', 'mark.atom', 'matrix.cg.first', 'matrix.corep.unitary',
+    'matrix.element', 'matrix.wigner', 'operator.determinant', 'operator.intersection', 'operator.restriction',
+    'orbifold.cross', 'orbifold.mirror', 'orbifold.order', 'punctuation.period', 'relation.greaterequal',
+    'relation.less', 'relation.unequal', 'set.cell', 'set.complex', 'set.quaternion', 'set.real',
+    'typography.component', 'typography.orbifold', 'vector.any', 'vector.axis', 'vector.moment',)
 
 
 def records():

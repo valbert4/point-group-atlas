@@ -3062,6 +3062,7 @@ o3md = {
             'irrep': '2G3hu'
         }
     ],
+    'frame': 'magnetic/Oh-Th#/frame',
     'fusion': {
         'corepresentations': ['Ag', '1Eg', '2Eg', 'Tg', 'Au', '1Eu', '2Eu', 'Tu', 'E1hg', '1G3hg', '2G3hg', 'E1hu', '1G3hu', '2G3hu'],
         'products': [
@@ -3689,7 +3690,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n28',
                 'order': 2,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/C1v-C1#',
                 'symbol': 'C_1v(C_1)'
             },
             {
@@ -3773,7 +3774,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n42',
                 'order': 4,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2C1v-C1#',
                 'symbol': '2C_1v(C_1)'
             },
             {
@@ -3829,7 +3830,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n45',
                 'order': 6,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/D3-C3#',
                 'symbol': 'D_3(C_3)'
             },
             {
@@ -3843,7 +3844,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n45',
                 'order': 6,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/D3-C3#',
                 'symbol': 'D_3(C_3)'
             },
             {
@@ -3941,7 +3942,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n46',
                 'order': 8,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2D2-C2#',
                 'symbol': '2D_2(C_2)'
             },
             {
@@ -3969,7 +3970,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n46',
                 'order': 8,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2S4-C2#',
                 'symbol': '2S_4(C_2)'
             },
             {
@@ -3997,7 +3998,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n46',
                 'order': 8,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2C2v-C2#',
                 'symbol': '2C_2v(C_2)'
             },
             {
@@ -4025,7 +4026,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n42',
                 'order': 8,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2C2v-C1v#',
                 'symbol': '2C_2v(C_1v)'
             },
             {
@@ -4081,7 +4082,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n45',
                 'order': 12,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/D3d-S6#',
                 'symbol': 'D_3d(S_6)'
             },
             {
@@ -4095,7 +4096,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n45',
                 'order': 12,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/D3d-S6b#',
                 'symbol': 'D_3d(S_6)b'
             },
             {
@@ -4109,7 +4110,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n45',
                 'order': 12,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/D3d-S6#',
                 'symbol': 'D_3d(S_6)'
             },
             {
@@ -4123,7 +4124,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n45',
                 'order': 12,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/D3d-S6b#',
                 'symbol': 'D_3d(S_6)b'
             },
             {
@@ -4165,7 +4166,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n46',
                 'order': 16,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2C4v-C2v#',
                 'symbol': '2C_4v(C_2v)'
             },
             {
@@ -4193,7 +4194,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n46',
                 'order': 16,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2D2d-D2#',
                 'symbol': '2D_2d(D_2)'
             },
             {
@@ -4221,7 +4222,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n46',
                 'order': 16,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2D2d-C2v#',
                 'symbol': '2D_2d(C_2v)'
             },
             {
@@ -4249,7 +4250,7 @@ o3md = {
                 'normal': False,
                 'normalizer': 'n45',
                 'order': 24,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2D3d-S6#',
                 'symbol': '2D_3d(S_6)'
             },
             {
@@ -4305,7 +4306,7 @@ o3md = {
                 'normal': True,
                 'normalizer': 'n50',
                 'order': 48,
-                'record': {'reason': 'outside-the-catalogue', 'value': None},
+                'record': 'magnetic-double/2Td-T#',
                 'symbol': '2T_d(T)'
             },
             {
