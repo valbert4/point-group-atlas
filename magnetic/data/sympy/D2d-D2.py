@@ -218,10 +218,10 @@ o3m = {
                 'spaces': ['piezoelectric']
             },
             {
-                'irrep': 'A1',
+                'irrep': 'B1',
                 'jahn': 'ae[V2]V',
                 'properties': ['linear magnetoresistance', 'the magneto-optic Kerr effect'],
-                'spaces': ['piezoelectric']
+                'spaces': ['electrogyration']
             },
             {
                 'irrep': 'B1',

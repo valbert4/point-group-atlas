@@ -192,22 +192,25 @@
 {\LARGE\sffamily\bfseries\color{parttitle}The $\grp{D_{10h}}(\grp{D_{5h}})$ subgroup of $\grp{O(3)1'}$}
 \end{center}
 \contentspage
-\needspace{194pt}
+\needspace{177pt}
 \partbox{The group}
 \section{Names and structure}\label{s:identification}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.0.1}{0.1}, \href{../../../rotation/CONVENTIONS.pdf\#conv.2}{2}, \href{../../../rotation/CONVENTIONS.pdf\#conv.3}{3}, \href{../../../rotation/CONVENTIONS.pdf\#conv.6}{6}, \href{../../CONVENTIONS.pdf\#conv.30}{30} and \href{../../CONVENTIONS.pdf\#conv.31.2}{31.2}.
-{\small\begin{longtable}{@{}ll@{}}\toprule
+\leavevmode\label{n:constant.golden}\label{n:constant.root}\label{n:index.root.order}Exact values are rationals, square roots, cosines and sines of rational multiples of $\pi$, and the constants
+\begin{equation}\label{e:constants}\goldenratio = \tfrac{1}{2}\bigl(1+\sqrt{5}\bigr),\qquad \rootunity{n} = \expe^{2\pi\iunit/n}\quad(n = 5),\end{equation}
+where $\iunit$ is the imaginary unit and $\expe$ is the base of the natural logarithm.
+{\small{\renewcommand{\arraystretch}{1.3}\begin{longtable}{@{}ll@{}}\toprule
 \texttt{symbol} & $\grp{D_{10h}}(\grp{D_{5h}})$\\
 \texttt{magnetic\symbol{95}type} & III\\
 \texttt{G} & \href{../../../rotation/data/pdf/D10h.pdf}{$\grp{D_{10h}}$}\\
 \texttt{H} & \href{../../../rotation/data/pdf/D5h.pdf}{$\grp{D_{5h}}$}, index 2\\
-\texttt{antiunitary\symbol{95}character} & $\irr{b}_{1\ptag{u}}$\\
+\texttt{antiunitary\symbol{95}character} & $\irr{b}_{2\ptag{u}}$\\
 \grouprule{0pt}{\lightrulewidth}
 \texttt{abstract\symbol{95}type} & $\Dih{20}\dirprod\Cyc{2}$\\
 \grouprule{0pt}{\lightrulewidth}
 \texttt{images.polar\symbol{95}even} & \href{../../../rotation/data/pdf/D10h.pdf}{$\grp{D_{10h}}$}\\
 \texttt{images.axial\symbol{95}even} & \href{../../../rotation/data/pdf/D10.pdf}{$\grp{D_{10}}$}\\
-\texttt{images.polar\symbol{95}odd} & \href{../../../rotation/data/pdf/D5h.pdf}{$\grp{D_{5h}}$}\\
+\texttt{images.polar\symbol{95}odd} & \href{../../../rotation/data/pdf/D5h.pdf}{$\grp{D_{5h}}$}, frame $\left(\begin{irmatrix}{0.2778em}\sin\tfrac{2\pi}{5} & \tfrac{1}{2}(\goldenratio - 1) & 0\\\tfrac{1}{2}(1 - \goldenratio) & \sin\tfrac{2\pi}{5} & 0\\0 & 0 & 1\end{irmatrix}\right)$\\
 \texttt{images.axial\symbol{95}odd} & \href{../../../rotation/data/pdf/D10h.pdf}{$\grp{D_{10h}}$}\\
 \texttt{preimage} & \href{../../../magnetic-double/data/pdf/2D10h-D5h.pdf}{$\grp{2D_{10h}}(\grp{D_{5h}})$}\\
 \grouprule{0pt}{\lightrulewidth}
@@ -217,19 +220,19 @@ Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../..
 \texttt{gap\symbol{95}smallgroup\symbol{95}id} & [40, 13]\\
 \texttt{hermann\symbol{95}mauguin} & $\hmname{10'/mmm'}$\\
 \texttt{orbifold} & $\orbname{{\ast}2210}$ of \href{../../../rotation/data/pdf/D10h.pdf}{$\grp{D_{10h}}$}, $\orbname{{\ast}225}$ of \href{../../../rotation/data/pdf/D5h.pdf}{$\grp{D_{5h}}$}\\
-\bottomrule\end{longtable}}
+\bottomrule\end{longtable}}}
 The field \texttt{magnetic\symbol{95}type} is III, so $\grp{D_{10h}}(\grp{D_{5h}})$ contains the elements of $\grp{D_{5h}}$ and the products of time reversal $\varTheta$ with the other elements of $\grp{D_{10h}}$. The fields \texttt{G} and \texttt{H} name these groups by their records (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.30.3}{30.3}), and \texttt{antiunitary\symbol{95}character} names the irrep $\chi$ of $\grp{D_{10h}}$ with kernel $\grp{D_{5h}}$. The four fields \texttt{images} name the groups by which the elements move a polar or an axial vector, even or odd under time reversal (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.31.2}{31.2}). Each names the record of its $\grp{O(3)}$-conjugacy class and the frame that carries that record onto the image. The field \texttt{preimage} names the magnetic double group \href{../../../magnetic-double/data/pdf/2D10h-D5h.pdf}{$\grp{2D_{10h}}(\grp{D_{5h}})$} that covers $\grp{D_{10h}}(\grp{D_{5h}})$, whose document sets its spinor corepresentations (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.30.4}{30.4}). The fields \texttt{normalizer} and \texttt{centralizer} are taken in $\grp{O(3)1'}$, and both groups are of magnetic type II. The field \texttt{orbifold} of the record gives the orbifold symbols of $\grp{D_{10h}}$ and of $\grp{D_{5h}}$.
 \needspace{103pt}
 \section{Symmetry operations}\label{s:elements}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.5}{5}, \href{../../CONVENTIONS.pdf\#conv.30.1}{30.1}, \href{../../CONVENTIONS.pdf\#conv.30.3}{30.3} and \href{../../CONVENTIONS.pdf\#conv.32.1}{32.1}.
-\leavevmode\label{n:head.class}A row is a class of $\grp{D_{10h}}$. \label{n:index.element}\label{n:element.g}A row gives the indices $k$ of its elements, as in the section Symmetry operations of the document of \href{../../../rotation/data/pdf/D10h.pdf}{$\grp{D_{10h}}$}. It also gives the sign $\theta = \chi(g)$ of the element of $\grp{D_{10h}}(\grp{D_{5h}})$ over each element $g$ of the class. An element of sign $-1$ is antiunitary, the product $\varTheta g$ of time reversal and an element $g$ of $\grp{D_{10h}}$ outside $\grp{D_{5h}}$. As $\grp{D_{10h}}(\grp{D_{5h}})$ is isomorphic to $\grp{D_{10h}}$, its classes are these, and its elements multiply as those of $\grp{D_{10h}}$ do, with their signs multiplied. The antiunitary representative $\elt{a}$ of the corepresentations (\texttt{representative}) is $\varTheta\elt{C_{10}}$, over the element of index 1. The field \texttt{frame} is the identity, so the elements of the record of $\grp{D_{5h}}$ are those of $\grp{D_{10h}}$ with the same matrices.
+\leavevmode\label{n:head.class}A row is a class of $\grp{D_{10h}}$. \label{n:index.element}\label{n:element.g}A row gives the indices $k$ of its elements, as in the section Symmetry operations of the document of \href{../../../rotation/data/pdf/D10h.pdf}{$\grp{D_{10h}}$}. It also gives the sign $\theta = \chi(g)$ of the element of $\grp{D_{10h}}(\grp{D_{5h}})$ over each element $g$ of the class. An element of sign $-1$ is antiunitary, the product $\varTheta g$ of time reversal and an element $g$ of $\grp{D_{10h}}$ outside $\grp{D_{5h}}$. As $\grp{D_{10h}}(\grp{D_{5h}})$ is isomorphic to $\grp{D_{10h}}$, its classes are these, and its elements multiply as those of $\grp{D_{10h}}$ do, with their signs multiplied. The antiunitary representative $\elt{a}$ of the corepresentations (\texttt{representative}) is $\varTheta\elt{C_{10}}$, over the element of index 1. The field \texttt{frame} is the rotation $F = \begin{pmatrix}\sin\tfrac{2\pi}{5} & \tfrac{1}{2}(1 - \goldenratio) & 0\\\tfrac{1}{2}(\goldenratio - 1) & \sin\tfrac{2\pi}{5} & 0\\0 & 0 & 1\end{pmatrix}$, which carries the elements of the record of $\grp{D_{5h}}$ to their images in $\grp{D_{10h}}$.
 {\small\begin{longtable}{@{}llr@{\hspace{18pt}}llr@{\hspace{18pt}}llr@{}}\toprule
 class & $k$ & $\theta$ & class & $k$ & $\theta$ & class & $k$ & $\theta$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
-$\cls{E}$ & 0 & $+1$ & $\cls{5C_{2}'}$ & 10, 11, 12, 13, 14 & $+1$ & $\cls{2S_{10}^{3}}$ & 26, 27 & $-1$\\*
-$\cls{2C_{10}}$ & 1, 2 & $-1$ & $\cls{5C_{2}''}$ & 15, 16, 17, 18, 19 & $-1$ & $\cls{2S_{5}^{3}}$ & 28, 29 & $+1$\\*
-$\cls{2C_{5}}$ & 3, 4 & $+1$ & $\cls{i}$ & 20 & $-1$ & $\cls{5\sigma_{v}}$ & 30, 31, 32, 33, 34 & $+1$\\*
-$\cls{2C_{10}^{3}}$ & 5, 6 & $-1$ & $\cls{\sigma_{h}}$ & 21 & $+1$ & $\cls{5\sigma_{d}}$ & 35, 36, 37, 38, 39 & $-1$\\*
+$\cls{E}$ & 0 & $+1$ & $\cls{5C_{2}'}$ & 10, 11, 12, 13, 14 & $-1$ & $\cls{2S_{10}^{3}}$ & 26, 27 & $-1$\\*
+$\cls{2C_{10}}$ & 1, 2 & $-1$ & $\cls{5C_{2}''}$ & 15, 16, 17, 18, 19 & $+1$ & $\cls{2S_{5}^{3}}$ & 28, 29 & $+1$\\*
+$\cls{2C_{5}}$ & 3, 4 & $+1$ & $\cls{i}$ & 20 & $-1$ & $\cls{5\sigma_{v}}$ & 30, 31, 32, 33, 34 & $-1$\\*
+$\cls{2C_{10}^{3}}$ & 5, 6 & $-1$ & $\cls{\sigma_{h}}$ & 21 & $+1$ & $\cls{5\sigma_{d}}$ & 35, 36, 37, 38, 39 & $+1$\\*
 $\cls{2C_{5}^{2}}$ & 7, 8 & $+1$ & $\cls{2S_{10}}$ & 22, 23 & $-1$ &  &  & \\*
 $\cls{C_{2}}$ & 9 & $-1$ & $\cls{2S_{5}}$ & 24, 25 & $+1$ &  &  & \\
 \bottomrule\end{longtable}}
@@ -251,13 +254,10 @@ $\irr{a}_{2}''$ & 1 & $+1$ & real & --- & $+1$ & (a) & $\irr{a}_{2}''$\\*
 $\irr{e}_{1}''$ & 2 & $+1$ & real & --- & $+1$ & (a) & $\irr{e}_{1}''$\\*
 $\irr{e}_{2}''$ & 2 & $+1$ & real & --- & $+1$ & (a) & $\irr{e}_{2}''$\\
 \bottomrule\end{longtable}}
-\needspace{103pt}
+\needspace{232pt}
 \section{Corepresentation table}\label{s:character_table}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.5}{5}, \href{../../CONVENTIONS.pdf\#conv.32.3}{32.3} and \href{../../CONVENTIONS.pdf\#conv.33}{33}.
 A row is a corepresentation of $\grp{D_{10h}}(\grp{D_{5h}})$, named by its irreps (section~\ref{s:irreps}). A column is a merged class of $\grp{D_{5h}}$, the union of a class and of its image under $h \mapsto \elt{a} h^{-1} \elt{a}^{-1}$. The entry of a row is the character of its corepresentation on the class, the sum of the characters of its irreps.
-\leavevmode\label{n:constant.golden}\label{n:constant.root}\label{n:index.root.order}Exact values are rationals, square roots, cosines and sines of rational multiples of $\pi$, and the constants
-\begin{equation}\label{e:constants}\goldenratio = \tfrac{1}{2}\bigl(1+\sqrt{5}\bigr),\qquad \rootunity{n} = \expe^{2\pi\iunit/n}\quad(n = 5),\end{equation}
-where $\iunit$ is the imaginary unit and $\expe$ is the base of the natural logarithm.
 {\small\setlength{\tabcolsep}{4pt}\begin{longtable}{@{}lcccccccc@{}}\toprule
 $\grp{D_{10h}}(\grp{D_{5h}})$ & $\cls{E}$ & $\cls{2C_{5}}$ & $\cls{2C_{5}^{2}}$ & $\cls{5C_{2}}$ & $\cls{\sigma_{h}}$ & $\cls{2S_{5}}$ & $\cls{2S_{5}^{3}}$ & $\cls{5\sigma_{v}}$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
@@ -379,123 +379,123 @@ The diagram shows the conjugacy classes of subgroups, each joined to the classes
 \begin{tikzpicture}[x=1cm, y=1.900cm,
   every node/.style={fill=white, font=\footnotesize, inner xsep=1.5pt, inner ysep=1.2pt, text height=5.6pt, text depth=1.6pt},
   normal/.style={draw, line width=0.4pt}, cover/.style={black!50, line width=0.4pt}]
-\draw[cover] (0.00,0) -- (-0.78,1);
-\draw[cover] (0.00,0) -- (3.40,1);
-\draw[cover] (0.00,0) -- (-2.43,1);
-\draw[cover] (0.00,0) -- (4.52,1);
-\draw[cover] (0.00,0) -- (-4.07,1);
-\draw[cover] (0.00,0) -- (5.95,1);
-\draw[cover] (0.00,0) -- (-6.49,1);
-\draw[cover] (0.00,0) -- (7.94,3);
-\draw[cover] (-0.78,1) -- (-0.49,2);
-\draw[cover] (-0.78,1) -- (1.26,2);
-\draw[cover] (-0.78,1) -- (-3.92,2);
-\draw[cover] (-0.78,1) -- (4.01,5);
-\draw[cover] (3.40,1) -- (-0.49,2);
-\draw[cover] (3.40,1) -- (2.89,2);
-\draw[cover] (3.40,1) -- (4.49,2);
-\draw[cover] (3.40,1) -- (5.33,5);
-\draw[cover] (-2.43,1) -- (-0.49,2);
-\draw[cover] (-2.43,1) -- (7.50,2);
-\draw[cover] (-2.43,1) -- (-6.04,2);
-\draw[cover] (-2.43,1) -- (1.75,5);
-\draw[cover] (4.52,1) -- (1.26,2);
-\draw[cover] (4.52,1) -- (2.89,2);
-\draw[cover] (4.52,1) -- (7.50,2);
-\draw[cover] (4.52,1) -- (6.85,5);
-\draw[cover] (-4.07,1) -- (1.26,2);
-\draw[cover] (-4.07,1) -- (4.49,2);
-\draw[cover] (-4.07,1) -- (-6.04,2);
-\draw[cover] (-4.07,1) -- (0.61,5);
-\draw[cover] (5.95,1) -- (-3.92,2);
-\draw[cover] (5.95,1) -- (4.49,2);
-\draw[cover] (5.95,1) -- (7.50,2);
-\draw[cover] (5.95,1) -- (8.23,5);
-\draw[cover] (-6.49,1) -- (-3.92,2);
-\draw[cover] (-6.49,1) -- (2.89,2);
-\draw[cover] (-6.49,1) -- (-6.04,2);
-\draw[cover] (-6.49,1) -- (-0.45,5);
-\draw[cover] (-0.49,2) -- (1.67,4);
-\draw[cover] (-0.49,2) -- (1.63,6);
-\draw[cover] (1.26,2) -- (1.67,4);
-\draw[cover] (1.26,2) -- (3.99,6);
-\draw[cover] (-3.92,2) -- (1.67,4);
-\draw[cover] (-3.92,2) -- (-0.25,6);
-\draw[cover] (2.89,2) -- (1.67,4);
-\draw[cover] (2.89,2) -- (5.48,6);
-\draw[cover] (4.49,2) -- (1.67,4);
-\draw[cover] (4.49,2) -- (6.74,6);
-\draw[cover] (7.50,2) -- (1.67,4);
-\draw[cover] (7.50,2) -- (7.88,6);
-\draw[cover] (-6.04,2) -- (1.67,4);
-\draw[cover] (-6.04,2) -- (-1.77,6);
-\draw[cover] (7.94,3) -- (4.01,5);
-\draw[cover] (7.94,3) -- (5.33,5);
-\draw[cover] (7.94,3) -- (1.75,5);
-\draw[cover] (7.94,3) -- (6.85,5);
-\draw[cover] (7.94,3) -- (0.61,5);
-\draw[cover] (7.94,3) -- (8.23,5);
-\draw[cover] (7.94,3) -- (-0.45,5);
-\draw[cover] (1.67,4) -- (0.00,7);
-\draw[cover] (4.01,5) -- (1.63,6);
-\draw[cover] (4.01,5) -- (3.99,6);
-\draw[cover] (4.01,5) -- (-0.25,6);
-\draw[cover] (5.33,5) -- (1.63,6);
-\draw[cover] (5.33,5) -- (5.48,6);
-\draw[cover] (5.33,5) -- (6.74,6);
-\draw[cover] (1.75,5) -- (1.63,6);
-\draw[cover] (1.75,5) -- (7.88,6);
-\draw[cover] (1.75,5) -- (-1.77,6);
-\draw[cover] (6.85,5) -- (3.99,6);
-\draw[cover] (6.85,5) -- (5.48,6);
-\draw[cover] (6.85,5) -- (7.88,6);
-\draw[cover] (0.61,5) -- (3.99,6);
-\draw[cover] (0.61,5) -- (6.74,6);
-\draw[cover] (0.61,5) -- (-1.77,6);
-\draw[cover] (8.23,5) -- (-0.25,6);
-\draw[cover] (8.23,5) -- (6.74,6);
-\draw[cover] (8.23,5) -- (7.88,6);
-\draw[cover] (-0.45,5) -- (-0.25,6);
-\draw[cover] (-0.45,5) -- (5.48,6);
-\draw[cover] (-0.45,5) -- (-1.77,6);
-\draw[cover] (1.63,6) -- (0.00,7);
-\draw[cover] (3.99,6) -- (0.00,7);
-\draw[cover] (-0.25,6) -- (0.00,7);
-\draw[cover] (5.48,6) -- (0.00,7);
-\draw[cover] (6.74,6) -- (0.00,7);
-\draw[cover] (7.88,6) -- (0.00,7);
-\draw[cover] (-1.77,6) -- (0.00,7);
+\draw[cover] (0.00,0) -- (-2.55,1);
+\draw[cover] (0.00,0) -- (1.58,1);
+\draw[cover] (0.00,0) -- (-4.20,1);
+\draw[cover] (0.00,0) -- (3.60,1);
+\draw[cover] (0.00,0) -- (-5.49,1);
+\draw[cover] (0.00,0) -- (5.06,1);
+\draw[cover] (0.00,0) -- (-8.00,1);
+\draw[cover] (0.00,0) -- (8.13,3);
+\draw[cover] (-2.55,1) -- (-2.10,2);
+\draw[cover] (-2.55,1) -- (-0.34,2);
+\draw[cover] (-2.55,1) -- (-5.22,2);
+\draw[cover] (-2.55,1) -- (2.92,5);
+\draw[cover] (1.58,1) -- (-2.10,2);
+\draw[cover] (1.58,1) -- (1.38,2);
+\draw[cover] (1.58,1) -- (3.35,2);
+\draw[cover] (1.58,1) -- (4.72,5);
+\draw[cover] (-4.20,1) -- (-2.10,2);
+\draw[cover] (-4.20,1) -- (6.70,2);
+\draw[cover] (-4.20,1) -- (-7.02,2);
+\draw[cover] (-4.20,1) -- (0.57,5);
+\draw[cover] (3.60,1) -- (-0.34,2);
+\draw[cover] (3.60,1) -- (1.38,2);
+\draw[cover] (3.60,1) -- (6.70,2);
+\draw[cover] (3.60,1) -- (6.56,5);
+\draw[cover] (-5.49,1) -- (-0.34,2);
+\draw[cover] (-5.49,1) -- (3.35,2);
+\draw[cover] (-5.49,1) -- (-7.02,2);
+\draw[cover] (-5.49,1) -- (-0.31,5);
+\draw[cover] (5.06,1) -- (-5.22,2);
+\draw[cover] (5.06,1) -- (3.35,2);
+\draw[cover] (5.06,1) -- (6.70,2);
+\draw[cover] (5.06,1) -- (7.95,5);
+\draw[cover] (-8.00,1) -- (-5.22,2);
+\draw[cover] (-8.00,1) -- (1.38,2);
+\draw[cover] (-8.00,1) -- (-7.02,2);
+\draw[cover] (-8.00,1) -- (-1.19,5);
+\draw[cover] (-2.10,2) -- (0.38,4);
+\draw[cover] (-2.10,2) -- (0.89,6);
+\draw[cover] (-0.34,2) -- (0.38,4);
+\draw[cover] (-0.34,2) -- (3.05,6);
+\draw[cover] (-5.22,2) -- (0.38,4);
+\draw[cover] (-5.22,2) -- (-0.63,6);
+\draw[cover] (1.38,2) -- (0.38,4);
+\draw[cover] (1.38,2) -- (4.57,6);
+\draw[cover] (3.35,2) -- (0.38,4);
+\draw[cover] (3.35,2) -- (6.05,6);
+\draw[cover] (6.70,2) -- (0.38,4);
+\draw[cover] (6.70,2) -- (7.49,6);
+\draw[cover] (-7.02,2) -- (0.38,4);
+\draw[cover] (-7.02,2) -- (-1.82,6);
+\draw[cover] (8.13,3) -- (2.92,5);
+\draw[cover] (8.13,3) -- (4.72,5);
+\draw[cover] (8.13,3) -- (0.57,5);
+\draw[cover] (8.13,3) -- (6.56,5);
+\draw[cover] (8.13,3) -- (-0.31,5);
+\draw[cover] (8.13,3) -- (7.95,5);
+\draw[cover] (8.13,3) -- (-1.19,5);
+\draw[cover] (0.38,4) -- (0.00,7);
+\draw[cover] (2.92,5) -- (0.89,6);
+\draw[cover] (2.92,5) -- (3.05,6);
+\draw[cover] (2.92,5) -- (-0.63,6);
+\draw[cover] (4.72,5) -- (0.89,6);
+\draw[cover] (4.72,5) -- (4.57,6);
+\draw[cover] (4.72,5) -- (6.05,6);
+\draw[cover] (0.57,5) -- (0.89,6);
+\draw[cover] (0.57,5) -- (7.49,6);
+\draw[cover] (0.57,5) -- (-1.82,6);
+\draw[cover] (6.56,5) -- (3.05,6);
+\draw[cover] (6.56,5) -- (4.57,6);
+\draw[cover] (6.56,5) -- (7.49,6);
+\draw[cover] (-0.31,5) -- (3.05,6);
+\draw[cover] (-0.31,5) -- (6.05,6);
+\draw[cover] (-0.31,5) -- (-1.82,6);
+\draw[cover] (7.95,5) -- (-0.63,6);
+\draw[cover] (7.95,5) -- (6.05,6);
+\draw[cover] (7.95,5) -- (7.49,6);
+\draw[cover] (-1.19,5) -- (-0.63,6);
+\draw[cover] (-1.19,5) -- (4.57,6);
+\draw[cover] (-1.19,5) -- (-1.82,6);
+\draw[cover] (0.89,6) -- (0.00,7);
+\draw[cover] (3.05,6) -- (0.00,7);
+\draw[cover] (-0.63,6) -- (0.00,7);
+\draw[cover] (4.57,6) -- (0.00,7);
+\draw[cover] (6.05,6) -- (0.00,7);
+\draw[cover] (7.49,6) -- (0.00,7);
+\draw[cover] (-1.82,6) -- (0.00,7);
 \node[normal] (n00) at (0.00,0) {$\grp{C_{1}}$};
-\node[normal] (n01) at (-0.78,1) {$\grp{C_{2}}(\grp{C_{1}})$\clsletter{a}};
-\node (n02) at (3.40,1) {$\grp{C_{2}}$\,\nconj{5}};
-\node (n03) at (-2.43,1) {$\grp{C_{2}}(\grp{C_{1}})$\clsletter{b}\,\nconj{5}};
-\node[normal] (n04) at (4.52,1) {$\grp{C_{i}}(\grp{C_{1}})$};
-\node[normal] (n05) at (-4.07,1) {$\grp{C_{s}}$\clsletter{a}};
-\node (n06) at (5.95,1) {$\grp{C_{s}}$\clsletter{b}\,\nconj{5}};
-\node (n07) at (-6.49,1) {$\grp{C_{s}}(\grp{C_{1}})$\,\nconj{5}};
-\node (n08) at (-0.49,2) {$\grp{D_{2}}(\grp{C_{2}})$\,\nconj{5}};
-\node[normal] (n09) at (1.26,2) {$\grp{C_{2h}}(\grp{C_{s}})$\clsletter{a}};
-\node (n10) at (-3.92,2) {$\grp{C_{2v}}(\grp{C_{s}})$\clsletter{a}\,\nconj{5}};
-\node (n11) at (2.89,2) {$\grp{C_{2h}}(\grp{C_{2}})$\,\nconj{5}};
-\node (n12) at (4.49,2) {$\grp{C_{2v}}$\,\nconj{5}};
-\node (n13) at (7.50,2) {$\grp{C_{2h}}(\grp{C_{s}})$\clsletter{b}\,\nconj{5}};
-\node (n14) at (-6.04,2) {$\grp{C_{2v}}(\grp{C_{s}})$\clsletter{b}\,\nconj{5}};
-\node[normal] (n15) at (7.94,3) {$\grp{C_{5}}$};
-\node (n16) at (1.67,4) {$\grp{D_{2h}}(\grp{C_{2v}})$\,\nconj{5}};
-\node[normal] (n17) at (4.01,5) {$\grp{C_{10}}(\grp{C_{5}})$};
-\node[normal] (n18) at (5.33,5) {$\grp{D_{5}}$};
-\node[normal] (n19) at (1.75,5) {$\grp{D_{5}}(\grp{C_{5}})$};
-\node[normal] (n20) at (6.85,5) {$\grp{S_{10}}(\grp{C_{5}})$};
-\node[normal] (n21) at (0.61,5) {$\grp{C_{5h}}$};
-\node[normal] (n22) at (8.23,5) {$\grp{C_{5v}}$};
-\node[normal] (n23) at (-0.45,5) {$\grp{C_{5v}}(\grp{C_{5}})$};
-\node[normal] (n24) at (1.63,6) {$\grp{D_{10}}(\grp{D_{5}})$};
-\node[normal] (n25) at (3.99,6) {$\grp{C_{10h}}(\grp{C_{5h}})$};
-\node[normal] (n26) at (-0.25,6) {$\grp{C_{10v}}(\grp{C_{5v}})$};
-\node[normal] (n27) at (5.48,6) {$\grp{D_{5d}}(\grp{D_{5}})$};
-\node[normal] (n28) at (6.74,6) {$\grp{D_{5h}}$};
-\node[normal] (n29) at (7.88,6) {$\grp{D_{5d}}(\grp{C_{5v}})$};
-\node[normal] (n30) at (-1.77,6) {$\grp{D_{5h}}(\grp{C_{5h}})$};
+\node[normal] (n01) at (-2.55,1) {$\grp{C_{2}}(\grp{C_{1}})$\clsletter{a}};
+\node (n02) at (1.58,1) {$\grp{C_{2}}(\grp{C_{1}})$\clsletter{b}\,\nconj{5}};
+\node (n03) at (-4.20,1) {$\grp{C_{2}}$\,\nconj{5}};
+\node[normal] (n04) at (3.60,1) {$\grp{C_{i}}(\grp{C_{1}})$};
+\node[normal] (n05) at (-5.49,1) {$\grp{C_{s}}$\clsletter{a}};
+\node (n06) at (5.06,1) {$\grp{C_{s}}(\grp{C_{1}})$\,\nconj{5}};
+\node (n07) at (-8.00,1) {$\grp{C_{s}}$\clsletter{b}\,\nconj{5}};
+\node (n08) at (-2.10,2) {$\grp{D_{2}}(\grp{C_{2}})$\,\nconj{5}};
+\node[normal] (n09) at (-0.34,2) {$\grp{C_{2h}}(\grp{C_{s}})$\clsletter{a}};
+\node (n10) at (-5.22,2) {$\grp{C_{2v}}(\grp{C_{s}})$\clsletter{a}\,\nconj{5}};
+\node (n11) at (1.38,2) {$\grp{C_{2h}}(\grp{C_{s}})$\clsletter{b}\,\nconj{5}};
+\node (n12) at (3.35,2) {$\grp{C_{2v}}(\grp{C_{s}})$\clsletter{b}\,\nconj{5}};
+\node (n13) at (6.70,2) {$\grp{C_{2h}}(\grp{C_{2}})$\,\nconj{5}};
+\node (n14) at (-7.02,2) {$\grp{C_{2v}}$\,\nconj{5}};
+\node[normal] (n15) at (8.13,3) {$\grp{C_{5}}$};
+\node (n16) at (0.38,4) {$\grp{D_{2h}}(\grp{C_{2v}})$\,\nconj{5}};
+\node[normal] (n17) at (2.92,5) {$\grp{C_{10}}(\grp{C_{5}})$};
+\node[normal] (n18) at (4.72,5) {$\grp{D_{5}}(\grp{C_{5}})$};
+\node[normal] (n19) at (0.57,5) {$\grp{D_{5}}$};
+\node[normal] (n20) at (6.56,5) {$\grp{S_{10}}(\grp{C_{5}})$};
+\node[normal] (n21) at (-0.31,5) {$\grp{C_{5h}}$};
+\node[normal] (n22) at (7.95,5) {$\grp{C_{5v}}(\grp{C_{5}})$};
+\node[normal] (n23) at (-1.19,5) {$\grp{C_{5v}}$};
+\node[normal] (n24) at (0.89,6) {$\grp{D_{10}}(\grp{D_{5}})$};
+\node[normal] (n25) at (3.05,6) {$\grp{C_{10h}}(\grp{C_{5h}})$};
+\node[normal] (n26) at (-0.63,6) {$\grp{C_{10v}}(\grp{C_{5v}})$};
+\node[normal] (n27) at (4.57,6) {$\grp{D_{5d}}(\grp{C_{5v}})$};
+\node[normal] (n28) at (6.05,6) {$\grp{D_{5h}}(\grp{C_{5h}})$};
+\node[normal] (n29) at (7.49,6) {$\grp{D_{5d}}(\grp{D_{5}})$};
+\node[normal] (n30) at (-1.82,6) {$\grp{D_{5h}}$};
 \node[normal] (n31) at (0.00,7) {$\grp{D_{10h}}(\grp{D_{5h}})$};
 \end{tikzpicture}
 \end{center}
@@ -538,16 +538,16 @@ subgrp & type & order & conjugates & normal & normalizer & centralizer\\\midrule
 \needspace{207pt}
 \section{Descent of symmetry}\label{s:subduction}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.12}{12} and \href{../../CONVENTIONS.pdf\#conv.33.1}{33.1}.
-A row is an irrep $\Gamma$ of \href{../../../rotation/data/pdf/D10h.pdf}{$\grp{D_{10h}}$} over $\mathbb{R}$, which is a corepresentation of \href{D10h-1p.pdf}{$\grp{D_{10h}1'}$} (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.32.1}{32.1}). A row gives the restriction of $\Gamma$ to $\grp{D_{10h}}(\grp{D_{5h}})$ as a sum of corepresentations (section~\ref{s:irreps}). A corepresentation of $\grp{D_{10h}1'}$ splits in $\grp{D_{10h}}(\grp{D_{5h}})$ exactly when its row has more than one term.
+A row is an irrep $\Gamma$ of \href{../../../rotation/data/pdf/D10h.pdf}{$\grp{D_{10h}}$} over $\mathbb{R}$, which is a corepresentation of \href{D10h-1p.pdf}{$\grp{D_{10h}1'}$} (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.32.1}{32.1}). A row gives the restriction of $\Gamma$ to $\grp{D_{10h}}(\grp{D_{5h}})$ as a sum of corepresentations (section~\ref{s:irreps}). A corepresentation of $\grp{D_{10h}1'}$ splits in $\grp{D_{10h}}(\grp{D_{5h}})$ exactly when the multiplicities of its row sum to more than 1.
 {\small\begin{longtable}{@{}ll@{\hspace{18pt}}ll@{\hspace{18pt}}ll@{}}\toprule
 irrep & $\restr{\Gamma}{\grp{D_{10h}}(\grp{D_{5h}})}$ & irrep & $\restr{\Gamma}{\grp{D_{10h}}(\grp{D_{5h}})}$ & irrep & $\restr{\Gamma}{\grp{D_{10h}}(\grp{D_{5h}})}$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
 $\irr{a}_{1\ptag{g}}$ & $\irr{a}_{1}'$ & $\irr{e}_{3\ptag{g}}$ & $\irr{e}_{2}''$ & $\irr{e}_{1\ptag{u}}$ & $\irr{e}_{1}'$\\*
 $\irr{a}_{2\ptag{g}}$ & $\irr{a}_{2}'$ & $\irr{e}_{4\ptag{g}}$ & $\irr{e}_{1}'$ & $\irr{e}_{2\ptag{u}}$ & $\irr{e}_{2}''$\\*
-$\irr{b}_{1\ptag{g}}$ & $\irr{a}_{1}''$ & $\irr{a}_{1\ptag{u}}$ & $\irr{a}_{1}''$ & $\irr{e}_{3\ptag{u}}$ & $\irr{e}_{2}'$\\*
-$\irr{b}_{2\ptag{g}}$ & $\irr{a}_{2}''$ & $\irr{a}_{2\ptag{u}}$ & $\irr{a}_{2}''$ & $\irr{e}_{4\ptag{u}}$ & $\irr{e}_{1}''$\\*
-$\irr{e}_{1\ptag{g}}$ & $\irr{e}_{1}''$ & $\irr{b}_{1\ptag{u}}$ & $\irr{a}_{1}'$ &  & \\*
-$\irr{e}_{2\ptag{g}}$ & $\irr{e}_{2}'$ & $\irr{b}_{2\ptag{u}}$ & $\irr{a}_{2}'$ &  & \\
+$\irr{b}_{1\ptag{g}}$ & $\irr{a}_{2}''$ & $\irr{a}_{1\ptag{u}}$ & $\irr{a}_{1}''$ & $\irr{e}_{3\ptag{u}}$ & $\irr{e}_{2}'$\\*
+$\irr{b}_{2\ptag{g}}$ & $\irr{a}_{1}''$ & $\irr{a}_{2\ptag{u}}$ & $\irr{a}_{2}''$ & $\irr{e}_{4\ptag{u}}$ & $\irr{e}_{1}''$\\*
+$\irr{e}_{1\ptag{g}}$ & $\irr{e}_{1}''$ & $\irr{b}_{1\ptag{u}}$ & $\irr{a}_{2}'$ &  & \\*
+$\irr{e}_{2\ptag{g}}$ & $\irr{e}_{2}'$ & $\irr{b}_{2\ptag{u}}$ & $\irr{a}_{1}'$ &  & \\
 \bottomrule\end{longtable}}
 \needspace{171pt}
 \partbox{Angular momentum}

@@ -129,7 +129,7 @@ o3md = <|
     "G" -> "double/2S2#",
     "H" -> "double/2C1#",
     "abstract_type" -> "Z_4",
-    "centralizer" -> <|"normalizer_index" -> 1, "symbol" -> "Pin^-(3)1'"|>,
+    "centralizer" -> <|"normalizer_index" -> 1, "symbol" -> "2O(3)1'"|>,
     "cover_of" -> "magnetic/S2-C1#",
     "gap_smallgroup_id" -> {4, 1},
     "hermann_mauguin" -> "^d-1'",

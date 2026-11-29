@@ -187,15 +187,15 @@ o3md = {
             }
         ],
         'rules': [
-            "e1, e2 and f1, f2: the bases of the two factors in the stored form (the rotation-diagonal basis of volume I's section 9 for a vector family, the kets of volume II's section 23.3 for a spinor family, or the two irreps of a pair); |1>, |2>: the partners of the result, C = E/sqrt(N) (section 38)",
+            "e1, e2 and f1, f2: the bases of the two factors in the stored form (the rotation-diagonal basis of volume I's section 9 for a vector family, the kets of volume II's section 26.1 for a spinor family of its section 29.2, or the two irreps of a pair), the kinds of the factors named after the product (a vector and a spinor factor, or two spinor factors); |1>, |2>: the partners of the result, C = E/sqrt(N) (section 38)",
             'every block satisfies (D1(h) (x) D2(h)) C = C D(h) for h in 2H and (U1 (x) U2) C = C* U for the representative, U = N in case (a) and ((0, D(a^2)), (1, 0)) on the two irreps of a pair in case (c), D(a^2) = -1 on a spinor pair and +1 on a vector pair; its rows and coefficients are the same at every index pair of its condition',
             'the rule of section 38: in a square the exchange-symmetric copies first, then the antisymmetric ones; otherwise row order; at multiplicity 1 the first nonzero entry of column 1 has a positive real part or is i times a positive number (case a), or is positive (case c)',
-            'A (x) 1E_n 2E_n: 1E_n 2E_n |1> = e1 f1, |2> = e1 f2',
-            '1E_m 2E_m (x) 1E_n 2E_n, m > n: 1E_(m-n) 2E_(m-n) |1> = e1 f2, |2> = -e2 f1; 1E_(m+n) 2E_(m+n) |1> = e1 f1, |2> = e2 f2',
-            '1E_m 2E_m (x) 1E_n 2E_n, m < n: 1E_(n-m) 2E_(n-m) |1> = e2 f1, |2> = e1 f2; 1E_(m+n) 2E_(m+n) |1> = e1 f1, |2> = e2 f2',
-            '1E_m 2E_m (x) 1E_n 2E_n, m > n: 1E_(m-n) 2E_(m-n) |1> = e1 f2, |2> = -e2 f1; 1E_(m+n) 2E_(m+n) |1> = e1 f1, |2> = e2 f2',
-            '1E_m 2E_m (x) 1E_n 2E_n, m == n: A (kappa 1, exchange-symmetric) |1> = (i e1 f2 + i e2 f1)/sqrt2; A (kappa 2, exchange-antisymmetric) |1> = (e1 f2 - e2 f1)/sqrt2; 1E_2n 2E_2n |1> = e1 f1, |2> = e2 f2',
-            '1E_m 2E_m (x) 1E_n 2E_n, m < n: 1E_(n-m) 2E_(n-m) |1> = e2 f1, |2> = -e1 f2; 1E_(m+n) 2E_(m+n) |1> = e1 f1, |2> = e2 f2'
+            'A (x) 1E_n 2E_n, a vector and a spinor factor: 1E_n 2E_n |1> = e1 f1, |2> = e1 f2',
+            '1E_m 2E_m (x) 1E_n 2E_n, a vector and a spinor factor, m > n: 1E_(m-n) 2E_(m-n) |1> = e1 f2, |2> = -e2 f1; 1E_(m+n) 2E_(m+n) |1> = e1 f1, |2> = e2 f2',
+            '1E_m 2E_m (x) 1E_n 2E_n, a vector and a spinor factor, m < n: 1E_(n-m) 2E_(n-m) |1> = e2 f1, |2> = e1 f2; 1E_(m+n) 2E_(m+n) |1> = e1 f1, |2> = e2 f2',
+            '1E_m 2E_m (x) 1E_n 2E_n, two spinor factors, m > n: 1E_(m-n) 2E_(m-n) |1> = e1 f2, |2> = -e2 f1; 1E_(m+n) 2E_(m+n) |1> = e1 f1, |2> = e2 f2',
+            '1E_m 2E_m (x) 1E_n 2E_n, two spinor factors, m == n: A (kappa 1, exchange-symmetric) |1> = (i e1 f2 + i e2 f1)/sqrt2; A (kappa 2, exchange-antisymmetric) |1> = (e1 f2 - e2 f1)/sqrt2; 1E_2n 2E_2n |1> = e1 f1, |2> = e2 f2',
+            '1E_m 2E_m (x) 1E_n 2E_n, two spinor factors, m < n: 1E_(n-m) 2E_(n-m) |1> = e2 f1, |2> = -e1 f2; 1E_(m+n) 2E_(m+n) |1> = e1 f1, |2> = e2 f2'
         ]
     },
     'corepresentation_table': {

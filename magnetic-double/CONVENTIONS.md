@@ -4,7 +4,7 @@ This document defines the conventions of the records of the magnetic double poin
 parent $`\mathsf{Pin^{-}(3)1'}`$ that contain $`\bar{\mathsfit{E}}`$, up to conjugacy, and of the sections over them
 (section 40.1). It continues the conventions of the point groups (`rotation/CONVENTIONS.md`), of the double point
 groups (`double/CONVENTIONS.md`) and of the magnetic point groups (`magnetic/CONVENTIONS.md`). The files of conventions
-are numbered as one: sections 0 to 19, 20 to 29 and 30 to 39 are in those files, in that order, and sections 40 to 49 in
+are numbered as one: sections 0 to 19, 20 to 29 and 30 to 38 are in those files, in that order, and sections 40 to 49 in
 this one. It cites their sections by number and uses their notation, adding the law of the elements (section 40.2) and
 the spinor corepresentations (section 42). A record of this catalogue names each value that it takes from a record of
 those catalogues by a pointer (section 40.4). It stores the values that it derives from them by a rule, such as the
@@ -116,8 +116,10 @@ The `group` block of a record of a preimage has these fields:
 - `magnetic_type`: `"II"` or `"III"`, that of $`\mathsf{M}`$.
 - `cover_of`, `G` and, in magnetic type III, `H` and `node`: the pointers and the node of section 40.4.
 - `abstract_type` and `gap_smallgroup_id`: the isomorphism class of the group and its identifier, as in section 20.4,
-  computed in the group with the law of section 40.2. A value equal to that of the record of $`\mathsf{2G}`$ is the
-  pointer to it. Here $`\mathsf{QD_{\mathnormal{n}}}`$ is the quasidihedral group of order $`n`$ and
+  computed in the group with the law of section 40.2. A group whose identifier volumes I to III hold takes their
+  `abstract_type`. Any other identifier takes, in all its records, the string of its first record in the order of the
+  catalogue. A value equal to that of the record of $`\mathsf{2G}`$ is the pointer to it. Here
+  $`\mathsf{QD_{\mathnormal{n}}}`$ is the quasidihedral group of order $`n`$ and
   $`\mathsf{GL}(2,3)`$ the group of the invertible $`2 \times 2`$ matrices over the field of 3 elements. The group
   $`\mathsf{2C_{2}}(\mathsf{C_{1}})`$ is $`\mathsf{Z_{2}} \times \mathsf{Z_{2}}`$, whereas $`\mathsf{2C_{2}}`$ is
   $`\mathsf{Z_{4}}`$.
@@ -126,7 +128,8 @@ The `group` block of a record of a preimage has these fields:
 
 The normalizer of the group is the preimage of the normalizer of $`\mathsf{M}`$ (section 30.4), of the same `index`.
 Since $`\varTheta`$ and $`\bar{\mathsfit{E}}`$ are central, the centralizer of the group is the group
-$`\mathsf{2C1'}`$ over the centralizer $`\mathsf{2C}`$ of $`\mathsf{2G}`$ (section 20.4). Its `normalizer_index` is the
+$`\mathsf{2C1'}`$ over the centralizer $`\mathsf{2C}`$ of $`\mathsf{2G}`$ (section 20.4). A `symbol` writes the parent
+as `"2O(3)1'"`, the preimage of $`\mathsf{O(3)1'}`$. Its `normalizer_index` is the
 index of the centralizer of $`\mathsf{M}`$ in its normalizer (section 30.4) times that of $`\mathsf{2C}`$ in the
 normalizer of $`\mathsf{2G}`$ (section 20.4). That product is divided by the index of the centralizer of
 $`\mathsf{G}`$ in its normalizer (section 2.2).
@@ -151,9 +154,12 @@ The files of this catalogue are in the folder `magnetic-double/`, laid out and w
 An entry of `data/magnetic_double_groups.json` has the `id` of its record, its `kind` (`"preimage"` or `"section"`),
 `magnetic_type`, `symbol`, `hermann_mauguin` and the name `M` of the record of $`\mathsf{M}`$. An entry of a preimage
 also has `G`, and in magnetic type III `H` and `node`, and an entry of a section has `section_of`. The file also holds
-`magnetic_type_I`, the pointer to the double point groups, `aliases` (section 15.2) and `counts`. The `schema` of a file
-is `"point-group-atlas/magnetic-double/<format>/1"`. Here `<format>` is `group` for the record of a preimage, `section`
-for that of a section, `groups` for `data/magnetic_double_groups.json` and `pdf-numbers` for the numbers.
+`magnetic_type_I`, the pointer to the double point groups, and `aliases` (section 15.2). These map each preimage and
+each section over a group in a second setting to the record of its class, a section of the second class to the second
+class. Its `counts` give the records, the classes, the preimages of each magnetic type and the sections. The `schema`
+of a file is `"point-group-atlas/magnetic-double/<format>/1"`. Here `<format>` is `group` for the record of a finite
+preimage, `group-continuous` for that of a continuous one, `section` for that of a section, `groups` for
+`data/magnetic_double_groups.json` and `pdf-numbers` for the numbers.
 
 ## 41. Time reversal on spinors
 
@@ -210,8 +216,8 @@ It gives the case of $`\Lambda`$ as in section 32.1. In magnetic type II the ind
 of $`\mathsf{2G}`$ alone is of case (a), a real one is of case (b), and a complex one forms a corepresentation of case
 (c) with its complex conjugate.
 
-Among the 122 crystallographic groups of magnetic types I to III, a group outside magnetic type II has a spinor
-corepresentation of dimension greater than 1 exactly when it allows no magnetization [SGY+26, GCSL26]. The records give
+Among the 122 crystallographic groups of magnetic types I to III, a group has a spinor corepresentation of dimension
+greater than 1 exactly when it allows no magnetization [SGY+26, GCSL26]. The records give
 the counts: 31 groups have one-dimensional spinor corepresentations only, and the other 91 allow no magnetization. Of
 these 91, 38 contain neither $`\varTheta`$ nor $`\varTheta`$ times the inversion, 11 of them chiral and 27 achiral.
 
@@ -269,8 +275,8 @@ The splitting table of a group of magnetic type III restricts each spinor corepr
 group as a sum of spinor corepresentations, by the rule of section 33.1. The spinor corepresentations of
 $`\mathsf{2G1'}`$ are those of section 42.1: a pseudoreal spinor irrep of $`\mathsf{2G}`$, a real one taken twice, and a
 complex pair. The field `splitting` has one entry for each of them, a pair under its first irrep, with `irrep` and
-`terms` as in section 33.1. A spinor corepresentation of $`\mathsf{2G1'}`$ splits in the group exactly when its entry
-has more than one term.
+`terms` as in section 33.1. A spinor corepresentation of $`\mathsf{2G1'}`$ splits in the group exactly when the
+multiplicities of its terms sum to more than 1.
 
 ### 44.2 Subduction from the parent
 
@@ -299,7 +305,8 @@ corepresentations of $`\mathsf{M}`$.
 
 A copy of a corepresentation in a product follows section 38.1, with the blocks of the table of $`\mathsf{2H}`$ and
 their separations (section 24) in the place of those of sections 10.3 and 10.4. An inherited copy that the parentage in
-$`\mathsf{SU(2)}`$ separates keeps its `parent_twoJ`. A copy whose first columns are such a block times 1 or
+$`\mathsf{SU(2)}`$ separates has the `separation` `"su2-parent"` and keeps its `parent_twoJ`. A copy whose first columns
+are such a block times 1 or
 $`\mathrm{i}`$ is named by a pointer to that coupling in the record of $`\mathsf{2H}`$, with its phase. Every spinor
 corepresentation of case (b) takes the form of section 38.1 for that case.
 
@@ -321,8 +328,9 @@ thus holds two sections.
 
 Each class over a record of the magnetic point groups has a record. A group in two settings, such as
 $`\mathsf{C_{1v}}(\mathsf{C_{1}})`$ and $`\mathsf{C_{1h}}(\mathsf{C_{1}})`$, has a record in each (section 30.2),
-and so do the classes over it. The section records number 39, of 78 sections over 30 groups. Up to conjugacy in
-$`\mathsf{O(3)1'}`$ they are 35 classes over 27 groups, since the settings $`\mathsf{C_{1h}}`$, $`\mathsf{D_{1}}`$ and
+and so do the classes over it. The section records number 39, of 78 sections over 30 groups. Up to conjugacy in the
+parent $`\mathsf{Pin^{-}(3)1'}`$ they are 35 classes over 27 groups, since the settings $`\mathsf{C_{1h}}`$,
+$`\mathsf{D_{1}}`$ and
 $`\mathsf{D_{1d}}`$ are those of $`\mathsf{C_{1v}}`$, $`\mathsf{C_{2}}`$ and $`\mathsf{C_{2h}}`$.
 
 A section record holds these fields:
@@ -353,8 +361,9 @@ image (section 47). Thus the classes of the preimages are those of the subgroups
 each of them lie the classes of its sections, the orbits under the preimage of its normalizer in $`\mathsf{M}`$.
 
 The field `subgroup_lattice` has `lattice`, the pointer to the lattice of $`\mathsf{M}`$, and `nodes`, one for each
-class. The nodes are sorted by order, then by the place of their node in the lattice of $`\mathsf{M}`$, a preimage before
-the sections over it. The classes of sections over one node are in the order of their least members over the
+class. The nodes are sorted by order, then by the place of their node in the lattice of $`\mathsf{M}`$. A section has
+half the order of the preimage over the same node, so the two never tie. The classes of sections over one node are in
+the order of their least members over the
 representative of the node. A member is read as the sorted list of the numbers of its elements, and the lists are in
 lexicographic order. An element is numbered by the index of its label in $`\mathsf{2G}`$, plus
 $`\lvert\mathsf{2G}\rvert`$ for an antiunitary element of a group of magnetic type II. Each node has these fields:
@@ -455,20 +464,25 @@ case (c) of the rule of $`\mathsf{2H}`$ joined.
 ### 49.5 Products and Clebsch–Gordan coefficients
 
 The field `fusion` holds the family laws of the products with a spinor factor, as in section 37.7. A vector index is
-an integer and a spinor index a half-integer, so the condition $`m = n`$ arises only for two spinor families.
+an integer and a spinor index a half-integer, so the condition $`m = n`$ arises only for two spinor families. The
+grammars cover the rules of `fusion`, and not the indices `3j`, `3n` and `1/2` of `symmetrized_powers` nor the parity
+in a condition of `clebsch_gordan`.
 
 The field `clebsch_gordan` of an axial group has the layout of section 37.7, and the rule of section 38.1 selects its
-copies. In $`\mathsf{2D_{\infty}1'}`$ and $`\mathsf{2D_{\infty h}}(\mathsf{D_{\infty}})`$ the matrices of the spinor
+copies. A rule in words names the kinds of the factors of its product, a vector and a spinor factor or two spinor
+factors, since a vector and a spinor family can have alike labels. In $`\mathsf{2D_{\infty}1'}`$ and
+$`\mathsf{2D_{\infty h}}(\mathsf{D_{\infty}})`$ the matrices of the spinor
 families of $`\mathsf{2D_{\infty}}`$ carry the factor $`\mathrm{i}^{2n}`$, and those of the vector families do not
 carry $`(-1)^n`$. There a block depends on the parity of the vector index among the three corepresentations, $`m`$ for
 a vector factor and $`m + n`$ for a vector result. Its condition then names that parity, such as `"m > n, m even"`.
 
 The field `clebsch_gordan` of $`\mathsf{2SO(3)1'}`$, $`\mathsf{2O(3)1'}`$ and $`\mathsf{2O(3)}(\mathsf{SO(3)})`$
-(`kind` `"table"`) points to the blocks of the record `SU2` (section 24) with a spinor factor. A product has `a`, `b`,
-`table`, the entry of the file of `SU2` that holds it, and `product`, its place in that file. Its couplings follow the
-order of that file, each with its `phase`. The second equation of section 42.2 makes that phase $`\mathrm{i}`$ when the
-integer one of $`J_1`$, $`J_2`$ and $`J`$ is odd in $`\mathsf{2SO(3)1'}`$ and $`\mathsf{2O(3)1'}`$. It makes every
-phase 1 in $`\mathsf{2O(3)}(\mathsf{SO(3)})`$.
+(`kind` `"table"`) points to the blocks of the record `SU2` (section 29.3) with a spinor factor, up to its
+`twoJ_max_tabulated`, the largest $`2J_2`$ of that table. A product has `a`, `b`, `table`, the entry of the file of
+`SU2` that holds it, and `product`, its place in that file. Its couplings follow the order of that file, each with its
+`phase`. The second equation of section 38 makes that phase $`\mathrm{i}`$ when the integer one of $`J_1`$, $`J_2`$
+and $`J`$ is odd in $`\mathsf{2SO(3)1'}`$ and $`\mathsf{2O(3)1'}`$. It makes every phase 1 in
+$`\mathsf{2O(3)}(\mathsf{SO(3)})`$.
 
 ### 49.6 Closed subgroups
 
@@ -477,9 +491,9 @@ The field `subgroup_classes` has `classes`, the pointer to the closed subgroups 
 
 - `preimage`: the record of the preimage $`\mathsf{2K}`$ of the closed subgroup $`\mathsf{K}`$, in volume II for a
   group of magnetic type I.
-- `sections`: the section records over $`\mathsf{K}`$ by record name, as in section 47. These are those of volume II
-  over a group of magnetic type I and those of this catalogue over one of magnetic type III. A group of magnetic type
-  II or a continuous group has none.
+- `sections`: the pointers to the section records over $`\mathsf{K}`$, by record name, as in section 47. These are
+  those of volume II over a group of magnetic type I and those of this catalogue over one of magnetic type III. A
+  group of magnetic type II or a continuous group has none.
 
 ## Index of notation
 
@@ -501,13 +515,13 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\le`$ | less than or equal to, also of irreps in their order and of classes of subgroups by inclusion | 0.1 |
 | $`\mapsto`$ | maps to | 0.1 |
 | $`\to`$ | a product coupled to an irrep (as in $`\Gamma_1 \otimes \Gamma_2 \to \Gamma`$), a limit, a map or a rename | 0.1 |
-| $`\bar{X}`$ | the barred partner: $`\mathsfit{\bar{E}} = (\mathsfit{E}, 1)`$, the element of the kernel other than $`\mathsfit{E}`$, and $`\mathsfit{\bar{X}}`$, the lift $`(\mathsfit{X}, 1)`$ of $`\mathsfit{X}`$ of the other sign, or the class that contains it | 40.1 |
+| $`\bar{X}`$ | the barred partner: $`\mathsfit{\bar{E}}`$, the element of the kernel other than $`\mathsfit{E}`$, and $`\mathsfit{\bar{X}}`$, the lift of $`\mathsfit{X}`$ of the other sign, or the class that contains it | 40.1 |
 | $`\bar{n}`$ | the rotoinversion bar over an axis order in a `hermann_mauguin` symbol, as in $`\bar{4}`$ (with $`\mathsf{S_{4}}`$) | 2 |
 | $`\tilde{\sigma}`$ | a lift to $`\mathsf{Pin^{-}(3)}`$: $`\mathsfit{\tilde{i}}`$ of the inversion, $`\mathsfit{\tilde{\sigma}}`$ of a mirror | 40.1 |
 | $`{}^{1}\mathrm{\scriptsize E}`$ | the member 1 or 2 of a complex-conjugate pair of irreps, as a left superscript | 6 |
 | $`U^{\dagger}`$ | the conjugate transpose | 0.1 |
 | $`P(\mathsfit{g})^{\top}`$ | the transpose | 0.1 |
-| $`{}^{d}`$ | the mark of a double group before the Hermann–Mauguin symbol of the group that it covers, such as $`{}^{d}3m`$ | 40.5 |
+| $`{}^{d}`$ | the mark of a double group before the Hermann–Mauguin symbol of the group that it covers, such as $`{}^{d}3m`$ | 40.3 |
 | $`\left(\begin{smallmatrix} 0 & -1 \\ 1 & 0 \end{smallmatrix}\right)`$ | a matrix, in parentheses: in script size in tables and in the prose, in text size in displays | 0.1 |
 | $`[\mathcal{D}^{2}]`$ | the symmetrized square of a corepresentation $`\mathcal{D}`$, with $`[\mathcal{D}^{3}]`$ its symmetrized cube | 45 |
 | $`\{ \}`$ | braces: a set, or the antisymmetric part of a square $`\Gamma \otimes \Gamma`$ | 0.1 |
@@ -515,6 +529,8 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\lvert {\mu_1}\,{\mu_2}\rangle`$ | the product $`\bigl\lvert{}^{\Gamma_1}_{\,\mu_1}\bigr\rangle\bigl\lvert{}^{\Gamma_2}_{\,\mu_2}\bigr\rangle`$ of two partners, or $`\bigl\lvert{}^{J_1}_{\,m_1}\bigr\rangle\bigl\lvert{}^{J_2}_{\,m_2}\bigr\rangle`$ of two kets | 0.1 |
 | $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$ | the ket of angular momentum $`J`$ and $`z`$ component $`m`$, a spherical harmonic for integer $`J`$ | 41.1 |
 | $`\mathsf{2G}`$ | the preimage of a point group $`\mathsf{G}`$ in $`\mathsf{Pin^{-}(3)}`$, its double group, such as $`\mathsf{2T}`$ and $`\mathsf{2C_{3v}}`$ | 40.1 |
+| $`\mathsf{2G1'}`$ | the preimage $`\mathsf{2G} \cup \varTheta\,\mathsf{2G}`$ of a group $`\mathsf{G1'}`$ of magnetic type II | 40.1 |
+| $`\mathsf{2G}(\mathsf{H})`$ | the preimage $`\mathsf{2H} \cup \varTheta(\mathsf{2G} \setminus \mathsf{2H})`$ of a group $`\mathsf{G}(\mathsf{H})`$ of magnetic type III | 40.1 |
 | $`\mathrm{\scriptsize A}`$ | a one-dimensional irrep, with $`\chi(\mathsfit{g}_p) = +1`$ in an axial group | 6 |
 | $`\mathsfit{a}`$ | the antiunitary representative of the record: $`\varTheta`$ in magnetic type II, and in magnetic type III the antiunitary element whose label is the canonical lift of the representative of $`\mathsf{M}`$ | 42.1 |
 | $`\mathrm{\scriptsize A}_{1/2}`$ | a one-dimensional spinor irrep ($`\chi(\bar{E}) = -1`$), its subscript the least half-integer $`J`$ at which it occurs in $`D^{(J,p)}`$ (section 23.2) | 42.3 |
@@ -543,9 +559,10 @@ This index lists the common notation of the documents and selected symbols of th
 | corep | a corepresentation, named by its irreps, or the one that contains an irrep | 42.3 |
 | cross. sym., cross. anti. | symmetric and antisymmetric under the crossing: the rule that distinguishes two copies of an irrep or of a corepresentation in a product | 0.1 |
 | $`\mathsf{C_{s}}`$ | the group of one mirror | 2 |
-| $`D^{(J)}`$ | the irrep of $`\mathsf{SU(2)}`$ of angular momentum $`J`$, integer or half-integer | 11 |
+| $`\mathcal{D}`$ | a corepresentation, in the order of operators | 42.2 |
+| $`D^{(J)}`$ | the irrep of $`\mathsf{SU(2)}`$ of angular momentum $`J`$, integer or half-integer | 25.1 |
 | $`D^{\Gamma}(\mathsfit{g})`$ | the matrix of the irrep $`\Gamma`$ at the element $`\mathsfit{g}`$ | 9 |
-| $`D^{(J,p)}`$ | the irrep of $`\mathsf{Pin^{-}(3)}`$ of angular momentum $`J`$ and parity $`p`$, pulled back from $`\mathsf{O(3)}`$ at integer $`J`$ | 11 |
+| $`D^{(J,p)}`$ | the irrep of $`\mathsf{Pin^{-}(3)}`$ of angular momentum $`J`$ and parity $`p`$, pulled back from $`\mathsf{O(3)}`$ at integer $`J`$ | 25.1 |
 | $`d`$ | the dimension of an irrep | 9 |
 | $`\mathcal{D}_1, \mathcal{D}_2`$ | the two factors of a product of corepresentations | 46 |
 | $`\delta_{j,k}`$ | the Kronecker delta | 0.1 |
@@ -568,11 +585,9 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathrm{\scriptsize G}`$ | a four-dimensional irrep | 6 |
 | $`\mathsfit{g}`$ | an element of the group | 0.1 |
 | $`\mathsfit{g}^{k}`$ | the $`k`$-th power of $`\mathsfit{g}`$ | 0.1 |
-| $`\mathsf{G1'}`$ | the preimage $`\mathsf{2G1'}`$ of a group $`\mathsf{G1'}`$ of magnetic type II, and the parent $`\mathsf{Pin^{-}(3)1'}`$ | 40.1 |
 | $`\mathsfit{g}^{-1}`$ | the inverse of $`\mathsfit{g}`$ | 0.1 |
 | $`\mathrm{\scriptsize G}_{3/2}`$ | a four-dimensional spinor irrep, with $`{}^1\mathrm{\scriptsize G}_{J}`$ and $`{}^2\mathrm{\scriptsize G}_{J}`$ the two-dimensional spinor irreps of a complex-conjugate pair | 42.3 |
 | $`\Gamma`$ | an irrep of $`\mathsf{G}`$, with $`\Gamma'`$ an irrep of the parent record $`\mathsf{T}`$, $`\mathsf{O}`$ or $`\mathsf{I}`$ whose bases a derived record relabels | 6 |
-| $`\mathsf{G}(\mathsf{H})`$ | the preimage $`\mathsf{2G}(\mathsf{H}) = \mathsf{2H} \cup \varTheta(\mathsf{2G} \setminus \mathsf{2H})`$ of a group $`\mathsf{G}(\mathsf{H})`$ of magnetic type III | 40.1 |
 | $`\mathsf{GL}(2,3)`$ | the group of the invertible $`2 \times 2`$ matrices over the field of 3 elements | 40.5 |
 | $`\mathrm{g}, \mathrm{u}`$ | the parity tags of an irrep label: gerade (even under the inversion $`\mathsfit{i}`$) and ungerade (odd) | 6 |
 | $`\mathsf{H}`$ | a subgroup of $`\mathsf{G}`$: its own record, or the representative of its class | 12 |
@@ -592,6 +607,7 @@ This index lists the common notation of the documents and selected symbols of th
 | irrep | an irrep | 0.1 |
 | $`J`$ | the angular momentum of an irrep $`D^{(J,p)}`$ of $`\mathsf{Pin^{-}(3)}`$: $`J = 0, \tfrac{1}{2}, 1, \tfrac{3}{2}, \dots`$ | 44.2 |
 | $`J_1, J_2`$ | the angular momenta of the two factors of a product, or the indices of their families | 10 |
+| $`K`$ | the complex conjugation | 42.2 |
 | $`k`$ | the index of an element (from 0) | 9 |
 | $`\kappa`$ | the copy index of an irrep or of a corepresentation | 0.1 |
 | $`\Lambda`$ | an irrep of a subgroup | 12 |
@@ -603,6 +619,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mu`$ | the partner index of an irrep | 0.1 |
 | $`\mu_1, \mu_2`$ | the partners of the two factors of a product | 10 |
 | $`\mathcal{N}`$ | the normalization of a Clebsch–Gordan or subduction block $`\mathcal{E}/\sqrt{\mathcal{N}}`$ | 10 |
+| $`N`$ | the unitary matrix of the representative in the cases (a) and (b), with $`D^{\Lambda}(\mathsfit{h})^{\top} N = N\, D^{\Lambda^{\mathsfit{a}}}(\mathsfit{h})^{\top}`$ | 42.2 |
 | $`n`$ | the number of elements of a class, before its symbol, such as the 8 of $`\mathsfit{8C_3}`$ | 5 |
 | $`n`$ | the index of a family of irreps, with $`n`$ and $`n'`$ the indices of the two factors of a product | 16 |
 | normal | whether a subgroup is normal | 0.1 |
@@ -618,8 +635,10 @@ This index lists the common notation of the documents and selected symbols of th
 | parent J | the copy of an irrep that $`\mathsf{SU(2)}`$ parentage places in the components of total angular momentum $`J`$, each copy orthogonal to those before | 46 |
 | $`\varphi`$ | the golden ratio $`\tfrac{1}{2}\bigl(1 + \sqrt{5}\bigr)`$ | 0.1 |
 | $`\pi`$ | the ratio of a circle's circumference to its diameter | 0.1 |
-| $`\mathsf{Pin^{-}(3)}`$ | the parent, $`\mathsf{SU(2)} \times \{+1, -1\}`$: the double cover of $`\mathsf{O(3)}`$ in which the lift of the inversion is central of order 2 | 40.1 |
+| $`\mathsf{Pin^{-}(3)}`$ | $`\mathsf{SU(2)} \times \{+1, -1\}`$: the double cover of $`\mathsf{O(3)}`$ in which the lift of the inversion is central of order 2 | 40.1 |
+| $`\mathsf{Pin^{-}(3)1'}`$ | the parent: the elements of $`\mathsf{Pin^{-}(3)}`$ and their products with time reversal $`\varTheta`$, of square $`\mathsfit{\bar{E}}`$ | 40.1 |
 | $`\psi`$ | the azimuth of an element of an atom of the class space, $`\mathsfit{\sigma_v}(\psi)`$ or $`\mathsfit{C_2'}(\psi)`$ | 0.2 |
+| $`\psi`$ | the variable of the characters on an arc of the class space, half the angle $`\omega`$ of the lift | 49.2 |
 | $`\mathsf{QD_{\mathnormal{n}}}`$ | the quasidihedral group of order $`n`$ | 40.5 |
 | $`\mathbb{R}`$ | the real numbers | 0.1 |
 | reality | the reality of an irrep: real, pseudoreal or complex | 0.1 |
@@ -628,7 +647,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsfit{\sigma_d}`$ | a vertical mirror outside the class of $`\mathsfit{\sigma_v}(0)`$, or a diagonal mirror of $`\mathsf{T_{d}}`$ and $`\mathsf{O_{h}}`$ | 5 |
 | $`\mathsfit{\sigma_h}`$ | the horizontal mirror, in the $`xy`$ plane, or a mirror in a coordinate plane in $`\mathsf{T_{h}}`$ and $`\mathsf{O_{h}}`$ | 5 |
 | $`\mathsfit{\sigma_v}`$ | a vertical mirror, in the class of $`\mathsfit{\sigma_v}(0)`$ | 5 |
-| $`\mathsf{SL}(2,\mathnormal{q})`$ | the group of the $`2 \times 2`$ matrices of determinant 1 over the field of $`q`$ elements | 40.5 |
+| $`\mathsf{SL}(2,\mathnormal{q})`$ | the group of the $`2 \times 2`$ matrices of determinant 1 over the field of $`q`$ elements | 20.4 |
 | $`\mathsfit{S_{\mathnormal{n}}^{\mathnormal{k}}}`$ | the rotoreflection: $`\mathsfit{C_{\mathnormal{n}}^{\mathnormal{k}}}`$ and the reflection in the plane normal to its axis ($`k`$ odd) | 5 |
 | $`\mathsf{SO(3)}`$ | the group of all rotations, with $`\mathsf{SO(2)}`$ the rotations about one axis and $`\mathsf{SO(\mathnormal{N})}`$ the rotations of $`N`$ dimensions | 3 |
 | square | the class of the squares of the elements of a class (of a continuous group, the square of each antiunitary element of a component) | 40.2 |
@@ -637,11 +656,13 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsf{T}`$ | the rotations of the tetrahedron | 3 |
 | $`\mathrm{\scriptsize T}`$ | a three-dimensional irrep | 6 |
 | $`t`$ | the variable of the generating functions | 14 |
+| $`t`$ | the label of an element $`(\mathsfit{x}, t)`$ of the parent: 0 for a unitary element, 1 for an antiunitary one, with $`u`$ a second one | 40.2 |
 | $`\mathsf{T_{d}}`$ | the symmetries of the tetrahedron | 3 |
 | $`\mathsf{T_{h}}`$ | $`\mathsf{T}`$ with the inversion | 3 |
+| $`\theta`$ | the sign of an element of the parent: $`+1`$ when it is unitary, $`-1`$ when it is antiunitary | 40.1 |
 | $`\varTheta`$ | time reversal | 40.1 |
 | type | the magnetic type of a subgroup, I, II or III | 48 |
-| $`U(\mathsfit{g})`$ | the canonical lift of the element $`\mathsfit{g}`$ of a point group to $`\mathsf{SU(2)}`$, the lift of its rotation part of nonnegative scalar part, with $`U`$, $`V`$ elements of $`\mathsf{SU(2)}`$ | 40.4 |
+| $`U(\mathsfit{g})`$ | the canonical lift of the element $`\mathsfit{g}`$ of a point group to $`\mathsf{SU(2)}`$, the lift of its rotation part of nonnegative scalar part, with $`U`$, $`V`$ elements of $`\mathsf{SU(2)}`$ | 21.1 |
 | $`x, y, z`$ | the coordinates of a point and the coordinate axes, or the variables of the polynomials | 4 |
 | $`\mathsf{Z_{\mathnormal{n}}}`$ | the cyclic group of order $`n`$ | 2 |
 | $`\zeta_{n}`$ | the root of unity $`\mathrm{e}^{2\pi\mathrm{i}/n}`$ | 0.1 |

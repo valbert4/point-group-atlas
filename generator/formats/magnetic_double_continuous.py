@@ -20,8 +20,8 @@ from . import magnetic_continuous as MC
 from . import magnetic_latex as ML
 from . import representations as R
 from .double_latex import follow, half_frac, record_of, target
-from .magnetic_double_latex import (COMPLEX_CONJUGATE, PARENT, double_linked, group_cells, magnetic_linked, msym,
-                                    own_linked, section_of)
+from .magnetic_double_latex import (COMPLEX_CONJUGATE, DOUBLE_PDF, PARENT, double_linked, group_cells,
+                                    magnetic_linked, msym, own_linked, section_of)
 from .angular import PARENT_RULE
 from .typeset import (CONSTANTS, SNAKE_OFF, TEXT_WIDTH, fill_width, index_tex, irrep_label, labels_width, multiple,
                       row_end, snake_mark)
@@ -118,6 +118,8 @@ class Doc(L.Document):
             text = str(index)
             if template.startswith("D^(j"):
                 return DCN.label_tex(template.replace("(j", "(%s" % index_text(text), 1))
+            # |n-n'| as a vector family's label writes it (typeset.irrep_label), one form in both kinds
+            text = re.sub(r"\|([^|]*)\|", r"\\lvert \1\\rvert", text)
             return DCN.label_tex(template.replace("_n", "_%s" % text, 1))
         fam = self.vfam[f]
         template = fam["label_template"]
@@ -234,7 +236,7 @@ def section_identification(D):
             elif k in ("normalizer", "centralizer"):
                 cell = group_cells(v, k)
             elif k == "hermann_mauguin":
-                cell = r"$\dmark%s$" % ML.hm_magnetic(v[2:])[1:-1]
+                cell = r"$\dmark%s$" % ML.hm_magnetic(v[2:], D.Gstem, D.grey)[1:-1]
             rows.append((k, cell))
         if rows:
             cells.append(rows)
@@ -255,9 +257,10 @@ def section_identification(D):
                    r"products of time reversal $\varTheta$ with the other elements of $%s$ (CONVENTIONS.pdf, "
                    r"section 40.1). The field \texttt{subgroup} names the entry of $%s$ among the closed subgroups of "
                    r"the record of $%s$." % (D.sym, D.H2sym, D.G2sym, D.H2sym, D.G2sym))
-    out.append(r"The field \texttt{cover\symbol{95}of} names the magnetic group %s that it covers, and \texttt{G}%s "
-               r"name the preimages of its groups (CONVENTIONS.pdf, section 40.4)." % (
-                   magnetic_linked(D.M), "" if D.grey else r" and \texttt{H}"))
+    out.append(r"The field \texttt{cover\symbol{95}of} names the magnetic group %s that it covers, and %s "
+               r"(CONVENTIONS.pdf, section 40.4)." % (
+                   magnetic_linked(D.M), r"\texttt{G} names the preimage of its group" if D.grey
+                   else r"\texttt{G} and \texttt{H} name the preimages of its groups"))
     out.append(D.define("relation.central")
                + r"The abstract type is that of section 49.1, where $\centprod$ is the product of two groups whose "
                  r"elements $\elt{\barred{E}}$ are identified. The group is continuous, so it has no identifier of "
@@ -585,7 +588,12 @@ def condition_tex(cond, both):
 
 
 def rule_rows(D, rules):
-    out = []
+    """The rows (lhs, rhs, condition) of the family laws, each rule set once: the products of a vector and a spinor
+    factor and of two spinor factors are set alike, and where they follow one rule a single row gives it, with the
+    condition of the two spinor factors, "always" or m != n (a vector index never equals a spinor index, so the rule of
+    a vector and a spinor factor, "always", holds there too).  The vector factors come first, so a rule of two spinor
+    factors meets the rule of a vector and a spinor factor that it joins."""
+    out, mixed_rows = [], {}
     for r in rules:
         both = "index" in r["a"] and "index" in r["b"]
         terms = []
@@ -594,8 +602,18 @@ def rule_rows(D, rules):
                 terms.append(D.term_tex(t))
             else:
                 terms.append(multiple(t["multiplicity"], MC.indexed(D, t, both)))
-        out.append((r"%s\irrprod %s" % (MC.indexed(D, r["a"], both), MC.indexed(D, r["b"], both)),
-                    r"\oplus ".join(terms), condition_tex(r["condition"], both)))
+        row = (r"%s\irrprod %s" % (MC.indexed(D, r["a"], both), MC.indexed(D, r["b"], both)),
+               r"\oplus ".join(terms), condition_tex(r["condition"], both))
+        mixed = (r["a"]["corepresentation"] in D.spinor_ids) != (r["b"]["corepresentation"] in D.spinor_ids)
+        if both and not D.spherical and mixed and r["condition"] == "always":
+            mixed_rows[row[:2]] = len(out)
+        elif both and not D.spherical and not mixed and r["condition"] in ("always", "m != n") and \
+                row[:2] in mixed_rows:
+            out[mixed_rows.pop(row[:2])] = row
+            continue
+        elif row in out:
+            continue
+        out.append(row)
     return out
 
 
@@ -622,9 +640,11 @@ def section_fusion(D):
     D.w(r"A row is a rule for the products of two families of corepresentations with a spinor factor, the first in %s. "
         % ORDER + D.define("index.family")
         + r"A row gives the product of the families, of indices $%s$ and $%s$, and its decomposition, with the "
-          r"condition on the indices where the rule has one. A vector index never equals a spinor index, which is "
-          r"half-odd. The products of two corepresentations of the magnetic group are those of %s "
-          r"(\texttt{vector\symbol{95}products}). %s" % (a, b, magnetic_linked(D.M), MC.SQUARES))
+          r"condition on the indices where the rule has one. A vector index is an integer and a spinor index is "
+          r"half-odd, so the two are never equal. Where the products of a vector and a spinor factor and those of two "
+          r"spinor factors follow one rule, a single row gives it. The products of two corepresentations of the "
+          r"magnetic group are those of %s (\texttt{vector\symbol{95}products}). %s" % (
+              a, b, magnetic_linked(D.M), MC.SQUARES))
     rules_table(D, rows)
 
 
@@ -672,11 +692,15 @@ def section_clebsch_gordan(D):
                           if D.M == "O3-1p" else ""))
         return
     D.section("Clebsch--Gordan coefficients", "sections 24, 38, 46 and 49.5")
-    blocks, shown, ones, conditions, parity = [], [], False, False, False
+    blocks, shown, ones, conditions, parity, kinds = [], [], False, False, False, False
     for p in cg["products"]:
         both = "index" in p["a"] and "index" in p["b"]
         cond = condition_tex(p["condition"], both)
         parity |= "even" in p["condition"] or "odd" in p["condition"]
+        # the kinds of two factors with indices, whose labels a vector and a spinor family share, so that no heading
+        # prints twice with different coefficients
+        mixed = (p["a"]["corepresentation"] in D.spinor_ids) != (p["b"]["corepresentation"] in D.spinor_ids)
+        note = ("a vector and a spinor factor" if mixed else "two spinor factors") if both else ""
         for c in p["couplings"]:
             if corep_dim(D, p["a"]) == corep_dim(D, p["b"]) == 1:
                 if c["N"] != ONE or [[(t["i"], t["k"], t["e"]) for t in q["terms"]] for q in c["partners"]] != [
@@ -686,8 +710,9 @@ def section_clebsch_gordan(D):
                 continue
             shown.append(c)
             conditions |= bool(cond)
+            kinds |= bool(note)
             blocks.append((p, (MC.indexed(D, p["a"], both), MC.indexed(D, p["b"], both), MC.indexed(D, c["c"], both)),
-                           c, cond))
+                           c, cond, note))
     if not blocks:
         D.w(R.one_dimensional_sentence("corepresentation"))
         return
@@ -695,6 +720,8 @@ def section_clebsch_gordan(D):
     D.w(r"The partners of a corepresentation of dimension 2 are the basis of the matrices of its irrep, or its two "
         r"irreps in case (c) (CONVENTIONS.pdf, sections 42.2 and 49.3).")
     ML.blocks_legend(D, shown, "".join([
+        r" Where both factors carry an index, the product is followed by their kinds, a vector and a spinor factor or "
+        r"two spinor factors, since the labels of a vector and of a spinor family are alike." if kinds else "",
         r" A condition on $n$ and $n'$ follows the product where the block holds only under it." if conditions else "",
         r" A condition may name the parity of the vector index among the three, $n$ or $n + n'$, since the matrices of "
         r"the spinor families of $%s$ carry the factor $\iunit^{2n}$ (CONVENTIONS.pdf, section 49.5)." % D.H2sym
@@ -705,16 +732,35 @@ def section_clebsch_gordan(D):
 
 
 # ---------------------------------------------------------------- Subgroups: Closed subgroups
+def shown_symbol(stem):
+    """The symbol of a record of volume II or of this catalogue by its name, with the names C_s for C1v and C_i for S2 of
+    the closed subgroups of volume III (names.display_symbol): 2C1v -> 2C_s, 2C2h-C1v -> 2C_2h(C_s), C1v-C1 -> C_s(C_1);
+    a section of the second class, b at the end of its name, without its b."""
+    two = stem.startswith("2")
+    base = stem[1:] if two else stem
+    base = base[:-1] if base.endswith("b") and not base.endswith("1p") else base
+    return ("2" if two else "") + names.display_symbol(base)
+
+
+def double_shown(symbol):
+    """The symbol of a record of volume II with the names C_s for C_1v and C_1h and C_i for S_2 of volume III's closed
+    subgroups: 2C_1v -> 2C_s, S_2b -> C_ib, SU(2) unchanged."""
+    return re.sub(r"(?<![A-Za-z_])S_2(?![0-9])", "C_i", re.sub(r"C_1[vh](?![0-9])", "C_s", symbol))
+
+
 def linked_record(pointer):
-    """A record of volume II or of this catalogue, linked to its document; a section of the second class over S_2n by its
-    symbol and the mark of the second class (magnetic_double_latex.group_tex)."""
+    """A record of volume II or of this catalogue, linked to its document, by its symbol as volume III's closed subgroups
+    write it (shown_symbol, double_shown); a section of the second class with the mark of the second class."""
     cat, stem = target(pointer)[0], target(pointer)[1]
+    second = stem.endswith("b") and not stem.endswith("1p")
     if cat == "double":
-        return double_linked(stem)
-    symbol = record_of("magnetic-double", stem)["group"]["symbol"]
-    if stem.endswith("b") and symbol.endswith("b"):
-        return r"\href{%s.pdf}{$%s\secondclass$}" % (stem, msym(symbol[:-1]))
-    return own_linked(stem, symbol)
+        symbol = double_shown(record_of("double", stem)["group"]["symbol"])
+        symbol = symbol[:-1] if second and symbol.endswith("b") else symbol
+        from .double_latex import pgrp
+        tex = "$%s%s$" % (pgrp(symbol), r"\secondclass" if second else "")
+        return r"\href{%s}{%s}" % (DOUBLE_PDF % stem, tex)
+    tex = "$%s%s$" % (msym(shown_symbol(stem)), r"\secondclass" if second else "")
+    return r"\href{%s.pdf}{%s}" % (stem, tex) if stem in names.MAGNETIC_DOUBLE_NAMES else tex
 
 
 def section_subgroups(D):
@@ -731,7 +777,9 @@ def section_subgroups(D):
     rows = [["$\\grp{K}$", "preimage", "sections"]]
     for key in ("continuous", "finite"):
         for x, e in zip(classes[key], sc[key]):
-            rows.append(["$%s$" % msym(x["symbol"]), linked_record(e["preimage"]),
+            # K by the name of its record, C_s and C_i as volume III's closed subgroups write them
+            k = names.display_symbol(target(x["record"])[1]) if isinstance(x["record"], str) else x["symbol"]
+            rows.append(["$%s$" % msym(k), linked_record(e["preimage"]),
                          ", ".join(linked_record(s) for s in e["sections"]) or "---"])
     D.w(r"{\small%s\begin{longtable}{@{}lll@{}}\toprule" % snake_mark(6.0, labels_width(rows, 6.0)))
     D.w(" & ".join(rows[0]) + r"\\\midrule\endhead")

@@ -37,7 +37,7 @@ USED_MORE = ("group.su2", "matrix.wigner", "group.abstract.dihedral", "group.abs
 MAGNETIC_DOUBLE = (
     S("group.parent.md", "group", r"\grp{Pin^{-}(3)1'}",
       r"the parent: the elements of $\grp{Pin^{-}(3)}$ and their products with time reversal $\varTheta$, of "
-      r"square $\elt{\barred{E}}$", r"\grp{Pin^{-}(3)1'}", defined=("conv:40.1",)),
+      r"square $\elt{\barred{E}}$", r"\grp{Pin^{-}(3)1'}", r"\grp{Pin^{-}(#)#'}", defined=("conv:40.1",)),
     S("matrix.reversal.kets", "matrix", r"U_{\varTheta}",
       r"the matrix of time reversal on the kets $m = J, \dots, -J$", r"U_{\varTheta}", r"U_{\varTheta}^{*}",
       r"U_{\varTheta}^{-#}", scope=SECTIONS + ("*|corep_matrices|",), defined=("conv:41.1", "part:corep_matrices")),
@@ -75,7 +75,11 @@ MAGNETIC_DOUBLE = (
       "ambivalent", defined=("part:elements", "conv:40.2")),
     S("index.label.t", "index", "t",
       r"the label of an element $(\elt{x}, t)$ of the parent: 0 for a unitary element, 1 for an antiunitary one, with "
-      r"$u$ a second one", "t", "u", scope=LOCAL, defined=("conv:40.2", "part:elements")),
+      r"$u$ a second one", "t", "u", scope=LOCAL, defined=("conv:40.2", "part:elements"), index=True),
+    S("angle.psi.half", "index", r"\psi",
+      r"the variable of the characters on an arc of the class space, half the angle $\omega$ of the lift", r"\psi",
+      scope=("conventions|conv:49|",),
+      defined=("conv:49.2",), index=True),
 )
 
 
@@ -95,10 +99,14 @@ PLACES = {"conv:20": "conv:40.1", "conv:20.1": "conv:40.1", "conv:20.2": "conv:4
 MEANING = {
     "group.magnetic": r"a magnetic point group, a closed subgroup of the parent $\grp{O(3)1'}$, whose preimage a record "
                       r"of this catalogue holds",
-    "group.magnetic.gray": r"the preimage $\grp{2G1'}$ of a group $\grp{G1'}$ of magnetic type II, and the parent "
-                           r"$\grp{Pin^{-}(3)1'}$",
-    "group.magnetic.blackwhite": r"the preimage $\grp{2G}(\grp{H}) = \grp{2H} \cup \varTheta(\grp{2G} \setminus \grp{2H})$ "
-                                 r"of a group $\grp{G}(\grp{H})$ of magnetic type III",
+    "group.magnetic.gray": r"the preimage $\grp{2G} \cup \varTheta\,\grp{2G}$ of a group $\grp{G1'}$ of magnetic type "
+                           r"II",
+    "group.magnetic.blackwhite": r"the preimage $\grp{2H} \cup \varTheta(\grp{2G} \setminus \grp{2H})$ of a group "
+                                 r"$\grp{G}(\grp{H})$ of magnetic type III",
+    "group.pin.minus": r"$\grp{SU(2)} \times \{+1, -1\}$: the double cover of $\grp{O(3)}$ in which the lift of the "
+                       r"inversion is central of order 2",
+    "mark.bar": r"the barred partner: $\elt{\barred{E}}$, the element of the kernel other than $\elt{E}$, and "
+                r"$\elt{\barred{X}}$, the lift of $\elt{X}$ of the other sign, or the class that contains it",
     "element.antiunitary": r"the antiunitary representative of the record: $\varTheta$ in magnetic type II, and in "
                            r"magnetic type III the antiunitary element whose label is the canonical lift of the "
                            r"representative of $\grp{M}$",
@@ -109,9 +117,15 @@ MEANING = {
 }
 
 
-# The records whose place in this catalogue's conventions is set here.
-DEFINED = {"function.section": ("conv:47",), "group.su2": ("conv:40.4",), "matrix.lift.su2": ("conv:40.4",),
-           "local.pin.sign": ("conv:40.4",), "matrix.frame": ("conv:40.4", "part:elements")}
+# The records whose place in the conventions is set here: the mark ^d of section 40.3, and the lift U(g), SL(2,q) and
+# D^(J), D^(J,p) where volume II defines them (the files are numbered as one).
+DEFINED = {"function.section": ("conv:47",), "group.su2": ("conv:40.4",), "matrix.lift.su2": ("conv:21.1",),
+           "local.pin.sign": ("conv:40.4",), "matrix.frame": ("conv:40.4", "part:elements"),
+           "mark.double": ("conv:40.3", "part:identification"), "group.abstract.sl": ("conv:20.4",)}
+# The places of records of Rotation that this catalogue reads with volume II's meaning, outside PLACES.
+BASE_DEFINED = {"irrep.o3": ("conv:25.1", "part:subduction_parent"), "irrep.so3": ("conv:25.1",)}
+# The notation that this catalogue shows in place of a record's own: its groups are preimages.
+GLYPH = {"group.magnetic.gray": r"\grp{2G1'}", "group.magnetic.blackwhite": r"\grp{2G}(\grp{H})"}
 
 
 def _placed(r):
@@ -122,6 +136,8 @@ def _placed(r):
     out = r._replace(defined=DEFINED.get(r.id, defined or r.defined), forms=r.forms + MORE_FORMS.get(r.id, ()))
     if r.id in MEANING:
         out = out._replace(meaning=MEANING[r.id])
+    if r.id in GLYPH:
+        out = out._replace(glyph=GLYPH[r.id])
     return out
 
 
@@ -144,7 +160,7 @@ def _widened(r):
 DROP_UNUSED = (
     'angle.phi', 'class.rotation.angle', 'delimiter.bracket', 'element.binary.angle', 'element.mirror.angle',
     'element.rotation.axis', 'element.rotation.z', 'function.multiplicity.corep', 'group.abstract.alternating',
-    'group.abstract.quaternion', 'group.abstract.symmetric', 'group.parent.md', 'group.timereversal',
+    'group.abstract.quaternion', 'group.abstract.symmetric', 'group.timereversal',
     'head.multipole.electric', 'head.multipole.electric.toroidal', 'head.multipole.magnetic',
     'head.multipole.magnetic.toroidal', 'head.name.property', 'head.parity', 'head.polynomial', 'head.properties',
     'head.spaces', 'index.family.N', 'index.rule.k', 'irrep.antiunitary', 'label.jahn', 'local.component.axial',
@@ -171,6 +187,8 @@ def records():
         if key in base and "defined" in replace[key]:
             replace[key] = dict(replace[key], defined=_placed(base[key]._replace(
                 defined=tuple(replace[key]["defined"]))).defined)
+    for key, defined in BASE_DEFINED.items():
+        replace[key] = dict(replace[key], defined=defined)
     out, _ = N.extend(extra, drop=tuple(r.id for r in N.BASE_RECORDS if r.id not in used and r.id not in double),
                       replace={k: v for k, v in replace.items() if k in base and k in used})
     return out

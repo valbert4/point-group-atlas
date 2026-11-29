@@ -581,7 +581,22 @@ o3m = <|
       "irrep" -> "E3"
     |>
   },
-  "frame" -> <|"matrix" -> {{1, 0, 0}, {0, 1, 0}, {0, 0, 1}}, "node" -> "n34"|>,
+  "frame" -> <|
+    "matrix" -> {
+      {
+        (1/2 Exp[2 Pi I/16] + -1/2 Exp[2 Pi I 7/16]),
+        (-1/2 Exp[2 Pi I 3/16] + 1/2 Exp[2 Pi I 5/16]),
+        0
+      },
+      {
+        (1/2 Exp[2 Pi I 3/16] + -1/2 Exp[2 Pi I 5/16]),
+        (1/2 Exp[2 Pi I/16] + -1/2 Exp[2 Pi I 7/16]),
+        0
+      },
+      {0, 0, 1}
+    },
+    "node" -> "n36"
+  |>,
   "fusion" -> <|
     "corepresentations" -> {"A1", "A2", "B1", "B2", "E1", "E2", "E3"},
     "products" -> {
@@ -755,7 +770,7 @@ o3m = <|
     "H" -> "rotation/D4d#",
     "abstract_type" -> "rotation/D8h#/group/abstract_type",
     "allowed_properties" -> {},
-    "antiunitary_character" -> "B1u",
+    "antiunitary_character" -> "B2u",
     "centralizer" -> <|"normalizer_index" -> 8, "symbol" -> "C_2h1'"|>,
     "gap_smallgroup_id" -> "rotation/D8h#/group/gap_smallgroup_id",
     "hermann_mauguin" -> "8'/m'mm'",
@@ -763,10 +778,25 @@ o3m = <|
       "axial_even" -> <|"matrix" -> {{1, 0, 0}, {0, 1, 0}, {0, 0, 1}}, "record" -> "rotation/D8#"|>,
       "axial_odd" -> <|"matrix" -> {{1, 0, 0}, {0, 1, 0}, {0, 0, 1}}, "record" -> "rotation/D8h#"|>,
       "polar_even" -> <|"matrix" -> {{1, 0, 0}, {0, 1, 0}, {0, 0, 1}}, "record" -> "rotation/D8h#"|>,
-      "polar_odd" -> <|"matrix" -> {{1, 0, 0}, {0, 1, 0}, {0, 0, 1}}, "record" -> "rotation/D4d#"|>
+      "polar_odd" -> <|
+        "matrix" -> {
+          {
+            (1/2 Exp[2 Pi I/16] + -1/2 Exp[2 Pi I 7/16]),
+            (1/2 Exp[2 Pi I 3/16] + -1/2 Exp[2 Pi I 5/16]),
+            0
+          },
+          {
+            (-1/2 Exp[2 Pi I 3/16] + 1/2 Exp[2 Pi I 5/16]),
+            (1/2 Exp[2 Pi I/16] + -1/2 Exp[2 Pi I 7/16]),
+            0
+          },
+          {0, 0, 1}
+        },
+        "record" -> "rotation/D4d#"
+      |>
     |>,
     "magnetic_type" -> "III",
-    "node" -> "n34",
+    "node" -> "n36",
     "normalizer" -> <|"index" -> 2, "symbol" -> "D_8h1'"|>,
     "preimage" -> "magnetic-double/2D8h-D4d#",
     "symbol" -> "D_8h(D_4d)"
@@ -827,52 +857,52 @@ o3m = <|
       <|
         "J" -> 0,
         "kind" -> "magnetic-toroidal",
-        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/g/table/0/B1u"
+        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/g/table/0/B2u"
       |>,
       <|
         "J" -> 1,
         "kind" -> "magnetic-toroidal",
-        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/u/table/1/B1u"
+        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/u/table/1/B2u"
       |>,
       <|
         "J" -> 2,
         "kind" -> "magnetic-toroidal",
-        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/g/table/2/B1u"
+        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/g/table/2/B2u"
       |>,
       <|
         "J" -> 3,
         "kind" -> "magnetic-toroidal",
-        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/u/table/3/B1u"
+        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/u/table/3/B2u"
       |>,
       <|
         "J" -> 4,
         "kind" -> "magnetic-toroidal",
-        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/g/table/4/B1u"
+        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/g/table/4/B2u"
       |>,
       <|
         "J" -> 0,
         "kind" -> "magnetic",
-        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/u/table/0/B1u"
+        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/u/table/0/B2u"
       |>,
       <|
         "J" -> 1,
         "kind" -> "magnetic",
-        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/g/table/1/B1u"
+        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/g/table/1/B2u"
       |>,
       <|
         "J" -> 2,
         "kind" -> "magnetic",
-        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/u/table/2/B1u"
+        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/u/table/2/B2u"
       |>,
       <|
         "J" -> 3,
         "kind" -> "magnetic",
-        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/g/table/3/B1u"
+        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/g/table/3/B2u"
       |>,
       <|
         "J" -> 4,
         "kind" -> "magnetic",
-        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/u/table/4/B1u"
+        "multiplicity" -> "rotation/D8h#/subduction_o3/parities/u/table/4/B2u"
       |>
     },
     "rings" -> <|
@@ -907,7 +937,7 @@ o3m = <|
           "a" -> 1,
           "b" -> 3,
           "basis" -> {
-            <|"0,1,0;0,3,0" -> 1, "0,1,0;2,1,0" -> -3, "1,0,0;1,2,0" -> -3, "1,0,0;3,0,0" -> 1|>
+            <|"0,1,0;1,2,0" -> -3, "0,1,0;3,0,0" -> 1, "1,0,0;0,3,0" -> -1, "1,0,0;2,1,0" -> 3|>
           }
         |>,
         <|"a" -> 2, "b" -> 1, "basis" -> {}|>,
@@ -927,7 +957,7 @@ o3m = <|
           "a" -> 3,
           "b" -> 1,
           "basis" -> {
-            <|"0,3,0;0,1,0" -> 1, "1,2,0;1,0,0" -> -3, "2,1,0;0,1,0" -> -3, "3,0,0;1,0,0" -> 1|>
+            <|"0,3,0;1,0,0" -> -1, "1,2,0;0,1,0" -> -3, "2,1,0;1,0,0" -> 3, "3,0,0;0,1,0" -> 1|>
           }
         |>
       }
@@ -952,15 +982,15 @@ o3m = <|
     <|"class" -> "C4", "elements" -> {3, 4}, "sign" -> 1|>,
     <|"class" -> "C83", "elements" -> {5, 6}, "sign" -> -1|>,
     <|"class" -> "C2", "elements" -> {7}, "sign" -> 1|>,
-    <|"class" -> "C2p", "elements" -> {8, 9, 10, 11}, "sign" -> 1|>,
-    <|"class" -> "C2pp", "elements" -> {12, 13, 14, 15}, "sign" -> -1|>,
+    <|"class" -> "C2p", "elements" -> {8, 9, 10, 11}, "sign" -> -1|>,
+    <|"class" -> "C2pp", "elements" -> {12, 13, 14, 15}, "sign" -> 1|>,
     <|"class" -> "i", "elements" -> {16}, "sign" -> -1|>,
     <|"class" -> "sh", "elements" -> {17}, "sign" -> -1|>,
     <|"class" -> "S8", "elements" -> {18, 19}, "sign" -> 1|>,
     <|"class" -> "S4", "elements" -> {20, 21}, "sign" -> -1|>,
     <|"class" -> "S83", "elements" -> {22, 23}, "sign" -> 1|>,
-    <|"class" -> "sv", "elements" -> {24, 25, 26, 27}, "sign" -> -1|>,
-    <|"class" -> "sd", "elements" -> {28, 29, 30, 31}, "sign" -> 1|>
+    <|"class" -> "sv", "elements" -> {24, 25, 26, 27}, "sign" -> 1|>,
+    <|"class" -> "sd", "elements" -> {28, 29, 30, 31}, "sign" -> -1|>
   },
   "splitting" -> {
     <|
@@ -973,11 +1003,11 @@ o3m = <|
     |>,
     <|
       "irrep" -> "B1g",
-      "terms" -> {<|"corepresentation" -> "B1", "multiplicity" -> 1|>}
+      "terms" -> {<|"corepresentation" -> "B2", "multiplicity" -> 1|>}
     |>,
     <|
       "irrep" -> "B2g",
-      "terms" -> {<|"corepresentation" -> "B2", "multiplicity" -> 1|>}
+      "terms" -> {<|"corepresentation" -> "B1", "multiplicity" -> 1|>}
     |>,
     <|
       "irrep" -> "E1g",
@@ -1001,11 +1031,11 @@ o3m = <|
     |>,
     <|
       "irrep" -> "B1u",
-      "terms" -> {<|"corepresentation" -> "A1", "multiplicity" -> 1|>}
+      "terms" -> {<|"corepresentation" -> "A2", "multiplicity" -> 1|>}
     |>,
     <|
       "irrep" -> "B2u",
-      "terms" -> {<|"corepresentation" -> "A2", "multiplicity" -> 1|>}
+      "terms" -> {<|"corepresentation" -> "A1", "multiplicity" -> 1|>}
     |>,
     <|
       "irrep" -> "E1u",
@@ -1058,17 +1088,17 @@ o3m = <|
         "symbol" -> "C_2"
       |>,
       <|
-        "magnetic_type" -> "I",
-        "node" -> "n02",
-        "record" -> "rotation/C2#",
-        "symbol" -> "C_2"
-      |>,
-      <|
         "magnetic_type" -> "III",
-        "node" -> "n03",
+        "node" -> "n02",
         "record" -> "magnetic/C2-C1#",
         "symbol" -> "C_2(C_1)",
         "unitary" -> <|"member" -> 0, "node" -> "n00"|>
+      |>,
+      <|
+        "magnetic_type" -> "I",
+        "node" -> "n03",
+        "record" -> "rotation/C2#",
+        "symbol" -> "C_2"
       |>,
       <|
         "magnetic_type" -> "III",
@@ -1085,17 +1115,17 @@ o3m = <|
         "unitary" -> <|"member" -> 0, "node" -> "n00"|>
       |>,
       <|
-        "magnetic_type" -> "III",
+        "magnetic_type" -> "I",
         "node" -> "n06",
+        "record" -> "rotation/C1v#",
+        "symbol" -> "C_1v"
+      |>,
+      <|
+        "magnetic_type" -> "III",
+        "node" -> "n07",
         "record" -> "magnetic/C1v-C1#",
         "symbol" -> "C_1v(C_1)",
         "unitary" -> <|"member" -> 0, "node" -> "n00"|>
-      |>,
-      <|
-        "magnetic_type" -> "I",
-        "node" -> "n07",
-        "record" -> "rotation/C1v#",
-        "symbol" -> "C_1v"
       |>,
       <|
         "magnetic_type" -> "I",
@@ -1104,17 +1134,17 @@ o3m = <|
         "symbol" -> "C_4"
       |>,
       <|
-        "magnetic_type" -> "I",
-        "node" -> "n09",
-        "record" -> "rotation/D2#",
-        "symbol" -> "D_2"
-      |>,
-      <|
         "magnetic_type" -> "III",
-        "node" -> "n10",
+        "node" -> "n09",
         "record" -> "magnetic/D2-C2#",
         "symbol" -> "D_2(C_2)",
         "unitary" -> <|"member" -> 0, "node" -> "n01"|>
+      |>,
+      <|
+        "magnetic_type" -> "I",
+        "node" -> "n10",
+        "record" -> "rotation/D2#",
+        "symbol" -> "D_2"
       |>,
       <|
         "magnetic_type" -> "III",
@@ -1131,45 +1161,45 @@ o3m = <|
         "unitary" -> <|"member" -> 0, "node" -> "n01"|>
       |>,
       <|
-        "magnetic_type" -> "III",
-        "node" -> "n13",
-        "record" -> "magnetic/C2v-C2#",
-        "symbol" -> "C_2v(C_2)",
-        "unitary" -> <|"member" -> 0, "node" -> "n01"|>
-      |>,
-      <|
         "magnetic_type" -> "I",
-        "node" -> "n14",
+        "node" -> "n13",
         "record" -> "rotation/C2v#",
         "symbol" -> "C_2v"
       |>,
       <|
         "magnetic_type" -> "III",
+        "node" -> "n14",
+        "record" -> "magnetic/C2v-C2#",
+        "symbol" -> "C_2v(C_2)",
+        "unitary" -> <|"member" -> 0, "node" -> "n01"|>
+      |>,
+      <|
+        "magnetic_type" -> "III",
         "node" -> "n15",
-        "record" -> "magnetic/C2h-C2#",
-        "symbol" -> "C_2h(C_2)",
-        "unitary" -> <|"member" -> 0, "node" -> "n02"|>
+        "record" -> "magnetic/C2h-C1v#",
+        "symbol" -> "C_2h(C_1v)",
+        "unitary" -> <|"member" -> 2, "node" -> "n06"|>
       |>,
       <|
         "magnetic_type" -> "III",
         "node" -> "n16",
-        "record" -> "magnetic/C2v-C2#",
-        "symbol" -> "C_2v(C_2)",
-        "unitary" -> <|"member" -> 0, "node" -> "n02"|>
+        "record" -> "magnetic/C2v-C1v#",
+        "symbol" -> "C_2v(C_1v)",
+        "unitary" -> <|"member" -> 0, "node" -> "n06"|>
       |>,
       <|
         "magnetic_type" -> "III",
         "node" -> "n17",
-        "record" -> "magnetic/C2h-C1v#",
-        "symbol" -> "C_2h(C_1v)",
-        "unitary" -> <|"member" -> 2, "node" -> "n07"|>
+        "record" -> "magnetic/C2h-C2#",
+        "symbol" -> "C_2h(C_2)",
+        "unitary" -> <|"member" -> 0, "node" -> "n03"|>
       |>,
       <|
         "magnetic_type" -> "III",
         "node" -> "n18",
-        "record" -> "magnetic/C2v-C1v#",
-        "symbol" -> "C_2v(C_1v)",
-        "unitary" -> <|"member" -> 0, "node" -> "n07"|>
+        "record" -> "magnetic/C2v-C2#",
+        "symbol" -> "C_2v(C_2)",
+        "unitary" -> <|"member" -> 0, "node" -> "n03"|>
       |>,
       <|
         "magnetic_type" -> "III",
@@ -1179,17 +1209,17 @@ o3m = <|
         "unitary" -> <|"member" -> 0, "node" -> "n08"|>
       |>,
       <|
-        "magnetic_type" -> "I",
-        "node" -> "n20",
-        "record" -> "rotation/D4#",
-        "symbol" -> "D_4"
-      |>,
-      <|
         "magnetic_type" -> "III",
-        "node" -> "n21",
+        "node" -> "n20",
         "record" -> "magnetic/D4-C4#",
         "symbol" -> "D_4(C_4)",
         "unitary" -> <|"member" -> 0, "node" -> "n08"|>
+      |>,
+      <|
+        "magnetic_type" -> "I",
+        "node" -> "n21",
+        "record" -> "rotation/D4#",
+        "symbol" -> "D_4"
       |>,
       <|
         "magnetic_type" -> "III",
@@ -1205,52 +1235,52 @@ o3m = <|
         "symbol" -> "S_8"
       |>,
       <|
-        "magnetic_type" -> "III",
-        "node" -> "n24",
-        "record" -> "magnetic/C4v-C4#",
-        "symbol" -> "C_4v(C_4)",
-        "unitary" -> <|"member" -> 0, "node" -> "n08"|>
-      |>,
-      <|
         "magnetic_type" -> "I",
-        "node" -> "n25",
+        "node" -> "n24",
         "record" -> "rotation/C4v#",
         "symbol" -> "C_4v"
       |>,
       <|
         "magnetic_type" -> "III",
+        "node" -> "n25",
+        "record" -> "magnetic/C4v-C4#",
+        "symbol" -> "C_4v(C_4)",
+        "unitary" -> <|"member" -> 0, "node" -> "n08"|>
+      |>,
+      <|
+        "magnetic_type" -> "III",
         "node" -> "n26",
-        "record" -> "magnetic/D2h-D2#",
-        "symbol" -> "D_2h(D_2)",
-        "unitary" -> <|"member" -> 0, "node" -> "n09"|>
+        "record" -> "magnetic/D2h-C2v#",
+        "symbol" -> "D_2h(C_2v)",
+        "unitary" -> <|"member" -> 0, "node" -> "n13"|>
       |>,
       <|
         "magnetic_type" -> "III",
         "node" -> "n27",
-        "record" -> "magnetic/D2d-D2#",
-        "symbol" -> "D_2d(D_2)",
-        "unitary" -> <|"member" -> 0, "node" -> "n09"|>
+        "record" -> "magnetic/D2d-C2v#",
+        "symbol" -> "D_2d(C_2v)",
+        "unitary" -> <|"member" -> 1, "node" -> "n13"|>
       |>,
       <|
         "magnetic_type" -> "III",
         "node" -> "n28",
-        "record" -> "magnetic/D2h-C2v#",
-        "symbol" -> "D_2h(C_2v)",
-        "unitary" -> <|"member" -> 0, "node" -> "n14"|>
+        "record" -> "magnetic/D2h-D2#",
+        "symbol" -> "D_2h(D_2)",
+        "unitary" -> <|"member" -> 0, "node" -> "n10"|>
       |>,
       <|
         "magnetic_type" -> "III",
         "node" -> "n29",
-        "record" -> "magnetic/D2d-C2v#",
-        "symbol" -> "D_2d(C_2v)",
-        "unitary" -> <|"member" -> 1, "node" -> "n14"|>
+        "record" -> "magnetic/D2d-D2#",
+        "symbol" -> "D_2d(D_2)",
+        "unitary" -> <|"member" -> 0, "node" -> "n10"|>
       |>,
       <|
         "magnetic_type" -> "III",
         "node" -> "n30",
         "record" -> "magnetic/D8-D4#",
         "symbol" -> "D_8(D_4)",
-        "unitary" -> <|"member" -> 0, "node" -> "n20"|>
+        "unitary" -> <|"member" -> 0, "node" -> "n21"|>
       |>,
       <|
         "magnetic_type" -> "III",
@@ -1264,41 +1294,41 @@ o3m = <|
         "node" -> "n32",
         "record" -> "magnetic/C8v-C4v#",
         "symbol" -> "C_8v(C_4v)",
-        "unitary" -> <|"member" -> 0, "node" -> "n25"|>
+        "unitary" -> <|"member" -> 0, "node" -> "n24"|>
       |>,
       <|
         "magnetic_type" -> "III",
         "node" -> "n33",
-        "record" -> "magnetic/D4h-D4#",
-        "symbol" -> "D_4h(D_4)",
-        "unitary" -> <|"member" -> 0, "node" -> "n20"|>
-      |>,
-      <|
-        "magnetic_type" -> "I",
-        "node" -> "n34",
-        "record" -> "rotation/D4d#",
-        "symbol" -> "D_4d"
-      |>,
-      <|
-        "magnetic_type" -> "III",
-        "node" -> "n35",
         "record" -> "magnetic/D4h-C4v#",
         "symbol" -> "D_4h(C_4v)",
-        "unitary" -> <|"member" -> 0, "node" -> "n25"|>
+        "unitary" -> <|"member" -> 0, "node" -> "n24"|>
       |>,
       <|
         "magnetic_type" -> "III",
-        "node" -> "n36",
+        "node" -> "n34",
         "record" -> "magnetic/D4d-S8#",
         "symbol" -> "D_4d(S_8)",
         "unitary" -> <|"member" -> 0, "node" -> "n23"|>
       |>,
       <|
         "magnetic_type" -> "III",
+        "node" -> "n35",
+        "record" -> "magnetic/D4h-D4#",
+        "symbol" -> "D_4h(D_4)",
+        "unitary" -> <|"member" -> 0, "node" -> "n21"|>
+      |>,
+      <|
+        "magnetic_type" -> "I",
+        "node" -> "n36",
+        "record" -> "rotation/D4d#",
+        "symbol" -> "D_4d"
+      |>,
+      <|
+        "magnetic_type" -> "III",
         "node" -> "n37",
         "record" -> "magnetic/D8h-D4d#",
         "symbol" -> "D_8h(D_4d)",
-        "unitary" -> <|"member" -> 0, "node" -> "n34"|>
+        "unitary" -> <|"member" -> 0, "node" -> "n36"|>
       |>
     }
   |>,

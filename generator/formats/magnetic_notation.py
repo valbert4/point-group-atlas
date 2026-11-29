@@ -40,7 +40,7 @@ MAGNETIC = (
       scope=LOCAL, defined="conv:30.1"),
     S("index.timereversal.sign", "index", r"\theta",
       r"the sign of an element of the parent: $+1$ when it is unitary, $-1$ when it is "
-      r"antiunitary", r"\theta", scope=LOCAL, defined="conv:30.1"),
+      r"antiunitary", r"\theta", scope=LOCAL, defined="conv:30.1", index=True),
     S("irrep.antiunitary", "irrep", r"\chi",
       r"the one-dimensional real irrep of $\grp{G}$ with kernel $\grp{H}$, of value $\theta$",
       r"\chi", r"\chi(.)", scope=LOCAL, defined="conv:30.1", index=True),
@@ -84,9 +84,9 @@ MAGNETIC = (
       defined="standard"),
     S("matrix.corep", "matrix", r"\mathcal{D}",
       r"a corepresentation, in the order of operators", r"\mathcal{D}", r"\mathcal{D}(.)",
-      scope=LOCAL, defined="conv:32.2"),
+      scope=LOCAL, defined="conv:32.2", index=True),
     S("operator.conjugation", "operator", "K", "the complex conjugation", "K",
-      scope=LOCAL, defined="conv:32.2"),
+      scope=LOCAL, defined="conv:32.2", index=True),
     # the heads of the tables of the documents
     H("head.case.corep", "head", "case",
       r"the case (a), (b) or (c) of an irrep or of a corepresentation", "case",
@@ -128,7 +128,7 @@ MAGNETIC = (
       r"the unitary matrix of the representative in the cases (a) and (b), with "
       r"$D^{\Lambda}(\elt{h})^{\top} N = N\, D^{\Lambda^{\elt{a}}}(\elt{h})^{\top}$",
       "N", "N^{*}", "N_{*}", "N^{-#}", scope=SECTIONS + ("*|corep_matrices|",),
-      defined="conv:32.2"),
+      defined="conv:32.2", index=True),
     # the invariants in two vectors (section 35.1, which writes the degrees as field names)
     S("index.degree.polar", "index", "a",
       r"the degree of an invariant in the polar vector even under time reversal", "a",

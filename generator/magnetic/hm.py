@@ -10,7 +10,9 @@ The two vertical mirror classes of an even N, and the two classes of horizontal 
 the class of the mirror with normal x (of the axis x) first, the other second.  A class of magnetic
 groups has one symbol, where several index-2 nodes of G lie in the O(3)-conjugacy class of H: the
 one whose primes fall latest in the symbol (4'22', 6'/mmm'), and for the groups EARLIEST the one
-whose primes fall earliest (m'mm, 4'm'm, 4'/mm'm), as the crystallographic tables have them."""
+whose primes fall earliest (m'mm, 4'm'm, 4'/mm'm), as the crystallographic tables have them.  The
+record of the class holds the first of those nodes whose primes give that symbol (class_node), the
+subgroup that the symbol describes."""
 import math
 
 from .. import names
@@ -183,13 +185,21 @@ def primed(P, inside):
     return text, tuple(marks)
 
 
-def magnetic_symbol(P, h_stem):
-    """The magnetic Hermann-Mauguin symbol of the class G(H): over the index-2 nodes of G in the
-    O(3)-conjugacy class of H, the symbol whose primes fall latest, or earliest for the groups
-    EARLIEST."""
+def class_node(P, h_stem):
+    """(node id, symbol) of the class G(H): over the index-2 nodes of G in the O(3)-conjugacy class
+    of H, the symbol whose primes fall latest, or earliest for the groups EARLIEST, and the first
+    node whose primes give it, the node that the record of G(H) stores (section 30.4)."""
     found = []
     for nid in P.index2_nodes():
         if canonical(P.nodes[nid]["o3_class"]) == canonical(h_stem):
             text, marks = primed(P, set(P.node_map(nid)))
-            found.append((marks, text))
-    return (max if canonical(P.stem) in EARLIEST else min)(found)[1]
+            found.append((marks, text, nid))
+    if not found:
+        raise AssertionError("%s has no index-2 node of class %s" % (P.stem, h_stem))
+    marks, text = (max if canonical(P.stem) in EARLIEST else min)((m, t) for m, t, _ in found)
+    return next(n for m, t, n in found if m == marks), text
+
+
+def magnetic_symbol(P, h_stem):
+    """The magnetic Hermann-Mauguin symbol of the class G(H) (class_node)."""
+    return class_node(P, h_stem)[1]

@@ -52,6 +52,16 @@ CONVENTIONS_LEAD = re.compile(r"Conventions: \\href\{(?:\.\./)+(?:[a-z]+/)?CONVE
                               r"\{CONVENTIONS\.pdf\}, ")
 
 
+def conventions_catalogue(top, current):
+    """The catalogue whose file of conventions holds the section `top` (a string or a number): the files are numbered as
+    one, sections 0 to 19 volume I's, 20 to 29 volume II's, 30 to 39 volume III's and 40 and up volume IV's; a catalogue
+    keeps its own sections (the decades past its own lead to a later volume only from that volume)."""
+    t = int(top)
+    cat = "rotation" if t < 20 else "double" if t < 30 else "magnetic" if t < 40 else "magnetic-double"
+    order = ("rotation", "double", "magnetic", "magnetic-double")
+    return cat if order.index(cat) <= order.index(current) else current
+
+
 def rel(here, there):
     """The relative URL from the directory `here` to the site path `there` (with a fragment)."""
     path, _, frag = there.partition("#")
@@ -630,8 +640,7 @@ class Document:
             if d.startswith("conv:"):
                 n = d[5:]
                 top = n.split(".")[0]
-                cat = (self.site.cat if self.site.cat != "rotation" and int(top) >= 20
-                       else "rotation")
+                cat = conventions_catalogue(top, self.site.cat)
                 if self.site.exists("%s/conventions/%s/" % (cat, top)):
                     return "%s/conventions/%s/#conv.%s" % (cat, top, n)
         return None
@@ -846,10 +855,11 @@ class Notes:
         return '<a href="%s">%s</a>' % (rel(self.path, "references/#ref." + label), label)
 
     def section_link(self, number):
-        """The link of a section or subsection of the conventions ("7", "0.1") from this file;
-        in volume II, sections 0 to 19 are volume I's, None where DIR does not hold them."""
+        """The link of a section or subsection of the conventions ("7", "0.1") from this file, in
+        the volume whose file holds it (conventions_catalogue: sections 0 to 19 are volume I's, 20
+        to 29 volume II's and 30 to 39 volume III's), None where DIR does not hold them."""
         top = number.split(".")[0]
-        cat = "rotation" if self.site.cat != "rotation" and int(top) < 20 else self.site.cat
+        cat = conventions_catalogue(top, self.site.cat)
         target = "%s/conventions/%s/" % (cat, top)
         if cat != self.site.cat and not self.site.exists(target):
             return None
@@ -1067,7 +1077,7 @@ def write_magnetic_volume(site, cell):
     conventions_line = ('<p><a href="conventions/">Conventions</a>, sections %s: the '
                         'records of this volume, with its <a href="conventions/notation/">'
                         'index of notation</a>. Sections 0 to 19 are %s.</p>' % (
-                            "40 to 49" if double else "30 to 39",
+                            "40 to 49" if double else "30 to 38",
                             '<a href="%s">those of volume I</a>' % rel(here, first)
                             if site.exists(first) else "those of volume I"))
     built, total = len(site.built), len(names.MAGNETIC_DOUBLE_NAMES if double else names.MAGNETIC_NAMES)

@@ -16,9 +16,9 @@
     },
     {
       "ambivalent": true,
-      "class": "C2pp",
+      "class": "C2p",
       "element_order": 2,
-      "inverse_class": "C2pp",
+      "inverse_class": "C2p",
       "power_map": "E"
     },
     {
@@ -37,9 +37,9 @@
     },
     {
       "ambivalent": true,
-      "class": "sd",
+      "class": "sv",
       "element_order": 2,
-      "inverse_class": "sd",
+      "inverse_class": "sv",
       "power_map": "E"
     }
   ],
@@ -1683,7 +1683,7 @@
     ],
     "hermann_mauguin": "^d4'/mm'm",
     "magnetic_type": "III",
-    "node": "n25",
+    "node": "n27",
     "normalizer": {
       "index": 2,
       "symbol": "2D_4h1'"
@@ -1696,18 +1696,18 @@
       1,
       6,
       7,
-      8,
-      9,
-      10,
-      11,
+      12,
+      13,
+      15,
+      14,
       16,
       17,
       18,
       19,
-      24,
-      25,
-      26,
-      27
+      29,
+      28,
+      30,
+      31
     ]
   },
   "representative": 2,
@@ -1759,7 +1759,7 @@
         10,
         11
       ],
-      "sign": 1
+      "sign": -1
     },
     {
       "class": "C2pp",
@@ -1769,7 +1769,7 @@
         14,
         15
       ],
-      "sign": -1
+      "sign": 1
     },
     {
       "class": "i",
@@ -1817,7 +1817,7 @@
         26,
         27
       ],
-      "sign": 1
+      "sign": -1
     },
     {
       "class": "sd",
@@ -1827,7 +1827,7 @@
         30,
         31
       ],
-      "sign": -1
+      "sign": 1
     }
   ],
   "splitting": [
@@ -1965,7 +1965,7 @@
         "symbol": "2C_1"
       },
       {
-        "centralizer": "n24",
+        "centralizer": "n22",
         "class_size": 4,
         "covers": [
           "n00"
@@ -1973,9 +1973,9 @@
         "id": "n02",
         "kind": "section",
         "magnetic_type": "III",
-        "node": "n03",
+        "node": "n02",
         "normal": false,
-        "normalizer": "n24",
+        "normalizer": "n22",
         "order": 2,
         "record": "magnetic-double/C2-C1#",
         "symbol": "C_2(C_1)"
@@ -2013,7 +2013,7 @@
         "symbol": "S_2b"
       },
       {
-        "centralizer": "n24",
+        "centralizer": "n22",
         "class_size": 4,
         "covers": [
           "n00"
@@ -2021,9 +2021,9 @@
         "id": "n05",
         "kind": "section",
         "magnetic_type": "III",
-        "node": "n07",
+        "node": "n06",
         "normal": false,
-        "normalizer": "n24",
+        "normalizer": "n22",
         "order": 2,
         "record": "magnetic-double/C1v-C1#",
         "symbol": "C_1v(C_1)"
@@ -2048,34 +2048,34 @@
         "centralizer": "n22",
         "class_size": 2,
         "covers": [
-          "n01"
+          "n01",
+          "n02"
         ],
         "id": "n07",
         "kind": "preimage",
-        "magnetic_type": "I",
+        "magnetic_type": "III",
         "node": "n02",
         "normal": false,
         "normalizer": "n29",
         "order": 4,
-        "record": "double/2C2#",
-        "symbol": "2C_2"
+        "record": "magnetic-double/2C2-C1#",
+        "symbol": "2C_2(C_1)"
       },
       {
         "centralizer": "n24",
         "class_size": 2,
         "covers": [
-          "n01",
-          "n02"
+          "n01"
         ],
         "id": "n08",
         "kind": "preimage",
-        "magnetic_type": "III",
+        "magnetic_type": "I",
         "node": "n03",
         "normal": false,
         "normalizer": "n31",
         "order": 4,
-        "record": "magnetic-double/2C2-C1#",
-        "symbol": "2C_2(C_1)"
+        "record": "double/2C2#",
+        "symbol": "2C_2"
       },
       {
         "centralizer": "n33",
@@ -2115,37 +2115,37 @@
         "centralizer": "n22",
         "class_size": 2,
         "covers": [
-          "n01"
-        ],
-        "id": "n11",
-        "kind": "preimage",
-        "magnetic_type": "I",
-        "node": "n06",
-        "normal": false,
-        "normalizer": "n29",
-        "order": 4,
-        "record": "double/2C1v#",
-        "symbol": "2C_1v"
-      },
-      {
-        "centralizer": "n24",
-        "class_size": 2,
-        "covers": [
           "n01",
           "n05"
         ],
-        "id": "n12",
+        "id": "n11",
         "kind": "preimage",
         "magnetic_type": "III",
-        "node": "n07",
+        "node": "n06",
         "normal": false,
-        "normalizer": "n31",
+        "normalizer": "n29",
         "order": 4,
         "record": "magnetic-double/2C1v-C1#",
         "symbol": "2C_1v(C_1)"
       },
       {
         "centralizer": "n24",
+        "class_size": 2,
+        "covers": [
+          "n01"
+        ],
+        "id": "n12",
+        "kind": "preimage",
+        "magnetic_type": "I",
+        "node": "n07",
+        "normal": false,
+        "normalizer": "n31",
+        "order": 4,
+        "record": "double/2C1v#",
+        "symbol": "2C_1v"
+      },
+      {
+        "centralizer": "n22",
         "class_size": 4,
         "covers": [
           "n02",
@@ -2155,15 +2155,15 @@
         "id": "n13",
         "kind": "section",
         "magnetic_type": "III",
-        "node": "n17",
+        "node": "n15",
         "normal": false,
-        "normalizer": "n24",
+        "normalizer": "n22",
         "order": 4,
         "record": "magnetic-double/C2h-S2#",
         "symbol": "C_2h(S_2)"
       },
       {
-        "centralizer": "n24",
+        "centralizer": "n22",
         "class_size": 4,
         "covers": [
           "n02",
@@ -2173,9 +2173,9 @@
         "id": "n14",
         "kind": "section",
         "magnetic_type": "III",
-        "node": "n17",
+        "node": "n15",
         "normal": false,
-        "normalizer": "n24",
+        "normalizer": "n22",
         "order": 4,
         "record": "magnetic-double/C2h-S2b#",
         "symbol": "C_2h(S_2)b"
@@ -2205,13 +2205,13 @@
         ],
         "id": "n16",
         "kind": "preimage",
-        "magnetic_type": "I",
+        "magnetic_type": "III",
         "node": "n09",
         "normal": true,
         "normalizer": "n33",
         "order": 8,
-        "record": "double/2D2#",
-        "symbol": "2D_2"
+        "record": "magnetic-double/2D2-C2#",
+        "symbol": "2D_2(C_2)"
       },
       {
         "centralizer": "n09",
@@ -2222,13 +2222,13 @@
         ],
         "id": "n17",
         "kind": "preimage",
-        "magnetic_type": "III",
+        "magnetic_type": "I",
         "node": "n10",
         "normal": true,
         "normalizer": "n33",
         "order": 8,
-        "record": "magnetic-double/2D2-C2#",
-        "symbol": "2D_2(C_2)"
+        "record": "double/2D2#",
+        "symbol": "2D_2"
       },
       {
         "centralizer": "n27",
@@ -2273,13 +2273,13 @@
         ],
         "id": "n20",
         "kind": "preimage",
-        "magnetic_type": "I",
+        "magnetic_type": "III",
         "node": "n13",
         "normal": true,
         "normalizer": "n33",
         "order": 8,
-        "record": "double/2C2v#",
-        "symbol": "2C_2v"
+        "record": "magnetic-double/2C2v-C2#",
+        "symbol": "2C_2v(C_2)"
       },
       {
         "centralizer": "n09",
@@ -2290,13 +2290,13 @@
         ],
         "id": "n21",
         "kind": "preimage",
-        "magnetic_type": "III",
+        "magnetic_type": "I",
         "node": "n14",
         "normal": true,
         "normalizer": "n33",
         "order": 8,
-        "record": "magnetic-double/2C2v-C2#",
-        "symbol": "2C_2v(C_2)"
+        "record": "double/2C2v#",
+        "symbol": "2C_2v"
       },
       {
         "centralizer": "n22",
@@ -2304,17 +2304,19 @@
         "covers": [
           "n07",
           "n09",
-          "n11"
+          "n11",
+          "n13",
+          "n14"
         ],
         "id": "n22",
         "kind": "preimage",
-        "magnetic_type": "I",
+        "magnetic_type": "III",
         "node": "n15",
         "normal": false,
         "normalizer": "n29",
         "order": 8,
-        "record": "double/2C2h#",
-        "symbol": "2C_2h"
+        "record": "magnetic-double/2C2h-S2#",
+        "symbol": "2C_2h(S_2)"
       },
       {
         "centralizer": "n09",
@@ -2326,13 +2328,13 @@
         ],
         "id": "n23",
         "kind": "preimage",
-        "magnetic_type": "I",
+        "magnetic_type": "III",
         "node": "n16",
         "normal": false,
         "normalizer": "n29",
         "order": 8,
-        "record": "double/2C2v#",
-        "symbol": "2C_2v"
+        "record": "magnetic-double/2C2v-C1v#",
+        "symbol": "2C_2v(C_1v)"
       },
       {
         "centralizer": "n24",
@@ -2340,19 +2342,17 @@
         "covers": [
           "n08",
           "n09",
-          "n12",
-          "n13",
-          "n14"
+          "n12"
         ],
         "id": "n24",
         "kind": "preimage",
-        "magnetic_type": "III",
+        "magnetic_type": "I",
         "node": "n17",
         "normal": false,
         "normalizer": "n31",
         "order": 8,
-        "record": "magnetic-double/2C2h-S2#",
-        "symbol": "2C_2h(S_2)"
+        "record": "double/2C2h#",
+        "symbol": "2C_2h"
       },
       {
         "centralizer": "n09",
@@ -2364,13 +2364,13 @@
         ],
         "id": "n25",
         "kind": "preimage",
-        "magnetic_type": "III",
+        "magnetic_type": "I",
         "node": "n18",
         "normal": false,
         "normalizer": "n31",
         "order": 8,
-        "record": "magnetic-double/2C2v-C1v#",
-        "symbol": "2C_2v(C_1v)"
+        "record": "double/2C2v#",
+        "symbol": "2C_2v"
       },
       {
         "centralizer": "n09",
@@ -2438,13 +2438,13 @@
         ],
         "id": "n29",
         "kind": "preimage",
-        "magnetic_type": "I",
+        "magnetic_type": "III",
         "node": "n22",
         "normal": true,
         "normalizer": "n33",
         "order": 16,
-        "record": "double/2D2h#",
-        "symbol": "2D_2h"
+        "record": "magnetic-double/2D2h-C2h#",
+        "symbol": "2D_2h(C_2h)"
       },
       {
         "centralizer": "n09",
@@ -2461,8 +2461,8 @@
         "normal": true,
         "normalizer": "n33",
         "order": 16,
-        "record": "magnetic-double/2D2d-D2#",
-        "symbol": "2D_2d(D_2)"
+        "record": "magnetic-double/2D2d-C2v#",
+        "symbol": "2D_2d(C_2v)"
       },
       {
         "centralizer": "n09",
@@ -2476,13 +2476,13 @@
         ],
         "id": "n31",
         "kind": "preimage",
-        "magnetic_type": "III",
+        "magnetic_type": "I",
         "node": "n24",
         "normal": true,
         "normalizer": "n33",
         "order": 16,
-        "record": "magnetic-double/2D2h-C2h#",
-        "symbol": "2D_2h(C_2h)"
+        "record": "double/2D2h#",
+        "symbol": "2D_2h"
       },
       {
         "centralizer": "n09",
@@ -2499,8 +2499,8 @@
         "normal": true,
         "normalizer": "n33",
         "order": 16,
-        "record": "magnetic-double/2D2d-C2v#",
-        "symbol": "2D_2d(C_2v)"
+        "record": "magnetic-double/2D2d-D2#",
+        "symbol": "2D_2d(D_2)"
       },
       {
         "centralizer": "n09",

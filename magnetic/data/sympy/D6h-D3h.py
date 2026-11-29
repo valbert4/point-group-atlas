@@ -505,11 +505,19 @@ o3m = {
     ],
     'frame': {
         'matrix': [
-            [Rational(1,1), Rational(0,1), Rational(0,1)],
-            [Rational(0,1), Rational(1,1), Rational(0,1)],
+            [
+                (Rational(1,1)*exp(2*pi*I*Rational(1,12)) + Rational(-1,2)*exp(2*pi*I*Rational(3,12))),
+                Rational(-1,2),
+                Rational(0,1)
+            ],
+            [
+                Rational(1,2),
+                (Rational(1,1)*exp(2*pi*I*Rational(1,12)) + Rational(-1,2)*exp(2*pi*I*Rational(3,12))),
+                Rational(0,1)
+            ],
             [Rational(0,1), Rational(0,1), Rational(1,1)]
         ],
-        'node': 'n28'
+        'node': 'n30'
     },
     'fusion': {
         'corepresentations': ['A1p', 'A2p', 'E1p', 'A1pp', 'A2pp', 'E1pp'],
@@ -619,25 +627,25 @@ o3m = {
         'abstract_type': 'rotation/D6h#/group/abstract_type',
         'allowed_properties': [
             {
-                'irrep': 'B1u',
+                'irrep': 'B2u',
                 'jahn': 'aV[V2]',
                 'properties': ['the piezotoroidic effect', 'the imaginary part of second-harmonic generation'],
                 'spaces': ['piezoelectric']
             },
             {
-                'irrep': 'B1u',
+                'irrep': 'B2u',
                 'jahn': 'a[V2]V',
                 'properties': ['spontaneous gyrotropic birefringence'],
                 'spaces': ['piezoelectric']
             },
             {
-                'irrep': 'B1u',
+                'irrep': 'B2u',
                 'jahn': 'aV3',
                 'properties': ['the imaginary part of the second-order susceptibility'],
                 'spaces': ['polar-1', 'axial-2', 'piezoelectric']
             }
         ],
-        'antiunitary_character': 'B1u',
+        'antiunitary_character': 'B2u',
         'centralizer': {'normalizer_index': 6, 'symbol': "C_2h1'"},
         'gap_smallgroup_id': 'rotation/D6h#/group/gap_smallgroup_id',
         'hermann_mauguin': "6'/mmm'",
@@ -668,15 +676,23 @@ o3m = {
             },
             'polar_odd': {
                 'matrix': [
-                    [Rational(1,1), Rational(0,1), Rational(0,1)],
-                    [Rational(0,1), Rational(1,1), Rational(0,1)],
+                    [
+                        (Rational(1,1)*exp(2*pi*I*Rational(1,12)) + Rational(-1,2)*exp(2*pi*I*Rational(3,12))),
+                        Rational(1,2),
+                        Rational(0,1)
+                    ],
+                    [
+                        Rational(-1,2),
+                        (Rational(1,1)*exp(2*pi*I*Rational(1,12)) + Rational(-1,2)*exp(2*pi*I*Rational(3,12))),
+                        Rational(0,1)
+                    ],
                     [Rational(0,1), Rational(0,1), Rational(1,1)]
                 ],
                 'record': 'rotation/D3h#'
             }
         },
         'magnetic_type': 'III',
-        'node': 'n28',
+        'node': 'n30',
         'normalizer': {'index': 2, 'symbol': "D_6h1'"},
         'preimage': 'magnetic-double/2D6h-D3h#',
         'symbol': 'D_6h(D_3h)'
@@ -737,52 +753,52 @@ o3m = {
             {
                 'J': 0,
                 'kind': 'magnetic-toroidal',
-                'multiplicity': 'rotation/D6h#/subduction_o3/parities/g/table/0/B1u'
+                'multiplicity': 'rotation/D6h#/subduction_o3/parities/g/table/0/B2u'
             },
             {
                 'J': 1,
                 'kind': 'magnetic-toroidal',
-                'multiplicity': 'rotation/D6h#/subduction_o3/parities/u/table/1/B1u'
+                'multiplicity': 'rotation/D6h#/subduction_o3/parities/u/table/1/B2u'
             },
             {
                 'J': 2,
                 'kind': 'magnetic-toroidal',
-                'multiplicity': 'rotation/D6h#/subduction_o3/parities/g/table/2/B1u'
+                'multiplicity': 'rotation/D6h#/subduction_o3/parities/g/table/2/B2u'
             },
             {
                 'J': 3,
                 'kind': 'magnetic-toroidal',
-                'multiplicity': 'rotation/D6h#/subduction_o3/parities/u/table/3/B1u'
+                'multiplicity': 'rotation/D6h#/subduction_o3/parities/u/table/3/B2u'
             },
             {
                 'J': 4,
                 'kind': 'magnetic-toroidal',
-                'multiplicity': 'rotation/D6h#/subduction_o3/parities/g/table/4/B1u'
+                'multiplicity': 'rotation/D6h#/subduction_o3/parities/g/table/4/B2u'
             },
             {
                 'J': 0,
                 'kind': 'magnetic',
-                'multiplicity': 'rotation/D6h#/subduction_o3/parities/u/table/0/B1u'
+                'multiplicity': 'rotation/D6h#/subduction_o3/parities/u/table/0/B2u'
             },
             {
                 'J': 1,
                 'kind': 'magnetic',
-                'multiplicity': 'rotation/D6h#/subduction_o3/parities/g/table/1/B1u'
+                'multiplicity': 'rotation/D6h#/subduction_o3/parities/g/table/1/B2u'
             },
             {
                 'J': 2,
                 'kind': 'magnetic',
-                'multiplicity': 'rotation/D6h#/subduction_o3/parities/u/table/2/B1u'
+                'multiplicity': 'rotation/D6h#/subduction_o3/parities/u/table/2/B2u'
             },
             {
                 'J': 3,
                 'kind': 'magnetic',
-                'multiplicity': 'rotation/D6h#/subduction_o3/parities/g/table/3/B1u'
+                'multiplicity': 'rotation/D6h#/subduction_o3/parities/g/table/3/B2u'
             },
             {
                 'J': 4,
                 'kind': 'magnetic',
-                'multiplicity': 'rotation/D6h#/subduction_o3/parities/u/table/4/B1u'
+                'multiplicity': 'rotation/D6h#/subduction_o3/parities/u/table/4/B2u'
             }
         ],
         'rings': {
@@ -818,11 +834,11 @@ o3m = {
                     'b': 3,
                     'basis': [
                         {
-                            '0,1,0;0,2,1': Rational(-1,1),
-                            '0,1,0;2,0,1': Rational(1,1),
-                            '1,0,0;1,1,1': Rational(2,1)
+                            '0,1,0;1,1,1': Rational(-2,1),
+                            '1,0,0;0,2,1': Rational(-1,1),
+                            '1,0,0;2,0,1': Rational(1,1)
                         },
-                        {'0,0,1;0,3,0': Rational(-1,1), '0,0,1;2,1,0': Rational(3,1)}
+                        {'0,0,1;1,2,0': Rational(-3,1), '0,0,1;3,0,0': Rational(1,1)}
                     ]
                 },
                 {'a': 2, 'b': 1, 'basis': []},
@@ -850,11 +866,11 @@ o3m = {
                     'a': 3,
                     'b': 1,
                     'basis': [
-                        {'0,3,0;0,0,1': Rational(-1,1), '2,1,0;0,0,1': Rational(3,1)},
+                        {'1,2,0;0,0,1': Rational(-3,1), '3,0,0;0,0,1': Rational(1,1)},
                         {
-                            '0,2,1;0,1,0': Rational(-1,1),
-                            '1,1,1;1,0,0': Rational(2,1),
-                            '2,0,1;0,1,0': Rational(1,1)
+                            '0,2,1;1,0,0': Rational(-1,1),
+                            '1,1,1;0,1,0': Rational(-2,1),
+                            '2,0,1;1,0,0': Rational(1,1)
                         }
                     ]
                 }
@@ -879,26 +895,26 @@ o3m = {
         {'class': 'C6', 'elements': [1, 2], 'sign': -1},
         {'class': 'C3', 'elements': [3, 4], 'sign': 1},
         {'class': 'C2', 'elements': [5], 'sign': -1},
-        {'class': 'C2p', 'elements': [6, 7, 8], 'sign': 1},
-        {'class': 'C2pp', 'elements': [9, 10, 11], 'sign': -1},
+        {'class': 'C2p', 'elements': [6, 7, 8], 'sign': -1},
+        {'class': 'C2pp', 'elements': [9, 10, 11], 'sign': 1},
         {'class': 'i', 'elements': [12], 'sign': -1},
         {'class': 'sh', 'elements': [13], 'sign': 1},
         {'class': 'S6', 'elements': [14, 15], 'sign': -1},
         {'class': 'S3', 'elements': [16, 17], 'sign': 1},
-        {'class': 'sv', 'elements': [18, 19, 20], 'sign': 1},
-        {'class': 'sd', 'elements': [21, 22, 23], 'sign': -1}
+        {'class': 'sv', 'elements': [18, 19, 20], 'sign': -1},
+        {'class': 'sd', 'elements': [21, 22, 23], 'sign': 1}
     ],
     'splitting': [
         {'irrep': 'A1g', 'terms': [{'corepresentation': 'A1p', 'multiplicity': 1}]},
         {'irrep': 'A2g', 'terms': [{'corepresentation': 'A2p', 'multiplicity': 1}]},
-        {'irrep': 'B1g', 'terms': [{'corepresentation': 'A1pp', 'multiplicity': 1}]},
-        {'irrep': 'B2g', 'terms': [{'corepresentation': 'A2pp', 'multiplicity': 1}]},
+        {'irrep': 'B1g', 'terms': [{'corepresentation': 'A2pp', 'multiplicity': 1}]},
+        {'irrep': 'B2g', 'terms': [{'corepresentation': 'A1pp', 'multiplicity': 1}]},
         {'irrep': 'E1g', 'terms': [{'corepresentation': 'E1pp', 'multiplicity': 1}]},
         {'irrep': 'E2g', 'terms': [{'corepresentation': 'E1p', 'multiplicity': 1}]},
         {'irrep': 'A1u', 'terms': [{'corepresentation': 'A1pp', 'multiplicity': 1}]},
         {'irrep': 'A2u', 'terms': [{'corepresentation': 'A2pp', 'multiplicity': 1}]},
-        {'irrep': 'B1u', 'terms': [{'corepresentation': 'A1p', 'multiplicity': 1}]},
-        {'irrep': 'B2u', 'terms': [{'corepresentation': 'A2p', 'multiplicity': 1}]},
+        {'irrep': 'B1u', 'terms': [{'corepresentation': 'A2p', 'multiplicity': 1}]},
+        {'irrep': 'B2u', 'terms': [{'corepresentation': 'A1p', 'multiplicity': 1}]},
         {'irrep': 'E1u', 'terms': [{'corepresentation': 'E1p', 'multiplicity': 1}]},
         {'irrep': 'E2u', 'terms': [{'corepresentation': 'E1pp', 'multiplicity': 1}]}
     ],
@@ -935,14 +951,14 @@ o3m = {
                 'symbol': 'C_2(C_1)',
                 'unitary': {'member': 0, 'node': 'n00'}
             },
-            {'magnetic_type': 'I', 'node': 'n02', 'record': 'rotation/C2#', 'symbol': 'C_2'},
             {
                 'magnetic_type': 'III',
-                'node': 'n03',
+                'node': 'n02',
                 'record': 'magnetic/C2-C1#',
                 'symbol': 'C_2(C_1)',
                 'unitary': {'member': 0, 'node': 'n00'}
             },
+            {'magnetic_type': 'I', 'node': 'n03', 'record': 'rotation/C2#', 'symbol': 'C_2'},
             {
                 'magnetic_type': 'III',
                 'node': 'n04',
@@ -951,21 +967,21 @@ o3m = {
                 'unitary': {'member': 0, 'node': 'n00'}
             },
             {'magnetic_type': 'I', 'node': 'n05', 'record': 'rotation/C1v#', 'symbol': 'C_1v'},
-            {'magnetic_type': 'I', 'node': 'n06', 'record': 'rotation/C1v#', 'symbol': 'C_1v'},
             {
                 'magnetic_type': 'III',
-                'node': 'n07',
+                'node': 'n06',
                 'record': 'magnetic/C1v-C1#',
                 'symbol': 'C_1v(C_1)',
                 'unitary': {'member': 0, 'node': 'n00'}
             },
+            {'magnetic_type': 'I', 'node': 'n07', 'record': 'rotation/C1v#', 'symbol': 'C_1v'},
             {'magnetic_type': 'I', 'node': 'n08', 'record': 'rotation/C3#', 'symbol': 'C_3'},
             {
                 'magnetic_type': 'III',
                 'node': 'n09',
                 'record': 'magnetic/D2-C2#',
                 'symbol': 'D_2(C_2)',
-                'unitary': {'member': 0, 'node': 'n02'}
+                'unitary': {'member': 1, 'node': 'n03'}
             },
             {
                 'magnetic_type': 'III',
@@ -979,30 +995,30 @@ o3m = {
                 'node': 'n11',
                 'record': 'magnetic/C2v-C1v#',
                 'symbol': 'C_2v(C_1v)',
-                'unitary': {'member': 0, 'node': 'n06'}
+                'unitary': {'member': 1, 'node': 'n07'}
             },
             {
                 'magnetic_type': 'III',
                 'node': 'n12',
-                'record': 'magnetic/C2h-C2#',
-                'symbol': 'C_2h(C_2)',
-                'unitary': {'member': 0, 'node': 'n02'}
-            },
-            {'magnetic_type': 'I', 'node': 'n13', 'record': 'rotation/C2v#', 'symbol': 'C_2v'},
-            {
-                'magnetic_type': 'III',
-                'node': 'n14',
                 'record': 'magnetic/C2h-C1v#',
                 'symbol': 'C_2h(C_1v)',
-                'unitary': {'member': 2, 'node': 'n06'}
+                'unitary': {'member': 1, 'node': 'n07'}
             },
             {
                 'magnetic_type': 'III',
-                'node': 'n15',
+                'node': 'n13',
                 'record': 'magnetic/C2v-C1v#',
                 'symbol': 'C_2v(C_1v)',
                 'unitary': {'member': 0, 'node': 'n05'}
             },
+            {
+                'magnetic_type': 'III',
+                'node': 'n14',
+                'record': 'magnetic/C2h-C2#',
+                'symbol': 'C_2h(C_2)',
+                'unitary': {'member': 0, 'node': 'n03'}
+            },
+            {'magnetic_type': 'I', 'node': 'n15', 'record': 'rotation/C2v#', 'symbol': 'C_2v'},
             {
                 'magnetic_type': 'III',
                 'node': 'n16',
@@ -1010,14 +1026,14 @@ o3m = {
                 'symbol': 'C_6(C_3)',
                 'unitary': {'member': 0, 'node': 'n08'}
             },
-            {'magnetic_type': 'I', 'node': 'n17', 'record': 'rotation/D3#', 'symbol': 'D_3'},
             {
                 'magnetic_type': 'III',
-                'node': 'n18',
+                'node': 'n17',
                 'record': 'magnetic/D3-C3#',
                 'symbol': 'D_3(C_3)',
                 'unitary': {'member': 0, 'node': 'n08'}
             },
+            {'magnetic_type': 'I', 'node': 'n18', 'record': 'rotation/D3#', 'symbol': 'D_3'},
             {
                 'magnetic_type': 'III',
                 'node': 'n19',
@@ -1026,27 +1042,27 @@ o3m = {
                 'unitary': {'member': 0, 'node': 'n08'}
             },
             {'magnetic_type': 'I', 'node': 'n20', 'record': 'rotation/C3h#', 'symbol': 'C_3h'},
-            {'magnetic_type': 'I', 'node': 'n21', 'record': 'rotation/C3v#', 'symbol': 'C_3v'},
             {
                 'magnetic_type': 'III',
-                'node': 'n22',
+                'node': 'n21',
                 'record': 'magnetic/C3v-C3#',
                 'symbol': 'C_3v(C_3)',
                 'unitary': {'member': 0, 'node': 'n08'}
             },
+            {'magnetic_type': 'I', 'node': 'n22', 'record': 'rotation/C3v#', 'symbol': 'C_3v'},
             {
                 'magnetic_type': 'III',
                 'node': 'n23',
                 'record': 'magnetic/D2h-C2v#',
                 'symbol': 'D_2h(C_2v)',
-                'unitary': {'member': 0, 'node': 'n13'}
+                'unitary': {'member': 1, 'node': 'n15'}
             },
             {
                 'magnetic_type': 'III',
                 'node': 'n24',
                 'record': 'magnetic/D6-D3#',
                 'symbol': 'D_6(D_3)',
-                'unitary': {'member': 0, 'node': 'n17'}
+                'unitary': {'member': 0, 'node': 'n18'}
             },
             {
                 'magnetic_type': 'III',
@@ -1060,36 +1076,36 @@ o3m = {
                 'node': 'n26',
                 'record': 'magnetic/C6v-C3v#',
                 'symbol': 'C_6v(C_3v)',
-                'unitary': {'member': 0, 'node': 'n21'}
+                'unitary': {'member': 0, 'node': 'n22'}
             },
             {
                 'magnetic_type': 'III',
                 'node': 'n27',
-                'record': 'magnetic/D3d-D3#',
-                'symbol': 'D_3d(D_3)',
-                'unitary': {'member': 0, 'node': 'n17'}
-            },
-            {'magnetic_type': 'I', 'node': 'n28', 'record': 'rotation/D3h#', 'symbol': 'D_3h'},
-            {
-                'magnetic_type': 'III',
-                'node': 'n29',
                 'record': 'magnetic/D3d-C3v#',
                 'symbol': 'D_3d(C_3v)',
-                'unitary': {'member': 0, 'node': 'n21'}
+                'unitary': {'member': 0, 'node': 'n22'}
             },
             {
                 'magnetic_type': 'III',
-                'node': 'n30',
+                'node': 'n28',
                 'record': 'magnetic/D3h-C3h#',
                 'symbol': 'D_3h(C_3h)',
                 'unitary': {'member': 0, 'node': 'n20'}
             },
             {
                 'magnetic_type': 'III',
+                'node': 'n29',
+                'record': 'magnetic/D3d-D3#',
+                'symbol': 'D_3d(D_3)',
+                'unitary': {'member': 0, 'node': 'n18'}
+            },
+            {'magnetic_type': 'I', 'node': 'n30', 'record': 'rotation/D3h#', 'symbol': 'D_3h'},
+            {
+                'magnetic_type': 'III',
                 'node': 'n31',
                 'record': 'magnetic/D6h-D3h#',
                 'symbol': 'D_6h(D_3h)',
-                'unitary': {'member': 0, 'node': 'n28'}
+                'unitary': {'member': 0, 'node': 'n30'}
             }
         ]
     },

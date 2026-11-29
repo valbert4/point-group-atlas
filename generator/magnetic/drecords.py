@@ -35,17 +35,64 @@ def _null(reason):
     return {"reason": reason, "value": None}
 
 
+_OLDER = {}
+
+
+def _resolved(value):
+    """A value of a record, or the value that a pointer of it names."""
+    if isinstance(value, str) and "#/" in value:
+        cat, rest = value.split("/", 1)
+        stem, path = rest.split("#", 1)
+        node = serialize.read_json(names.catalogue_path(cat, "%s/%s.json" % (names.RECORDS_DIR, stem)))
+        for tok in [x for x in path.split("/") if x]:
+            node = node[int(tok)] if isinstance(node, list) else node[tok]
+        return node
+    return value
+
+
+def older_abstract_types():
+    """{GAP identifier: abstract_type} of the finite records of volumes I to III, read once from their records (one string
+    for each identifier there, or this raises)."""
+    if not _OLDER:
+        found = {}
+        for cat in ("rotation", "double", "magnetic"):
+            folder = names.catalogue_path(cat, names.RECORDS_DIR)
+            for f in sorted(os.listdir(folder)):
+                g = serialize.read_json(os.path.join(folder, f)).get("group", {})
+                gid, at = _resolved(g.get("gap_smallgroup_id")), _resolved(g.get("abstract_type"))
+                if isinstance(gid, list) and isinstance(at, str):
+                    found.setdefault(tuple(gid), set()).add(at)
+        two = {k: v for k, v in found.items() if len(v) > 1}
+        if two:
+            raise AssertionError("volumes I to III write these identifiers two ways: %s" % two)
+        _OLDER.update({k: v.pop() for k, v in found.items()})
+    return _OLDER
+
+
+def abstract_type_of(stem):
+    """The abstract_type of the finite preimage `stem` (section 40.5): the string of volumes I to III where they hold a
+    group of its identifier; otherwise GAP's description (generator/data/magnetic_double_identification.json) of the
+    first preimage of that identifier in the order of the catalogue, so that every record of one identifier has one
+    string."""
+    from ..double.records import o3_notation
+    gid = tuple(_IDS[stem]["gap_smallgroup_id"])
+    older = older_abstract_types()
+    if gid in older:
+        return older[gid]
+    first = next(s for s in names.catalogue_names() if s in _IDS and tuple(_IDS[s]["gap_smallgroup_id"]) == gid)
+    return o3_notation(_IDS[first]["structure_description"])
+
+
 def identification(stem, M):
     """abstract_type and gap_smallgroup_id of 2M (GAP, generator/data/magnetic_double_identification.json, computed once
-    from the law of section 40.2), each equal to 2G's a pointer to it."""
-    from ..double.records import o3_notation
+    from the law of section 40.2; abstract_type_of), each equal to 2G's a pointer to it."""
     if not _IDS:
         _IDS.update(serialize.read_json(names.repository_path(names.MAGNETIC_DOUBLE_IDENTIFICATION_TABLE)))
     ident = _IDS[stem]
     order = M.G.n * (2 if M.grey else 1)
     if ident["gap_smallgroup_id"][0] != order:
         raise ValueError("%s: GAP's identifier %s is not of the order %d" % (stem, ident["gap_smallgroup_id"], order))
-    out = {"abstract_type": o3_notation(ident["structure_description"]),
+    out = {"abstract_type": abstract_type_of(stem),
            "gap_smallgroup_id": list(ident["gap_smallgroup_id"])}
     G2 = M.G.group
     for k in ("abstract_type", "gap_smallgroup_id"):
@@ -70,7 +117,13 @@ def normalizer_centralizer(M):
     else:
         ni = _null("continuous-group")
     return ({"index": n3["index"], "symbol": "2" + n3["symbol"]},
-            {"normalizer_index": ni, "symbol": c2["symbol"] + "1'"})
+            {"normalizer_index": ni, "symbol": preimage_name(c2["symbol"]) + "1'"})
+
+
+def preimage_name(symbol):
+    """The symbol of a group of volume II as this catalogue names it: the parent Pin^-(3) is 2O(3), the preimage of O(3),
+    as in the normalizers (section 40.5); every other symbol unchanged."""
+    return "2O(3)" if symbol == "Pin^-(3)" else symbol
 
 
 def characters(M, merged, rows):

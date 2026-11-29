@@ -207,12 +207,12 @@ Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../..
 \grouprule{0pt}{\lightrulewidth}
 \texttt{abstract\symbol{95}type} & $\grp{SU(2)}\centprod \Cyc{4}$\\
 \grouprule{0pt}{\lightrulewidth}
-\texttt{normalizer} & $\grp{2O(3)1'}$, index 2\\
-\texttt{centralizer} & $\grp{2C_{i}1'}$\\
+\texttt{normalizer} & \href{2O3-1p.pdf}{$\grp{2O(3)1'}$}, index 2\\
+\texttt{centralizer} & \href{2S2-1p.pdf}{$\grp{2C_{i}1'}$}\\
 \grouprule{0pt}{\lightrulewidth}
 \texttt{hermann\symbol{95}mauguin} & $\dmark\hmname{\infty \infty 1'}$\\
 \bottomrule\end{longtable}}
-The field \texttt{magnetic\symbol{95}type} is II, so $\grp{2SO(3)1'}$ contains the elements of $\grp{SU(2)}$ and their products with time reversal $\varTheta$, whose square is $\elt{\barred{E}}$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.1}{40.1}). The field \texttt{cover\symbol{95}of} names the magnetic group \href{../../../magnetic/data/pdf/SO3-1p.pdf}{$\grp{SO(3)1'}$} that it covers, and \texttt{G} name the preimages of its groups (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.4}{40.4}). \label{n:relation.central}The abstract type is that of section 49.1, where $\centprod$ is the product of two groups whose elements $\elt{\barred{E}}$ are identified. The group is continuous, so it has no identifier of [\href{../../../REFERENCES.pdf\#ref.GAP25}{GAP25}] (\texttt{gap\symbol{95}smallgroup\symbol{95}id}). The fields \texttt{normalizer} and \texttt{centralizer} are taken in $\grp{Pin^{-}(3)1'}$. An element of $\grp{2SO(3)1'}$ acts on vectors, tensors and the functions of the directions as its image in $\grp{SO(3)1'}$ does (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.5}{40.5}). The document of \href{../../../magnetic/data/pdf/SO3-1p.pdf}{$\grp{SO(3)1'}$} sets its images, tensor properties, multipoles and invariants.
+The field \texttt{magnetic\symbol{95}type} is II, so $\grp{2SO(3)1'}$ contains the elements of $\grp{SU(2)}$ and their products with time reversal $\varTheta$, whose square is $\elt{\barred{E}}$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.1}{40.1}). The field \texttt{cover\symbol{95}of} names the magnetic group \href{../../../magnetic/data/pdf/SO3-1p.pdf}{$\grp{SO(3)1'}$} that it covers, and \texttt{G} names the preimage of its group (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.4}{40.4}). \label{n:relation.central}The abstract type is that of section 49.1, where $\centprod$ is the product of two groups whose elements $\elt{\barred{E}}$ are identified. The group is continuous, so it has no identifier of [\href{../../../REFERENCES.pdf\#ref.GAP25}{GAP25}] (\texttt{gap\symbol{95}smallgroup\symbol{95}id}). The fields \texttt{normalizer} and \texttt{centralizer} are taken in $\grp{Pin^{-}(3)1'}$. An element of $\grp{2SO(3)1'}$ acts on vectors, tensors and the functions of the directions as its image in $\grp{SO(3)1'}$ does (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.5}{40.5}). The document of \href{../../../magnetic/data/pdf/SO3-1p.pdf}{$\grp{SO(3)1'}$} sets its images, tensor properties, multipoles and invariants.
 \needspace{103pt}
 \section{Class space}\label{s:elements}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.21}{21}, \href{../../../double/CONVENTIONS.pdf\#conv.29.1}{29.1}, \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2} and \href{../../CONVENTIONS.pdf\#conv.49.1}{49.1}.
@@ -266,11 +266,11 @@ $\tfrac{3}{2}$ & $\irrJ{\nicefrac{3}{2}} \oplus \irrJ{\nicefrac{5}{2}} \oplus \i
 $\tfrac{5}{2}$ & $\irrJ{\nicefrac{3}{2}} \oplus \irrJ{\nicefrac{5}{2}} \oplus \irrJ{\nicefrac{7}{2}} \oplus \irrJ{\nicefrac{9}{2}} \oplus \irrJ{\nicefrac{11}{2}} \oplus \irrJ{\nicefrac{15}{2}}$\\*
 $\tfrac{7}{2}$ & $\irrJ{\nicefrac{3}{2}} \oplus \irrJ{\nicefrac{5}{2}} \oplus \irrJ{\nicefrac{7}{2}} \oplus 2\,\irrJ{\nicefrac{9}{2}} \oplus \irrJ{\nicefrac{11}{2}} \oplus \irrJ{\nicefrac{13}{2}} \oplus \irrJ{\nicefrac{15}{2}} \oplus \irrJ{\nicefrac{17}{2}} \oplus \irrJ{\nicefrac{21}{2}}$\\
 \bottomrule\end{longtable}}}
-\needspace{129pt}
+\needspace{110pt}
 \section{Products of corepresentations}\label{s:fusion}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../CONVENTIONS.pdf\#conv.46}{46} and \href{../../CONVENTIONS.pdf\#conv.49.5}{49.5}.
 \leavevmode\label{n:index.J12}The products with a spinor factor of the corepresentations, the vector ones of \href{../../../magnetic/data/pdf/SO3-1p.pdf}{$\grp{SO(3)1'}$} and the spinor ones, decompose as follows, where a vector corepresentation has an integer index and a spinor one a half-integer index:
-\begin{align}\irrJ{J_1}\irrprod \irrJ{J_2} &= \bigoplus_{J=\lvert J_1 - J_2\rvert}^{J_1 + J_2} \irrJ{J},\\\irrJ{J_1}\irrprod \irrJ{J_2} &= \bigoplus_{J=\lvert J_1 - J_2\rvert}^{J_1 + J_2} \irrJ{J}.\end{align}
+\begin{align}\irrJ{J_1}\irrprod \irrJ{J_2} &= \bigoplus_{J=\lvert J_1 - J_2\rvert}^{J_1 + J_2} \irrJ{J}.\end{align}
 The squares split into their symmetrized and antisymmetrized parts in section~\ref{s:symmetrized_powers}.
 \needspace{91pt}
 \section{Clebsch--Gordan coefficients}\label{s:clebsch_gordan}

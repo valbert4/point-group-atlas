@@ -5322,10 +5322,10 @@ o3m := rec(
         ("spaces") := [ "piezoelectric" ]
       ),
       rec(
-        ("irrep") := "A2pp",
+        ("irrep") := "A2p",
         ("jahn") := "ae[V2]V",
         ("properties") := [ "linear magnetoresistance", "the magneto-optic Kerr effect" ],
-        ("spaces") := [ "piezoelectric" ]
+        ("spaces") := [ "electrogyration" ]
       ),
       rec(
         ("irrep") := "A2pp",

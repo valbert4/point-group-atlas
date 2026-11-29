@@ -798,7 +798,14 @@ o3m := rec(
       ("irrep") := "E2pp"
     )
   ],
-  ("frame") := rec( ("matrix") := [ [ 1, 0, 0 ], [ 0, 1, 0 ], [ 0, 0, 1 ] ], ("node") := "n28" ),
+  ("frame") := rec(
+    ("matrix") := [
+      [ E(20)+-1/2*E(20)^3+1/2*E(20)^5+-1/2*E(20)^7, 1/2+1/2*E(5)^2+1/2*E(5)^3, 0 ],
+      [ -1/2+-1/2*E(5)^2+-1/2*E(5)^3, E(20)+-1/2*E(20)^3+1/2*E(20)^5+-1/2*E(20)^7, 0 ],
+      [ 0, 0, 1 ]
+    ],
+    ("node") := "n30"
+  ),
   ("fusion") := rec(
     ("corepresentations") := [ "A1p", "A2p", "E1p", "E2p", "A1pp", "A2pp", "E1pp", "E2pp" ],
     ("products") := [
@@ -1025,7 +1032,7 @@ o3m := rec(
     ("H") := "rotation/D5h#",
     ("abstract_type") := "rotation/D10h#/group/abstract_type",
     ("allowed_properties") := [],
-    ("antiunitary_character") := "B1u",
+    ("antiunitary_character") := "B2u",
     ("centralizer") := rec( ("normalizer_index") := 10, ("symbol") := "C_2h1'" ),
     ("gap_smallgroup_id") := "rotation/D10h#/group/gap_smallgroup_id",
     ("hermann_mauguin") := "10'/mmm'",
@@ -1043,12 +1050,16 @@ o3m := rec(
         ("record") := "rotation/D10h#"
       ),
       ("polar_odd") := rec(
-        ("matrix") := [ [ 1, 0, 0 ], [ 0, 1, 0 ], [ 0, 0, 1 ] ],
+        ("matrix") := [
+          [ E(20)+-1/2*E(20)^3+1/2*E(20)^5+-1/2*E(20)^7, -1/2+-1/2*E(5)^2+-1/2*E(5)^3, 0 ],
+          [ 1/2+1/2*E(5)^2+1/2*E(5)^3, E(20)+-1/2*E(20)^3+1/2*E(20)^5+-1/2*E(20)^7, 0 ],
+          [ 0, 0, 1 ]
+        ],
         ("record") := "rotation/D5h#"
       )
     ),
     ("magnetic_type") := "III",
-    ("node") := "n28",
+    ("node") := "n30",
     ("normalizer") := rec( ("index") := 2, ("symbol") := "D_10h1'" ),
     ("preimage") := "magnetic-double/2D10h-D5h#",
     ("symbol") := "D_10h(D_5h)"
@@ -1109,52 +1120,52 @@ o3m := rec(
       rec(
         ("J") := 0,
         ("kind") := "magnetic-toroidal",
-        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/g/table/0/B1u"
+        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/g/table/0/B2u"
       ),
       rec(
         ("J") := 1,
         ("kind") := "magnetic-toroidal",
-        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/u/table/1/B1u"
+        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/u/table/1/B2u"
       ),
       rec(
         ("J") := 2,
         ("kind") := "magnetic-toroidal",
-        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/g/table/2/B1u"
+        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/g/table/2/B2u"
       ),
       rec(
         ("J") := 3,
         ("kind") := "magnetic-toroidal",
-        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/u/table/3/B1u"
+        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/u/table/3/B2u"
       ),
       rec(
         ("J") := 4,
         ("kind") := "magnetic-toroidal",
-        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/g/table/4/B1u"
+        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/g/table/4/B2u"
       ),
       rec(
         ("J") := 0,
         ("kind") := "magnetic",
-        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/u/table/0/B1u"
+        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/u/table/0/B2u"
       ),
       rec(
         ("J") := 1,
         ("kind") := "magnetic",
-        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/g/table/1/B1u"
+        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/g/table/1/B2u"
       ),
       rec(
         ("J") := 2,
         ("kind") := "magnetic",
-        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/u/table/2/B1u"
+        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/u/table/2/B2u"
       ),
       rec(
         ("J") := 3,
         ("kind") := "magnetic",
-        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/g/table/3/B1u"
+        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/g/table/3/B2u"
       ),
       rec(
         ("J") := 4,
         ("kind") := "magnetic",
-        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/u/table/4/B1u"
+        ("multiplicity") := "rotation/D10h#/subduction_o3/parities/u/table/4/B2u"
       )
     ],
     ("rings") := rec(
@@ -1223,16 +1234,16 @@ o3m := rec(
     rec( ("class") := "C103", ("elements") := [ 5, 6 ], ("sign") := -1 ),
     rec( ("class") := "C52", ("elements") := [ 7, 8 ], ("sign") := 1 ),
     rec( ("class") := "C2", ("elements") := [ 9 ], ("sign") := -1 ),
-    rec( ("class") := "C2p", ("elements") := [ 10, 11, 12, 13, 14 ], ("sign") := 1 ),
-    rec( ("class") := "C2pp", ("elements") := [ 15, 16, 17, 18, 19 ], ("sign") := -1 ),
+    rec( ("class") := "C2p", ("elements") := [ 10, 11, 12, 13, 14 ], ("sign") := -1 ),
+    rec( ("class") := "C2pp", ("elements") := [ 15, 16, 17, 18, 19 ], ("sign") := 1 ),
     rec( ("class") := "i", ("elements") := [ 20 ], ("sign") := -1 ),
     rec( ("class") := "sh", ("elements") := [ 21 ], ("sign") := 1 ),
     rec( ("class") := "S10", ("elements") := [ 22, 23 ], ("sign") := -1 ),
     rec( ("class") := "S5", ("elements") := [ 24, 25 ], ("sign") := 1 ),
     rec( ("class") := "S103", ("elements") := [ 26, 27 ], ("sign") := -1 ),
     rec( ("class") := "S53", ("elements") := [ 28, 29 ], ("sign") := 1 ),
-    rec( ("class") := "sv", ("elements") := [ 30, 31, 32, 33, 34 ], ("sign") := 1 ),
-    rec( ("class") := "sd", ("elements") := [ 35, 36, 37, 38, 39 ], ("sign") := -1 )
+    rec( ("class") := "sv", ("elements") := [ 30, 31, 32, 33, 34 ], ("sign") := -1 ),
+    rec( ("class") := "sd", ("elements") := [ 35, 36, 37, 38, 39 ], ("sign") := 1 )
   ],
   ("splitting") := [
     rec(
@@ -1245,11 +1256,11 @@ o3m := rec(
     ),
     rec(
       ("irrep") := "B1g",
-      ("terms") := [ rec( ("corepresentation") := "A1pp", ("multiplicity") := 1 ) ]
+      ("terms") := [ rec( ("corepresentation") := "A2pp", ("multiplicity") := 1 ) ]
     ),
     rec(
       ("irrep") := "B2g",
-      ("terms") := [ rec( ("corepresentation") := "A2pp", ("multiplicity") := 1 ) ]
+      ("terms") := [ rec( ("corepresentation") := "A1pp", ("multiplicity") := 1 ) ]
     ),
     rec(
       ("irrep") := "E1g",
@@ -1277,11 +1288,11 @@ o3m := rec(
     ),
     rec(
       ("irrep") := "B1u",
-      ("terms") := [ rec( ("corepresentation") := "A1p", ("multiplicity") := 1 ) ]
+      ("terms") := [ rec( ("corepresentation") := "A2p", ("multiplicity") := 1 ) ]
     ),
     rec(
       ("irrep") := "B2u",
-      ("terms") := [ rec( ("corepresentation") := "A2p", ("multiplicity") := 1 ) ]
+      ("terms") := [ rec( ("corepresentation") := "A1p", ("multiplicity") := 1 ) ]
     ),
     rec(
       ("irrep") := "E1u",
@@ -1465,17 +1476,17 @@ o3m := rec(
         ("unitary") := rec( ("member") := 0, ("node") := "n00" )
       ),
       rec(
-        ("magnetic_type") := "I",
-        ("node") := "n02",
-        ("record") := "rotation/C2#",
-        ("symbol") := "C_2"
-      ),
-      rec(
         ("magnetic_type") := "III",
-        ("node") := "n03",
+        ("node") := "n02",
         ("record") := "magnetic/C2-C1#",
         ("symbol") := "C_2(C_1)",
         ("unitary") := rec( ("member") := 0, ("node") := "n00" )
+      ),
+      rec(
+        ("magnetic_type") := "I",
+        ("node") := "n03",
+        ("record") := "rotation/C2#",
+        ("symbol") := "C_2"
       ),
       rec(
         ("magnetic_type") := "III",
@@ -1491,24 +1502,24 @@ o3m := rec(
         ("symbol") := "C_1v"
       ),
       rec(
-        ("magnetic_type") := "I",
-        ("node") := "n06",
-        ("record") := "rotation/C1v#",
-        ("symbol") := "C_1v"
-      ),
-      rec(
         ("magnetic_type") := "III",
-        ("node") := "n07",
+        ("node") := "n06",
         ("record") := "magnetic/C1v-C1#",
         ("symbol") := "C_1v(C_1)",
         ("unitary") := rec( ("member") := 0, ("node") := "n00" )
+      ),
+      rec(
+        ("magnetic_type") := "I",
+        ("node") := "n07",
+        ("record") := "rotation/C1v#",
+        ("symbol") := "C_1v"
       ),
       rec(
         ("magnetic_type") := "III",
         ("node") := "n08",
         ("record") := "magnetic/D2-C2#",
         ("symbol") := "D_2(C_2)",
-        ("unitary") := rec( ("member") := 0, ("node") := "n02" )
+        ("unitary") := rec( ("member") := 2, ("node") := "n03" )
       ),
       rec(
         ("magnetic_type") := "III",
@@ -1522,34 +1533,34 @@ o3m := rec(
         ("node") := "n10",
         ("record") := "magnetic/C2v-C1v#",
         ("symbol") := "C_2v(C_1v)",
-        ("unitary") := rec( ("member") := 0, ("node") := "n06" )
+        ("unitary") := rec( ("member") := 2, ("node") := "n07" )
       ),
       rec(
         ("magnetic_type") := "III",
         ("node") := "n11",
-        ("record") := "magnetic/C2h-C2#",
-        ("symbol") := "C_2h(C_2)",
-        ("unitary") := rec( ("member") := 0, ("node") := "n02" )
+        ("record") := "magnetic/C2h-C1v#",
+        ("symbol") := "C_2h(C_1v)",
+        ("unitary") := rec( ("member") := 2, ("node") := "n07" )
       ),
       rec(
-        ("magnetic_type") := "I",
+        ("magnetic_type") := "III",
         ("node") := "n12",
-        ("record") := "rotation/C2v#",
-        ("symbol") := "C_2v"
+        ("record") := "magnetic/C2v-C1v#",
+        ("symbol") := "C_2v(C_1v)",
+        ("unitary") := rec( ("member") := 0, ("node") := "n05" )
       ),
       rec(
         ("magnetic_type") := "III",
         ("node") := "n13",
-        ("record") := "magnetic/C2h-C1v#",
-        ("symbol") := "C_2h(C_1v)",
-        ("unitary") := rec( ("member") := 3, ("node") := "n06" )
+        ("record") := "magnetic/C2h-C2#",
+        ("symbol") := "C_2h(C_2)",
+        ("unitary") := rec( ("member") := 0, ("node") := "n03" )
       ),
       rec(
-        ("magnetic_type") := "III",
+        ("magnetic_type") := "I",
         ("node") := "n14",
-        ("record") := "magnetic/C2v-C1v#",
-        ("symbol") := "C_2v(C_1v)",
-        ("unitary") := rec( ("member") := 0, ("node") := "n05" )
+        ("record") := "rotation/C2v#",
+        ("symbol") := "C_2v"
       ),
       rec(
         ("magnetic_type") := "I",
@@ -1562,7 +1573,7 @@ o3m := rec(
         ("node") := "n16",
         ("record") := "magnetic/D2h-C2v#",
         ("symbol") := "D_2h(C_2v)",
-        ("unitary") := rec( ("member") := 0, ("node") := "n12" )
+        ("unitary") := rec( ("member") := 2, ("node") := "n14" )
       ),
       rec(
         ("magnetic_type") := "III",
@@ -1572,17 +1583,17 @@ o3m := rec(
         ("unitary") := rec( ("member") := 0, ("node") := "n15" )
       ),
       rec(
-        ("magnetic_type") := "I",
-        ("node") := "n18",
-        ("record") := "rotation/D5#",
-        ("symbol") := "D_5"
-      ),
-      rec(
         ("magnetic_type") := "III",
-        ("node") := "n19",
+        ("node") := "n18",
         ("record") := "magnetic/D5-C5#",
         ("symbol") := "D_5(C_5)",
         ("unitary") := rec( ("member") := 0, ("node") := "n15" )
+      ),
+      rec(
+        ("magnetic_type") := "I",
+        ("node") := "n19",
+        ("record") := "rotation/D5#",
+        ("symbol") := "D_5"
       ),
       rec(
         ("magnetic_type") := "III",
@@ -1598,24 +1609,24 @@ o3m := rec(
         ("symbol") := "C_5h"
       ),
       rec(
-        ("magnetic_type") := "I",
-        ("node") := "n22",
-        ("record") := "rotation/C5v#",
-        ("symbol") := "C_5v"
-      ),
-      rec(
         ("magnetic_type") := "III",
-        ("node") := "n23",
+        ("node") := "n22",
         ("record") := "magnetic/C5v-C5#",
         ("symbol") := "C_5v(C_5)",
         ("unitary") := rec( ("member") := 0, ("node") := "n15" )
+      ),
+      rec(
+        ("magnetic_type") := "I",
+        ("node") := "n23",
+        ("record") := "rotation/C5v#",
+        ("symbol") := "C_5v"
       ),
       rec(
         ("magnetic_type") := "III",
         ("node") := "n24",
         ("record") := "magnetic/D10-D5#",
         ("symbol") := "D_10(D_5)",
-        ("unitary") := rec( ("member") := 0, ("node") := "n18" )
+        ("unitary") := rec( ("member") := 0, ("node") := "n19" )
       ),
       rec(
         ("magnetic_type") := "III",
@@ -1629,41 +1640,41 @@ o3m := rec(
         ("node") := "n26",
         ("record") := "magnetic/C10v-C5v#",
         ("symbol") := "C_10v(C_5v)",
-        ("unitary") := rec( ("member") := 0, ("node") := "n22" )
+        ("unitary") := rec( ("member") := 0, ("node") := "n23" )
       ),
       rec(
         ("magnetic_type") := "III",
         ("node") := "n27",
-        ("record") := "magnetic/D5d-D5#",
-        ("symbol") := "D_5d(D_5)",
-        ("unitary") := rec( ("member") := 0, ("node") := "n18" )
-      ),
-      rec(
-        ("magnetic_type") := "I",
-        ("node") := "n28",
-        ("record") := "rotation/D5h#",
-        ("symbol") := "D_5h"
-      ),
-      rec(
-        ("magnetic_type") := "III",
-        ("node") := "n29",
         ("record") := "magnetic/D5d-C5v#",
         ("symbol") := "D_5d(C_5v)",
-        ("unitary") := rec( ("member") := 0, ("node") := "n22" )
+        ("unitary") := rec( ("member") := 0, ("node") := "n23" )
       ),
       rec(
         ("magnetic_type") := "III",
-        ("node") := "n30",
+        ("node") := "n28",
         ("record") := "magnetic/D5h-C5h#",
         ("symbol") := "D_5h(C_5h)",
         ("unitary") := rec( ("member") := 0, ("node") := "n21" )
       ),
       rec(
         ("magnetic_type") := "III",
+        ("node") := "n29",
+        ("record") := "magnetic/D5d-D5#",
+        ("symbol") := "D_5d(D_5)",
+        ("unitary") := rec( ("member") := 0, ("node") := "n19" )
+      ),
+      rec(
+        ("magnetic_type") := "I",
+        ("node") := "n30",
+        ("record") := "rotation/D5h#",
+        ("symbol") := "D_5h"
+      ),
+      rec(
+        ("magnetic_type") := "III",
         ("node") := "n31",
         ("record") := "magnetic/D10h-D5h#",
         ("symbol") := "D_10h(D_5h)",
-        ("unitary") := rec( ("member") := 0, ("node") := "n28" )
+        ("unitary") := rec( ("member") := 0, ("node") := "n30" )
       )
     ]
   ),

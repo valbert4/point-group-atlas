@@ -16,7 +16,9 @@ crystal_family, crystal_system, lattices and allowed_properties.
 - allowed_properties: the time-even tensor properties (PROPERTIES) that some point group forbids
   and this one allows, by the Jahn symbols of their tensors, each with the stored spaces whose sum
   the tensor is: from the record's own cartesian_tensors, a property is allowed when one of those
-  spaces carries the trivial irrep, so that the row and the Tensors part agree by construction.
+  spaces carries the trivial irrep, or the determinant character for a tensor whose spaces are
+  those of the tensor without its axial factor e (eV[V2], read as volume III reads aeV[V2]), so
+  that the row and the Tensors part agree by construction.
 """
 import re
 
@@ -40,23 +42,32 @@ CRYSTAL = {
 }
 
 # The time-even tensor properties that some point group forbids, by their tensor (CONVENTIONS.md
-# section 13.2): (Jahn symbol, the stored spaces whose sum the tensor is, the properties).
+# section 13.2): (Jahn symbol, the stored spaces whose sum the tensor is, the properties, and
+# "det" where those spaces are read at the determinant character, the spaces of the tensor
+# without its axial factor e).  The second-order susceptibility, second-harmonic generation and
+# optical rectification have real parts even under time reversal, and by a magnetic dipole
+# imaginary parts (eV[V2], and e[V3] without dispersion) [GEE+19, Table 6]; volume III lists
+# their parts odd under time reversal.
 PROPERTIES = (
-    ("V", ("polar-1",), ("pyroelectricity", "the electrocaloric effect")),
+    ("V", ("polar-1",), ("pyroelectricity", "the electrocaloric effect"), None),
     ("eV", ("axial-1",), ("ferroaxial order", "the antisymmetric parts of the Seebeck and Peltier "
-                                              "tensors")),
-    ("e[V2]", ("axial-2",), ("optical activity",)),
+                                              "tensors"), None),
+    ("e[V2]", ("axial-2",), ("optical activity",), None),
     ("{V2}V", ("polar-1", "axial-2"), ("the dielectric tensor to first order in the wave "
-                                       "vector",)),
+                                       "vector",), None),
     ("V[V2]", ("piezoelectric",), ("piezoelectricity", "the Pockels effect",
-                                   "second-harmonic generation", "optical rectification",
-                                   "the second-order magnetoelectric effect")),
-    ("[V3]", ("polar-3",), ("the second-order susceptibility without dispersion",)),
-    ("V3", ("polar-1", "axial-2", "piezoelectric"), ("the second-order susceptibility",)),
-    ("e[V2]V", ("electrogyration",), ("electrogyration",
-                                      "second-harmonic generation by a magnetic dipole")),
-    ("e[V3]", ("axial-3",), ("the second-order susceptibility of a magnetic dipole without "
-                             "dispersion",)),
+                                   "the real part of second-harmonic generation",
+                                   "the real part of optical rectification",
+                                   "the second-order magnetoelectric effect"), None),
+    ("[V3]", ("polar-3",), ("the real part of the second-order susceptibility without "
+                                 "dispersion",), None),
+    ("V3", ("polar-1", "axial-2", "piezoelectric"), ("the real part of the second-order "
+                                                         "susceptibility",), None),
+    ("e[V2]V", ("electrogyration",), ("electrogyration",), None),
+    ("eV[V2]", ("piezoelectric",), ("the imaginary part of second-harmonic generation by a "
+                                    "magnetic dipole",), "det"),
+    ("e[V3]", ("axial-3",), ("the imaginary part of the second-order susceptibility of a "
+                             "magnetic dipole without dispersion",), None),
 )
 
 ALIAS = {"C1h": "C1v", "D1": "C2", "D1h": "C2v", "D1d": "C2h"}
@@ -101,20 +112,34 @@ def _null(reason):
     return {"reason": reason, "value": None}
 
 
+def determinant_key(doc):
+    """The key of the determinant character among the multiplicities of cartesian_tensors: its irrep id, or for a
+    continuous record the label of its instance (group.determinant_character, a family or a family and an index)."""
+    det = doc["group"]["determinant_character"]
+    if "character_functions" not in doc:
+        return det
+    family, index = (det["family"], det["index"]) if isinstance(det, dict) else (det, None)
+    fam = next(f for f in doc["character_functions"]["irrep_families"] if f["id"] == family)
+    inst = fam["instances"][0] if index is None else next(i for i in fam["instances"] if i["index"] == index)
+    return inst["label"]
+
+
 def fields(name, doc):
     """The crystal fields of a record whose cartesian_tensors is set."""
     spaces = {s["id"]: s for s in doc["cartesian_tensors"]["spaces"]}
     (trivial,) = spaces["polar-0"]["multiplicities"]
+    at = {None: trivial, "det": determinant_key(doc)}
 
-    def invariant(sid):
-        return spaces[sid]["multiplicities"].get(trivial, 0) > 0
+    def invariant(sid, where=None):
+        return spaces[sid]["multiplicities"].get(at[where], 0) > 0
     laue = laue_name(name)
     out = {
         "polar": invariant("polar-1"),
         "laue_class": {"schoenflies": schoenflies(laue),
                        "index": 1 if doc["group"]["contains_inversion"] else 2},
         "allowed_properties": [{"jahn": j, "spaces": list(sids), "properties": list(p)}
-                               for j, sids, p in PROPERTIES if any(invariant(s) for s in sids)],
+                               for j, sids, p, where in PROPERTIES
+                               if any(invariant(s, where) for s in sids)],
     }
     crystallographic = doc["group"].get("crystallographic") is True
     if crystallographic:

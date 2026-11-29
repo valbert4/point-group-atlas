@@ -57,12 +57,15 @@ def parse(stem):
     return g, (None if h == "1p" else h)
 
 
-def first_node(P, h):
-    """The first index-2 node of G's lattice whose O(3)-conjugacy class is H's record."""
-    for nid in P.index2_nodes():
-        if P.nodes[nid]["o3_class"] == h:
-            return nid
-    raise AssertionError("%s has no index-2 node of class %s" % (P.stem, h))
+def class_node(P, h):
+    """The index-2 node of G's lattice in the O(3)-conjugacy class of H's record whose primes give
+    the magnetic Hermann-Mauguin symbol of the class (section 30.2), the first such node, and that
+    symbol (hm.class_node)."""
+    nid, text = HM.class_node(P, h)
+    if P.nodes[nid]["o3_class"] != h:
+        raise AssertionError("%s: the node %s is of class %s, not %s" % (P.stem, nid,
+                                                                       P.nodes[nid]["o3_class"], h))
+    return nid, text
 
 
 # ---------------------------------------------------------------- the images
@@ -146,14 +149,16 @@ def record(stem):
         M = CR.Magnetic(g)
     else:
         H = PT.point(h)
-        M = CR.Magnetic(g, h, first_node(G, h))
+        # the node of H whose primes give the symbol of the class (section 30.2)
+        node, hm_symbol = class_node(G, h)
+        M = CR.Magnetic(g, h, node)
     grp = {"magnetic_type": "II" if M.grey else "III", "G": rot(g)}
     if M.grey:
         grp["symbol"] = G.group["schoenflies"] + "1'"
         grp["hermann_mauguin"] = G.group["hermann_mauguin"] + "1'"
     else:
         grp["symbol"] = "%s(%s)" % (G.group["schoenflies"], M.H.group["schoenflies"])
-        grp["hermann_mauguin"] = HM.magnetic_symbol(G, h)
+        grp["hermann_mauguin"] = hm_symbol
         grp.update({"H": rot(h), "node": M.node, "antiunitary_character": M.chi})
     grp.update(AB.identification(stem, M.grey, g, G.group, G.mt))
     grp["normalizer"], grp["centralizer"] = normalizer_centralizer(M)

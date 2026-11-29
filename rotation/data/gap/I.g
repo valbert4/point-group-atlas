@@ -16221,7 +16221,7 @@ o3t := rec(
       ),
       rec(
         ("jahn") := "V3",
-        ("properties") := [ "the second-order susceptibility" ],
+        ("properties") := [ "the real part of the second-order susceptibility" ],
         ("spaces") := [ "polar-1", "axial-2", "piezoelectric" ]
       )
     ],

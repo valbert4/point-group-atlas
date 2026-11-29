@@ -215,7 +215,7 @@ Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../..
 \texttt{centralizer} & \href{C2h-1p.pdf}{$\grp{C_{2h}1'}$}, index 12 in the normalizer\\
 \grouprule{0pt}{\lightrulewidth}
 \texttt{gap\symbol{95}smallgroup\symbol{95}id} & [24, 6]\\
-\texttt{hermann\symbol{95}mauguin} & $\hmname{\overline{122}'m'}$\\
+\texttt{hermann\symbol{95}mauguin} & $\hmname{\overline{12}2'm'}$\\
 \texttt{orbifold} & $\orbname{2{\ast}6}$ of \href{../../../rotation/data/pdf/D6d.pdf}{$\grp{D_{6d}}$}, $\orbname{6{\times}}$ of \href{../../../rotation/data/pdf/S12.pdf}{$\grp{S_{12}}$}\\
 \bottomrule\end{longtable}}}
 The field \texttt{magnetic\symbol{95}type} is III, so $\grp{D_{6d}}(\grp{S_{12}})$ contains the elements of $\grp{S_{12}}$ and the products of time reversal $\varTheta$ with the other elements of $\grp{D_{6d}}$. The fields \texttt{G} and \texttt{H} name these groups by their records (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.30.3}{30.3}), and \texttt{antiunitary\symbol{95}character} names the irrep $\chi$ of $\grp{D_{6d}}$ with kernel $\grp{S_{12}}$. The four fields \texttt{images} name the groups by which the elements move a polar or an axial vector, even or odd under time reversal (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.31.2}{31.2}). Each names the record of its $\grp{O(3)}$-conjugacy class and the frame that carries that record onto the image. The field \texttt{preimage} names the magnetic double group \href{../../../magnetic-double/data/pdf/2D6d-S12.pdf}{$\grp{2D_{6d}}(\grp{S_{12}})$} that covers $\grp{D_{6d}}(\grp{S_{12}})$, whose document sets its spinor corepresentations (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.30.4}{30.4}). The fields \texttt{normalizer} and \texttt{centralizer} are taken in $\grp{O(3)1'}$, and both groups are of magnetic type II. The field \texttt{orbifold} of the record gives the orbifold symbols of $\grp{D_{6d}}$ and of $\grp{S_{12}}$.
@@ -411,7 +411,7 @@ subgrp & type & order & conjugates & normal & normalizer & centralizer\\\midrule
 \needspace{195pt}
 \section{Descent of symmetry}\label{s:subduction}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.12}{12} and \href{../../CONVENTIONS.pdf\#conv.33.1}{33.1}.
-A row is an irrep $\Gamma$ of \href{../../../rotation/data/pdf/D6d.pdf}{$\grp{D_{6d}}$} over $\mathbb{R}$, which is a corepresentation of \href{D6d-1p.pdf}{$\grp{D_{6d}1'}$} (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.32.1}{32.1}). A row gives the restriction of $\Gamma$ to $\grp{D_{6d}}(\grp{S_{12}})$ as a sum of corepresentations (section~\ref{s:irreps}). A corepresentation of $\grp{D_{6d}1'}$ splits in $\grp{D_{6d}}(\grp{S_{12}})$ exactly when its row has more than one term.
+A row is an irrep $\Gamma$ of \href{../../../rotation/data/pdf/D6d.pdf}{$\grp{D_{6d}}$} over $\mathbb{R}$, which is a corepresentation of \href{D6d-1p.pdf}{$\grp{D_{6d}1'}$} (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.32.1}{32.1}). A row gives the restriction of $\Gamma$ to $\grp{D_{6d}}(\grp{S_{12}})$ as a sum of corepresentations (section~\ref{s:irreps}). A corepresentation of $\grp{D_{6d}1'}$ splits in $\grp{D_{6d}}(\grp{S_{12}})$ exactly when the multiplicities of its row sum to more than 1.
 {\small\begin{longtable}{@{}ll@{\hspace{18pt}}ll@{}}\toprule
 irrep & $\restr{\Gamma}{\grp{D_{6d}}(\grp{S_{12}})}$ & irrep & $\restr{\Gamma}{\grp{D_{6d}}(\grp{S_{12}})}$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
@@ -464,7 +464,7 @@ $\jahn{aeV}$ & $\jahn{eV}$ & $\irr{a}_{2}$ & the magnetization\\*
 $\jahn{a\{V^{2}\}}$ & $\jahn{eV}$ & $\irr{a}_{2}$ & the spontaneous Hall effect, the spontaneous Righi–Leduc effect, the spontaneous Faraday effect\\
 $\jahn{aV^{2}}$ & $\jahn{[V^{2}]}$ $\oplus$ $\jahn{eV}$ & $\irr{a}_{2}$ & the electrotoroidic effect, the spontaneous Nernst effect, the spontaneous Ettingshausen effect\\
 $\jahn{aeV[V^{2}]}$ & $\jahn{V[V^{2}]}$ & $\irr{b}_{2}$ & piezomagnetism, the real part of second-harmonic generation by a magnetic dipole\\
-$\jahn{ae[V^{2}]V}$ & $\jahn{V[V^{2}]}$ & $\irr{b}_{2}$ & linear magnetoresistance, the magneto-optic Kerr effect\\
+$\jahn{ae[V^{2}]V}$ & $\jahn{e[V^{2}]V}$ & $\irr{a}_{2}$ & linear magnetoresistance, the magneto-optic Kerr effect\\
 $\jahn{aeV^{3}}$ & $\jahn{V}$ $\oplus$ $\jahn{e[V^{2}]}$ $\oplus$ $\jahn{V[V^{2}]}$ & $\irr{b}_{2}$ & the linear magneto-Seebeck effect, the linear magneto-Peltier effect, the real part of the second-order susceptibility of a magnetic dipole\\
 $\jahn{a\{V^{2}\}[V^{2}]}$ & $\jahn{e[V^{2}]V}$ & $\irr{a}_{2}$ & the quadratic anomalous Hall effect, the quadratic magneto-optic Kerr effect, nonmutual optical activity\\
 $\jahn{aV^{4}}$ & $\jahn{[V^{2}]}$ $\oplus$ $\jahn{eV}$ $\oplus$ $\jahn{e[V^{2}]V}$ $\oplus$ $\jahn{e[V^{2}]V}$ $\oplus$ $\jahn{[V^{2}]^{2}}$ & $\irr{a}_{2}$ & the imaginary part of the third-order susceptibility\\

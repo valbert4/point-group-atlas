@@ -1426,18 +1426,48 @@
     "matrix": [
       [
         {
-          "f": "q",
-          "v": [
-            1,
-            1
-          ]
+          "M": 8,
+          "c": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              2
+            ]
+          ],
+          "f": "cyc"
         },
         {
-          "f": "q",
-          "v": [
-            0,
-            1
-          ]
+          "M": 8,
+          "c": [
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "f": "cyc"
         },
         {
           "f": "q",
@@ -1449,18 +1479,48 @@
       ],
       [
         {
-          "f": "q",
-          "v": [
-            0,
-            1
-          ]
+          "M": 8,
+          "c": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              2
+            ]
+          ],
+          "f": "cyc"
         },
         {
-          "f": "q",
-          "v": [
-            1,
-            1
-          ]
+          "M": 8,
+          "c": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              2
+            ]
+          ],
+          "f": "cyc"
         },
         {
           "f": "q",
@@ -1494,7 +1554,7 @@
         }
       ]
     ],
-    "node": "n22"
+    "node": "n24"
   },
   "fusion": {
     "corepresentations": [
@@ -1736,7 +1796,7 @@
     "abstract_type": "rotation/D4h#/group/abstract_type",
     "allowed_properties": [
       {
-        "irrep": "B1g",
+        "irrep": "B2g",
         "jahn": "aV2",
         "properties": [
           "the electrotoroidic effect",
@@ -1749,7 +1809,7 @@
         ]
       },
       {
-        "irrep": "B1u",
+        "irrep": "B2u",
         "jahn": "aeV[V2]",
         "properties": [
           "piezomagnetism",
@@ -1760,18 +1820,18 @@
         ]
       },
       {
-        "irrep": "B1u",
+        "irrep": "B2g",
         "jahn": "ae[V2]V",
         "properties": [
           "linear magnetoresistance",
           "the magneto-optic Kerr effect"
         ],
         "spaces": [
-          "piezoelectric"
+          "electrogyration"
         ]
       },
       {
-        "irrep": "B1u",
+        "irrep": "B2u",
         "jahn": "aeV3",
         "properties": [
           "the linear magneto-Seebeck effect",
@@ -1785,7 +1845,7 @@
         ]
       },
       {
-        "irrep": "B1g",
+        "irrep": "B2g",
         "jahn": "a{V2}[V2]",
         "properties": [
           "the quadratic anomalous Hall effect",
@@ -1797,7 +1857,7 @@
         ]
       },
       {
-        "irrep": "B1g",
+        "irrep": "B2g",
         "jahn": "aV4",
         "properties": [
           "the imaginary part of the third-order susceptibility"
@@ -1811,7 +1871,7 @@
         ]
       },
       {
-        "irrep": "B1g",
+        "irrep": "B2g",
         "jahn": "aV2[V2]",
         "properties": [
           "the imaginary part of second-harmonic generation induced by an electric field"
@@ -1822,7 +1882,7 @@
         ]
       },
       {
-        "irrep": "B1g",
+        "irrep": "B2g",
         "jahn": "aV[V3]",
         "properties": [
           "the imaginary part of third-harmonic generation"
@@ -1832,7 +1892,7 @@
         ]
       }
     ],
-    "antiunitary_character": "B1g",
+    "antiunitary_character": "B2g",
     "centralizer": {
       "normalizer_index": 4,
       "symbol": "C_2h1'"
@@ -1918,18 +1978,48 @@
         "matrix": [
           [
             {
-              "f": "q",
-              "v": [
-                1,
-                1
-              ]
+              "M": 8,
+              "c": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ]
+              ],
+              "f": "cyc"
             },
             {
-              "f": "q",
-              "v": [
-                0,
-                1
-              ]
+              "M": 8,
+              "c": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ]
+              ],
+              "f": "cyc"
             },
             {
               "f": "q",
@@ -1941,18 +2031,48 @@
           ],
           [
             {
-              "f": "q",
-              "v": [
-                0,
-                1
-              ]
+              "M": 8,
+              "c": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "f": "cyc"
             },
             {
-              "f": "q",
-              "v": [
-                1,
-                1
-              ]
+              "M": 8,
+              "c": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ]
+              ],
+              "f": "cyc"
             },
             {
               "f": "q",
@@ -2138,7 +2258,7 @@
       }
     },
     "magnetic_type": "III",
-    "node": "n22",
+    "node": "n24",
     "normalizer": {
       "index": 2,
       "symbol": "D_4h1'"
@@ -2202,52 +2322,52 @@
       {
         "J": 0,
         "kind": "magnetic-toroidal",
-        "multiplicity": "rotation/D4h#/subduction_o3/parities/g/table/0/B1g"
+        "multiplicity": "rotation/D4h#/subduction_o3/parities/g/table/0/B2g"
       },
       {
         "J": 1,
         "kind": "magnetic-toroidal",
-        "multiplicity": "rotation/D4h#/subduction_o3/parities/u/table/1/B1g"
+        "multiplicity": "rotation/D4h#/subduction_o3/parities/u/table/1/B2g"
       },
       {
         "J": 2,
         "kind": "magnetic-toroidal",
-        "multiplicity": "rotation/D4h#/subduction_o3/parities/g/table/2/B1g"
+        "multiplicity": "rotation/D4h#/subduction_o3/parities/g/table/2/B2g"
       },
       {
         "J": 3,
         "kind": "magnetic-toroidal",
-        "multiplicity": "rotation/D4h#/subduction_o3/parities/u/table/3/B1g"
+        "multiplicity": "rotation/D4h#/subduction_o3/parities/u/table/3/B2g"
       },
       {
         "J": 4,
         "kind": "magnetic-toroidal",
-        "multiplicity": "rotation/D4h#/subduction_o3/parities/g/table/4/B1g"
+        "multiplicity": "rotation/D4h#/subduction_o3/parities/g/table/4/B2g"
       },
       {
         "J": 0,
         "kind": "magnetic",
-        "multiplicity": "rotation/D4h#/subduction_o3/parities/u/table/0/B1g"
+        "multiplicity": "rotation/D4h#/subduction_o3/parities/u/table/0/B2g"
       },
       {
         "J": 1,
         "kind": "magnetic",
-        "multiplicity": "rotation/D4h#/subduction_o3/parities/g/table/1/B1g"
+        "multiplicity": "rotation/D4h#/subduction_o3/parities/g/table/1/B2g"
       },
       {
         "J": 2,
         "kind": "magnetic",
-        "multiplicity": "rotation/D4h#/subduction_o3/parities/u/table/2/B1g"
+        "multiplicity": "rotation/D4h#/subduction_o3/parities/u/table/2/B2g"
       },
       {
         "J": 3,
         "kind": "magnetic",
-        "multiplicity": "rotation/D4h#/subduction_o3/parities/g/table/3/B1g"
+        "multiplicity": "rotation/D4h#/subduction_o3/parities/g/table/3/B2g"
       },
       {
         "J": 4,
         "kind": "magnetic",
-        "multiplicity": "rotation/D4h#/subduction_o3/parities/u/table/4/B1g"
+        "multiplicity": "rotation/D4h#/subduction_o3/parities/u/table/4/B2g"
       }
     ],
     "rings": {
@@ -2359,7 +2479,14 @@
           "b": 1,
           "basis": [
             {
-              "1,1,0;0,0,1": {
+              "0,2,0;0,0,1": {
+                "f": "q",
+                "v": [
+                  -1,
+                  1
+                ]
+              },
+              "2,0,0;0,0,1": {
                 "f": "q",
                 "v": [
                   1,
@@ -2368,14 +2495,14 @@
               }
             },
             {
-              "0,1,1;1,0,0": {
+              "0,1,1;0,1,0": {
                 "f": "q",
                 "v": [
-                  1,
+                  -1,
                   1
                 ]
               },
-              "1,0,1;0,1,0": {
+              "1,0,1;1,0,0": {
                 "f": "q",
                 "v": [
                   1,
@@ -2539,7 +2666,7 @@
         4,
         5
       ],
-      "sign": 1
+      "sign": -1
     },
     {
       "class": "C2pp",
@@ -2547,7 +2674,7 @@
         6,
         7
       ],
-      "sign": -1
+      "sign": 1
     },
     {
       "class": "i",
@@ -2577,7 +2704,7 @@
         12,
         13
       ],
-      "sign": 1
+      "sign": -1
     },
     {
       "class": "sd",
@@ -2585,7 +2712,7 @@
         14,
         15
       ],
-      "sign": -1
+      "sign": 1
     }
   ],
   "splitting": [
@@ -2611,7 +2738,7 @@
       "irrep": "B1g",
       "terms": [
         {
-          "corepresentation": "Ag",
+          "corepresentation": "B1g",
           "multiplicity": 1
         }
       ]
@@ -2620,7 +2747,7 @@
       "irrep": "B2g",
       "terms": [
         {
-          "corepresentation": "B1g",
+          "corepresentation": "Ag",
           "multiplicity": 1
         }
       ]
@@ -2656,7 +2783,7 @@
       "irrep": "B1u",
       "terms": [
         {
-          "corepresentation": "Au",
+          "corepresentation": "B1u",
           "multiplicity": 1
         }
       ]
@@ -2665,7 +2792,7 @@
       "irrep": "B2u",
       "terms": [
         {
-          "corepresentation": "B1u",
+          "corepresentation": "Au",
           "multiplicity": 1
         }
       ]
@@ -2816,20 +2943,20 @@
         "symbol": "C_2"
       },
       {
-        "magnetic_type": "I",
-        "node": "n02",
-        "record": "rotation/C2#",
-        "symbol": "C_2"
-      },
-      {
         "magnetic_type": "III",
-        "node": "n03",
+        "node": "n02",
         "record": "magnetic/C2-C1#",
         "symbol": "C_2(C_1)",
         "unitary": {
           "member": 0,
           "node": "n00"
         }
+      },
+      {
+        "magnetic_type": "I",
+        "node": "n03",
+        "record": "rotation/C2#",
+        "symbol": "C_2"
       },
       {
         "magnetic_type": "I",
@@ -2844,20 +2971,20 @@
         "symbol": "C_1v"
       },
       {
-        "magnetic_type": "I",
-        "node": "n06",
-        "record": "rotation/C1v#",
-        "symbol": "C_1v"
-      },
-      {
         "magnetic_type": "III",
-        "node": "n07",
+        "node": "n06",
         "record": "magnetic/C1v-C1#",
         "symbol": "C_1v(C_1)",
         "unitary": {
           "member": 0,
           "node": "n00"
         }
+      },
+      {
+        "magnetic_type": "I",
+        "node": "n07",
+        "record": "rotation/C1v#",
+        "symbol": "C_1v"
       },
       {
         "magnetic_type": "III",
@@ -2870,20 +2997,20 @@
         }
       },
       {
-        "magnetic_type": "I",
-        "node": "n09",
-        "record": "rotation/D2#",
-        "symbol": "D_2"
-      },
-      {
         "magnetic_type": "III",
-        "node": "n10",
+        "node": "n09",
         "record": "magnetic/D2-C2#",
         "symbol": "D_2(C_2)",
         "unitary": {
           "member": 0,
           "node": "n01"
         }
+      },
+      {
+        "magnetic_type": "I",
+        "node": "n10",
+        "record": "rotation/D2#",
+        "symbol": "D_2"
       },
       {
         "magnetic_type": "I",
@@ -2902,14 +3029,8 @@
         }
       },
       {
-        "magnetic_type": "I",
-        "node": "n13",
-        "record": "rotation/C2v#",
-        "symbol": "C_2v"
-      },
-      {
         "magnetic_type": "III",
-        "node": "n14",
+        "node": "n13",
         "record": "magnetic/C2v-C2#",
         "symbol": "C_2v(C_2)",
         "unitary": {
@@ -2919,19 +3040,13 @@
       },
       {
         "magnetic_type": "I",
-        "node": "n15",
-        "record": "rotation/C2h#",
-        "symbol": "C_2h"
-      },
-      {
-        "magnetic_type": "I",
-        "node": "n16",
+        "node": "n14",
         "record": "rotation/C2v#",
         "symbol": "C_2v"
       },
       {
         "magnetic_type": "III",
-        "node": "n17",
+        "node": "n15",
         "record": "magnetic/C2h-S2#",
         "symbol": "C_2h(S_2)",
         "unitary": {
@@ -2941,7 +3056,7 @@
       },
       {
         "magnetic_type": "III",
-        "node": "n18",
+        "node": "n16",
         "record": "magnetic/C2v-C1v#",
         "symbol": "C_2v(C_1v)",
         "unitary": {
@@ -2950,13 +3065,25 @@
         }
       },
       {
+        "magnetic_type": "I",
+        "node": "n17",
+        "record": "rotation/C2h#",
+        "symbol": "C_2h"
+      },
+      {
+        "magnetic_type": "I",
+        "node": "n18",
+        "record": "rotation/C2v#",
+        "symbol": "C_2v"
+      },
+      {
         "magnetic_type": "III",
         "node": "n19",
         "record": "magnetic/D4-D2#",
         "symbol": "D_4(D_2)",
         "unitary": {
           "member": 0,
-          "node": "n09"
+          "node": "n10"
         }
       },
       {
@@ -2976,28 +3103,12 @@
         "symbol": "C_4v(C_2v)",
         "unitary": {
           "member": 0,
-          "node": "n13"
+          "node": "n14"
         }
       },
       {
-        "magnetic_type": "I",
+        "magnetic_type": "III",
         "node": "n22",
-        "record": "rotation/D2h#",
-        "symbol": "D_2h"
-      },
-      {
-        "magnetic_type": "III",
-        "node": "n23",
-        "record": "magnetic/D2d-D2#",
-        "symbol": "D_2d(D_2)",
-        "unitary": {
-          "member": 0,
-          "node": "n09"
-        }
-      },
-      {
-        "magnetic_type": "III",
-        "node": "n24",
         "record": "magnetic/D2h-C2h#",
         "symbol": "D_2h(C_2h)",
         "unitary": {
@@ -3007,12 +3118,28 @@
       },
       {
         "magnetic_type": "III",
-        "node": "n25",
+        "node": "n23",
         "record": "magnetic/D2d-C2v#",
         "symbol": "D_2d(C_2v)",
         "unitary": {
           "member": 0,
-          "node": "n13"
+          "node": "n14"
+        }
+      },
+      {
+        "magnetic_type": "I",
+        "node": "n24",
+        "record": "rotation/D2h#",
+        "symbol": "D_2h"
+      },
+      {
+        "magnetic_type": "III",
+        "node": "n25",
+        "record": "magnetic/D2d-D2#",
+        "symbol": "D_2d(D_2)",
+        "unitary": {
+          "member": 0,
+          "node": "n10"
         }
       },
       {
@@ -3022,7 +3149,7 @@
         "symbol": "D_4h(D_2h)",
         "unitary": {
           "member": 0,
-          "node": "n22"
+          "node": "n24"
         }
       }
     ]

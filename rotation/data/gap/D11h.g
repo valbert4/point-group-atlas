@@ -10029,8 +10029,13 @@ o3t := rec(
     ("allowed_properties") := [
       rec(
         ("jahn") := "e[V2]V",
-        ("properties") := [ "electrogyration", "second-harmonic generation by a magnetic dipole" ],
+        ("properties") := [ "electrogyration" ],
         ("spaces") := [ "electrogyration" ]
+      ),
+      rec(
+        ("jahn") := "eV[V2]",
+        ("properties") := [ "the imaginary part of second-harmonic generation by a magnetic dipole" ],
+        ("spaces") := [ "piezoelectric" ]
       )
     ],
     ("alternative_names") := [],

@@ -196,19 +196,19 @@
 \partbox{The group}
 \section{Names and structure}\label{s:identification}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.0.1}{0.1}, \href{../../../rotation/CONVENTIONS.pdf\#conv.2}{2}, \href{../../../rotation/CONVENTIONS.pdf\#conv.3}{3}, \href{../../../rotation/CONVENTIONS.pdf\#conv.6}{6}, \href{../../CONVENTIONS.pdf\#conv.30}{30} and \href{../../CONVENTIONS.pdf\#conv.31.2}{31.2}.
-{\small\begin{longtable}{@{}ll@{}}\toprule
+{\small{\renewcommand{\arraystretch}{1.3}\begin{longtable}{@{}ll@{}}\toprule
 \texttt{symbol} & $\grp{D_{4h}}(\grp{D_{2h}})$\\
 \texttt{magnetic\symbol{95}type} & III\\
 \texttt{G} & \href{../../../rotation/data/pdf/D4h.pdf}{$\grp{D_{4h}}$}\\
 \texttt{H} & \href{../../../rotation/data/pdf/D2h.pdf}{$\grp{D_{2h}}$}, index 2\\
-\texttt{antiunitary\symbol{95}character} & $\irr{b}_{1\ptag{g}}$\\
+\texttt{antiunitary\symbol{95}character} & $\irr{b}_{2\ptag{g}}$\\
 \grouprule{0pt}{\lightrulewidth}
 \texttt{abstract\symbol{95}type} & $\Dih{8}\dirprod\Cyc{2}$\\
 \grouprule{0pt}{\lightrulewidth}
 \texttt{images.polar\symbol{95}even} & \href{../../../rotation/data/pdf/D4h.pdf}{$\grp{D_{4h}}$}\\
 \texttt{images.axial\symbol{95}even} & \href{../../../rotation/data/pdf/D4.pdf}{$\grp{D_{4}}$}\\
 \texttt{images.polar\symbol{95}odd} & \href{../../../rotation/data/pdf/D4h.pdf}{$\grp{D_{4h}}$}\\
-\texttt{images.axial\symbol{95}odd} & \href{../../../rotation/data/pdf/D2d.pdf}{$\grp{D_{2d}}$}\\
+\texttt{images.axial\symbol{95}odd} & \href{../../../rotation/data/pdf/D2d.pdf}{$\grp{D_{2d}}$}, frame $\left(\begin{irmatrix}{0.2778em}\tfrac{1}{2}\sqrt{2} & \tfrac{1}{2}\sqrt{2} & 0\\-\tfrac{1}{2}\sqrt{2} & \tfrac{1}{2}\sqrt{2} & 0\\0 & 0 & 1\end{irmatrix}\right)$\\
 \texttt{preimage} & \href{../../../magnetic-double/data/pdf/2D4h-D2h.pdf}{$\grp{2D_{4h}}(\grp{D_{2h}})$}\\
 \grouprule{0pt}{\lightrulewidth}
 \texttt{normalizer} & \href{D4h-1p.pdf}{$\grp{D_{4h}1'}$}, index 2\\
@@ -217,20 +217,20 @@ Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../..
 \texttt{gap\symbol{95}smallgroup\symbol{95}id} & [16, 11]\\
 \texttt{hermann\symbol{95}mauguin} & $\hmname{4'/mm'm}$\\
 \texttt{orbifold} & $\orbname{{\ast}224}$ of \href{../../../rotation/data/pdf/D4h.pdf}{$\grp{D_{4h}}$}, $\orbname{{\ast}222}$ of \href{../../../rotation/data/pdf/D2h.pdf}{$\grp{D_{2h}}$}\\
-\bottomrule\end{longtable}}
+\bottomrule\end{longtable}}}
 The field \texttt{magnetic\symbol{95}type} is III, so $\grp{D_{4h}}(\grp{D_{2h}})$ contains the elements of $\grp{D_{2h}}$ and the products of time reversal $\varTheta$ with the other elements of $\grp{D_{4h}}$. The fields \texttt{G} and \texttt{H} name these groups by their records (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.30.3}{30.3}), and \texttt{antiunitary\symbol{95}character} names the irrep $\chi$ of $\grp{D_{4h}}$ with kernel $\grp{D_{2h}}$. The four fields \texttt{images} name the groups by which the elements move a polar or an axial vector, even or odd under time reversal (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.31.2}{31.2}). Each names the record of its $\grp{O(3)}$-conjugacy class and the frame that carries that record onto the image. The field \texttt{preimage} names the magnetic double group \href{../../../magnetic-double/data/pdf/2D4h-D2h.pdf}{$\grp{2D_{4h}}(\grp{D_{2h}})$} that covers $\grp{D_{4h}}(\grp{D_{2h}})$, whose document sets its spinor corepresentations (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.30.4}{30.4}). The fields \texttt{normalizer} and \texttt{centralizer} are taken in $\grp{O(3)1'}$, and both groups are of magnetic type II. The field \texttt{orbifold} of the record gives the orbifold symbols of $\grp{D_{4h}}$ and of $\grp{D_{2h}}$.
 \needspace{103pt}
 \section{Symmetry operations}\label{s:elements}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.5}{5}, \href{../../CONVENTIONS.pdf\#conv.30.1}{30.1}, \href{../../CONVENTIONS.pdf\#conv.30.3}{30.3} and \href{../../CONVENTIONS.pdf\#conv.32.1}{32.1}.
-\leavevmode\label{n:head.class}A row is a class of $\grp{D_{4h}}$. \label{n:index.element}\label{n:element.g}A row gives the indices $k$ of its elements, as in the section Symmetry operations of the document of \href{../../../rotation/data/pdf/D4h.pdf}{$\grp{D_{4h}}$}. It also gives the sign $\theta = \chi(g)$ of the element of $\grp{D_{4h}}(\grp{D_{2h}})$ over each element $g$ of the class. An element of sign $-1$ is antiunitary, the product $\varTheta g$ of time reversal and an element $g$ of $\grp{D_{4h}}$ outside $\grp{D_{2h}}$. As $\grp{D_{4h}}(\grp{D_{2h}})$ is isomorphic to $\grp{D_{4h}}$, its classes are these, and its elements multiply as those of $\grp{D_{4h}}$ do, with their signs multiplied. The antiunitary representative $\elt{a}$ of the corepresentations (\texttt{representative}) is $\varTheta\elt{C_{4}}$, over the element of index 1. The field \texttt{frame} is the identity, so the elements of the record of $\grp{D_{2h}}$ are those of $\grp{D_{4h}}$ with the same matrices.
+\leavevmode\label{n:head.class}A row is a class of $\grp{D_{4h}}$. \label{n:index.element}\label{n:element.g}A row gives the indices $k$ of its elements, as in the section Symmetry operations of the document of \href{../../../rotation/data/pdf/D4h.pdf}{$\grp{D_{4h}}$}. It also gives the sign $\theta = \chi(g)$ of the element of $\grp{D_{4h}}(\grp{D_{2h}})$ over each element $g$ of the class. An element of sign $-1$ is antiunitary, the product $\varTheta g$ of time reversal and an element $g$ of $\grp{D_{4h}}$ outside $\grp{D_{2h}}$. As $\grp{D_{4h}}(\grp{D_{2h}})$ is isomorphic to $\grp{D_{4h}}$, its classes are these, and its elements multiply as those of $\grp{D_{4h}}$ do, with their signs multiplied. The antiunitary representative $\elt{a}$ of the corepresentations (\texttt{representative}) is $\varTheta\elt{C_{4}}$, over the element of index 1. The field \texttt{frame} is the rotation $F = \begin{pmatrix}\tfrac{1}{2}\sqrt{2} & -\tfrac{1}{2}\sqrt{2} & 0\\\tfrac{1}{2}\sqrt{2} & \tfrac{1}{2}\sqrt{2} & 0\\0 & 0 & 1\end{pmatrix}$, which carries the elements of the record of $\grp{D_{2h}}$ to their images in $\grp{D_{4h}}$.
 {\small\begin{longtable}{@{}llr@{\hspace{18pt}}llr@{}}\toprule
 class & $k$ & $\theta$ & class & $k$ & $\theta$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
 $\cls{E}$ & 0 & $+1$ & $\cls{i}$ & 8 & $+1$\\*
 $\cls{2C_{4}}$ & 1, 2 & $-1$ & $\cls{\sigma_{h}}$ & 9 & $+1$\\*
 $\cls{C_{2}}$ & 3 & $+1$ & $\cls{2S_{4}}$ & 10, 11 & $-1$\\*
-$\cls{2C_{2}'}$ & 4, 5 & $+1$ & $\cls{2\sigma_{v}}$ & 12, 13 & $+1$\\*
-$\cls{2C_{2}''}$ & 6, 7 & $-1$ & $\cls{2\sigma_{d}}$ & 14, 15 & $-1$\\
+$\cls{2C_{2}'}$ & 4, 5 & $-1$ & $\cls{2\sigma_{v}}$ & 12, 13 & $-1$\\*
+$\cls{2C_{2}''}$ & 6, 7 & $+1$ & $\cls{2\sigma_{d}}$ & 14, 15 & $+1$\\
 \bottomrule\end{longtable}}
 \needspace{171pt}
 \partbox{Representations}
@@ -360,96 +360,96 @@ The diagram shows the conjugacy classes of subgroups, each joined to the classes
 \begin{tikzpicture}[x=1cm, y=2.000cm,
   every node/.style={fill=white, font=\footnotesize, inner xsep=1.5pt, inner ysep=1.2pt, text height=5.6pt, text depth=1.6pt},
   normal/.style={draw, line width=0.4pt}, cover/.style={black!50, line width=0.4pt}]
-\draw[cover] (0.00,0) -- (-0.69,1);
-\draw[cover] (0.00,0) -- (2.51,1);
-\draw[cover] (0.00,0) -- (-2.80,1);
-\draw[cover] (0.00,0) -- (1.23,1);
-\draw[cover] (0.00,0) -- (0.31,1);
-\draw[cover] (0.00,0) -- (3.77,1);
-\draw[cover] (0.00,0) -- (-4.43,1);
-\draw[cover] (-0.69,1) -- (-0.94,2);
-\draw[cover] (-0.69,1) -- (2.25,2);
-\draw[cover] (-0.69,1) -- (-2.18,2);
-\draw[cover] (-0.69,1) -- (1.37,2);
-\draw[cover] (-0.69,1) -- (0.28,2);
-\draw[cover] (-0.69,1) -- (3.08,2);
-\draw[cover] (-0.69,1) -- (-3.47,2);
-\draw[cover] (2.51,1) -- (2.25,2);
-\draw[cover] (2.51,1) -- (5.65,2);
-\draw[cover] (2.51,1) -- (4.26,2);
-\draw[cover] (-2.80,1) -- (-2.18,2);
-\draw[cover] (-2.80,1) -- (-4.99,2);
-\draw[cover] (-2.80,1) -- (-6.70,2);
-\draw[cover] (1.23,1) -- (1.37,2);
-\draw[cover] (1.23,1) -- (5.65,2);
-\draw[cover] (1.23,1) -- (-4.99,2);
-\draw[cover] (0.31,1) -- (1.37,2);
-\draw[cover] (0.31,1) -- (4.26,2);
-\draw[cover] (0.31,1) -- (-6.70,2);
-\draw[cover] (3.77,1) -- (3.08,2);
-\draw[cover] (3.77,1) -- (5.65,2);
-\draw[cover] (3.77,1) -- (4.26,2);
-\draw[cover] (-4.43,1) -- (-3.47,2);
-\draw[cover] (-4.43,1) -- (-4.99,2);
-\draw[cover] (-4.43,1) -- (-6.70,2);
-\draw[cover] (-0.94,2) -- (0.11,3);
-\draw[cover] (-0.94,2) -- (1.48,3);
-\draw[cover] (-0.94,2) -- (-1.25,3);
-\draw[cover] (2.25,2) -- (0.11,3);
-\draw[cover] (2.25,2) -- (4.09,3);
-\draw[cover] (2.25,2) -- (-2.67,3);
-\draw[cover] (-2.18,2) -- (0.11,3);
-\draw[cover] (-2.18,2) -- (-4.11,3);
-\draw[cover] (-2.18,2) -- (2.95,3);
-\draw[cover] (1.37,2) -- (1.48,3);
-\draw[cover] (1.37,2) -- (4.09,3);
-\draw[cover] (1.37,2) -- (-4.11,3);
-\draw[cover] (0.28,2) -- (1.48,3);
-\draw[cover] (0.28,2) -- (-2.67,3);
-\draw[cover] (0.28,2) -- (2.95,3);
-\draw[cover] (3.08,2) -- (-1.25,3);
-\draw[cover] (3.08,2) -- (4.09,3);
-\draw[cover] (3.08,2) -- (2.95,3);
-\draw[cover] (-3.47,2) -- (-1.25,3);
-\draw[cover] (-3.47,2) -- (-2.67,3);
-\draw[cover] (-3.47,2) -- (-4.11,3);
-\draw[cover] (5.65,2) -- (4.09,3);
-\draw[cover] (4.26,2) -- (4.09,3);
-\draw[cover] (-4.99,2) -- (-4.11,3);
-\draw[cover] (-6.70,2) -- (-4.11,3);
-\draw[cover] (0.11,3) -- (0.00,4);
-\draw[cover] (1.48,3) -- (0.00,4);
-\draw[cover] (-1.25,3) -- (0.00,4);
-\draw[cover] (4.09,3) -- (0.00,4);
-\draw[cover] (-2.67,3) -- (0.00,4);
-\draw[cover] (-4.11,3) -- (0.00,4);
-\draw[cover] (2.95,3) -- (0.00,4);
+\draw[cover] (0.00,0) -- (-0.64,1);
+\draw[cover] (0.00,0) -- (2.65,1);
+\draw[cover] (0.00,0) -- (-2.68,1);
+\draw[cover] (0.00,0) -- (1.16,1);
+\draw[cover] (0.00,0) -- (0.28,1);
+\draw[cover] (0.00,0) -- (4.27,1);
+\draw[cover] (0.00,0) -- (-3.94,1);
+\draw[cover] (-0.64,1) -- (-1.46,2);
+\draw[cover] (-0.64,1) -- (1.96,2);
+\draw[cover] (-0.64,1) -- (-2.47,2);
+\draw[cover] (-0.64,1) -- (0.85,2);
+\draw[cover] (-0.64,1) -- (-0.25,2);
+\draw[cover] (-0.64,1) -- (3.26,2);
+\draw[cover] (-0.64,1) -- (-3.31,2);
+\draw[cover] (2.65,1) -- (1.96,2);
+\draw[cover] (2.65,1) -- (6.49,2);
+\draw[cover] (2.65,1) -- (4.78,2);
+\draw[cover] (-2.68,1) -- (-2.47,2);
+\draw[cover] (-2.68,1) -- (-4.49,2);
+\draw[cover] (-2.68,1) -- (-5.88,2);
+\draw[cover] (1.16,1) -- (0.85,2);
+\draw[cover] (1.16,1) -- (6.49,2);
+\draw[cover] (1.16,1) -- (-4.49,2);
+\draw[cover] (0.28,1) -- (0.85,2);
+\draw[cover] (0.28,1) -- (4.78,2);
+\draw[cover] (0.28,1) -- (-5.88,2);
+\draw[cover] (4.27,1) -- (3.26,2);
+\draw[cover] (4.27,1) -- (6.49,2);
+\draw[cover] (4.27,1) -- (4.78,2);
+\draw[cover] (-3.94,1) -- (-3.31,2);
+\draw[cover] (-3.94,1) -- (-4.49,2);
+\draw[cover] (-3.94,1) -- (-5.88,2);
+\draw[cover] (-1.46,2) -- (-0.25,3);
+\draw[cover] (-1.46,2) -- (1.12,3);
+\draw[cover] (-1.46,2) -- (-1.61,3);
+\draw[cover] (1.96,2) -- (-0.25,3);
+\draw[cover] (1.96,2) -- (3.99,3);
+\draw[cover] (1.96,2) -- (-3.07,3);
+\draw[cover] (-2.47,2) -- (-0.25,3);
+\draw[cover] (-2.47,2) -- (-4.21,3);
+\draw[cover] (-2.47,2) -- (2.55,3);
+\draw[cover] (0.85,2) -- (1.12,3);
+\draw[cover] (0.85,2) -- (3.99,3);
+\draw[cover] (0.85,2) -- (-4.21,3);
+\draw[cover] (-0.25,2) -- (1.12,3);
+\draw[cover] (-0.25,2) -- (-3.07,3);
+\draw[cover] (-0.25,2) -- (2.55,3);
+\draw[cover] (3.26,2) -- (-1.61,3);
+\draw[cover] (3.26,2) -- (3.99,3);
+\draw[cover] (3.26,2) -- (2.55,3);
+\draw[cover] (-3.31,2) -- (-1.61,3);
+\draw[cover] (-3.31,2) -- (-3.07,3);
+\draw[cover] (-3.31,2) -- (-4.21,3);
+\draw[cover] (6.49,2) -- (3.99,3);
+\draw[cover] (4.78,2) -- (3.99,3);
+\draw[cover] (-4.49,2) -- (-4.21,3);
+\draw[cover] (-5.88,2) -- (-4.21,3);
+\draw[cover] (-0.25,3) -- (0.00,4);
+\draw[cover] (1.12,3) -- (0.00,4);
+\draw[cover] (-1.61,3) -- (0.00,4);
+\draw[cover] (3.99,3) -- (0.00,4);
+\draw[cover] (-3.07,3) -- (0.00,4);
+\draw[cover] (-4.21,3) -- (0.00,4);
+\draw[cover] (2.55,3) -- (0.00,4);
 \node[normal] (n00) at (0.00,0) {$\grp{C_{1}}$};
-\node[normal] (n01) at (-0.69,1) {$\grp{C_{2}}$\clsletter{a}};
-\node (n02) at (2.51,1) {$\grp{C_{2}}$\clsletter{b}\,\nconj{2}};
-\node (n03) at (-2.80,1) {$\grp{C_{2}}(\grp{C_{1}})$\,\nconj{2}};
-\node[normal] (n04) at (1.23,1) {$\grp{C_{i}}$};
-\node[normal] (n05) at (0.31,1) {$\grp{C_{s}}$\clsletter{a}};
-\node (n06) at (3.77,1) {$\grp{C_{s}}$\clsletter{b}\,\nconj{2}};
-\node (n07) at (-4.43,1) {$\grp{C_{s}}(\grp{C_{1}})$\,\nconj{2}};
-\node[normal] (n08) at (-0.94,2) {$\grp{C_{4}}(\grp{C_{2}})$};
-\node[normal] (n09) at (2.25,2) {$\grp{D_{2}}$};
-\node[normal] (n10) at (-2.18,2) {$\grp{D_{2}}(\grp{C_{2}})$};
-\node[normal] (n11) at (1.37,2) {$\grp{C_{2h}}$\clsletter{a}};
-\node[normal] (n12) at (0.28,2) {$\grp{S_{4}}(\grp{C_{2}})$};
-\node[normal] (n13) at (3.08,2) {$\grp{C_{2v}}$\clsletter{a}};
-\node[normal] (n14) at (-3.47,2) {$\grp{C_{2v}}(\grp{C_{2}})$};
-\node (n15) at (5.65,2) {$\grp{C_{2h}}$\clsletter{b}\,\nconj{2}};
-\node (n16) at (4.26,2) {$\grp{C_{2v}}$\clsletter{b}\,\nconj{2}};
-\node (n17) at (-4.99,2) {$\grp{C_{2h}}(\grp{C_{i}})$\,\nconj{2}};
-\node (n18) at (-6.70,2) {$\grp{C_{2v}}(\grp{C_{s}})$\,\nconj{2}};
-\node[normal] (n19) at (0.11,3) {$\grp{D_{4}}(\grp{D_{2}})$};
-\node[normal] (n20) at (1.48,3) {$\grp{C_{4h}}(\grp{C_{2h}})$};
-\node[normal] (n21) at (-1.25,3) {$\grp{C_{4v}}(\grp{C_{2v}})$};
-\node[normal] (n22) at (4.09,3) {$\grp{D_{2h}}$};
-\node[normal] (n23) at (-2.67,3) {$\grp{D_{2d}}(\grp{D_{2}})$};
-\node[normal] (n24) at (-4.11,3) {$\grp{D_{2h}}(\grp{C_{2h}})$};
-\node[normal] (n25) at (2.95,3) {$\grp{D_{2d}}(\grp{C_{2v}})$};
+\node[normal] (n01) at (-0.64,1) {$\grp{C_{2}}$\clsletter{a}};
+\node (n02) at (2.65,1) {$\grp{C_{2}}(\grp{C_{1}})$\,\nconj{2}};
+\node (n03) at (-2.68,1) {$\grp{C_{2}}$\clsletter{b}\,\nconj{2}};
+\node[normal] (n04) at (1.16,1) {$\grp{C_{i}}$};
+\node[normal] (n05) at (0.28,1) {$\grp{C_{s}}$\clsletter{a}};
+\node (n06) at (4.27,1) {$\grp{C_{s}}(\grp{C_{1}})$\,\nconj{2}};
+\node (n07) at (-3.94,1) {$\grp{C_{s}}$\clsletter{b}\,\nconj{2}};
+\node[normal] (n08) at (-1.46,2) {$\grp{C_{4}}(\grp{C_{2}})$};
+\node[normal] (n09) at (1.96,2) {$\grp{D_{2}}(\grp{C_{2}})$};
+\node[normal] (n10) at (-2.47,2) {$\grp{D_{2}}$};
+\node[normal] (n11) at (0.85,2) {$\grp{C_{2h}}$\clsletter{a}};
+\node[normal] (n12) at (-0.25,2) {$\grp{S_{4}}(\grp{C_{2}})$};
+\node[normal] (n13) at (3.26,2) {$\grp{C_{2v}}(\grp{C_{2}})$};
+\node[normal] (n14) at (-3.31,2) {$\grp{C_{2v}}$\clsletter{a}};
+\node (n15) at (6.49,2) {$\grp{C_{2h}}(\grp{C_{i}})$\,\nconj{2}};
+\node (n16) at (4.78,2) {$\grp{C_{2v}}(\grp{C_{s}})$\,\nconj{2}};
+\node (n17) at (-4.49,2) {$\grp{C_{2h}}$\clsletter{b}\,\nconj{2}};
+\node (n18) at (-5.88,2) {$\grp{C_{2v}}$\clsletter{b}\,\nconj{2}};
+\node[normal] (n19) at (-0.25,3) {$\grp{D_{4}}(\grp{D_{2}})$};
+\node[normal] (n20) at (1.12,3) {$\grp{C_{4h}}(\grp{C_{2h}})$};
+\node[normal] (n21) at (-1.61,3) {$\grp{C_{4v}}(\grp{C_{2v}})$};
+\node[normal] (n22) at (3.99,3) {$\grp{D_{2h}}(\grp{C_{2h}})$};
+\node[normal] (n23) at (-3.07,3) {$\grp{D_{2d}}(\grp{C_{2v}})$};
+\node[normal] (n24) at (-4.21,3) {$\grp{D_{2h}}$};
+\node[normal] (n25) at (2.55,3) {$\grp{D_{2d}}(\grp{D_{2}})$};
 \node[normal] (n26) at (0.00,4) {$\grp{D_{4h}}(\grp{D_{2h}})$};
 \end{tikzpicture}
 \end{center}
@@ -487,14 +487,14 @@ subgrp & type & order & conjugates & normal & normalizer & centralizer\\\midrule
 \needspace{195pt}
 \section{Descent of symmetry}\label{s:subduction}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.12}{12} and \href{../../CONVENTIONS.pdf\#conv.33.1}{33.1}.
-A row is an irrep $\Gamma$ of \href{../../../rotation/data/pdf/D4h.pdf}{$\grp{D_{4h}}$} over $\mathbb{R}$, which is a corepresentation of \href{D4h-1p.pdf}{$\grp{D_{4h}1'}$} (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.32.1}{32.1}). A row gives the restriction of $\Gamma$ to $\grp{D_{4h}}(\grp{D_{2h}})$ as a sum of corepresentations (section~\ref{s:irreps}). A corepresentation of $\grp{D_{4h}1'}$ splits in $\grp{D_{4h}}(\grp{D_{2h}})$ exactly when its row has more than one term.
+A row is an irrep $\Gamma$ of \href{../../../rotation/data/pdf/D4h.pdf}{$\grp{D_{4h}}$} over $\mathbb{R}$, which is a corepresentation of \href{D4h-1p.pdf}{$\grp{D_{4h}1'}$} (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.32.1}{32.1}). A row gives the restriction of $\Gamma$ to $\grp{D_{4h}}(\grp{D_{2h}})$ as a sum of corepresentations (section~\ref{s:irreps}). A corepresentation of $\grp{D_{4h}1'}$ splits in $\grp{D_{4h}}(\grp{D_{2h}})$ exactly when the multiplicities of its row sum to more than 1.
 {\small\begin{longtable}{@{}ll@{\hspace{18pt}}ll@{}}\toprule
 irrep & $\restr{\Gamma}{\grp{D_{4h}}(\grp{D_{2h}})}$ & irrep & $\restr{\Gamma}{\grp{D_{4h}}(\grp{D_{2h}})}$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
 $\irr{a}_{1\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & $\irr{a}_{1\ptag{u}}$ & $\irr{a}_{\ptag{u}}$\\*
 $\irr{a}_{2\ptag{g}}$ & $\irr{b}_{1\ptag{g}}$ & $\irr{a}_{2\ptag{u}}$ & $\irr{b}_{1\ptag{u}}$\\*
-$\irr{b}_{1\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & $\irr{b}_{1\ptag{u}}$ & $\irr{a}_{\ptag{u}}$\\*
-$\irr{b}_{2\ptag{g}}$ & $\irr{b}_{1\ptag{g}}$ & $\irr{b}_{2\ptag{u}}$ & $\irr{b}_{1\ptag{u}}$\\*
+$\irr{b}_{1\ptag{g}}$ & $\irr{b}_{1\ptag{g}}$ & $\irr{b}_{1\ptag{u}}$ & $\irr{b}_{1\ptag{u}}$\\*
+$\irr{b}_{2\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & $\irr{b}_{2\ptag{u}}$ & $\irr{a}_{\ptag{u}}$\\*
 $\irr{e}_{\ptag{g}}$ & $\irr{b}_{2\ptag{g}}\,\irr{b}_{3\ptag{g}}$ & $\irr{e}_{\ptag{u}}$ & $\irr{b}_{2\ptag{u}}\,\irr{b}_{3\ptag{u}}$\\
 \bottomrule\end{longtable}}
 \needspace{171pt}
@@ -533,17 +533,17 @@ $J$ & $\irr{a}_{\ptag{u}}$ & $\irr{b}_{1\ptag{u}}$ & $\irr{b}_{2\ptag{u}}\,\irr{
 \section{Tensors odd under time reversal}\label{s:time_odd}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.10}{10}, \href{../../../rotation/CONVENTIONS.pdf\#conv.13.2}{13.2} and \href{../../CONVENTIONS.pdf\#conv.35}{35}.
 \leavevmode\label{n:head.name.property}A row is a tensor property odd under time reversal that $\grp{D_{4h}}(\grp{D_{2h}})$ allows, by its Jahn symbol (name). \label{n:head.spaces}A row gives the spaces of Cartesian tensors in which its components are read (spaces), by their Jahn symbols in the section Isotypic components of the document of \href{../../../rotation/data/pdf/D4h.pdf}{$\grp{D_{4h}}$}. \label{n:head.properties}A row also gives the irrep of $\grp{D_{4h}}$ at which they are read and the properties in words. The irrep is $\chi$ where the spaces are those of the tensor, and $\chi \irrprod \det$ where they are those of the tensor without its axial factor e (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.35}{35}). The components that $\grp{D_{4h}}(\grp{D_{2h}})$ allows are the copies of that irrep in those spaces.
-{\small\setlength{\fillwidth}{\textwidth}\addtolength{\fillwidth}{-6\tabcolsep}\setlength{\colwidth}{0pt}\cellmax{$\jahn{a\{V^{2}\}[V^{2}]}$}\cellmax{$\jahn{aV^{2}[V^{2}]}$}\cellmax{$\jahn{aeV[V^{2}]}$}\cellmax{$\jahn{ae[V^{2}]V}$}\cellmax{$\jahn{aV[V^{3}]}$}\cellmax{$\jahn{aeV^{3}}$}\cellmax{name}\cellmax{$\jahn{aV^{2}}$}\cellmax{$\jahn{aV^{4}}$}\addtolength{\fillwidth}{-\colwidth}\setlength{\colwidth}{0pt}\cellmax{$\jahn{[V^{2}]}$ $\oplus$ $\jahn{eV}$ $\oplus$ $\jahn{e[V^{2}]V}$ $\oplus$ $\jahn{e[V^{2}]V}$ $\oplus$ $\jahn{[V^{2}]^{2}}$}\cellmax{$\jahn{V}$ $\oplus$ $\jahn{e[V^{2}]}$ $\oplus$ $\jahn{V[V^{2}]}$}\cellmax{$\jahn{e[V^{2}]V}$ $\oplus$ $\jahn{[V^{2}]^{2}}$}\cellmax{$\jahn{[V^{2}]}$ $\oplus$ $\jahn{eV}$}\cellmax{$\jahn{e[V^{2}]V}$}\cellmax{spaces}\cellmax{$\jahn{V[V^{2}]}$}\cellmax{$\jahn{V[V^{3}]}$}\addtolength{\fillwidth}{-\colwidth}\setlength{\colwidth}{0pt}\cellmax{irrep}\cellmax{$\irr{b}_{1\ptag{g}}$}\cellmax{$\irr{b}_{1\ptag{u}}$}\addtolength{\fillwidth}{-\colwidth}\setlength{\colwidth}{0pt}\cellmax{the linear magneto-Seebeck effect, the linear magneto-Peltier effect, the real part of the second-order susceptibility of a magnetic dipole}\cellmax{the quadratic anomalous Hall effect, the quadratic magneto-optic Kerr effect, nonmutual optical activity}\cellmax{the electrotoroidic effect, the spontaneous Nernst effect, the spontaneous Ettingshausen effect}\cellmax{piezomagnetism, the real part of second-harmonic generation by a magnetic dipole}\cellmax{the imaginary part of second-harmonic generation induced by an electric field}\cellmax{linear magnetoresistance, the magneto-optic Kerr effect}\cellmax{the imaginary part of the third-order susceptibility}\cellmax{the imaginary part of third-harmonic generation}\cellmax{properties}\fillcap\begin{longtable}{@{}lll>{\RaggedRight\arraybackslash}p{\fillwidth}@{}}\toprule
+{\small\setlength{\fillwidth}{\textwidth}\addtolength{\fillwidth}{-6\tabcolsep}\setlength{\colwidth}{0pt}\cellmax{$\jahn{a\{V^{2}\}[V^{2}]}$}\cellmax{$\jahn{aV^{2}[V^{2}]}$}\cellmax{$\jahn{aeV[V^{2}]}$}\cellmax{$\jahn{ae[V^{2}]V}$}\cellmax{$\jahn{aV[V^{3}]}$}\cellmax{$\jahn{aeV^{3}}$}\cellmax{name}\cellmax{$\jahn{aV^{2}}$}\cellmax{$\jahn{aV^{4}}$}\addtolength{\fillwidth}{-\colwidth}\setlength{\colwidth}{0pt}\cellmax{$\jahn{[V^{2}]}$ $\oplus$ $\jahn{eV}$ $\oplus$ $\jahn{e[V^{2}]V}$ $\oplus$ $\jahn{e[V^{2}]V}$ $\oplus$ $\jahn{[V^{2}]^{2}}$}\cellmax{$\jahn{V}$ $\oplus$ $\jahn{e[V^{2}]}$ $\oplus$ $\jahn{V[V^{2}]}$}\cellmax{$\jahn{e[V^{2}]V}$ $\oplus$ $\jahn{[V^{2}]^{2}}$}\cellmax{$\jahn{[V^{2}]}$ $\oplus$ $\jahn{eV}$}\cellmax{$\jahn{e[V^{2}]V}$}\cellmax{spaces}\cellmax{$\jahn{V[V^{2}]}$}\cellmax{$\jahn{V[V^{3}]}$}\addtolength{\fillwidth}{-\colwidth}\setlength{\colwidth}{0pt}\cellmax{irrep}\cellmax{$\irr{b}_{2\ptag{g}}$}\cellmax{$\irr{b}_{2\ptag{u}}$}\addtolength{\fillwidth}{-\colwidth}\setlength{\colwidth}{0pt}\cellmax{the linear magneto-Seebeck effect, the linear magneto-Peltier effect, the real part of the second-order susceptibility of a magnetic dipole}\cellmax{the quadratic anomalous Hall effect, the quadratic magneto-optic Kerr effect, nonmutual optical activity}\cellmax{the electrotoroidic effect, the spontaneous Nernst effect, the spontaneous Ettingshausen effect}\cellmax{piezomagnetism, the real part of second-harmonic generation by a magnetic dipole}\cellmax{the imaginary part of second-harmonic generation induced by an electric field}\cellmax{linear magnetoresistance, the magneto-optic Kerr effect}\cellmax{the imaginary part of the third-order susceptibility}\cellmax{the imaginary part of third-harmonic generation}\cellmax{properties}\fillcap\begin{longtable}{@{}lll>{\RaggedRight\arraybackslash}p{\fillwidth}@{}}\toprule
 name & spaces & irrep & properties\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
-$\jahn{aV^{2}}$ & $\jahn{[V^{2}]}$ $\oplus$ $\jahn{eV}$ & $\irr{b}_{1\ptag{g}}$ & the electrotoroidic effect, the spontaneous Nernst effect, the spontaneous Ettingshausen effect\\*
-$\jahn{aeV[V^{2}]}$ & $\jahn{V[V^{2}]}$ & $\irr{b}_{1\ptag{u}}$ & piezomagnetism, the real part of second-harmonic generation by a magnetic dipole\\
-$\jahn{ae[V^{2}]V}$ & $\jahn{V[V^{2}]}$ & $\irr{b}_{1\ptag{u}}$ & linear magnetoresistance, the magneto-optic Kerr effect\\
-$\jahn{aeV^{3}}$ & $\jahn{V}$ $\oplus$ $\jahn{e[V^{2}]}$ $\oplus$ $\jahn{V[V^{2}]}$ & $\irr{b}_{1\ptag{u}}$ & the linear magneto-Seebeck effect, the linear magneto-Peltier effect, the real part of the second-order susceptibility of a magnetic dipole\\
-$\jahn{a\{V^{2}\}[V^{2}]}$ & $\jahn{e[V^{2}]V}$ & $\irr{b}_{1\ptag{g}}$ & the quadratic anomalous Hall effect, the quadratic magneto-optic Kerr effect, nonmutual optical activity\\
-$\jahn{aV^{4}}$ & $\jahn{[V^{2}]}$ $\oplus$ $\jahn{eV}$ $\oplus$ $\jahn{e[V^{2}]V}$ $\oplus$ $\jahn{e[V^{2}]V}$ $\oplus$ $\jahn{[V^{2}]^{2}}$ & $\irr{b}_{1\ptag{g}}$ & the imaginary part of the third-order susceptibility\\
-$\jahn{aV^{2}[V^{2}]}$ & $\jahn{e[V^{2}]V}$ $\oplus$ $\jahn{[V^{2}]^{2}}$ & $\irr{b}_{1\ptag{g}}$ & the imaginary part of second-harmonic generation induced by an electric field\\*
-$\jahn{aV[V^{3}]}$ & $\jahn{V[V^{3}]}$ & $\irr{b}_{1\ptag{g}}$ & the imaginary part of third-harmonic generation\\
+$\jahn{aV^{2}}$ & $\jahn{[V^{2}]}$ $\oplus$ $\jahn{eV}$ & $\irr{b}_{2\ptag{g}}$ & the electrotoroidic effect, the spontaneous Nernst effect, the spontaneous Ettingshausen effect\\*
+$\jahn{aeV[V^{2}]}$ & $\jahn{V[V^{2}]}$ & $\irr{b}_{2\ptag{u}}$ & piezomagnetism, the real part of second-harmonic generation by a magnetic dipole\\
+$\jahn{ae[V^{2}]V}$ & $\jahn{e[V^{2}]V}$ & $\irr{b}_{2\ptag{g}}$ & linear magnetoresistance, the magneto-optic Kerr effect\\
+$\jahn{aeV^{3}}$ & $\jahn{V}$ $\oplus$ $\jahn{e[V^{2}]}$ $\oplus$ $\jahn{V[V^{2}]}$ & $\irr{b}_{2\ptag{u}}$ & the linear magneto-Seebeck effect, the linear magneto-Peltier effect, the real part of the second-order susceptibility of a magnetic dipole\\
+$\jahn{a\{V^{2}\}[V^{2}]}$ & $\jahn{e[V^{2}]V}$ & $\irr{b}_{2\ptag{g}}$ & the quadratic anomalous Hall effect, the quadratic magneto-optic Kerr effect, nonmutual optical activity\\
+$\jahn{aV^{4}}$ & $\jahn{[V^{2}]}$ $\oplus$ $\jahn{eV}$ $\oplus$ $\jahn{e[V^{2}]V}$ $\oplus$ $\jahn{e[V^{2}]V}$ $\oplus$ $\jahn{[V^{2}]^{2}}$ & $\irr{b}_{2\ptag{g}}$ & the imaginary part of the third-order susceptibility\\
+$\jahn{aV^{2}[V^{2}]}$ & $\jahn{e[V^{2}]V}$ $\oplus$ $\jahn{[V^{2}]^{2}}$ & $\irr{b}_{2\ptag{g}}$ & the imaginary part of second-harmonic generation induced by an electric field\\*
+$\jahn{aV[V^{3}]}$ & $\jahn{V[V^{3}]}$ & $\irr{b}_{2\ptag{g}}$ & the imaginary part of third-harmonic generation\\
 \bottomrule\end{longtable}}
 \needspace{195pt}
 \section{Multipoles}\label{s:multipoles}
@@ -577,8 +577,8 @@ $a$ & $b = 1$ & $b = 2$ & $b = 3$ & $b = 4$ & $b = 5$\\\midrule\endhead
 {\small\renewcommand{\arraystretch}{1.2}\begin{longtable}{@{}rrl@{\hspace{18pt}}rrl@{}}\toprule
 $a$ & $b$ & polynomial & $a$ & $b$ & polynomial\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
-2 & 1 & $u_{x}u_{y}v_{z}$ & 2 & 2 & $u_{x}u_{y}v_{x}v_{y}$\\*
-2 & 1 & $u_{x}u_{z}v_{y} + u_{y}u_{z}v_{x}$ & 2 & 2 & $u_{x}u_{z}v_{x}v_{z} + u_{y}u_{z}v_{y}v_{z}$\\*
+2 & 1 & $u_{x}^{2}v_{z} - u_{y}^{2}v_{z}$ & 2 & 2 & $u_{x}u_{y}v_{x}v_{y}$\\*
+2 & 1 & $u_{x}u_{z}v_{x} - u_{y}u_{z}v_{y}$ & 2 & 2 & $u_{x}u_{z}v_{x}v_{z} + u_{y}u_{z}v_{y}v_{z}$\\*
 2 & 2 & $u_{x}^{2}v_{x}^{2} + u_{y}^{2}v_{y}^{2}$ & 2 & 2 & $u_{z}^{2}v_{x}^{2} + u_{z}^{2}v_{y}^{2}$\\*
 2 & 2 & $u_{x}^{2}v_{y}^{2} + u_{y}^{2}v_{x}^{2}$ & 2 & 2 & $u_{z}^{2}v_{z}^{2}$\\*
 2 & 2 & $u_{x}^{2}v_{z}^{2} + u_{y}^{2}v_{z}^{2}$ &  &  & \\

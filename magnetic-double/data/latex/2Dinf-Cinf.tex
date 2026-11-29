@@ -208,8 +208,8 @@ Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../..
 \grouprule{0pt}{\lightrulewidth}
 \texttt{abstract\symbol{95}type} & $\grp{O(2)}$\\
 \grouprule{0pt}{\lightrulewidth}
-\texttt{normalizer} & $\grp{2D_{\infty h}1'}$, index 4\\
-\texttt{centralizer} & $\grp{2C_{i}1'}$\\
+\texttt{normalizer} & \href{2Dinfh-1p.pdf}{$\grp{2D_{\infty h}1'}$}, index 4\\
+\texttt{centralizer} & \href{2S2-1p.pdf}{$\grp{2C_{i}1'}$}\\
 \grouprule{0pt}{\lightrulewidth}
 \texttt{hermann\symbol{95}mauguin} & $\dmark\hmname{\infty 2'}$\\
 \bottomrule\end{longtable}}
@@ -273,15 +273,13 @@ $\conjpair{2}\irr{e}_{n}$ & $\conjpair{2}\irr{e}_{2n}$ & $0$ & $\conjpair{2}\irr
 \needspace{103pt}
 \section{Products of corepresentations}\label{s:fusion}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../CONVENTIONS.pdf\#conv.46}{46} and \href{../../CONVENTIONS.pdf\#conv.49.5}{49.5}.
-A row is a rule for the products of two families of corepresentations with a spinor factor, the first in the order of the corepresentations of the corepresentation table of the magnetic group, then the order of section~\ref{s:character_table}. \label{n:index.family}A row gives the product of the families, of indices $n$ and $n'$, and its decomposition, with the condition on the indices where the rule has one. A vector index never equals a spinor index, which is half-odd. The products of two corepresentations of the magnetic group are those of \href{../../../magnetic/data/pdf/Dinf-Cinf.pdf}{$\grp{D_{\infty}}(\grp{C_{\infty}})$} (\texttt{vector\symbol{95}products}). The squares split into their symmetrized and antisymmetrized parts in section~\ref{s:symmetrized_powers}.
+A row is a rule for the products of two families of corepresentations with a spinor factor, the first in the order of the corepresentations of the corepresentation table of the magnetic group, then the order of section~\ref{s:character_table}. \label{n:index.family}A row gives the product of the families, of indices $n$ and $n'$, and its decomposition, with the condition on the indices where the rule has one. A vector index is an integer and a spinor index is half-odd, so the two are never equal. Where the products of a vector and a spinor factor and those of two spinor factors follow one rule, a single row gives it. The products of two corepresentations of the magnetic group are those of \href{../../../magnetic/data/pdf/Dinf-Cinf.pdf}{$\grp{D_{\infty}}(\grp{C_{\infty}})$} (\texttt{vector\symbol{95}products}). The squares split into their symmetrized and antisymmetrized parts in section~\ref{s:symmetrized_powers}.
 {\small\begin{longtable}{@{}lll@{\hspace{18pt}}lll@{}}\toprule
-$\irr{a}\irrprod \conjpair{1}\irr{e}_{n}$ & ${}= \conjpair{1}\irr{e}_{n}$ &  & $\conjpair{2}\irr{e}_{n}\irrprod \conjpair{2}\irr{e}_{n'}$ & ${}= \conjpair{2}\irr{e}_{n+n'}$ & \\*
-$\irr{a}\irrprod \conjpair{2}\irr{e}_{n}$ & ${}= \conjpair{2}\irr{e}_{n}$ &  & $\conjpair{1}\irr{e}_{n}\irrprod \conjpair{1}\irr{e}_{n'}$ & ${}= \conjpair{1}\irr{e}_{n+n'}$ & \\*
-$\conjpair{1}\irr{e}_{n}\irrprod \conjpair{1}\irr{e}_{n'}$ & ${}= \conjpair{1}\irr{e}_{n+n'}$ &  & $\conjpair{1}\irr{e}_{n}\irrprod \conjpair{2}\irr{e}_{n'}$ & ${}= \conjpair{1}\irr{e}_{n-n'}$ & $n > n'$\\*
+$\irr{a}\irrprod \conjpair{1}\irr{e}_{n}$ & ${}= \conjpair{1}\irr{e}_{n}$ &  & $\conjpair{2}\irr{e}_{n}\irrprod \conjpair{1}\irr{e}_{n'}$ & ${}= \conjpair{2}\irr{e}_{n-n'}$ & $n > n'$\\*
+$\irr{a}\irrprod \conjpair{2}\irr{e}_{n}$ & ${}= \conjpair{2}\irr{e}_{n}$ &  & $\conjpair{2}\irr{e}_{n}\irrprod \conjpair{1}\irr{e}_{n'}$ & ${}= \conjpair{1}\irr{e}_{n'-n}$ & $n < n'$\\*
+$\conjpair{1}\irr{e}_{n}\irrprod \conjpair{1}\irr{e}_{n'}$ & ${}= \conjpair{1}\irr{e}_{n+n'}$ &  & $\conjpair{2}\irr{e}_{n}\irrprod \conjpair{2}\irr{e}_{n'}$ & ${}= \conjpair{2}\irr{e}_{n+n'}$ & \\*
 $\conjpair{1}\irr{e}_{n}\irrprod \conjpair{2}\irr{e}_{n'}$ & ${}= \conjpair{1}\irr{e}_{n-n'}$ & $n > n'$ & $\conjpair{1}\irr{e}_{n}\irrprod \conjpair{2}\irr{e}_{n'}$ & ${}= \irr{a}$ & $n = n'$\\*
-$\conjpair{1}\irr{e}_{n}\irrprod \conjpair{2}\irr{e}_{n'}$ & ${}= \conjpair{2}\irr{e}_{n'-n}$ & $n < n'$ & $\conjpair{1}\irr{e}_{n}\irrprod \conjpair{2}\irr{e}_{n'}$ & ${}= \conjpair{2}\irr{e}_{n'-n}$ & $n < n'$\\*
-$\conjpair{2}\irr{e}_{n}\irrprod \conjpair{1}\irr{e}_{n'}$ & ${}= \conjpair{2}\irr{e}_{n-n'}$ & $n > n'$ & $\conjpair{2}\irr{e}_{n}\irrprod \conjpair{2}\irr{e}_{n'}$ & ${}= \conjpair{2}\irr{e}_{n+n'}$ & \\*
-$\conjpair{2}\irr{e}_{n}\irrprod \conjpair{1}\irr{e}_{n'}$ & ${}= \conjpair{1}\irr{e}_{n'-n}$ & $n < n'$ &  &  & \\
+$\conjpair{1}\irr{e}_{n}\irrprod \conjpair{2}\irr{e}_{n'}$ & ${}= \conjpair{2}\irr{e}_{n'-n}$ & $n < n'$ &  &  & \\
 \bottomrule\end{longtable}}
 \needspace{66pt}
 \section{Clebsch--Gordan coefficients}\label{s:clebsch_gordan}

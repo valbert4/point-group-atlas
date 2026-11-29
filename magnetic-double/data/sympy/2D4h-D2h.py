@@ -20,9 +20,9 @@ o3md = {
         },
         {
             'ambivalent': True,
-            'class': 'C2pp',
+            'class': 'C2p',
             'element_order': 2,
-            'inverse_class': 'C2pp',
+            'inverse_class': 'C2p',
             'power_map': 'E'
         },
         {
@@ -41,9 +41,9 @@ o3md = {
         },
         {
             'ambivalent': True,
-            'class': 'sd',
+            'class': 'sv',
             'element_order': 2,
-            'inverse_class': 'sd',
+            'inverse_class': 'sv',
             'power_map': 'E'
         }
     ],
@@ -640,11 +640,11 @@ o3md = {
         'gap_smallgroup_id': [32, 40],
         'hermann_mauguin': "^d4'/mm'm",
         'magnetic_type': 'III',
-        'node': 'n25',
+        'node': 'n27',
         'normalizer': {'index': 2, 'symbol': "2D_4h1'"},
         'symbol': '2D_4h(D_2h)'
     },
-    'monomorphism': {'map': [0, 1, 6, 7, 8, 9, 10, 11, 16, 17, 18, 19, 24, 25, 26, 27]},
+    'monomorphism': {'map': [0, 1, 6, 7, 12, 13, 15, 14, 16, 17, 18, 19, 29, 28, 30, 31]},
     'representative': 2,
     'schema': 'point-group-atlas/magnetic-double/group/1',
     'signs': [
@@ -653,15 +653,15 @@ o3md = {
         {'class': 'C4', 'elements': [2, 4], 'sign': -1},
         {'class': 'bC4', 'elements': [3, 5], 'sign': -1},
         {'class': 'C2', 'elements': [6, 7], 'sign': 1},
-        {'class': 'C2p', 'elements': [8, 9, 10, 11], 'sign': 1},
-        {'class': 'C2pp', 'elements': [12, 13, 14, 15], 'sign': -1},
+        {'class': 'C2p', 'elements': [8, 9, 10, 11], 'sign': -1},
+        {'class': 'C2pp', 'elements': [12, 13, 14, 15], 'sign': 1},
         {'class': 'i', 'elements': [16], 'sign': 1},
         {'class': 'bi', 'elements': [17], 'sign': 1},
         {'class': 'sh', 'elements': [18, 19], 'sign': 1},
         {'class': 'S4', 'elements': [20, 22], 'sign': -1},
         {'class': 'bS4', 'elements': [21, 23], 'sign': -1},
-        {'class': 'sv', 'elements': [24, 25, 26, 27], 'sign': 1},
-        {'class': 'sd', 'elements': [28, 29, 30, 31], 'sign': -1}
+        {'class': 'sv', 'elements': [24, 25, 26, 27], 'sign': -1},
+        {'class': 'sd', 'elements': [28, 29, 30, 31], 'sign': 1}
     ],
     'splitting': [
         {'irrep': 'E1hg', 'terms': [{'corepresentation': 'E1hg', 'multiplicity': 1}]},
@@ -722,15 +722,15 @@ o3md = {
                 'symbol': '2C_1'
             },
             {
-                'centralizer': 'n24',
+                'centralizer': 'n22',
                 'class_size': 4,
                 'covers': ['n00'],
                 'id': 'n02',
                 'kind': 'section',
                 'magnetic_type': 'III',
-                'node': 'n03',
+                'node': 'n02',
                 'normal': False,
-                'normalizer': 'n24',
+                'normalizer': 'n22',
                 'order': 2,
                 'record': 'magnetic-double/C2-C1#',
                 'symbol': 'C_2(C_1)'
@@ -764,15 +764,15 @@ o3md = {
                 'symbol': 'S_2b'
             },
             {
-                'centralizer': 'n24',
+                'centralizer': 'n22',
                 'class_size': 4,
                 'covers': ['n00'],
                 'id': 'n05',
                 'kind': 'section',
                 'magnetic_type': 'III',
-                'node': 'n07',
+                'node': 'n06',
                 'normal': False,
-                'normalizer': 'n24',
+                'normalizer': 'n22',
                 'order': 2,
                 'record': 'magnetic-double/C1v-C1#',
                 'symbol': 'C_1v(C_1)'
@@ -794,30 +794,30 @@ o3md = {
             {
                 'centralizer': 'n22',
                 'class_size': 2,
-                'covers': ['n01'],
+                'covers': ['n01', 'n02'],
                 'id': 'n07',
                 'kind': 'preimage',
-                'magnetic_type': 'I',
+                'magnetic_type': 'III',
                 'node': 'n02',
                 'normal': False,
                 'normalizer': 'n29',
                 'order': 4,
-                'record': 'double/2C2#',
-                'symbol': '2C_2'
+                'record': 'magnetic-double/2C2-C1#',
+                'symbol': '2C_2(C_1)'
             },
             {
                 'centralizer': 'n24',
                 'class_size': 2,
-                'covers': ['n01', 'n02'],
+                'covers': ['n01'],
                 'id': 'n08',
                 'kind': 'preimage',
-                'magnetic_type': 'III',
+                'magnetic_type': 'I',
                 'node': 'n03',
                 'normal': False,
                 'normalizer': 'n31',
                 'order': 4,
-                'record': 'magnetic-double/2C2-C1#',
-                'symbol': '2C_2(C_1)'
+                'record': 'double/2C2#',
+                'symbol': '2C_2'
             },
             {
                 'centralizer': 'n33',
@@ -850,55 +850,55 @@ o3md = {
             {
                 'centralizer': 'n22',
                 'class_size': 2,
-                'covers': ['n01'],
+                'covers': ['n01', 'n05'],
                 'id': 'n11',
                 'kind': 'preimage',
-                'magnetic_type': 'I',
+                'magnetic_type': 'III',
                 'node': 'n06',
                 'normal': False,
                 'normalizer': 'n29',
-                'order': 4,
-                'record': 'double/2C1v#',
-                'symbol': '2C_1v'
-            },
-            {
-                'centralizer': 'n24',
-                'class_size': 2,
-                'covers': ['n01', 'n05'],
-                'id': 'n12',
-                'kind': 'preimage',
-                'magnetic_type': 'III',
-                'node': 'n07',
-                'normal': False,
-                'normalizer': 'n31',
                 'order': 4,
                 'record': 'magnetic-double/2C1v-C1#',
                 'symbol': '2C_1v(C_1)'
             },
             {
                 'centralizer': 'n24',
+                'class_size': 2,
+                'covers': ['n01'],
+                'id': 'n12',
+                'kind': 'preimage',
+                'magnetic_type': 'I',
+                'node': 'n07',
+                'normal': False,
+                'normalizer': 'n31',
+                'order': 4,
+                'record': 'double/2C1v#',
+                'symbol': '2C_1v'
+            },
+            {
+                'centralizer': 'n22',
                 'class_size': 4,
                 'covers': ['n02', 'n03', 'n05'],
                 'id': 'n13',
                 'kind': 'section',
                 'magnetic_type': 'III',
-                'node': 'n17',
+                'node': 'n15',
                 'normal': False,
-                'normalizer': 'n24',
+                'normalizer': 'n22',
                 'order': 4,
                 'record': 'magnetic-double/C2h-S2#',
                 'symbol': 'C_2h(S_2)'
             },
             {
-                'centralizer': 'n24',
+                'centralizer': 'n22',
                 'class_size': 4,
                 'covers': ['n02', 'n04', 'n05'],
                 'id': 'n14',
                 'kind': 'section',
                 'magnetic_type': 'III',
-                'node': 'n17',
+                'node': 'n15',
                 'normal': False,
-                'normalizer': 'n24',
+                'normalizer': 'n22',
                 'order': 4,
                 'record': 'magnetic-double/C2h-S2b#',
                 'symbol': 'C_2h(S_2)b'
@@ -923,13 +923,13 @@ o3md = {
                 'covers': ['n06', 'n07'],
                 'id': 'n16',
                 'kind': 'preimage',
-                'magnetic_type': 'I',
+                'magnetic_type': 'III',
                 'node': 'n09',
                 'normal': True,
                 'normalizer': 'n33',
                 'order': 8,
-                'record': 'double/2D2#',
-                'symbol': '2D_2'
+                'record': 'magnetic-double/2D2-C2#',
+                'symbol': '2D_2(C_2)'
             },
             {
                 'centralizer': 'n09',
@@ -937,13 +937,13 @@ o3md = {
                 'covers': ['n06', 'n08'],
                 'id': 'n17',
                 'kind': 'preimage',
-                'magnetic_type': 'III',
+                'magnetic_type': 'I',
                 'node': 'n10',
                 'normal': True,
                 'normalizer': 'n33',
                 'order': 8,
-                'record': 'magnetic-double/2D2-C2#',
-                'symbol': '2D_2(C_2)'
+                'record': 'double/2D2#',
+                'symbol': '2D_2'
             },
             {
                 'centralizer': 'n27',
@@ -979,22 +979,8 @@ o3md = {
                 'covers': ['n06', 'n11'],
                 'id': 'n20',
                 'kind': 'preimage',
-                'magnetic_type': 'I',
-                'node': 'n13',
-                'normal': True,
-                'normalizer': 'n33',
-                'order': 8,
-                'record': 'double/2C2v#',
-                'symbol': '2C_2v'
-            },
-            {
-                'centralizer': 'n09',
-                'class_size': 1,
-                'covers': ['n06', 'n12'],
-                'id': 'n21',
-                'kind': 'preimage',
                 'magnetic_type': 'III',
-                'node': 'n14',
+                'node': 'n13',
                 'normal': True,
                 'normalizer': 'n33',
                 'order': 8,
@@ -1002,43 +988,29 @@ o3md = {
                 'symbol': '2C_2v(C_2)'
             },
             {
-                'centralizer': 'n22',
-                'class_size': 2,
-                'covers': ['n07', 'n09', 'n11'],
-                'id': 'n22',
-                'kind': 'preimage',
-                'magnetic_type': 'I',
-                'node': 'n15',
-                'normal': False,
-                'normalizer': 'n29',
-                'order': 8,
-                'record': 'double/2C2h#',
-                'symbol': '2C_2h'
-            },
-            {
                 'centralizer': 'n09',
-                'class_size': 2,
-                'covers': ['n07', 'n10', 'n11'],
-                'id': 'n23',
+                'class_size': 1,
+                'covers': ['n06', 'n12'],
+                'id': 'n21',
                 'kind': 'preimage',
                 'magnetic_type': 'I',
-                'node': 'n16',
-                'normal': False,
-                'normalizer': 'n29',
+                'node': 'n14',
+                'normal': True,
+                'normalizer': 'n33',
                 'order': 8,
                 'record': 'double/2C2v#',
                 'symbol': '2C_2v'
             },
             {
-                'centralizer': 'n24',
+                'centralizer': 'n22',
                 'class_size': 2,
-                'covers': ['n08', 'n09', 'n12', 'n13', 'n14'],
-                'id': 'n24',
+                'covers': ['n07', 'n09', 'n11', 'n13', 'n14'],
+                'id': 'n22',
                 'kind': 'preimage',
                 'magnetic_type': 'III',
-                'node': 'n17',
+                'node': 'n15',
                 'normal': False,
-                'normalizer': 'n31',
+                'normalizer': 'n29',
                 'order': 8,
                 'record': 'magnetic-double/2C2h-S2#',
                 'symbol': '2C_2h(S_2)'
@@ -1046,16 +1018,44 @@ o3md = {
             {
                 'centralizer': 'n09',
                 'class_size': 2,
+                'covers': ['n07', 'n10', 'n11'],
+                'id': 'n23',
+                'kind': 'preimage',
+                'magnetic_type': 'III',
+                'node': 'n16',
+                'normal': False,
+                'normalizer': 'n29',
+                'order': 8,
+                'record': 'magnetic-double/2C2v-C1v#',
+                'symbol': '2C_2v(C_1v)'
+            },
+            {
+                'centralizer': 'n24',
+                'class_size': 2,
+                'covers': ['n08', 'n09', 'n12'],
+                'id': 'n24',
+                'kind': 'preimage',
+                'magnetic_type': 'I',
+                'node': 'n17',
+                'normal': False,
+                'normalizer': 'n31',
+                'order': 8,
+                'record': 'double/2C2h#',
+                'symbol': '2C_2h'
+            },
+            {
+                'centralizer': 'n09',
+                'class_size': 2,
                 'covers': ['n08', 'n10', 'n12'],
                 'id': 'n25',
                 'kind': 'preimage',
-                'magnetic_type': 'III',
+                'magnetic_type': 'I',
                 'node': 'n18',
                 'normal': False,
                 'normalizer': 'n31',
                 'order': 8,
-                'record': 'magnetic-double/2C2v-C1v#',
-                'symbol': '2C_2v(C_1v)'
+                'record': 'double/2C2v#',
+                'symbol': '2C_2v'
             },
             {
                 'centralizer': 'n09',
@@ -1105,13 +1105,13 @@ o3md = {
                 'covers': ['n16', 'n18', 'n20', 'n22', 'n23'],
                 'id': 'n29',
                 'kind': 'preimage',
-                'magnetic_type': 'I',
+                'magnetic_type': 'III',
                 'node': 'n22',
                 'normal': True,
                 'normalizer': 'n33',
                 'order': 16,
-                'record': 'double/2D2h#',
-                'symbol': '2D_2h'
+                'record': 'magnetic-double/2D2h-C2h#',
+                'symbol': '2D_2h(C_2h)'
             },
             {
                 'centralizer': 'n09',
@@ -1124,8 +1124,8 @@ o3md = {
                 'normal': True,
                 'normalizer': 'n33',
                 'order': 16,
-                'record': 'magnetic-double/2D2d-D2#',
-                'symbol': '2D_2d(D_2)'
+                'record': 'magnetic-double/2D2d-C2v#',
+                'symbol': '2D_2d(C_2v)'
             },
             {
                 'centralizer': 'n09',
@@ -1133,13 +1133,13 @@ o3md = {
                 'covers': ['n17', 'n18', 'n21', 'n24', 'n25'],
                 'id': 'n31',
                 'kind': 'preimage',
-                'magnetic_type': 'III',
+                'magnetic_type': 'I',
                 'node': 'n24',
                 'normal': True,
                 'normalizer': 'n33',
                 'order': 16,
-                'record': 'magnetic-double/2D2h-C2h#',
-                'symbol': '2D_2h(C_2h)'
+                'record': 'double/2D2h#',
+                'symbol': '2D_2h'
             },
             {
                 'centralizer': 'n09',
@@ -1152,8 +1152,8 @@ o3md = {
                 'normal': True,
                 'normalizer': 'n33',
                 'order': 16,
-                'record': 'magnetic-double/2D2d-C2v#',
-                'symbol': '2D_2d(C_2v)'
+                'record': 'magnetic-double/2D2d-D2#',
+                'symbol': '2D_2d(D_2)'
             },
             {
                 'centralizer': 'n09',

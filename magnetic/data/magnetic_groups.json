@@ -729,7 +729,7 @@
       "hermann_mauguin": "4'm'm",
       "id": "C4v-C2v",
       "magnetic_type": "III",
-      "node": "n05",
+      "node": "n06",
       "symbol": "C_4v(C_2v)"
     },
     {
@@ -770,7 +770,7 @@
       "hermann_mauguin": "6'mm'",
       "id": "C6v-C3v",
       "magnetic_type": "III",
-      "node": "n07",
+      "node": "n08",
       "symbol": "C_6v(C_3v)"
     },
     {
@@ -852,7 +852,7 @@
       "hermann_mauguin": "10'mm'",
       "id": "C10v-C5v",
       "magnetic_type": "III",
-      "node": "n07",
+      "node": "n08",
       "symbol": "C_10v(C_5v)"
     },
     {
@@ -1189,7 +1189,7 @@
       "hermann_mauguin": "m'mm",
       "id": "D2h-C2v",
       "magnetic_type": "III",
-      "node": "n10",
+      "node": "n12",
       "symbol": "D_2h(C_2v)"
     },
     {
@@ -1266,7 +1266,7 @@
       "hermann_mauguin": "4'/mm'm",
       "id": "D4h-D2h",
       "magnetic_type": "III",
-      "node": "n22",
+      "node": "n24",
       "symbol": "D_4h(D_2h)"
     },
     {
@@ -1361,7 +1361,7 @@
       "hermann_mauguin": "6'/mmm'",
       "id": "D6h-D3h",
       "magnetic_type": "III",
-      "node": "n28",
+      "node": "n30",
       "symbol": "D_6h(D_3h)"
     },
     {
@@ -1447,7 +1447,7 @@
       "hermann_mauguin": "8'/m'mm'",
       "id": "D8h-D4d",
       "magnetic_type": "III",
-      "node": "n34",
+      "node": "n36",
       "symbol": "D_8h(D_4d)"
     },
     {
@@ -1533,7 +1533,7 @@
       "hermann_mauguin": "10'/mmm'",
       "id": "D10h-D5h",
       "magnetic_type": "III",
-      "node": "n28",
+      "node": "n30",
       "symbol": "D_10h(D_5h)"
     },
     {
@@ -1619,7 +1619,7 @@
       "hermann_mauguin": "12'/m'mm'",
       "id": "D12h-D6d",
       "magnetic_type": "III",
-      "node": "n50",
+      "node": "n52",
       "symbol": "D_12h(D_6d)"
     },
     {

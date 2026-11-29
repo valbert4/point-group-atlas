@@ -153,7 +153,7 @@ in about 13 h of CPU time for 2I.
 ## Volume III: magnetic point groups
 
 The magnetic point groups are the closed subgroups of the parent O(3)1′ up to conjugacy, the group of the elements
-of O(3) and of their products with time reversal Θ (magnetic/CONVENTIONS.md, sections 30 to 39). Over each point
+of O(3) and of their products with time reversal Θ (magnetic/CONVENTIONS.md, sections 30 to 38). Over each point
 group G lie groups of three magnetic types:
 
 - G itself, of magnetic type I, the point group of volume I.
@@ -280,7 +280,7 @@ CONVENTIONS.md section 18 gives the details.
 ## Conventions
 
 The definitions the data need are in rotation/CONVENTIONS.md (sections 0 to 19, the point groups),
-double/CONVENTIONS.md (sections 20 to 29, the double point groups), magnetic/CONVENTIONS.md (sections 30 to 39,
+double/CONVENTIONS.md (sections 20 to 29, the double point groups), magnetic/CONVENTIONS.md (sections 30 to 38,
 the magnetic point groups) and magnetic-double/CONVENTIONS.md (sections 40 to 49, the magnetic double point groups),
 each also typeset as a PDF. Section 0 holds the common notation of the documents. The index of notation at the end
 of rotation/CONVENTIONS.md lists this notation and selected symbols of the sections, each with the section that

@@ -1062,7 +1062,7 @@ def section_subduction(D):
                        D.Gdoc.over_real(pair["id"])))
     out.append(r"A row gives the restriction of $\Gamma$ to $%s$ as a sum of corepresentations "
                r"(section~\ref{s:families}). A corepresentation of $%s$ splits in $%s$ exactly "
-               r"when its row has more than one term." % (D.sym, grey, D.sym))
+               r"when the multiplicities of its row sum to more than 1." % (D.sym, grey, D.sym))
     D.w(" ".join(out))
     rows = [["family", r"$\restr{\Gamma}{%s}$" % D.sym]]
     for x in D.stored["splitting"]:

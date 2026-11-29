@@ -3151,21 +3151,26 @@ o3t = {
                 'properties': [
                     'piezoelectricity',
                     'the Pockels effect',
-                    'second-harmonic generation',
-                    'optical rectification',
+                    'the real part of second-harmonic generation',
+                    'the real part of optical rectification',
                     'the second-order magnetoelectric effect'
                 ],
                 'spaces': ['piezoelectric']
             },
             {
                 'jahn': 'V3',
-                'properties': ['the second-order susceptibility'],
+                'properties': ['the real part of the second-order susceptibility'],
                 'spaces': ['polar-1', 'axial-2', 'piezoelectric']
             },
             {
                 'jahn': 'e[V2]V',
-                'properties': ['electrogyration', 'second-harmonic generation by a magnetic dipole'],
+                'properties': ['electrogyration'],
                 'spaces': ['electrogyration']
+            },
+            {
+                'jahn': 'eV[V2]',
+                'properties': ['the imaginary part of second-harmonic generation by a magnetic dipole'],
+                'spaces': ['piezoelectric']
             }
         ],
         'alternative_names': [],

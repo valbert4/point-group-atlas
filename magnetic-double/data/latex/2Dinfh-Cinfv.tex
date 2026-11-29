@@ -208,8 +208,8 @@ Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../..
 \grouprule{0pt}{\lightrulewidth}
 \texttt{abstract\symbol{95}type} & $\grp{Pin^{-}(2)}\centprod \Cyc{4}$\\
 \grouprule{0pt}{\lightrulewidth}
-\texttt{normalizer} & $\grp{2D_{\infty h}1'}$, index 2\\
-\texttt{centralizer} & $\grp{2C_{i}1'}$\\
+\texttt{normalizer} & \href{2Dinfh-1p.pdf}{$\grp{2D_{\infty h}1'}$}, index 2\\
+\texttt{centralizer} & \href{2S2-1p.pdf}{$\grp{2C_{i}1'}$}\\
 \grouprule{0pt}{\lightrulewidth}
 \texttt{hermann\symbol{95}mauguin} & $\dmark\hmname{\infty /m'm}$\\
 \bottomrule\end{longtable}}
@@ -270,11 +270,10 @@ $\irr{e}_{n}$ & $\irr{a}_{2} \oplus \irr{e}_{2n}$ & $\irr{a}_{1}$ & $\irr{e}_{n}
 \needspace{103pt}
 \section{Products of corepresentations}\label{s:fusion}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../CONVENTIONS.pdf\#conv.46}{46} and \href{../../CONVENTIONS.pdf\#conv.49.5}{49.5}.
-A row is a rule for the products of two families of corepresentations with a spinor factor, the first in the order of the corepresentations of the corepresentation table of the magnetic group, then the order of section~\ref{s:character_table}. \label{n:index.family}A row gives the product of the families, of indices $n$ and $n'$, and its decomposition, with the condition on the indices where the rule has one. A vector index never equals a spinor index, which is half-odd. The products of two corepresentations of the magnetic group are those of \href{../../../magnetic/data/pdf/Dinfh-Cinfv.pdf}{$\grp{D_{\infty h}}(\grp{C_{\infty v}})$} (\texttt{vector\symbol{95}products}). The squares split into their symmetrized and antisymmetrized parts in section~\ref{s:symmetrized_powers}.
+A row is a rule for the products of two families of corepresentations with a spinor factor, the first in the order of the corepresentations of the corepresentation table of the magnetic group, then the order of section~\ref{s:character_table}. \label{n:index.family}A row gives the product of the families, of indices $n$ and $n'$, and its decomposition, with the condition on the indices where the rule has one. A vector index is an integer and a spinor index is half-odd, so the two are never equal. Where the products of a vector and a spinor factor and those of two spinor factors follow one rule, a single row gives it. The products of two corepresentations of the magnetic group are those of \href{../../../magnetic/data/pdf/Dinfh-Cinfv.pdf}{$\grp{D_{\infty h}}(\grp{C_{\infty v}})$} (\texttt{vector\symbol{95}products}). The squares split into their symmetrized and antisymmetrized parts in section~\ref{s:symmetrized_powers}.
 {\small\begin{longtable}{@{}lll@{}}\toprule
 $\irr{a}_{1}\irrprod \irr{e}_{n}$ & ${}= \irr{e}_{n}$ & \\
 $\irr{a}_{2}\irrprod \irr{e}_{n}$ & ${}= \irr{e}_{n}$ & \\
-$\irr{e}_{n}\irrprod \irr{e}_{n'}$ & ${}= \irr{e}_{|n-n'|}\oplus \irr{e}_{n+n'}$ & \\
 $\irr{e}_{n}\irrprod \irr{e}_{n'}$ & ${}= \irr{e}_{\lvert n-n'\rvert}\oplus \irr{e}_{n+n'}$ & $n \ne n'$\\
 $\irr{e}_{n}\irrprod \irr{e}_{n'}$ & ${}= \irr{a}_{1}\oplus \irr{a}_{2}\oplus \irr{e}_{2n'}$ & $n = n'$\\
 \bottomrule\end{longtable}}
@@ -283,31 +282,61 @@ $\irr{e}_{n}\irrprod \irr{e}_{n'}$ & ${}= \irr{a}_{1}\oplus \irr{a}_{2}\oplus \i
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.24}{24}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.38}{38}, \href{../../CONVENTIONS.pdf\#conv.46}{46} and \href{../../CONVENTIONS.pdf\#conv.49.5}{49.5}.
 \leavevmode\label{n:matrix.corep.factors}\label{n:index.copy}\label{n:matrix.cg.stored}A copy $\mult$ of a corepresentation $\mathcal{D}$ in $\mathcal{D}_1\irrprod\mathcal{D}_2$ is a block $C$ of Clebsch--Gordan coefficients that satisfies two equations at every pair of indices of its family law (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../CONVENTIONS.pdf\#conv.46}{46} and \href{../../CONVENTIONS.pdf\#conv.49.5}{49.5}). \label{n:index.cg}It has a row for each pair $(\intx_1, \intx_2)$ of partners of $\mathcal{D}_1$ and $\mathcal{D}_2$, in Kronecker order, and a column for each partner $\intx$ of $\mathcal{D}$.
 The partners of a corepresentation of dimension 2 are the basis of the matrices of its irrep, or its two irreps in case (c) (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../CONVENTIONS.pdf\#conv.42.2}{42.2} and \href{../../CONVENTIONS.pdf\#conv.49.3}{49.3}).
-Each block is headed $\mathcal{D}_1\irrprod\mathcal{D}_2\to\mathcal{D}$, then $\mult$ where $\mathcal{D}$ occurs more than once in $\mathcal{D}_1\irrprod\mathcal{D}_2$, and a normalization $\cgnorm$. A condition on $n$ and $n'$ follows the product where the block holds only under it. Row $\intx$ gives the nonzero entries of column $\intx$ of $\sqrt{\cgnorm}\,C$, so that their squared moduli sum to $\cgnorm$. \label{n:vector.ket.product}Each entry is written before $\prodket{\intx_1}{\intx_2}$, the product of the partners $\intx_1$ of $\mathcal{D}_1$ and $\intx_2$ of $\mathcal{D}_2$. Only $\mathcal{D}_1 \le \mathcal{D}_2$ is listed ($\mathcal{D}_2\irrprod\mathcal{D}_1$ exchanges $\intx_1$ and $\intx_2$).
+Each block is headed $\mathcal{D}_1\irrprod\mathcal{D}_2\to\mathcal{D}$, then $\mult$ where $\mathcal{D}$ occurs more than once in $\mathcal{D}_1\irrprod\mathcal{D}_2$, and a normalization $\cgnorm$. Where both factors carry an index, the product is followed by their kinds, a vector and a spinor factor or two spinor factors, since the labels of a vector and of a spinor family are alike. A condition on $n$ and $n'$ follows the product where the block holds only under it. Row $\intx$ gives the nonzero entries of column $\intx$ of $\sqrt{\cgnorm}\,C$, so that their squared moduli sum to $\cgnorm$. \label{n:vector.ket.product}Each entry is written before $\prodket{\intx_1}{\intx_2}$, the product of the partners $\intx_1$ of $\mathcal{D}_1$ and $\intx_2$ of $\mathcal{D}_2$. Only $\mathcal{D}_1 \le \mathcal{D}_2$ is listed ($\mathcal{D}_2\irrprod\mathcal{D}_1$ exchanges $\intx_1$ and $\intx_2$).
 The constant $\iunit$ is the imaginary unit.
-{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}r@{\hspace{8pt}}l@{\hspace{18pt}}r@{\hspace{8pt}}l@{}}\toprule
-$\intx$ & $\sqrt{\cgnorm}\,C$ & $\intx$ & $\sqrt{\cgnorm}\,C$\\\midrule\endhead
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}r@{\hspace{8pt}}l@{}}\toprule
+$\intx$ & $\sqrt{\cgnorm}\,C$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
-\multicolumn{2}{@{}c@{\hspace{18pt}}}{$\irr{a}_{1}\irrprod \irr{e}_{n} \to \irr{e}_{n}$, \quad $\cgnorm = 1$} & \multicolumn{2}{@{}c@{}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{e}_{n+n'}$ ($n > n'$), \quad $\cgnorm = 1$}\\*
-1 & $1\,\prodket{1}{1}$ & 1 & $1\,\prodket{1}{1}$\\*
-2 & $1\,\prodket{1}{2}$ & 2 & $1\,\prodket{2}{2}$\\*\addlinespace[2pt]\noalign{\vskip 1.5pt}\multispan{2}\leaders\hrule height\cmidrulewidth\hfill\kern0pt\hskip18pt & \multispan{2}\leaders\hrule height\cmidrulewidth\hfill\kern0pt\\*\noalign{\vskip 1.5pt}
-\multicolumn{2}{@{}c@{\hspace{18pt}}}{$\irr{a}_{2}\irrprod \irr{e}_{n} \to \irr{e}_{n}$, \quad $\cgnorm = 1$} & \multicolumn{2}{@{}c@{}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{e}_{n'-n}$ ($n < n'$), \quad $\cgnorm = 1$}\\*
-1 & $1\,\prodket{1}{1}$ & 1 & $1\,\prodket{2}{1}$\\*
-2 & $-1\,\prodket{1}{2}$ & 2 & $1\,\prodket{1}{2}$\\*\addlinespace[2pt]\noalign{\vskip 1.5pt}\multispan{2}\leaders\hrule height\cmidrulewidth\hfill\kern0pt\hskip18pt & \multispan{2}\\*\noalign{\vskip 1.5pt}
-\multicolumn{2}{@{}c@{\hspace{18pt}}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{e}_{n-n'}$ ($n > n'$), \quad $\cgnorm = 1$} & \multicolumn{2}{@{}c@{}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{e}_{n+n'}$ ($n < n'$), \quad $\cgnorm = 1$}\\*
-1 & $\iunit{}\,\prodket{1}{2}$ & 1 & $1\,\prodket{1}{1}$\\*
-2 & $-\iunit{}\,\prodket{2}{1}$ & 2 & $1\,\prodket{2}{2}$\\
-\grouprule{0pt}{\heavyrulewidth}
-\multicolumn{2}{@{}c@{\hspace{18pt}}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{e}_{n-n'}$ ($n > n'$), \quad $\cgnorm = 1$} & \multicolumn{2}{@{}c@{}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{e}_{2n'}$ ($n = n'$), \quad $\cgnorm = 1$}\\*
-1 & $\iunit{}\,\prodket{1}{2}$ & 1 & $1\,\prodket{1}{1}$\\*
-2 & $-\iunit{}\,\prodket{2}{1}$ & 2 & $1\,\prodket{2}{2}$\\*\addlinespace[2pt]\noalign{\vskip 1.5pt}\multispan{2} & \multispan{2}\leaders\hrule height\cmidrulewidth\hfill\kern0pt\\*\noalign{\vskip 1.5pt}
-\multicolumn{2}{@{}c@{\hspace{18pt}}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{e}_{n+n'}$ ($n > n'$), \quad $\cgnorm = 1$} & \multicolumn{2}{@{}c@{}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{e}_{n'-n}$ ($n < n'$), \quad $\cgnorm = 1$}\\*
-1 & $1\,\prodket{1}{1}$ & 1 & $\iunit{}\,\prodket{2}{1}$\\*
-2 & $1\,\prodket{2}{2}$ & 2 & $-\iunit{}\,\prodket{1}{2}$\\*\addlinespace[2pt]\noalign{\vskip 1.5pt}\multispan{2}\leaders\hrule height\cmidrulewidth\hfill\kern0pt\hskip18pt & \multispan{2}\\*\noalign{\vskip 1.5pt}
-\multicolumn{2}{@{}c@{\hspace{18pt}}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{a}_{1}$ ($n = n'$), \quad $\cgnorm = 2$} & \multicolumn{2}{@{}c@{}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{e}_{n+n'}$ ($n < n'$), \quad $\cgnorm = 1$}\\*
-1 & $\iunit{}\,\prodket{1}{2}$ $-\iunit{}\,\prodket{2}{1}$ & 1 & $1\,\prodket{1}{1}$\\*\addlinespace[2pt]
-\multicolumn{2}{@{}c@{\hspace{18pt}}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{a}_{2}$ ($n = n'$), \quad $\cgnorm = 2$} & 2 & $1\,\prodket{2}{2}$\\*
-1 & $\iunit{}\,\prodket{1}{2}$ $+$ $\iunit{}\,\prodket{2}{1}$ &  & \\
+\multicolumn{2}{@{}c@{}}{$\irr{a}_{1}\irrprod \irr{e}_{n} \to \irr{e}_{n}$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{a}_{2}\irrprod \irr{e}_{n} \to \irr{e}_{n}$, \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{1}$\\*
+2 & $-1\,\prodket{1}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{e}_{n-n'}$ (a vector and a spinor factor, $n > n'$), \quad $\cgnorm = 1$}\\*
+1 & $\iunit{}\,\prodket{1}{2}$\\*
+2 & $-\iunit{}\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{e}_{n+n'}$ (a vector and a spinor factor, $n > n'$), \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{1}$\\*
+2 & $1\,\prodket{2}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{e}_{n'-n}$ (a vector and a spinor factor, $n < n'$), \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{2}{1}$\\*
+2 & $1\,\prodket{1}{2}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{e}_{n+n'}$ (a vector and a spinor factor, $n < n'$), \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{1}$\\*
+2 & $1\,\prodket{2}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{e}_{n-n'}$ (two spinor factors, $n > n'$), \quad $\cgnorm = 1$}\\*
+1 & $\iunit{}\,\prodket{1}{2}$\\*
+2 & $-\iunit{}\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{e}_{n+n'}$ (two spinor factors, $n > n'$), \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{1}$\\*
+2 & $1\,\prodket{2}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{a}_{1}$ (two spinor factors, $n = n'$), \quad $\cgnorm = 2$}\\*
+1 & $\iunit{}\,\prodket{1}{2}$ $-\iunit{}\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{a}_{2}$ (two spinor factors, $n = n'$), \quad $\cgnorm = 2$}\\*
+1 & $\iunit{}\,\prodket{1}{2}$ $+$ $\iunit{}\,\prodket{2}{1}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{e}_{2n'}$ (two spinor factors, $n = n'$), \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{1}$\\*
+2 & $1\,\prodket{2}{2}$\\
+\grouprule{2pt}{\lightrulewidth}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{e}_{n'-n}$ (two spinor factors, $n < n'$), \quad $\cgnorm = 1$}\\*
+1 & $\iunit{}\,\prodket{2}{1}$\\*
+2 & $-\iunit{}\,\prodket{1}{2}$\\
+\groupspace{2pt}
+\multicolumn{2}{@{}c@{}}{$\irr{e}_{n}\irrprod \irr{e}_{n'} \to \irr{e}_{n+n'}$ (two spinor factors, $n < n'$), \quad $\cgnorm = 1$}\\*
+1 & $1\,\prodket{1}{1}$\\*
+2 & $1\,\prodket{2}{2}$\\*
+\addlinespace[2pt]
 \bottomrule\end{longtable}}
 \needspace{171pt}
 \partbox{Subgroups}
@@ -322,7 +351,7 @@ $\grp{C_{\infty h}}(\grp{C_{\infty}})$ & \href{2Cinfh-Cinf.pdf}{$\grp{2C_{\infty
 $\grp{C_{\infty v}}$ & \href{../../../double/data/pdf/2Cinfv.pdf}{$\grp{2C_{\infty v}}$} & --- & $\grp{C_{10}}$ & \href{../../../double/data/pdf/2C10.pdf}{$\grp{2C_{10}}$} & ---\\*
 $\grp{D_{\infty}}(\grp{C_{\infty}})$ & \href{2Dinf-Cinf.pdf}{$\grp{2D_{\infty}}(\grp{C_{\infty}})$} & --- & $\grp{C_{11}}$ & \href{../../../double/data/pdf/2C11.pdf}{$\grp{2C_{11}}$} & \href{../../../double/data/pdf/C11.pdf}{$\grp{C_{11}}$}\\*
 $\grp{C_{1}}$ & \href{../../../double/data/pdf/2C1.pdf}{$\grp{2C_{1}}$} & \href{../../../double/data/pdf/C1.pdf}{$\grp{C_{1}}$} & $\grp{C_{12}}$ & \href{../../../double/data/pdf/2C12.pdf}{$\grp{2C_{12}}$} & ---\\*
-$\grp{C_{2}}$ & \href{../../../double/data/pdf/2C2.pdf}{$\grp{2C_{2}}$} & --- & $\grp{S_{2}}(\grp{C_{1}})$ & \href{2S2-C1.pdf}{$\grp{2S_{2}}(\grp{C_{1}})$} & ---\\*
+$\grp{C_{2}}$ & \href{../../../double/data/pdf/2C2.pdf}{$\grp{2C_{2}}$} & --- & $\grp{C_{i}}(\grp{C_{1}})$ & \href{2S2-C1.pdf}{$\grp{2C_{i}}(\grp{C_{1}})$} & ---\\*
 $\grp{C_{3}}$ & \href{../../../double/data/pdf/2C3.pdf}{$\grp{2C_{3}}$} & \href{../../../double/data/pdf/C3.pdf}{$\grp{C_{3}}$} & $\grp{S_{4}}(\grp{C_{2}})$ & \href{2S4-C2.pdf}{$\grp{2S_{4}}(\grp{C_{2}})$} & ---\\*
 $\grp{C_{4}}$ & \href{../../../double/data/pdf/2C4.pdf}{$\grp{2C_{4}}$} & --- & $\grp{S_{6}}(\grp{C_{3}})$ & \href{2S6-C3.pdf}{$\grp{2S_{6}}(\grp{C_{3}})$} & ---\\*
 $\grp{C_{5}}$ & \href{../../../double/data/pdf/2C5.pdf}{$\grp{2C_{5}}$} & \href{../../../double/data/pdf/C5.pdf}{$\grp{C_{5}}$} & $\grp{S_{8}}(\grp{C_{4}})$ & \href{2S8-C4.pdf}{$\grp{2S_{8}}(\grp{C_{4}})$} & ---\\*
@@ -336,7 +365,7 @@ $\grp{S_{20}}(\grp{C_{10}})$ & \href{2S20-C10.pdf}{$\grp{2S_{20}}(\grp{C_{10}})$
 $\grp{S_{22}}(\grp{C_{11}})$ & \href{2S22-C11.pdf}{$\grp{2S_{22}}(\grp{C_{11}})$} & --- & $\grp{C_{10h}}(\grp{C_{10}})$ & \href{2C10h-C10.pdf}{$\grp{2C_{10h}}(\grp{C_{10}})$} & ---\\*
 $\grp{S_{24}}(\grp{C_{12}})$ & \href{2S24-C12.pdf}{$\grp{2S_{24}}(\grp{C_{12}})$} & --- & $\grp{C_{11h}}(\grp{C_{11}})$ & \href{2C11h-C11.pdf}{$\grp{2C_{11h}}(\grp{C_{11}})$} & \href{C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$}\\*
 $\grp{C_{1h}}(\grp{C_{1}})$ & \href{2C1h-C1.pdf}{$\grp{2C_{1h}}(\grp{C_{1}})$} & \href{C1h-C1.pdf}{$\grp{C_{1h}}(\grp{C_{1}})$} & $\grp{C_{12h}}(\grp{C_{12}})$ & \href{2C12h-C12.pdf}{$\grp{2C_{12h}}(\grp{C_{12}})$} & ---\\*
-$\grp{C_{2h}}(\grp{C_{2}})$ & \href{2C2h-C2.pdf}{$\grp{2C_{2h}}(\grp{C_{2}})$} & --- & $\grp{C_{1v}}$ & \href{../../../double/data/pdf/2C1v.pdf}{$\grp{2C_{1v}}$} & ---\\*
+$\grp{C_{2h}}(\grp{C_{2}})$ & \href{2C2h-C2.pdf}{$\grp{2C_{2h}}(\grp{C_{2}})$} & --- & $\grp{C_{s}}$ & \href{../../../double/data/pdf/2C1v.pdf}{$\grp{2C_{s}}$} & ---\\*
 $\grp{C_{3h}}(\grp{C_{3}})$ & \href{2C3h-C3.pdf}{$\grp{2C_{3h}}(\grp{C_{3}})$} & \href{C3h-C3.pdf}{$\grp{C_{3h}}(\grp{C_{3}})$} & $\grp{C_{2v}}$ & \href{../../../double/data/pdf/2C2v.pdf}{$\grp{2C_{2v}}$} & ---\\*
 $\grp{C_{4h}}(\grp{C_{4}})$ & \href{2C4h-C4.pdf}{$\grp{2C_{4h}}(\grp{C_{4}})$} & --- & $\grp{C_{3v}}$ & \href{../../../double/data/pdf/2C3v.pdf}{$\grp{2C_{3v}}$} & ---\\*
 $\grp{C_{5h}}(\grp{C_{5}})$ & \href{2C5h-C5.pdf}{$\grp{2C_{5h}}(\grp{C_{5}})$} & \href{C5h-C5.pdf}{$\grp{C_{5h}}(\grp{C_{5}})$} & $\grp{C_{4v}}$ & \href{../../../double/data/pdf/2C4v.pdf}{$\grp{2C_{4v}}$} & ---\\
@@ -350,7 +379,7 @@ $\grp{C_{10v}}$ & \href{../../../double/data/pdf/2C10v.pdf}{$\grp{2C_{10v}}$} & 
 $\grp{C_{11v}}$ & \href{../../../double/data/pdf/2C11v.pdf}{$\grp{2C_{11v}}$} & --- & $\grp{D_{10}}(\grp{C_{10}})$ & \href{2D10-C10.pdf}{$\grp{2D_{10}}(\grp{C_{10}})$} & ---\\*
 $\grp{C_{12v}}$ & \href{../../../double/data/pdf/2C12v.pdf}{$\grp{2C_{12v}}$} & --- & $\grp{D_{11}}(\grp{C_{11}})$ & \href{2D11-C11.pdf}{$\grp{2D_{11}}(\grp{C_{11}})$} & \href{D11-C11.pdf}{$\grp{D_{11}}(\grp{C_{11}})$}\\*
 $\grp{D_{1}}(\grp{C_{1}})$ & \href{2D1-C1.pdf}{$\grp{2D_{1}}(\grp{C_{1}})$} & \href{D1-C1.pdf}{$\grp{D_{1}}(\grp{C_{1}})$} & $\grp{D_{12}}(\grp{C_{12}})$ & \href{2D12-C12.pdf}{$\grp{2D_{12}}(\grp{C_{12}})$} & ---\\*
-$\grp{D_{2}}(\grp{C_{2}})$ & \href{2D2-C2.pdf}{$\grp{2D_{2}}(\grp{C_{2}})$} & --- & $\grp{D_{1h}}(\grp{C_{1v}})$ & \href{2D1h-C1v.pdf}{$\grp{2D_{1h}}(\grp{C_{1v}})$} & ---\\*
+$\grp{D_{2}}(\grp{C_{2}})$ & \href{2D2-C2.pdf}{$\grp{2D_{2}}(\grp{C_{2}})$} & --- & $\grp{D_{1h}}(\grp{C_{s}})$ & \href{2D1h-C1v.pdf}{$\grp{2D_{1h}}(\grp{C_{s}})$} & ---\\*
 $\grp{D_{3}}(\grp{C_{3}})$ & \href{2D3-C3.pdf}{$\grp{2D_{3}}(\grp{C_{3}})$} & \href{D3-C3.pdf}{$\grp{D_{3}}(\grp{C_{3}})$} & $\grp{D_{2h}}(\grp{C_{2v}})$ & \href{2D2h-C2v.pdf}{$\grp{2D_{2h}}(\grp{C_{2v}})$} & ---\\
 \grouprule{0pt}{\heavyrulewidth}
 $\grp{D_{3h}}(\grp{C_{3v}})$ & \href{2D3h-C3v.pdf}{$\grp{2D_{3h}}(\grp{C_{3v}})$} & --- & $\grp{D_{2d}}(\grp{C_{2v}})$ & \href{2D2d-C2v.pdf}{$\grp{2D_{2d}}(\grp{C_{2v}})$} & ---\\*
@@ -363,7 +392,7 @@ $\grp{D_{9h}}(\grp{C_{9v}})$ & \href{2D9h-C9v.pdf}{$\grp{2D_{9h}}(\grp{C_{9v}})$
 $\grp{D_{10h}}(\grp{C_{10v}})$ & \href{2D10h-C10v.pdf}{$\grp{2D_{10h}}(\grp{C_{10v}})$} & --- & $\grp{D_{9d}}(\grp{C_{9v}})$ & \href{2D9d-C9v.pdf}{$\grp{2D_{9d}}(\grp{C_{9v}})$} & ---\\*
 $\grp{D_{11h}}(\grp{C_{11v}})$ & \href{2D11h-C11v.pdf}{$\grp{2D_{11h}}(\grp{C_{11v}})$} & --- & $\grp{D_{10d}}(\grp{C_{10v}})$ & \href{2D10d-C10v.pdf}{$\grp{2D_{10d}}(\grp{C_{10v}})$} & ---\\*
 $\grp{D_{12h}}(\grp{C_{12v}})$ & \href{2D12h-C12v.pdf}{$\grp{2D_{12h}}(\grp{C_{12v}})$} & --- & $\grp{D_{11d}}(\grp{C_{11v}})$ & \href{2D11d-C11v.pdf}{$\grp{2D_{11d}}(\grp{C_{11v}})$} & ---\\*
-$\grp{D_{1d}}(\grp{C_{1v}})$ & \href{2D1d-C1v.pdf}{$\grp{2D_{1d}}(\grp{C_{1v}})$} & --- & $\grp{D_{12d}}(\grp{C_{12v}})$ & \href{2D12d-C12v.pdf}{$\grp{2D_{12d}}(\grp{C_{12v}})$} & ---\\
+$\grp{D_{1d}}(\grp{C_{s}})$ & \href{2D1d-C1v.pdf}{$\grp{2D_{1d}}(\grp{C_{s}})$} & --- & $\grp{D_{12d}}(\grp{C_{12v}})$ & \href{2D12d-C12v.pdf}{$\grp{2D_{12d}}(\grp{C_{12v}})$} & ---\\
 \bottomrule\end{longtable}}
 \needspace{103pt}
 \section{Descent of symmetry}\label{s:subduction}

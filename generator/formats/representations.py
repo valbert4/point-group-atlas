@@ -52,9 +52,10 @@ SEPARATION_SHORT = {"unique": "", "exchange-symmetric": r"exch.\ sym.",
                     "crossing-antisymmetric": r"cross.\ anti.",
                     "so3-parent-lowest": "lowest parent",
                     "so3-parent-complement": "complement",
-                    # the copies of the corepresentations that row order selects (volume III)
+                    # the copies of the corepresentations that row order selects (volumes III and IV)
                     "row order": "row order",
-                    "exchange-symmetric, row order": r"exch.\ sym., row order"}
+                    "exchange-symmetric, row order": r"exch.\ sym., row order",
+                    "exchange-antisymmetric, row order": r"exch.\ anti., row order"}
 # The records of the separation tags (notation.py, abbreviation.*), by rule.
 SEPARATION_RECORD = {"exchange": "abbreviation.exchange", "crossing": "abbreviation.crossing",
                      "so3-parent": "abbreviation.parent", "su2-parent": "abbreviation.parent.su2"}
@@ -2758,16 +2759,17 @@ def heading_sentence(symbol, trivial=True):
 SPLIT_HEADING = 36
 
 
-def coupling_block(D, p, labels, c, tag, condition="", split=False, trivial=True):
+def coupling_block(D, p, labels, c, tag, condition="", split=False, trivial=True, note=""):
     """A block of the table of couplings (coupling_table) of the coupling c of the product p, in
     volumes I and III: its heading, the labels (a, b, c) of its factors and of its result with the
-    condition on the indices of a family law when given, the copy kappa with its tag (trivial for a
-    unique copy, or nothing with `trivial` false) and N, and a row of partner terms for each
-    partner.  With `split`, a heading wider than SPLIT_HEADING is two lines, the product, then
-    kappa and N."""
+    condition on the indices of a family law when given (after `note`, words such as the kinds of
+    the factors in volume IV), the copy kappa with its tag (trivial for a unique copy, or nothing
+    with `trivial` false) and N, and a row of partner terms for each partner.  With `split`, a
+    heading wider than SPLIT_HEADING is two lines, the product, then kappa and N."""
     head = r"$%s\irrprod %s \to %s$" % labels
-    if condition:
-        head += r" ($%s$)" % condition
+    inner = ", ".join(x for x in (note, r"$%s$" % condition if condition else "") if x)
+    if inner:
+        head += r" (%s)" % inner
     if c["separation"] != "unique":
         rest = r"$\mult = %d$ (%s), \quad " % (c["kappa"], tag)
     else:

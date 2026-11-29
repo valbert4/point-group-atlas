@@ -917,8 +917,9 @@ def normalizer_centralizer(M):
         ni = q // idx[2]
     else:
         ni = _null(CONTINUOUS_GROUP)
+    from .drecords import preimage_name
     return ({"index": n3["index"], "symbol": "2" + n3["symbol"]},
-            {"normalizer_index": ni, "symbol": c2["symbol"] + "1'"})
+            {"normalizer_index": ni, "symbol": preimage_name(c2["symbol"]) + "1'"})
 
 
 def abstract_type(M):

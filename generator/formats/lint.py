@@ -1095,9 +1095,11 @@ def rows(index):
     headings = set(re.findall(r"^#{2,4} (\d+(?:\.\d+)*)\.? ", text, re.M))
     if names.CATALOGUE != "rotation":
         # the files of conventions are numbered as one: a later catalogue's records name
-        # the headings of Rotation's file too
-        with open(names.catalogue_path("rotation", "CONVENTIONS.md"), encoding="utf-8") as fh:
-            headings |= set(re.findall(r"^#{2,4} (\d+(?:\.\d+)*)\.? ", fh.read(), re.M))
+        # the headings of the earlier catalogues' files too (volume IV's index cites volume II's
+        # sections 20.4, 21.1 and 25.1)
+        for cat in names.CATALOGUES[:names.CATALOGUES.index(names.CATALOGUE)]:
+            with open(names.catalogue_path(cat, "CONVENTIONS.md"), encoding="utf-8") as fh:
+                headings |= set(re.findall(r"^#{2,4} (\d+(?:\.\d+)*)\.? ", fh.read(), re.M))
     out, placeless = [], False
     for rec in records:
         for d in rec.defined:

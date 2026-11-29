@@ -132,7 +132,7 @@ o3md := rec(
   ("group") := rec(
     ("G") := "double/2C1#",
     ("abstract_type") := "Z_4",
-    ("centralizer") := rec( ("normalizer_index") := 1, ("symbol") := "Pin^-(3)1'" ),
+    ("centralizer") := rec( ("normalizer_index") := 1, ("symbol") := "2O(3)1'" ),
     ("cover_of") := "magnetic/C1-1p#",
     ("gap_smallgroup_id") := [ 4, 1 ],
     ("hermann_mauguin") := "^d11'",

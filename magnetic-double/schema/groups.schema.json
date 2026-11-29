@@ -112,6 +112,10 @@
       "additionalProperties": false,
       "description": "See CONVENTIONS.md section 40.6.",
       "properties": {
+        "classes": {
+          "description": "See CONVENTIONS.md section 40.6.",
+          "type": "integer"
+        },
         "magnetic_type_II": {
           "description": "See CONVENTIONS.md section 40.6.",
           "type": "integer"
@@ -130,6 +134,7 @@
         }
       },
       "required": [
+        "classes",
         "magnetic_type_II",
         "magnetic_type_III",
         "records",

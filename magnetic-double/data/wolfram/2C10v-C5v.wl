@@ -39,9 +39,9 @@ o3md = <|
     |>,
     <|
       "ambivalent" -> True,
-      "class" -> "sd",
+      "class" -> "sv",
       "element_order" -> 2,
-      "inverse_class" -> "sd",
+      "inverse_class" -> "sv",
       "power_map" -> "E"
     |>
   },
@@ -893,12 +893,12 @@ o3md = <|
     "gap_smallgroup_id" -> {40, 8},
     "hermann_mauguin" -> "^d10'mm'",
     "magnetic_type" -> "III",
-    "node" -> "n09",
+    "node" -> "n10",
     "normalizer" -> <|"index" -> 4, "symbol" -> "2D_10h1'"|>,
     "symbol" -> "2C_10v(C_5v)"
   |>,
   "monomorphism" -> <|
-    "map" -> {0, 1, 6, 7, 8, 9, 14, 15, 16, 17, 20, 21, 22, 23, 25, 24, 26, 27, 29, 28}
+    "map" -> {0, 1, 6, 7, 8, 9, 14, 15, 16, 17, 31, 30, 32, 33, 35, 34, 36, 37, 39, 38}
   |>,
   "representative" -> 2,
   "schema" -> "point-group-atlas/magnetic-double/group/1",
@@ -917,12 +917,12 @@ o3md = <|
     <|
       "class" -> "sv",
       "elements" -> {20, 21, 22, 23, 24, 25, 26, 27, 28, 29},
-      "sign" -> 1
+      "sign" -> -1
     |>,
     <|
       "class" -> "sd",
       "elements" -> {30, 31, 32, 33, 34, 35, 36, 37, 38, 39},
-      "sign" -> -1
+      "sign" -> 1
     |>
   },
   "splitting" -> {
@@ -1017,15 +1017,15 @@ o3md = <|
         "symbol" -> "C_2(C_1)"
       |>,
       <|
-        "centralizer" -> "n06",
+        "centralizer" -> "n05",
         "class_size" -> 10,
         "covers" -> {"n00"},
         "id" -> "n03",
         "kind" -> "section",
         "magnetic_type" -> "III",
-        "node" -> "n03",
+        "node" -> "n02",
         "normal" -> False,
-        "normalizer" -> "n06",
+        "normalizer" -> "n05",
         "order" -> 2,
         "record" -> "magnetic-double/C1v-C1#",
         "symbol" -> "C_1v(C_1)"
@@ -1047,30 +1047,30 @@ o3md = <|
       <|
         "centralizer" -> "n05",
         "class_size" -> 5,
-        "covers" -> {"n01"},
+        "covers" -> {"n01", "n03"},
         "id" -> "n05",
         "kind" -> "preimage",
-        "magnetic_type" -> "I",
-        "node" -> "n02",
-        "normal" -> False,
-        "normalizer" -> "n08",
-        "order" -> 4,
-        "record" -> "double/2C1v#",
-        "symbol" -> "2C_1v"
-      |>,
-      <|
-        "centralizer" -> "n06",
-        "class_size" -> 5,
-        "covers" -> {"n01", "n03"},
-        "id" -> "n06",
-        "kind" -> "preimage",
         "magnetic_type" -> "III",
-        "node" -> "n03",
+        "node" -> "n02",
         "normal" -> False,
         "normalizer" -> "n08",
         "order" -> 4,
         "record" -> "magnetic-double/2C1v-C1#",
         "symbol" -> "2C_1v(C_1)"
+      |>,
+      <|
+        "centralizer" -> "n06",
+        "class_size" -> 5,
+        "covers" -> {"n01"},
+        "id" -> "n06",
+        "kind" -> "preimage",
+        "magnetic_type" -> "I",
+        "node" -> "n03",
+        "normal" -> False,
+        "normalizer" -> "n08",
+        "order" -> 4,
+        "record" -> "double/2C1v#",
+        "symbol" -> "2C_1v"
       |>,
       <|
         "centralizer" -> "n12",
@@ -1135,9 +1135,9 @@ o3md = <|
         "id" -> "n11",
         "kind" -> "section",
         "magnetic_type" -> "III",
-        "node" -> "n08",
+        "node" -> "n07",
         "normal" -> False,
-        "normalizer" -> "n14",
+        "normalizer" -> "n13",
         "order" -> 10,
         "record" -> "magnetic-double/C5v-C5#",
         "symbol" -> "C_5v(C_5)"
@@ -1159,30 +1159,30 @@ o3md = <|
       <|
         "centralizer" -> "n01",
         "class_size" -> 1,
-        "covers" -> {"n05", "n09"},
+        "covers" -> {"n05", "n09", "n11"},
         "id" -> "n13",
         "kind" -> "preimage",
-        "magnetic_type" -> "I",
-        "node" -> "n07",
-        "normal" -> True,
-        "normalizer" -> "n15",
-        "order" -> 20,
-        "record" -> "double/2C5v#",
-        "symbol" -> "2C_5v"
-      |>,
-      <|
-        "centralizer" -> "n01",
-        "class_size" -> 1,
-        "covers" -> {"n06", "n09", "n11"},
-        "id" -> "n14",
-        "kind" -> "preimage",
         "magnetic_type" -> "III",
-        "node" -> "n08",
+        "node" -> "n07",
         "normal" -> True,
         "normalizer" -> "n15",
         "order" -> 20,
         "record" -> "magnetic-double/2C5v-C5#",
         "symbol" -> "2C_5v(C_5)"
+      |>,
+      <|
+        "centralizer" -> "n01",
+        "class_size" -> 1,
+        "covers" -> {"n06", "n09"},
+        "id" -> "n14",
+        "kind" -> "preimage",
+        "magnetic_type" -> "I",
+        "node" -> "n08",
+        "normal" -> True,
+        "normalizer" -> "n15",
+        "order" -> 20,
+        "record" -> "double/2C5v#",
+        "symbol" -> "2C_5v"
       |>,
       <|
         "centralizer" -> "n01",

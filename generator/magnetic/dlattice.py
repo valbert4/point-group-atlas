@@ -11,8 +11,8 @@ in M.
 A node has its id, the node of M's lattice it lies over (`node`, an id of volume III's lattice of M, which is G's in
 magnetic type III), its `kind` ("preimage" or "section"), its magnetic type, symbol and record, its order, the number of
 its conjugates, whether it is normal, the classes of its normalizer and centralizer in 2M, and the classes that it
-covers.  The nodes are sorted by order, then by the place of their node in M's lattice, a preimage before the sections
-over it."""
+covers.  The nodes are sorted by order, then by the place of their node in M's lattice (a section has half the order of
+the preimage over the same node, so the two never tie), the sections over one node by their least members."""
 import itertools
 
 from .. import names

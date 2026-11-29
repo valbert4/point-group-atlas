@@ -126,8 +126,8 @@ def constants_in(text):
 def constant_definitions(used, golden_defined=False):
     """The definition of the named constants of a document, written once, where it first prints
     one: the golden ratio and the roots of unity in a display (the golden ratio left out when the
-    text before already defines it), the imaginary unit and Euler's e in words, after the display
-    ("where ... is ...") or, without one, in a sentence of their own.  The lead-in, which receives
+    text before already defines it), the imaginary unit and Euler's e in words, after a display of
+    the roots of unity ("where ... is ..."), otherwise in a sentence of their own.  The lead-in, which receives
     the anchors of the display (sections), stays the first line; it lists the exact values in the
     words of CONVENTIONS.md section 0.2."""
     zetas = sorted(c[1] for c in used if c[0] == "zeta")
@@ -145,11 +145,16 @@ def constant_definitions(used, golden_defined=False):
             return []
         return ["The constant %s." % ", and ".join(units)]
     named = r" $\goldenratio$ and" if ("phi",) in used and golden_defined else ""
+    # the display uses i and e only through the roots of unity; without them the imaginary unit
+    # and e take a sentence of their own after it, never a "where" after the golden ratio alone
+    where = units if zetas else []
     out = [r"Exact values are rationals, square roots, cosines and sines of rational multiples of "
            r"$\pi$, and the constant%s%s" % ("s" if zetas else "", named),
            r"\begin{equation}\label{e:constants}%s%s\end{equation}" % (
-               r",\qquad ".join(shown), "," if units else ".")]
-    return out + (["where %s." % " and ".join(units)] if units else [])
+               r",\qquad ".join(shown), "," if where else ".")]
+    if where:
+        return out + ["where %s." % " and ".join(where)]
+    return out + (["The constant %s." % ", and ".join(units)] if units else [])
 
 
 def constant_anchors(used, golden_defined=False):

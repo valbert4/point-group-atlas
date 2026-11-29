@@ -1555,7 +1555,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "D10h-D5h": {
-      "e:constants": "2.2.1",
+      "e:constants": "1.1.1",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",

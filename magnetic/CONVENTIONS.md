@@ -3,7 +3,8 @@
 This document defines the conventions of the records of the magnetic point groups, the closed subgroups of the
 parent $`\mathsf{O(3)1'}`$ up to conjugacy (section 30.1). It continues the conventions of the point groups
 (`rotation/CONVENTIONS.md`). The files of conventions are numbered as one: sections 0 to 19 are in that file,
-sections 20 to 29 in `double/CONVENTIONS.md` and sections 30 to 39 in this one. It cites the sections of the
+sections 20 to 29 in `double/CONVENTIONS.md` and sections 30 to 38 in this one. Sections 40 to 49 are in
+`magnetic-double/CONVENTIONS.md`. It cites the sections of the
 conventions of the point groups by number and uses their notation, adding time reversal (section 30.1) and the
 corepresentations (section 32). A record of this catalogue names each value that it takes from a record of the point
 groups by a pointer (section 30.3). It stores the values that it derives from them by a rule, such as the characters
@@ -58,10 +59,11 @@ $`\mathsf{C_{4}}(\mathsf{C_{2}})`$ is $`4'`$, $`\mathsf{C_{3v}1'}`$ is $`3m1'`$ 
 $`\infty\infty m1'`$. When $`\mathsf{G}`$ holds
 several subgroups of index 2 in the $`\mathsf{O(3)}`$-conjugacy class of $`\mathsf{H}`$, the symbol is the one
 whose primes stand latest, such as $`4'22'`$ for $`\mathsf{D_{4}}(\mathsf{D_{2}})`$ and $`6'/mmm'`$ for
-$`\mathsf{D_{6h}}(\mathsf{D_{3h}})`$. For $`\mathsf{C_{2v}}`$, $`\mathsf{D_{2}}`$, $`\mathsf{D_{2h}}`$,
-$`\mathsf{C_{4v}}`$ and $`\mathsf{D_{4h}}`$ it is the one whose primes stand earliest, such as $`m'mm`$ for
-$`\mathsf{D_{2h}}(\mathsf{C_{2v}})`$ and $`4'/mm'm`$ for $`\mathsf{D_{4h}}(\mathsf{D_{2h}})`$. For the crystallographic
-groups, these are the symbols of the crystallographic tables.
+$`\mathsf{D_{6h}}(\mathsf{D_{3h}})`$. For $`\mathsf{C_{2v}}`$ and its setting $`\mathsf{D_{1h}}`$, $`\mathsf{D_{2}}`$,
+$`\mathsf{D_{2h}}`$, $`\mathsf{C_{4v}}`$ and $`\mathsf{D_{4h}}`$ it is the one whose primes stand earliest, such as $`m'mm`$
+for $`\mathsf{D_{2h}}(\mathsf{C_{2v}})`$ and $`4'/mm'm`$ for $`\mathsf{D_{4h}}(\mathsf{D_{2h}})`$. For the crystallographic
+groups, these are the symbols of the crystallographic tables. The record holds the subgroup $`\mathsf{H}`$ that its
+symbol describes (section 30.4).
 
 In condensed-matter physics $`\mathsf{G1'}`$ is written $`\mathsf{G} \times \mathsf{Z_{2}^{T}}`$, with
 $`\mathsf{Z_{2}^{T}} = \{\mathsfit{E}, \varTheta\}`$ [CGLW13].
@@ -85,14 +87,14 @@ for what they replace, name these values of the records of the point groups:
   sections 31.2, 32.2 and 35.1.
 - `lattice` (magnetic type III) and `record` (in `subgroup_lattice`): the values of section 36.
 
-The field `frame` is an exact rotation $`F`$ that carries the elements of the record of $`\mathsf{H}`$ to their
-images in $`\mathsf{G}`$. The matrix of the image of $`\mathsfit{h}`$ is $`F\, P(\mathsfit{h})\, F^{-1}`$, with
-$`P(\mathsfit{h})`$ the matrix in the record of $`\mathsf{H}`$ (section 4.1). The field is the identity matrix
-when the two records share their frame. Of the rotations that carry these elements to their images, the field
-holds the one of least angle $`\omega`$, with $`F = P(\mathsfit{R_{\mathbf{v}}}(\omega))`$, $`0 \le \omega \le \pi`$
-and $`\mathbf{v}`$ a unit vector (section 3). Among several of the least angle, it holds the one whose axis
-$`\mathbf{v}`$ comes first in the order of decreasing $`z`$, then $`x`$, then $`y`$ component. The field `node`
-of `frame` is the node of $`\mathsf{H}`$ in the subgroup lattice of $`\mathsf{G}`$.
+The field `frame` (magnetic type III) is an exact rotation $`F`$ that carries the elements of the record of
+$`\mathsf{H}`$ to their images in $`\mathsf{G}`$. The matrix of the image of $`\mathsfit{h}`$ is
+$`F\, P(\mathsfit{h})\, F^{-1}`$, with $`P(\mathsfit{h})`$ the matrix in the record of $`\mathsf{H}`$ (section 4.1).
+The field is the identity matrix when the two records share their frame. Of the rotations that carry these elements
+to their images, the field holds the one of least angle $`\omega`$, with $`F = P(\mathsfit{R_{\mathbf{v}}}(\omega))`$,
+$`0 \le \omega \le \pi`$ and $`\mathbf{v}`$ a unit vector (section 3). Among several of the least angle, it holds the
+one whose axis $`\mathbf{v}`$ comes first in the order of decreasing $`z`$, then $`x`$, then $`y`$ component. The field
+`node` of `frame` is the node of $`\mathsf{H}`$ in the subgroup lattice of $`\mathsf{G}`$.
 
 ### 30.4 The `group` block
 
@@ -104,8 +106,8 @@ The `group` block of a record of this catalogue has these fields:
   prime as `'`, such as `"4'/mm'm"`.
 - `magnetic_type`: `"II"` or `"III"`, the magnetic type of section 30.1.
 - `G` and, in magnetic type III, `H`: the pointers to the records of $`\mathsf{G}`$ and $`\mathsf{H}`$.
-- `node` (magnetic type III): the id of the node of $`\mathsf{H}`$ in the subgroup lattice of $`\mathsf{G}`$, the
-  first node of its $`\mathsf{O(3)}`$-conjugacy class.
+- `node` (magnetic type III): the id of the node of $`\mathsf{H}`$ in the subgroup lattice of $`\mathsf{G}`$. It is the
+  first node of its $`\mathsf{O(3)}`$-conjugacy class whose subgroup the symbol of section 30.2 describes.
 - `antiunitary_character` (magnetic type III): the id of $`\chi`$ among the irreps of $`\mathsf{G}`$.
 - `abstract_type` and `gap_smallgroup_id`: the isomorphism class of $`\mathsf{M}`$ and its identifier, as in
   section 2.2, the second the null `continuous-group` for a continuous group. A value equal to that of the record of
@@ -113,12 +115,13 @@ The `group` block of a record of this catalogue has these fields:
   the elements of $`\mathsf{H}`$ and takes each other element $`\mathsfit{g}`$ of $`\mathsf{G}`$ to
   $`\varTheta\mathsfit{g}`$ is an isomorphism of $`\mathsf{G}`$ onto $`\mathsf{M}`$. In magnetic type II,
   $`\mathsf{M}`$ is isomorphic to $`\mathsf{G} \times \mathsf{Z_{2}}`$. A finite abelian $`\mathsf{M}`$ is written by
-  its invariant factors (`"Z_4 x Z_2"` for $`\mathsf{C_{4}1'}`$). A finite $`\mathsf{M}`$ with an element of order
-  $`\lvert \mathsf{M}\rvert/2`$ is written `"Dih(n)"`, with $`n = \lvert \mathsf{M}\rvert`$ (`"Dih(12)"` for
+  its invariant factors (`"Z_4 x Z_2"` for $`\mathsf{C_{4}1'}`$). A finite $`\mathsf{M}`$ that is not abelian and has an
+  element of order $`\lvert \mathsf{M}\rvert/2`$ is written `"Dih(n)"`, with $`n = \lvert \mathsf{M}\rvert`$
+  (`"Dih(12)"` for
   $`\mathsf{C_{3v}1'}`$). Any other $`\mathsf{M}`$ is written as the `abstract_type` of $`\mathsf{G}`$ followed by
   `" x Z_2"` (`"Dih(8) x Z_2"` for $`\mathsf{C_{4v}1'}`$, `"SO(3) x Z_2"` for $`\mathsf{SO(3)1'}`$).
-- `alternative_names` (magnetic type II): the name $`\mathsf{G} \times \mathsf{Z_{2}^{T}}`$ of section 30.2, as an
-  object with the `symbol`, such as `"C_4v x Z_2^T"`, and the `source`, the key of the entry of references.bib.
+- `alternative_names` (magnetic type II): the name $`\mathsf{G} \times \mathsf{Z_{2}^{T}}`$ of section 30.2, as a list
+  of one object with the `symbol`, such as `"C_4v x Z_2^T"`, and the `source`, the key of the entry of references.bib.
 - `normalizer`, `centralizer`: the normalizer and the centralizer of $`\mathsf{M}`$ in the parent, each with its
   `symbol`, and with `index` and `normalizer_index` as in section 2.2.
 - `images`: the four images of section 31.2.
@@ -141,7 +144,8 @@ The files of this catalogue are in the folder `magnetic/`, laid out and written 
 - `data/gap/`, `data/wolfram/`, `data/sympy/`, `data/latex/` and `data/pdf/`: the records in the other formats,
   the literal of each GAP, Wolfram and SymPy file bound to `o3m`.
 - `data/magnetic_groups.json`: one entry for each record, with its `id` (the record's name), `magnetic_type`,
-  `symbol`, `hermann_mauguin` and `node` (section 30.4, a finite group), and `G` and `H` as record names.
+  `symbol`, `hermann_mauguin`, `node` (magnetic type III, a finite group, section 30.4), and `G` and `H` (magnetic type
+  III) as record names.
 - `CONVENTIONS.pdf`.
 - `data/pdf/numbers.json`: the numbers that the PDFs print (section 18).
 - `schema/<format>.schema.json`: the JSON Schema of each format, derived from all its files.
@@ -198,9 +202,9 @@ $`\mathbf{m} \mapsto \theta\, (\det \mathsfit{g})\, P(\mathsfit{g})^{\top} \math
 
 A group $`\mathsf{M}`$ of magnetic type II or III has an antiunitary representative $`\mathsfit{a}`$, named in
 its record. The representative is $`\varTheta`$ in magnetic type II, and in magnetic type III the antiunitary
-element over the element of least index of $`\mathsf{G} \setminus \mathsf{H}`$. The field `representative` holds
-the index of that element. Its corepresentations [Wig59, chapter 26] are built from the irreps $`\Lambda`$ of
-$`\mathsf{H}`$, with their matrices $`D^{\Lambda}(\mathsfit{h})`$ of section 9.
+element over the element of least index of $`\mathsf{G} \setminus \mathsf{H}`$. In magnetic type III the field
+`representative` holds the index of that element. Its corepresentations [Wig59, chapter 26] are built from the
+irreps $`\Lambda`$ of $`\mathsf{H}`$, with their matrices $`D^{\Lambda}(\mathsfit{h})`$ of section 9.
 
 The conjugate irrep $`\Lambda^{\mathsfit{a}}`$ of $`\Lambda`$ has the matrices
 $`D^{\Lambda^{\mathsfit{a}}}(\mathsfit{h}) = D^{\Lambda}(\mathsfit{a}\mathsfit{h}\mathsfit{a}^{-1})^{*}`$, where
@@ -366,7 +370,7 @@ properties are these [GEE+19, EPTE25]:
 | `aeV2` | `polar-1`, `axial-2` | $`\chi`$ | the linear magnetoelectric effect | 58 |
 | `aV2` | `polar-2`, `axial-1` | $`\chi`$ | the electrotoroidic effect, the spontaneous Nernst and Ettingshausen effects | 58 |
 | `aeV[V2]` | `piezoelectric` | $`\chi \otimes \det`$ | piezomagnetism, the real part of second-harmonic generation by a magnetic dipole | 66 |
-| `ae[V2]V` | `piezoelectric` | $`\chi \otimes \det`$ | linear magnetoresistance, the magneto-optic Kerr effect | 66 |
+| `ae[V2]V` | `electrogyration` | $`\chi`$ | linear magnetoresistance, the magneto-optic Kerr effect | 66 |
 | `aV[V2]` | `piezoelectric` | $`\chi`$ | the piezotoroidic effect, the imaginary part of second-harmonic generation | 66 |
 | `a[V2]V` | `piezoelectric` | $`\chi`$ | spontaneous gyrotropic birefringence | 66 |
 | `aeV3` | `polar-1`, `axial-2`, `piezoelectric` | $`\chi \otimes \det`$ | the linear magneto-Seebeck and magneto-Peltier effects, the real part of the second-order susceptibility of a magnetic dipole | 69 |
@@ -376,6 +380,10 @@ properties are these [GEE+19, EPTE25]:
 | `aV4` | `polar-2`, `axial-1`, `electrogyration` twice, `photoelastic` | $`\chi`$ | the imaginary part of the third-order susceptibility | 69 |
 | `aV2[V2]` | `electrogyration`, `photoelastic` | $`\chi`$ | the imaginary part of second-harmonic generation induced by an electric field | 69 |
 | `aV[V3]` | `third-harmonic` | $`\chi`$ | the imaginary part of third-harmonic generation | 69 |
+
+Two tensors are read in a space whose indices stand in another order. The symmetric pair of `a[V2]V` is the last
+two indices of `piezoelectric`, and its last index is the first. In `a{V2}[V2]` the antisymmetric pair, an axial
+vector, is the last index of `electrogyration`, and the symmetric pair is its first two.
 
 A group of magnetic type II allows none of these properties, and its record has no such field. A property even
 under time reversal is allowed by $`\mathsf{M}`$ exactly when $`\mathsf{G}`$ allows it (section 13.2).
@@ -580,7 +588,8 @@ in section 35.1, its counts by Haar integrals.
 The field `fusion` of a continuous group (`kind` `"family-law"`) holds the family laws of the products, with
 `corepresentations` (the family ids), `rules`, and `index_symbols`, `index_grammar` and `condition_grammar` as in
 section 10.2. A rule has `a` and `b`, each a `corepresentation` with its `index` where it has one, and `condition`
-and `terms`, each term as in section 37.4.
+and `terms`, each term as in section 37.4. The grammars cover the rules of `fusion`, as in section 10.2, and not the
+indices `3J` and `3n` of `symmetrized_powers` (section 37.4).
 
 The field `clebsch_gordan` of an axial group (`kind` `"family-law"`) has `group`, `corepresentations`, `products`
 and `rules`, the couplings in words. A product has `a`, `b`, `condition` and `couplings`, and a coupling is a
@@ -674,7 +683,8 @@ multiplicity one, and the phase of section 10.3 holds in the cases (b) and (c). 
 - `"crossing-symmetric"`, `"crossing-antisymmetric"`, `"so3-parent-lowest"` and `"so3-parent-complement"`: an
   inherited copy, as in section 10.4.
 - `"row order"`: a copy of the projection rule in the one part of the product.
-- `"exchange-symmetric, row order"`: a copy of the projection rule in the symmetric part.
+- `"exchange-symmetric, row order"` and `"exchange-antisymmetric, row order"`: a copy of the projection rule in the
+  symmetric or the antisymmetric part.
 
 ### 38.2 The field `clebsch_gordan`
 
@@ -759,6 +769,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsfit{C}(\phi)`$ | the rotation by $`\phi`$ about $`z`$, or its class in $`\mathsf{SO(3)}`$ and $`\mathsf{O(3)}`$, the rotations by $`\phi`$ about any axis | 16 |
 | cross. sym., cross. anti. | symmetric and antisymmetric under the crossing: the rule that distinguishes two copies of an irrep or of a corepresentation in a product | 0.1 |
 | $`\mathsf{C_{s}}`$ | the group of one mirror | 2 |
+| $`\mathcal{D}`$ | a corepresentation, in the order of operators | 32.2 |
 | $`\mathcal{D}`$ | the cell: the part of the fundamental domain $`\mathcal{F}`$ in $`\mathsf{SO(3)}`$, one element of every coset of $`\mathsf{G} \cap \mathsf{SO(3)}`$ | 17 |
 | $`D^{(J)}`$ | the irrep of $`\mathsf{SO(3)}`$ of angular momentum $`J`$ | 11 |
 | $`D^{\Gamma}(\mathsfit{g})`$ | the matrix of the irrep $`\Gamma`$ at the element $`\mathsfit{g}`$ | 9 |
@@ -810,6 +821,7 @@ This index lists the common notation of the documents and selected symbols of th
 | irrep | an irrep | 0.1 |
 | $`J`$ | the angular momentum, the degree of the spherical harmonics $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$ | 0.1 |
 | $`J_1, J_2`$ | the angular momenta of the two factors of a product, or the indices of their families | 10 |
+| $`K`$ | the complex conjugation | 32.2 |
 | $`k`$ | the index of an element (from 0) | 9 |
 | $`\kappa`$ | the copy index of an irrep or of a corepresentation | 0.1 |
 | $`\Lambda`$ | an irrep of a subgroup | 12 |
@@ -825,6 +837,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mu_1, \mu_2`$ | the partners of the two factors of a product | 10 |
 | $`N`$ | the parameter of an axial family, the number of its rotations about the principal axis | 1 |
 | $`\mathcal{N}`$ | the normalization of a Clebsch–Gordan or subduction block $`\mathcal{E}/\sqrt{\mathcal{N}}`$ | 10 |
+| $`N`$ | the unitary matrix of the representative in the cases (a) and (b), with $`D^{\Lambda}(\mathsfit{h})^{\top} N = N\, D^{\Lambda^{\mathsfit{a}}}(\mathsfit{h})^{\top}`$ | 32.2 |
 | $`n`$ | the number of elements of a class, before its symbol, such as the 8 of $`\mathsfit{8C_3}`$ | 5 |
 | $`n`$ | the index of a family of irreps, with $`n`$ and $`n'`$ the indices of the two factors of a product | 16 |
 | name | a tensor property odd under time reversal, by its Jahn symbol | 35 |
@@ -863,6 +876,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`t`$ | the variable of the generating functions | 14 |
 | $`\mathsf{T_{d}}`$ | the symmetries of the tetrahedron | 3 |
 | $`\mathsf{T_{h}}`$ | $`\mathsf{T}`$ with the inversion | 3 |
+| $`\theta`$ | the sign of an element of the parent: $`+1`$ when it is unitary, $`-1`$ when it is antiunitary | 30.1 |
 | $`\varTheta`$ | time reversal | 30.1 |
 | type | the magnetic type of a subgroup, I, II or III | 36 |
 | $`U`$ | the unitary part of the matrix of the representative in a corepresentation, $`\mathcal{D}(\mathsfit{a}) = UK`$, with $`U_1`$ and $`U_2`$ those of two factors | 38 |

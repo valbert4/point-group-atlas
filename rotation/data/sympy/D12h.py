@@ -13215,8 +13215,13 @@ o3t = {
         'allowed_properties': [
             {
                 'jahn': 'e[V2]V',
-                'properties': ['electrogyration', 'second-harmonic generation by a magnetic dipole'],
+                'properties': ['electrogyration'],
                 'spaces': ['electrogyration']
+            },
+            {
+                'jahn': 'eV[V2]',
+                'properties': ['the imaginary part of second-harmonic generation by a magnetic dipole'],
+                'spaces': ['piezoelectric']
             }
         ],
         'alternative_names': [],

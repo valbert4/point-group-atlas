@@ -2,8 +2,9 @@
 
 This document defines the fields of the records of the double point groups, the closed subgroups of
 $`\mathsf{Pin^{-}(3)}`$ up to conjugacy. It continues the conventions of the point groups
-(`rotation/CONVENTIONS.md`). The files of conventions are numbered as one: sections 0 to 19 are in that file,
-sections 20 to 29 in this one and sections 30 to 39 in `magnetic/CONVENTIONS.md`. It cites the sections of the
+(`rotation/CONVENTIONS.md`). The files of conventions are numbered as one: sections 0 to 19 are in that file and
+sections 20 to 29 in this one. Sections 30 to 38 are in `magnetic/CONVENTIONS.md` and sections 40 to 49 in
+`magnetic-double/CONVENTIONS.md`. It cites the sections of the
 conventions of the point groups by number and uses their notation, adding half-integer $`J`$ (section 25.1) and the
 tags of the spinor irreps (section 23.2). Its index of notation lists the notation of the documents of this
 catalogue, each symbol with the section that defines it. A record of this catalogue repeats no value that a record of
@@ -443,7 +444,7 @@ Time reversal $`\varTheta`$ acts on the kets of half-integer $`J`$ as
 $`\varTheta \bigl\lvert{}^{J}_{\,m}\bigr\rangle = (-1)^{J-m} \bigl\lvert{}^{J}_{\,-m}\bigr\rangle`$, an antiunitary map with
 $`\varTheta^2 = -1`$. It replaces each coefficient $`e_m`$ of section 14 by $`(-1)^{J+m}`$ times the conjugate of $`e_{-m}`$.
 With $`\varTheta`$ adjoined to the preimage, a spinor irrep $`\Lambda`$ of indicator $`\nu_{\mathrm{FS}} = -1`$, 1 or 0 falls in the case
-(a), (b) or (c) of section 32.2. Every block of the bases at half-integer $`J`$, in the records and in the files, is
+(a), (b) or (c) of section 42.1. Every block of the bases at half-integer $`J`$, in the records and in the files, is
 adapted to time reversal by its case:
 
 - Case (a): $`\varTheta v_\mu = \sum_\nu v_\nu N_{\nu,\mu}`$. In a finite preimage the matrix $`N`$ is $`\sqrt{d}`$ times the block of

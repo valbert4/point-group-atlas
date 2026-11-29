@@ -1,5 +1,5 @@
 """The magnetic point groups: the closed subgroups of O(3)1' up to conjugacy
-(magnetic/CONVENTIONS.md, sections 30 to 39), and their preimages and sections in Pin-(3)1'
+(magnetic/CONVENTIONS.md, sections 30 to 38), and their preimages and sections in Pin-(3)1'
 (magnetic-double/, sections 40 to 49).
 
 A group M of magnetic type II is G1', a point group G with time reversal; one of magnetic type III

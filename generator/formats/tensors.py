@@ -20,10 +20,6 @@ SPACE_NAMES = {"elastic": "elastic stiffness tensors", "piezoelectric": "piezoel
 COORDINATE = {"elastic": "c_{%s}", "piezoelectric": "d_{%s}",
               "electrogyration": r"\mathnormal{g}_{%s}", "photoelastic": "p_{%s}",
               "third-harmonic": r"\chi^{(3)}_{%s}"}
-# The spaces whose table of isotypic components lists the invariant tensors only (the block of
-# the trivial irrep): the forms of the gyration tensors, of the axial tensors of rank 3, of the
-# electrogyration, photoelastic and third-harmonic tensors.
-INVARIANT_ONLY = ("axial-2", "axial-3", "electrogyration", "photoelastic", "third-harmonic")
 # The Jahn symbols of the spaces (\jahn): V a polar vector, e an axial factor, a power the number
 # of factors, brackets their symmetrized product.
 JAHN = {"polar-0": "V^{0}", "polar-1": "V", "polar-2": "[V^{2}]", "polar-3": "[V^{3}]",
@@ -229,17 +225,11 @@ def section_isotypic(D):
           r"$\mathnormal{g}_{11}, \dots, \mathnormal{g}_{63}$, "
           r"$p_{11}, \dots, p_{66}$ or $\chi^{(3)}_{1111}, \dots, \chi^{(3)}_{3333}$ "
           r"(CONVENTIONS.pdf, section 13). Each coordinate stands for the tensor with that "
-          r"coordinate 1 and every other coordinate 0. The symmetric axial tensors of ranks 2 and "
-          r"3, the electrogyration and photoelastic tensors and the third-harmonic "
-          r"susceptibilities have only the trivial irrep's row, where they contain that irrep. "
-          r"The general polar tensors of rank 4 have none.", 3)
+          r"coordinate 1 and every other coordinate 0. Every space has a row for each irrep that "
+          r"it contains, except the general polar tensors of rank 4, which have none.", 3)
     rows = []
-    # the trivial irrep, that of the scalars
-    trivial = next(s for s in ct["spaces"] if s["id"] == "polar-0")["blocks"][0]["irrep"]
     for s in ct["spaces"]:
         for b in s.get("blocks", []):
-            if s["id"] in INVARIANT_ONLY and b["irrep"] != trivial:
-                continue
             basis = [basis_vector(D, s, p) for p in b["basis"]]
             rows.append((jahn(s), D.irrep_id(b["irrep"]), b["multiplicity"], b["dim"],
                          field_name(b["field"]), basis))

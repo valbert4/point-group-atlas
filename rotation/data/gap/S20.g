@@ -8274,12 +8274,19 @@ o3t := rec(
       ),
       rec(
         ("jahn") := "e[V2]V",
-        ("properties") := [ "electrogyration", "second-harmonic generation by a magnetic dipole" ],
+        ("properties") := [ "electrogyration" ],
         ("spaces") := [ "electrogyration" ]
       ),
       rec(
+        ("jahn") := "eV[V2]",
+        ("properties") := [ "the imaginary part of second-harmonic generation by a magnetic dipole" ],
+        ("spaces") := [ "piezoelectric" ]
+      ),
+      rec(
         ("jahn") := "e[V3]",
-        ("properties") := [ "the second-order susceptibility of a magnetic dipole without dispersion" ],
+        ("properties") := [
+          "the imaginary part of the second-order susceptibility of a magnetic dipole without dispersion"
+        ],
         ("spaces") := [ "axial-3" ]
       )
     ],

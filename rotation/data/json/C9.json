@@ -16638,8 +16638,8 @@
         "properties": [
           "piezoelectricity",
           "the Pockels effect",
-          "second-harmonic generation",
-          "optical rectification",
+          "the real part of second-harmonic generation",
+          "the real part of optical rectification",
           "the second-order magnetoelectric effect"
         ],
         "spaces": [
@@ -16649,7 +16649,7 @@
       {
         "jahn": "[V3]",
         "properties": [
-          "the second-order susceptibility without dispersion"
+          "the real part of the second-order susceptibility without dispersion"
         ],
         "spaces": [
           "polar-3"
@@ -16658,7 +16658,7 @@
       {
         "jahn": "V3",
         "properties": [
-          "the second-order susceptibility"
+          "the real part of the second-order susceptibility"
         ],
         "spaces": [
           "polar-1",
@@ -16669,17 +16669,25 @@
       {
         "jahn": "e[V2]V",
         "properties": [
-          "electrogyration",
-          "second-harmonic generation by a magnetic dipole"
+          "electrogyration"
         ],
         "spaces": [
           "electrogyration"
         ]
       },
       {
+        "jahn": "eV[V2]",
+        "properties": [
+          "the imaginary part of second-harmonic generation by a magnetic dipole"
+        ],
+        "spaces": [
+          "piezoelectric"
+        ]
+      },
+      {
         "jahn": "e[V3]",
         "properties": [
-          "the second-order susceptibility of a magnetic dipole without dispersion"
+          "the imaginary part of the second-order susceptibility of a magnetic dipole without dispersion"
         ],
         "spaces": [
           "axial-3"

@@ -17338,7 +17338,7 @@ o3md = <|
   "group" -> <|
     "G" -> "double/2D12h#",
     "H" -> "double/2C12h#",
-    "abstract_type" -> "Z_2 x Dih(48)",
+    "abstract_type" -> "Dih(48) x Z_2",
     "centralizer" -> <|"normalizer_index" -> 48, "symbol" -> "2C_i1'"|>,
     "cover_of" -> "magnetic/D12h-C12h#",
     "gap_smallgroup_id" -> {96, 110},

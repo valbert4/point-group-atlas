@@ -127,11 +127,17 @@ def class_linked(stem):
     return r"\href{%s}{$%s$}" % (ROTATION_PDF % stem, L.grp(names.display_symbol(stem)))
 
 
-def hm_magnetic(v):
-    r"""A magnetic Hermann--Mauguin symbol as a formula: m-3m' -> \hmname{m\bar{3}m'}."""
-    return r"$\hmname{%s}$" % re.sub(r"-(\d+)", lambda m: (r"\bar{%s}" if len(m.group(1)) == 1
-                                                           else r"\overline{%s}") % m.group(1),
-                                     str(v).replace("inf", r"\infty "))
+def hm_magnetic(v, stem, grey):
+    r"""A magnetic Hermann--Mauguin symbol as a formula, with the bars of the symbol of the record `stem` of G in
+    volume I (group.hermann_mauguin, group.hm_barred) and the suffix 1' of magnetic type II apart: m-3m' ->
+    \hmname{m\bar{3}m'}, -11' -> \hmname{\bar{1}1'}, -42'm' -> \hmname{\bar{4}2'm'}."""
+    from .group import hermann_mauguin, hm_barred
+    s, suffix = str(v), ""
+    if grey:
+        if not s.endswith("1'"):
+            raise ValueError("the symbol %s of a group of magnetic type II does not end in 1'" % s)
+        s, suffix = s[:-2], "1'"
+    return r"$\hmname{%s%s}$" % (hermann_mauguin(s, hm_barred(stem)), suffix)
 
 
 def rotation_section(stem, title):
@@ -234,8 +240,16 @@ class Doc(L.Document):
     def identification_legend(self, cells, continuous, classes):
         identification_legend(self)
 
+    def outside_images(self):
+        """Whether an image lies outside the catalogue (its record the null outside-the-catalogue)."""
+        return any(not isinstance(v["record"], str) for v in self.stored["group"]["images"].values())
+
     def images_sentence(self):
         """The sentence on the images in the legend of Names and structure."""
+        if self.outside_images():
+            return (r"Each image in the catalogue names the record of its $\grp{O(3)}$-conjugacy class "
+                    r"and the frame that carries that record onto the image, and an image outside it "
+                    r"gives its symbol alone.")
         return (r"Each names the record of its $\grp{O(3)}$-conjugacy class and the frame that "
                 r"carries that record onto the image.")
 
@@ -377,7 +391,7 @@ class Doc(L.Document):
                            self.Gdoc.over_real(pair["id"])))
         out.append(r"A row gives the restriction of $\Gamma$ to $%s$ as a sum of corepresentations "
                    r"(section~\ref{s:irreps}). A corepresentation of $%s$ splits in $%s$ exactly "
-                   r"when its row has more than one term." % (self.sym, grey, self.sym))
+                   r"when the multiplicities of its row sum to more than 1." % (self.sym, grey, self.sym))
         return " ".join(out)
 
     def merged_display(self, column):
@@ -498,7 +512,7 @@ def identification_cell(D, k, v):
         return mlinked(v["symbol"]) + (", index %d in the normalizer" % v["normalizer_index"]
                                        if isinstance(v["normalizer_index"], int) else "")
     if k == "hermann_mauguin":
-        return hm_magnetic(v)
+        return hm_magnetic(v, D.G, D.grey)
     if k == "orbifold":
         return r"%s of %s, %s of %s" % (
             orbifold_cell(follow(follow(v["G"])["symbol"])), rotation_linked(D.G),
@@ -625,10 +639,12 @@ def section_corep_matrices(D):
         r"$D^{\Lambda}(h)^{\top}$ of the matrices of its irreps $\Lambda$ (%s). The "
         r"representative %s acts by a unitary matrix times the complex conjugation $K$."
         % (rotation_section(D.H, "Representation matrices"), rep))
-    D.w(r"In case (a), $\mathcal{D}(\elt{a}) = NK$. In case (b), $\mathcal{D}(\elt{a}) = \left("
-        r"\begin{smallmatrix} 0 & N \\ -N & 0 \end{smallmatrix}\right) K$. In case (c), "
+    # magnetic type II has no case (b): a vector irrep of a point group is never pseudoreal (section 32.1)
+    D.w(r"In case (a), $\mathcal{D}(\elt{a}) = NK$.%s In case (c), "
         r"$\mathcal{D}(\elt{a}) = \left(\begin{smallmatrix} 0 & "
-        r"D^{\Lambda}(\elt{a}^2)^{\top} \\ 1 & 0 \end{smallmatrix}\right) K$, with no matrix $N$.")
+        r"D^{\Lambda}(\elt{a}^2)^{\top} \\ 1 & 0 \end{smallmatrix}\right) K$, with no matrix $N$." % (
+            "" if D.grey else r" In case (b), $\mathcal{D}(\elt{a}) = \left("
+            r"\begin{smallmatrix} 0 & N \\ -N & 0 \end{smallmatrix}\right) K$."))
     D.w(COMPLEX_CONJUGATE)
     D.w(r"A row is a corepresentation, by its irreps. A row gives its case and its matrix $N$ (a "
         r"dash in case (c)).")
@@ -878,12 +894,14 @@ def blocks_of(D, couplings):
                     for _, _, rows in blocks for _, terms in rows]
                    + [R.visible(x) for _, h, _ in blocks
                       for x in (h if isinstance(h, tuple) else (h,))])
-    blocks = [R.coupling_block(D, p, labels, c, R.SEPARATION_SHORT[c["separation"]], cond,
-                               trivial=False) for p, labels, c, cond in couplings]
+    # an entry may carry a fifth item, the words before its condition (volume IV: the kinds of the factors)
+    blocks = [R.coupling_block(D, x[0], x[1], x[2], R.SEPARATION_SHORT[x[2]["separation"]], x[3],
+                               trivial=False, note=x[4] if len(x) > 4 else "") for x in couplings]
     if width(blocks) <= R.SPLIT_HEADING:
         return blocks
-    split = [R.coupling_block(D, p, labels, c, R.SEPARATION_SHORT[c["separation"]], cond,
-                              split=True, trivial=False) for p, labels, c, cond in couplings]
+    split = [R.coupling_block(D, x[0], x[1], x[2], R.SEPARATION_SHORT[x[2]["separation"]], x[3],
+                              split=True, trivial=False, note=x[4] if len(x) > 4 else "")
+             for x in couplings]
     rows = sum(len(r) + (len(h) if isinstance(h, tuple) else 1) for _, h, r in split)
     if width(split) <= R.SPLIT_HEADING and rows >= 2 * SNAKE_MIN_ROWS:
         return split
@@ -1063,9 +1081,15 @@ def section_invariants(D):
     under it (CONVENTIONS.md section 35.1)."""
     inv = D.stored["invariants"]
     D.section("Invariants", "sections 31.2 and 35.1")
-    D.w(r"The invariant polynomials of $%s$ in one vector of a kind are those of its image of "
-        r"that kind (section~\ref{s:identification}), in the section Invariant polynomials of the "
-        r"image's document (\texttt{rings})." % D.sym)
+    if D.outside_images():
+        D.w(r"The invariant polynomials of $%s$ in one vector of a kind are those of its image of "
+            r"that kind (section~\ref{s:identification}). The document of an image in the catalogue "
+            r"sets them in its section Invariant polynomials (\texttt{rings}), and the catalogue has no "
+            r"document of an image outside it." % D.sym)
+    else:
+        D.w(r"The invariant polynomials of $%s$ in one vector of a kind are those of its image of "
+            r"that kind (section~\ref{s:identification}), in the section Invariant polynomials of the "
+            r"image's document (\texttt{rings})." % D.sym)
     tv = inv["two_vectors"]
     counts = {(c["a"], c["b"]): c["count"] for c in tv["counts"]}
     top = max(a for a, _ in counts)

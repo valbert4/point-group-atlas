@@ -9626,7 +9626,7 @@
   "group": {
     "G": "double/2D6h#",
     "H": "double/2C6h#",
-    "abstract_type": "Z_2 x Dih(24)",
+    "abstract_type": "Dih(24) x Z_2",
     "centralizer": {
       "normalizer_index": 24,
       "symbol": "2C_i1'"

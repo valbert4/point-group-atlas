@@ -2590,7 +2590,7 @@ o3md = {
         'rules': [
             "D^(J1) (x) D^(j2) = sum_{j=|J1-j2|}^{J1+j2} D^(j) and D^(j1) (x) D^(j2) = sum_{J=|j1-j2|}^{j1+j2} D^(J), each once; the table lists the blocks of volume II's SU(2) table with a spinor factor, j1 <= j2 <= 10, in its order (the field clebsch_gordan of volume II's record SU2, one file per 2j1)",
             "every coupling is volume II's Condon-Shortley block C with the phase 1 when the integer J among j1, j2 and j is even and i when it is odd: <j1 -m1 j2 -m2 | j -M> = (-1)^(j1+j2-j) <j1 m1 j2 m2 | j M> gives (N1 (x) N2) C = (-1)^J C N, N = (-1)^(j+m) on the spinor kets (U_Theta, CONVENTIONS.md 41.1) and (-1)^m on the vector kets, in the row of m and the column of -m",
-            "O(3)1' only: the coefficients do not depend on the parities; the table lists p1 = p2 = +1, and c has the parity p1 p2"
+            "2O(3)1' only: the coefficients do not depend on the parities; the table lists the blocks of SU(2), whose labels carry no parity, and c has the parity p1 p2"
         ],
         'twoJ_max_tabulated': 20
     },

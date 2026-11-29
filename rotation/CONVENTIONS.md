@@ -2,8 +2,9 @@
 
 This document defines the fields of the data of the point groups and, in section 0, the notation common to
 their documents. The file `double/CONVENTIONS.md` (sections 20 to 29) defines the fields of the data of the
-double point groups and its additions to the notation. The file `magnetic/CONVENTIONS.md` (sections 30 to 39)
-defines the fields of the data of the magnetic point groups and its additions to the notation. The index of
+double point groups and its additions to the notation. The file `magnetic/CONVENTIONS.md` (sections 30 to 38)
+defines the fields of the data of the magnetic point groups and its additions to the notation. The file
+`magnetic-double/CONVENTIONS.md` (sections 40 to 49) defines those of the magnetic double point groups. The index of
 notation lists the common notation and selected symbols of the sections, each with the section that defines it.
 The records, the schemas and the LaTeX files refer to the sections by number.
 
@@ -1062,10 +1063,13 @@ An absent datum is the structured null `{"reason": R, "value": null}`, with `rea
   when not tabulated in the cited work.
 - `one-class-under-the-rotations`: the `hands` of a figure whose copies the rotations of the group keep in one
   class (section 12.6).
+- `outside-the-catalogue`: the record of a group that no catalogue holds, such as an image of axial order above 12
+  (section 31.2) or a class of subgroups without a record (sections 36 and 48).
 
-A bare `null` states a fact and occurs only in `conjugate_of` (the irrep is self-conjugate), `pair_label` (not half
-of a complex pair), `operation.sense` (no sense), `operation.axis_index` (no axis), `alternative_names[].source` (a
-name of the Schoenflies system, section 2.2) and, in `point_groups.json`, `order`, `family` and `N` (section 15.2). In the `subgroup_classes` of `O3` (section 16.1),
+A bare `null` states a fact and occurs only in a few fields. These are `conjugate_of` (the irrep is
+self-conjugate), `pair_label` (not half of a complex pair), `operation.sense` (no sense), `operation.axis_index` (no
+axis) and `alternative_names[].source` (a name of the Schoenflies system, section 2.2). In `point_groups.json` they
+are `order`, `family` and `N` (section 15.2). In the `subgroup_classes` of `O3` (section 16.1),
 `order`, `family` and `N` of a `subgroup` are bare nulls as in `point_groups.json`, and so is the `class_size` of
 a class that is not normal.
 
@@ -1900,7 +1904,9 @@ $`\mathsf{C_{\infty}}`$ and $`\mathsf{C_{\infty v}}`$, $`r^2`$ and $`x^2 + y^2 -
 The field `allowed_properties` (section 2.2) lists the time-even tensor properties [GEE+19, EPTE25] allowed by $`\mathsf{G}`$
 and forbidden by some point group. The tensor of a property is a space of `cartesian_tensors` or a sum of them,
 named by its Jahn symbol (braces an antisymmetrized product). The group $`\mathsf{G}`$ allows the property when one of
-these spaces carries its trivial irrep. The last column counts the 32 crystallographic classes that allow it:
+these spaces carries its trivial irrep. For $`\mathrm{eV[V^{2}]}`$ the space is that of the tensor without its axial
+factor e, which multiplies each component by $`\det \mathsfit{g}`$, so $`\mathsf{G}`$ allows it when `piezoelectric`
+carries the irrep `determinant_character`. The last column counts the 32 crystallographic classes that allow it:
 
 | Jahn symbol | O(3) content | spaces | properties | classes |
 |---|---|---|---|---|
@@ -1908,11 +1914,12 @@ these spaces carries its trivial irrep. The last column counts the 32 crystallog
 | $`\mathrm{eV}`$ | $`D^{(1,+)}`$ | `axial-1` | ferroaxial order, the antisymmetric parts of the Seebeck and Peltier tensors | 13 |
 | $`\mathrm{e[V^{2}]}`$ | $`D^{(0,-)} \oplus D^{(2,-)}`$ | `axial-2` | optical activity | 15 |
 | $`\mathrm{\{V^{2}\}V}`$ | $`D^{(0,-)} \oplus D^{(1,-)} \oplus D^{(2,-)}`$ | `polar-1`, `axial-2` | the dielectric tensor to first order in the wave vector | 18 |
-| $`\mathrm{V[V^{2}]}`$ | $`2D^{(1,-)} \oplus D^{(2,-)} \oplus D^{(3,-)}`$ | `piezoelectric` | piezoelectricity, the Pockels effect, second-harmonic generation, optical rectification, the second-order magnetoelectric effect | 20 |
-| $`\mathrm{[V^{3}]}`$ | $`D^{(1,-)} \oplus D^{(3,-)}`$ | `polar-3` | the second-order susceptibility without dispersion | 18 |
-| $`\mathrm{V^{3}}`$ | $`D^{(0,-)} \oplus 3D^{(1,-)} \oplus 2D^{(2,-)} \oplus D^{(3,-)}`$ | `polar-1`, `axial-2`, `piezoelectric` | the second-order susceptibility | 21 |
-| $`\mathrm{e[V^{2}]V}`$ | $`2D^{(1,+)} \oplus D^{(2,+)} \oplus D^{(3,+)}`$ | `electrogyration` | electrogyration, second-harmonic generation by a magnetic dipole | 29 |
-| $`\mathrm{e[V^{3}]}`$ | $`D^{(1,+)} \oplus D^{(3,+)}`$ | `axial-3` | the second-order susceptibility of a magnetic dipole without dispersion | 21 |
+| $`\mathrm{V[V^{2}]}`$ | $`2D^{(1,-)} \oplus D^{(2,-)} \oplus D^{(3,-)}`$ | `piezoelectric` | piezoelectricity, the Pockels effect, the real part of second-harmonic generation, the real part of optical rectification, the second-order magnetoelectric effect | 20 |
+| $`\mathrm{[V^{3}]}`$ | $`D^{(1,-)} \oplus D^{(3,-)}`$ | `polar-3` | the real part of the second-order susceptibility without dispersion | 18 |
+| $`\mathrm{V^{3}}`$ | $`D^{(0,-)} \oplus 3D^{(1,-)} \oplus 2D^{(2,-)} \oplus D^{(3,-)}`$ | `polar-1`, `axial-2`, `piezoelectric` | the real part of the second-order susceptibility | 21 |
+| $`\mathrm{e[V^{2}]V}`$ | $`2D^{(1,+)} \oplus D^{(2,+)} \oplus D^{(3,+)}`$ | `electrogyration` | electrogyration | 29 |
+| $`\mathrm{eV[V^{2}]}`$ | $`2D^{(1,+)} \oplus D^{(2,+)} \oplus D^{(3,+)}`$ | `piezoelectric` | the imaginary part of second-harmonic generation by a magnetic dipole | 29 |
+| $`\mathrm{e[V^{3}]}`$ | $`D^{(1,+)} \oplus D^{(3,+)}`$ | `axial-3` | the imaginary part of the second-order susceptibility of a magnetic dipole without dispersion | 21 |
 
 Every other time-even property of these works is allowed in every point group: its tensor carries $`D^{(0,+)}`$.
 These properties include the dielectric and magnetic susceptibilities, the conductivities and the elastic,

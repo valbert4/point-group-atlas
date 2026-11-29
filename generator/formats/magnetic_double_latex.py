@@ -218,7 +218,7 @@ def section_identification(D):
             elif k in ("normalizer", "centralizer"):
                 cell = group_cells(v, k)
             elif k == "hermann_mauguin":
-                cell = r"$\dmark%s$" % ML.hm_magnetic(v[2:])[1:-1]
+                cell = r"$\dmark%s$" % ML.hm_magnetic(v[2:], D.Gstem, D.grey)[1:-1]
             rows.append((k, cell))
         if rows:
             cells.append(rows)
@@ -238,9 +238,10 @@ def section_identification(D):
         out.append(r"The field \texttt{magnetic\symbol{95}type} is III, so $%s$ contains the elements of $%s$ and the "
                    r"products of time reversal $\varTheta$ with the other elements of $%s$ (CONVENTIONS.pdf, "
                    r"section 40.1)." % (D.sym, D.H2sym, D.G2sym))
-    out.append(r"The field \texttt{cover\symbol{95}of} names the magnetic group %s that it covers, and \texttt{G}%s "
-               r"name the preimages of its groups (CONVENTIONS.pdf, section 40.4)." % (
-                   magnetic_linked(D.M), "" if D.grey else r" and \texttt{H}"))
+    out.append(r"The field \texttt{cover\symbol{95}of} names the magnetic group %s that it covers, and %s "
+               r"(CONVENTIONS.pdf, section 40.4)." % (
+                   magnetic_linked(D.M), r"\texttt{G} names the preimage of its group" if D.grey
+                   else r"\texttt{G} and \texttt{H} name the preimages of its groups"))
     out.append(r"The fields \texttt{normalizer} and \texttt{centralizer} are taken in $%s$." % PARENT)
     out.append(r"An element of $%s$ acts on vectors, tensors and the functions of the directions as its image in $%s$ "
                r"does (CONVENTIONS.pdf, section 40.5). The document of %s sets its images, tensor properties, "
@@ -248,12 +249,20 @@ def section_identification(D):
     D.w(" ".join(out))
 
 
+def symbol_linked(symbol):
+    """A group of this catalogue by its symbol, linked to the document of its record when the catalogue holds one, as
+    volumes II and III link their normalizers: 2D_6h1' -> 2D6h-1p, 2C_i1' -> 2S2-1p, 2O(3)1' -> 2O3-1p."""
+    stem = "2" + ML.stem_of(symbol[1:]) if symbol.startswith("2") else ML.stem_of(symbol)
+    return own_linked(stem, symbol)
+
+
 def group_cells(v, key):
-    """The cell of a normalizer or a centralizer: its symbol, with its index (in the normalizer) when finite."""
+    """The cell of a normalizer or a centralizer: its symbol, linked to its document, with its index (in the normalizer)
+    when finite."""
     if key == "normalizer":
-        return "$%s$" % msym(v["symbol"]) + (", index %d" % v["index"] if isinstance(v["index"], int) else "")
-    return "$%s$" % msym(v["symbol"]) + (", index %d in the normalizer" % v["normalizer_index"]
-                                        if isinstance(v["normalizer_index"], int) else "")
+        return symbol_linked(v["symbol"]) + (", index %d" % v["index"] if isinstance(v["index"], int) else "")
+    return symbol_linked(v["symbol"]) + (", index %d in the normalizer" % v["normalizer_index"]
+                                         if isinstance(v["normalizer_index"], int) else "")
 
 
 def section_identification_of_section(D):
@@ -264,8 +273,8 @@ def section_identification_of_section(D):
              ("section_of", own_linked(target(g["section_of"])[1], "2" + D.M3["group"]["symbol"]))],
             [("normalizer", group_cells(g["normalizer"], "normalizer")),
              ("centralizer", group_cells(g["centralizer"], "centralizer"))],
-            [("hermann_mauguin", ML.hm_magnetic(g["hermann_mauguin"].rstrip("b")) + (
-                r"\,b" if g["hermann_mauguin"].endswith("b") else ""))]]
+            [("hermann_mauguin", ML.hm_magnetic(g["hermann_mauguin"].rstrip("b"), D.Gstem, False)[:-1] + (
+                r"\secondclass$" if g["hermann_mauguin"].endswith("b") else "$"))]]
     D.w(r"{\small%s\begin{longtable}{@{}ll@{}}\toprule" % SNAKE_OFF)
     for i, theme in enumerate(rows):
         if i:
@@ -410,9 +419,7 @@ def section_irreps(D):
            + r"A row gives its dimension $d$, its Frobenius--Schur indicator $\fsind$, its reality and its complex "
              r"conjugate (conjugate, a dash for the others), as in that section."]
     if symbols:
-        out.append(D.define("head.bilbao", "irrep.alias.gamma")
-                   + r"Bilbao is the irrep's symbol $\Gamma_n$ in the double point group tables of [EBW+17] "
-                     r"(CONVENTIONS.pdf, section 23.4).")
+        out.append(D.define("head.bilbao", "irrep.alias.gamma") + R.symbols_clause("section 23.4", spinor=True))
     if D.grey:
         out.append(D.define("head.case.corep", "head.corep")
                    + r"A row also gives the case of $\Lambda$ and the corepresentation that contains it (corep), named "
@@ -441,8 +448,9 @@ def section_irreps(D):
                        "$%s$" % D.irrep_id(ir["conjugate_of"]) if ir["conjugate_of"] else "---"]
                     + ([] if D.grey else ["$%s$" % (("%+d" % iota) if iota else "0")])
                     + ["(%s)" % c["case"], "$%s$" % D.corep_label(c)])
-    D.w(r"{\small%s\begin{longtable}{@{}l%s@{}}\toprule" % (snake_mark(6.0, labels_width(rows, 6.0)),
-                                                           "l" * (len(head) - 1)))
+    # the numeric columns d, nu_FS and iota right-aligned, as volumes I to III set them
+    spec = "".join("r" if h in (r"$d$", r"$\fsind$", r"$\iota$") else "l" for h in head[1:])
+    D.w(r"{\small%s\begin{longtable}{@{}l%s@{}}\toprule" % (snake_mark(6.0, labels_width(rows, 6.0)), spec))
     D.w(" & ".join(rows[0]) + r"\\\midrule\endhead")
     for r in rows[1:]:
         D.w(" & ".join(r) + r"\\")
@@ -547,9 +555,10 @@ def section_corep_matrices(D):
     if D.section_record:
         return
     D.section("Corepresentation matrices", "sections 23.3 and 42.2")
-    rep = (r"$\elt{a} = \varTheta$" if D.grey else r"the antiunitary representative $\elt{a}$ of section~\ref{s:elements}")
+    rep = (r"The representative $\elt{a} = \varTheta$" if D.grey
+           else r"The antiunitary representative $\elt{a}$ of section~\ref{s:elements}")
     D.w(r"A unitary element $h$ acts in a spinor corepresentation $\mathcal{D}$ by the transposes "
-        r"$D^{\Lambda}(h)^{\top}$ of the matrices of its irreps $\Lambda$ (%s). The representative %s acts by a unitary "
+        r"$D^{\Lambda}(h)^{\top}$ of the matrices of its irreps $\Lambda$ (%s). %s acts by a unitary "
         r"matrix times the complex conjugation $K$." % (section_of(D.H2, "Representation matrices"), rep))
     a2 = (r"$\elt{a}^2 = \elt{\barred{E}}$, so that $D^{\Lambda}(\elt{a}^2)^{\top} = -1$" if D.grey else
           r"$\elt{a}^2$ the square of section~\ref{s:elements}")
@@ -780,7 +789,7 @@ def section_subgroups(D):
         + (gray_letter(D, group=D.sym, uses=r" The table uses the same letters." if drawn else "") if letter else "")
         + r" A class of subgroups that contains $\elt{\barred{E}}$ is the preimage of a class of subgroups of %s, and any "
           r"other is a class of sections over one (CONVENTIONS.pdf, section 48). The table lists the classes by order, "
-          r"a preimage before the sections over its class. " % magnetic_linked(D.M)
+          r"then in the order of the classes of subgroups of $%s$ that they lie over. " % (magnetic_linked(D.M), D.Msym)
         + D.define("head.subgroup", "head.magnetic.type", "head.order", "head.conjugates", "head.normal")
         + row_gives("the representative of a class of subgroups", "in the class", "the representative",
                     "its magnetic type (type), ")
@@ -829,9 +838,9 @@ def section_splitting(D):
     D.section("Descent of symmetry", "sections 33.1, 42.1 and 44.1")
     grey = L.grp("2" + names.schoenflies_of(D.Gstem))[:-1] + "1'}"
     D.w(r"A row is a spinor corepresentation of $%s$ (CONVENTIONS.pdf, section 42.1): a pseudoreal spinor irrep of %s, "
-        r"a real one taken twice, or a complex pair, labeled by its first irrep. A row gives its restriction to $%s$ as a "
+        r"a real one taken twice, or a complex pair, named by its irreps. A row gives its restriction to $%s$ as a "
         r"sum of spinor corepresentations (section~\ref{s:irreps}). A corepresentation of $%s$ splits in $%s$ exactly "
-        r"when its row has more than one term." % (grey, double_linked(D.G2), D.sym, grey, D.sym))
+        r"when the multiplicities of its row sum to more than 1." % (grey, double_linked(D.G2), D.sym, grey, D.sym))
     G2 = {ir["id"]: ir for ir in D.G2rec["character_table"]["irreps"]}
     rows = [["$%s$" % grey, "$%s$" % D.sym]]
     for x in D.stored["splitting"]:
@@ -883,7 +892,10 @@ def section_subduction_parent(D):
         D.w(r"\paragraph{Parity %s.}" % (r"$\ptag{g}$ and $\ptag{u}$ ($p = \pm1$)" if same
                                          else r"$\ptag{%s}$ ($p = %s1$)" % (par, "+" if par == "g" else "-")))
         if same:
-            D.w(r"Every element of $%s$ covers a rotation, so one table gives both parities." % D.H2sym)
+            # volume II's sentence where H has an improper element, whose spinor characters make the tables agree
+            proper = all(it["det"] == 1 for it in D.Hrot["elements"]["items"])
+            D.w(r"Every element of $%s$ covers a rotation, so one table gives both parities." % D.H2sym if proper
+                else r"The two parities give the same table.")
         cols = [c for c in D.coreps if any(r[c["irrep"]] for r in rows)]
         # the fewest parts of the columns, each with the column J, whose estimated widths fit the text
         for n in range(1, len(cols) + 1):

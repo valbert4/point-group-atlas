@@ -931441,7 +931441,7 @@
       {
         "jahn": "V3",
         "properties": [
-          "the second-order susceptibility"
+          "the real part of the second-order susceptibility"
         ],
         "spaces": [
           "polar-1",

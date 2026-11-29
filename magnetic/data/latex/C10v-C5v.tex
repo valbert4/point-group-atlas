@@ -204,14 +204,14 @@ where $\iunit$ is the imaginary unit and $\expe$ is the base of the natural loga
 \texttt{magnetic\symbol{95}type} & III\\
 \texttt{G} & \href{../../../rotation/data/pdf/C10v.pdf}{$\grp{C_{10v}}$}\\
 \texttt{H} & \href{../../../rotation/data/pdf/C5v.pdf}{$\grp{C_{5v}}$}, index 2\\
-\texttt{antiunitary\symbol{95}character} & $\irr{b}_{1}$\\
+\texttt{antiunitary\symbol{95}character} & $\irr{b}_{2}$\\
 \grouprule{0pt}{\lightrulewidth}
 \texttt{abstract\symbol{95}type} & $\Dih{20}$\\
 \grouprule{0pt}{\lightrulewidth}
 \texttt{images.polar\symbol{95}even} & \href{../../../rotation/data/pdf/C10v.pdf}{$\grp{C_{10v}}$}\\
 \texttt{images.axial\symbol{95}even} & \href{../../../rotation/data/pdf/D10.pdf}{$\grp{D_{10}}$}\\
-\texttt{images.polar\symbol{95}odd} & \href{../../../rotation/data/pdf/D5h.pdf}{$\grp{D_{5h}}$}\\
-\texttt{images.axial\symbol{95}odd} & \href{../../../rotation/data/pdf/D5h.pdf}{$\grp{D_{5h}}$}, frame $\left(\begin{irmatrix}{0.2778em}\sin\tfrac{2\pi}{5} & \tfrac{1}{2}(\goldenratio - 1) & 0\\\tfrac{1}{2}(1 - \goldenratio) & \sin\tfrac{2\pi}{5} & 0\\0 & 0 & 1\end{irmatrix}\right)$\\
+\texttt{images.polar\symbol{95}odd} & \href{../../../rotation/data/pdf/D5h.pdf}{$\grp{D_{5h}}$}, frame $\left(\begin{irmatrix}{0.2778em}\sin\tfrac{2\pi}{5} & \tfrac{1}{2}(\goldenratio - 1) & 0\\\tfrac{1}{2}(1 - \goldenratio) & \sin\tfrac{2\pi}{5} & 0\\0 & 0 & 1\end{irmatrix}\right)$\\
+\texttt{images.axial\symbol{95}odd} & \href{../../../rotation/data/pdf/D5h.pdf}{$\grp{D_{5h}}$}\\
 \texttt{preimage} & \href{../../../magnetic-double/data/pdf/2C10v-C5v.pdf}{$\grp{2C_{10v}}(\grp{C_{5v}})$}\\
 \grouprule{0pt}{\lightrulewidth}
 \texttt{normalizer} & \href{D10h-1p.pdf}{$\grp{D_{10h}1'}$}, index 4\\
@@ -225,14 +225,14 @@ The field \texttt{magnetic\symbol{95}type} is III, so $\grp{C_{10v}}(\grp{C_{5v}
 \needspace{103pt}
 \section{Symmetry operations}\label{s:elements}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.5}{5}, \href{../../CONVENTIONS.pdf\#conv.30.1}{30.1}, \href{../../CONVENTIONS.pdf\#conv.30.3}{30.3} and \href{../../CONVENTIONS.pdf\#conv.32.1}{32.1}.
-\leavevmode\label{n:head.class}A row is a class of $\grp{C_{10v}}$. \label{n:index.element}\label{n:element.g}A row gives the indices $k$ of its elements, as in the section Symmetry operations of the document of \href{../../../rotation/data/pdf/C10v.pdf}{$\grp{C_{10v}}$}. It also gives the sign $\theta = \chi(g)$ of the element of $\grp{C_{10v}}(\grp{C_{5v}})$ over each element $g$ of the class. An element of sign $-1$ is antiunitary, the product $\varTheta g$ of time reversal and an element $g$ of $\grp{C_{10v}}$ outside $\grp{C_{5v}}$. As $\grp{C_{10v}}(\grp{C_{5v}})$ is isomorphic to $\grp{C_{10v}}$, its classes are these, and its elements multiply as those of $\grp{C_{10v}}$ do, with their signs multiplied. The antiunitary representative $\elt{a}$ of the corepresentations (\texttt{representative}) is $\varTheta\elt{C_{10}}$, over the element of index 1. The field \texttt{frame} is the identity, so the elements of the record of $\grp{C_{5v}}$ are those of $\grp{C_{10v}}$ with the same matrices.
+\leavevmode\label{n:head.class}A row is a class of $\grp{C_{10v}}$. \label{n:index.element}\label{n:element.g}A row gives the indices $k$ of its elements, as in the section Symmetry operations of the document of \href{../../../rotation/data/pdf/C10v.pdf}{$\grp{C_{10v}}$}. It also gives the sign $\theta = \chi(g)$ of the element of $\grp{C_{10v}}(\grp{C_{5v}})$ over each element $g$ of the class. An element of sign $-1$ is antiunitary, the product $\varTheta g$ of time reversal and an element $g$ of $\grp{C_{10v}}$ outside $\grp{C_{5v}}$. As $\grp{C_{10v}}(\grp{C_{5v}})$ is isomorphic to $\grp{C_{10v}}$, its classes are these, and its elements multiply as those of $\grp{C_{10v}}$ do, with their signs multiplied. The antiunitary representative $\elt{a}$ of the corepresentations (\texttt{representative}) is $\varTheta\elt{C_{10}}$, over the element of index 1. The field \texttt{frame} is the rotation $F = \begin{pmatrix}\sin\tfrac{2\pi}{5} & \tfrac{1}{2}(1 - \goldenratio) & 0\\\tfrac{1}{2}(\goldenratio - 1) & \sin\tfrac{2\pi}{5} & 0\\0 & 0 & 1\end{pmatrix}$, which carries the elements of the record of $\grp{C_{5v}}$ to their images in $\grp{C_{10v}}$.
 {\small\begin{longtable}{@{}llr@{\hspace{18pt}}llr@{}}\toprule
 class & $k$ & $\theta$ & class & $k$ & $\theta$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
 $\cls{E}$ & 0 & $+1$ & $\cls{2C_{5}^{2}}$ & 7, 8 & $+1$\\*
 $\cls{2C_{10}}$ & 1, 2 & $-1$ & $\cls{C_{2}}$ & 9 & $-1$\\*
-$\cls{2C_{5}}$ & 3, 4 & $+1$ & $\cls{5\sigma_{v}}$ & 10, 11, 12, 13, 14 & $+1$\\*
-$\cls{2C_{10}^{3}}$ & 5, 6 & $-1$ & $\cls{5\sigma_{d}}$ & 15, 16, 17, 18, 19 & $-1$\\
+$\cls{2C_{5}}$ & 3, 4 & $+1$ & $\cls{5\sigma_{v}}$ & 10, 11, 12, 13, 14 & $-1$\\*
+$\cls{2C_{10}^{3}}$ & 5, 6 & $-1$ & $\cls{5\sigma_{d}}$ & 15, 16, 17, 18, 19 & $+1$\\
 \bottomrule\end{longtable}}
 \needspace{171pt}
 \partbox{Representations}
@@ -329,32 +329,32 @@ The diagram shows the conjugacy classes of subgroups, each joined to the classes
 \begin{tikzpicture}[x=1cm, y=1.500cm,
   every node/.style={fill=white, font=\footnotesize, inner xsep=1.5pt, inner ysep=1.2pt, text height=5.6pt, text depth=1.6pt},
   normal/.style={draw, line width=0.4pt}, cover/.style={black!50, line width=0.4pt}]
-\draw[cover] (0.00,0) -- (-0.44,1);
-\draw[cover] (0.00,0) -- (0.71,1);
-\draw[cover] (0.00,0) -- (-2.38,1);
-\draw[cover] (0.00,0) -- (0.54,3);
-\draw[cover] (-0.44,1) -- (-1.04,2);
-\draw[cover] (-0.44,1) -- (0.34,4);
-\draw[cover] (0.71,1) -- (-1.04,2);
-\draw[cover] (0.71,1) -- (1.40,4);
-\draw[cover] (-2.38,1) -- (-1.04,2);
-\draw[cover] (-2.38,1) -- (-1.03,4);
-\draw[cover] (-1.04,2) -- (0.00,5);
-\draw[cover] (0.54,3) -- (0.34,4);
-\draw[cover] (0.54,3) -- (1.40,4);
-\draw[cover] (0.54,3) -- (-1.03,4);
-\draw[cover] (0.34,4) -- (0.00,5);
-\draw[cover] (1.40,4) -- (0.00,5);
-\draw[cover] (-1.03,4) -- (0.00,5);
+\draw[cover] (0.00,0) -- (-2.03,1);
+\draw[cover] (0.00,0) -- (-0.61,1);
+\draw[cover] (0.00,0) -- (-4.05,1);
+\draw[cover] (0.00,0) -- (0.56,3);
+\draw[cover] (-2.03,1) -- (-2.14,2);
+\draw[cover] (-2.03,1) -- (0.41,4);
+\draw[cover] (-0.61,1) -- (-2.14,2);
+\draw[cover] (-0.61,1) -- (1.75,4);
+\draw[cover] (-4.05,1) -- (-2.14,2);
+\draw[cover] (-4.05,1) -- (-1.16,4);
+\draw[cover] (-2.14,2) -- (0.00,5);
+\draw[cover] (0.56,3) -- (0.41,4);
+\draw[cover] (0.56,3) -- (1.75,4);
+\draw[cover] (0.56,3) -- (-1.16,4);
+\draw[cover] (0.41,4) -- (0.00,5);
+\draw[cover] (1.75,4) -- (0.00,5);
+\draw[cover] (-1.16,4) -- (0.00,5);
 \node[normal] (n00) at (0.00,0) {$\grp{C_{1}}$};
-\node[normal] (n01) at (-0.44,1) {$\grp{C_{2}}(\grp{C_{1}})$};
-\node (n02) at (0.71,1) {$\grp{C_{s}}$\,\nconj{5}};
-\node (n03) at (-2.38,1) {$\grp{C_{s}}(\grp{C_{1}})$\,\nconj{5}};
-\node (n04) at (-1.04,2) {$\grp{C_{2v}}(\grp{C_{s}})$\,\nconj{5}};
-\node[normal] (n05) at (0.54,3) {$\grp{C_{5}}$};
-\node[normal] (n06) at (0.34,4) {$\grp{C_{10}}(\grp{C_{5}})$};
-\node[normal] (n07) at (1.40,4) {$\grp{C_{5v}}$};
-\node[normal] (n08) at (-1.03,4) {$\grp{C_{5v}}(\grp{C_{5}})$};
+\node[normal] (n01) at (-2.03,1) {$\grp{C_{2}}(\grp{C_{1}})$};
+\node (n02) at (-0.61,1) {$\grp{C_{s}}(\grp{C_{1}})$\,\nconj{5}};
+\node (n03) at (-4.05,1) {$\grp{C_{s}}$\,\nconj{5}};
+\node (n04) at (-2.14,2) {$\grp{C_{2v}}(\grp{C_{s}})$\,\nconj{5}};
+\node[normal] (n05) at (0.56,3) {$\grp{C_{5}}$};
+\node[normal] (n06) at (0.41,4) {$\grp{C_{10}}(\grp{C_{5}})$};
+\node[normal] (n07) at (1.75,4) {$\grp{C_{5v}}(\grp{C_{5}})$};
+\node[normal] (n08) at (-1.16,4) {$\grp{C_{5v}}$};
 \node[normal] (n09) at (0.00,5) {$\grp{C_{10v}}(\grp{C_{5v}})$};
 \end{tikzpicture}
 \end{center}
@@ -375,14 +375,14 @@ subgrp & type & order & conjugates & normal & normalizer & centralizer\\\midrule
 \needspace{183pt}
 \section{Descent of symmetry}\label{s:subduction}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.12}{12} and \href{../../CONVENTIONS.pdf\#conv.33.1}{33.1}.
-A row is an irrep $\Gamma$ of \href{../../../rotation/data/pdf/C10v.pdf}{$\grp{C_{10v}}$} over $\mathbb{R}$, which is a corepresentation of \href{C10v-1p.pdf}{$\grp{C_{10v}1'}$} (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.32.1}{32.1}). A row gives the restriction of $\Gamma$ to $\grp{C_{10v}}(\grp{C_{5v}})$ as a sum of corepresentations (section~\ref{s:irreps}). A corepresentation of $\grp{C_{10v}1'}$ splits in $\grp{C_{10v}}(\grp{C_{5v}})$ exactly when its row has more than one term.
+A row is an irrep $\Gamma$ of \href{../../../rotation/data/pdf/C10v.pdf}{$\grp{C_{10v}}$} over $\mathbb{R}$, which is a corepresentation of \href{C10v-1p.pdf}{$\grp{C_{10v}1'}$} (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.32.1}{32.1}). A row gives the restriction of $\Gamma$ to $\grp{C_{10v}}(\grp{C_{5v}})$ as a sum of corepresentations (section~\ref{s:irreps}). A corepresentation of $\grp{C_{10v}1'}$ splits in $\grp{C_{10v}}(\grp{C_{5v}})$ exactly when the multiplicities of its row sum to more than 1.
 {\small\begin{longtable}{@{}ll@{\hspace{18pt}}ll@{}}\toprule
 irrep & $\restr{\Gamma}{\grp{C_{10v}}(\grp{C_{5v}})}$ & irrep & $\restr{\Gamma}{\grp{C_{10v}}(\grp{C_{5v}})}$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
 $\irr{a}_{1}$ & $\irr{a}_{1}$ & $\irr{e}_{1}$ & $\irr{e}_{1}$\\*
 $\irr{a}_{2}$ & $\irr{a}_{2}$ & $\irr{e}_{2}$ & $\irr{e}_{2}$\\*
-$\irr{b}_{1}$ & $\irr{a}_{1}$ & $\irr{e}_{3}$ & $\irr{e}_{2}$\\*
-$\irr{b}_{2}$ & $\irr{a}_{2}$ & $\irr{e}_{4}$ & $\irr{e}_{1}$\\
+$\irr{b}_{1}$ & $\irr{a}_{2}$ & $\irr{e}_{3}$ & $\irr{e}_{2}$\\*
+$\irr{b}_{2}$ & $\irr{a}_{1}$ & $\irr{e}_{4}$ & $\irr{e}_{1}$\\
 \bottomrule\end{longtable}}
 \needspace{171pt}
 \partbox{Angular momentum}

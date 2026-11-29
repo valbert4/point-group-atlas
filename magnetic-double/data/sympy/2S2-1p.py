@@ -334,7 +334,7 @@ o3md = {
     'group': {
         'G': 'double/2S2#',
         'abstract_type': 'Z_4 x Z_2',
-        'centralizer': {'normalizer_index': 1, 'symbol': "Pin^-(3)1'"},
+        'centralizer': {'normalizer_index': 1, 'symbol': "2O(3)1'"},
         'cover_of': 'magnetic/S2-1p#',
         'gap_smallgroup_id': [8, 2],
         'hermann_mauguin': "^d-11'",

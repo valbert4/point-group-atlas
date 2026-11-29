@@ -1327,7 +1327,7 @@ TENSORS = (
       "antisymmetrized one",
       "\\jahn{*}*", r"\mathrm{V}", r"\mathrm{V^{#}}", r"\mathrm{[V^{#}]}", r"\mathrm{eV}",
       r"\mathrm{e[V^{#}]}", r"\mathrm{[[V^{#}]^{#}]}", r"\mathrm{V[V^{#}]}",
-      r"\mathrm{[V^{#}]^{#}}", r"\mathrm{e[V^{#}]V}", r"\mathrm{\{V^{#}\}V}",
+      r"\mathrm{[V^{#}]^{#}}", r"\mathrm{e[V^{#}]V}", r"\mathrm{eV[V^{#}]}", r"\mathrm{\{V^{#}\}V}",
       command=r"\jahn[1]{\mathrm{#1}}", arguments="g",
       defined=("part:tensor_spaces", "conv:13"), pattern=r"\jahn{<label:e[V^{2}]>}"),
     S("matrix.elastic", "matrix", "c_{IJ}",
@@ -2363,17 +2363,30 @@ def common_markdown(records=None):
     return "\n".join(out) + "\n\n"
 
 
+# The notations that the conventions use in two senses, one row of the index for each sense (the ids of their records):
+# the cell and a corepresentation, the parameter of an axial family and the matrix N of a corepresentation, the
+# phase of a character and the sign of an element of a magnetic group, the modulus K and the complex conjugation, the
+# variable of the generating functions and the bit t of an element of a magnetic double group, the azimuth of an atom
+# and the half-angle of an arc.
+TWO_SENSES = (frozenset({"set.cell", "matrix.corep"}), frozenset({"index.family.N", "matrix.corep.n"}),
+              frozenset({"angle.theta", "index.timereversal.sign"}),
+              frozenset({"index.modulus.K", "operator.conjugation"}),
+              frozenset({"index.generating.variable", "index.label.t"}),
+              frozenset({"angle.psi", "angle.psi.half"}))
+
+
 def doubled(records=None):
     """The notations that two rows of the index would show alike: {(notation, context): [record
     ids]} of the indexed records with one Notation cell and one context (the role wrapper or
-    script that a record is read in; for a table head, its tables)."""
+    script that a record is read in; for a table head, its tables), but the notations of
+    TWO_SENSES, which the index lists once for each sense."""
     by = {}
     with using(records):
         for r in (RECORDS if records is None else records):
             if indexed(r):
                 where = tuple(sorted(r.defined)) if r.kind == "head" else r.context
                 by.setdefault((displayed(r), where), []).append(r.id)
-    return {k: ids for k, ids in by.items() if len(ids) > 1}
+    return {k: ids for k, ids in by.items() if len(ids) > 1 and frozenset(ids) not in TWO_SENSES}
 
 
 def index_markdown(records=None):

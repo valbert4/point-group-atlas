@@ -269,7 +269,7 @@ def axial(M, coreps, vector, group):
                     rows += [CC.coupling_json(f, e, kappa, sep, E, N, d2) for kappa, (sep, E, N) in enumerate(copies, 1)]
                 products.append({"a": CC.reference(a, ea), "b": CC.reference(b, eb), "condition": cond,
                                  "couplings": rows})
-                words.append(CC.rule_text(M, fam.all, a, b, cond, form, ea, eb, d2))
+                words.append(rule_text(M, fam.all, a, b, cond, form, ea, eb, d2))
     grammar = H.rec["fusion"]
     fusion = {"kind": "family-law", "corepresentations": ids, "rules": fu_rules,
               "condition_grammar": grammar["condition_grammar"], "index_grammar": grammar["index_grammar"],
@@ -277,6 +277,21 @@ def axial(M, coreps, vector, group):
     table = {"kind": "family-law", "group": group, "corepresentations": ids,
              "rules": list(axial_header(fam)) + words, "products": products}
     return fusion, table
+
+
+def factor_kinds(H, a, b):
+    """The kinds of the factors of a product with a spinor factor, in the words of volume II's documents."""
+    return "a vector and a spinor factor" if H.is_spinor(a) != H.is_spinor(b) else "two spinor factors"
+
+
+def rule_text(M, coreps, a, b, cond, form, ea, eb, d2):
+    """volume III's rule in words (continuous_clebsch_gordan.rule_text), the kinds of the factors after the product and
+    before its condition, so that a vector and a spinor family, whose labels are alike, give distinct rules."""
+    head, sep, rest = CC.rule_text(M, coreps, a, b, "always", form, ea, eb, d2).partition(": ")
+    if not sep:
+        raise AssertionError("%s: a rule without its colon" % M.stem)
+    head += ", " + factor_kinds(M.H, a, b) + ("" if cond == "always" else ", " + cond)
+    return head + ": " + rest
 
 
 def axial_header(fam):
@@ -289,8 +304,9 @@ def axial_header(fam):
         us.append("((0, D(a^2)), (1, 0)) on the two irreps of a pair in case (c), D(a^2) = -1 on a spinor pair and +1 "
                   "on a vector pair")
     yield ("e1, e2 and f1, f2: the bases of the two factors in the stored form (the rotation-diagonal basis of volume "
-           "I's section 9 for a vector family, the kets of volume II's section 23.3 for a spinor family, or the two "
-           "irreps of a pair); |1>, |2>: the partners of the result, C = E/sqrt(N) (section 38)")
+           "I's section 9 for a vector family, the kets of volume II's section 26.1 for a spinor family of its section "
+           "29.2, or the two irreps of a pair), the kinds of the factors named after the product (a vector and a spinor "
+           "factor, or two spinor factors); |1>, |2>: the partners of the result, C = E/sqrt(N) (section 38)")
     yield ("every block satisfies (D1(h) (x) D2(h)) C = C D(h) for h in 2H and (U1 (x) U2) C = C* U for the "
            "representative, U = %s; its rows and coefficients are the same at every index pair of its condition"
            % " and ".join(us))
@@ -446,8 +462,8 @@ def spherical_rules(M):
                "(N1 (x) N2) C = (-1)^J C N, N = (-1)^(j+m) on the spinor kets (U_Theta, CONVENTIONS.md 41.1) and "
                "(-1)^m on the vector kets, in the row of m and the column of -m")
     if M.m == "O3-1p":
-        yield ("O(3)1' only: the coefficients do not depend on the parities; the table lists p1 = p2 = +1, and c has "
-               "the parity p1 p2")
+        yield ("2O(3)1' only: the coefficients do not depend on the parities; the table lists the blocks of SU(2), whose "
+               "labels carry no parity, and c has the parity p1 p2")
 
 
 def tables(M, coreps, vector, group):

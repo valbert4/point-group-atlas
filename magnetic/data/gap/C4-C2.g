@@ -173,7 +173,7 @@ o3m := rec(
         ("irrep") := "B",
         ("jahn") := "ae[V2]V",
         ("properties") := [ "linear magnetoresistance", "the magneto-optic Kerr effect" ],
-        ("spaces") := [ "piezoelectric" ]
+        ("spaces") := [ "electrogyration" ]
       ),
       rec(
         ("irrep") := "B",
