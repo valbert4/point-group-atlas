@@ -383,7 +383,8 @@ o3m := rec(
         ("jahn") := "aeV[V2]",
         ("properties") := [
           "piezomagnetism",
-          "the real part of second-harmonic generation by a magnetic dipole"
+          "the real part of second-harmonic generation by a magnetic dipole",
+          "the magnetoelectric effect quadratic in the electric field"
         ],
         ("spaces") := [ "piezoelectric" ]
       ),
@@ -613,6 +614,7 @@ o3m := rec(
       ]
     )
   ),
+  ("level_operators") := [],
   ("orbit_space") := rec(
     ("G") := "rotation/Cinfv#/orbit_space",
     ("H") := "rotation/Cinf#/orbit_space",

@@ -294,8 +294,7 @@ $`\mathsfit{h} \mapsto \mathsfit{a}\mathsfit{h}^{-1}\mathsfit{a}^{-1}`$. Its row
 its entries are their characters. The field `corepresentation_table` holds `classes`, each merged class as a list
 of class ids of $`\mathsf{H}`$ in their order, and `rows`, the irreps of each corepresentation. Its `characters`
 give for each row the character on each merged class, as an exact value (section 8). The corepresentations of the
-58 crystallographic groups of magnetic type III are tabulated in [Cra66], and their double-valued ones in [CW67],
-which also corrects Table VI of [Cra66].
+58 crystallographic groups of magnetic type III are tabulated in [Cra66], and their double-valued ones in [CW67].
 
 ### 33.1 Restrictions
 
@@ -348,6 +347,27 @@ The field `symmetrized_powers` lists the corepresentations in the order of `core
 and the list is empty for a power of dimension 0. The antisymmetrized squares and the symmetrized cubes of the
 irreducible corepresentations of the magnetic point groups are tabulated in [CS72].
 
+### 34.1 Operators inside a level
+
+A level of $`\mathsf{M}`$ is a corepresentation $`\mathcal{D}`$ of dimension $`d \ge 2`$. The Hermitian operators on its
+space form a real representation of $`\mathsf{M}`$, read on $`\mathsf{G}`$ through the isomorphism of section 30.4. Its character is $`\lvert \chi_{\mathcal{D}}(\mathsfit{h})\rvert^{2}`$ at $`\mathsfit{h} \in \mathsf{H}`$
+and $`\chi_{\mathcal{D}}(\mathsfit{g}^{2})`$ at $`\mathsfit{g} \in \mathsf{G} \setminus \mathsf{H}`$, since
+$`(\varTheta\mathsfit{g})^{2} = \mathsfit{g}^{2}`$. The multiplicity of an irrep $`\Gamma`$ of $`\mathsf{G}`$ over
+$`\mathbb{R}`$ in this representation is the number of couplings of the level to a quantity even under time reversal
+that transforms as $`\Gamma`$. A quantity odd under time reversal that transforms as $`\Gamma`$ couples to the level as
+many times as $`\Gamma \otimes \chi`$ occurs in this representation. The trivial irrep occurs once, and a displacement,
+a strain or a field that couples through another irrep splits the level in first order. Where the hypotheses of
+[Bac74, Theorem 3.2] hold, its test of the couplings between the states of a level and their images under an
+antiunitary element agrees with this count.
+
+In magnetic type II a quantity even under time reversal couples to a level through the symmetrized square
+$`[\mathcal{D}^{2}]`$, and one odd under it through the antisymmetrized square $`\{\mathcal{D}^{2}\}`$ (section 13.3).
+Thus only a record of magnetic type III has the field `level_operators`, which lists the levels in the order of
+`corepresentations` and is empty when every corepresentation has dimension 1. Each entry has `corepresentation`, the
+id of the first irrep of the level, and `terms`, the irreps of $`\mathsf{G}`$ over $`\mathbb{R}`$ of its operators in the
+order of the record of $`\mathsf{G}`$. A term has `irrep`, the id of the irrep or of the first irrep of a complex pair,
+and its `multiplicity`.
+
 ## 35. Tensors
 
 A tensor property odd under time reversal has a Jahn symbol with the letter a. The record reads the components of
@@ -369,7 +389,7 @@ properties are these [GEE+19, EPTE25]:
 | `a{V2}` | `axial-1` | $`\chi`$ | the spontaneous Hall, Righi–Leduc and Faraday effects | 31 |
 | `aeV2` | `polar-1`, `axial-2` | $`\chi`$ | the linear magnetoelectric effect | 58 |
 | `aV2` | `polar-2`, `axial-1` | $`\chi`$ | the electrotoroidic effect, the spontaneous Nernst and Ettingshausen effects | 58 |
-| `aeV[V2]` | `piezoelectric` | $`\chi \otimes \det`$ | piezomagnetism, the real part of second-harmonic generation by a magnetic dipole | 66 |
+| `aeV[V2]` | `piezoelectric` | $`\chi \otimes \det`$ | piezomagnetism, the real part of second-harmonic generation by a magnetic dipole, the magnetoelectric effect quadratic in the electric field [Riv09] | 66 |
 | `ae[V2]V` | `electrogyration` | $`\chi`$ | linear magnetoresistance, the magneto-optic Kerr effect | 66 |
 | `aV[V2]` | `piezoelectric` | $`\chi`$ | the piezotoroidic effect, the imaginary part of second-harmonic generation | 66 |
 | `a[V2]V` | `piezoelectric` | $`\chi`$ | spontaneous gyrotropic birefringence | 66 |
@@ -539,12 +559,14 @@ angle.
 
 A term of a decomposition has `corepresentation` (the id of its first family), `multiplicity` and, for a family with
 an index, `index`. This index is a number or a function of the index of the entry, such as `"2n"`. The entries of
-`splitting` and `symmetrized_powers` hold for every index. Those of `splitting` are the families of irreps of
+`splitting`, `symmetrized_powers` and `level_operators` hold for every index. Those of `splitting` are the families of
+irreps of $`\mathsf{G}`$ over $`\mathbb{R}`$, with `irrep` and `index`. Those of `level_operators` (section 34.1) are the
+families of corepresentations with a member of dimension 2 or more, and their terms are families of irreps of
 $`\mathsf{G}`$ over $`\mathbb{R}`$, with `irrep` and `index`. The field `subduction_corepresentations` lists in `g` and
 `u` the terms for each $`J`$ up to `J_max`, and its `rule` states them for every $`J`$, as in section 11.
 
-In $`\mathsf{SO(3)1'}`$, $`\mathsf{O(3)1'}`$ and $`\mathsf{O(3)}(\mathsf{SO(3)})`$, a term of a symmetrized power has
-`index_range` (`symbol`, `from`, `to` and `step`) in place of `index`. The multiplicity $`c_{K}`$ of $`D^{(K)}`$ in the
+In $`\mathsf{SO(3)1'}`$, $`\mathsf{O(3)1'}`$ and $`\mathsf{O(3)}(\mathsf{SO(3)})`$, a term of a symmetrized power or of
+`level_operators` has `index_range` (`symbol`, `from`, `to` and `step`) in place of `index`. The multiplicity $`c_{K}`$ of $`D^{(K)}`$ in the
 symmetrized cube of $`D^{(J)}`$ is the coefficient of $`t^{3J-K}`$ in
 
 ```math
@@ -848,6 +870,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsf{O(3)}`$ | the orthogonal group, $`\mathsf{SO(3)} \cup \mathsfit{i}\,\mathsf{SO(3)}`$, with $`\mathsf{O(2)}`$ the orthogonal group of the plane and $`\mathsf{O(\mathnormal{N})}`$ that of $`N`$ dimensions | 3 |
 | $`\mathsf{O_{h}}`$ | $`\mathsf{O}`$ with the inversion | 3 |
 | $`\omega`$ | the rotation angle of an element | 4 |
+| operators | the irreps of $`\mathsf{G}`$ over $`\mathbb{R}`$ in the Hermitian operators on the space of a level, with their multiplicities | 34.1 |
 | order | the order of a subgroup | 0.1 |
 | $`p`$ | the parity of an irrep of $`\mathsf{O(3)}`$: $`+1`$ ($`\mathrm{g}`$) or $`-1`$ ($`\mathrm{u}`$) | 11 |
 | $`P(\mathsfit{g})`$ | the $`3\times 3`$ matrix of the element $`\mathsfit{g}`$, acting on rows: $`\mathbf{r} \mapsto \mathbf{r}\, P(\mathsfit{g})`$ | 4 |

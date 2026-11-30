@@ -2414,6 +2414,59 @@
     },
     "symbol": "2C_12(C_6)"
   },
+  "level_operators": [
+    {
+      "corepresentation": "1E1h",
+      "terms": [
+        {
+          "irrep": "A",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "B",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "1E5",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "corepresentation": "1E3h",
+      "terms": [
+        {
+          "irrep": "A",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "B",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "1E3",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "corepresentation": "1E5h",
+      "terms": [
+        {
+          "irrep": "A",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "B",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "1E1",
+          "multiplicity": 1
+        }
+      ]
+    }
+  ],
   "monomorphism": {
     "map": [
       0,

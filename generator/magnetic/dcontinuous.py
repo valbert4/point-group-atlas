@@ -824,6 +824,100 @@ def splitting(M, coreps):
     return rows
 
 
+def operators_character(M, entry, n):
+    """{component of 2G: Laurent polynomial in e^(i x)} of the real representation of 2M on the Hermitian operators of
+    the spinor corepresentation of the family at the index n (section 45.1), on which E-bar acts as +1: |chi(h)|^2 on
+    the components of 2H, and on an antiunitary component chi(b^2), b^2 = E-bar x^2 by the law (square_character)."""
+    G = M.G
+    x = M.character(entry, n)
+    out = {}
+    for c in G.components:
+        if c in M.inside:
+            out[c] = CO.times(x[c], CO.conjugate(x[c]))
+        else:
+            out[c] = CO.plus(*[(1, M.square_character(q, n, c)) for q in M.constituents(entry)])
+    return out
+
+
+def decompose_levels(M, x, top=None):
+    """[(first family, index, multiplicity)] of a representation of 2M on which E-bar acts as +1, of the character x on
+    the components of 2G, in the irreps of G over R (the vector families of 2G, a complex pair under its first family):
+    over the instances of index up to `top`, or, without `top`, of an index among the harmonics of x."""
+    G = M.G
+    P = G.rot
+    harmonics = sorted({abs(h) for p in x.values() for h in p})
+    left, out = dict(x), []
+    for fs in CO.real_levels(P):
+        f = fs[0]
+        if not P.indexed(f):
+            indices = (F(0),)
+        elif top is None:
+            indices = sorted({F(h, 2) for h in harmonics if F(h, 2).denominator == 1 and F(h, 2) >= P.least(f)})
+        else:
+            indices = [F(k) for k in range(P.least(f), int(top) + 1)]
+        for n in indices:
+            parts = [G.chi(q, n) for q in fs]
+            y = {c: CO.plus(*[(1, p[c]) for p in parts]) for c in G.components}
+            norm = G.integral({c: CO.times(y[c], CO.conjugate(y[c])) for c in G.components})
+            mult = G.integral({c: CO.times(x[c], CO.conjugate(y[c])) for c in G.components})
+            if not (mult.is_rational() and norm.is_rational()):
+                raise AssertionError("%s: a count %r" % (M.stem, mult))
+            mult = mult.as_fraction() / norm.as_fraction()
+            if mult.denominator != 1 or mult < 0:
+                raise AssertionError("%s: a count %s" % (M.stem, mult))
+            if mult:
+                out.append((f, n if P.indexed(f) else None, int(mult)))
+                left = {c: CO.plus((1, left[c]), (-mult, y[c])) for c in G.components}
+    if any(left[c] for c in G.components):
+        raise AssertionError("%s: the operators of a level do not add up" % M.stem)
+    return out
+
+
+def level_operators(M, coreps):
+    """level_operators of a group of magnetic type III (sections 45.1 and 49.4): for each family of spinor
+    corepresentations with an instance of dimension 2 or more, the irreps of G over R of the Hermitian operators on its
+    space, as functions of its index, decomposed at the large index and confirmed for every index up to INDEX_LAST;
+    in 2O(3)(SO(3)) the instances D^(K,(-1)^K), K = 0, 1, ..., 2j, two ranges of K of step 2, confirmed for j up to
+    7/2.  Each instance must hold the trivial irrep once."""
+    G, H = M.G, M.H
+    P = G.rot
+    trivial = CO.unit_family(P.trivial())[0]
+    rows = []
+    for entry in coreps:
+        f, case = entry[0], entry[1]
+        width = 2 if case in ("b", "c") else 1
+        if not any(width * H.dim(f, n) >= 2 for n in H.indices(f, INDEX_LAST)):
+            continue
+        row = {"corepresentation": f, "index": H.symbol(f)}
+        if H.spherical:
+            if "Dg" not in P.ids:
+                raise AssertionError("%s: the families of a spherical G" % M.stem)
+            row["terms"] = [
+                {"irrep": "Dg", "index_range": {"from": "0", "step": 2, "symbol": "K", "to": "2j-1"}, "multiplicity": 1},
+                {"irrep": "Du", "index_range": {"from": "1", "step": 2, "symbol": "K", "to": "2j"}, "multiplicity": 1}]
+            for tj in range(1, 9, 2):
+                j = F(tj, 2)
+                got = {(g, k): mult for g, k, mult in decompose_levels(M, operators_character(M, entry, j), tj)}
+                want = {("Dg" if K % 2 == 0 else "Du", F(K)): 1 for K in range(tj + 1)}
+                if got != want:
+                    raise AssertionError("%s: the operators of %s at j = %s: %s" % (M.stem, f, j, got))
+        else:
+            row["terms"] = [{"irrep": g, "index": index_expression(k, H.symbol(f), INDEXH), "multiplicity": mult}
+                            if k is not None else {"irrep": g, "multiplicity": mult}
+                            for g, k, mult in decompose_levels(M, operators_character(M, entry, INDEXH))]
+            for n in H.indices(f, INDEX_LAST):
+                got = sorted(decompose_levels(M, operators_character(M, entry, n)), key=str)
+                want = sorted([(t["irrep"], value_of(t["index"], n) if "index" in t else None, t["multiplicity"])
+                               for t in row["terms"]], key=str)
+                if got != want:
+                    raise AssertionError("%s: the operators of %s at %s: %s, the rule gives %s" % (M.stem, f, n, got,
+                                                                                                want))
+            if [t["multiplicity"] for t in row["terms"] if t["irrep"] == trivial and "index" not in t] != [1]:
+                raise AssertionError("%s: the trivial irrep among the operators of %s" % (M.stem, f))
+        rows.append(row)
+    return rows
+
+
 def corepresentation_table(M, coreps):
     """The merged classes of 2H as ranges of its components, the rows and the characters of each spinor family of
     corepresentations (section 43): h and a h^-1 a^-1 merge; on an arc of classes of one element (t up to 2) the angle
@@ -1016,5 +1110,6 @@ def record(stem):
         doc["frame"] = pointer("magnetic", M.m, "/frame")
         doc["signs"] = [{"component": c, "sign": M.sign(c)} for c in M.G.components]
         doc["splitting"] = splitting(M, coreps)
+        doc["level_operators"] = level_operators(M, coreps)
     doc["subgroup_classes"] = subgroup_classes(M)
     return doc

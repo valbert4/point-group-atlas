@@ -2423,13 +2423,71 @@ def coupled_terms(D, terms):
     return out
 
 
+# A line of a block of coupling_table (its heading's or a row's) is estimated at CG_LINE pt and
+# CG_CHAR pt more per character of visible(), a bound on the height that TeX gives it (at most
+# 0.142 pt a character over a row's first 14.3 pt on the 2,939 rows of the ten documents with the
+# longest rows).  A block estimated taller than CG_SHEET pt, all but the
+# most that a sheet holds under the table's heading row, flows: the table may break between its
+# rows, and each of its rows estimated taller than CG_PART pt is set as rows of about equal parts
+# of its terms, the first with the row's label and each other opening with a term, so that a
+# sheet ends near its foot.
+CG_LINE, CG_CHAR = 14.3, 0.142
+CG_SHEET, CG_PART = 700.0, 250.0
+
+
+def cg_height(text):
+    """The estimated height (pt) of a heading line or a row of coupling_table."""
+    return CG_LINE + CG_CHAR * visible(text)
+
+
+def flows(heading, rows):
+    """Whether a block of coupling_table, its heading (a line, or a tuple of lines) and its rows
+    [(label, pieces)], flows (CG_SHEET)."""
+    lines = heading if isinstance(heading, tuple) else (heading,)
+    return (sum(cg_height(x) for x in lines)
+            + sum(cg_height(" ".join(terms)) for _, terms in rows)) > CG_SHEET
+
+
+# The sentence that the legend of a table of coupling_table adds where the table sets a row as
+# more than one row (continued).
+CONTINUED_ROWS = (r"A row too long for one sheet continues on the rows below it, which have no "
+                  r"label.")
+
+
+def continued(blocks):
+    """Whether coupling_table sets a row of `blocks` as more than one row (cg_parts)."""
+    return any(flows(heading, rows) and any(len(cg_parts(terms)) > 1 for _, terms in rows)
+               for _, heading, rows in blocks)
+
+
+def cg_parts(terms):
+    """The pieces of a row of a flowing block (coupling_table) in parts of about equal width, as
+    few as keep each within CG_PART pt where its terms allow, each part after the first opening
+    with a term: its joiner $+$, or its own minus sign."""
+    n = math.ceil(cg_height(" ".join(terms)) / CG_PART)
+    starts = [i for i in range(1, len(terms)) if terms[i] == "$+$" or terms[i - 1] != "$+$"]
+    if n < 2 or not starts:
+        return [terms]
+    before, total = [], 0
+    for t in terms:
+        before.append(total)
+        total += visible(t) + 1
+    cuts = []
+    for k in range(1, n):
+        free = [s for s in starts if not cuts or s > cuts[-1]]
+        if free:
+            cuts.append(min(free, key=lambda s: abs(before[s] - total * k / n)))
+    return [terms[a:b] for a, b in zip([0] + cuts, cuts + [len(terms)])]
+
+
 def coupling_table(D, blocks, head):
     """The longtable of Clebsch-Gordan blocks [(product, heading, [(row label, pieces)])], a
     paragraph column when the widest row or heading exceeds TABLE_MAX_WIDTH; `head` is the row
     of column headings.  A block's heading is centered over its rows, set in centered lines of
     the paragraph column's width when it is wider than TABLE_MAX_WIDTH (a long normalization of
     the Double catalogue); a heading that is a tuple of strings is set as that many lines (volume
-    III's, coupling_block with split)."""
+    III's, coupling_block with split).  A block breaks between sheets only where it flows
+    (CG_SHEET), and never before its first row nor between the last row and the bottom rule."""
     def lines(h):
         return h if isinstance(h, tuple) else (h,)
     width = max(max(visible(x) for _, h, _ in blocks for x in lines(h)),
@@ -2450,11 +2508,15 @@ def coupling_table(D, blocks, head):
             if wrap and visible(line) > TABLE_MAX_WIDTH:
                 line = r"\parbox{\fillwidth}{\centering %s}" % line
             D.w(r"\multicolumn{2}{@{}c@{}}{%s}\\*" % line)
-        # no break inside a block, nor between the last row and the bottom rule
         last = bi == len(blocks) - 1
+        flow = flows(heading, rows)
+        if flow:
+            rows = [(label if k == 0 else "", part) for label, terms in rows
+                    for k, part in enumerate(cg_parts(terms))]
         for mi, (label, terms) in enumerate(rows):
+            end = mi == len(rows) - 1
             D.w(r"%s & %s\\%s" % (label, " ".join(terms),
-                                   "*" if mi < len(rows) - 1 or last else ""))
+                                   "*" if (last and end) or not (flow or end) else ""))
         D.w(r"\addlinespace[2pt]")
     D.w(r"\bottomrule\end{longtable}}")
 
@@ -2801,6 +2863,11 @@ def table_couplings(D, cg, left):
             r"$\ket{\Gamma} = \ket{\Gamma_1}\ket{\Gamma_2}$ "
             r"(\texttt{clebsch\symbol{95}gordan.\allowbreak products[]}).")
         return
+    # the blocks first: the legend names rows that the table continues (continued)
+    kept = [p for p in cg["products"] if id(p) not in left]
+    blocks = [coupling_block(D, p, (D.irrep_id(p["a"]), D.irrep_id(p["b"]), D.irrep_id(c["c"])),
+                             c, separation_tag(D, c))
+              for p in kept if p not in one for c in p["couplings"]]
     D.w(D.define("irrep.Gamma.factors", "index.copy", "index.cg", "vector.ket.coupled",
                  "function.cg.copy")
         + r"In $\Gamma_1\irrprod\Gamma_2\to\Gamma$ the partner $\intx$ of the copy $\mult$ of "
@@ -2814,13 +2881,12 @@ def table_couplings(D, cg, left):
         r"$\sqrt{\cgnorm}\,\cgket{\Gamma}{\intx}{\mult}$, each coefficient times "
         r"$\sqrt{\cgnorm}$, with $\prodket{\intx_1}{\intx_2}$ for "
         r"$\irket{\Gamma_1}{\intx_1}\irket{\Gamma_2}{\intx_2}$, so that the squared moduli of a "
-        r"row sum to $\cgnorm$. "
+        r"row sum to $\cgnorm$. " + (CONTINUED_ROWS + " " if continued(blocks) else "")
         + D.define("vector.ket.one", "function.cg.one") + r"Only $\Gamma_1 \le \Gamma_2$ is "
         r"listed ($\Gamma_2\irrprod\Gamma_1$ exchanges $\intx_1$ and $\intx_2$), and a block "
         r"whose two factors are one-dimensional is left out: it is "
         r"$\ket{\Gamma} = \ket{\Gamma_1}\ket{\Gamma_2}$, "
         r"$\cgcone{\Gamma_1}{\Gamma_2}{\Gamma} = 1$.")
-    kept = [p for p in cg["products"] if id(p) not in left]
     rules = set().union(*[separation_rules(c) for p in kept for c in p["couplings"]])
     # a sentence for the rule, then one for the tags of each rule, each with its anchor
     shown = [D.define(SEPARATION_RECORD[rule]) + text for rule, text in SEPARATION_TAGS
@@ -2832,13 +2898,6 @@ def table_couplings(D, cg, left):
                                                     else "section 10.4")
             + " ".join(shown))
     D.w(CONSTANTS)
-    blocks = []
-    for p in kept:
-        if p in one:
-            continue
-        for c in p["couplings"]:
-            blocks.append(coupling_block(D, p, (D.irrep_id(p["a"]), D.irrep_id(p["b"]),
-                                                D.irrep_id(c["c"])), c, separation_tag(D, c)))
     if blocks:
         coupling_table(D, blocks, r"$\intx$ & $\sqrt{\cgnorm}\,\cgket{\Gamma}{\intx}{\mult}$")
 

@@ -958,6 +958,40 @@ o3m = <|
       }
     |>
   |>,
+  "level_operators" -> {
+    <|
+      "corepresentation" -> "E1",
+      "terms" -> {
+        <|"irrep" -> "A1g", "multiplicity" -> 1|>,
+        <|"irrep" -> "E2g", "multiplicity" -> 1|>,
+        <|"irrep" -> "A1u", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "corepresentation" -> "E2",
+      "terms" -> {
+        <|"irrep" -> "A1g", "multiplicity" -> 1|>,
+        <|"irrep" -> "E4g", "multiplicity" -> 1|>,
+        <|"irrep" -> "A1u", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "corepresentation" -> "E3",
+      "terms" -> {
+        <|"irrep" -> "A1g", "multiplicity" -> 1|>,
+        <|"irrep" -> "E3g", "multiplicity" -> 1|>,
+        <|"irrep" -> "A1u", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "corepresentation" -> "E4",
+      "terms" -> {
+        <|"irrep" -> "A1g", "multiplicity" -> 1|>,
+        <|"irrep" -> "E1g", "multiplicity" -> 1|>,
+        <|"irrep" -> "A1u", "multiplicity" -> 1|>
+      }
+    |>
+  },
   "orbifold" -> <|
     "G" -> "rotation/D9d#/orbifold",
     "H" -> "rotation/C9v#/orbifold",

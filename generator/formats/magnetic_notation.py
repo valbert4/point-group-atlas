@@ -19,7 +19,7 @@ SECTIONS = tuple("conventions|conv:%d|" % n for n in range(30, 40))
 # Rotation's registry gives another meaning hold too.
 PARTS = ("identification", "elements", "class_space", "irreps", "families", "character_table",
          "corep_matrices", "symmetrized_powers", "fusion", "clebsch_gordan", "subgroups",
-         "subduction", "subduction_o3", "time_odd", "multipoles", "invariants")
+         "subduction", "level_operators", "subduction_o3", "time_odd", "multipoles", "invariants")
 DOCUMENTS = tuple("*|%s|" % k for k in ("title",) + PARTS)
 LOCAL = SECTIONS + DOCUMENTS
 H = N.entry
@@ -103,6 +103,9 @@ MAGNETIC = (
     H("head.centralizer", "head", "centralizer",
       "the centralizer of a subgroup in the group, by its class", "centralizer",
       defined=("part:subgroups", "conv:36")),
+    H("head.operators", "head", "operators",
+      r"the irreps of $\grp{G}$ over $\mathbb{R}$ in the Hermitian operators on the space of a level, with "
+      r"their multiplicities", "operators", defined=("part:level_operators", "conv:34.1")),
     H("head.name.property", "head", "name",
       "a tensor property odd under time reversal, by its Jahn symbol", "name",
       defined=("part:time_odd", "conv:35")),

@@ -2761,6 +2761,50 @@ o3md := rec(
     ("normalizer") := rec( ("index") := 2, ("symbol") := "2O_h1'" ),
     ("symbol") := "2O_h(T_h)"
   ),
+  ("level_operators") := [
+    rec(
+      ("corepresentation") := "E1hg",
+      ("terms") := [
+        rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "T2g", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "1G3hg",
+      ("terms") := [
+        rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "T2g", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "2G3hg",
+      ("terms") := [
+        rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "T2g", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "E1hu",
+      ("terms") := [
+        rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "T2g", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "1G3hu",
+      ("terms") := [
+        rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "T2g", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "2G3hu",
+      ("terms") := [
+        rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "T2g", ("multiplicity") := 1 )
+      ]
+    )
+  ],
   ("monomorphism") := rec(
     ("map") := [
       0,

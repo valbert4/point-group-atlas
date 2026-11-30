@@ -354,7 +354,7 @@ def volume_box(files, here, pdf=None):
     notes = []
     if pdf:
         notes.append("The volume as one PDF%s holds the conventions, the documents of its groups, "
-                     "the references and the index of notation." % (
+                     "the references that it cites and the index of notation." % (
                          " (%d sheets)" % pdf[3] if pdf[3] else ""))
     if files.cat in LATTICES:
         notes.append("CONVENTIONS.pdf is CONVENTIONS.md typeset, the file <code>%s</code> holds "

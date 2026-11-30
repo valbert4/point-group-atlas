@@ -2159,6 +2159,56 @@ o3md = {
         'normalizer': {'index': 4, 'symbol': "2D_24h1'"},
         'symbol': '2D_12h(D_12)'
     },
+    'level_operators': [
+        {
+            'corepresentation': 'E1h',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'A2u', 'multiplicity': 1},
+                {'irrep': 'E1u', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': 'E3h',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'A2u', 'multiplicity': 1},
+                {'irrep': 'E3u', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': 'E5h',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'A2u', 'multiplicity': 1},
+                {'irrep': 'E5u', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': 'E7h',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'A2u', 'multiplicity': 1},
+                {'irrep': 'E5u', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': 'E9h',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'A2u', 'multiplicity': 1},
+                {'irrep': 'E3u', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': 'E11h',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'A2u', 'multiplicity': 1},
+                {'irrep': 'E1u', 'multiplicity': 1}
+            ]
+        }
+    ],
     'monomorphism': {
         'map': [
             0,

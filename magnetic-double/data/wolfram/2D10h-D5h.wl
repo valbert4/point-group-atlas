@@ -2061,6 +2061,49 @@ o3md = <|
     "normalizer" -> <|"index" -> 2, "symbol" -> "2D_10h1'"|>,
     "symbol" -> "2D_10h(D_5h)"
   |>,
+  "level_operators" -> {
+    <|
+      "corepresentation" -> "E1h",
+      "terms" -> {
+        <|"irrep" -> "A1g", "multiplicity" -> 1|>,
+        <|"irrep" -> "B1u", "multiplicity" -> 1|>,
+        <|"irrep" -> "E4u", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "corepresentation" -> "E3h",
+      "terms" -> {
+        <|"irrep" -> "A1g", "multiplicity" -> 1|>,
+        <|"irrep" -> "B1u", "multiplicity" -> 1|>,
+        <|"irrep" -> "E2u", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "corepresentation" -> "E5h",
+      "terms" -> {
+        <|"irrep" -> "A1g", "multiplicity" -> 1|>,
+        <|"irrep" -> "A1u", "multiplicity" -> 1|>,
+        <|"irrep" -> "A2u", "multiplicity" -> 1|>,
+        <|"irrep" -> "B1u", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "corepresentation" -> "E7h",
+      "terms" -> {
+        <|"irrep" -> "A1g", "multiplicity" -> 1|>,
+        <|"irrep" -> "B1u", "multiplicity" -> 1|>,
+        <|"irrep" -> "E2u", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "corepresentation" -> "E9h",
+      "terms" -> {
+        <|"irrep" -> "A1g", "multiplicity" -> 1|>,
+        <|"irrep" -> "B1u", "multiplicity" -> 1|>,
+        <|"irrep" -> "E4u", "multiplicity" -> 1|>
+      }
+    |>
+  },
   "monomorphism" -> <|
     "map" -> {0, 1, 6, 7, 8, 9, 14, 15, 16, 17, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 42, 43, 48, 49, 50, 51, 56, 57, 58, 59, 71, 70, 72, 73, 74, 75, 76, 77, 78, 79}
   |>,

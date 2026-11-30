@@ -7,7 +7,7 @@ each read at the irrep chi or chi x det of G: an element over g of sign theta ac
 theta T(g), so the allowed tensors are the copies of chi (of chi x det, for a space whose own
 action carries the factor det g) in the space.  A property is allowed when one of its spaces
 holds a copy.  A group of magnetic type II allows none, since time reversal itself acts by -1."""
-# (Jahn symbol, spaces, read at chi ("chi") or at chi x det ("chi det"), properties) [GEE+19, EPTE25]
+# (Jahn symbol, spaces, read at chi ("chi") or at chi x det ("chi det"), properties) [GEE+19, EPTE25, Riv09]
 PROPERTIES = (
     ("aV", ("polar-1",), "chi", ("the toroidal moment",)),
     ("aeV", ("axial-1",), "chi", ("the magnetization",)),
@@ -19,7 +19,8 @@ PROPERTIES = (
                                              "the spontaneous Nernst effect",
                                              "the spontaneous Ettingshausen effect")),
     ("aeV[V2]", ("piezoelectric",), "chi det",
-     ("piezomagnetism", "the real part of second-harmonic generation by a magnetic dipole")),
+     ("piezomagnetism", "the real part of second-harmonic generation by a magnetic dipole",
+      "the magnetoelectric effect quadratic in the electric field")),
     ("ae[V2]V", ("electrogyration",), "chi", ("linear magnetoresistance",
                                               "the magneto-optic Kerr effect")),
     ("aV[V2]", ("piezoelectric",), "chi", ("the piezotoroidic effect",

@@ -1745,7 +1745,7 @@ o3t = <|
           "the Pockels effect",
           "the real part of second-harmonic generation",
           "the real part of optical rectification",
-          "the second-order magnetoelectric effect"
+          "the magnetoelectric effect quadratic in the magnetic field"
         },
         "spaces" -> {"piezoelectric"}
       |>,

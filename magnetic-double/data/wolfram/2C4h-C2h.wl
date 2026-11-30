@@ -439,6 +439,24 @@ o3md = <|
     |>,
     "symbol" -> "2C_4h(C_2h)"
   |>,
+  "level_operators" -> {
+    <|
+      "corepresentation" -> "1E1hg",
+      "terms" -> {
+        <|"irrep" -> "Ag", "multiplicity" -> 1|>,
+        <|"irrep" -> "Bg", "multiplicity" -> 1|>,
+        <|"irrep" -> "1E1g", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "corepresentation" -> "1E1hu",
+      "terms" -> {
+        <|"irrep" -> "Ag", "multiplicity" -> 1|>,
+        <|"irrep" -> "Bg", "multiplicity" -> 1|>,
+        <|"irrep" -> "1E1g", "multiplicity" -> 1|>
+      }
+    |>
+  },
   "monomorphism" -> <|"map" -> {0, 1, 4, 5, 8, 9, 10, 11}|>,
   "representative" -> 2,
   "schema" -> "point-group-atlas/magnetic-double/group/1",

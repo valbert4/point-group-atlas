@@ -294,6 +294,16 @@ $`\mathsf{M}`$, by the ids of their first irreps (section 32.1). The symmetrized
 terms are spinor corepresentations. The field `symmetrized_powers` lists the spinor corepresentations in the order of
 `corepresentations`, with the fields of section 34.
 
+### 45.1 Operators inside a level
+
+A spinor level is a spinor corepresentation $`\mathcal{D}`$ of dimension $`d \ge 2`$. The Hermitian operators on its
+space form a real representation on which $`\bar{\mathsfit{E}}`$ acts as $`+1`$, a representation of $`\mathsf{M}`$. Its character is $`\lvert \chi_{\mathcal{D}}(\mathsfit{h})\rvert^{2}`$ at a unitary element
+$`\mathsfit{h}`$ and $`\chi_{\mathcal{D}}(\mathsfit{b}^{2})`$ at an antiunitary element $`\mathsfit{b}`$, whose square
+follows the law of section 40.2. Its multiplicities count the couplings of the level as in section 34.1. In magnetic
+type II the two squares exchange: a quantity even under time reversal couples to a spinor level through the
+antisymmetrized square, and one odd under it through the symmetrized square (section 13.3). The field `level_operators`
+(magnetic type III) has the form of section 34.1, with the spinor levels in the order of `corepresentations`.
+
 ## 46. Products and Clebsch–Gordan coefficients
 
 The products of the corepresentations of $`\mathsf{M}`$ are those of section 38 (`vector_products`). The fields
@@ -457,8 +467,9 @@ number. The field `symmetrized_powers` gives the squares in the corepresentation
 the spinor corepresentations. In $`\mathsf{2SO(3)1'}`$, $`\mathsf{2O(3)1'}`$ and
 $`\mathsf{2O(3)}(\mathsf{SO(3)})`$ the terms have `index_range`, and `cubes` lists the cubes for $`J \le 7/2`$. The
 field `splitting` (magnetic type III) gives the restriction of the spinor families of $`\mathsf{2G}`$ over
-$`\mathbb{R}`$, as in section 44.1. The field `subduction_corepresentations` lists in `g` and `u` the terms for each
-half-integer $`J`$ up to `twoJ_max` over 2. Its `rule` states them for every half-integer $`J`$, with the pairs of
+$`\mathbb{R}`$, as in section 44.1. The field `level_operators` (magnetic type III) gives the operators of section 45.1
+for the families of spinor corepresentations, as in section 37.4. The field `subduction_corepresentations` lists in `g`
+and `u` the terms for each half-integer $`J`$ up to `twoJ_max` over 2. Its `rule` states them for every half-integer $`J`$, with the pairs of
 case (c) of the rule of $`\mathsf{2H}`$ joined.
 
 ### 49.5 Products and Clebsch–Gordan coefficients
@@ -629,6 +640,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsf{O(3)}`$ | the orthogonal group, $`\mathsf{SO(3)} \cup \mathsfit{i}\,\mathsf{SO(3)}`$, with $`\mathsf{O(2)}`$ the orthogonal group of the plane and $`\mathsf{O(\mathnormal{N})}`$ that of $`N`$ dimensions | 3 |
 | $`\mathsf{O_{h}}`$ | $`\mathsf{O}`$ with the inversion | 3 |
 | $`\omega`$ | the rotation angle of an element | 4 |
+| operators | the irreps of $`\mathsf{G}`$ over $`\mathbb{R}`$ in the Hermitian operators on the space of a level, with their multiplicities | 45.1 |
 | ord | the order of an element | 40.2 |
 | order | the order of a subgroup | 0.1 |
 | $`p`$ | the parity of an irrep $`D^{(J,p)}`$ of $`\mathsf{Pin^{-}(3)}`$: $`p = \pm 1`$ | 11 |

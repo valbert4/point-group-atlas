@@ -1699,6 +1699,48 @@ o3md = {
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "2D_infh1'"},
         'symbol': '2C_10h(C_10)'
     },
+    'level_operators': [
+        {
+            'corepresentation': '1E1h',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': 'Au', 'multiplicity': 1},
+                {'irrep': '1E1u', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': '1E3h',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': 'Au', 'multiplicity': 1},
+                {'irrep': '1E3u', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': '1E5h',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': 'Au', 'multiplicity': 1},
+                {'irrep': 'Bu', 'multiplicity': 2}
+            ]
+        },
+        {
+            'corepresentation': '1E7h',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': 'Au', 'multiplicity': 1},
+                {'irrep': '1E3u', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': '1E9h',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': 'Au', 'multiplicity': 1},
+                {'irrep': '1E1u', 'multiplicity': 1}
+            ]
+        }
+    ],
     'monomorphism': {'map': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]},
     'representative': 20,
     'schema': 'point-group-atlas/magnetic-double/group/1',

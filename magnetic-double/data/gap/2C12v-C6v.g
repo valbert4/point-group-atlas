@@ -853,6 +853,32 @@ o3md := rec(
     ("normalizer") := rec( ("index") := 4, ("symbol") := "2D_12h1'" ),
     ("symbol") := "2C_12v(C_6v)"
   ),
+  ("level_operators") := [
+    rec(
+      ("corepresentation") := "E1h",
+      ("terms") := [
+        rec( ("irrep") := "A1", ("multiplicity") := 1 ),
+        rec( ("irrep") := "B2", ("multiplicity") := 1 ),
+        rec( ("irrep") := "E5", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "E3h",
+      ("terms") := [
+        rec( ("irrep") := "A1", ("multiplicity") := 1 ),
+        rec( ("irrep") := "B2", ("multiplicity") := 1 ),
+        rec( ("irrep") := "E3", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "E5h",
+      ("terms") := [
+        rec( ("irrep") := "A1", ("multiplicity") := 1 ),
+        rec( ("irrep") := "B2", ("multiplicity") := 1 ),
+        rec( ("irrep") := "E1", ("multiplicity") := 1 )
+      ]
+    )
+  ],
   ("monomorphism") := rec(
     ("map") := [ 0, 1, 6, 7, 8, 9, 14, 15, 16, 17, 22, 23, 24, 25, 28, 29, 32, 33, 26, 27, 30, 31, 34, 35 ]
   ),

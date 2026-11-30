@@ -3537,6 +3537,32 @@ o3md = {
         'normalizer': {'index': 2, 'symbol': "2O_h1'"},
         'symbol': '2O_h(T_h)'
     },
+    'level_operators': [
+        {
+            'corepresentation': 'E1hg',
+            'terms': [{'irrep': 'A1g', 'multiplicity': 1}, {'irrep': 'T2g', 'multiplicity': 1}]
+        },
+        {
+            'corepresentation': '1G3hg',
+            'terms': [{'irrep': 'A1g', 'multiplicity': 1}, {'irrep': 'T2g', 'multiplicity': 1}]
+        },
+        {
+            'corepresentation': '2G3hg',
+            'terms': [{'irrep': 'A1g', 'multiplicity': 1}, {'irrep': 'T2g', 'multiplicity': 1}]
+        },
+        {
+            'corepresentation': 'E1hu',
+            'terms': [{'irrep': 'A1g', 'multiplicity': 1}, {'irrep': 'T2g', 'multiplicity': 1}]
+        },
+        {
+            'corepresentation': '1G3hu',
+            'terms': [{'irrep': 'A1g', 'multiplicity': 1}, {'irrep': 'T2g', 'multiplicity': 1}]
+        },
+        {
+            'corepresentation': '2G3hu',
+            'terms': [{'irrep': 'A1g', 'multiplicity': 1}, {'irrep': 'T2g', 'multiplicity': 1}]
+        }
+    ],
     'monomorphism': {
         'map': [
             0,

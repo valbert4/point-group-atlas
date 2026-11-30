@@ -78,7 +78,8 @@ A record has these fields:
 - `conway_smith`: the name of Conway and Smith [CS03] of a finite subgroup of $`\mathsf{SU(2)}`$, or null
   `not-in-source` otherwise. A finite preimage of a group of type I has `2C_N`, `2D_2N`, `2T`, `2O` or `2I`
   (subscripts are orders, and `D1` has the name of `C2`), and a section $`\mathsf{C_{\mathnormal{N}}}`$ has
-  `1C_N`.
+  `1C_N`. As unit quaternions, the elements of $`\mathsf{2T}`$, $`\mathsf{2O}`$ and $`\mathsf{2I}`$ are the
+  vertices of the 24-cell, of the 24-cell with its dual and of the 600-cell [Du64, sections 26 and 27].
 - `order`: the number of elements.
 - `section_of` (a section): its preimage.
 - `normalizer`, `centralizer`: taken in $`\mathsf{Pin^{-}(3)}`$. The normalizer of $`\mathsf{2G}`$ is the

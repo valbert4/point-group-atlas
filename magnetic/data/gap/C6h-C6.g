@@ -605,6 +605,24 @@ o3m := rec(
       ]
     )
   ),
+  ("level_operators") := [
+    rec(
+      ("corepresentation") := "1E1",
+      ("terms") := [
+        rec( ("irrep") := "Ag", ("multiplicity") := 1 ),
+        rec( ("irrep") := "1E2g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "Au", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "1E2",
+      ("terms") := [
+        rec( ("irrep") := "Ag", ("multiplicity") := 1 ),
+        rec( ("irrep") := "1E2g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "Au", ("multiplicity") := 1 )
+      ]
+    )
+  ],
   ("orbifold") := rec(
     ("G") := "rotation/C6h#/orbifold",
     ("H") := "rotation/C6#/orbifold",

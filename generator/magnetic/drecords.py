@@ -7,8 +7,8 @@ the case, indicator, partner and N of each spinor corepresentation, the merged c
 corepresentation table, the derived values of the antiunitary classes under the law of section 40.2, the signs of 2G's
 classes (magnetic type III), the decompositions of the symmetrized powers and of the products with a spinor factor, their
 Clebsch-Gordan coefficients where they are not volume II's blocks times 1 or i, the multiplicities in D^(J,p) of
-Pin^-(3)1' for half-integer J <= TWOJ_MAX/2, the splitting table of the spinor corepresentations of 2G1' and its subgroup
-lattice.  It names every other value by a pointer: volume III's record M that it covers, 2G and 2H of volume II, the
+Pin^-(3)1' for half-integer J <= TWOJ_MAX/2, the splitting table of the spinor corepresentations of 2G1', the operators
+inside each spinor level of dimension 2 or more (magnetic type III) and its subgroup lattice.  It names every other value by a pointer: volume III's record M that it covers, 2G and 2H of volume II, the
 spinor irreps of 2H, M's corepresentations (those on which E-bar acts as +1), M's products, the grey N (2G's block).
 
 A section record over a group M of magnetic type III stores its lift bits, the least of its class, and its identification,
@@ -207,6 +207,7 @@ def record(stem):
     if not M.grey:
         doc["signs"] = M.signs()
         doc["splitting"] = M.splitting(coreps)
+        doc["level_operators"] = M.level_operators(coreps)
     doc["symmetrized_powers"] = M.symmetrized_powers(coreps, M.vector_corepresentations())
     doc["fusion"], doc["clebsch_gordan"] = DCG.tables(M, coreps, n_matrices)
     doc["subduction_corepresentations"] = subduction_corepresentations(M, coreps)

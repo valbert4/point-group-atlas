@@ -2077,6 +2077,56 @@ o3m = {
             ]
         }
     },
+    'level_operators': [
+        {
+            'corepresentation': 'B1g',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'B1g', 'multiplicity': 1},
+                {'irrep': 'B2g', 'multiplicity': 2}
+            ]
+        },
+        {
+            'corepresentation': 'E1g',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'B2g', 'multiplicity': 1},
+                {'irrep': 'E2g', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': 'E2g',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'B2g', 'multiplicity': 1},
+                {'irrep': 'E4g', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': 'B1u',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'B1g', 'multiplicity': 1},
+                {'irrep': 'B2g', 'multiplicity': 2}
+            ]
+        },
+        {
+            'corepresentation': 'E1u',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'B2g', 'multiplicity': 1},
+                {'irrep': 'E2g', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': 'E2u',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'B2g', 'multiplicity': 1},
+                {'irrep': 'E4g', 'multiplicity': 1}
+            ]
+        }
+    ],
     'orbifold': {
         'G': 'rotation/D12h#/orbifold',
         'H': 'rotation/D6h#/orbifold',

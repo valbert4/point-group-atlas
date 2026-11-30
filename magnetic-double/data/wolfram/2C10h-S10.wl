@@ -2095,6 +2095,40 @@ o3md = <|
     |>,
     "symbol" -> "2C_10h(S_10)"
   |>,
+  "level_operators" -> {
+    <|
+      "corepresentation" -> "1E1hg",
+      "terms" -> {
+        <|"irrep" -> "Ag", "multiplicity" -> 1|>,
+        <|"irrep" -> "Bg", "multiplicity" -> 1|>,
+        <|"irrep" -> "1E4g", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "corepresentation" -> "1E3hg",
+      "terms" -> {
+        <|"irrep" -> "Ag", "multiplicity" -> 1|>,
+        <|"irrep" -> "Bg", "multiplicity" -> 1|>,
+        <|"irrep" -> "1E2g", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "corepresentation" -> "1E1hu",
+      "terms" -> {
+        <|"irrep" -> "Ag", "multiplicity" -> 1|>,
+        <|"irrep" -> "Bg", "multiplicity" -> 1|>,
+        <|"irrep" -> "1E4g", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "corepresentation" -> "1E3hu",
+      "terms" -> {
+        <|"irrep" -> "Ag", "multiplicity" -> 1|>,
+        <|"irrep" -> "Bg", "multiplicity" -> 1|>,
+        <|"irrep" -> "1E2g", "multiplicity" -> 1|>
+      }
+    |>
+  },
   "monomorphism" -> <|
     "map" -> {0, 1, 4, 5, 8, 9, 12, 13, 16, 17, 20, 21, 24, 25, 28, 29, 34, 35, 38, 39}
   |>,

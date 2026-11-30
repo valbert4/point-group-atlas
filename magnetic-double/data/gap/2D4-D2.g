@@ -205,6 +205,16 @@ o3md := rec(
     ("normalizer") := rec( ("index") := 4, ("symbol") := "2D_4h1'" ),
     ("symbol") := "2D_4(D_2)"
   ),
+  ("level_operators") := [
+    rec(
+      ("corepresentation") := "E1h",
+      ("terms") := [
+        rec( ("irrep") := "A1", ("multiplicity") := 1 ),
+        rec( ("irrep") := "B2", ("multiplicity") := 1 ),
+        rec( ("irrep") := "E1", ("multiplicity") := 1 )
+      ]
+    )
+  ],
   ("monomorphism") := rec( ("map") := [ 0, 1, 6, 7, 8, 9, 10, 11 ] ),
   ("representative") := 2,
   ("schema") := "point-group-atlas/magnetic-double/group/1",

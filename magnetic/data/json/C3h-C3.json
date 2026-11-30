@@ -416,7 +416,8 @@
         "jahn": "aeV[V2]",
         "properties": [
           "piezomagnetism",
-          "the real part of second-harmonic generation by a magnetic dipole"
+          "the real part of second-harmonic generation by a magnetic dipole",
+          "the magnetoelectric effect quadratic in the electric field"
         ],
         "spaces": [
           "piezoelectric"
@@ -1604,6 +1605,25 @@
       ]
     }
   },
+  "level_operators": [
+    {
+      "corepresentation": "1E1",
+      "terms": [
+        {
+          "irrep": "Ap",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "1E1p",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "App",
+          "multiplicity": 1
+        }
+      ]
+    }
+  ],
   "orbifold": {
     "G": "rotation/C3h#/orbifold",
     "H": "rotation/C3#/orbifold",

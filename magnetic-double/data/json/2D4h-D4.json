@@ -782,6 +782,42 @@
     },
     "symbol": "2D_4h(D_4)"
   },
+  "level_operators": [
+    {
+      "corepresentation": "E1h",
+      "terms": [
+        {
+          "irrep": "A1g",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "A2u",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "E1u",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "corepresentation": "E3h",
+      "terms": [
+        {
+          "irrep": "A1g",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "A2u",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "E1u",
+          "multiplicity": 1
+        }
+      ]
+    }
+  ],
   "monomorphism": {
     "map": [
       0,

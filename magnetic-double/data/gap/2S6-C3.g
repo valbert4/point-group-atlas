@@ -338,6 +338,23 @@ o3md := rec(
     ),
     ("symbol") := "2S_6(C_3)"
   ),
+  ("level_operators") := [
+    rec(
+      ("corepresentation") := "A3h",
+      ("terms") := [
+        rec( ("irrep") := "Ag", ("multiplicity") := 1 ),
+        rec( ("irrep") := "Au", ("multiplicity") := 3 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "1E1h",
+      ("terms") := [
+        rec( ("irrep") := "Ag", ("multiplicity") := 1 ),
+        rec( ("irrep") := "Au", ("multiplicity") := 1 ),
+        rec( ("irrep") := "1E1u", ("multiplicity") := 1 )
+      ]
+    )
+  ],
   ("monomorphism") := rec( ("map") := [ 0, 1, 2, 3, 4, 5 ] ),
   ("representative") := 6,
   ("schema") := "point-group-atlas/magnetic-double/group/1",

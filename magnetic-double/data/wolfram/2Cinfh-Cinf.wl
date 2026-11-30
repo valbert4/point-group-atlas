@@ -300,6 +300,17 @@ o3md = <|
     "subgroup" -> "double/2Cinfh#/subduction_subgroups/continuous/0",
     "symbol" -> "2C_infh(C_inf)"
   |>,
+  "level_operators" -> {
+    <|
+      "corepresentation" -> "1Eh",
+      "index" -> "n",
+      "terms" -> {
+        <|"irrep" -> "Ag", "multiplicity" -> 1|>,
+        <|"irrep" -> "Au", "multiplicity" -> 1|>,
+        <|"index" -> "2n", "irrep" -> "1Eu", "multiplicity" -> 1|>
+      }
+    |>
+  },
   "representative" -> <|"component" -> "iCphi", "turn" -> {0, 1}|>,
   "schema" -> "point-group-atlas/magnetic-double/group-continuous/1",
   "signs" -> {

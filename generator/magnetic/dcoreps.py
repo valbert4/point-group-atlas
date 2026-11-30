@@ -384,6 +384,57 @@ class MagneticDouble:
             rows.append({"irrep": g, "terms": [{"corepresentation": c, "multiplicity": m} for c, m in terms]})
         return rows
 
+    # ---------------------------------------------------------------- the operators inside a level
+    def level_operators(self, coreps):
+        """One entry for each spinor corepresentation of dimension 2 or more (magnetic type III), in the order of
+        coreps: the content, in the irreps of G over R (a complex pair under its first member, as in volume III's
+        splitting table), of the real representation of 2M on the Hermitian operators of its space (section 45.1),
+        on which E-bar acts as +1, read on 2G through the labels and decomposed in the vector irreps of 2G.  Its
+        character is |chi_D(h)|^2 at a label h of 2H and chi_D(b^2) at an antiunitary element b, b^2 = E-bar x^2 for
+        its label x by the law of section 40.2.  Each count must be a whole number, the trivial irrep must occur once
+        and the dimensions must add up to d^2."""
+        G, H = self.G, self.H
+        P = G.G
+        levels, seen = [], set()
+        for ir in P.irreps:
+            g = ir["id"]
+            if g in seen:
+                continue
+            ids = [g]
+            seen.add(g)
+            if ir["frobenius_schur"] == 0:
+                ids.append(ir["conjugate_of"])
+                seen.add(ir["conjugate_of"])
+            levels.append((g, ids))
+        level_chi = {first: [csum([G.chi(i, x) for i in ids]) for x in range(G.n)] for first, ids in levels}
+        level_dim = {first: sum(P.dim(i) for i in ids) for first, ids in levels}
+        out = []
+        for entry in coreps:
+            parts = self.constituents(entry)
+            chi = [csum([H.chi(L, k) for L in parts]).minimal() for k in range(H.n)]
+            d = chi[H.e].as_fraction()
+            if d < 2:
+                continue
+            rho = [chi[self.inv_phi[x]] * chi[self.inv_phi[x]].conjugate() if x in self.inv_phi
+                   else chi[self.inv_phi[self.mul(x, x)]] for x in range(G.n)]
+            terms, total = [], 0
+            for first, ids in levels:
+                n = (csum([rho[x] * level_chi[first][x].conjugate() for x in range(G.n)])
+                     * Cyc.rational(F(1, G.n * len(ids)))).minimal()
+                if not n.is_rational() or n.as_fraction().denominator != 1 or n.as_fraction() < 0:
+                    raise AssertionError("%s: the count of %s inside %s is %r" % (self.m, first, entry[0], n))
+                n = int(n.as_fraction())
+                if n:
+                    terms.append({"irrep": first, "multiplicity": n})
+                    total += n * level_dim[first]
+            if [t["multiplicity"] for t in terms if t["irrep"] == P.trivial] != [1]:
+                raise AssertionError("%s: the trivial irrep inside %s" % (self.m, entry[0]))
+            if total != d * d:
+                raise AssertionError("%s: the operators inside %s add up to %d, not %d" % (self.m, entry[0], total,
+                                                                                         d * d))
+            out.append({"corepresentation": entry[0], "terms": terms})
+        return out
+
     # ---------------------------------------------------------------- symmetrized powers
     def power_classes(self, k):
         H = self.H

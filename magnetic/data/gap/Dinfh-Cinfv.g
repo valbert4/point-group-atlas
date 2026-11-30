@@ -636,6 +636,17 @@ o3m := rec(
       ]
     )
   ),
+  ("level_operators") := [
+    rec(
+      ("corepresentation") := "E",
+      ("index") := "n",
+      ("terms") := [
+        rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+        rec( ("index") := "2n", ("irrep") := "Eg", ("multiplicity") := 1 ),
+        rec( ("irrep") := "A1u", ("multiplicity") := 1 )
+      ]
+    )
+  ],
   ("orbit_space") := rec(
     ("G") := "rotation/Dinfh#/orbit_space",
     ("H") := "rotation/Cinfv#/orbit_space",

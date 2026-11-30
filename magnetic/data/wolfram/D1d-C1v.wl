@@ -358,6 +358,7 @@ o3m = <|
       }
     |>
   |>,
+  "level_operators" -> {},
   "orbifold" -> <|
     "G" -> "rotation/D1d#/orbifold",
     "H" -> "rotation/C1v#/orbifold",

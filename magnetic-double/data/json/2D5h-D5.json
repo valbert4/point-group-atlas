@@ -1386,6 +1386,42 @@
     },
     "symbol": "2D_5h(D_5)"
   },
+  "level_operators": [
+    {
+      "corepresentation": "E1h",
+      "terms": [
+        {
+          "irrep": "A1p",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "E1p",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "A2pp",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "corepresentation": "E3h",
+      "terms": [
+        {
+          "irrep": "A1p",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "E2p",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "A2pp",
+          "multiplicity": 1
+        }
+      ]
+    }
+  ],
   "monomorphism": {
     "map": [
       0,

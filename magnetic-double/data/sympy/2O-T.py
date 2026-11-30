@@ -964,6 +964,20 @@ o3md = {
         'normalizer': {'index': 4, 'symbol': "2O_h1'"},
         'symbol': '2O(T)'
     },
+    'level_operators': [
+        {
+            'corepresentation': 'E1h',
+            'terms': [{'irrep': 'A1', 'multiplicity': 1}, {'irrep': 'T2', 'multiplicity': 1}]
+        },
+        {
+            'corepresentation': '1G3h',
+            'terms': [{'irrep': 'A1', 'multiplicity': 1}, {'irrep': 'T2', 'multiplicity': 1}]
+        },
+        {
+            'corepresentation': '2G3h',
+            'terms': [{'irrep': 'A1', 'multiplicity': 1}, {'irrep': 'T2', 'multiplicity': 1}]
+        }
+    ],
     'monomorphism': {
         'map': [0, 1, 14, 15, 18, 19, 22, 23, 26, 27, 16, 17, 20, 21, 24, 25, 28, 29, 30, 31, 32, 33, 34, 35]
     },

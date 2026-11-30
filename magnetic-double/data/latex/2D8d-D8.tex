@@ -4,6 +4,7 @@
 \documentclass[10pt,a4paper]{article}
 \usepackage{cmap}
 \usepackage[margin=1.8cm,headheight=14pt,headsep=10pt]{geometry}
+\setlength{\maxdepth}{3pt}
 \usepackage[leqno]{amsmath}
 \usepackage{amssymb,booktabs,longtable,array,ragged2e,multicol,multirow,xcolor,fancyhdr,tikz}
 \definecolor{linkblue}{rgb}{0.08,0.33,0.58}
@@ -485,6 +486,18 @@ $\irr{e}_{1/2}$ & $\irr{e}_{1/2}$ & $\irr{e}_{9/2}$ & $\irr{e}_{7/2}$\\*
 $\irr{e}_{3/2}$ & $\irr{e}_{3/2}$ & $\irr{e}_{11/2}$ & $\irr{e}_{5/2}$\\*
 $\irr{e}_{5/2}$ & $\irr{e}_{5/2}$ & $\irr{e}_{13/2}$ & $\irr{e}_{3/2}$\\*
 $\irr{e}_{7/2}$ & $\irr{e}_{7/2}$ & $\irr{e}_{15/2}$ & $\irr{e}_{1/2}$\\
+\bottomrule\end{longtable}}
+\needspace{103pt}
+\section{Operators inside a level}\label{s:level_operators}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../magnetic/CONVENTIONS.pdf\#conv.34.1}{34.1} and \href{../../CONVENTIONS.pdf\#conv.45.1}{45.1}.
+A row is a spinor level, a spinor corepresentation $\mathcal{D}$ of $\grp{2D_{8d}}(\grp{D_{8}})$ of dimension 2 or more, named by its irreps. \label{n:head.operators}A row gives the irreps $\Gamma$ of \href{../../../rotation/data/pdf/D8d.pdf}{$\grp{D_{8d}}$} over $\mathbb{R}$ in the Hermitian operators on its space, with their multiplicities (operators). A quantity even under time reversal that transforms as $\Gamma$ acts inside the level once for each copy of $\Gamma$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../magnetic/CONVENTIONS.pdf\#conv.34.1}{34.1} and \href{../../CONVENTIONS.pdf\#conv.45.1}{45.1}). A quantity odd under time reversal acts once for each copy of the product of $\Gamma$ and the irrep of $\grp{D_{8d}}$ with kernel $\grp{D_{8}}$. The trivial irrep occurs once in each row, and a quantity of another irrep of the row can split the level in first order.
+{\small\begin{longtable}{@{}ll@{}}\toprule
+corep & operators\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irr{e}_{1/2}$ & $\irr{a}_{1} \oplus \irr{b}_{2} \oplus \irr{e}_{1}$\\*
+$\irr{e}_{3/2}$ & $\irr{a}_{1} \oplus \irr{b}_{2} \oplus \irr{e}_{3}$\\*
+$\irr{e}_{5/2}$ & $\irr{a}_{1} \oplus \irr{b}_{2} \oplus \irr{e}_{5}$\\*
+$\irr{e}_{7/2}$ & $\irr{a}_{1} \oplus \irr{b}_{2} \oplus \irr{e}_{7}$\\
 \bottomrule\end{longtable}}
 \needspace{171pt}
 \partbox{Angular momentum}

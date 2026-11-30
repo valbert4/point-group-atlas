@@ -174,6 +174,7 @@ o3md = {
         'normalizer': {'index': 8, 'symbol': "2D_4h1'"},
         'symbol': '2D_2(C_2)'
     },
+    'level_operators': [],
     'monomorphism': {'map': [0, 1, 2, 3]},
     'representative': 4,
     'schema': 'point-group-atlas/magnetic-double/group/1',

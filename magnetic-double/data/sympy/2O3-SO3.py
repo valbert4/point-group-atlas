@@ -2704,6 +2704,24 @@ o3md = {
         'subgroup': 'double/Pinminus3#/subgroup_classes/continuous/5',
         'symbol': '2O(3)(SO(3))'
     },
+    'level_operators': [
+        {
+            'corepresentation': 'Dhalf',
+            'index': 'j',
+            'terms': [
+                {
+                    'index_range': {'from': '0', 'step': 2, 'symbol': 'K', 'to': '2j-1'},
+                    'irrep': 'Dg',
+                    'multiplicity': 1
+                },
+                {
+                    'index_range': {'from': '1', 'step': 2, 'symbol': 'K', 'to': '2j'},
+                    'irrep': 'Du',
+                    'multiplicity': 1
+                }
+            ]
+        }
+    ],
     'representative': {'component': 'iCphi', 'turn': [0, 1]},
     'schema': 'point-group-atlas/magnetic-double/group-continuous/1',
     'signs': [{'component': 'Cphi', 'sign': 1}, {'component': 'iCphi', 'sign': -1}],

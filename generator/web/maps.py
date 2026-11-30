@@ -1,8 +1,8 @@
 r"""The maps of the site, for readers and programs: <catalogue>/sitemap.json, the files of a volume
-(its conventions with each of their sections and its index of notation, its PDF, its groups, each
-with its sections and its data files), then at the root
-sitemap.json, the maps of the volumes in DIR with the files of the atlas itself, and llms.txt, the
-same as a list of links in Markdown.  Every path is a site path, relative to the root; a data file
+(its conventions with each of their sections and its index of notation, its PDF, its references,
+its groups, each with its sections and its data files), then at the root
+sitemap.json, the maps of the volumes in DIR with the files of the atlas itself (the references of
+the whole atlas among them), and llms.txt, the same as a list of links in Markdown.  Every path is a site path, relative to the root; a data file
 is a URL on GitHub at the commit the site is built from (data.Files.url), a PDF its copy in the
 site (data.Files.address)."""
 import os
@@ -34,7 +34,7 @@ def volume_map(site, documents):
     notation = next((p for n, _, p in site.conventions if n == "notation"), None)
     return {"catalogue": site.cat, "title": style.VOLUMES[site.cat], "path": site.cat + "/",
             "conventions": site.cat + "/conventions/", "conventions_sections": sections,
-            "index_of_notation": notation, "pdf": site.volume_pdf,
+            "index_of_notation": notation, "pdf": site.volume_pdf, "references": site.references,
             "data_commit": site.data.ref, "groups": groups}
 
 
@@ -100,7 +100,9 @@ def llms(volumes, index):
     lines += ["## Volumes", ""]
     for v in volumes:
         n = len(v["groups"])
-        held = ["its conventions", "%d group%s" % (n, "" if n == 1 else "s"), "its references"]
+        held = ["its conventions", "%d group%s" % (n, "" if n == 1 else "s"),
+                "[the works that it cites](%s)" % v["references"] if v.get("references")
+                else "its references"]
         if v.get("pdf"):
             held.append("[the volume as one PDF](%s)" % v["pdf"])
         lines.append("- [%s](%s): %s" % (v["title"], v["path"], listed(held)))
@@ -109,7 +111,7 @@ def llms(volumes, index):
               "sections, each with its meaning and the section that defines it"
               % (v["title"], v["index_of_notation"]) for v in volumes if v.get("index_of_notation")]
     lines += ["- [Conventions, %s](%s)" % (v["title"], v["conventions"]) for v in volumes]
-    lines += ["- [References](references/)",
+    lines += ["- [References](references/): every reference of the atlas",
               "- [index.json](%s): %s, and the records that each record names"
               % (index, INDEX_JSON),
               "- [sitemap.json](sitemap.json): the files of the site, by group and section"]

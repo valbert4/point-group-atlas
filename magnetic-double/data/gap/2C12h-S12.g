@@ -2451,6 +2451,56 @@ o3md := rec(
     ),
     ("symbol") := "2C_12h(S_12)"
   ),
+  ("level_operators") := [
+    rec(
+      ("corepresentation") := "1E1h",
+      ("terms") := [
+        rec( ("irrep") := "Ag", ("multiplicity") := 1 ),
+        rec( ("irrep") := "Bu", ("multiplicity") := 1 ),
+        rec( ("irrep") := "1E5u", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "1E3h",
+      ("terms") := [
+        rec( ("irrep") := "Ag", ("multiplicity") := 1 ),
+        rec( ("irrep") := "Bu", ("multiplicity") := 1 ),
+        rec( ("irrep") := "1E3u", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "1E5h",
+      ("terms") := [
+        rec( ("irrep") := "Ag", ("multiplicity") := 1 ),
+        rec( ("irrep") := "Bu", ("multiplicity") := 1 ),
+        rec( ("irrep") := "1E1u", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "1E7h",
+      ("terms") := [
+        rec( ("irrep") := "Ag", ("multiplicity") := 1 ),
+        rec( ("irrep") := "Bu", ("multiplicity") := 1 ),
+        rec( ("irrep") := "1E1u", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "1E9h",
+      ("terms") := [
+        rec( ("irrep") := "Ag", ("multiplicity") := 1 ),
+        rec( ("irrep") := "Bu", ("multiplicity") := 1 ),
+        rec( ("irrep") := "1E3u", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "1E11h",
+      ("terms") := [
+        rec( ("irrep") := "Ag", ("multiplicity") := 1 ),
+        rec( ("irrep") := "Bu", ("multiplicity") := 1 ),
+        rec( ("irrep") := "1E5u", ("multiplicity") := 1 )
+      ]
+    )
+  ],
   ("monomorphism") := rec(
     ("map") := [ 0, 1, 4, 5, 8, 9, 12, 13, 16, 17, 20, 21, 28, 29, 32, 33, 36, 37, 38, 39, 42, 43, 46, 47 ]
   ),

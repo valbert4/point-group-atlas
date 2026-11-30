@@ -1064,6 +1064,48 @@ o3m := rec(
       ]
     )
   ),
+  ("level_operators") := [
+    rec(
+      ("corepresentation") := "E1",
+      ("terms") := [
+        rec( ("irrep") := "A1p", ("multiplicity") := 1 ),
+        rec( ("irrep") := "E2p", ("multiplicity") := 1 ),
+        rec( ("irrep") := "A1pp", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "E2",
+      ("terms") := [
+        rec( ("irrep") := "A1p", ("multiplicity") := 1 ),
+        rec( ("irrep") := "E4p", ("multiplicity") := 1 ),
+        rec( ("irrep") := "A1pp", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "E3",
+      ("terms") := [
+        rec( ("irrep") := "A1p", ("multiplicity") := 1 ),
+        rec( ("irrep") := "E5p", ("multiplicity") := 1 ),
+        rec( ("irrep") := "A1pp", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "E4",
+      ("terms") := [
+        rec( ("irrep") := "A1p", ("multiplicity") := 1 ),
+        rec( ("irrep") := "E3p", ("multiplicity") := 1 ),
+        rec( ("irrep") := "A1pp", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "E5",
+      ("terms") := [
+        rec( ("irrep") := "A1p", ("multiplicity") := 1 ),
+        rec( ("irrep") := "E1p", ("multiplicity") := 1 ),
+        rec( ("irrep") := "A1pp", ("multiplicity") := 1 )
+      ]
+    )
+  ],
   ("orbifold") := rec(
     ("G") := "rotation/D11h#/orbifold",
     ("H") := "rotation/C11v#/orbifold",

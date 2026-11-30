@@ -282,6 +282,16 @@ o3md = <|
     |>,
     "symbol" -> "2C_3h(C_3)"
   |>,
+  "level_operators" -> {
+    <|
+      "corepresentation" -> "1E1h",
+      "terms" -> {
+        <|"irrep" -> "Ap", "multiplicity" -> 1|>,
+        <|"irrep" -> "1E1p", "multiplicity" -> 1|>,
+        <|"irrep" -> "App", "multiplicity" -> 1|>
+      }
+    |>
+  },
   "monomorphism" -> <|"map" -> {0, 1, 2, 3, 4, 5}|>,
   "representative" -> 6,
   "schema" -> "point-group-atlas/magnetic-double/group/1",

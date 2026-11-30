@@ -185,6 +185,18 @@ main > .logo + h1.title { margin-top: 0.55em; }
   font-family: var(--sans); font-size: 0.78rem; }
 .square .arrow.across { flex-direction: column; gap: 0; }
 .square .arrow span[aria-hidden] { font-size: 1.7rem; line-height: 1; color: var(--text); }
+/* the line on the home, under the volumes (quotes.py): every line of the bank is in the file, the
+   first shown until the script after the block has run, then the one of the class on; a quotation
+   in italics with the label of its work under it, a line of the atlas upright; a minimum height,
+   so that the link to the references hardly moves; none in print */
+.lines { max-width: 34rem; min-height: 6.4rem; margin: 2rem auto 1.2rem; text-align: center; }
+.lines > .line { display: none; margin: 0; }
+.lines:not(.js) > .line:first-child, .lines.js > .line.on { display: block; }
+.lines blockquote, .lines p { margin: 0; }
+.lines blockquote p { font-style: italic; }
+.lines figcaption { margin-top: 0.35rem; font-family: var(--sans); font-size: 0.82rem;
+  color: var(--muted); }
+@media print { .lines { display: none; } }
 
 /* math */
 math { font-family: "STIX Two Math", math; font-size: 1.04em; }

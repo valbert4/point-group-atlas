@@ -1203,6 +1203,40 @@ o3md := rec(
     ),
     ("symbol") := "2C_8h(C_8)"
   ),
+  ("level_operators") := [
+    rec(
+      ("corepresentation") := "1E1h",
+      ("terms") := [
+        rec( ("irrep") := "Ag", ("multiplicity") := 1 ),
+        rec( ("irrep") := "Au", ("multiplicity") := 1 ),
+        rec( ("irrep") := "1E1u", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "1E3h",
+      ("terms") := [
+        rec( ("irrep") := "Ag", ("multiplicity") := 1 ),
+        rec( ("irrep") := "Au", ("multiplicity") := 1 ),
+        rec( ("irrep") := "1E3u", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "1E5h",
+      ("terms") := [
+        rec( ("irrep") := "Ag", ("multiplicity") := 1 ),
+        rec( ("irrep") := "Au", ("multiplicity") := 1 ),
+        rec( ("irrep") := "1E3u", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "1E7h",
+      ("terms") := [
+        rec( ("irrep") := "Ag", ("multiplicity") := 1 ),
+        rec( ("irrep") := "Au", ("multiplicity") := 1 ),
+        rec( ("irrep") := "1E1u", ("multiplicity") := 1 )
+      ]
+    )
+  ],
   ("monomorphism") := rec( ("map") := [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 ] ),
   ("representative") := 16,
   ("schema") := "point-group-atlas/magnetic-double/group/1",

@@ -2722,6 +2722,24 @@ o3md := rec(
     ("subgroup") := "double/Pinminus3#/subgroup_classes/continuous/5",
     ("symbol") := "2O(3)(SO(3))"
   ),
+  ("level_operators") := [
+    rec(
+      ("corepresentation") := "Dhalf",
+      ("index") := "j",
+      ("terms") := [
+        rec(
+          ("index_range") := rec( ("from") := "0", ("step") := 2, ("symbol") := "K", ("to") := "2j-1" ),
+          ("irrep") := "Dg",
+          ("multiplicity") := 1
+        ),
+        rec(
+          ("index_range") := rec( ("from") := "1", ("step") := 2, ("symbol") := "K", ("to") := "2j" ),
+          ("irrep") := "Du",
+          ("multiplicity") := 1
+        )
+      ]
+    )
+  ],
   ("representative") := rec( ("component") := "iCphi", ("turn") := [ 0, 1 ] ),
   ("schema") := "point-group-atlas/magnetic-double/group-continuous/1",
   ("signs") := [

@@ -7668,6 +7668,76 @@
     },
     "symbol": "2D_8d(C_8v)"
   },
+  "level_operators": [
+    {
+      "corepresentation": "E1h",
+      "terms": [
+        {
+          "irrep": "A1",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "B1",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "E1",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "corepresentation": "E3h",
+      "terms": [
+        {
+          "irrep": "A1",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "B1",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "E3",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "corepresentation": "E5h",
+      "terms": [
+        {
+          "irrep": "A1",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "B1",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "E5",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "corepresentation": "E7h",
+      "terms": [
+        {
+          "irrep": "A1",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "B1",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "E7",
+          "multiplicity": 1
+        }
+      ]
+    }
+  ],
   "monomorphism": {
     "map": [
       0,

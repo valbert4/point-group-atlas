@@ -21092,6 +21092,38 @@ o3md = {
         'normalizer': {'index': 2, 'symbol': "2I_h1'"},
         'symbol': '2I_h(I)'
     },
+    'level_operators': [
+        {
+            'corepresentation': 'E1h',
+            'terms': [{'irrep': 'A1g', 'multiplicity': 1}, {'irrep': 'T1u', 'multiplicity': 1}]
+        },
+        {
+            'corepresentation': 'E7h',
+            'terms': [{'irrep': 'A1g', 'multiplicity': 1}, {'irrep': 'T2u', 'multiplicity': 1}]
+        },
+        {
+            'corepresentation': 'G3h',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'Hg', 'multiplicity': 1},
+                {'irrep': 'T1u', 'multiplicity': 1},
+                {'irrep': 'T2u', 'multiplicity': 1},
+                {'irrep': 'Gu', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': 'I5h',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'Gg', 'multiplicity': 1},
+                {'irrep': 'Hg', 'multiplicity': 2},
+                {'irrep': 'T1u', 'multiplicity': 2},
+                {'irrep': 'T2u', 'multiplicity': 2},
+                {'irrep': 'Gu', 'multiplicity': 1},
+                {'irrep': 'Hu', 'multiplicity': 1}
+            ]
+        }
+    ],
     'monomorphism': {
         'map': [
             0,

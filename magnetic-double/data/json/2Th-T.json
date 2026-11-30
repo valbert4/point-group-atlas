@@ -3185,6 +3185,46 @@
     },
     "symbol": "2T_h(T)"
   },
+  "level_operators": [
+    {
+      "corepresentation": "E1h",
+      "terms": [
+        {
+          "irrep": "Ag",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "Tu",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "corepresentation": "1G3h",
+      "terms": [
+        {
+          "irrep": "Ag",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "1Eg",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "Tg",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "Au",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "Tu",
+          "multiplicity": 3
+        }
+      ]
+    }
+  ],
   "monomorphism": {
     "map": [
       0,

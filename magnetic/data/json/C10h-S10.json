@@ -3531,6 +3531,76 @@
       ]
     }
   },
+  "level_operators": [
+    {
+      "corepresentation": "1E1g",
+      "terms": [
+        {
+          "irrep": "Ag",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "Bg",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "1E2g",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "corepresentation": "1E2g",
+      "terms": [
+        {
+          "irrep": "Ag",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "Bg",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "1E4g",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "corepresentation": "1E1u",
+      "terms": [
+        {
+          "irrep": "Ag",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "Bg",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "1E2g",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "corepresentation": "1E2u",
+      "terms": [
+        {
+          "irrep": "Ag",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "Bg",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "1E4g",
+          "multiplicity": 1
+        }
+      ]
+    }
+  ],
   "orbifold": {
     "G": "rotation/C10h#/orbifold",
     "H": "rotation/S10#/orbifold",

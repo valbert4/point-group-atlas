@@ -180,6 +180,16 @@ o3md := rec(
     ),
     ("symbol") := "2D_1d(C_2)"
   ),
+  ("level_operators") := [
+    rec(
+      ("corepresentation") := "1E1h",
+      ("terms") := [
+        rec( ("irrep") := "Ag", ("multiplicity") := 1 ),
+        rec( ("irrep") := "Au", ("multiplicity") := 1 ),
+        rec( ("irrep") := "Bu", ("multiplicity") := 2 )
+      ]
+    )
+  ],
   ("monomorphism") := rec( ("map") := [ 0, 1, 3, 2 ] ),
   ("representative") := 4,
   ("schema") := "point-group-atlas/magnetic-double/group/1",

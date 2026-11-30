@@ -571,6 +571,48 @@
       ],
       "type": "object"
     },
+    "level_operators": {
+      "description": "See CONVENTIONS.md section 45.1.",
+      "items": {
+        "additionalProperties": false,
+        "description": "See CONVENTIONS.md section 45.1.",
+        "properties": {
+          "corepresentation": {
+            "description": "See CONVENTIONS.md section 45.1.",
+            "type": "string"
+          },
+          "terms": {
+            "description": "See CONVENTIONS.md section 45.1.",
+            "items": {
+              "additionalProperties": false,
+              "description": "See CONVENTIONS.md section 45.1.",
+              "properties": {
+                "irrep": {
+                  "description": "See CONVENTIONS.md section 45.1.",
+                  "type": "string"
+                },
+                "multiplicity": {
+                  "description": "See CONVENTIONS.md section 45.1.",
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "irrep",
+                "multiplicity"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "corepresentation",
+          "terms"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
     "monomorphism": {
       "additionalProperties": false,
       "description": "See CONVENTIONS.md section 40.4.",

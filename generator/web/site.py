@@ -4,12 +4,13 @@ conventions, the references, the volume and the home.
 Paths are site paths, relative to the site's root; a directory ends with / and its file is
 index.html, and every link is relative (rel), so that the site works from any folder:
 
-    index.html                          the home: the four volumes
+    index.html                          the home: the four volumes, and a line of quotes.json
     <catalogue>/                        the volume: conventions, groups, references
     <catalogue>/conventions/[N/]        the conventions, a file per section (## N.)
+    <catalogue>/references/             the works that the volume cites, as its PDF lists them
     <catalogue>/<stem>/                 a group: its title and contents
     <catalogue>/<stem>/<key>/           a section of the group's document
-    references/                         the references
+    references/                         the references, every entry of REFERENCES.md
     static/                             the stylesheet and the fonts
 
 A link of a document to a file of the repository (an \href of the TeX, relative to the PDF) goes
@@ -28,7 +29,7 @@ import xml.etree.ElementTree as ET
 
 from .. import names
 from ..formats import conventions, latex, lint, notation, style, volume
-from . import data, figures, markdown, tex
+from . import data, figures, markdown, quotes, tex
 from . import math as wmath
 from .tex import Unknown, attr, esc
 
@@ -412,6 +413,7 @@ class Site:
         self.files = []
         self.formulas = 0
         self.volume_pdf = None          # the site path of the volume as one PDF, if built
+        self.references = None          # the site path of the volume's references, if built
         self.conventions = []           # its sections of the conventions: number, title, path
 
     def resolve(self, base, target):
@@ -959,12 +961,51 @@ def write_conventions(site, markdown_text):
 
 
 def write_references(site, markdown_text):
+    """The references of the atlas, references/: every entry of REFERENCES.md."""
     path = "references/"
     notes = Notes(site, path)
     body = '<h1 class="title">References</h1>\n%s' % markdown.references(
         markdown_text, markdown.Writer(notes))
     site.put(path, frame(path, "References \u00b7 %s" % style.TITLE, notes.finish(body)[0],
                          crumbs=[("", style.TITLE), (None, "References")]))
+
+
+def volume_labels(path):
+    """The labels of the entries that the volume as one PDF at `path` lists in its references:
+    its named destinations ref.<label>, as pdfinfo -dests gives them."""
+    try:
+        run = subprocess.run(["pdfinfo", "-dests", path], capture_output=True, text=True)
+    except OSError:
+        raise SystemExit("web: no pdfinfo on the PATH, which the volume's references need")
+    if run.returncode != 0:
+        raise SystemExit("web: pdfinfo -dests fails on %s" % path)
+    return set(re.findall(r'"ref\.([^"]+)"', run.stdout))
+
+
+def write_volume_references(site, markdown_text):
+    """The volume's references, <catalogue>/references/: the entries that the volume as one PDF
+    lists (volume_labels), one to one with its References, in REFERENCES.md's order and each with
+    its label in the whole list; none in a build without that PDF.  Gives its site path, or None."""
+    if not site.volume_pdf:
+        return None
+    path = site.cat + "/references/"
+    labels = volume_labels(os.path.join(site.out, *site.volume_pdf.split("/")))
+    notes = Notes(site, path)
+    body = '<h1 class="title">References</h1>\n%s' % markdown.references(
+        markdown_text, markdown.Writer(notes), labels)
+    site.put(path, frame(path, "References \u00b7 %s \u00b7 %s" % (
+        style.VOLUMES[site.cat], style.TITLE), notes.finish(body)[0], site.cat,
+        [(site.cat + "/", VOLUME_SHORT[site.cat]), (None, "References")]))
+    return path
+
+
+def references_line(site, here):
+    """The paragraph of the volume's file under its heading References: a link to the volume's
+    references, or to those of the atlas in a build without the volume's PDF."""
+    if site.references:
+        return ('<p><a href="%s">References</a>: the works that this volume cites.</p>'
+                % rel(here, site.references))
+    return '<p><a href="%s">References</a></p>' % rel(here, "references/")
 
 
 # ---------------------------------------------------------------- the volume and the home
@@ -1034,14 +1075,13 @@ def write_volume(site):
                                 '<a href="%s">those of volume I</a>' % rel(here, first)
                                 if site.exists(first) else "those of volume I"))
     body = (mark("full", "one head") + '\n<h1 class="title">%s</h1>\n<h2>Conventions</h2>\n'
-            '%s\n<h2>Groups</h2>\n%s\n%s\n%s%s\n<h2>References</h2>\n<p><a href="%s">References'
-            '</a></p>' % (esc(style.VOLUMES[cat]), conventions_line,
-                          "" if built == total else
-                          '<p class="note">This build holds %d of the %d groups, and the others '
-                          'are listed without links.</p>' % (built, total),
-                          grid, others, data.volume_box(site.data, here,
-                                                        volume_pdf(site, here)),
-                          rel(here, "references/")))
+            '%s\n<h2>Groups</h2>\n%s\n%s\n%s%s\n<h2>References</h2>\n%s'
+            % (esc(style.VOLUMES[cat]), conventions_line,
+               "" if built == total else
+               '<p class="note">This build holds %d of the %d groups, and the others are listed '
+               'without links.</p>' % (built, total),
+               grid, others, data.volume_box(site.data, here, volume_pdf(site, here)),
+               references_line(site, here)))
     site.put(here, frame(here, "%s \u00b7 %s" % (style.VOLUMES[cat], style.TITLE), body, cat,
                          [("", style.TITLE), (None, VOLUME_SHORT[cat])]))
 
@@ -1092,15 +1132,14 @@ def write_magnetic_volume(site, cell):
                  'rows stand in the order of volume I. A group of magnetic type I is a point group, and '
                  'its document is in volume I.')
     template = ('\n<h1 class="title">%s</h1>\n<h2>Conventions</h2>\n%s\n<h2>Groups</h2>\n%s<p>'
-                + rows_text.replace("%", "%%") + '</p>\n%s\n%s\n<h2>References</h2>\n'
-                '<p><a href="%s">References</a></p>')
+                + rows_text.replace("%", "%%") + '</p>\n%s\n%s\n<h2>References</h2>\n%s')
     body = (mark("full", "one head") + template % (
                 esc(style.VOLUMES[cat]), conventions_line,
                 "" if built == total else
                 '<p class="note">This build holds %d of the %d groups, and the others are listed '
                 'without links.</p>\n' % (built, total),
                 groups, data.volume_box(site.data, here, volume_pdf(site, here)),
-                rel(here, "references/")))
+                references_line(site, here)))
     site.put(here, frame(here, "%s \u00b7 %s" % (style.VOLUMES[cat], style.TITLE), body, cat,
                          [("", style.TITLE), (None, VOLUME_SHORT[cat])]))
 
@@ -1126,11 +1165,14 @@ def volume_pdf(site, here):
             os.path.getsize(full), pdf_sheets(full))
 
 
-def home(volumes):
+def home(volumes, exists):
     """The home: the mark in the four colors beside the title on its grid (site.css,
     .masthead), then the two volumes, the double cover from I to II, each with its small mark
     and its name in its own colors; the mark, the number and the name of each of `volumes`
-    (catalogues built) link its volume, without an underline."""
+    (catalogues built) link its volume, without an underline.  Under the volumes and above the
+    link to the references stands the line on the home (quotes.block: every line of the bank in
+    the file, one shown, chosen in the reader's browser), which links a group or a section of the
+    conventions where DIR holds its file (`exists`, Site.exists)."""
     def cell(cat, title, note):
         number, _, what = title.partition(": ")
         if cat in volumes:
@@ -1158,6 +1200,7 @@ def home(volumes):
                            cell("magnetic-double", titles["magnetic-double"],
                                 notes["magnetic-double"])])
     body = ('<div class="masthead">%s<h1 class="title"><svg class="titlegrid" %s</h1></div>\n'
-            '<div class="square">%s</div>\n<p><a href="references/">References</a></p>'
-            % (mark("full", "hero"), logo_svg("title.svg", "title"), square))
+            '<div class="square">%s</div>\n%s<p><a href="references/">References</a></p>'
+            % (mark("full", "hero"), logo_svg("title.svg", "title"), square,
+               quotes.block(exists)))
     return frame("", style.TITLE, body)

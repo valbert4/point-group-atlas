@@ -85,14 +85,15 @@ VECTOR_LINES_TEXT = {2: "two", 3: "three", 4: "four", 5: "five", 6: "six"}[VECTO
 # within TEXT_WIDTH.  When even two irreps do not fit side by side, the table is set tight: the
 # gap between matrix entries TIGHT_GAP instead of NORMAL_GAP, the cell padding TIGHT_TABCOLSEP,
 # and the table up to TIGHT_MARGIN into each margin; otherwise it is split into the fewest tables
-# that fit.
+# that fit.  A table set into the margins (tight, or the two copies of a table of products,
+# representations.wrapped_copies) stays within TIGHT_MARGIN of the text block.
 MATRIX_WIDTH = (3.265, 19.16, -5.71)
 MATRIX_SAFETY = 4.0
 VALUE_WIDTH = 5.2
 TEXT_WIDTH = 495.0
 NORMAL_GAP, TIGHT_GAP = "0.2778em", "0.1111em"
 NORMAL_TABCOLSEP, TIGHT_TABCOLSEP = 4.0, 2.0
-TIGHT_MARGIN = 8.0
+TIGHT_MARGIN = 4.5
 GAP_SAVING = 1.5           # pt saved per gap between matrix entries in a tight table
 
 FAMILY = {"Cn": "C_N", "Cnh": "C_{Nh}", "Cnv": "C_{Nv}", "Dn": "D_N", "Dnh": "D_{Nh}",

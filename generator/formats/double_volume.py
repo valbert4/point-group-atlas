@@ -1,5 +1,5 @@
 r"""The volume of the Double catalogue: Rotation's conventions and the catalogue's, the documents of
-its records, the references and the index of notation as one PDF (scope 7.4, Q19):
+its records, the references that it cites and the index of notation as one PDF (scope 7.4, Q19):
 
     python3 -B -m generator.build volume --catalogue double [--out PATH]
                                               (PATH by default point-group-atlas-double.pdf)
@@ -14,7 +14,8 @@ and sections, compiled until its .aux file no longer changes.  What differs:
   - The contents list the documents without figures (TEXT_CONTENTS).
   - Rotation's CONVENTIONS.md (sections 0 to 19) comes first, set as Rotation's build sets it, in
     its catalogue and its registry, whose generated blocks it holds; then the catalogue's CONVENTIONS.md (sections 20 and up), the
-    documents, the references and the index of notation, set in the catalogue's registry.  A
+    documents, the references that the volume cites (volume.cited) and the index of notation,
+    set in the catalogue's registry.  A
     reference to a section of the conventions resolves in whichever file holds it, and the
     preamble defines the commands of both registries (macros).
   - The documents are those of the records built, so that a catalogue built in part gives a
@@ -212,8 +213,9 @@ def render():
             opened.add(block)
             parts.append(r"\addtocontents{toc}{\protect\familymark{%s}}" % block)
         parts.append(group_document(stem, read(stem), known, held, ref, reports))
-    parts.append(V.references_document(reports))
-    parts.append(V.index_document())
+    index = V.index_document()
+    parts.append(V.references_document(reports, V.cited(parts, [index])))
+    parts.append(index)
     lint.lint_compendium(reports, partial=len(stems) < len(names.DOUBLE_NAMES))
     return "\n".join(parts + [r"\end{document}"]) + "\n", figures
 

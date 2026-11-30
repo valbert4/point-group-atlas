@@ -3832,6 +3832,42 @@
     },
     "symbol": "2D_6h(D_3d)"
   },
+  "level_operators": [
+    {
+      "corepresentation": "E1hg",
+      "terms": [
+        {
+          "irrep": "A1g",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "B2g",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "E2g",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "corepresentation": "E1hu",
+      "terms": [
+        {
+          "irrep": "A1g",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "B2g",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "E2g",
+          "multiplicity": 1
+        }
+      ]
+    }
+  ],
   "monomorphism": {
     "map": [
       0,

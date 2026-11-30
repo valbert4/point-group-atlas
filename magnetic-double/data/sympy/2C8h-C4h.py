@@ -1409,6 +1409,40 @@ o3md = {
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "2D_infh1'"},
         'symbol': '2C_8h(C_4h)'
     },
+    'level_operators': [
+        {
+            'corepresentation': '1E1hg',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': 'Bg', 'multiplicity': 1},
+                {'irrep': '1E3g', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': '1E3hg',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': 'Bg', 'multiplicity': 1},
+                {'irrep': '1E1g', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': '1E1hu',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': 'Bg', 'multiplicity': 1},
+                {'irrep': '1E3g', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': '1E3hu',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': 'Bg', 'multiplicity': 1},
+                {'irrep': '1E1g', 'multiplicity': 1}
+            ]
+        }
+    ],
     'monomorphism': {'map': [0, 1, 4, 5, 8, 9, 12, 13, 16, 17, 18, 19, 22, 23, 28, 29]},
     'representative': 2,
     'schema': 'point-group-atlas/magnetic-double/group/1',

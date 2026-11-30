@@ -705,6 +705,33 @@ o3md = {
         'normalizer': {'index': 4, 'symbol': "2D_12h1'"},
         'symbol': '2D_6h(C_6v)'
     },
+    'level_operators': [
+        {
+            'corepresentation': 'E1h',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'A1u', 'multiplicity': 1},
+                {'irrep': 'E1u', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': 'E3h',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'A1u', 'multiplicity': 1},
+                {'irrep': 'B1u', 'multiplicity': 1},
+                {'irrep': 'B2u', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': 'E5h',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'A1u', 'multiplicity': 1},
+                {'irrep': 'E1u', 'multiplicity': 1}
+            ]
+        }
+    ],
     'monomorphism': {
         'map': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47]
     },

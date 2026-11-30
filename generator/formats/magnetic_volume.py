@@ -1,13 +1,13 @@
 r"""The volume of the Magnetic catalogue: Rotation's conventions and the catalogue's, the documents of
-its records, the references and the index of notation as one PDF (scope 7.4, Q19):
+its records, the references that it cites and the index of notation as one PDF (scope 7.4, Q19):
 
     python3 -B -m generator.build volume --catalogue magnetic [--out PATH]
                                               (PATH by default point-group-atlas-magnetic.pdf)
 
 It is set as Double's volume is (double_volume.py, whose helpers it uses): a title sheet, the
 contents without figures, Rotation's CONVENTIONS.md (sections 0 to 19) in Rotation's registry, the
-catalogue's CONVENTIONS.md (sections 30 and up), the documents, the references and the index of
-notation in the catalogue's registry.  The documents are those of the records built, in the order
+catalogue's CONVENTIONS.md (sections 30 and up), the documents, the references that the volume
+cites (volume.cited) and the index of notation in the catalogue's registry.  The documents are those of the records built, in the order
 of the catalogue (names.MAGNETIC_NAMES: each point group G of volume I, its grey group first),
 grouped in the contents by the block of G in volume I.  A link to another document of the
 catalogue leads to it in the volume and is dropped when the volume does not hold it; a link to a
@@ -143,8 +143,9 @@ def render():
             parts.append(r"\addtocontents{toc}{\protect\familymark{%s}}" % block)
         parts.append(group_document(stem, serialize.read_json(names.record_path(stem)), known,
                                     held, ref, reports))
-    parts.append(V.references_document(reports))
-    parts.append(V.index_document())
+    index = V.index_document()
+    parts.append(V.references_document(reports, V.cited(parts, [index])))
+    parts.append(index)
     lint.lint_compendium(reports, partial=True)
     return "\n".join(parts + [r"\end{document}"]) + "\n", {}
 

@@ -1302,6 +1302,63 @@
     },
     "symbol": "2D_6h(C_6v)"
   },
+  "level_operators": [
+    {
+      "corepresentation": "E1h",
+      "terms": [
+        {
+          "irrep": "A1g",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "A1u",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "E1u",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "corepresentation": "E3h",
+      "terms": [
+        {
+          "irrep": "A1g",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "A1u",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "B1u",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "B2u",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "corepresentation": "E5h",
+      "terms": [
+        {
+          "irrep": "A1g",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "A1u",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "E1u",
+          "multiplicity": 1
+        }
+      ]
+    }
+  ],
   "monomorphism": {
     "map": [
       0,

@@ -453,6 +453,7 @@ o3md := rec(
     ("subgroup") := "double/2Dinf#/subduction_subgroups/continuous/0",
     ("symbol") := "2D_inf(C_inf)"
   ),
+  ("level_operators") := [],
   ("representative") := rec( ("component") := "c2p", ("turn") := [ 0, 1 ] ),
   ("schema") := "point-group-atlas/magnetic-double/group-continuous/1",
   ("signs") := [

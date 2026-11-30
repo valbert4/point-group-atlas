@@ -175,7 +175,8 @@ The record of each finite group and the files that it names hold these contents,
   corepresentation table, the symmetrized powers, and the products with their Clebsch–Gordan coefficients. A copy
   whose first columns are a block of the table of H times 1 or i is a pointer to that block with its phase.
 - Subgroups: the subgroup lattice with the magnetic type of each class of subgroups, and in magnetic type III the
-  restriction of each irrep of G over ℝ to the group.
+  restriction of each irrep of G over ℝ to the group and the irreps of G over ℝ in the Hermitian operators on each
+  level of dimension 2 or more.
 - Angular momentum: the restriction of each irrep of O(3)1′ to the group, for J ≤ 6.
 - Tensors: the tensor properties odd under time reversal that the group allows, its multipoles, and the invariant
   polynomials of a polar vector even and an axial vector odd under time reversal.
@@ -224,7 +225,8 @@ The record of each finite preimage and the files that it names hold these conten
   its matrix N, the corepresentation table, the symmetrized powers, and the products with a spinor factor with
   their Clebsch–Gordan coefficients. The corepresentations on which Ē acts as +1 are those of volume III.
 - Subgroups: the subgroup lattice, the preimages and the sections of 2M, and in magnetic type III the splitting of
-  the spinor corepresentations of 2G1′.
+  the spinor corepresentations of 2G1′ and the irreps of G over ℝ in the Hermitian operators on each spinor level of
+  dimension 2 or more.
 - Angular momentum: the multiplicities of the spinor corepresentations in the irreps of Pin⁻(3)1′ for J ≤ 13/2.
 
 An element of 2M acts on vectors, tensors and the functions of the directions as its image in M does, so volume
@@ -383,7 +385,8 @@ volume stage and the file `REFERENCES.pdf` of `pdf`, which write at the reposito
 | `python3 -B -m generator.build all [--jobs N]` | all of the above, in this order | 8 min with 4 jobs |
 | `python3 -B -m generator.build volume [--out PATH]` | `point-group-atlas.pdf`, the volume (below) | 1 min |
 
-The volume stage sets the conventions, the 98 documents, the references and the index of notation in one PDF. The
+The volume stage sets the conventions, the 98 documents, the references that the volume cites and the index of
+notation in one PDF. Each volume lists only the works that it cites, each with its label in REFERENCES.pdf. The
 volume opens on a title sheet and a pictorial contents. The title sheet shows the title on a grid of three rows and
 the commit that the volume is built from. The contents gives every group's symbol and sheet number, with its figure
 where it has one (CONVENTIONS.md section 18). The groups come as on the site: the families C_N, S_2N, C_Nh, C_Nv,
@@ -438,8 +441,9 @@ come as on the site, in the order of volume III, each preimage followed by the s
 
 ## References
 
-The references are listed in REFERENCES.pdf (typeset from REFERENCES.md), and in BibTeX in
-references.bib.
+REFERENCES.pdf (typeset from REFERENCES.md) lists every reference of the atlas, and references.bib gives them in
+BibTeX. Each volume lists the references that it cites, with the labels of REFERENCES.pdf. On the site, `references/`
+lists every reference, and the folder `references/` of each volume, such as `double/references/`, those that it cites.
 
 ## License
 

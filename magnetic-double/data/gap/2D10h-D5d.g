@@ -2869,6 +2869,40 @@ o3md := rec(
     ("normalizer") := rec( ("index") := 2, ("symbol") := "2D_10h1'" ),
     ("symbol") := "2D_10h(D_5d)"
   ),
+  ("level_operators") := [
+    rec(
+      ("corepresentation") := "E1hg",
+      ("terms") := [
+        rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "B2g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "E4g", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "E3hg",
+      ("terms") := [
+        rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "B2g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "E2g", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "E1hu",
+      ("terms") := [
+        rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "B2g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "E4g", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "E3hu",
+      ("terms") := [
+        rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "B2g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "E2g", ("multiplicity") := 1 )
+      ]
+    )
+  ],
   ("monomorphism") := rec(
     ("map") := [ 0, 1, 6, 7, 8, 9, 14, 15, 16, 17, 20, 21, 23, 22, 24, 25, 26, 27, 29, 28, 40, 41, 44, 45, 46, 47, 52, 53, 54, 55, 70, 71, 73, 72, 74, 75, 77, 76, 78, 79 ]
   ),

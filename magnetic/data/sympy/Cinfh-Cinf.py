@@ -509,6 +509,17 @@ o3m = {
             ]
         }
     },
+    'level_operators': [
+        {
+            'corepresentation': '1E',
+            'index': 'n',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'index': '2n', 'irrep': '1Eg', 'multiplicity': 1},
+                {'irrep': 'Au', 'multiplicity': 1}
+            ]
+        }
+    ],
     'orbit_space': {
         'G': 'rotation/Cinfh#/orbit_space',
         'H': 'rotation/Cinf#/orbit_space',

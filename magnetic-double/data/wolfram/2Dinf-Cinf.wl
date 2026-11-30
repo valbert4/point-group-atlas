@@ -399,6 +399,7 @@ o3md = <|
     "subgroup" -> "double/2Dinf#/subduction_subgroups/continuous/0",
     "symbol" -> "2D_inf(C_inf)"
   |>,
+  "level_operators" -> {},
   "representative" -> <|"component" -> "c2p", "turn" -> {0, 1}|>,
   "schema" -> "point-group-atlas/magnetic-double/group-continuous/1",
   "signs" -> {<|"component" -> "Cphi", "sign" -> 1|>, <|"component" -> "c2p", "sign" -> -1|>},

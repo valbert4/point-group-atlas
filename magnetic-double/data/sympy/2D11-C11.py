@@ -3761,6 +3761,7 @@ o3md = {
         'normalizer': {'index': 8, 'symbol': "2D_22h1'"},
         'symbol': '2D_11(C_11)'
     },
+    'level_operators': [],
     'monomorphism': {
         'map': [0, 1, 2, 3, 6, 7, 10, 11, 14, 15, 18, 19, 20, 21, 16, 17, 12, 13, 8, 9, 4, 5]
     },

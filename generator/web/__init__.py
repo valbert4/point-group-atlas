@@ -5,12 +5,14 @@ The website of a catalogue's volume, built from the records, the registry and th
 PDFs are built from: each section of a group's document is latex.sections() converted to HTML
 (tex.py) with its formulas as MathML (math.py, KaTeX through node), the conventions and the
 references their Markdown (markdown.py), all in the frame of site.py.  The site is written into
-DIR, outside the repository: DIR/<catalogue>/, DIR/references/, DIR/static/ (site.css,
+DIR, outside the repository: DIR/<catalogue>/ (with DIR/<catalogue>/references/, the works that the
+volume cites, as its PDF lists them), DIR/references/ (every reference), DIR/static/ (site.css,
 site.js, the tab icons and the title of the bar from logo/, and the fonts, STIX Two from TeX
 Live with hints removed by fontTools, with their license OFL.txt beside them) and the home
-DIR/index.html; the data files are linked on GitHub at the commit (data.py); the volume as one
-PDF, as the volume stage builds it, is DIR/<catalogue>/<its file name> (--volume PDF serves a
-built one); a build replaces the files of its catalogue there.
+DIR/index.html, with a line of the bank quotes.json under the volumes (quotes.py); the data
+files are linked on GitHub at the commit (data.py); the volume as one PDF, as the volume stage
+builds it, is DIR/<catalogue>/<its file name> (--volume PDF serves a built one); a build
+replaces the files of its catalogue there.
 --groups builds some groups only, their links to the others left as text, and no volume PDF
 without --volume.  --cache keeps the MathML of the formulas between builds (a SQLite file).
 
@@ -21,9 +23,10 @@ volume I where DIR holds it, so volume I is built first.
 The build stops on a command or environment that the converter does not know, on a formula that
 KaTeX cannot read, and, once the files are written, on any TeX left in the text of a file, on any
 link or anchor of the site that does not resolve, on a number of a section or display that is not
-the PDF's (data/pdf/numbers.json), and on a file without the mark in its bar, its tab icon, or the
-mark by its title (beside it on the home, above it on the volume's file).  --repeat builds a
-second time beside DIR, and the two builds must give the same files.
+the PDF's (data/pdf/numbers.json), on a file without the mark in its bar, its tab icon, or the
+mark by its title (beside it on the home, above it on the volume's file), and on a fault of the
+line on the home (quotes.py: the bank, the block under the volumes, and its script run under
+node).  --repeat builds a second time beside DIR, and the two builds must give the same files.
 """
 import copy
 import os
@@ -42,7 +45,7 @@ except ImportError:
 
 from .. import names, serialize
 from ..formats import latex, lint, notation
-from . import data, figures, maps
+from . import data, figures, maps, quotes
 from . import math as wmath
 from . import site as S
 
@@ -252,14 +255,16 @@ def build(args, out, conditions=True):
         with open(names.path("CONVENTIONS.md"), encoding="utf-8") as fh:
             S.write_conventions(site, fh.read())
         with open(names.repository_path("REFERENCES.md"), encoding="utf-8") as fh:
-            S.write_references(site, fh.read())
+            references_md = fh.read()
+        S.write_references(site, references_md)
         site.volume_pdf = volume_pdf(args, out)
+        site.references = S.write_volume_references(site, references_md)
         S.write_volume(site)
     finally:
         renderer.close()
         diagrams.close()
     volumes = [c for c in names.CATALOGUES if os.path.isfile(os.path.join(out, c, "index.html"))]
-    site.put("", S.home(volumes))
+    site.put("", S.home(volumes, site.exists))
     maps.write(site, documents, out)
     os.makedirs(os.path.join(out, "static"), exist_ok=True)
     for name in ("site.css", "site.js"):
@@ -280,7 +285,8 @@ def build(args, out, conditions=True):
              ("links that do not resolve, in the files of every volume in DIR",
               unresolved(out, html_files(out))),
              ("numbers that differ from the PDFs'", numbers_differ(documents)),
-             ("files without their marks", unmarked(out, site.files, names.CATALOGUE))]
+             ("files without their marks", unmarked(out, site.files, names.CATALOGUE)),
+             ("faults of the line on the home", quotes.faults(out, args.node))]
     print("web: %d files in %s; %d formulas (%d rendered, %d from the cache); %d diagrams (%d "
           "compiled, %d from the cache); %d links to %d groups outside the build left as text; "
           "%d data files linked at %s; %d PDFs of the repository copied into %s/"

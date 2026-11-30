@@ -200,7 +200,8 @@ o3m = <|
         "jahn" -> "aeV[V2]",
         "properties" -> {
           "piezomagnetism",
-          "the real part of second-harmonic generation by a magnetic dipole"
+          "the real part of second-harmonic generation by a magnetic dipole",
+          "the magnetoelectric effect quadratic in the electric field"
         },
         "spaces" -> {"piezoelectric"}
       |>,
@@ -468,6 +469,16 @@ o3m = <|
       }
     |>
   |>,
+  "level_operators" -> {
+    <|
+      "corepresentation" -> "E1",
+      "terms" -> {
+        <|"irrep" -> "A1", "multiplicity" -> 1|>,
+        <|"irrep" -> "B1", "multiplicity" -> 1|>,
+        <|"irrep" -> "E2", "multiplicity" -> 1|>
+      }
+    |>
+  },
   "orbifold" -> <|
     "G" -> "rotation/C6v#/orbifold",
     "H" -> "rotation/C3v#/orbifold",

@@ -1014,6 +1014,48 @@ o3m = <|
       }
     |>
   |>,
+  "level_operators" -> {
+    <|
+      "corepresentation" -> "1E1",
+      "terms" -> {
+        <|"irrep" -> "Ap", "multiplicity" -> 1|>,
+        <|"irrep" -> "1E2p", "multiplicity" -> 1|>,
+        <|"irrep" -> "App", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "corepresentation" -> "1E2",
+      "terms" -> {
+        <|"irrep" -> "Ap", "multiplicity" -> 1|>,
+        <|"irrep" -> "1E4p", "multiplicity" -> 1|>,
+        <|"irrep" -> "App", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "corepresentation" -> "1E3",
+      "terms" -> {
+        <|"irrep" -> "Ap", "multiplicity" -> 1|>,
+        <|"irrep" -> "1E5p", "multiplicity" -> 1|>,
+        <|"irrep" -> "App", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "corepresentation" -> "1E4",
+      "terms" -> {
+        <|"irrep" -> "Ap", "multiplicity" -> 1|>,
+        <|"irrep" -> "1E3p", "multiplicity" -> 1|>,
+        <|"irrep" -> "App", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "corepresentation" -> "1E5",
+      "terms" -> {
+        <|"irrep" -> "Ap", "multiplicity" -> 1|>,
+        <|"irrep" -> "1E1p", "multiplicity" -> 1|>,
+        <|"irrep" -> "App", "multiplicity" -> 1|>
+      }
+    |>
+  },
   "orbifold" -> <|
     "G" -> "rotation/C11h#/orbifold",
     "H" -> "rotation/C11#/orbifold",

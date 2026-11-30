@@ -2007,6 +2007,42 @@
       ]
     }
   },
+  "level_operators": [
+    {
+      "corepresentation": "B1",
+      "terms": [
+        {
+          "irrep": "A1",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "B1",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "B2",
+          "multiplicity": 2
+        }
+      ]
+    },
+    {
+      "corepresentation": "E1",
+      "terms": [
+        {
+          "irrep": "A1",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "B2",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "E2",
+          "multiplicity": 1
+        }
+      ]
+    }
+  ],
   "orbifold": {
     "G": "rotation/C8v#/orbifold",
     "H": "rotation/C4v#/orbifold",

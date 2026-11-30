@@ -369,6 +369,16 @@ o3m = <|
       }
     |>
   |>,
+  "level_operators" -> {
+    <|
+      "corepresentation" -> "1E1",
+      "terms" -> {
+        <|"irrep" -> "Ag", "multiplicity" -> 1|>,
+        <|"irrep" -> "1E1g", "multiplicity" -> 1|>,
+        <|"irrep" -> "Au", "multiplicity" -> 1|>
+      }
+    |>
+  },
   "orbifold" -> <|
     "G" -> "rotation/S6#/orbifold",
     "H" -> "rotation/C3#/orbifold",

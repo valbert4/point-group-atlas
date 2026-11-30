@@ -370,6 +370,7 @@ o3m := rec(
       ]
     )
   ),
+  ("level_operators") := [],
   ("orbifold") := rec(
     ("G") := "rotation/C2h#/orbifold",
     ("H") := "rotation/C1v#/orbifold",

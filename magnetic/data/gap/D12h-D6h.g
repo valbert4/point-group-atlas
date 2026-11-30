@@ -2017,6 +2017,56 @@ o3m := rec(
       ]
     )
   ),
+  ("level_operators") := [
+    rec(
+      ("corepresentation") := "B1g",
+      ("terms") := [
+        rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "B1g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "B2g", ("multiplicity") := 2 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "E1g",
+      ("terms") := [
+        rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "B2g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "E2g", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "E2g",
+      ("terms") := [
+        rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "B2g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "E4g", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "B1u",
+      ("terms") := [
+        rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "B1g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "B2g", ("multiplicity") := 2 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "E1u",
+      ("terms") := [
+        rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "B2g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "E2g", ("multiplicity") := 1 )
+      ]
+    ),
+    rec(
+      ("corepresentation") := "E2u",
+      ("terms") := [
+        rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "B2g", ("multiplicity") := 1 ),
+        rec( ("irrep") := "E4g", ("multiplicity") := 1 )
+      ]
+    )
+  ],
   ("orbifold") := rec(
     ("G") := "rotation/D12h#/orbifold",
     ("H") := "rotation/D6h#/orbifold",

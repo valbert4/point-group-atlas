@@ -972,22 +972,43 @@ def reference_labels(entries):
 ANCHOR = r"\raisebox{\baselineskip}[0pt][0pt]{\hypertarget{%s}{}}"
 
 
-def references_body(markdown_text):
+def references_body(markdown_text, cited=None):
     """The LaTeX of REFERENCES.md: its title without a contents list, then its list, each
     entry labeled by its authors' initials and its year (reference_label), in a margin as wide
-    as its widest label, and anchored ref.<label> for the citations (link_citations)."""
+    as its widest label, and anchored ref.<label> for the citations (link_citations); with
+    `cited`, the labels that a volume cites, those entries alone (selected)."""
     bs = blocks(markdown_text.split("\n"))
     if not bs or bs[0][0] != "heading" or bs[0][1][1] != "References":
         raise ValueError("REFERENCES.md does not open with the title References")
     out = [HEADING % "References"]
-    for kind, data in bs[1:]:
+    for kind, data in selected(bs[1:], cited):
         if kind == "list":
-            labels = reference_labels(entries_of(data))
+            data, labels = data
             out.append(list_tex(data, 0, labels=labels,
                                 anchors=["ref." + label.strip("[]") for label in labels]))
         else:
             out.append(block_tex(kind, data, 0))
     return "\n\n".join(out)
+
+
+def selected(bs, cited=None):
+    """The blocks of REFERENCES.md after its title, each list as (items, labels), its entries
+    labeled as in the whole list (reference_labels); with `cited`, a set of labels, each list
+    keeps the entries of those labels alone, in its order, and a label of `cited` that no entry
+    has is an error."""
+    out, held = [], set()
+    for kind, data in bs:
+        if kind == "list":
+            labels = reference_labels(entries_of(data))
+            held.update(label.strip("[]") for label in labels)
+            keep = [k for k, label in enumerate(labels)
+                    if cited is None or label.strip("[]") in cited]
+            data = ([data[k] for k in keep], [labels[k] for k in keep])
+        out.append((kind, data))
+    missing = sorted(set(cited or ()) - held)
+    if missing:
+        raise ValueError("a citation of %s, which REFERENCES.md does not list" % ", ".join(missing))
+    return out
 
 
 def entries_of(items):

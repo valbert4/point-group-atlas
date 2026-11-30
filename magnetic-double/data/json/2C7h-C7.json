@@ -3092,6 +3092,59 @@
     },
     "symbol": "2C_7h(C_7)"
   },
+  "level_operators": [
+    {
+      "corepresentation": "1E1h",
+      "terms": [
+        {
+          "irrep": "Ap",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "1E1p",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "App",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "corepresentation": "1E3h",
+      "terms": [
+        {
+          "irrep": "Ap",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "1E3p",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "App",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "corepresentation": "1E5h",
+      "terms": [
+        {
+          "irrep": "Ap",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "1E2p",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "App",
+          "multiplicity": 1
+        }
+      ]
+    }
+  ],
   "monomorphism": {
     "map": [
       0,

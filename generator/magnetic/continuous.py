@@ -775,6 +775,122 @@ def splitting(M, coreps):
     return rows
 
 
+def real_levels(P):
+    """[families] of the irreps of P over R: a family alone, or a complex pair of families under its first."""
+    out, seen = [], set()
+    for f in P.ids:
+        if f in seen:
+            continue
+        fs = [f]
+        seen.add(f)
+        mate = P.family[f].get("conjugate_of")
+        if mate:
+            fs.append(mate)
+            seen.add(mate)
+        out.append(fs)
+    return out
+
+
+def operators_character(M, entry, n):
+    """{component of G: Laurent polynomial} of the real representation of M on the Hermitian operators of the
+    corepresentation of the family at the index n, read on G (section 34.1): |chi(h)|^2 on the components of H, and on
+    a component outside H the character at g^2 = (Theta g)^2, which lies on Cphi at twice the angle of an arc and is E
+    on an atom."""
+    G = M.G
+    x = M.character(entry, n)
+    out = {}
+    for c in G.components:
+        if c in M.inside:
+            out[c] = times(x[c], conjugate(x[c]))
+        elif G.arc(c):
+            out[c] = power_map(x["Cphi"], 2)
+        else:
+            out[c] = {0: at_zero(x["Cphi"])}
+    return out
+
+
+def decompose_levels(M, x, top=None):
+    """[(first family, index, multiplicity)] of a real representation of G of the character x in the irreps of G over
+    R, which must add up to x: over the instances of index up to `top`, or, without `top`, of an index among the
+    harmonics of x."""
+    G = M.G
+    harmonics = sorted({abs(h) for p in x.values() for h in p})
+    left, out = dict(x), []
+    for fs in real_levels(G):
+        f = fs[0]
+        if not G.indexed(f):
+            indices = (0,)
+        elif top is None:
+            indices = [t for t in harmonics if t >= G.least(f)]
+        else:
+            indices = range(G.least(f), top + 1)
+        for n in indices:
+            parts = [G.chi(q, n) for q in fs]
+            y = {c: plus(*[(1, p[c]) for p in parts]) for c in G.components}
+            norm = G.integral({c: times(y[c], conjugate(y[c])) for c in G.components})
+            m = G.integral({c: times(x[c], conjugate(y[c])) for c in G.components})
+            if not (m.is_rational() and norm.is_rational()):
+                raise AssertionError("%s: a count %r" % (G.stem, m))
+            m = m.as_fraction() / norm.as_fraction()
+            if m.denominator != 1 or m < 0:
+                raise AssertionError("%s: a count %s" % (G.stem, m))
+            if m:
+                out.append((f, n if G.indexed(f) else None, int(m)))
+                left = {c: plus((1, left[c]), (-m, y[c])) for c in G.components}
+    if any(left[c] for c in G.components):
+        raise AssertionError("%s: the operators of a level do not add up" % G.stem)
+    return out
+
+
+def level_operators(M, coreps):
+    """level_operators of a group of magnetic type III (sections 34.1 and 37.4): for each family of corepresentations
+    with an instance of dimension 2 or more, the irreps of G over R of the Hermitian operators on its space, as
+    functions of its index.  An axial group decomposes them at INDEX, the index of a term written as a multiple of the
+    family's symbol, and every index up to INDEX_LAST must agree; O(3)(SO(3)) gives the instances D^(K,(-1)^K),
+    K = 0, 1, ..., 2J, two ranges of K of step 2, which must agree for J up to CUBE_MAX.  Each instance must hold the
+    trivial irrep once."""
+    G, H = M.G, M.H
+    rows = []
+    trivial = unit_family(G.trivial())[0]
+    for entry in coreps:
+        f, case = entry[0], entry[1]
+        width = 2 if case in ("b", "c") else 1
+        top = INDEX_LAST if H.indexed(f) else 0
+        if not any(width * H.dim(f, n) >= 2 for n in (range(H.least(f), top + 1) if H.indexed(f) else (0,))):
+            continue
+        row = {"corepresentation": f}
+        if H.indexed(f):
+            row["index"] = H.symbol(f)
+        if H.spherical:
+            even, odd = ("Dg", "Du") if "Dg" in G.ids else (None, None)
+            if even is None:
+                raise AssertionError("%s: the families of a spherical G" % G.stem)
+            row["terms"] = [
+                {"irrep": even, "index_range": {"from": "0", "step": 2, "symbol": "K", "to": "2J"}, "multiplicity": 1},
+                {"irrep": odd, "index_range": {"from": "1", "step": 2, "symbol": "K", "to": "2J-1"}, "multiplicity": 1}]
+            for J in range(CUBE_MAX + 1):
+                got = {(g, n): m for g, n, m in decompose_levels(M, operators_character(M, entry, J), 2 * J)}
+                want = {(even if K % 2 == 0 else odd, K): 1 for K in range(2 * J + 1)}
+                if got != want:
+                    raise AssertionError("%s: the operators of %s at J = %d: %s" % (G.stem, f, J, got))
+        else:
+            at = INDEX if H.indexed(f) else 0
+            row["terms"] = [{"irrep": g, "index": index_expression(n, H.symbol(f)), "multiplicity": m}
+                            if n is not None else {"irrep": g, "multiplicity": m}
+                            for g, n, m in decompose_levels(M, operators_character(M, entry, at))]
+            for n in (range(max(1, H.least(f)), INDEX_LAST + 1) if H.indexed(f) else ()):
+                got = sorted(decompose_levels(M, operators_character(M, entry, n)), key=str)
+                want = sorted([(t["irrep"], value(t["index"], n) if "index" in t else None, t["multiplicity"])
+                               for t in row["terms"]], key=str)
+                if got != want:
+                    raise AssertionError("%s: the operators of %s at %d: %s, the rule gives %s" % (
+                        G.stem, f, n, got, want))
+            if [t["multiplicity"] for t in row["terms"] if t["irrep"] == trivial and "index" not in t] != [1]:
+                raise AssertionError("%s: the trivial irrep among the operators of %s" % (G.stem, f))
+        rows.append(row)
+    return rows
+
+
 # ---------------------------------------------------------------- the invariants
 # The words of a multiplicity for every J, by its values at J = 0, 1, ..., 12.
 EVERY = (("0", lambda J: 0), ("1", lambda J: 1), ("1 for J even", lambda J: 1 - J % 2),
@@ -979,6 +1095,7 @@ def record(stem):
                                    for i in range(3)]}
         doc["signs"] = [{"component": c, "sign": M.sign(c)} for c in M.G.components]
         doc["splitting"] = splitting(M, coreps)
+        doc["level_operators"] = level_operators(M, coreps)
         doc["orbit_space"] = {"G": rot(g, "/orbit_space"), "H": rot(h, "/orbit_space"),
                               "images": {k: rot(s, "/orbit_space") for k, s in img.items()}}
     doc["subgroup_classes"] = CS.subgroup_classes(M)

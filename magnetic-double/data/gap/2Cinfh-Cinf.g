@@ -303,6 +303,17 @@ o3md := rec(
     ("subgroup") := "double/2Cinfh#/subduction_subgroups/continuous/0",
     ("symbol") := "2C_infh(C_inf)"
   ),
+  ("level_operators") := [
+    rec(
+      ("corepresentation") := "1Eh",
+      ("index") := "n",
+      ("terms") := [
+        rec( ("irrep") := "Ag", ("multiplicity") := 1 ),
+        rec( ("irrep") := "Au", ("multiplicity") := 1 ),
+        rec( ("index") := "2n", ("irrep") := "1Eu", ("multiplicity") := 1 )
+      ]
+    )
+  ],
   ("representative") := rec( ("component") := "iCphi", ("turn") := [ 0, 1 ] ),
   ("schema") := "point-group-atlas/magnetic-double/group-continuous/1",
   ("signs") := [

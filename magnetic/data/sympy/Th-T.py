@@ -553,6 +553,25 @@ o3m = {
             ]
         }
     },
+    'level_operators': [
+        {
+            'corepresentation': '1E',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': '1Eg', 'multiplicity': 1},
+                {'irrep': 'Au', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': 'T',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': '1Eg', 'multiplicity': 1},
+                {'irrep': 'Tg', 'multiplicity': 1},
+                {'irrep': 'Tu', 'multiplicity': 1}
+            ]
+        }
+    ],
     'orbifold': {
         'G': 'rotation/Th#/orbifold',
         'H': 'rotation/T#/orbifold',

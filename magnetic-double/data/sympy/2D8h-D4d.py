@@ -1596,6 +1596,40 @@ o3md = {
         'normalizer': {'index': 2, 'symbol': "2D_8h1'"},
         'symbol': '2D_8h(D_4d)'
     },
+    'level_operators': [
+        {
+            'corepresentation': 'E1h',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'B1u', 'multiplicity': 1},
+                {'irrep': 'E3u', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': 'E3h',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'B1u', 'multiplicity': 1},
+                {'irrep': 'E1u', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': 'E5h',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'B1u', 'multiplicity': 1},
+                {'irrep': 'E1u', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': 'E7h',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'B1u', 'multiplicity': 1},
+                {'irrep': 'E3u', 'multiplicity': 1}
+            ]
+        }
+    ],
     'monomorphism': {
         'map': [0, 1, 6, 7, 8, 9, 14, 15, 24, 25, 26, 27, 29, 28, 30, 31, 36, 37, 38, 39, 44, 45, 46, 47, 50, 51, 52, 53, 54, 55, 48, 49]
     },

@@ -523,6 +523,17 @@ o3md = {
         'subgroup': 'double/2Dinfh#/subduction_subgroups/continuous/3',
         'symbol': '2D_infh(D_inf)'
     },
+    'level_operators': [
+        {
+            'corepresentation': 'Eh',
+            'index': 'n',
+            'terms': [
+                {'irrep': 'A1g', 'multiplicity': 1},
+                {'irrep': 'A2u', 'multiplicity': 1},
+                {'index': '2n', 'irrep': 'Eu', 'multiplicity': 1}
+            ]
+        }
+    ],
     'representative': {'component': 'iCphi', 'turn': [0, 1]},
     'schema': 'point-group-atlas/magnetic-double/group-continuous/1',
     'signs': [

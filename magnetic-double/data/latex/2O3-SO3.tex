@@ -4,6 +4,7 @@
 \documentclass[10pt,a4paper]{article}
 \usepackage{cmap}
 \usepackage[margin=1.8cm,headheight=14pt,headsep=10pt]{geometry}
+\setlength{\maxdepth}{3pt}
 \usepackage[leqno]{amsmath}
 \usepackage{amssymb,booktabs,longtable,array,ragged2e,multicol,multirow,xcolor,fancyhdr,tikz}
 \definecolor{linkblue}{rgb}{0.08,0.33,0.58}
@@ -347,6 +348,15 @@ $\grp{Pin^{-}(3)}1'$ & $\grp{2O(3)}(\grp{SO(3)})$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
 $\irrJp{J}{+}$ & $\irrJ{J}$\\*
 $\irrJp{J}{-}$ & $\irrJ{J}$\\
+\bottomrule\end{longtable}}
+\needspace{103pt}
+\section{Operators inside a level}\label{s:level_operators}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../magnetic/CONVENTIONS.pdf\#conv.34.1}{34.1}, \href{../../CONVENTIONS.pdf\#conv.45.1}{45.1} and \href{../../CONVENTIONS.pdf\#conv.49.4}{49.4}.
+A row is a family of spinor corepresentations of $\grp{2O(3)}(\grp{SO(3)})$, named by its irreps, whose members of dimension 2 or more are spinor levels. \label{n:head.operators}A row gives the irreps $\Gamma$ of \href{../../../rotation/data/pdf/O3.pdf}{$\grp{O(3)}$} over $\mathbb{R}$ in the Hermitian operators on the space of each member, with their multiplicities (operators), as functions of the index. A quantity even under time reversal that transforms as $\Gamma$ acts inside the level once for each copy of $\Gamma$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../magnetic/CONVENTIONS.pdf\#conv.34.1}{34.1} and \href{../../CONVENTIONS.pdf\#conv.45.1}{45.1}). A quantity odd under time reversal acts once for each copy of the product of $\Gamma$ and the irrep of $\grp{O(3)}$ with kernel $\grp{SO(3)}$. The trivial irrep occurs once in each row, and a quantity of another irrep of the row can split the level in first order.
+{\small\begin{longtable}{@{}ll@{}}\toprule
+corep & operators\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irrJ{J}$ & $\bigoplus_{K=0,2,\dots,2J - 1} \irrJp{K}{+} \oplus \bigoplus_{K=1,3,\dots,2J} \irrJp{K}{-}$\\
 \bottomrule\end{longtable}}
 \needspace{171pt}
 \partbox{Angular momentum}

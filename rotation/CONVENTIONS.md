@@ -1639,8 +1639,8 @@ the left coset of the inverse of $`\mathsfit{\xi}_j`$. Each orbit has these fiel
 
   An orbit whose `shape` is uniform has it as its one uniform shape. A `rectangle` has a square among its uniform
   shapes, a `prism` has a uniform prism and a `cuboid` has a cube. In $`\mathsf{T}`$, $`\mathsf{T_{h}}`$, $`\mathsf{T_{d}}`$, $`\mathsf{O}`$, $`\mathsf{O_{h}}`$, $`\mathsf{I}`$ and $`\mathsf{I_{h}}`$ a solid is an
-  orbit when its symmetry group, one of these groups in the frame of section 3, contains $`\mathsf{G}`$ and $`\mathsf{G}`$ moves a
-  vertex to every vertex. The vertex then has a stabilizer of class $`\mathsf{H}`$.
+  orbit when its symmetry group contains $`\mathsf{G}`$ and $`\mathsf{G}`$ moves a vertex to every vertex. The symmetry group
+  of such a solid is one of these groups in the frame of section 3. The vertex then has a stabilizer of class $`\mathsf{H}`$.
 
   In an axial group the orbit of a point off the axis $`z`$ lies on one plane perpendicular to $`z`$ or on two, at
   opposite heights. It is uniform in these cases:
@@ -1656,8 +1656,8 @@ to that of the trivial irrep of $`\mathsf{H}`$ in $`\Gamma\!\downarrow \mathsf{H
 the vectors of $`\Gamma`$ that $`\mathsf{H}`$ fixes. Thus some nonzero vector of $`\Gamma`$ has the stabilizer $`\mathsf{H}`$ exactly when $`\Gamma`$ occurs
 in the permutation representation of $`\mathsf{H}`$, and more often than in that of every class of subgroups that contain $`\mathsf{H}`$
 properly. The permutation representation of $`\mathsf{H}`$ is that of its orbit, or of its figure of section 12.6. For a
-nontrivial $`\Gamma`$ these stabilizers are its kernel and its epikernels [CV89], the symmetries that a distortion of
-symmetry $`\Gamma`$ can leave. The number of cycles of $`\mathsfit{g}`$ is $`c(\mathsfit{g})`$, and the $`q^N`$
+nontrivial $`\Gamma`$ these stabilizers are its kernel and its epikernels [Asc77, CV89], the symmetries that a
+distortion of symmetry $`\Gamma`$ can leave. The number of cycles of $`\mathsfit{g}`$ is $`c(\mathsfit{g})`$, and the $`q^N`$
 products of one of $`q`$ states of each point (one nuclear spin state of each atom, for instance) carry the
 character $`q^{c(\mathsfit{g})}`$. In this character $`\Gamma`$ has the multiplicity $`\frac{1}{\lvert\mathsf{G}\rvert} \sum_{\mathsfit{g}} q^{c(\mathsfit{g})}\, \chi_\Gamma(\mathsfit{g})^*`$, which for the trivial irrep is
 the number of colorings of the points with $`q`$ colors up to $`\mathsf{G}`$. The displacements of the points, a vector at
@@ -1914,7 +1914,7 @@ carries the irrep `determinant_character`. The last column counts the 32 crystal
 | $`\mathrm{eV}`$ | $`D^{(1,+)}`$ | `axial-1` | ferroaxial order, the antisymmetric parts of the Seebeck and Peltier tensors | 13 |
 | $`\mathrm{e[V^{2}]}`$ | $`D^{(0,-)} \oplus D^{(2,-)}`$ | `axial-2` | optical activity | 15 |
 | $`\mathrm{\{V^{2}\}V}`$ | $`D^{(0,-)} \oplus D^{(1,-)} \oplus D^{(2,-)}`$ | `polar-1`, `axial-2` | the dielectric tensor to first order in the wave vector | 18 |
-| $`\mathrm{V[V^{2}]}`$ | $`2D^{(1,-)} \oplus D^{(2,-)} \oplus D^{(3,-)}`$ | `piezoelectric` | piezoelectricity, the Pockels effect, the real part of second-harmonic generation, the real part of optical rectification, the second-order magnetoelectric effect | 20 |
+| $`\mathrm{V[V^{2}]}`$ | $`2D^{(1,-)} \oplus D^{(2,-)} \oplus D^{(3,-)}`$ | `piezoelectric` | piezoelectricity, the Pockels effect, the real part of second-harmonic generation, the real part of optical rectification, the magnetoelectric effect quadratic in the magnetic field [Riv09] | 20 |
 | $`\mathrm{[V^{3}]}`$ | $`D^{(1,-)} \oplus D^{(3,-)}`$ | `polar-3` | the real part of the second-order susceptibility without dispersion | 18 |
 | $`\mathrm{V^{3}}`$ | $`D^{(0,-)} \oplus 3D^{(1,-)} \oplus 2D^{(2,-)} \oplus D^{(3,-)}`$ | `polar-1`, `axial-2`, `piezoelectric` | the real part of the second-order susceptibility | 21 |
 | $`\mathrm{e[V^{2}]V}`$ | $`2D^{(1,+)} \oplus D^{(2,+)} \oplus D^{(3,+)}`$ | `electrogyration` | electrogyration | 29 |
@@ -1924,6 +1924,12 @@ carries the irrep `determinant_character`. The last column counts the 32 crystal
 Every other time-even property of these works is allowed in every point group: its tensor carries $`D^{(0,+)}`$.
 These properties include the dielectric and magnetic susceptibilities, the conductivities and the elastic,
 photoelastic and third-harmonic tensors.
+
+The space `elastic` contains the trivial irrep once for each independent elastic modulus in the frame of section 3.
+These moduli number 21, 13, 9, 7 or 6, 7 or 6, 5 and 3 in the seven crystal systems, from triclinic to cubic. A
+choice of axes removes 3 moduli in $`\mathsf{C_{1}}`$ and $`\mathsf{C_{i}}`$ and 1 in the monoclinic classes and in
+$`\mathsf{C_{4}}`$, $`\mathsf{S_{4}}`$, $`\mathsf{C_{4h}}`$, $`\mathsf{C_{3}}`$ and $`\mathsf{S_{6}}`$, so each crystal system has
+one count [Jud82, section 2].
 
 ### 13.3 Selection rules
 
@@ -1974,7 +1980,9 @@ $`\Gamma`$ at one $`J`$. In $`\mathsf{T_{h}}`$, $`\mathsf{O_{h}}`$, $`\mathsf{I_
 
 Time reversal $`\varTheta`$ acts on a function by complex conjugation (section 31.1), and on the kets as
 $`\varTheta \bigl\lvert{}^{J}_{\,m}\bigr\rangle = (-1)^m \bigl\lvert{}^{J}_{\,-m}\bigr\rangle`$. It replaces each coefficient $`e_m`$ of a vector by
-$`(-1)^m`$ times the conjugate of $`e_{-m}`$ and keeps its $`\mathrm{tot}`$. Every block of the bases of this catalogue, in its
+$`(-1)^m`$ times the conjugate of $`e_{-m}`$ and keeps its $`\mathrm{tot}`$. Other works write
+$`\varTheta \bigl\lvert{}^{J}_{\,m}\bigr\rangle = (-1)^{J-m} \bigl\lvert{}^{J}_{\,-m}\bigr\rangle`$ for every $`J`$, a rule that differs
+from the rule above by the sign $`(-1)^J`$ on these kets. Every block of the bases of this catalogue, in its
 records and in its files, is adapted to time reversal in one of two ways:
 
 - A block of a real irrep $`\Gamma`$ (section 7) has $`\varTheta v_\mu = \sum_\nu v_\nu N_{\nu,\mu}`$, with the matrix $`N`$ of section 32.2. In a
@@ -2194,6 +2202,12 @@ and the field has as many real parameters at rank $`k`$. A field of one block ha
 $`e_m \sqrt{F_m/\mathrm{tot}}`$ of the block (section 14) at $`m = q`$, times one factor. The block is invariant under time reversal
 (section 14), so this field is hermitian when the factor is real. For example, the blocks of $`\mathsf{O_{h}}`$ at $`k = 4`$ and 6,
 of coefficients $`(1, 14, 1)`$ and $`(1, -2, 1)`$ on $`m = -4, 0, 4`$, give $`B^4_{\pm 4} = \sqrt{5/14}\, B^4_0`$ and $`B^6_{\pm 4} = -\sqrt{7/2}\, B^6_0`$.
+
+These blocks are also the multipole moments that a charge distribution of symmetry $`\mathsf{G}`$ can have, as many at
+rank $`k`$ as the crystal-field operators. The lowest rank $`k \ge 1`$ is 1 in the polar groups, 2 in the other axial
+groups, 3 in $`\mathsf{T}`$ and $`\mathsf{T_{d}}`$, 4 in $`\mathsf{O}`$, $`\mathsf{O_{h}}`$ and $`\mathsf{T_{h}}`$, and 6 in
+$`\mathsf{I}`$ and $`\mathsf{I_{h}}`$. The lowest nonzero moments of two neutral molecules fix their leading electrostatic
+interaction at long range, the energy of one in the field of the other [LL75, sections 41 and 42].
 
 Within one shell, beside the constant at $`k = 0`$, the d electrons take the ranks $`k = 2, 4`$ and the f electrons
 $`k = 2, 4, 6`$ [Jud63, section 2-7]. Odd ranks occur only in a group without $`\mathsfit{i}`$, and they join configurations of
@@ -2756,7 +2770,10 @@ f_{\kappa,m}(\mathsfit{Q}) = \sum_{m'} c_{m'}^{*}\, D^{(J,p)}_{m',m}(\mathsfit{Q
 of the elements $`\mathsfit{Q}`$ of $`\mathsf{O(3)}`$. As $`D^{(J,p)}`$ is unitary, the row $`c^{\dagger}`$
 obeys $`c^{\dagger} D^{(J,p)}(\mathsfit{g}) = c^{\dagger}`$ for every element $`\mathsfit{g}`$ of
 $`\mathsf{G}`$. Thus $`f_{\kappa,m}(\mathsfit{g}\mathsfit{Q}) = f_{\kappa,m}(\mathsfit{Q})`$, and
-$`f_{\kappa,m}`$ is a function on the cosets $`\mathsf{G}\mathsfit{Q}`$.
+$`f_{\kappa,m}`$ is a function on the cosets $`\mathsf{G}\mathsfit{Q}`$. On a rotation $`\mathsfit{Q}`$,
+$`f_{\kappa,m}(\mathsfit{Q}) = \sum_{m'} c_{m'}^{*}\, D^{J}_{m,m'}(\mathsfit{Q})^{*}`$ (section 9), a sum of the
+symmetric-top functions of rotational spectroscopy over the projection $`m'`$ fixed in the body, and $`m`$ is the
+projection fixed in space.
 
 At $`(J, p)`$ the harmonics number $`(2J + 1)\, b_{\Gamma}(J, p)`$, where $`b_{\Gamma}(J, p)`$ is the
 multiplicity of the trivial irrep $`\Gamma`$ in $`D^{(J,p)}`$ restricted to $`\mathsf{G}`$ (`subduction_o3`,

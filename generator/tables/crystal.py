@@ -47,7 +47,8 @@ CRYSTAL = {
 # without its axial factor e).  The second-order susceptibility, second-harmonic generation and
 # optical rectification have real parts even under time reversal, and by a magnetic dipole
 # imaginary parts (eV[V2], and e[V3] without dispersion) [GEE+19, Table 6]; volume III lists
-# their parts odd under time reversal.
+# their parts odd under time reversal.  The magnetoelectric effect quadratic in the magnetic field
+# (the term E H H) has the tensor of piezoelectricity [Riv09].
 PROPERTIES = (
     ("V", ("polar-1",), ("pyroelectricity", "the electrocaloric effect"), None),
     ("eV", ("axial-1",), ("ferroaxial order", "the antisymmetric parts of the Seebeck and Peltier "
@@ -58,7 +59,7 @@ PROPERTIES = (
     ("V[V2]", ("piezoelectric",), ("piezoelectricity", "the Pockels effect",
                                    "the real part of second-harmonic generation",
                                    "the real part of optical rectification",
-                                   "the second-order magnetoelectric effect"), None),
+                                   "the magnetoelectric effect quadratic in the magnetic field"), None),
     ("[V3]", ("polar-3",), ("the real part of the second-order susceptibility without "
                                  "dispersion",), None),
     ("V3", ("polar-1", "axial-2", "piezoelectric"), ("the real part of the second-order "

@@ -132,6 +132,12 @@ o3md = {
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "2O(3)1'"},
         'symbol': '2S_2(C_1)'
     },
+    'level_operators': [
+        {
+            'corepresentation': 'A1h',
+            'terms': [{'irrep': 'Ag', 'multiplicity': 1}, {'irrep': 'Au', 'multiplicity': 3}]
+        }
+    ],
     'monomorphism': {'map': [0, 1]},
     'representative': 2,
     'schema': 'point-group-atlas/magnetic-double/group/1',

@@ -3325,6 +3325,47 @@
     },
     "symbol": "2O(T)"
   },
+  "level_operators": [
+    {
+      "corepresentation": "E1h",
+      "terms": [
+        {
+          "irrep": "A1",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "T2",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "corepresentation": "1G3h",
+      "terms": [
+        {
+          "irrep": "A1",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "T2",
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "corepresentation": "2G3h",
+      "terms": [
+        {
+          "irrep": "A1",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "T2",
+          "multiplicity": 1
+        }
+      ]
+    }
+  ],
   "monomorphism": {
     "map": [
       0,

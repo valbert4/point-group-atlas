@@ -5,9 +5,9 @@ A catalogue's conventions are one file per section (## N.), the text before the 
 on the conventions' own file, and the index of notation a file of its own; each numbered heading
 carries the id conv.N (CONVENTIONS.pdf's named destination), and each ```math block is numbered
 (N.k) in the section of its heading.  The references are one list, each entry labeled as the PDF
-labels it (conventions.reference_labels) and anchored ref.<label>.  The formulas are handed to a
-context (formula(md, display), the formulas being the md forms themselves), which also links the
-citations (cite(label))."""
+labels it (conventions.reference_labels) and anchored ref.<label>: every entry, or those that a
+volume cites.  The formulas are handed to a context (formula(md, display), the formulas being the
+md forms themselves), which also links the citations (cite(label))."""
 import html
 import re
 
@@ -186,15 +186,16 @@ def sections(markdown_text):
     return [tuple(x) for x in out]
 
 
-def references(markdown_text, writer):
-    """The HTML of REFERENCES.md: its list, each entry labeled and anchored ref.<label>."""
+def references(markdown_text, writer, cited=None):
+    """The HTML of REFERENCES.md: its list, each entry labeled and anchored ref.<label>; with
+    `cited`, the labels that a volume cites, those entries alone (conventions.selected)."""
     bs = conventions.blocks(markdown_text.split("\n"))
     if not bs or bs[0][0] != "heading" or bs[0][1][1] != "References":
         raise Unknown("REFERENCES.md does not open with the title References")
     out = []
-    for kind, data in bs[1:]:
+    for kind, data in conventions.selected(bs[1:], cited):
         if kind == "list":
-            labels = conventions.reference_labels(conventions.entries_of(data))
+            data, labels = data
             out.append(writer.items(data, 0, labels=labels,
                                     anchors=["ref." + label.strip("[]") for label in labels]))
         else:

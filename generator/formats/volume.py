@@ -1,4 +1,4 @@
-r"""The conventions, the 98 group documents and the references as one PDF:
+r"""The conventions, the 98 group documents and the references that they cite as one PDF:
 
     python3 -B -m generator.build volume [--out PATH]    (PATH by default point-group-atlas.pdf)
 
@@ -8,12 +8,15 @@ The PDF's metadata are TITLE and SUBJECT.  A title sheet (title_sheet: TITLE on 
 three rows, the volume, the mark in the volume's color, and at the foot the commit of the
 repository the volume is built from, linked to the commit on GitHub and marked when the working
 tree has uncommitted changes, none outside a git checkout), the contents of the
-volume, CONVENTIONS.md, the groups (order), then REFERENCES.md and the index of notation (the
-last part of CONVENTIONS.md, a document of its own in the volume).  The contents is pictorial:
-the conventions, the references and the index as lines, and the groups family by family in rows
-of FIGURE_COLUMNS cells, each cell a group's figure (solids.py, read from a file of its own
-beside volume.tex, FIGURES) over a line with its symbol and the number of its first sheet, the
-figure and the line each a link to that sheet.  The groups come as the site lists them: the
+volume, CONVENTIONS.md, the groups (order), then the references and the index of notation (the
+last part of CONVENTIONS.md, a document of its own in the volume).  The references are the entries
+of REFERENCES.md that the volume cites (cited: its conventions, its documents and its index), in
+REFERENCES.md's order and each with its label in the whole list; a citation without an entry
+stops the build.  REFERENCES.pdf, at the repository root, lists every entry.  The contents is
+pictorial: the conventions, the references and the index as lines, and the groups family by
+family in rows of FIGURE_COLUMNS cells, each cell a group's figure (solids.py, read from a file of
+its own beside volume.tex, FIGURES) over a line with its symbol and the number of its first sheet,
+the figure and the line each a link to that sheet.  The groups come as the site lists them: the
 families C_N, S_2N, C_Nh, C_Nv, D_N, D_Nh and D_Nd (names.FAMILIES), each by increasing N, then
 T, Th, Td, O, Oh, I and Ih, then the seven continuous groups (names.CONTINUOUS).
 
@@ -255,11 +258,33 @@ def conventions_document(reports=None):
                       r"\nonfrenchspacing\setlength{\emergencystretch}{0pt}"]), known
 
 
-def references_document(reports=None):
-    """The LaTeX of REFERENCES.md in the volume."""
+# A citation of the volume, linked to its entry (conventions.link_citations).
+CITED = re.compile(r"\\hyperlink\{ref\.(%s)\}" % conventions.LABEL)
+
+
+def cited(linked, unlinked=()):
+    """The labels that a volume cites: those of the citations linked to their entries in the
+    texts `linked` (its conventions and documents), and those of the citations left as text in
+    the texts `unlinked` (its index of notation)."""
+    labels = set()
+    for text in linked:
+        labels.update(CITED.findall(text))
+    for text in unlinked:
+        for m in conventions.CITATION.finditer(text):
+            labels.update(m.group(1).split(", "))
+    return labels
+
+
+def references_document(reports=None, labels=None):
+    """The LaTeX of the volume's references: the entries of REFERENCES.md that it cites
+    (`labels`, cited), in REFERENCES.md's order and each with its label in the whole list
+    (conventions.selected, which fails on a label without an entry); every entry when None.  The
+    notation of the whole list is linted, as the formats stage lints it, so that a record of the
+    registry that only an entry left out uses (a symbol of a cited title) counts as used."""
     with open(names.repository_path("REFERENCES.md"), encoding="utf-8") as fh:
-        text = conventions.references_body(fh.read())
-    conventions.lint_text(text, "references", reports)
+        markdown_text = fh.read()
+    conventions.lint_text(conventions.references_body(markdown_text), "references", reports)
+    text = conventions.references_body(markdown_text, labels)
     heading = conventions.HEADING % "References"
     text = (r"\startdocument{references}{References}{\textsc{References}}{References}"
             + text[len(heading):])
@@ -385,8 +410,9 @@ def render():
             parts.append(r"\addtocontents{toc}{\protect\familymark{%s}}" % block)
         lattice = records[name]["subgroup_lattice"] if name in names.FINITE else point_groups
         parts.append(group_document(name, records[name], lattice, known, reports))
-    parts.append(references_document(reports))
-    parts.append(index_document())
+    index = index_document()
+    parts.append(references_document(reports, cited(parts, [index])))
+    parts.append(index)
     lint.lint_compendium(reports)
     return "\n".join(parts + [r"\end{document}"]) + "\n", figures
 

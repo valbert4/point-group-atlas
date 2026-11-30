@@ -20,7 +20,7 @@ H = N.entry
 SECTIONS = tuple("conventions|conv:%d|" % n for n in range(40, 50))
 # The parts of the documents of this catalogue (magnetic_double_latex.PARTS).
 PARTS = ("identification", "elements", "irreps", "character_table", "corep_matrices", "symmetrized_powers", "fusion",
-         "clebsch_gordan", "subgroups", "subduction", "subduction_parent")
+         "clebsch_gordan", "subgroups", "subduction", "level_operators", "subduction_parent")
 DOCUMENTS = tuple("*|%s|" % k for k in ("title",) + PARTS)
 LOCAL = SECTIONS + DOCUMENTS
 
@@ -94,6 +94,7 @@ PLACES = {"conv:20": "conv:40.1", "conv:20.1": "conv:40.1", "conv:20.2": "conv:4
           "conv:30": "conv:40", "conv:30.1": "conv:40.1", "conv:30.2": "conv:40.3", "conv:30.4": "conv:40.5",
           "conv:31.1": "conv:41.1", "conv:32": "conv:42", "conv:32.1": "conv:42.1", "conv:32.2": "conv:42.2",
           "conv:32.3": "conv:42.3", "conv:33": "conv:43", "conv:33.1": "conv:44.1", "conv:34": "conv:45",
+          "conv:34.1": "conv:45.1",
           "conv:36": "conv:48", "conv:38": "conv:46", "conv:38.1": "conv:46", "conv:38.2": "conv:46"}
 # The records of Magnetic and Double read with this catalogue's meaning.
 MEANING = {

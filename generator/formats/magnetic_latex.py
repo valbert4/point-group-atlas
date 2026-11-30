@@ -852,9 +852,10 @@ def section_clebsch_gordan(D):
         phase_sentences(phase_i, "copies named by a pointer") if phase_i
         else r"Each such copy has the phase 1.",
         r"The table below sets every other copy."]))
-    blocks_legend(D, [c for _, c in stored])
-    R.coupling_table(D, blocks_of(D, [(p, (label(p["a"]), label(p["b"]), label(c["c"])), c, "")
-                                      for p, c in stored]), BLOCKS_HEAD)
+    blocks = blocks_of(D, [(p, (label(p["a"]), label(p["b"]), label(c["c"])), c, "")
+                           for p, c in stored])
+    blocks_legend(D, [c for _, c in stored], continued=R.continued(blocks))
+    R.coupling_table(D, blocks, BLOCKS_HEAD)
 
 
 # The words of the couplings that one sentence of phase_sentences lists, at most (a coupling is one
@@ -925,13 +926,15 @@ def copy_sentences(D, sections, where=""):
           r"$\mathcal{D}$.")
 
 
-def blocks_legend(D, couplings, condition=""):
+def blocks_legend(D, couplings, condition="", continued=False):
     """The legend of the table of the blocks that a record stores, of a finite or a continuous
     group: the heading of a block (with `condition`, the sentence on the condition of a family law),
-    its rows, then the rules that separate the copies of the couplings shown."""
+    its rows (`continued` where the table continues a row, representations.continued), then the
+    rules that separate the copies of the couplings shown."""
     D.w(R.heading_sentence(r"\mathcal{D}", trivial=False) + condition + " "
         + r"Row $\intx$ gives the nonzero entries of column $\intx$ of $\sqrt{\cgnorm}\,C$, so "
-          r"that their squared moduli sum to $\cgnorm$. " + D.define("vector.ket.product")
+          r"that their squared moduli sum to $\cgnorm$. "
+        + (R.CONTINUED_ROWS + " " if continued else "") + D.define("vector.ket.product")
         + r"Each entry is written before $\prodket{\intx_1}{\intx_2}$, the product of the partners "
           r"$\intx_1$ of $\mathcal{D}_1$ and $\intx_2$ of $\mathcal{D}_2$. Only "
           r"$\mathcal{D}_1 \le \mathcal{D}_2$ is listed ($\mathcal{D}_2\irrprod\mathcal{D}_1$ "
@@ -1005,6 +1008,35 @@ JAHN = {"aV": "aV", "aeV": "aeV", "a{V2}": r"a\{V^{2}\}", "aeV2": "aeV^{2}", "aV
         "a[V2]V": "a[V^{2}]V", "aeV3": "aeV^{3}", "aV3": "aV^{3}", "aV{V2}": r"aV\{V^{2}\}",
         "a{V2}[V2]": r"a\{V^{2}\}[V^{2}]", "aV4": "aV^{4}", "aV2[V2]": "aV^{2}[V^{2}]",
         "aV[V3]": "aV[V^{3}]"}
+
+
+def section_level_operators(D):
+    """The operators inside a level (magnetic type III): for each corepresentation of dimension 2 or more,
+    the irreps of G over R of the Hermitian operators on its space, with their multiplicities, as the
+    record's level_operators gives them (CONVENTIONS.md section 34.1), next to the splitting table."""
+    stored = D.stored.get("level_operators")
+    if not stored:
+        return
+    D.section("Operators inside a level", "section 34.1")
+    D.w(r"A row is a level, a corepresentation $\mathcal{D}$ of $%s$ of dimension 2 or more, named by its irreps. "
+        % D.sym
+        + D.define("head.operators")
+        + r"A row gives the irreps $\Gamma$ of $%s$ over $\mathbb{R}$ in the Hermitian operators on its space, "
+          r"with their multiplicities (operators). Their labels are those of the rows of section~\ref{s:subduction}. "
+          r"A quantity even under time reversal that transforms as $\Gamma$ acts inside the level once for each "
+          r"copy of $\Gamma$, and one odd under time reversal once for each copy of $\Gamma \irrprod \chi$ "
+          r"(CONVENTIONS.pdf, section 34.1). The trivial irrep occurs once in each row, and a quantity of another "
+          r"irrep of the row can split the level in first order." % D.Gsym)
+    rows = [["corep", "operators"]]
+    for entry in stored:
+        rows.append(["$%s$" % D.corep_label(D.corep_by_irrep(entry["corepresentation"])),
+                     "$%s$" % r" \oplus ".join(multiple(t["multiplicity"], D.g_irrep(t["irrep"]))
+                                                for t in entry["terms"])])
+    D.w(r"{\small%s\begin{longtable}{@{}ll@{}}\toprule" % snake_mark(6.0, labels_width(rows, 6.0)))
+    D.w(" & ".join(rows[0]) + r"\\\midrule\endhead")
+    for row in rows[1:]:
+        D.w(" & ".join(row) + r"\\")
+    D.w(r"\bottomrule\end{longtable}}")
 
 
 def section_time_odd(D):
@@ -1166,7 +1198,8 @@ PARTS = (
                          ("corep_matrices", section_corep_matrices),
                          ("symmetrized_powers", section_symmetrized_powers),
                          ("fusion", section_fusion), ("clebsch_gordan", section_clebsch_gordan))),
-    ("Subgroups", (("subgroups", L.section_subgroups), ("subduction", L.section_subduction))),
+    ("Subgroups", (("subgroups", L.section_subgroups), ("subduction", L.section_subduction),
+                   ("level_operators", section_level_operators))),
     ("Angular momentum", (("subduction_o3", section_subduction_parent),)),
     ("Tensors", (("time_odd", section_time_odd), ("multipoles", section_multipoles),
                  ("invariants", section_invariants))),

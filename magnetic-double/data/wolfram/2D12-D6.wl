@@ -835,6 +835,32 @@ o3md = <|
     "normalizer" -> <|"index" -> 4, "symbol" -> "2D_12h1'"|>,
     "symbol" -> "2D_12(D_6)"
   |>,
+  "level_operators" -> {
+    <|
+      "corepresentation" -> "E1h",
+      "terms" -> {
+        <|"irrep" -> "A1", "multiplicity" -> 1|>,
+        <|"irrep" -> "B2", "multiplicity" -> 1|>,
+        <|"irrep" -> "E5", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "corepresentation" -> "E3h",
+      "terms" -> {
+        <|"irrep" -> "A1", "multiplicity" -> 1|>,
+        <|"irrep" -> "B2", "multiplicity" -> 1|>,
+        <|"irrep" -> "E3", "multiplicity" -> 1|>
+      }
+    |>,
+    <|
+      "corepresentation" -> "E5h",
+      "terms" -> {
+        <|"irrep" -> "A1", "multiplicity" -> 1|>,
+        <|"irrep" -> "B2", "multiplicity" -> 1|>,
+        <|"irrep" -> "E1", "multiplicity" -> 1|>
+      }
+    |>
+  },
   "monomorphism" -> <|
     "map" -> {0, 1, 6, 7, 8, 9, 14, 15, 16, 17, 22, 23, 24, 25, 28, 29, 32, 33, 26, 27, 30, 31, 34, 35}
   |>,

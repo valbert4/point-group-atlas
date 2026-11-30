@@ -1129,6 +1129,25 @@
     },
     "symbol": "2D_6(D_3)"
   },
+  "level_operators": [
+    {
+      "corepresentation": "E1h",
+      "terms": [
+        {
+          "irrep": "A1",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "B2",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "E2",
+          "multiplicity": 1
+        }
+      ]
+    }
+  ],
   "monomorphism": {
     "map": [
       0,

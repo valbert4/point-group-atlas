@@ -1,7 +1,9 @@
 r"""The layout shared by the LaTeX documents (the groups' and CONVENTIONS.pdf): cmap (searchable
-text); hyperref links in blue, a whole contents entry being one link, and links to the other
-documents; a contents list in two columns, entries ragged right with their numbers in a field
-\tocnumber wide, the text following on the same sheet (\contentspage); sans-serif numbered
+text); the last line of a sheet at most 3 pt deep below the text block (\maxdepth, 5 pt by default,
+which let a display's fraction or a subscript reach past the block); hyperref links in blue, a
+whole contents entry being one link, and links to the other documents; a contents list in two
+columns, entries ragged right with their numbers in a field \tocnumber wide, the text following on
+the same sheet (\contentspage); sans-serif numbered
 headings in dark red; shaded part boxes (\partbox, also listed in the table of contents), kept
 with the heading and the lines that follow by the \needspace before them (latex.keep_headings)
 and offering no break of their own: a sheet whose other breaks would all leave it short (a
@@ -28,6 +30,7 @@ import os
 
 STYLE = r"""\usepackage{cmap}
 \usepackage[margin=1.8cm,headheight=14pt,headsep=10pt]{geometry}
+\setlength{\maxdepth}{3pt}
 \usepackage[leqno]{amsmath}
 \usepackage{amssymb,booktabs,longtable,array,ragged2e,multicol,multirow,xcolor,fancyhdr,tikz}
 \definecolor{linkblue}{rgb}{0.08,0.33,0.58}

@@ -711,9 +711,9 @@ def section_clebsch_gordan(D):
         r"named by a pointer to that block (CONVENTIONS.pdf, section 46)." % D.H2sym, block,
         ML.phase_sentences(phase_i, "copies named by a pointer") if phase_i else r"Each such copy has the phase 1.",
         r"The table below sets every other copy."]))
-    blocks_legend(D, [c for _, c in stored])
-    R.coupling_table(D, blocks_of(D, [(p, (D.label(p["a"]), D.label(p["b"]), D.label(c["c"])), c, "")
-                                      for p, c in stored]), ML.BLOCKS_HEAD)
+    blocks = blocks_of(D, [(p, (D.label(p["a"]), D.label(p["b"]), D.label(c["c"])), c, "") for p, c in stored])
+    blocks_legend(D, [c for _, c in stored], R.continued(blocks))
+    R.coupling_table(D, blocks, ML.BLOCKS_HEAD)
 
 
 def separation_tag(D, c):
@@ -752,11 +752,12 @@ def blocks_of(D, couplings):
     return blocks
 
 
-def blocks_legend(D, couplings):
-    """The legend of the table of the stored copies (magnetic_latex.blocks_legend), with volume II's SU(2) parentage."""
+def blocks_legend(D, couplings, continued=False):
+    """The legend of the table of the stored copies (magnetic_latex.blocks_legend), with volume II's SU(2) parentage;
+    `continued` where the table continues a row (representations.continued)."""
     D.w(R.heading_sentence(r"\mathcal{D}", trivial=False) + " "
         + r"Row $\intx$ gives the nonzero entries of column $\intx$ of $\sqrt{\cgnorm}\,C$, so that their squared moduli "
-          r"sum to $\cgnorm$. " + D.define("vector.ket.product")
+          r"sum to $\cgnorm$. " + (R.CONTINUED_ROWS + " " if continued else "") + D.define("vector.ket.product")
         + r"Each entry is written before $\prodket{\intx_1}{\intx_2}$, the product of the partners $\intx_1$ of "
           r"$\mathcal{D}_1$ and $\intx_2$ of $\mathcal{D}_2$. Only $\mathcal{D}_1 \le \mathcal{D}_2$ is listed "
           r"($\mathcal{D}_2\irrprod\mathcal{D}_1$ exchanges $\intx_1$ and $\intx_2$).")
@@ -857,6 +858,39 @@ def section_splitting(D):
     D.w(r"\bottomrule\end{longtable}}")
 
 
+def section_level_operators(D):
+    """The operators inside a spinor level (magnetic type III): for each spinor corepresentation of dimension 2 or
+    more, the irreps of G over R of the Hermitian operators on its space, with their multiplicities, as the record's
+    level_operators gives them (CONVENTIONS.md section 45.1), next to the splitting table."""
+    if D.section_record or D.grey:
+        return
+    stored = D.stored.get("level_operators")
+    if not stored:
+        return
+    from .typeset import rotation_linked
+    Gdoc = L.Document(D.Grot, None, D.Gstem)
+    D.section("Operators inside a level", "sections 34.1 and 45.1")
+    D.w(r"A row is a spinor level, a spinor corepresentation $\mathcal{D}$ of $%s$ of dimension 2 or more, named "
+        r"by its irreps. " % D.sym
+        + D.define("head.operators")
+        + r"A row gives the irreps $\Gamma$ of %s over $\mathbb{R}$ in the Hermitian operators on its space, with "
+          r"their multiplicities (operators). A quantity even under time reversal that transforms as $\Gamma$ acts "
+          r"inside the level once for each copy of $\Gamma$ (CONVENTIONS.pdf, sections 34.1 and 45.1). A quantity "
+          r"odd under time reversal acts once for each copy of the product of $\Gamma$ and the irrep of $%s$ with "
+          r"kernel $%s$. The trivial irrep occurs once in each row, and a quantity of another irrep of the row can "
+          r"split the level in first order." % (rotation_linked(D.Gstem), D.Gsym, D.Hsym))
+    rows = [["corep", "operators"]]
+    for entry in stored:
+        rows.append(["$%s$" % D.label(entry["corepresentation"]),
+                     "$%s$" % r" \oplus ".join(multiple(t["multiplicity"], Gdoc.over_real(t["irrep"]))
+                                                for t in entry["terms"])])
+    D.w(r"{\small%s\begin{longtable}{@{}ll@{}}\toprule" % snake_mark(6.0, labels_width(rows, 6.0)))
+    D.w(" & ".join(rows[0]) + r"\\\midrule\endhead")
+    for r in rows[1:]:
+        D.w(" & ".join(r) + r"\\")
+    D.w(r"\bottomrule\end{longtable}}")
+
+
 # ---------------------------------------------------------------- Angular momentum
 # The table of the subduction from the parent is set in parts when its estimate exceeds this share of the text width.
 SUBDUCTION_SLACK = 0.95
@@ -923,7 +957,8 @@ PARTS = (
     ("Representations", (("irreps", section_irreps), ("character_table", section_corep_table),
                          ("corep_matrices", section_corep_matrices), ("symmetrized_powers", section_symmetrized_powers),
                          ("fusion", section_fusion), ("clebsch_gordan", section_clebsch_gordan))),
-    ("Subgroups", (("subgroups", section_subgroups), ("subduction", section_splitting))),
+    ("Subgroups", (("subgroups", section_subgroups), ("subduction", section_splitting),
+                   ("level_operators", section_level_operators))),
     ("Angular momentum", (("subduction_parent", section_subduction_parent),)),
 )
 

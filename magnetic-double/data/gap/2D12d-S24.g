@@ -17334,6 +17334,7 @@ o3md := rec(
     ("normalizer") := rec( ("index") := 4, ("symbol") := "2D_24h1'" ),
     ("symbol") := "2D_12d(S_24)"
   ),
+  ("level_operators") := [],
   ("monomorphism") := rec(
     ("map") := [
       0,

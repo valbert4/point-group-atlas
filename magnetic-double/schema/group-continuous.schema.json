@@ -1143,6 +1143,86 @@
       ],
       "type": "object"
     },
+    "level_operators": {
+      "description": "See CONVENTIONS.md section 49.4.",
+      "items": {
+        "additionalProperties": false,
+        "description": "See CONVENTIONS.md section 49.4.",
+        "properties": {
+          "corepresentation": {
+            "description": "See CONVENTIONS.md section 49.4.",
+            "type": "string"
+          },
+          "index": {
+            "description": "See CONVENTIONS.md section 49.4.",
+            "type": "string"
+          },
+          "terms": {
+            "description": "See CONVENTIONS.md section 49.4.",
+            "items": {
+              "additionalProperties": false,
+              "description": "See CONVENTIONS.md section 49.4.",
+              "properties": {
+                "index": {
+                  "description": "See CONVENTIONS.md section 49.4.",
+                  "type": "string"
+                },
+                "index_range": {
+                  "additionalProperties": false,
+                  "description": "See CONVENTIONS.md section 49.4.",
+                  "properties": {
+                    "from": {
+                      "description": "See CONVENTIONS.md section 49.4.",
+                      "type": "string"
+                    },
+                    "step": {
+                      "description": "See CONVENTIONS.md section 49.4.",
+                      "type": "integer"
+                    },
+                    "symbol": {
+                      "description": "See CONVENTIONS.md section 49.4.",
+                      "type": "string"
+                    },
+                    "to": {
+                      "description": "See CONVENTIONS.md section 49.4.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "from",
+                    "step",
+                    "symbol",
+                    "to"
+                  ],
+                  "type": "object"
+                },
+                "irrep": {
+                  "description": "See CONVENTIONS.md section 49.4.",
+                  "type": "string"
+                },
+                "multiplicity": {
+                  "description": "See CONVENTIONS.md section 49.4.",
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "irrep",
+                "multiplicity"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "corepresentation",
+          "index",
+          "terms"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
     "representative": {
       "additionalProperties": false,
       "description": "See CONVENTIONS.md section 49.2.",

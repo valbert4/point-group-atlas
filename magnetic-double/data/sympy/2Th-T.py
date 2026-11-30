@@ -734,6 +734,22 @@ o3md = {
         'normalizer': {'index': 4, 'symbol': "2O_h1'"},
         'symbol': '2T_h(T)'
     },
+    'level_operators': [
+        {
+            'corepresentation': 'E1h',
+            'terms': [{'irrep': 'Ag', 'multiplicity': 1}, {'irrep': 'Tu', 'multiplicity': 1}]
+        },
+        {
+            'corepresentation': '1G3h',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': '1Eg', 'multiplicity': 1},
+                {'irrep': 'Tg', 'multiplicity': 1},
+                {'irrep': 'Au', 'multiplicity': 1},
+                {'irrep': 'Tu', 'multiplicity': 3}
+            ]
+        }
+    ],
     'monomorphism': {
         'map': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
     },

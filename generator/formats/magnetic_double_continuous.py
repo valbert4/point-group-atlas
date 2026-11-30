@@ -719,6 +719,7 @@ def section_clebsch_gordan(D):
     ML.copy_sentences(D, "sections 46 and 49.5", " at every pair of indices of its family law")
     D.w(r"The partners of a corepresentation of dimension 2 are the basis of the matrices of its irrep, or its two "
         r"irreps in case (c) (CONVENTIONS.pdf, sections 42.2 and 49.3).")
+    table = ML.blocks_of(D, blocks)
     ML.blocks_legend(D, shown, "".join([
         r" Where both factors carry an index, the product is followed by their kinds, a vector and a spinor factor or "
         r"two spinor factors, since the labels of a vector and of a spinor family are alike." if kinds else "",
@@ -727,8 +728,8 @@ def section_clebsch_gordan(D):
         r"the spinor families of $%s$ carry the factor $\iunit^{2n}$ (CONVENTIONS.pdf, section 49.5)." % D.H2sym
         if parity else "",
         r" A block whose two factors have dimension 1 is left out, and its one entry has the value 1." if ones
-        else ""]))
-    R.coupling_table(D, ML.blocks_of(D, blocks), ML.BLOCKS_HEAD)
+        else ""]), R.continued(table))
+    R.coupling_table(D, table, ML.BLOCKS_HEAD)
 
 
 # ---------------------------------------------------------------- Subgroups: Closed subgroups
@@ -805,6 +806,58 @@ def section_splitting(D):
         if fam.get("conjugate_of"):
             label += r"\," + DCN.label_tex(D.gfam[fam["conjugate_of"]]["label_template"])
         rows.append(["$%s$" % label, "$%s$" % D.sum_tex(x["terms"])])
+    D.w(r"{\small%s\begin{longtable}{@{}ll@{}}\toprule" % snake_mark(6.0, labels_width(rows, 6.0)))
+    D.w(" & ".join(rows[0]) + r"\\\midrule\endhead")
+    for r in rows[1:]:
+        D.w(" & ".join(r) + r"\\")
+    D.w(r"\bottomrule\end{longtable}}")
+
+
+def section_level_operators(D):
+    """The operators inside a spinor level (magnetic type III): for each family of spinor corepresentations with a
+    member of dimension 2 or more, the irreps of G over R of the Hermitian operators on its space as functions of the
+    index, as the record's level_operators gives them (sections 45.1 and 49.4)."""
+    if D.grey:
+        return
+    stored = D.stored.get("level_operators")
+    if not stored:
+        return
+    from .typeset import rotation_linked
+    Gdoc = L.Document(D.Grot, None, D.Gstem)
+
+    def g_label(f, index=None):
+        template = Gdoc.pair_label.get(f) or Gdoc.families[f]["label_template"]
+        if index is not None:
+            text = str(index)
+            if template.startswith("D^(J"):
+                template = template.replace("(J", "(%s" % text, 1)
+            else:
+                template = template.replace("_n", "_" + (text if text.isdigit() and len(text) == 1 else "{%s}" % text))
+        return irrep_label(template)
+
+    def g_term(t):
+        if "index_range" in t:
+            r = t["index_range"]
+            first, last = index_text(r["from"]), index_text(r["to"])
+            limits = ("_{%s=%s}^{%s}" % (r["symbol"], first, last) if r["step"] == 1 else
+                      r"_{%s=%s,%d,\dots,%s}" % (r["symbol"], first, int(r["from"]) + r["step"], last))
+            return r"\bigoplus%s %s" % (limits, g_label(t["irrep"], r["symbol"]))
+        return multiple(t["multiplicity"], g_label(t["irrep"], t.get("index")))
+    D.section("Operators inside a level", "sections 34.1, 45.1 and 49.4")
+    D.w(r"A row is a family of spinor corepresentations of $%s$, named by its irreps, whose members of dimension 2 or "
+        r"more are spinor levels. " % D.sym
+        + D.define("head.operators")
+        + r"A row gives the irreps $\Gamma$ of %s over $\mathbb{R}$ in the Hermitian operators on the space of each "
+          r"member, with their multiplicities (operators), as functions of the index. A quantity even under time "
+          r"reversal that transforms as $\Gamma$ acts inside the level once for each copy of $\Gamma$ "
+          r"(CONVENTIONS.pdf, sections 34.1 and 45.1). A quantity odd under time reversal acts once for each copy of the "
+          r"product of $\Gamma$ and the irrep of $%s$ with kernel $%s$. The trivial irrep occurs once in each row, and "
+          r"a quantity of another irrep of the row can split the level in first order." % (
+              rotation_linked(D.Gstem), L.grp(names.schoenflies_of(D.Gstem)), L.grp(names.schoenflies_of(D.Hstem))))
+    rows = [["corep", "operators"]]
+    for x in stored:
+        rows.append(["$%s$" % D.corep_tex(x["corepresentation"], x.get("index")),
+                     "$%s$" % r" \oplus ".join(g_term(t) for t in x["terms"])])
     D.w(r"{\small%s\begin{longtable}{@{}ll@{}}\toprule" % snake_mark(6.0, labels_width(rows, 6.0)))
     D.w(" & ".join(rows[0]) + r"\\\midrule\endhead")
     for r in rows[1:]:
@@ -895,7 +948,8 @@ PARTS = (
     ("Representations", (("irreps", section_families), ("character_table", section_corep_table),
                          ("corep_matrices", section_corep_matrices), ("symmetrized_powers", section_symmetrized_powers),
                          ("fusion", section_fusion), ("clebsch_gordan", section_clebsch_gordan))),
-    ("Subgroups", (("subgroups", section_subgroups), ("subduction", section_splitting))),
+    ("Subgroups", (("subgroups", section_subgroups), ("subduction", section_splitting),
+                   ("level_operators", section_level_operators))),
     ("Angular momentum", (("subduction_parent", section_subduction_parent),)),
 )
 

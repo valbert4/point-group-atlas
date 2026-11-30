@@ -2710,6 +2710,56 @@ o3md = {
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "2D_infh1'"},
         'symbol': '2C_12h(S_12)'
     },
+    'level_operators': [
+        {
+            'corepresentation': '1E1h',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': 'Bu', 'multiplicity': 1},
+                {'irrep': '1E5u', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': '1E3h',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': 'Bu', 'multiplicity': 1},
+                {'irrep': '1E3u', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': '1E5h',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': 'Bu', 'multiplicity': 1},
+                {'irrep': '1E1u', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': '1E7h',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': 'Bu', 'multiplicity': 1},
+                {'irrep': '1E1u', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': '1E9h',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': 'Bu', 'multiplicity': 1},
+                {'irrep': '1E3u', 'multiplicity': 1}
+            ]
+        },
+        {
+            'corepresentation': '1E11h',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': 'Bu', 'multiplicity': 1},
+                {'irrep': '1E5u', 'multiplicity': 1}
+            ]
+        }
+    ],
     'monomorphism': {
         'map': [0, 1, 4, 5, 8, 9, 12, 13, 16, 17, 20, 21, 28, 29, 32, 33, 36, 37, 38, 39, 42, 43, 46, 47]
     },

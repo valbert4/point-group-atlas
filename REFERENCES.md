@@ -13,7 +13,9 @@
 - Andrade e Silva, R., and Jacobson, T. (2021). Particle on the sphere: group-theoretic quantization in the presence of a magnetic monopole. *Journal of Physics A: Mathematical and Theoretical* 54(23), 235303. https://doi.org/10.1088/1751-8121/abf961. arXiv:2011.04888
 - Aroyo, M. I. (2016). *International Tables for Crystallography, Volume A: Space-Group Symmetry*, sixth edition, edited volume. International Union of Crystallography, Chester, and Wiley. ISBN 978-0-470-97423-0. https://doi.org/10.1107/97809553602060000114
 - Aroyo, M. I., Kirov, A., Capillas, C., Perez-Mato, J. M., and Wondratschek, H. (2006). Bilbao Crystallographic Server. II. Representations of crystallographic point groups and space groups. *Acta Crystallographica Section A* 62(2), 115–128. https://doi.org/10.1107/S0108767305040286
+- Ascher, E. (1977). Permutation representations, epikernels and phase transitions. *Journal of Physics C: Solid State Physics* 10(9), 1365–1377. https://doi.org/10.1088/0022-3719/10/9/010
 - Avery, J. E., and Avery, J. S. (2018). *Hyperspherical Harmonics and Their Physical Applications*. World Scientific, Singapore. ISBN 978-981-3229-29-7.
+- Backhouse, N. B. (1974). Extra selection rules. *Journal of Mathematical Physics* 15(1), 119–124. https://doi.org/10.1063/1.1666488
 - Bartók, A. P., Kondor, R., and Csányi, G. (2013). On representing chemical environments. *Physical Review B* 87(18), 184115. https://doi.org/10.1103/PhysRevB.87.184115. arXiv:1209.3140
 - Benson, D. J. (1993). *Polynomial Invariants of Finite Groups*. London Mathematical Society Lecture Note Series 190. Cambridge University Press, Cambridge. ISBN 0-521-45886-2.
 - Besche, H. U., Eick, B., O'Brien, E., and Horn, M. (2024). SmallGrp, The GAP Small Groups Library, Version 1.5.4. GAP package. https://gap-packages.github.io/smallgrp/
@@ -54,6 +56,7 @@
 - Dimmock, J. O., and Wheeler, R. G. (1962). Symmetry properties of wave functions in magnetic crystals. *Physical Review* 127(2), 391–404. https://doi.org/10.1103/PhysRev.127.391
 - Dresselhaus, M. S. (2002). Applications of group theory to the physics of solids. Lecture notes, MIT courses 8.510J and 6.734J, Spring 2002. Massachusetts Institute of Technology, Cambridge, MA. https://web.mit.edu/course/6/6.734j/www/group-full02.pdf
 - Dresselhaus, M. S., Dresselhaus, G., and Eklund, P. C. (1996). *Science of Fullerenes and Carbon Nanotubes*. Academic Press, San Diego. ISBN 0-12-221820-5. https://doi.org/10.1016/B978-0-12-221820-0.X5000-X
+- Du Val, P. (1964). *Homographies, Quaternions and Rotations*. Clarendon Press, Oxford.
 - Elcoro, L., Bradlyn, B., Wang, Z., Vergniory, M. G., Cano, J., Felser, C., Bernevig, B. A., Orobengoa, D., de la Flor, G., and Aroyo, M. I. (2017). Double crystallographic groups and their representations on the Bilbao Crystallographic Server. *Journal of Applied Crystallography* 50(5), 1457–1477. https://doi.org/10.1107/S1600576717011712. arXiv:1706.09272
 - Etingof, P., Golberg, O., Hensel, S., Liu, T., Schwendner, A., Vaintrob, D., and Yudovina, E. (2011). *Introduction to Representation Theory*. Student Mathematical Library 59. American Mathematical Society, Providence, RI. ISBN 978-0-8218-5351-1. https://doi.org/10.1090/stml/059. Online version: https://math.mit.edu/~etingof/reprbook.pdf
 - Etxebarria, J., Perez-Mato, J. M., Tasci, E. S., and Elcoro, L. (2025). Crystal tensor properties of magnetic materials with and without spin–orbit coupling. Application of spin point groups as approximate symmetries. *Acta Crystallographica Section A* 81(4), 317–338. https://doi.org/10.1107/S2053273325004127. arXiv:2502.03934
@@ -76,6 +79,7 @@
 - Harter, W. G. (1993). *Principles of Symmetry, Dynamics, and Spectroscopy*. John Wiley & Sons, New York. ISBN 0-471-05020-2.
 - Hecht, K. T. (1960). The vibration–rotation energies of tetrahedral $`\text{XY}_4`$ molecules. Part I. Theory of spherical top molecules. *Journal of Molecular Spectroscopy* 5, 355–389. https://doi.org/10.1016/0022-2852(61)90102-3
 - Hecht, K. T. (1960). Vibration–rotation energies of tetrahedral $`\text{XY}_4`$ molecules. Part II. The fundamental $`{\nu}_3`$ of $`\text{CH}_4`$. *Journal of Molecular Spectroscopy* 5, 390–404. https://doi.org/10.1016/0022-2852(61)90103-5
+- Heine, V. (1960). *Group Theory in Quantum Mechanics: An Introduction to Its Present Usage*. International Series of Monographs on Pure and Applied Mathematics 9. Pergamon Press, Oxford; reprinted 1964 and 1970. ISBN 0-08-009242-X. https://doi.org/10.1016/C2013-0-01646-5
 - Hergert, W., and Geilhufe, R. M. (2018). *Group Theory in Solid State Physics and Photonics: Problem Solving with Mathematica*. Wiley-VCH. ISBN 978-3-527-41133-7. https://doi.org/10.1002/9783527695799
 - Hermann, C. (1934). Tensoren und Kristallsymmetrie. *Zeitschrift für Kristallographie* 89(1–6), 32–48. https://doi.org/10.1524/zkri.1934.89.1.32
 - Herzberg, G. (1945). *Molecular Spectra and Molecular Structure, Volume II: Infrared and Raman Spectra of Polyatomic Molecules*. D. Van Nostrand, New York.
@@ -96,6 +100,7 @@
 - Judd, B. R. (1963). *Operator Techniques in Atomic Spectroscopy*. McGraw-Hill, New York; republished with a new preface, Princeton Landmarks in Mathematics and Physics, Princeton University Press, Princeton, NJ, 1998. ISBN 0-691-05901-2. https://doi.org/10.1515/9781400864775
 - Judd, B. R. (1982). Group theory for the Jahn–Teller effect. *Physica A: Statistical Mechanics and its Applications* 114(1–3), 19–27. https://doi.org/10.1016/0378-4371(82)90256-4
 - Khatua, S., and Ganesh, R. (2022). Berry phase in the rigid rotor: Emergent physics of odd antiferromagnets. *Physical Review B* 105(18), 184401. https://doi.org/10.1103/PhysRevB.105.184401. arXiv:2202.04096
+- Kittel, C. (1996). *Introduction to Solid State Physics*, seventh edition. John Wiley & Sons, New York. ISBN 0-471-11181-3.
 - Klein, F. (1884). *Vorlesungen über das Ikosaeder und die Auflösung der Gleichungen vom fünften Grade*. B. G. Teubner, Leipzig.
 - König, E., and Kremer, S. (1973). Symmetry coupling coefficients for point groups and the importance of Racah's lemma for the standardization of phase. *Theoretica Chimica Acta* 32(1), 27–40. https://doi.org/10.1007/BF01209413
 - Köppel, H., Yarkony, D. R., and Barentzen, H. (2009). *The Jahn–Teller Effect: Fundamentals and Implications for Physics and Chemistry*, edited volume. Springer Series in Chemical Physics 97. Springer, Berlin. ISBN 978-3-642-03431-2. https://doi.org/10.1007/978-3-642-03432-9
@@ -104,6 +109,7 @@
 - Kubischta, E. (2025). Quantum codes from symmetry. PhD thesis, University of Maryland, College Park. https://doi.org/10.13016/amow-9smk
 - Kubischta, E., and Teixeira, I. (2026). Nuclear-spin statistical weights from Young diagrams. *The Journal of Chemical Physics* 164(19), 194120. https://doi.org/10.1063/5.0320624. arXiv:2608.06339
 - von der Lage, F. C., and Bethe, H. A. (1947). A method for obtaining electronic eigenfunctions and eigenvalues in solids with an application to sodium. *Physical Review* 71(9), 612–622. https://doi.org/10.1103/PhysRev.71.612
+- Landau, L. D., and Lifshitz, E. M. (1975). *The Classical Theory of Fields*, fourth revised English edition, translated by M. Hamermesh. Course of Theoretical Physics 2. Pergamon Press, Oxford; reprinted with corrections by Butterworth-Heinemann, Oxford. ISBN 0-7506-2768-9.
 - Laporte, O. (1948). Polyhedral harmonics. *Zeitschrift für Naturforschung A* 3(8–11), 447–456. https://doi.org/10.1515/zna-1948-8-1105
 - Lax, M. (1974). *Symmetry Principles in Solid State and Molecular Physics*. John Wiley & Sons, New York; republished by Dover Publications, Mineola, NY, 2001. ISBN 0-486-42001-9.
 - Maragkakis, G. M., Psilodimitrakopoulos, S., Mouchliadis, L., Sarkar, A. S., Lemonis, A., Kioseoglou, G., and Stratakis, E. (2024). Anisotropic third harmonic generation in 2D tin sulfide. *Advanced Optical Materials* 12(29), 2401321. https://doi.org/10.1002/adom.202401321. arXiv:2405.17281
@@ -118,9 +124,11 @@
 - Onodera, Y., and Okazaki, M. (1966). Tables of basis functions for double point groups. *Journal of the Physical Society of Japan* 21(11), 2400–2408. https://doi.org/10.1143/JPSJ.21.2400
 - Patera, J., Sharp, R. T., and Winternitz, P. (1978). Polynomial irreducible tensors for point groups. *Journal of Mathematical Physics* 19(11), 2362–2376. https://doi.org/10.1063/1.523595
 - Piepho, S. B., and Schatz, P. N. (1983). *Group Theory in Spectroscopy: With Applications to Magnetic Circular Dichroism*. Wiley-Interscience Monographs in Chemical Physics. John Wiley & Sons, New York. ISBN 0-471-03302-2.
+- Pines, D. (1963). *Elementary Excitations in Solids*. Lecture Notes and Supplements in Physics. W. A. Benjamin, New York.
 - Postnikov, M. M. (1992). Three-dimensional spherical forms. *Proceedings of the Steklov Institute of Mathematics* 196, 129–161.
 - Pyykkö, P., and Toivonen, H. (1983). Tables of representation and rotation matrices for the relativistic irreducible representations of 38 point groups. *Acta Academiae Aboensis, Series B* 43(2). Åbo Akademi, Åbo. ISBN 951-648-862-5.
 - Raynal, J. (1985). On a labeling for point group harmonics. II. Icosahedral group. *Journal of Mathematical Physics* 26(10), 2441–2456. https://doi.org/10.1063/1.526957
+- Rivera, J.-P. (2009). A short review of the magnetoelectric effect and related experimental techniques on single phase (multi-) ferroics. *The European Physical Journal B* 71(3), 299–313. https://doi.org/10.1140/epjb/e2009-00336-7
 - Rowe, D. J., Turner, P. S., and Repka, J. (2004). Spherical harmonics and basic coupling coefficients for the group SO(5) in an SO(3) basis. *Journal of Mathematical Physics* 45(7), 2761–2784. https://doi.org/10.1063/1.1763004
 - Rudra, P. (1965). On projective representations of finite groups. *Journal of Mathematical Physics* 6(8), 1273–1277. https://doi.org/10.1063/1.1704770
 - The Sage Developers (2026). SageMath, the Sage Mathematics Software System, in the passagemath distribution, version 10.8.4. https://www.sagemath.org
@@ -151,3 +159,4 @@
 - Yi, P.-N., Ozier, I., and Anderson, C. H. (1968). Theory of nuclear hyperfine interactions in spherical-top molecules. *Physical Review* 165(1), 92–109. https://doi.org/10.1103/PhysRev.165.92
 - Zabalo, A., Stengel, M., and Bousquet, E. (2026). Spin–orbit coupling renormalization of the natural optical activity of $`\text{Pb}_5\text{Ge}_3\text{O}_{11}`$ from first principles. *Physical Review B* 114(12), 125108. https://doi.org/10.1103/s55b-g2vt. arXiv:2606.18925
 - Zheng, Y., and Doerschuk, P. C. (1994). Explicit orthonormal bases for functions exhibiting the rotational symmetries of a Platonic solid. Technical Report TR-EE 94-34, School of Electrical Engineering, Purdue University, West Lafayette, IN. https://docs.lib.purdue.edu/ecetr/203
+- Ziman, J. M. (1972). *Principles of the Theory of Solids*, second edition. Cambridge University Press, Cambridge. ISBN 0-521-29733-8. https://doi.org/10.1017/CBO9781139644075

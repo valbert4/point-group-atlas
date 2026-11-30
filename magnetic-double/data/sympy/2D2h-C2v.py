@@ -181,6 +181,17 @@ o3md = {
         'normalizer': {'index': 4, 'symbol': "2D_4h1'"},
         'symbol': '2D_2h(C_2v)'
     },
+    'level_operators': [
+        {
+            'corepresentation': 'E1h',
+            'terms': [
+                {'irrep': 'Ag', 'multiplicity': 1},
+                {'irrep': 'Au', 'multiplicity': 1},
+                {'irrep': 'B1u', 'multiplicity': 1},
+                {'irrep': 'B2u', 'multiplicity': 1}
+            ]
+        }
+    ],
     'monomorphism': {'map': [0, 1, 4, 5, 11, 10, 13, 12]},
     'representative': 2,
     'schema': 'point-group-atlas/magnetic-double/group/1',

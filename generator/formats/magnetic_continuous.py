@@ -683,13 +683,14 @@ def section_clebsch_gordan(D):
     ML.copy_sentences(D, "sections 37.7 and 38", " at every pair of indices of its family law")
     D.w(r"The partners of a corepresentation of dimension 2 are the rotation-diagonal basis of its "
         r"irrep, or its two irreps in case (c) (CONVENTIONS.pdf, section 37.2).")
+    table = ML.blocks_of(D, blocks)
     ML.blocks_legend(D, shown, "".join([
         r" A condition on $n$ and $n'$ follows the product where the block holds only under it."
         if conditions else "",
         r" A block whose two factors have dimension 1 is left out, and its one entry has the "
         r"value 1."
-        if ones else ""]))
-    R.coupling_table(D, ML.blocks_of(D, blocks), ML.BLOCKS_HEAD)
+        if ones else ""]), R.continued(table))
+    R.coupling_table(D, table, ML.BLOCKS_HEAD)
 
 
 # ---------------------------------------------------------------- Subgroups: Closed subgroups
@@ -1075,6 +1076,61 @@ def section_subduction(D):
     D.w(r"\bottomrule\end{longtable}}")
 
 
+def g_family_tex(D, f, index=None):
+    """The label of the irrep of G over R of the family f at an index (an expression or a number): a complex family by
+    the label of its pair, the index put in place of n or of J."""
+    template = D.Gdoc.pair_label.get(f) or D.Gdoc.families[f]["label_template"]
+    if index is not None:
+        text = str(index)
+        if template.startswith("D^(J"):
+            template = template.replace("(J", "(%s" % text, 1)
+        else:
+            template = template.replace("_n", "_" + (text if text.isdigit() and len(text) == 1 else "{%s}" % text))
+    return irrep_label(template)
+
+
+def g_term_tex(D, t):
+    """A term of the operators inside a level: an irrep of G over R at its index with its multiplicity, or the direct
+    sum over a range of the index K."""
+    if "index_range" in t:
+        r = t["index_range"]
+        first, last = index_tex(r["from"]), index_tex(r["to"])
+        limits = ("_{%s=%s}^{%s}" % (r["symbol"], first, last) if r["step"] == 1 else
+                  r"_{%s=%s,%d,\dots,%s}" % (r["symbol"], first, int(r["from"]) + r["step"], last))
+        return r"\bigoplus%s %s" % (limits, g_family_tex(D, t["irrep"], r["symbol"]))
+    return multiple(t["multiplicity"], g_family_tex(D, t["irrep"], t.get("index")))
+
+
+def section_level_operators(D):
+    """The operators inside a level (magnetic type III): for each family of corepresentations with a member of
+    dimension 2 or more, the irreps of G over R of the Hermitian operators on its space as functions of the index, as
+    the record's level_operators gives them (CONVENTIONS.md sections 34.1 and 37.4)."""
+    if D.grey:
+        return
+    stored = D.stored.get("level_operators")
+    if not stored:
+        return
+    D.section("Operators inside a level", "sections 34.1 and 37.4")
+    D.w(r"A row is a family of corepresentations of $%s$, named by its irreps, whose members of dimension 2 or more "
+        r"are levels. " % D.sym
+        + D.define("head.operators")
+        + r"A row gives the irreps $\Gamma$ of %s over $\mathbb{R}$ in the Hermitian operators on the space of each "
+          r"member, with their multiplicities (operators), as functions of the index. A quantity even under time "
+          r"reversal that transforms as $\Gamma$ acts inside the level once for each copy of $\Gamma$, and one odd "
+          r"under time reversal once for each copy of $\Gamma \irrprod \chi$ (CONVENTIONS.pdf, section 34.1). The "
+          r"trivial irrep occurs once in each row, and a quantity of another irrep of the row can split the level in "
+          r"first order." % rotation_linked(D.G))
+    rows = [["corep", "operators"]]
+    for x in stored:
+        rows.append(["$%s$" % D.corep_tex(x["corepresentation"], x.get("index")),
+                     "$%s$" % r" \oplus ".join(g_term_tex(D, t) for t in x["terms"])])
+    D.w(r"{\small%s\begin{longtable}{@{}ll@{}}\toprule" % snake_mark(6.0, labels_width(rows, 6.0)))
+    D.w(" & ".join(rows[0]) + r"\\\midrule\endhead")
+    for row in rows[1:]:
+        D.w(" & ".join(row) + r"\\")
+    D.w(r"\bottomrule\end{longtable}}")
+
+
 # ---------------------------------------------------------------- Angular momentum
 JOINED = ((r"\bigl(\conjpair{1}\irr{e}_{n}\oplus\conjpair{2}\irr{e}_{n}\bigr)",
            r"\conjpair{1}\irr{e}_{n}\,\conjpair{2}\irr{e}_{n}"),
@@ -1188,7 +1244,8 @@ PARTS = (
                          ("corep_matrices", section_corep_matrices),
                          ("symmetrized_powers", section_symmetrized_powers),
                          ("fusion", section_fusion), ("clebsch_gordan", section_clebsch_gordan))),
-    ("Subgroups", (("subgroups", section_subgroups), ("subduction", section_subduction))),
+    ("Subgroups", (("subgroups", section_subgroups), ("subduction", section_subduction),
+                   ("level_operators", section_level_operators))),
     ("Angular momentum", (("subduction_o3", section_subduction_parent),)),
     ("Tensors", (("time_odd", ML.section_time_odd), ("multipoles", section_multipoles),
                  ("invariants", ML.section_invariants))),

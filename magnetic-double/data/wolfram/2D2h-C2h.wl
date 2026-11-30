@@ -560,6 +560,7 @@ o3md = <|
     "normalizer" -> <|"index" -> 4, "symbol" -> "2D_4h1'"|>,
     "symbol" -> "2D_2h(C_2h)"
   |>,
+  "level_operators" -> {},
   "monomorphism" -> <|"map" -> {0, 1, 2, 3, 8, 9, 10, 11}|>,
   "representative" -> 4,
   "schema" -> "point-group-atlas/magnetic-double/group/1",

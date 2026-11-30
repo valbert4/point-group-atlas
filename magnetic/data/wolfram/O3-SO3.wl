@@ -4222,6 +4222,24 @@ o3m = <|
       }
     |>
   |>,
+  "level_operators" -> {
+    <|
+      "corepresentation" -> "D",
+      "index" -> "J",
+      "terms" -> {
+        <|
+          "index_range" -> <|"from" -> "0", "step" -> 2, "symbol" -> "K", "to" -> "2J"|>,
+          "irrep" -> "Dg",
+          "multiplicity" -> 1
+        |>,
+        <|
+          "index_range" -> <|"from" -> "1", "step" -> 2, "symbol" -> "K", "to" -> "2J-1"|>,
+          "irrep" -> "Du",
+          "multiplicity" -> 1
+        |>
+      }
+    |>
+  },
   "orbit_space" -> <|
     "G" -> "rotation/O3#/orbit_space",
     "H" -> "rotation/SO3#/orbit_space",

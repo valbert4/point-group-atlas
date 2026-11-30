@@ -4518,6 +4518,7 @@ o3md := rec(
     ("normalizer") := rec( ("index") := 4, ("symbol") := "2D_12h1'" ),
     ("symbol") := "2D_6d(S_12)"
   ),
+  ("level_operators") := [],
   ("monomorphism") := rec(
     ("map") := [ 0, 1, 2, 3, 6, 7, 10, 11, 8, 9, 4, 5, 24, 25, 28, 29, 32, 33, 34, 35, 30, 31, 26, 27 ]
   ),

@@ -562,6 +562,17 @@ o3m = <|
       }
     |>
   |>,
+  "level_operators" -> {
+    <|
+      "corepresentation" -> "E",
+      "index" -> "n",
+      "terms" -> {
+        <|"irrep" -> "A1g", "multiplicity" -> 1|>,
+        <|"index" -> "2n", "irrep" -> "Eg", "multiplicity" -> 1|>,
+        <|"irrep" -> "A1u", "multiplicity" -> 1|>
+      }
+    |>
+  },
   "orbit_space" -> <|
     "G" -> "rotation/Dinfh#/orbit_space",
     "H" -> "rotation/Cinfv#/orbit_space",

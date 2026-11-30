@@ -761,6 +761,25 @@
     },
     "symbol": "2D_3h(C_3v)"
   },
+  "level_operators": [
+    {
+      "corepresentation": "E1h",
+      "terms": [
+        {
+          "irrep": "A1p",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "E1p",
+          "multiplicity": 1
+        },
+        {
+          "irrep": "A1pp",
+          "multiplicity": 1
+        }
+      ]
+    }
+  ],
   "monomorphism": {
     "map": [
       0,

@@ -94,6 +94,7 @@ o3md := rec(
     ),
     ("symbol") := "2C_1v(C_1)"
   ),
+  ("level_operators") := [],
   ("monomorphism") := rec( ("map") := [ 0, 1 ] ),
   ("representative") := 2,
   ("schema") := "point-group-atlas/magnetic-double/group/1",

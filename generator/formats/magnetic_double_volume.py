@@ -1,17 +1,17 @@
 r"""The volume of the Magnetic double catalogue: Rotation's conventions and the catalogue's, the documents of its
-records, the references and the index of notation as one PDF:
+records, the references that it cites and the index of notation as one PDF:
 
     python3 -B -m generator.build volume --catalogue magnetic-double [--out PATH]
                                               (PATH by default point-group-atlas-magnetic-double.pdf)
 
 It is set as volume III's is (magnetic_volume.py, whose layout it takes): a title sheet, the contents without figures,
 Rotation's CONVENTIONS.md (sections 0 to 19) in Rotation's registry, the catalogue's CONVENTIONS.md (sections 40 and up),
-the documents, the references and the index of notation in the catalogue's registry.  The documents are those of the
-records built, in the order of the catalogue (names.MAGNETIC_DOUBLE_NAMES), grouped in the contents by the block of G in
-volume I.  A link to another document of the catalogue leads to it in the volume and is dropped when the volume does not
-hold it; a link to a document of volumes I to III leads to its PDF in the repository on GitHub, at the commit of the title
-sheet.  A citation of sections 20 to 39, which the files of conventions of volumes II and III hold, links that file on
-GitHub at the same commit.
+the documents, the references that the volume cites (volume.cited) and the index of notation in the catalogue's
+registry.  The documents are those of the records built, in the order of the catalogue (names.MAGNETIC_DOUBLE_NAMES),
+grouped in the contents by the block of G in volume I.  A link to another document of the catalogue leads to it in the
+volume and is dropped when the volume does not hold it; a link to a document of volumes I to III leads to its PDF in the
+repository on GitHub, at the commit of the title sheet.  A citation of sections 20 to 39, which the files of conventions
+of volumes II and III hold, links that file on GitHub at the same commit.
 """
 import os
 import re
@@ -129,8 +129,9 @@ def render():
             opened.add(block)
             parts.append(r"\addtocontents{toc}{\protect\familymark{%s}}" % block)
         parts.append(group_document(stem, serialize.read_json(names.record_path(stem)), known, held, ref, reports))
-    parts.append(V.references_document(reports))
-    parts.append(V.index_document())
+    index = V.index_document()
+    parts.append(V.references_document(reports, V.cited(parts, [index])))
+    parts.append(index)
     lint.lint_compendium(reports, partial=True)
     return "\n".join(parts + [r"\end{document}"]) + "\n", {}
 

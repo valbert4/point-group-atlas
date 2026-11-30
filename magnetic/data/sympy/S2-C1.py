@@ -393,6 +393,7 @@ o3m = {
             ]
         }
     },
+    'level_operators': [],
     'orbifold': {
         'G': 'rotation/S2#/orbifold',
         'H': 'rotation/C1#/orbifold',
