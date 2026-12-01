@@ -3,10 +3,13 @@
 from sympy import I, Rational, S, exp, pi
 
 o3md = {
+    'corepresentation_table': 'magnetic/C9h-C9#/corepresentation_table',
+    'corepresentations': 'magnetic/C9h-C9#/corepresentations',
     'elements': {
         'count': 18,
         'lift_bits': [0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 1, 0, 1]
     },
+    'frame': 'magnetic/C9h-C9#/frame',
     'group': {
         'centralizer': {'normalizer_index': 1, 'symbol': "2C_infh1'"},
         'hermann_mauguin': "-18'",
@@ -16,5 +19,20 @@ o3md = {
         'section_of': 'magnetic-double/2C9h-C9#',
         'symbol': 'C_9h(C_9)'
     },
-    'schema': 'point-group-atlas/magnetic-double/section/1'
+    'invariants': 'magnetic/C9h-C9#/invariants',
+    'orbifold': 'magnetic/C9h-C9#/orbifold',
+    'representative': 'magnetic/C9h-C9#/representative',
+    'schema': 'point-group-atlas/magnetic-double/section/1',
+    'signs': 'magnetic/C9h-C9#/signs',
+    'subgroup_lattice': {
+        'lattice': 'magnetic/C9h-C9#/subgroup_lattice',
+        'nodes': [
+            'magnetic-double/2C9h-C9#/subgroup_lattice/nodes/0',
+            'magnetic-double/2C9h-C9#/subgroup_lattice/nodes/2',
+            'magnetic-double/2C9h-C9#/subgroup_lattice/nodes/4',
+            'magnetic-double/2C9h-C9#/subgroup_lattice/nodes/7',
+            'magnetic-double/2C9h-C9#/subgroup_lattice/nodes/9',
+            'magnetic-double/2C9h-C9#/subgroup_lattice/nodes/12'
+        ]
+    }
 }

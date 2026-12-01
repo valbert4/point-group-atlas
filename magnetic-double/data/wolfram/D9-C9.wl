@@ -1,10 +1,13 @@
 (* D9-C9 (D_9(C_9)): data/json/D9-C9.json as a Wolfram Language association. *)
 (* Matrices of elements act on row vectors, a product of elements applies its left factor first, and a corepresentation is written in the order of operators (CONVENTIONS.md, sections 4.3 and 42.2). *)
 o3md = <|
+  "corepresentation_table" -> "magnetic/D9-C9#/corepresentation_table",
+  "corepresentations" -> "magnetic/D9-C9#/corepresentations",
   "elements" -> <|
     "count" -> 18,
     "lift_bits" -> {0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}
   |>,
+  "frame" -> "magnetic/D9-C9#/frame",
   "group" -> <|
     "centralizer" -> <|"normalizer_index" -> 18, "symbol" -> "2C_i1'"|>,
     "hermann_mauguin" -> "92'",
@@ -14,5 +17,20 @@ o3md = <|
     "section_of" -> "magnetic-double/2D9-C9#",
     "symbol" -> "D_9(C_9)"
   |>,
-  "schema" -> "point-group-atlas/magnetic-double/section/1"
+  "invariants" -> "magnetic/D9-C9#/invariants",
+  "orbifold" -> "magnetic/D9-C9#/orbifold",
+  "representative" -> "magnetic/D9-C9#/representative",
+  "schema" -> "point-group-atlas/magnetic-double/section/1",
+  "signs" -> "magnetic/D9-C9#/signs",
+  "subgroup_lattice" -> <|
+    "lattice" -> "magnetic/D9-C9#/subgroup_lattice",
+    "nodes" -> {
+      "magnetic-double/2D9-C9#/subgroup_lattice/nodes/0",
+      "magnetic-double/2D9-C9#/subgroup_lattice/nodes/2",
+      "magnetic-double/2D9-C9#/subgroup_lattice/nodes/4",
+      "magnetic-double/2D9-C9#/subgroup_lattice/nodes/7",
+      "magnetic-double/2D9-C9#/subgroup_lattice/nodes/9",
+      "magnetic-double/2D9-C9#/subgroup_lattice/nodes/12"
+    }
+  |>
 |>;

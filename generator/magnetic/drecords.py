@@ -12,7 +12,9 @@ inside each spinor level of dimension 2 or more (magnetic type III) and its subg
 spinor irreps of 2H, M's corepresentations (those on which E-bar acts as +1), M's products, the grey N (2G's block).
 
 A section record over a group M of magnetic type III stores its lift bits, the least of its class, and its identification,
-and points to M and to its preimage 2M (section 47)."""
+and points to M and to its preimage 2M (section 47).  It names by pointers the values of M that its document prints (the
+signs, the representative and the frame, the orbifolds, the corepresentations and their table, the invariants), and its
+lattice by M's and, for each node of M's, the node of 2M's lattice that holds its subgroup over that node."""
 import itertools
 import os
 
@@ -363,6 +365,20 @@ def section_normalizer_centralizer(M, bits):
             {"normalizer_index": nidx, "symbol": CL.preimage_symbol(c_name) + "1'"})
 
 
+# The fields of the record of M that a section record names by a pointer (section 47): the signs of the classes of G, the
+# antiunitary representative and the frame, the orbifolds, the corepresentations and their table, the invariants.
+SECTION_POINTERS = ("signs", "representative", "frame", "orbifold", "corepresentations", "corepresentation_table",
+                    "invariants")
+
+
+def section_lattice(M, bits):
+    """The subgroup lattice of the section of lift bits `bits` (section 47): the pointer to M's lattice, and for each node
+    of it the pointer to the node of the preimage's lattice (section 48) that holds the section's subgroup over it."""
+    return {"lattice": pointer("magnetic", M.m, "/subgroup_lattice"),
+            "nodes": [pointer("magnetic-double", "2" + M.m, "/subgroup_lattice/nodes/%d" % j)
+                      for j in DL.section_nodes(M, bits)]}
+
+
 def section_record(sname):
     m = sname[:-1] if sname.endswith("b") else sname
     M = DC.MagneticDouble(m)
@@ -371,13 +387,19 @@ def section_record(sname):
     g3 = M.M3["group"]
     suffix = "b" if k else ""
     normalizer, centralizer = section_normalizer_centralizer(M, classes[k])
-    return {"schema": names.MAGNETIC_DOUBLE_SECTION_TAG,
-            "group": {"symbol": g3["symbol"] + suffix, "hermann_mauguin": g3["hermann_mauguin"] + suffix,
-                      "magnetic_type": "III", "image": pointer("magnetic", m),
-                      "section_of": pointer(names.CATALOGUE if names.CATALOGUE == "magnetic-double" else
-                                            "magnetic-double", "2" + m),
-                      "normalizer": normalizer, "centralizer": centralizer},
-            "elements": {"count": len(classes[k]), "lift_bits": list(classes[k])}}
+    rec = {"schema": names.MAGNETIC_DOUBLE_SECTION_TAG,
+           "group": {"symbol": g3["symbol"] + suffix, "hermann_mauguin": g3["hermann_mauguin"] + suffix,
+                     "magnetic_type": "III", "image": pointer("magnetic", m),
+                     "section_of": pointer(names.CATALOGUE if names.CATALOGUE == "magnetic-double" else
+                                           "magnetic-double", "2" + m),
+                     "normalizer": normalizer, "centralizer": centralizer},
+           "elements": {"count": len(classes[k]), "lift_bits": list(classes[k])}}
+    for key in SECTION_POINTERS:
+        if key not in M.M3:
+            raise AssertionError("%s: the record of %s has no %s" % (sname, m, key))
+        rec[key] = pointer("magnetic", m, "/" + key)
+    rec["subgroup_lattice"] = section_lattice(M, classes[k])
+    return rec
 
 
 def run(args):

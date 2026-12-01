@@ -13,8 +13,12 @@ corepresentations for half-integer J <= TWOJ_SHOWN/2).  Volume III's part Tensor
 acts on vectors, tensors and functions of the directions as its image in M does (section 40.5), so Names and structure
 names the document of M that sets them.
 
-A section record (section 47) has a short document: its identification, its lift bits, and the document of M that sets
-its corepresentations.
+A section record (section 47) has the sections of a section's document of volume II that volume III's document of its
+image M has (SECTION_PARTS): Names and structure, with its order and M's orbifolds; Symmetry operations, its elements
+as the lifts (g, b(g)) with their SU(2) parts (the record of 2G that the preimage names), their signs and the law of
+section 40.2 by which their matrices compose; Conjugacy classes, those of M; the irreps of H with M's corepresentations
+and M's corepresentation table; the subgroup lattice, M's with each class named by the class of sections of the
+preimage's lattice that holds it; and M's invariants.  Every value is the record's or one that its pointers name.
 
 A value of a document is a field of the record, or a value of a record that the record points to, which the document
 takes unchanged; what follows by a rule is a field of the record too.  A citation of the conventions names the one set
@@ -25,6 +29,7 @@ from collections import Counter
 
 from .. import names
 from ..tables import irrep_symbols
+from . import group as GR
 from . import hasse
 from . import latex as L
 from . import magnetic_latex as ML
@@ -32,7 +37,8 @@ from . import representations as R
 from .double_latex import follow, half_frac, record_of, target
 from .subgroups import gray_letter, lattice_diagram, row_gives, also_gives
 from .typeset import (CONSTANTS, ROTATION_PDF, SNAKE_MIN_ROWS, SNAKE_OFF, TEXT_WIDTH, TIGHT_MARGIN, TIGHT_TABCOLSEP,
-                      abstract_type, label_width, labels_width, listed, mathify, multiple, row_end, snake_mark)
+                      abstract_type, label_width, labels_width, listed, mathify, multiple, pi_multiple, row_end,
+                      snake_mark)
 
 # The parent, the group Pin^-(3)1' (CONVENTIONS.md section 40.1), and its text in the outline of a PDF.
 PARENT, PARENT_TEXT = r"\grp{Pin^{-}(3)1'}", r"Pin\unichar{8315}(3)1\unichar{8242}"
@@ -133,6 +139,7 @@ class Doc(L.Document):
             values = {k: rec[k] for k in rec}
             super().__init__(values, None, name)
             self.sym = msym(g["symbol"][:-1]) + r"\secondclass" if g["symbol"].endswith("b") else msym(g["symbol"])
+            self.section_setup()
             return
         self.G2 = names.preimage_stem(self.Gstem)
         self.H2 = names.preimage_stem(self.Hstem)
@@ -159,6 +166,34 @@ class Doc(L.Document):
             if c.get("partner"):
                 self.corep_of[c["partner"]] = c
         self.spinor_ids = {c["irrep"] for c in self.coreps}
+
+    def section_setup(self):
+        """The records that a section's document reads besides its own (CONVENTIONS.md section 47): M (its image) and the
+        preimage 2M (section_of), the records G and H of volume I that M names, and 2G of volume II that 2M names, whose
+        elements give the SU(2) parts of the lifts; the irrep and class displays of H and G; M's corepresentations."""
+        g3 = self.M3["group"]
+        self.P2 = target(self.stored["group"]["section_of"])[1]
+        self.P2rec = record_of("magnetic-double", self.P2)
+        self.G2 = target(self.P2rec["group"]["G"])[1]
+        self.G2rec = record_of("double", self.G2)
+        self.Msym = msym(g3["symbol"])
+        self.Gsym, self.Hsym = L.grp(names.schoenflies_of(self.Gstem)), L.grp(names.schoenflies_of(self.Hstem))
+        for ir in self.Hrot["character_table"]["irreps"]:
+            self.display.setdefault(ir["id"], ir["display"])
+        self.class_display = {c["id"]: c["display"] for c in self.Grot["character_table"]["classes"]}
+        self.hclass = {c["id"]: c["display"] for c in self.Hrot["character_table"]["classes"]}
+        self.coreps = self.of("corepresentations", note=False)
+        self.corep_of = {}
+        for c in self.coreps:
+            self.corep_of[c["irrep"]] = c
+            if c.get("partner"):
+                self.corep_of[c["partner"]] = c
+
+    def of(self, key, note=True):
+        """The value of the record of M (or of the preimage) that the section record's pointer `key` names (CONVENTIONS.md
+        section 47); the record's field is read, so that the web stage notes it, when `note`."""
+        pointer = self.stored[key] if note else dict.get(self.stored, key)
+        return follow(pointer)
 
     def corep_label(self, c):
         """The label of a corepresentation by its irreps (CONVENTIONS.md sections 32.3 and 42.3)."""
@@ -266,15 +301,22 @@ def group_cells(v, key):
 
 
 def section_identification_of_section(D):
-    """A section record: its group block and lift bits, the image whose corepresentations it holds."""
+    """A section record: its group block, its order (the count of its elements) and the orbifolds of M (the pointer
+    orbifold), then the sentences that read them: the section, its image whose corepresentations it holds, its elements
+    (set in section Symmetry operations), the normalizer and the centralizer, the orbifolds."""
     g = D.stored["group"]
+    orbifold = D.of("orbifold")
     rows = [[("symbol", "$%s$" % D.sym), ("magnetic_type", g["magnetic_type"]),
              ("image", magnetic_linked(D.M)),
              ("section_of", own_linked(target(g["section_of"])[1], "2" + D.M3["group"]["symbol"]))],
+            [("elements.count", "%d" % D.stored["elements"]["count"])],
             [("normalizer", group_cells(g["normalizer"], "normalizer")),
              ("centralizer", group_cells(g["centralizer"], "centralizer"))],
             [("hermann_mauguin", ML.hm_magnetic(g["hermann_mauguin"].rstrip("b"), D.Gstem, False)[:-1] + (
-                r"\secondclass$" if g["hermann_mauguin"].endswith("b") else "$"))]]
+                r"\secondclass$" if g["hermann_mauguin"].endswith("b") else "$")),
+             ("orbifold", r"%s of %s, %s of %s" % (
+                 ML.orbifold_cell(follow(follow(orbifold["G"])["symbol"])), L.rotation_linked(D.Gstem),
+                 ML.orbifold_cell(follow(follow(orbifold["H"])["symbol"])), L.rotation_linked(D.Hstem)))]]
     D.w(r"{\small%s\begin{longtable}{@{}ll@{}}\toprule" % SNAKE_OFF)
     for i, theme in enumerate(rows):
         if i:
@@ -282,17 +324,423 @@ def section_identification_of_section(D):
         for k, cell in theme:
             D.w(r"%s & %s\\" % (L.code(k), cell))
     D.w(r"\bottomrule\end{longtable}}")
-    items = D.Grot["elements"]["items"]
-    bits = D.stored["elements"]["lift_bits"]
     D.w(r"In this document, $%s$ is a section over %s in $%s$, a subgroup of its preimage that meets "
         r"$\{\elt{E}, \elt{\barred{E}}\}$ in $\elt{E}$ alone (CONVENTIONS.pdf, section 47). The covering map carries it one "
         r"to one onto %s, so its corepresentations are those of %s." % (
             D.sym, magnetic_linked(D.M), PARENT, magnetic_linked(D.M), magnetic_linked(D.M))
-        + r" Its element over the element of index $k$ of %s is labeled $(g, b(g))$, with the bits $b(g) = %s$ in the "
-          r"order of $k$, the least bits of its class." % (L.rotation_linked(D.Gstem), ", ".join(str(b) for b in bits))
+        + r" Its order is the count of its elements (\texttt{elements.count}), and its element over the element of index "
+          r"$k$ of %s is labeled $(g, b(g))$, with the least bits of its class (section~\ref{s:elements})."
+        % L.rotation_linked(D.Gstem)
         + r" The fields \texttt{normalizer} and \texttt{centralizer} are taken in $%s$. The centralizer is that of the "
           r"preimage, and the normalizer the half of the preimage's that carries the section to itself (CONVENTIONS.pdf, "
-          r"section 47)." % PARENT)
+          r"section 47)." % PARENT
+        + r" The field \texttt{orbifold} names that of %s, which gives the orbifold symbols of $%s$ and of $%s$."
+        % (magnetic_linked(D.M), D.Gsym, D.Hsym))
+
+
+# ---------------------------------------------------------------- the document of a section (section 47)
+# A section's document has the sections of a section's document of volume II that volume III's document of its image M
+# has: its elements, the lifts (g, b(g)) of the elements of G with their SU(2) parts, its classes, its corepresentations
+# (those of M) and their table, its subgroup lattice (the sections over the subgroups of M) and the invariants of M.
+def section_lifts(D):
+    """The elements of the section, element k over the element g of G of index k, with its label (g, b(g)), the element
+    of 2G of index 2k + b(g), whose SU(2) part (matrix, angle, sign) the record of 2G holds; its sign (M's signs), and the
+    geometry, the order and the inverse of g (the record of G: the section is isomorphic to M, and M to G)."""
+    gi = D.Grot["elements"]["items"]
+    pre = D.G2rec["elements"]["items"]
+    bits = D.stored["elements"]["lift_bits"]
+    signs = D.of("signs")
+    sign = {}
+    for s in signs:
+        for k in s["elements"]:
+            sign[k] = s["sign"]
+    out = []
+    for k, b in enumerate(bits):
+        lift = pre[2 * k + b]
+        g = gi[k]
+        if (lift["base"], lift["bar"], lift["parity"]) != (k, b, g["det"]):
+            raise AssertionError("%s: the element %d of %s is not the lift (g, %d) of element %d" % (D.name, 2 * k + b,
+                                                                                               D.G2, b, k))
+        out.append(dict(g, matrix=lift["matrix"], su2_turn=lift["su2_turn"], euler_sign=lift["euler_sign"],
+                        sign=sign[k]))
+    if sorted(sign) != list(range(len(bits))):
+        raise AssertionError("%s: the signs of M are not over every element of G" % D.name)
+    return out
+
+
+def section_elements(D):
+    """The elements of the section (section_lifts), as volume II's section document sets its lifts (group.section_elements),
+    with the sign of each element and the law of section 40.2 by which their matrices compose; the representative and the
+    frame, as volume III's document of M names them."""
+    if not D.section_record:
+        return
+    D.section("Symmetry operations", "sections 4, 5.1, 21, 40.1, 40.2, 40.4 and 47")
+    items = section_lifts(D)
+    # a list of bits may be longer than a line (the 44 of D11d(S22)): it may break after each comma
+    bits = r",\allowbreak ".join(str(b) for b in D.stored["elements"]["lift_bits"])
+    axial = any(it["pole"].get("kind") != "none" for it in items)
+    D.w(D.define("index.element", "element.g", "function.section")
+        + r"Element $k$ of $%s$ lies over the element $g$ of %s of index $k$ in its document, and is labeled $(g, b(g))$. "
+          r"Its label is the lift $(g, b(g)) = ((-1)^{b(g)}\,U(g), \det g)$ of $g$ to $\grp{Pin^{-}(3)}$, where $U(g)$ is "
+          r"the canonical lift of $g$ to $%s$ (CONVENTIONS.pdf, section 21.1). The bits $b(g) = %s$, in the order of $k$, "
+          r"are those of the section over %s of least bits in its class (CONVENTIONS.pdf, section 47)."
+        % (D.sym, L.rotation_linked(D.Gstem), L.SU2, bits, magnetic_linked(D.M))
+        + " " + D.define("index.label.t")
+        + r"The element is unitary ($t = 0$) when $g$ lies in $%s$, and otherwise antiunitary ($t = 1$), the product of "
+          r"time reversal and its label (CONVENTIONS.pdf, section 40.2). " % D.Hsym
+        + D.define("matrix.element.pin")
+        + r"The matrix $M(k)$ of the element is the transpose of the $%s$ part $(-1)^{b(g)}\,U(g)$ of its label, and by "
+          r"the law of CONVENTIONS.pdf, section 40.2, the matrices of the elements $k$ and $k'$, of labels $t$ and $u$, "
+          r"compose with the sign $-1$ when both are antiunitary:" % L.SU2)
+    D.equation("mprod", r"M(k)\,M(k') = (-1)^{tu}\,M(kk'),\qquad kk' = \text{first } k\text{, then } k'.")
+    D.w(D.define("angle.omega", "vector.axis", *(["vector.pole"] if axial else []))
+        + r"That part is the lift $\lift{R}_{\vv}(\omega)$, $0 \le \omega < 4\pi$, of the rotation part $(\det g)\,g$ of "
+          r"$g$, about the axis $\vv$ of $g$ (a dash for none, CONVENTIONS.pdf, section 21.1). "
+        + D.define("angle.euler.alpha", "angle.euler.beta", "angle.euler.gamma", "vector.coordinates")
+        + r"The Euler angles of the rotation part are $(\alpha,\beta,\gamma)$: by $\alpha$ about $z$, then by $\beta$ "
+          r"about $y$, then by $\gamma$ about $z$ (fixed axes). "
+        + D.define("local.euler.sign") + r"The sign $s$ of the lift satisfies")
+    D.equation("euler", r"(-1)^{b(g)}\,U(g) = s\,\expe^{-\iunit\gamma\pauli{z}/2}\,\expe^{-\iunit\beta\pauli{y}/2}\,"
+                        r"\expe^{-\iunit\alpha\pauli{z}/2}.")
+    rep = D.of("representative")
+    frame = D.of("frame")["matrix"]
+    out = [D.define("index.element.inverse", "head.sym", "head.order.element")
+           + r"A row gives the index $k$ of the element, the symbol of $g$ (sym), the order of the element (ord) and the "
+             r"index $k^{-1}$ of its inverse. "
+           + D.define("head.class")
+           + r"The class of the element is set with its size before its symbol (section~\ref{s:classes}). "
+           + r"A row also gives the sign $\theta$ of the element, $-1$ for an antiunitary one (\texttt{signs}).",
+           r"The covering map carries $%s$ one to one onto %s, which is isomorphic to %s (the section Symmetry "
+           r"operations of its document), so the order and the inverse of the element are those of $g$." % (
+               D.sym, magnetic_linked(D.M), L.rotation_linked(D.Gstem)),
+           r"The antiunitary representative $\elt{a}$ of the corepresentations of %s (\texttt{representative}) is the "
+             r"element over $\varTheta\elt{%s}$, of index %d (CONVENTIONS.pdf, sections 32.1 and 42.1)."
+           % (magnetic_linked(D.M), mathify(D.Grot["elements"]["items"][rep]["symbol"]), rep)]
+    if ML.identity(frame):
+        out.append(r"The frame of %s (\texttt{frame}) is the identity, so the elements of the record of $%s$ are those of "
+                   r"$%s$ with the same matrices." % (magnetic_linked(D.M), D.Hsym, D.Gsym))
+    else:
+        out.append(D.define("matrix.frame") + r"The frame of %s (\texttt{frame}) is the rotation $F = %s$, which carries "
+                   r"the elements of the record of $%s$ to their images in $%s$." % (
+                       magnetic_linked(D.M), D.display_matrix(frame), D.Hsym, D.Gsym))
+    D.w(" ".join(out))
+    D.w(CONSTANTS)
+    from . import double_latex as DL2
+    cells, chars, _ = DL2.matrix_form(D, [it["matrix"] for it in items])
+    cells, widths = cells(L.NORMAL_GAP), [chars] * len(items)
+    axes = [sum(L.visible(D.val(c)) + 1 for c in it["pole"].get("cartesian", [])) for it in items]
+    one_row = max(a + w for a, w in zip(axes, widths)) + 4 <= SECTION_ROW_MAX_WIDTH
+    columns = "rlllrrrlrl"
+    D.w(r"{\small\setlength{\tabcolsep}{4pt}")
+    head = r"$k$ & sym & class & $\det$ & $\theta$ & ord & $k^{-1}$ & $(\alpha,\beta,\gamma)$ & $s$ & $\omega$"
+    if one_row:
+        D.w(r"\begin{longtable}{@{}%sll@{}}\toprule" % columns)
+        D.w(head + r" & $\vv$ & $M(k)$\\\midrule\endhead")
+    else:
+        D.w(r"\begin{longtable}{@{}%s@{}}\toprule" % columns)
+        D.w(head + r"\\")
+        D.w(r"\multicolumn{%d}{@{}l@{}}{\quad $\vv$\qquad $M(k)$}\\\midrule\endhead" % len(columns))
+    for i, it in enumerate(items):
+        row = r"%d & $\cls{%s}$ & $\cls{%s}$ & $%+d$ & $%+d$ & %d & %d & %s & $%+d$ & $%s$" % (
+            it["index"], mathify(it["symbol"]), mathify(it["class_label"]), it["det"], it["sign"], it["order"],
+            it["inverse"], GR.euler(it["euler"]) if it.get("euler") else "---", it["euler_sign"],
+            pi_multiple(it["su2_turn"]))
+        if one_row:
+            D.w(r"%s & %s & %s%s" % (row, D.vector(it["pole"]), cells[i], row_end(i, len(items))))
+        else:
+            D.w(row + r"\\*")
+            D.w(r"\multicolumn{%d}{@{}l@{}}{\quad %s;\enspace %s}\\\addlinespace[3pt]"
+                % (len(columns), D.vector(it["pole"]), cells[i]))
+    D.w(r"\bottomrule\end{longtable}}")
+    D.w(r"From here on, $g$ stands for the element of $%s$ over $g$, and $\det g$ is its parity." % D.sym)
+
+
+# An element's axis and matrix share its row of the table of a section's elements when their estimated width stays within
+# this many characters: volume II's limit (double_latex.ELEMENT_ROW_MAX_WIDTH) less the column of the sign.
+SECTION_ROW_MAX_WIDTH = 44
+
+
+def section_classes(D):
+    """The classes of the section: those of M, the classes of G with their signs, whose elements lift to (g, b(g)); the
+    table of volume II's section document (group.section_classes), with the sign of each class."""
+    if not D.section_record:
+        return
+    D.section("Conjugacy classes", "sections 5, 22, 40.2 and 47")
+    classes = D.Grot["character_table"]["classes"]
+    items = section_lifts(D)
+    sign = {it["class_id"]: it["sign"] for it in items}
+    first = {}
+    for it in items:
+        first.setdefault(it["class_id"], it)
+    D.w(r"The classes are those of %s, the classes of %s with their signs (\texttt{signs}), whose elements $g$ lift to "
+        r"$(g, b(g))$ (section~\ref{s:elements})." % (magnetic_linked(D.M), L.rotation_linked(D.Gstem)))
+    D.w(GR.class_legend(D, r"the sign $\theta$ of its elements, the angle $\omega$ of the lift of the rotation part of "
+                           r"$g$ (section~\ref{s:elements}) and "))
+    D.w(CONSTANTS)
+    D.w(r"\begin{longtable}{@{}lrrllrll@{}}\toprule")
+    D.w(r"class & size & ord & class of $g^{-1}$ & class of $g^{2}$ & $\theta$ & $\omega$ & $\vv$\\\midrule\endhead")
+    for c in classes:
+        D.w(r"$\cls{%s}$ & %d & %s & $\cls{%s}$ & $\cls{%s}$ & $%+d$ & $%s$ & %s\\" % (
+            D.class_display[c["id"]], c["size"], c["element_order"], D.class_display[c["inverse_class"]],
+            D.class_display[c["power_map"]], sign[c["id"]], pi_multiple(first[c["id"]]["su2_turn"]),
+            D.vector(c["pole"])))
+    D.w(r"\bottomrule\end{longtable}")
+
+
+def section_corep_irreps(D):
+    """The irreps of H with the corepresentations of M that they form (M's corepresentations, the irreps of H that M
+    names), as volume III's document of M sets them (representations.corepresentation_irreps)."""
+    if not D.section_record:
+        return
+    D.section("Irreducible representations", "sections 6, 7, 32.1, 32.3, 42.1 and 47")
+    coreps = D.of("corepresentations")
+    irreps = follow(D.M3["unitary_irreps"])
+    symbols = irrep_symbols.entry("rotation", D.Hstem) is not None
+    out = [r"The corepresentations of $%s$ are those of %s (\texttt{corepresentations}, CONVENTIONS.pdf, section 47). "
+           % (D.sym, magnetic_linked(D.M))
+           + r"The covering map carries the unitary elements of $%s$ one to one onto %s, so their irreps are those of $%s$."
+           % (D.sym, L.rotation_linked(D.Hstem), D.Hsym),
+           D.define("irrep.Delta")
+           + r"A row is an irrep $\Lambda$ of $%s$, in the order of %s." % (
+               D.Hsym, ML.rotation_section(D.Hstem, "Irreducible representations")),
+           D.define("index.dimension", "index.frobenius", "head.irrep", "head.reality", "head.conjugate")
+           + r"A row gives its dimension $d$, its Frobenius--Schur indicator $\fsind$, its reality and its complex "
+             r"conjugate (conjugate, a dash for the others), as in that section."]
+    if symbols:
+        out.append(D.define("head.bilbao", "irrep.alias.gamma") + R.symbols_clause("section 6.5"))
+    out.append(D.define("head.case.corep", "head.corep")
+               + r"A row also gives the indicator $\iota$ of $\Lambda$ under the representative $\elt{a}$ "
+                 r"(section~\ref{s:elements}), its case and the corepresentation that contains it (corep), named by its "
+                 r"irreps.")
+    out.append(r"In case (a), $\iota = +1$ and $\Lambda$ alone forms the corepresentation. In case (b), $\iota = -1$ and "
+               r"two copies of $\Lambda$ form it. In case (c), $\iota = 0$ and $\Lambda$ forms it with its partner, "
+               r"another irrep.")
+    D.w(" ".join(out))
+    D.w(R.LOOSE_PAR)
+    rows = [["irrep"] + (list(R.SYMBOL_HEAD_WORDS) if symbols else [])
+            + [r"$d$", r"$\fsind$", "reality", "conjugate", r"$\iota$", "case", "corep"]]
+    of = {}
+    for c in coreps:
+        of[c["irrep"]] = c
+        if c.get("partner"):
+            of[c["partner"]] = c
+    for ir in irreps:
+        nu = ir["frobenius_schur"]
+        c = of[ir["id"]]
+        iota = c["indicator"]
+        rows.append(["$%s$" % L.irrep(ir["display"])]
+                    + (R.symbol_cells(ir) if symbols else [])
+                    + ["%d" % ir["dim"], "$%s$" % (("%+d" % nu) if nu else "0"), REALITY[nu],
+                       "$%s$" % D.irrep_id(ir["conjugate_of"]) if ir["conjugate_of"] is not None else "---",
+                       "$%s$" % (("%+d" % iota) if iota else "0"), R.CASES[c["case"]], "$%s$" % D.corep_label(c)])
+    sep = R.IRREPS_PAIRS_TABCOLSEP
+    D.w(r"{\small\renewcommand{\arraystretch}{%g}\setlength{\tabcolsep}{%gpt}%s"
+        r"\begin{longtable}{@{}l%srrllrll@{}}\toprule"
+        % (R.DETBOX_STRETCH, sep, snake_mark(sep, labels_width(rows, sep)),
+           "l" * len(R.SYMBOL_HEAD_WORDS) if symbols else ""))
+    D.w(" & ".join(rows[0]) + r"\\\midrule\endhead")
+    for row in rows[1:]:
+        D.w(" & ".join(row) + r"\\")
+    D.w(r"\bottomrule\end{longtable}}")
+
+
+def section_corep_characters(D):
+    """The corepresentation table of the section: M's (the pointer corepresentation_table), its rows the corepresentations
+    of M, its columns the merged classes of H read on the unitary elements of the section over them, with the residues of
+    m of the rows of non-real character as volume III's document of M sets them (representations.corepresentation_table)."""
+    if not D.section_record:
+        return
+    table = D.of("corepresentation_table")
+    coreps = D.of("corepresentations")
+    D.section("Corepresentation table", "sections 5, 32.3, 33 and 47")
+    of = {}
+    for c in coreps:
+        of[c["irrep"]] = c
+    D.w(r"The table is that of %s (\texttt{corepresentation\symbol{95}\allowbreak table}). A row is a corepresentation of "
+        r"$%s$, named "
+        r"by its irreps (section~\ref{s:irreps}). A column is a merged class of $%s$, the union of a class and of its image "
+        r"under $h \mapsto \elt{a} h^{-1} \elt{a}^{-1}$, read on the unitary elements of $%s$ over it. The entry of a row "
+        r"is the character of its corepresentation on the class, the sum of the characters of its irreps." % (
+            magnetic_linked(D.M), D.sym, D.Hsym, D.sym))
+    residues, modulus, apart = section_corep_residues(D, table)
+    if residues:
+        D.w(D.define("head.parity")
+            + r"The listed residues are the $m \bmod %d$ of the kets of the irreps of a row whose character is not real (a "
+              r"dash for the other rows). These residues follow %s. " % (
+                  modulus, ML.rotation_section(D.Hstem, r"Multiplicities and allowed $m$"))
+            + R.exchange_sentence("two rows with complex-conjugate characters",
+                                  ", and these residues distinguish them" if apart else ""))
+    D.w(CONSTANTS)
+    columns = table["classes"]
+    rows = [of[row[0]] for row in table["rows"]]
+    heads = [r" \cup ".join(r"\cls{%s}" % D.hclass[i] for i in col) for col in columns]
+    cells = [[D.val(x) for x in chars] for chars in table["characters"]]
+    widths = [max(max(L.visible(r[j]) for r in cells), L.visible(heads[j]) + R.MERGED_EXTRA * (len(columns[j]) - 1))
+              + 3 for j in range(len(columns))]
+    m_heads = [r"$m \bmod %d$, $J$ even" % modulus, r"$J$ odd"] if residues else []
+    m_cells = [[R.residues_text(residues[c["irrep"]][0]), R.residues_text(residues[c["irrep"]][1])]
+               if c["irrep"] in residues else ["---", "---"] for c in rows] if residues else []
+    extra = sum(max([L.visible(h)] + [L.visible(r[k]) for r in m_cells]) + 3 for k, h in enumerate(m_heads))
+    for n in range(1, len(columns) + 1):
+        parts = L.chunks(list(range(len(columns))), -(-len(columns) // n))
+        if all(sum(widths[j] for j in part) + 8 + (extra if k == len(parts) - 1 else 0) <= R.CHARACTER_GRID_MAX_WIDTH
+               for k, part in enumerate(parts)):
+            break
+    for k, part in enumerate(parts):
+        last = m_heads if k == len(parts) - 1 else []
+        D.w(r"{\small\setlength{\tabcolsep}{4pt}%s\begin{longtable}{@{}l%s%s@{}}\toprule"
+            % (SNAKE_OFF, "c" * len(part), "l" * len(last)))
+        D.w(r"$%s$ & %s\\\midrule\endhead" % (D.sym, " & ".join(["$%s$" % heads[j] for j in part] + last)))
+        for c, row, m in zip(rows, cells, m_cells or [[]] * len(rows)):
+            D.w(r"$%s$ & %s\\" % (D.corep_label(c), " & ".join(["$%s$" % row[j] for j in part] + (m if last else []))))
+        D.w(r"\bottomrule\end{longtable}}")
+
+
+def section_corep_residues(D, table):
+    """The rows of the corepresentation table whose character is not real, with the residues of m of the kets of their
+    irreps as the record of H lists them (magnetic_latex.Doc.corep_residues, read on the table of M)."""
+    from ..exact.value import to_float
+    am = D.Hrot["subduction_basis"]["allowed_m"]
+    res = {e["irrep_id"]: e for e in am["residues"]}
+    values = [[complex(to_float(x)) for x in chars] for chars in table["characters"]]
+    out, partner = {}, {}
+    for row, chars in zip(table["rows"], values):
+        if all(abs(z.imag) < 1e-9 for z in chars):
+            continue
+        out[row[0]] = (sorted({q for i in row for q in res[i]["even"]}), sorted({q for i in row for q in res[i]["odd"]}))
+        mate = [table["rows"][j][0] for j, other in enumerate(values)
+                if all(abs(a.conjugate() - b) < 1e-9 for a, b in zip(chars, other))]
+        if len(mate) != 1:
+            raise ValueError("%s: the row of %s has %d rows of the conjugate character" % (D.name, row[0], len(mate)))
+        partner[row[0]] = mate[0]
+    apart = all(out[a] != out[b] for a, b in partner.items())
+    return out, am["modulus"], apart
+
+
+def section_lattice_view(D):
+    """The subgroup lattice of the section: M's (order, conjugates, normality, normalizer, centralizer and edges, those of
+    G's lattice that M's names), each node named by the node of the preimage's lattice that holds the section's subgroup
+    over it (the pointers subgroup_lattice.nodes): its kind, magnetic type, symbol and record."""
+    own = D.stored["subgroup_lattice"]
+    mlat = follow(own["lattice"])
+    glat = follow(mlat["lattice"])
+    pre = [follow(p) for p in own["nodes"]]
+    if len(pre) != len(glat["nodes"]) or [n["node"] for n in pre] != [n["id"] for n in glat["nodes"]]:
+        raise ValueError("%s: the lattice's nodes are not one over each node of %s" % (D.name, D.M))
+    nodes = []
+    for nd, p in zip(glat["nodes"], pre):
+        if p["kind"] != "section" or p["order"] != nd["order"]:
+            raise ValueError("%s: the node %s is no section of the order of %s" % (D.name, p["id"], nd["id"]))
+        nodes.append({"id": nd["id"], "order": nd["order"], "class_size": nd["class_size"], "normal": nd["normal"],
+                      "normalizer": nd["normalizer"]["node"], "centralizer": nd["centralizer"]["node"],
+                      "magnetic_type": p["magnetic_type"], "symbol": p["symbol"], "record": p["record"],
+                      "o3_schoenflies": shown(p["symbol"])})
+    return {"nodes": nodes, "edges": glat["edges"]}
+
+
+def section_lattice(D):
+    """The subgroup lattice of the section (section_lattice_view): the diagram, then the table of the classes, each named
+    by its class of sections and linked to its record, as the preimage's document sets its lattice (section_subgroups)."""
+    if not D.section_record:
+        return
+    view = section_lattice_view(D)
+    nodes = view["nodes"]
+    letter = hasse.letters(view)
+    drawn = len(nodes) <= DIAGRAM_NODES
+    D.section("Subgroup lattice", "sections 15, 36, 47 and 48")
+    D.w((lattice_diagram(D, any(n["class_size"] > 1 for n in nodes)) if drawn else
+         r"The lattice has more than %d classes and no diagram." % DIAGRAM_NODES)
+        + (gray_letter(D, group=D.sym, uses=r" The table uses the same letters." if drawn else "") if letter else "")
+        + r" The subgroups of $%s$ are the sections over those of %s, one class over each class of subgroups of $%s$ "
+          r"(\texttt{subgroup\symbol{95}lattice}, CONVENTIONS.pdf, section 47). Each class is named by the class of "
+          r"sections of the lattice of %s that holds it, a section of the double point groups over a subgroup of magnetic "
+          r"type I and of this catalogue over one of magnetic type III. The table lists the classes in the order of the "
+          r"classes of subgroups of $%s$ that they lie over. " % (
+              D.sym, magnetic_linked(D.M), D.Msym, own_linked(D.P2, "2" + D.M3["group"]["symbol"]), D.Msym)
+        + D.define("head.subgroup", "head.magnetic.type", "head.order", "head.conjugates", "head.normal")
+        + row_gives("the representative of a class of subgroups", "in the class", "the representative",
+                    "its magnetic type (type), ")
+        + D.define("head.normalizer", "head.centralizer")
+        + also_gives("its normalizer and its centralizer", D.sym, ", by their classes"))
+    if drawn:
+        for line in hasse.tikz(view, lambda node: node_tex(node["o3_schoenflies"]), fit=True):
+            D.w(line)
+    by_id = {n["id"]: n for n in nodes}
+
+    def named(n):
+        tex = "$%s$" % node_tex(n["o3_schoenflies"])
+        if isinstance(n["record"], str):
+            cat, stem, _ = target(n["record"])
+            link = {"rotation": ROTATION_PDF, "double": DOUBLE_PDF, "magnetic": MAGNETIC_PDF}.get(cat, "%s.pdf") % stem
+            tex = r"\href{%s}{%s}" % (link, tex)
+        return tex + hasse.letter_tex(letter.get(n["id"]))
+    rows = [["subgrp", "type", "order", "conjugates", "normal", "normalizer", "centralizer"]]
+    for n in nodes:
+        rows.append([named(n), n["magnetic_type"], "%d" % n["order"], "%d" % n["class_size"],
+                     "yes" if n["normal"] else "no", named(by_id[n["normalizer"]]), named(by_id[n["centralizer"]])])
+    D.w(r"{\small\begin{longtable}{@{}llrrlll@{}}\toprule")
+    D.w(" & ".join(rows[0]) + r"\\\midrule\endhead")
+    for row in rows[1:]:
+        D.w(" & ".join(row) + r"\\")
+    D.w(r"\bottomrule\end{longtable}}")
+
+
+def section_tensor_invariants(D):
+    """The invariants of the section: M's (the pointer invariants), as volume III's document of M sets them
+    (magnetic_latex.section_invariants): the rings of the four images by pointer, and the counts and bases of the
+    invariants in a polar vector even under time reversal and an axial vector odd under it."""
+    if not D.section_record:
+        return
+    inv = D.of("invariants")
+    D.section("Invariants", "sections 31.2, 35.1, 40.5 and 47")
+    outside = any(not isinstance(v["record"], str) for v in D.M3["group"]["images"].values())
+    names_them = r"the section Names and structure of the document of %s" % magnetic_linked(D.M)
+    D.w(r"An element of $%s$ acts on vectors, tensors and the functions of the directions as its image in %s does "
+        r"(CONVENTIONS.pdf, section 40.5), so its invariants are those of %s (\texttt{invariants}). " % (
+            D.sym, magnetic_linked(D.M), magnetic_linked(D.M))
+        + (r"The invariant polynomials in one vector of a kind are those of the image of that kind that %s names. The "
+           r"document of an image in the catalogue sets them in its section Invariant polynomials (\texttt{rings}), and "
+           r"the catalogue has no document of an image outside it." % names_them if outside else
+           r"The invariant polynomials in one vector of a kind are those of the image of that kind that %s names, in the "
+           r"section Invariant polynomials of the image's document (\texttt{rings})." % names_them))
+    tv = inv["two_vectors"]
+    counts = {(c["a"], c["b"]): c["count"] for c in tv["counts"]}
+    top = max(a for a, _ in counts)
+    D.w(D.define("index.degree.polar", "index.degree.axial")
+        + r"A row is a degree $a$ in a polar vector even under time reversal. A row gives the number of linearly "
+          r"independent invariants of degree $a$ in it and $b$ in an axial vector odd under time reversal, for "
+          r"$a + b \le %d$." % (top + 1))
+    head = ["$a$"] + ["$b = %d$" % b for b in range(1, top + 1)]
+    rows = [["%d" % a] + ["%d" % counts[(a, b)] if (a, b) in counts else "" for b in range(1, top + 1)]
+            for a in range(1, top + 1)]
+    D.w(r"{\small\begin{longtable}{@{}r%s@{}}\toprule" % ("r" * top))
+    D.w(" & ".join(head) + r"\\\midrule\endhead")
+    for r in rows:
+        D.w(" & ".join(r) + r"\\")
+    D.w(r"\bottomrule\end{longtable}}")
+    polynomials = tv["polynomials"]
+    if not polynomials:
+        return
+    if any(len(p["basis"]) != counts[(p["a"], p["b"])] for p in polynomials):
+        raise ValueError("%s: a basis of the invariants in two vectors is not of its count" % D.name)
+    D.w(D.define("local.component.polar", "local.component.axial")
+        + r"The record of %s holds their bases for $a + b \le %d$ (\texttt{polynomials}), in the components $u_{x}$, "
+          r"$u_{y}$, $u_{z}$ of the polar vector and $v_{x}$, $v_{y}$, $v_{z}$ of the axial vector. " % (
+              magnetic_linked(D.M), max(p["a"] + p["b"] for p in polynomials))
+        + D.define("head.polynomial")
+        + r"A row is an invariant of the reduced row echelon basis of its degrees (CONVENTIONS.pdf, section 35.1). A row "
+          r"gives its degrees $a$ and $b$ and the invariant (polynomial).")
+    cells = [["$a$", "$b$", "polynomial"]]
+    for p in polynomials:
+        for basis in p["basis"]:
+            cells.append(["%d" % p["a"], "%d" % p["b"], "$%s$" % D.polynomial(
+                basis, symbol=ML.two_vector_monomial, order=sorted(basis, key=ML.monomial_key, reverse=True))])
+    D.w(r"{\small\renewcommand{\arraystretch}{%g}%s\begin{longtable}{@{}rrl@{}}\toprule"
+        % (ML.POLYNOMIAL_STRETCH, snake_mark(6.0, labels_width(cells, 6.0))))
+    D.w(" & ".join(cells[0]) + r"\\\midrule\endhead")
+    for r in cells[1:]:
+        D.w(" & ".join(r) + r"\\")
+    D.w(r"\bottomrule\end{longtable}}")
 
 
 # ---------------------------------------------------------------- The group: Symmetry operations
@@ -962,14 +1410,25 @@ PARTS = (
                    ("level_operators", section_level_operators))),
     ("Angular momentum", (("subduction_parent", section_subduction_parent),)),
 )
+# The parts of a section's document (section 47): the sections of volume II's section documents that volume III's document
+# of the image M has, in volume II's order and with volume III's titles and keys, the invariants in volume III's part.
+SECTION_PARTS = (
+    ("The group", (("identification", section_identification), ("elements", section_elements),
+                   ("classes", section_classes))),
+    ("Representations", (("irreps", section_corep_irreps), ("character_table", section_corep_characters))),
+    ("Subgroups", (("subgroups", section_lattice),)),
+    ("Tensors", (("invariants", section_tensor_invariants),)),
+)
 
 
 def sections(name, rec, on_section=None):
     """The sections of a document as [(key, text)] (latex.assemble), of a continuous group those of
-    magnetic_double_continuous."""
+    magnetic_double_continuous, of a section those of SECTION_PARTS."""
     if rec["schema"] == names.MAGNETIC_DOUBLE_CONTINUOUS_TAG:
         from . import magnetic_double_continuous
         return magnetic_double_continuous.sections(name, rec, on_section)
+    if rec["schema"] == names.MAGNETIC_DOUBLE_SECTION_TAG:
+        return L.assemble(Doc(rec, name), SECTION_PARTS, on_section)
     return L.assemble(Doc(rec, name), PARTS, on_section)
 
 

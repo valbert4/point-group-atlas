@@ -1,7 +1,10 @@
 # D3d-S6 (D_3d(S_6)): data/json/D3d-S6.json as a GAP record.
 # Matrices of elements act on row vectors, a product of elements applies its left factor first, and a corepresentation is written in the order of operators (CONVENTIONS.md, sections 4.3 and 42.2).
 o3md := rec(
+  ("corepresentation_table") := "magnetic/D3d-S6#/corepresentation_table",
+  ("corepresentations") := "magnetic/D3d-S6#/corepresentations",
   ("elements") := rec( ("count") := 12, ("lift_bits") := [ 0, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1 ] ),
+  ("frame") := "magnetic/D3d-S6#/frame",
   ("group") := rec(
     ("centralizer") := rec( ("normalizer_index") := 6, ("symbol") := "2C_i1'" ),
     ("hermann_mauguin") := "-3m'",
@@ -11,5 +14,24 @@ o3md := rec(
     ("section_of") := "magnetic-double/2D3d-S6#",
     ("symbol") := "D_3d(S_6)"
   ),
-  ("schema") := "point-group-atlas/magnetic-double/section/1"
+  ("invariants") := "magnetic/D3d-S6#/invariants",
+  ("orbifold") := "magnetic/D3d-S6#/orbifold",
+  ("representative") := "magnetic/D3d-S6#/representative",
+  ("schema") := "point-group-atlas/magnetic-double/section/1",
+  ("signs") := "magnetic/D3d-S6#/signs",
+  ("subgroup_lattice") := rec(
+    ("lattice") := "magnetic/D3d-S6#/subgroup_lattice",
+    ("nodes") := [
+      "magnetic-double/2D3d-S6#/subgroup_lattice/nodes/0",
+      "magnetic-double/2D3d-S6#/subgroup_lattice/nodes/2",
+      "magnetic-double/2D3d-S6#/subgroup_lattice/nodes/4",
+      "magnetic-double/2D3d-S6#/subgroup_lattice/nodes/7",
+      "magnetic-double/2D3d-S6#/subgroup_lattice/nodes/8",
+      "magnetic-double/2D3d-S6#/subgroup_lattice/nodes/12",
+      "magnetic-double/2D3d-S6#/subgroup_lattice/nodes/17",
+      "magnetic-double/2D3d-S6#/subgroup_lattice/nodes/19",
+      "magnetic-double/2D3d-S6#/subgroup_lattice/nodes/22",
+      "magnetic-double/2D3d-S6#/subgroup_lattice/nodes/27"
+    ]
+  )
 );

@@ -1,10 +1,13 @@
 (* D11d-S22 (D_11d(S_22)): data/json/D11d-S22.json as a Wolfram Language association. *)
 (* Matrices of elements act on row vectors, a product of elements applies its left factor first, and a corepresentation is written in the order of operators (CONVENTIONS.md, sections 4.3 and 42.2). *)
 o3md = <|
+  "corepresentation_table" -> "magnetic/D11d-S22#/corepresentation_table",
+  "corepresentations" -> "magnetic/D11d-S22#/corepresentations",
   "elements" -> <|
     "count" -> 44,
     "lift_bits" -> {0, 1, 1, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1}
   |>,
+  "frame" -> "magnetic/D11d-S22#/frame",
   "group" -> <|
     "centralizer" -> <|"normalizer_index" -> 22, "symbol" -> "2C_i1'"|>,
     "hermann_mauguin" -> "-11m'",
@@ -14,5 +17,24 @@ o3md = <|
     "section_of" -> "magnetic-double/2D11d-S22#",
     "symbol" -> "D_11d(S_22)"
   |>,
-  "schema" -> "point-group-atlas/magnetic-double/section/1"
+  "invariants" -> "magnetic/D11d-S22#/invariants",
+  "orbifold" -> "magnetic/D11d-S22#/orbifold",
+  "representative" -> "magnetic/D11d-S22#/representative",
+  "schema" -> "point-group-atlas/magnetic-double/section/1",
+  "signs" -> "magnetic/D11d-S22#/signs",
+  "subgroup_lattice" -> <|
+    "lattice" -> "magnetic/D11d-S22#/subgroup_lattice",
+    "nodes" -> {
+      "magnetic-double/2D11d-S22#/subgroup_lattice/nodes/0",
+      "magnetic-double/2D11d-S22#/subgroup_lattice/nodes/2",
+      "magnetic-double/2D11d-S22#/subgroup_lattice/nodes/4",
+      "magnetic-double/2D11d-S22#/subgroup_lattice/nodes/7",
+      "magnetic-double/2D11d-S22#/subgroup_lattice/nodes/11",
+      "magnetic-double/2D11d-S22#/subgroup_lattice/nodes/16",
+      "magnetic-double/2D11d-S22#/subgroup_lattice/nodes/18",
+      "magnetic-double/2D11d-S22#/subgroup_lattice/nodes/20",
+      "magnetic-double/2D11d-S22#/subgroup_lattice/nodes/23",
+      "magnetic-double/2D11d-S22#/subgroup_lattice/nodes/27"
+    }
+  |>
 |>;

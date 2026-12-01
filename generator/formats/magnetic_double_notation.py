@@ -20,7 +20,7 @@ H = N.entry
 SECTIONS = tuple("conventions|conv:%d|" % n for n in range(40, 50))
 # The parts of the documents of this catalogue (magnetic_double_latex.PARTS).
 PARTS = ("identification", "elements", "irreps", "character_table", "corep_matrices", "symmetrized_powers", "fusion",
-         "clebsch_gordan", "subgroups", "subduction", "level_operators", "subduction_parent")
+         "clebsch_gordan", "subgroups", "subduction", "level_operators", "subduction_parent", "classes")
 DOCUMENTS = tuple("*|%s|" % k for k in ("title",) + PARTS)
 LOCAL = SECTIONS + DOCUMENTS
 
@@ -28,11 +28,14 @@ LOCAL = SECTIONS + DOCUMENTS
 FROM_DOUBLE = ("group.pin.minus", "group.preimage", "mark.bar", "mark.section.second", "mark.double", "mark.lift",
                "irrep.spinor.a", "irrep.spinor.e", "irrep.spinor.g", "irrep.spinor.i", "function.section",
                "group.abstract.quaternion", "group.abstract.sl", "group.su2", "matrix.wigner",
-               "abbreviation.parent.su2", "matrix.lift.su2", "local.pin.sign")
+               "abbreviation.parent.su2", "matrix.lift.su2", "local.pin.sign", "matrix.element.pin", "local.euler.sign",
+               "matrix.pauli")
 # Forms that this catalogue's text adds to a record of Double: the conjugation of 2H's matrices by a lift of the frame.
 MORE_FORMS = {"matrix.lift.su2": (r"V^{\dagger}",)}
 # The records of Rotation that this catalogue uses beyond those of Magnetic.
-USED_MORE = ("group.su2", "matrix.wigner", "group.abstract.dihedral", "group.abstract.cyclic", "relation.semidirect")
+USED_MORE = ("group.su2", "matrix.wigner", "group.abstract.dihedral", "group.abstract.cyclic", "relation.semidirect",
+             "angle.euler.alpha", "angle.euler.beta", "angle.euler.gamma", "head.sym", "head.size",
+             "head.classof", "index.element.inverse", "vector.pole")
 
 MAGNETIC_DOUBLE = (
     S("group.parent.md", "group", r"\grp{Pin^{-}(3)1'}",
@@ -117,6 +120,8 @@ MEANING = {
                                 r"and (c)",
     "mark.section.second": r"the second class of sections over a group of magnetic type III, after its symbol, such as "
                            r"$\grp{D_{3d}}(\grp{S_{6}})\secondclass$",
+    "matrix.element.pin": r"the $2\times2$ matrix of the element of index $k$ of a section, the transpose of the "
+                          r"$\grp{SU(2)}$ part of its label, so that $M(k)\,M(k') = (-1)^{tu}\,M(kk')$",
 }
 # The patterns that this catalogue shows in the index in place of a record's own: the mark b after a magnetic group, as
 # section 40.3 names the section records.
@@ -124,9 +129,11 @@ PATTERN = {"mark.section.second": r"<group:\grp{D_{3d}}(\grp{S_{6}})>\secondclas
 
 
 # The records whose place in the conventions is set here: the mark ^d of section 40.3, and the lift U(g), SL(2,q) and
-# D^(J), D^(J,p) where volume II defines them (the files are numbered as one).
-DEFINED = {"function.section": ("conv:47",), "group.su2": ("conv:40.4",), "matrix.lift.su2": ("conv:21.1",),
-           "local.pin.sign": ("conv:40.4",), "matrix.frame": ("conv:40.4", "part:elements"),
+# D^(J), D^(J,p) where volume II defines them (the files are numbered as one); the bits b(g) of a section and the matrix
+# M(k) of its element, which the section Symmetry operations of a section's document defines (section 47).
+DEFINED = {"function.section": ("conv:47", "part:elements"), "group.su2": ("conv:40.4",),
+           "matrix.lift.su2": ("conv:21.1",), "local.pin.sign": ("conv:40.4",),
+           "matrix.frame": ("conv:40.4", "part:elements"), "matrix.element.pin": ("conv:40.2", "part:elements"),
            "mark.double": ("conv:40.3", "part:identification"), "group.abstract.sl": ("conv:20.4",)}
 # The places of records of Rotation that this catalogue reads with volume II's meaning, outside PLACES.
 BASE_DEFINED = {"irrep.o3": ("conv:25.1", "part:subduction_parent"), "irrep.so3": ("conv:25.1",)}
@@ -168,14 +175,12 @@ def _widened(r):
 DROP_UNUSED = (
     'angle.phi', 'class.rotation.angle', 'delimiter.bracket', 'element.binary.angle', 'element.mirror.angle',
     'element.rotation.axis', 'element.rotation.z', 'function.multiplicity.corep', 'group.abstract.alternating',
-    'group.abstract.quaternion', 'group.abstract.symmetric', 'group.timereversal',
-    'head.multipole.electric', 'head.multipole.electric.toroidal', 'head.multipole.magnetic',
-    'head.multipole.magnetic.toroidal', 'head.name.property', 'head.parity', 'head.polynomial', 'head.properties',
-    'head.spaces', 'index.family.N', 'index.rule.k', 'irrep.antiunitary', 'label.jahn', 'local.component.axial',
-    'local.component.polar', 'local.dummy.g', 'local.dummy.h', 'matrix.cg.first', 'matrix.corep.unitary',
-    'matrix.element', 'matrix.wigner',
-    'operator.determinant', 'operator.intersection', 'orbifold.cross', 'orbifold.mirror', 'orbifold.order',
-    'set.cell', 'set.complex', 'set.quaternion', 'typography.orbifold', 'vector.any', 'vector.axis', 'vector.moment',)
+    'group.abstract.quaternion', 'group.abstract.symmetric', 'group.timereversal', 'head.multipole.electric',
+    'head.multipole.electric.toroidal', 'head.multipole.magnetic', 'head.multipole.magnetic.toroidal',
+    'head.name.property', 'head.properties', 'head.spaces', 'index.family.N', 'index.rule.k', 'irrep.antiunitary',
+    'label.jahn', 'local.dummy.g', 'local.dummy.h', 'matrix.cg.first', 'matrix.corep.unitary', 'matrix.element',
+    'matrix.wigner', 'operator.intersection', 'set.cell', 'set.complex', 'set.quaternion', 'vector.any',
+    'vector.moment',)
 
 
 def records():
@@ -188,7 +193,7 @@ def records():
     used = (set(MN.USED) | set(USED_MORE)) - drop
     replace = dict(MN.REPLACE)
     for key in ("index.J", "index.parity", "irrep.o3", "irrep.so3", "vector.ket", "matrix.wigner", "group.su2",
-                "arithmetic.fraction"):
+                "arithmetic.fraction", "index.element"):
         replace[key] = DN.REPLACE[key]
     base = {r.id: r for r in N.BASE_RECORDS}
     for key in list(replace):

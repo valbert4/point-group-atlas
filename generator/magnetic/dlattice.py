@@ -184,7 +184,9 @@ def record_of(kind, nd, inv_bit):
     return (pointer("magnetic-double", target) if target in names.MAGNETIC_DOUBLE_NAMES else _null()), second
 
 
-def subgroup_lattice(M):
+def classes(M):
+    """The classes of subgroups of 2M in the order of its lattice: (the elements E, [(sort key, kind, M's node entry,
+    representative, the bit of the inversion's lift)], [the set of the members of each class])."""
     E = Elements(M)
     G = M.G
     ki = next((k for k in range(G.G.n) if _is_inversion(G.G, k)), None)
@@ -204,8 +206,36 @@ def subgroup_lattice(M):
                 ib = 1 if (inv_idx + 1) in lifts else 0 if inv_idx in lifts else None
             entries.append(((len(T), place, 1, tuple(sorted(T))), "section", nd, T, ib))
     entries.sort(key=lambda x: x[0])
+    conjugates = [{frozenset(E.conj[g][s] for s in x[3]) for g in E.all} for x in entries]
+    return E, entries, conjugates
+
+
+def section_nodes(M, bits):
+    """For each node of M's lattice, in its order, the index of the node of 2M's lattice that holds the subgroup over it
+    of the section of lift bits `bits` (magnetic-double/CONVENTIONS.md section 47): the elements of the section over the
+    node's representative K, labels 2g + b(g) of 2G.  Since 2M is the section times {E, E-bar}, its classes of subgroups
+    of the section are those of the section, one over each node of M."""
+    if M.grey:
+        raise ValueError("%s: a group of magnetic type II has no section" % M.m)
+    E, entries, conjugates = classes(M)
+    S = frozenset(2 * k + b for k, b in enumerate(bits))
+    out = []
+    for nd, K in m_subgroups(M):
+        SK = frozenset(2 * g + bits[g] for g, _ in K)
+        if not SK <= S:
+            raise AssertionError("%s: the lifts over %s are not in the section" % (M.m, nd["node"]))
+        found = [j for j, cl in enumerate(conjugates) if SK in cl]
+        if len(found) != 1 or entries[found[0]][1] != "section" or entries[found[0]][2]["node"] != nd["node"]:
+            raise AssertionError("%s: the section over the node %s lies in the classes %s" % (M.m, nd["node"], found))
+        out.append(found[0])
+    if [k for k, b in enumerate(bits)] != sorted(g for g, _ in m_subgroups(M)[-1][1]):
+        raise AssertionError("%s: the last node of M's lattice is not M" % M.m)
+    return out
+
+
+def subgroup_lattice(M):
+    E, entries, conjugates = classes(M)
     reps = [x[3] for x in entries]
-    conjugates = [{frozenset(E.conj[g][s] for s in R) for g in E.all} for R in reps]
     ids = ["n%02d" % k for k in range(len(entries))]
     where = {}
     for k, cl in enumerate(conjugates):

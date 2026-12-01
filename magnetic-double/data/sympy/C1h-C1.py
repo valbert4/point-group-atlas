@@ -3,7 +3,10 @@
 from sympy import I, Rational, S, exp, pi
 
 o3md = {
+    'corepresentation_table': 'magnetic/C1h-C1#/corepresentation_table',
+    'corepresentations': 'magnetic/C1h-C1#/corepresentations',
     'elements': {'count': 2, 'lift_bits': [0, 0]},
+    'frame': 'magnetic/C1h-C1#/frame',
     'group': {
         'centralizer': {'normalizer_index': 1, 'symbol': "2C_infh1'"},
         'hermann_mauguin': "m'",
@@ -13,5 +16,16 @@ o3md = {
         'section_of': 'magnetic-double/2C1h-C1#',
         'symbol': 'C_1h(C_1)'
     },
-    'schema': 'point-group-atlas/magnetic-double/section/1'
+    'invariants': 'magnetic/C1h-C1#/invariants',
+    'orbifold': 'magnetic/C1h-C1#/orbifold',
+    'representative': 'magnetic/C1h-C1#/representative',
+    'schema': 'point-group-atlas/magnetic-double/section/1',
+    'signs': 'magnetic/C1h-C1#/signs',
+    'subgroup_lattice': {
+        'lattice': 'magnetic/C1h-C1#/subgroup_lattice',
+        'nodes': [
+            'magnetic-double/2C1h-C1#/subgroup_lattice/nodes/0',
+            'magnetic-double/2C1h-C1#/subgroup_lattice/nodes/2'
+        ]
+    }
 }

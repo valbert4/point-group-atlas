@@ -101,6 +101,14 @@
   "additionalProperties": false,
   "description": "See CONVENTIONS.md section 47.",
   "properties": {
+    "corepresentation_table": {
+      "description": "See CONVENTIONS.md section 47.",
+      "type": "string"
+    },
+    "corepresentations": {
+      "description": "See CONVENTIONS.md section 47.",
+      "type": "string"
+    },
     "elements": {
       "additionalProperties": false,
       "description": "See CONVENTIONS.md section 47.",
@@ -123,6 +131,10 @@
         "lift_bits"
       ],
       "type": "object"
+    },
+    "frame": {
+      "description": "See CONVENTIONS.md section 47.",
+      "type": "string"
     },
     "group": {
       "additionalProperties": false,
@@ -205,15 +217,62 @@
       ],
       "type": "object"
     },
+    "invariants": {
+      "description": "See CONVENTIONS.md section 47.",
+      "type": "string"
+    },
+    "orbifold": {
+      "description": "See CONVENTIONS.md section 47.",
+      "type": "string"
+    },
+    "representative": {
+      "description": "See CONVENTIONS.md section 47.",
+      "type": "string"
+    },
     "schema": {
       "const": "point-group-atlas/magnetic-double/section/1",
       "description": "See CONVENTIONS.md section 47."
+    },
+    "signs": {
+      "description": "See CONVENTIONS.md section 47.",
+      "type": "string"
+    },
+    "subgroup_lattice": {
+      "additionalProperties": false,
+      "description": "See CONVENTIONS.md section 47.",
+      "properties": {
+        "lattice": {
+          "description": "See CONVENTIONS.md section 47.",
+          "type": "string"
+        },
+        "nodes": {
+          "description": "See CONVENTIONS.md section 47.",
+          "items": {
+            "description": "See CONVENTIONS.md section 47.",
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "lattice",
+        "nodes"
+      ],
+      "type": "object"
     }
   },
   "required": [
+    "corepresentation_table",
+    "corepresentations",
     "elements",
+    "frame",
     "group",
-    "schema"
+    "invariants",
+    "orbifold",
+    "representative",
+    "schema",
+    "signs",
+    "subgroup_lattice"
   ],
   "title": "Point Group Atlas magnetic double point-group record (a section)",
   "type": "object"

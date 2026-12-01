@@ -230,9 +230,10 @@ The record of each finite preimage and the files that it names hold these conten
 - Angular momentum: the multiplicities of the spinor corepresentations in the irreps of Pin⁻(3)1′ for J ≤ 13/2.
 
 An element of 2M acts on vectors, tensors and the functions of the directions as its image in M does, so volume
-III sets those contents. A section record holds its lift bits and its identification, and the record of each
-continuous preimage holds the same contents as a finite one for its families of spinor corepresentations, with its
-closed subgroups in place of a subgroup lattice.
+III sets those contents. A section record holds its lift bits and its identification, and points to the records of its
+image M and of its preimage for the rest (magnetic-double/CONVENTIONS.md, section 47). The record of each continuous
+preimage holds the same contents as a finite one for its families of spinor corepresentations, with its closed
+subgroups in place of a subgroup lattice.
 
 ### Files of volume IV
 

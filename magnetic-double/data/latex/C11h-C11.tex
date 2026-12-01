@@ -143,6 +143,7 @@
 \newcommand{\comp}[1]{\eltfont{#1}}
 \newcommand{\elt}[1]{\eltfont{#1}}
 \newcommand{\hmname}[1]{#1}
+\newcommand{\orbname}[1]{#1}
 \newcommand{\ptag}[1]{\mathrm{#1}}
 \newcommand{\dirprod}{\times}
 \newcommand{\sdprod}{\rtimes}
@@ -150,7 +151,9 @@
 \newcommand{\clsletter}[1]{\,{\scriptsize\color{black!55}#1}}
 \newcommand{\Cyc}[1]{\grp{Z_{#1}}}
 \newcommand{\Dih}[1]{\grp{Dih_{#1}}}
+\newcommand{\dirvec}[3]{(#1, #2, #3)}
 \newcommand{\restr}[2]{#1\!\downarrow#2}
+\newcommand{\vv}{\mathbf{v}}
 \newcommand{\iunit}{\mathrm{i}}
 \newcommand{\expe}{\mathrm{e}}
 \newcommand{\goldenratio}{\varphi}
@@ -173,6 +176,7 @@
 \newcommand{\dmark}{{}^{d}}
 \newcommand{\lift}[1]{\tilde{#1}}
 \newcommand{\SL}[1]{\grp{SL}(2,#1)}
+\newcommand{\pauli}[1]{\sigma_{#1}}
 \newcommand{\centprod}{\circ}
 \newcommand{\GL}[1]{\grp{GL}(2,#1)}
 \newcommand{\hairsp}{\mkern1mu}
@@ -206,10 +210,177 @@ Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../..
 \texttt{image} & \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$}\\
 \texttt{section\symbol{95}of} & \href{2C11h-C11.pdf}{$\grp{2C_{11h}}(\grp{C_{11}})$}\\
 \grouprule{0pt}{\lightrulewidth}
+\texttt{elements.count} & 22\\
+\grouprule{0pt}{\lightrulewidth}
 \texttt{normalizer} & \href{2Cinfh-1p.pdf}{$\grp{2C_{\infty h}1'}$}\\
 \texttt{centralizer} & \href{2Cinfh-1p.pdf}{$\grp{2C_{\infty h}1'}$}, index 1 in the normalizer\\
 \grouprule{0pt}{\lightrulewidth}
 \texttt{hermann\symbol{95}mauguin} & $\hmname{\overline{22}'}$\\
+\texttt{orbifold} & $\orbname{11{\ast}}$ of \href{../../../rotation/data/pdf/C11h.pdf}{$\grp{C_{11h}}$}, $\orbname{1111}$ of \href{../../../rotation/data/pdf/C11.pdf}{$\grp{C_{11}}$}\\
 \bottomrule\end{longtable}}
-In this document, $\grp{C_{11h}}(\grp{C_{11}})$ is a section over \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$} in $\grp{Pin^{-}(3)1'}$, a subgroup of its preimage that meets $\{\elt{E}, \elt{\barred{E}}\}$ in $\elt{E}$ alone (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.47}{47}). The covering map carries it one to one onto \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$}, so its corepresentations are those of \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$}. Its element over the element of index $k$ of \href{../../../rotation/data/pdf/C11h.pdf}{$\grp{C_{11h}}$} is labeled $(g, b(g))$, with the bits $b(g) = 0, 1, 0, 1, 0, 1, 1, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1$ in the order of $k$, the least bits of its class. The fields \texttt{normalizer} and \texttt{centralizer} are taken in $\grp{Pin^{-}(3)1'}$. The centralizer is that of the preimage, and the normalizer the half of the preimage's that carries the section to itself (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.47}{47}).
+In this document, $\grp{C_{11h}}(\grp{C_{11}})$ is a section over \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$} in $\grp{Pin^{-}(3)1'}$, a subgroup of its preimage that meets $\{\elt{E}, \elt{\barred{E}}\}$ in $\elt{E}$ alone (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.47}{47}). The covering map carries it one to one onto \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$}, so its corepresentations are those of \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$}. Its order is the count of its elements (\texttt{elements.count}), and its element over the element of index $k$ of \href{../../../rotation/data/pdf/C11h.pdf}{$\grp{C_{11h}}$} is labeled $(g, b(g))$, with the least bits of its class (section~\ref{s:elements}). The fields \texttt{normalizer} and \texttt{centralizer} are taken in $\grp{Pin^{-}(3)1'}$. The centralizer is that of the preimage, and the normalizer the half of the preimage's that carries the section to itself (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.47}{47}). The field \texttt{orbifold} names that of \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$}, which gives the orbifold symbols of $\grp{C_{11h}}$ and of $\grp{C_{11}}$.
+\needspace{103pt}
+\section{Symmetry operations}\label{s:elements}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.4}{4}, \href{../../../rotation/CONVENTIONS.pdf\#conv.5.1}{5.1}, \href{../../../double/CONVENTIONS.pdf\#conv.21}{21}, \href{../../CONVENTIONS.pdf\#conv.40.1}{40.1}, \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2}, \href{../../CONVENTIONS.pdf\#conv.40.4}{40.4} and \href{../../CONVENTIONS.pdf\#conv.47}{47}.
+\leavevmode\label{n:index.element}\label{n:element.g}\label{n:function.section}Element $k$ of $\grp{C_{11h}}(\grp{C_{11}})$ lies over the element $g$ of \href{../../../rotation/data/pdf/C11h.pdf}{$\grp{C_{11h}}$} of index $k$ in its document, and is labeled $(g, b(g))$. Its label is the lift $(g, b(g)) = ((-1)^{b(g)}\,U(g), \det g)$ of $g$ to $\grp{Pin^{-}(3)}$, where $U(g)$ is the canonical lift of $g$ to $\grp{SU(2)}$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../../double/CONVENTIONS.pdf\#conv.21.1}{21.1}). The bits $b(g) = 0,\allowbreak 1,\allowbreak 0,\allowbreak 1,\allowbreak 0,\allowbreak 1,\allowbreak 1,\allowbreak 0,\allowbreak 1,\allowbreak 0,\allowbreak 1,\allowbreak 0,\allowbreak 0,\allowbreak 1,\allowbreak 0,\allowbreak 1,\allowbreak 0,\allowbreak 1,\allowbreak 0,\allowbreak 1,\allowbreak 0,\allowbreak 1$, in the order of $k$, are those of the section over \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$} of least bits in its class (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.47}{47}). \label{n:index.label.t}The element is unitary ($t = 0$) when $g$ lies in $\grp{C_{11}}$, and otherwise antiunitary ($t = 1$), the product of time reversal and its label (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2}). \label{n:matrix.element.pin}The matrix $M(k)$ of the element is the transpose of the $\grp{SU(2)}$ part $(-1)^{b(g)}\,U(g)$ of its label, and by the law of \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2}, the matrices of the elements $k$ and $k'$, of labels $t$ and $u$, compose with the sign $-1$ when both are antiunitary:
+\begin{equation}\label{e:mprod}M(k)\,M(k') = (-1)^{tu}\,M(kk'),\qquad kk' = \text{first } k\text{, then } k'.\end{equation}
+\leavevmode\label{n:angle.omega}\label{n:vector.axis}\label{n:vector.pole}That part is the lift $\lift{R}_{\vv}(\omega)$, $0 \le \omega < 4\pi$, of the rotation part $(\det g)\,g$ of $g$, about the axis $\vv$ of $g$ (a dash for none, \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../../double/CONVENTIONS.pdf\#conv.21.1}{21.1}). \label{n:angle.euler.alpha}\label{n:angle.euler.beta}\label{n:angle.euler.gamma}\label{n:vector.coordinates}The Euler angles of the rotation part are $(\alpha,\beta,\gamma)$: by $\alpha$ about $z$, then by $\beta$ about $y$, then by $\gamma$ about $z$ (fixed axes). \label{n:local.euler.sign}The sign $s$ of the lift satisfies
+\begin{equation}\label{e:euler}(-1)^{b(g)}\,U(g) = s\,\expe^{-\iunit\gamma\pauli{z}/2}\,\expe^{-\iunit\beta\pauli{y}/2}\,\expe^{-\iunit\alpha\pauli{z}/2}.\end{equation}
+\leavevmode\label{n:index.element.inverse}\label{n:head.sym}\label{n:head.order.element}A row gives the index $k$ of the element, the symbol of $g$ (sym), the order of the element (ord) and the index $k^{-1}$ of its inverse. \label{n:head.class}The class of the element is set with its size before its symbol (section~\ref{s:classes}). A row also gives the sign $\theta$ of the element, $-1$ for an antiunitary one (\texttt{signs}). The covering map carries $\grp{C_{11h}}(\grp{C_{11}})$ one to one onto \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$}, which is isomorphic to \href{../../../rotation/data/pdf/C11h.pdf}{$\grp{C_{11h}}$} (the section Symmetry operations of its document), so the order and the inverse of the element are those of $g$. The antiunitary representative $\elt{a}$ of the corepresentations of \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$} (\texttt{representative}) is the element over $\varTheta\elt{\sigma_{h}}$, of index 11 (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../magnetic/CONVENTIONS.pdf\#conv.32.1}{32.1} and \href{../../CONVENTIONS.pdf\#conv.42.1}{42.1}). The frame of \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$} (\texttt{frame}) is the identity, so the elements of the record of $\grp{C_{11}}$ are those of $\grp{C_{11h}}$ with the same matrices.
+\leavevmode\label{n:constant.root}\label{n:index.root.order}Exact values are rationals, square roots, cosines and sines of rational multiples of $\pi$, and the constants
+\begin{equation}\label{e:constants}\rootunity{n} = \expe^{2\pi\iunit/n}\quad(n = 11, 44),\end{equation}
+where $\iunit$ is the imaginary unit and $\expe$ is the base of the natural logarithm.
+{\small\setlength{\tabcolsep}{4pt}
+{\renewcommand{\arraystretch}{1.3}\begin{longtable}{@{}rlllrrrlrlll@{}}\toprule
+$k$ & sym & class & $\det$ & $\theta$ & ord & $k^{-1}$ & $(\alpha,\beta,\gamma)$ & $s$ & $\omega$ & $\vv$ & $M(k)$\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+0 & $\cls{E}$ & $\cls{E}$ & $+1$ & $+1$ & 1 & 0 & $(0,0,0)$ & $+1$ & $0$ & --- & $\left(\begin{irmatrix}{0.2778em}1 & 0\\0 & 1\end{irmatrix}\right)$\\*\addlinespace[6pt]
+1 & $\cls{C_{11}}$ & $\cls{C_{11}}$ & $+1$ & $+1$ & 11 & 10 & $(0,0,\tfrac{2\pi}{11})$ & $-1$ & $\tfrac{24\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}\rootunity{11}^{5} & 0\\0 & \rootunity{11}^{6}\end{irmatrix}\right)$\\\groupspace{6pt}
+2 & $\cls{C_{11}^{2}}$ & $\cls{C_{11}^{2}}$ & $+1$ & $+1$ & 11 & 9 & $(0,0,\tfrac{4\pi}{11})$ & $+1$ & $\tfrac{4\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}\rootunity{11}^{10} & 0\\0 & \rootunity{11}\end{irmatrix}\right)$\\\groupspace{6pt}
+3 & $\cls{C_{11}^{3}}$ & $\cls{C_{11}^{3}}$ & $+1$ & $+1$ & 11 & 8 & $(0,0,\tfrac{6\pi}{11})$ & $-1$ & $\tfrac{28\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}\rootunity{11}^{4} & 0\\0 & \rootunity{11}^{7}\end{irmatrix}\right)$\\\groupspace{6pt}
+4 & $\cls{C_{11}^{4}}$ & $\cls{C_{11}^{4}}$ & $+1$ & $+1$ & 11 & 7 & $(0,0,\tfrac{8\pi}{11})$ & $+1$ & $\tfrac{8\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}\rootunity{11}^{9} & 0\\0 & \rootunity{11}^{2}\end{irmatrix}\right)$\\\groupspace{6pt}
+5 & $\cls{C_{11}^{5}}$ & $\cls{C_{11}^{5}}$ & $+1$ & $+1$ & 11 & 6 & $(0,0,\tfrac{10\pi}{11})$ & $-1$ & $\tfrac{32\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}\rootunity{11}^{3} & 0\\0 & \rootunity{11}^{8}\end{irmatrix}\right)$\\\groupspace{6pt}
+6 & $\cls{C_{11}^{6}}$ & $\cls{C_{11}^{6}}$ & $+1$ & $+1$ & 11 & 5 & $(0,0,-\tfrac{10\pi}{11})$ & $-1$ & $\tfrac{12\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}\rootunity{11}^{8} & 0\\0 & \rootunity{11}^{3}\end{irmatrix}\right)$\\\groupspace{6pt}
+7 & $\cls{C_{11}^{7}}$ & $\cls{C_{11}^{7}}$ & $+1$ & $+1$ & 11 & 4 & $(0,0,-\tfrac{8\pi}{11})$ & $+1$ & $\tfrac{36\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}\rootunity{11}^{2} & 0\\0 & \rootunity{11}^{9}\end{irmatrix}\right)$\\\groupspace{6pt}
+8 & $\cls{C_{11}^{8}}$ & $\cls{C_{11}^{8}}$ & $+1$ & $+1$ & 11 & 3 & $(0,0,-\tfrac{6\pi}{11})$ & $-1$ & $\tfrac{16\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}\rootunity{11}^{7} & 0\\0 & \rootunity{11}^{4}\end{irmatrix}\right)$\\\groupspace{6pt}
+9 & $\cls{C_{11}^{9}}$ & $\cls{C_{11}^{9}}$ & $+1$ & $+1$ & 11 & 2 & $(0,0,-\tfrac{4\pi}{11})$ & $+1$ & $\tfrac{40\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}\rootunity{11} & 0\\0 & \rootunity{11}^{10}\end{irmatrix}\right)$\\\groupspace{6pt}
+10 & $\cls{C_{11}^{10}}$ & $\cls{C_{11}^{10}}$ & $+1$ & $+1$ & 11 & 1 & $(0,0,-\tfrac{2\pi}{11})$ & $-1$ & $\tfrac{20\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}\rootunity{11}^{6} & 0\\0 & \rootunity{11}^{5}\end{irmatrix}\right)$\\\groupspace{6pt}
+11 & $\cls{\sigma_{h}}$ & $\cls{\sigma_{h}}$ & $-1$ & $-1$ & 2 & 11 & $(0,0,\pi)$ & $+1$ & $\pi$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}-\iunit{} & 0\\0 & \iunit{}\end{irmatrix}\right)$\\\groupspace{6pt}
+12 & $\cls{S_{11}}$ & $\cls{S_{11}}$ & $-1$ & $-1$ & 22 & 21 & $(0,0,-\tfrac{9\pi}{11})$ & $+1$ & $\tfrac{35\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}\rootunity{44}^{9} & 0\\0 & -\rootunity{44}^{13}\end{irmatrix}\right)$\\\groupspace{6pt}
+13 & $\cls{S_{11}^{13}}$ & $\cls{S_{11}^{13}}$ & $-1$ & $-1$ & 22 & 20 & $(0,0,-\tfrac{7\pi}{11})$ & $-1$ & $\tfrac{15\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}-\rootunity{44}^{7} & 0\\0 & \rootunity{44}^{15}\end{irmatrix}\right)$\\\groupspace{6pt}
+14 & $\cls{S_{11}^{3}}$ & $\cls{S_{11}^{3}}$ & $-1$ & $-1$ & 22 & 19 & $(0,0,-\tfrac{5\pi}{11})$ & $+1$ & $\tfrac{39\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}\rootunity{44}^{5} & 0\\0 & -\rootunity{44}^{17}\end{irmatrix}\right)$\\\groupspace{6pt}
+15 & $\cls{S_{11}^{15}}$ & $\cls{S_{11}^{15}}$ & $-1$ & $-1$ & 22 & 18 & $(0,0,-\tfrac{3\pi}{11})$ & $-1$ & $\tfrac{19\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}-\rootunity{44}^{3} & 0\\0 & \rootunity{44}^{19}\end{irmatrix}\right)$\\\groupspace{6pt}
+16 & $\cls{S_{11}^{5}}$ & $\cls{S_{11}^{5}}$ & $-1$ & $-1$ & 22 & 17 & $(0,0,-\tfrac{\pi}{11})$ & $+1$ & $\tfrac{43\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}\rootunity{44} & 0\\0 & -\rootunity{44}^{21}\end{irmatrix}\right)$\\\groupspace{6pt}
+17 & $\cls{S_{11}^{17}}$ & $\cls{S_{11}^{17}}$ & $-1$ & $-1$ & 22 & 16 & $(0,0,\tfrac{\pi}{11})$ & $-1$ & $\tfrac{23\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}\rootunity{44}^{21} & 0\\0 & -\rootunity{44}\end{irmatrix}\right)$\\\groupspace{6pt}
+18 & $\cls{S_{11}^{7}}$ & $\cls{S_{11}^{7}}$ & $-1$ & $-1$ & 22 & 15 & $(0,0,\tfrac{3\pi}{11})$ & $+1$ & $\tfrac{3\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}-\rootunity{44}^{19} & 0\\0 & \rootunity{44}^{3}\end{irmatrix}\right)$\\\groupspace{6pt}
+19 & $\cls{S_{11}^{19}}$ & $\cls{S_{11}^{19}}$ & $-1$ & $-1$ & 22 & 14 & $(0,0,\tfrac{5\pi}{11})$ & $-1$ & $\tfrac{27\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}\rootunity{44}^{17} & 0\\0 & -\rootunity{44}^{5}\end{irmatrix}\right)$\\\groupspace{6pt}
+20 & $\cls{S_{11}^{9}}$ & $\cls{S_{11}^{9}}$ & $-1$ & $-1$ & 22 & 13 & $(0,0,\tfrac{7\pi}{11})$ & $+1$ & $\tfrac{7\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}-\rootunity{44}^{15} & 0\\0 & \rootunity{44}^{7}\end{irmatrix}\right)$\\*\addlinespace[6pt]
+21 & $\cls{S_{11}^{21}}$ & $\cls{S_{11}^{21}}$ & $-1$ & $-1$ & 22 & 12 & $(0,0,\tfrac{9\pi}{11})$ & $-1$ & $\tfrac{31\pi}{11}$ & $\dirvec{0}{0}{1}$ & $\left(\begin{irmatrix}{0.2778em}\rootunity{44}^{13} & 0\\0 & -\rootunity{44}^{9}\end{irmatrix}\right)$\\
+\bottomrule\end{longtable}}}
+From here on, $g$ stands for the element of $\grp{C_{11h}}(\grp{C_{11}})$ over $g$, and $\det g$ is its parity.
+\needspace{103pt}
+\section{Conjugacy classes}\label{s:classes}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.5}{5}, \href{../../../double/CONVENTIONS.pdf\#conv.22}{22}, \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2} and \href{../../CONVENTIONS.pdf\#conv.47}{47}.
+The classes are those of \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$}, the classes of \href{../../../rotation/data/pdf/C11h.pdf}{$\grp{C_{11h}}$} with their signs (\texttt{signs}), whose elements $g$ lift to $(g, b(g))$ (section~\ref{s:elements}).
+\leavevmode\label{n:head.size}\label{n:head.classof}A row is a class of elements $g$, with their number (size), their order (ord) and the classes of $g^{-1}$ and $g^{2}$. It also gives the sign $\theta$ of its elements, the angle $\omega$ of the lift of the rotation part of $g$ (section~\ref{s:elements}) and the axis $\vv$ of a member (a dash for none).
+{\renewcommand{\arraystretch}{1.3}\begin{longtable}{@{}lrrllrll@{}}\toprule
+class & size & ord & class of $g^{-1}$ & class of $g^{2}$ & $\theta$ & $\omega$ & $\vv$\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\cls{E}$ & 1 & 1 & $\cls{E}$ & $\cls{E}$ & $+1$ & $0$ & ---\\*
+$\cls{C_{11}}$ & 1 & 11 & $\cls{C_{11}^{10}}$ & $\cls{C_{11}^{2}}$ & $+1$ & $\tfrac{24\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+$\cls{C_{11}^{2}}$ & 1 & 11 & $\cls{C_{11}^{9}}$ & $\cls{C_{11}^{4}}$ & $+1$ & $\tfrac{4\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+$\cls{C_{11}^{3}}$ & 1 & 11 & $\cls{C_{11}^{8}}$ & $\cls{C_{11}^{6}}$ & $+1$ & $\tfrac{28\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+$\cls{C_{11}^{4}}$ & 1 & 11 & $\cls{C_{11}^{7}}$ & $\cls{C_{11}^{8}}$ & $+1$ & $\tfrac{8\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+$\cls{C_{11}^{5}}$ & 1 & 11 & $\cls{C_{11}^{6}}$ & $\cls{C_{11}^{10}}$ & $+1$ & $\tfrac{32\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+$\cls{C_{11}^{6}}$ & 1 & 11 & $\cls{C_{11}^{5}}$ & $\cls{C_{11}}$ & $+1$ & $\tfrac{12\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+$\cls{C_{11}^{7}}$ & 1 & 11 & $\cls{C_{11}^{4}}$ & $\cls{C_{11}^{3}}$ & $+1$ & $\tfrac{36\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+$\cls{C_{11}^{8}}$ & 1 & 11 & $\cls{C_{11}^{3}}$ & $\cls{C_{11}^{5}}$ & $+1$ & $\tfrac{16\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+$\cls{C_{11}^{9}}$ & 1 & 11 & $\cls{C_{11}^{2}}$ & $\cls{C_{11}^{7}}$ & $+1$ & $\tfrac{40\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+$\cls{C_{11}^{10}}$ & 1 & 11 & $\cls{C_{11}}$ & $\cls{C_{11}^{9}}$ & $+1$ & $\tfrac{20\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+$\cls{\sigma_{h}}$ & 1 & 2 & $\cls{\sigma_{h}}$ & $\cls{E}$ & $-1$ & $\pi$ & $\dirvec{0}{0}{1}$\\
+$\cls{S_{11}}$ & 1 & 22 & $\cls{S_{11}^{21}}$ & $\cls{C_{11}^{2}}$ & $-1$ & $\tfrac{35\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+$\cls{S_{11}^{13}}$ & 1 & 22 & $\cls{S_{11}^{9}}$ & $\cls{C_{11}^{4}}$ & $-1$ & $\tfrac{15\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+$\cls{S_{11}^{3}}$ & 1 & 22 & $\cls{S_{11}^{19}}$ & $\cls{C_{11}^{6}}$ & $-1$ & $\tfrac{39\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+$\cls{S_{11}^{15}}$ & 1 & 22 & $\cls{S_{11}^{7}}$ & $\cls{C_{11}^{8}}$ & $-1$ & $\tfrac{19\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+$\cls{S_{11}^{5}}$ & 1 & 22 & $\cls{S_{11}^{17}}$ & $\cls{C_{11}^{10}}$ & $-1$ & $\tfrac{43\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+$\cls{S_{11}^{17}}$ & 1 & 22 & $\cls{S_{11}^{5}}$ & $\cls{C_{11}}$ & $-1$ & $\tfrac{23\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+$\cls{S_{11}^{7}}$ & 1 & 22 & $\cls{S_{11}^{15}}$ & $\cls{C_{11}^{3}}$ & $-1$ & $\tfrac{3\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+$\cls{S_{11}^{19}}$ & 1 & 22 & $\cls{S_{11}^{3}}$ & $\cls{C_{11}^{5}}$ & $-1$ & $\tfrac{27\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+$\cls{S_{11}^{9}}$ & 1 & 22 & $\cls{S_{11}^{13}}$ & $\cls{C_{11}^{7}}$ & $-1$ & $\tfrac{7\pi}{11}$ & $\dirvec{0}{0}{1}$\\*
+$\cls{S_{11}^{21}}$ & 1 & 22 & $\cls{S_{11}}$ & $\cls{C_{11}^{9}}$ & $-1$ & $\tfrac{31\pi}{11}$ & $\dirvec{0}{0}{1}$\\
+\bottomrule\end{longtable}}
+\needspace{171pt}
+\partbox{Representations}
+\section{Irreducible representations}\label{s:irreps}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.6}{6}, \href{../../../rotation/CONVENTIONS.pdf\#conv.7}{7}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.32.1}{32.1}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.32.3}{32.3}, \href{../../CONVENTIONS.pdf\#conv.42.1}{42.1} and \href{../../CONVENTIONS.pdf\#conv.47}{47}.
+The corepresentations of $\grp{C_{11h}}(\grp{C_{11}})$ are those of \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$} (\texttt{corepresentations}, \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.47}{47}). The covering map carries the unitary elements of $\grp{C_{11h}}(\grp{C_{11}})$ one to one onto \href{../../../rotation/data/pdf/C11.pdf}{$\grp{C_{11}}$}, so their irreps are those of $\grp{C_{11}}$. \label{n:irrep.Delta}A row is an irrep $\Lambda$ of $\grp{C_{11}}$, in the order of the section Irreducible representations of the document of \href{../../../rotation/data/pdf/C11.pdf}{$\grp{C_{11}}$}. \label{n:index.dimension}\label{n:index.frobenius}\label{n:head.irrep}\label{n:head.reality}\label{n:head.conjugate}A row gives its dimension $d$, its Frobenius--Schur indicator $\fsind$, its reality and its complex conjugate (conjugate, a dash for the others), as in that section. \label{n:head.case.corep}\label{n:head.corep}A row also gives the indicator $\iota$ of $\Lambda$ under the representative $\elt{a}$ (section~\ref{s:elements}), its case and the corepresentation that contains it (corep), named by its irreps. In case (a), $\iota = +1$ and $\Lambda$ alone forms the corepresentation. In case (b), $\iota = -1$ and two copies of $\Lambda$ form it. In case (c), $\iota = 0$ and $\Lambda$ forms it with its partner, another irrep.
+\setlength{\emergencystretch}{2em}\par\setlength{\emergencystretch}{0pt}
+{\small\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{4pt}\begin{longtable}{@{}lrrllrll@{}}\toprule
+irrep & $d$ & $\fsind$ & reality & conjugate & $\iota$ & case & corep\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irr{a}$ & 1 & $+1$ & real & --- & $+1$ & (a) & $\irr{a}$\\*
+$\conjpair{1}\irr{e}_{1}$ & 1 & $0$ & complex & $\conjpair{2}\irr{e}_{1}$ & $0$ & (c) & $\conjpair{1}\irr{e}_{1}\,\conjpair{2}\irr{e}_{1}$\\*
+$\conjpair{2}\irr{e}_{1}$ & 1 & $0$ & complex & $\conjpair{1}\irr{e}_{1}$ & $0$ & (c) & $\conjpair{1}\irr{e}_{1}\,\conjpair{2}\irr{e}_{1}$\\*
+$\conjpair{1}\irr{e}_{2}$ & 1 & $0$ & complex & $\conjpair{2}\irr{e}_{2}$ & $0$ & (c) & $\conjpair{1}\irr{e}_{2}\,\conjpair{2}\irr{e}_{2}$\\*
+$\conjpair{2}\irr{e}_{2}$ & 1 & $0$ & complex & $\conjpair{1}\irr{e}_{2}$ & $0$ & (c) & $\conjpair{1}\irr{e}_{2}\,\conjpair{2}\irr{e}_{2}$\\*
+$\conjpair{1}\irr{e}_{3}$ & 1 & $0$ & complex & $\conjpair{2}\irr{e}_{3}$ & $0$ & (c) & $\conjpair{1}\irr{e}_{3}\,\conjpair{2}\irr{e}_{3}$\\*
+$\conjpair{2}\irr{e}_{3}$ & 1 & $0$ & complex & $\conjpair{1}\irr{e}_{3}$ & $0$ & (c) & $\conjpair{1}\irr{e}_{3}\,\conjpair{2}\irr{e}_{3}$\\*
+$\conjpair{1}\irr{e}_{4}$ & 1 & $0$ & complex & $\conjpair{2}\irr{e}_{4}$ & $0$ & (c) & $\conjpair{1}\irr{e}_{4}\,\conjpair{2}\irr{e}_{4}$\\*
+$\conjpair{2}\irr{e}_{4}$ & 1 & $0$ & complex & $\conjpair{1}\irr{e}_{4}$ & $0$ & (c) & $\conjpair{1}\irr{e}_{4}\,\conjpair{2}\irr{e}_{4}$\\*
+$\conjpair{1}\irr{e}_{5}$ & 1 & $0$ & complex & $\conjpair{2}\irr{e}_{5}$ & $0$ & (c) & $\conjpair{1}\irr{e}_{5}\,\conjpair{2}\irr{e}_{5}$\\*
+$\conjpair{2}\irr{e}_{5}$ & 1 & $0$ & complex & $\conjpair{1}\irr{e}_{5}$ & $0$ & (c) & $\conjpair{1}\irr{e}_{5}\,\conjpair{2}\irr{e}_{5}$\\
+\bottomrule\end{longtable}}
+\needspace{103pt}
+\section{Corepresentation table}\label{s:character_table}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.5}{5}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.32.3}{32.3}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.33}{33} and \href{../../CONVENTIONS.pdf\#conv.47}{47}.
+The table is that of \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$} (\texttt{corepresentation\symbol{95}\allowbreak table}). A row is a corepresentation of $\grp{C_{11h}}(\grp{C_{11}})$, named by its irreps (section~\ref{s:irreps}). A column is a merged class of $\grp{C_{11}}$, the union of a class and of its image under $h \mapsto \elt{a} h^{-1} \elt{a}^{-1}$, read on the unitary elements of $\grp{C_{11h}}(\grp{C_{11}})$ over it. The entry of a row is the character of its corepresentation on the class, the sum of the characters of its irreps.
+{\small\setlength{\tabcolsep}{4pt}{\renewcommand{\arraystretch}{1.3}\begin{longtable}{@{}lcccccc@{}}\toprule
+$\grp{C_{11h}}(\grp{C_{11}})$ & $\cls{E}$ & $\cls{C_{11}} \cup \cls{C_{11}^{10}}$ & $\cls{C_{11}^{2}} \cup \cls{C_{11}^{9}}$ & $\cls{C_{11}^{3}} \cup \cls{C_{11}^{8}}$ & $\cls{C_{11}^{4}} \cup \cls{C_{11}^{7}}$ & $\cls{C_{11}^{5}} \cup \cls{C_{11}^{6}}$\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irr{a}$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$\\*
+$\conjpair{1}\irr{e}_{1}\,\conjpair{2}\irr{e}_{1}$ & $2$ & $2\cos\tfrac{2\pi}{11}$ & $2\cos\tfrac{4\pi}{11}$ & $2\cos\tfrac{6\pi}{11}$ & $2\cos\tfrac{8\pi}{11}$ & $2\cos\tfrac{10\pi}{11}$\\*
+$\conjpair{1}\irr{e}_{2}\,\conjpair{2}\irr{e}_{2}$ & $2$ & $2\cos\tfrac{4\pi}{11}$ & $2\cos\tfrac{8\pi}{11}$ & $2\cos\tfrac{10\pi}{11}$ & $2\cos\tfrac{6\pi}{11}$ & $2\cos\tfrac{2\pi}{11}$\\*
+$\conjpair{1}\irr{e}_{3}\,\conjpair{2}\irr{e}_{3}$ & $2$ & $2\cos\tfrac{6\pi}{11}$ & $2\cos\tfrac{10\pi}{11}$ & $2\cos\tfrac{4\pi}{11}$ & $2\cos\tfrac{2\pi}{11}$ & $2\cos\tfrac{8\pi}{11}$\\*
+$\conjpair{1}\irr{e}_{4}\,\conjpair{2}\irr{e}_{4}$ & $2$ & $2\cos\tfrac{8\pi}{11}$ & $2\cos\tfrac{6\pi}{11}$ & $2\cos\tfrac{2\pi}{11}$ & $2\cos\tfrac{10\pi}{11}$ & $2\cos\tfrac{4\pi}{11}$\\*
+$\conjpair{1}\irr{e}_{5}\,\conjpair{2}\irr{e}_{5}$ & $2$ & $2\cos\tfrac{10\pi}{11}$ & $2\cos\tfrac{2\pi}{11}$ & $2\cos\tfrac{8\pi}{11}$ & $2\cos\tfrac{4\pi}{11}$ & $2\cos\tfrac{6\pi}{11}$\\
+\bottomrule\end{longtable}}}
+\needspace{171pt}
+\partbox{Subgroups}
+\section{Subgroup lattice}\label{s:subgroups}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.15}{15}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.36}{36}, \href{../../CONVENTIONS.pdf\#conv.47}{47} and \href{../../CONVENTIONS.pdf\#conv.48}{48}.
+The diagram shows the conjugacy classes of subgroups, each joined to the classes of its maximal subgroups, and the orders increase upward. \label{n:index.conjugates.c}A normal subgroup is framed, and ${\times}c$ is the number $c > 1$ of conjugate subgroups. The subgroups of $\grp{C_{11h}}(\grp{C_{11}})$ are the sections over those of \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$}, one class over each class of subgroups of $\grp{C_{11h}}(\grp{C_{11}})$ (\texttt{subgroup\symbol{95}lattice}, \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.47}{47}). Each class is named by the class of sections of the lattice of \href{2C11h-C11.pdf}{$\grp{2C_{11h}}(\grp{C_{11}})$} that holds it, a section of the double point groups over a subgroup of magnetic type I and of this catalogue over one of magnetic type III. The table lists the classes in the order of the classes of subgroups of $\grp{C_{11h}}(\grp{C_{11}})$ that they lie over. \label{n:head.subgroup}\label{n:head.magnetic.type}\label{n:head.order}\label{n:head.conjugates}\label{n:head.normal}A row gives the representative of a class of subgroups (subgrp), its magnetic type (type), its order, the number of subgroups in the class (conjugates) and whether the representative is normal. \label{n:head.normalizer}\label{n:head.centralizer}It also gives its normalizer and its centralizer in $\grp{C_{11h}}(\grp{C_{11}})$, by their classes. 
+\begin{center}
+\begin{tikzpicture}[x=1cm, y=1.300cm,
+  every node/.style={fill=white, font=\footnotesize, inner xsep=1.5pt, inner ysep=1.2pt, text height=5.6pt, text depth=1.6pt},
+  normal/.style={draw, line width=0.4pt}, cover/.style={black!50, line width=0.4pt}]
+\draw[cover] (0.00,0) -- (-0.48,1);
+\draw[cover] (0.00,0) -- (0.21,2);
+\draw[cover] (-0.48,1) -- (0.00,3);
+\draw[cover] (0.21,2) -- (0.00,3);
+\node[normal] (n00) at (0.00,0) {$\grp{C_{1}}$};
+\node[normal] (n01) at (-0.48,1) {$\grp{C_{s}}(\grp{C_{1}})$};
+\node[normal] (n02) at (0.21,2) {$\grp{C_{11}}$};
+\node[normal] (n03) at (0.00,3) {$\grp{C_{11h}}(\grp{C_{11}})$};
+\end{tikzpicture}
+\end{center}
+{\small\begin{longtable}{@{}llrrlll@{}}\toprule
+subgrp & type & order & conjugates & normal & normalizer & centralizer\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+\href{../../../double/data/pdf/C1.pdf}{$\grp{C_{1}}$} & I & 1 & 1 & yes & \href{C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$} & \href{C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$}\\*
+\href{C1v-C1.pdf}{$\grp{C_{s}}(\grp{C_{1}})$} & III & 2 & 1 & yes & \href{C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$} & \href{C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$}\\*
+\href{../../../double/data/pdf/C11.pdf}{$\grp{C_{11}}$} & I & 11 & 1 & yes & \href{C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$} & \href{C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$}\\*
+\href{C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$} & III & 22 & 1 & yes & \href{C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$} & \href{C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$}\\
+\bottomrule\end{longtable}}
+\needspace{171pt}
+\partbox{Tensors}
+\section{Invariants}\label{s:invariants}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../magnetic/CONVENTIONS.pdf\#conv.31.2}{31.2}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.35.1}{35.1}, \href{../../CONVENTIONS.pdf\#conv.40.5}{40.5} and \href{../../CONVENTIONS.pdf\#conv.47}{47}.
+An element of $\grp{C_{11h}}(\grp{C_{11}})$ acts on vectors, tensors and the functions of the directions as its image in \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$} does (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.5}{40.5}), so its invariants are those of \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$} (\texttt{invariants}). The invariant polynomials in one vector of a kind are those of the image of that kind that the section Names and structure of the document of \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$} names. The document of an image in the catalogue sets them in its section Invariant polynomials (\texttt{rings}), and the catalogue has no document of an image outside it.
+\leavevmode\label{n:index.degree.polar}\label{n:index.degree.axial}A row is a degree $a$ in a polar vector even under time reversal. A row gives the number of linearly independent invariants of degree $a$ in it and $b$ in an axial vector odd under time reversal, for $a + b \le 6$.
+{\small\begin{longtable}{@{}rrrrrr@{}}\toprule
+$a$ & $b = 1$ & $b = 2$ & $b = 3$ & $b = 4$ & $b = 5$\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+1 & 3 & 0 & 6 & 0 & 9\\*
+2 & 0 & 8 & 0 & 14 & \\*
+3 & 6 & 0 & 16 &  & \\*
+4 & 0 & 14 &  &  & \\*
+5 & 9 &  &  &  & \\
+\bottomrule\end{longtable}}
+\leavevmode\label{n:local.component.polar}\label{n:local.component.axial}The record of \href{../../../magnetic/data/pdf/C11h-C11.pdf}{$\grp{C_{11h}}(\grp{C_{11}})$} holds their bases for $a + b \le 4$ (\texttt{polynomials}), in the components $u_{x}$, $u_{y}$, $u_{z}$ of the polar vector and $v_{x}$, $v_{y}$, $v_{z}$ of the axial vector. \label{n:head.polynomial}A row is an invariant of the reduced row echelon basis of its degrees (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../../magnetic/CONVENTIONS.pdf\#conv.35.1}{35.1}). A row gives its degrees $a$ and $b$ and the invariant (polynomial).
+{\small\renewcommand{\arraystretch}{1.2}\begin{longtable}{@{}rrl@{\hspace{18pt}}rrl@{}}\toprule
+$a$ & $b$ & polynomial & $a$ & $b$ & polynomial\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+1 & 1 & $u_{x}v_{x} + u_{y}v_{y}$ & 2 & 2 & $u_{x}^{2}v_{z}^{2} + u_{y}^{2}v_{z}^{2}$\\*
+1 & 1 & $u_{x}v_{y} - u_{y}v_{x}$ & 2 & 2 & $u_{x}u_{z}v_{x}v_{z} + u_{y}u_{z}v_{y}v_{z}$\\*
+1 & 1 & $u_{z}v_{z}$ & 2 & 2 & $u_{x}u_{z}v_{y}v_{z} - u_{y}u_{z}v_{x}v_{z}$\\*
+1 & 3 & $u_{x}v_{x}^{3} + u_{x}v_{x}v_{y}^{2} + u_{y}v_{x}^{2}v_{y} + u_{y}v_{y}^{3}$ & 2 & 2 & $u_{z}^{2}v_{x}^{2} + u_{z}^{2}v_{y}^{2}$\\*
+1 & 3 & $u_{x}v_{x}^{2}v_{y} + u_{x}v_{y}^{3} - u_{y}v_{x}^{3} - u_{y}v_{x}v_{y}^{2}$ & 2 & 2 & $u_{z}^{2}v_{z}^{2}$\\*
+1 & 3 & $u_{x}v_{x}v_{z}^{2} + u_{y}v_{y}v_{z}^{2}$ & 3 & 1 & $u_{x}^{3}v_{x} + u_{x}^{2}u_{y}v_{y} + u_{x}u_{y}^{2}v_{x} + u_{y}^{3}v_{y}$\\*
+1 & 3 & $u_{x}v_{y}v_{z}^{2} - u_{y}v_{x}v_{z}^{2}$ & 3 & 1 & $u_{x}^{3}v_{y} - u_{x}^{2}u_{y}v_{x} + u_{x}u_{y}^{2}v_{y} - u_{y}^{3}v_{x}$\\*
+1 & 3 & $u_{z}v_{x}^{2}v_{z} + u_{z}v_{y}^{2}v_{z}$ & 3 & 1 & $u_{x}^{2}u_{z}v_{z} + u_{y}^{2}u_{z}v_{z}$\\*
+1 & 3 & $u_{z}v_{z}^{3}$ & 3 & 1 & $u_{x}u_{z}^{2}v_{x} + u_{y}u_{z}^{2}v_{y}$\\*
+2 & 2 & $u_{x}^{2}v_{x}^{2} + 2u_{x}u_{y}v_{x}v_{y} + u_{y}^{2}v_{y}^{2}$ & 3 & 1 & $u_{x}u_{z}^{2}v_{y} - u_{y}u_{z}^{2}v_{x}$\\*
+2 & 2 & $u_{x}^{2}v_{x}v_{y} - u_{x}u_{y}v_{x}^{2} + u_{x}u_{y}v_{y}^{2} - u_{y}^{2}v_{x}v_{y}$ & 3 & 1 & $u_{z}^{3}v_{z}$\\*
+2 & 2 & $u_{x}^{2}v_{y}^{2} - 2u_{x}u_{y}v_{x}v_{y} + u_{y}^{2}v_{x}^{2}$ &  &  & \\
+\bottomrule\end{longtable}}
 \end{document}

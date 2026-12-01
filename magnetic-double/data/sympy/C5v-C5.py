@@ -3,7 +3,10 @@
 from sympy import I, Rational, S, exp, pi
 
 o3md = {
+    'corepresentation_table': 'magnetic/C5v-C5#/corepresentation_table',
+    'corepresentations': 'magnetic/C5v-C5#/corepresentations',
     'elements': {'count': 10, 'lift_bits': [0, 1, 1, 0, 0, 0, 0, 0, 0, 0]},
+    'frame': 'magnetic/C5v-C5#/frame',
     'group': {
         'centralizer': {'normalizer_index': 10, 'symbol': "2C_i1'"},
         'hermann_mauguin': "5m'",
@@ -13,5 +16,18 @@ o3md = {
         'section_of': 'magnetic-double/2C5v-C5#',
         'symbol': 'C_5v(C_5)'
     },
-    'schema': 'point-group-atlas/magnetic-double/section/1'
+    'invariants': 'magnetic/C5v-C5#/invariants',
+    'orbifold': 'magnetic/C5v-C5#/orbifold',
+    'representative': 'magnetic/C5v-C5#/representative',
+    'schema': 'point-group-atlas/magnetic-double/section/1',
+    'signs': 'magnetic/C5v-C5#/signs',
+    'subgroup_lattice': {
+        'lattice': 'magnetic/C5v-C5#/subgroup_lattice',
+        'nodes': [
+            'magnetic-double/2C5v-C5#/subgroup_lattice/nodes/0',
+            'magnetic-double/2C5v-C5#/subgroup_lattice/nodes/2',
+            'magnetic-double/2C5v-C5#/subgroup_lattice/nodes/5',
+            'magnetic-double/2C5v-C5#/subgroup_lattice/nodes/7'
+        ]
+    }
 }
