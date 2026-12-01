@@ -18,14 +18,17 @@ without --volume.  --cache keeps the MathML of the formulas between builds (a SQ
 
 Each group's diagram is compiled to SVG (figures.py), each numbered display has its info box
 (site.py), and the maps of the site are sitemap.json and llms.txt (maps.py).  Volume II links to
-volume I where DIR holds it, so volume I is built first.
+volume I where DIR holds it, so volume I is built first; the square of related groups in the bar of
+a group's files (related.py) links the other three volumes where DIR holds them, so a full site
+builds the four volumes and then volumes I, II and III again.
 
 The build stops on a command or environment that the converter does not know, on a formula that
 KaTeX cannot read, and, once the files are written, on any TeX left in the text of a file, on any
 link or anchor of the site that does not resolve, on a number of a section or display that is not
 the PDF's (data/pdf/numbers.json), on a file without the mark in its bar, its tab icon, or the
-mark by its title (beside it on the home, above it on the volume's file), and on a fault of the
-line on the home (quotes.py: the bank, the block under the volumes, and its script run under
+mark by its title (beside it on the home, above it on the volume's file), on a file of a group
+without its one square of related groups (related.py: four cells, exactly one filled, none on a
+section), and on a fault of the line on the home (quotes.py: the bank, the block under the volumes, and its script run under
 node).  --repeat builds a second time beside DIR, and the two builds must give the same files.
 """
 import copy
@@ -45,7 +48,7 @@ except ImportError:
 
 from .. import names, serialize
 from ..formats import latex, lint, notation
-from . import data, figures, maps, quotes
+from . import data, figures, maps, quotes, related
 from . import math as wmath
 from . import site as S
 
@@ -286,13 +289,17 @@ def build(args, out, conditions=True):
               unresolved(out, html_files(out))),
              ("numbers that differ from the PDFs'", numbers_differ(documents)),
              ("files without their marks", unmarked(out, site.files, names.CATALOGUE)),
+             ("faults of the squares of related groups",
+              related.faults(out, site.files, names.CATALOGUE, site.built, file_of)),
              ("faults of the line on the home", quotes.faults(out, args.node))]
     print("web: %d files in %s; %d formulas (%d rendered, %d from the cache); %d diagrams (%d "
           "compiled, %d from the cache); %d links to %d groups outside the build left as text; "
+          "%d cells of the squares of related groups left as text (their groups' files not in DIR); "
           "%d data files linked at %s; %d PDFs of the repository copied into %s/"
           % (len(site.files), out, site.formulas, renderer.rendered, renderer.reused,
              diagrams.compiled + diagrams.reused, diagrams.compiled, diagrams.reused,
-             sum(site.unlinked.values()), len(site.unlinked), len(files.linked()),
+             sum(site.unlinked.values()), len(site.unlinked), site.unlinked_cells,
+             len(files.linked()),
              files.ref[:8], pdfs, data.PDF_FOLDER))
     for kind, lines in found:
         if lines:

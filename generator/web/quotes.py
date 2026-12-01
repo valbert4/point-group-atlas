@@ -35,7 +35,7 @@ VIA = re.compile(r"(?:kingdom|domain)/[A-Za-z0-9_-]+")
 TO = re.compile(r"conventions (\d+)((?:\.\d+)?)")
 HEADING = re.compile(r"^#{2,3} (\d+(?:\.\d+)?)[. ]", re.M)
 ZOO = "https://errorcorrectionzoo.org/"
-REFERENCES_LINK = '<p><a href="references/">References</a></p>'
+REFERENCES_LINK = '<p class="refs"><a href="references/">References</a></p>'
 # the block in the home, its figures and its script, right above the link to the references
 BLOCK = re.compile(r'<div class="lines">\n(.*?)\n</div>\n<script>\n(.*?)</script>\n'
                    + re.escape(REFERENCES_LINK), re.S)

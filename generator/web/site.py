@@ -29,7 +29,7 @@ import xml.etree.ElementTree as ET
 
 from .. import names
 from ..formats import conventions, latex, lint, notation, style, volume
-from . import data, figures, markdown, quotes, tex
+from . import data, figures, markdown, quotes, related, tex
 from . import math as wmath
 from .tex import Unknown, attr, esc
 
@@ -258,7 +258,7 @@ try { var t = localStorage.getItem("atlas-theme");
 <header class="bar"><a class="atlas" href="%(root)s">%(mark)s<img class="wordmark"
  src="%(root)sstatic/wordmark.svg" alt="%(atlas)s" width="%(wordmark)s"></a>%(volume_link)s
 <span class="tools"><button type="button" class="daynight" title="Day or night"
- aria-label="Switch between day and night">&#x1F312;</button></span></header>
+ aria-label="Switch between day and night">&#x1F312;</button>%(related)s</span></header>
 %(crumbs)s%(tabs)s<main>
 %(body)s
 </main>
@@ -360,14 +360,16 @@ def report_url(here, title):
                                  urllib.parse.urlencode(query, quote_via=urllib.parse.quote))
 
 
-def frame(here, title, body, catalogue=None, crumbs=(), tabs="", pager=""):
+def frame(here, title, body, catalogue=None, crumbs=(), tabs="", pager="", square=""):
     """A file of the site at `here`: the tab icon, the link preview (DESCRIPTION, CARD), the bar
     (the mark and the atlas, the volume,
-    the repository, and the day and night button of site.js), the breadcrumbs (pairs of (site
+    the repository, the day and night button of site.js and, on a file of a group, the square of
+    its four related groups right of the button, related.square), the breadcrumbs (pairs of (site
     path or None, html)), the tabs, the body, the pager and the foot (the repository and its form
     for reporting an error, report_url).  The files of a volume carry its
-    class volume-<catalogue> and its icon; those of the atlas itself (the home, the references)
-    the class volume-home and the icon of the four colors."""
+    class volume-<catalogue> and its icon, and a file of a group the class group too; those of the
+    atlas itself (the home, the references) the class volume-home and the icon of the four
+    colors."""
     root = rel(here, "") if here else ""
     volume_link = ""
     if catalogue:
@@ -385,7 +387,9 @@ def frame(here, title, body, catalogue=None, crumbs=(), tabs="", pager=""):
         "title": esc(title), "title_attr": attr(title), "description": attr(DESCRIPTION),
         "address": attr(ADDRESS + (here or "")),
         "card": attr("%sstatic/%s?v=%s" % (ADDRESS, CARD, digest_of(CARD, LOGO))),
-        "card_alt": attr(CARD_ALT), "root": root, "volume": "volume-" + (catalogue or "home"),
+        "card_alt": attr(CARD_ALT), "root": root,
+        "volume": "volume-" + (catalogue or "home") + (" group" if square else ""),
+        "related": square,
         "favicon": "favicon-%s.svg" % catalogue if catalogue else "favicon.svg",
         "mark": mark("small"), "atlas": esc(style.TITLE), "wordmark": wordmark_size(),
         "volume_link": volume_link, "crumbs": trail,
@@ -409,6 +413,8 @@ class Site:
         self.renderer = renderer
         self.out = out
         self.homes = {}
+        self.keys = {}                  # the section keys of each document, once converted
+        self.unlinked_cells = 0         # the cells of the squares of related groups left as text
         self.unlinked = collections.Counter()
         self.files = []
         self.formulas = 0
@@ -751,6 +757,7 @@ class Document:
                 out.append((key, conv.section(text)))
             except Unknown as e:
                 raise Unknown("%s, section %s: %s" % (self.name, key, e))
+        self.site.keys[self.name] = {k for _, secs in self.toc for k, _, _ in secs}
         return out
 
     def tabs(self, key):
@@ -782,8 +789,15 @@ class Document:
             out.append((None, part or ""))
         return out
 
-    def pager(self, key):
+    def pager(self, key=None):
+        """The links of a file of the document to the one before it and the one after it: from
+        its contents to its first section, from its first section back to its contents, and between
+        two sections in turn."""
         keys = [k for _, secs in self.toc for k, _, _ in secs]
+        if key is None:
+            n, t = self.titles[keys[0]]
+            return ('<nav class="pager"><a class="next" href="%s"><span class="no">%s</span> %s '
+                    '\u2192</a></nav>\n' % (rel(self.path(), self.path(keys[0])), n, t))
         k = keys.index(key)
         here = self.path(key)
         links = []
@@ -791,11 +805,18 @@ class Document:
             n, t = self.titles[keys[k - 1]]
             links.append('<a class="prev" href="%s">\u2190 <span class="no">%s</span> %s</a>'
                          % (rel(here, self.path(keys[k - 1])), n, t))
+        else:
+            links.append('<a class="prev" href="%s">\u2190 Contents</a>' % rel(here, self.path()))
         if k + 1 < len(keys):
             n, t = self.titles[keys[k + 1]]
             links.append('<a class="next" href="%s"><span class="no">%s</span> %s \u2192</a>'
                          % (rel(here, self.path(keys[k + 1])), n, t))
         return '<nav class="pager">%s</nav>\n' % "".join(links)
+
+    def square(self, key=None):
+        """The square of the four related groups in the bar of the file of `key` (None: the
+        contents)."""
+        return related.square(self.site, self.site.cat, self.name, key, symbol_of, plain, rel)
 
     def write(self):
         sections = self.sections if self.sections is not None else self.convert()
@@ -826,7 +847,7 @@ class Document:
                 self.path(key), "%s %s \u00b7 %s \u00b7 %s" % (number, plain(filled(title)), stem,
                                                              style.TITLE),
                 filled(body), self.site.cat, self.crumbs(key), filled(self.tabs(key)),
-                filled(self.pager(key))))
+                filled(self.pager(key)), self.square(key)))
         contents = []
         for title, secs in self.toc:
             contents.append('<li class="part">%s<ol>%s</ol></li>' % (
@@ -837,7 +858,8 @@ class Document:
                                                      self.group_link, self.path()))
         self.site.put(self.path(), frame(self.path(), "%s \u00b7 %s" % (stem, style.TITLE),
                                          fill(body, self.formulas, rendered), self.site.cat,
-                                         self.crumbs()[:-1] + [(None, self.symbol)]))
+                                         self.crumbs()[:-1] + [(None, self.symbol)],
+                                         pager=filled(self.pager()), square=self.square()))
 
 
 # ---------------------------------------------------------------- conventions and references
@@ -1167,24 +1189,23 @@ def volume_pdf(site, here):
 
 def home(volumes, exists):
     """The home: the mark in the four colors beside the title on its grid (site.css,
-    .masthead), then the two volumes, the double cover from I to II, each with its small mark
-    and its name in its own colors; the mark, the number and the name of each of `volumes`
-    (catalogues built) link its volume, without an underline.  Under the volumes and above the
-    link to the references stands the line on the home (quotes.block: every line of the bank in
-    the file, one shown, chosen in the reader's browser), which links a group or a section of the
-    conventions where DIR holds its file (`exists`, Site.exists)."""
+    .masthead), then the square of the volumes, the double cover from I to II (and from III to
+    IV), time reversal from I to III (and from II to IV): each volume a square cell with its small
+    mark, its number, its name and a note, in its own colors, the whole cell one link to its
+    volume when it is among `volumes` (catalogues built).  Under the volumes stands the line on the
+    home (quotes.block: every line of the bank in the file, one shown, chosen in the reader's
+    browser), which links a group or a section of the conventions where DIR holds its file
+    (`exists`, Site.exists), and under it, centered, the link to the references
+    (quotes.REFERENCES_LINK)."""
     def cell(cat, title, note):
         number, _, what = title.partition(": ")
+        inner = '%s<span class="name">%s</span><span class="what">%s</span>%s' % (
+            mark("small", "one"), esc(number), esc(what),
+            '<span class="note">%s</span>' % note if note else "")
         if cat in volumes:
-            icon = '<a href="%s/" aria-label="%s">%s</a>' % (cat, esc(number),
-                                                            mark("small", "one"))
-            name = '<a href="%s/">%s</a>' % (cat, esc(number))
-            what = '<a href="%s/">%s</a>' % (cat, esc(what))
-        else:
-            icon, name, what = mark("small", "one"), esc(number), esc(what)
-        return ('<div class="vol volume-%s">%s<span class="name">%s</span><span class="what">%s'
-                '</span>%s</div>' % (cat, icon, name, what,
-                                     '<span class="note">%s</span>' % note if note else ""))
+            return '<a class="vol volume-%s" href="%s/" aria-label="%s">%s</a>' % (
+                cat, cat, attr(title), inner)
+        return '<div class="vol volume-%s">%s</div>' % (cat, inner)
     titles = dict(style.VOLUMES)
     notes = {cat: ("" if cat in volumes else "not in this build") for cat in titles}
     across = ('<div class="arrow across"><span class="label">double cover</span>'
@@ -1200,7 +1221,7 @@ def home(volumes, exists):
                            cell("magnetic-double", titles["magnetic-double"],
                                 notes["magnetic-double"])])
     body = ('<div class="masthead">%s<h1 class="title"><svg class="titlegrid" %s</h1></div>\n'
-            '<div class="square">%s</div>\n%s<p><a href="references/">References</a></p>'
+            '<div class="square">%s</div>\n%s%s'
             % (mark("full", "hero"), logo_svg("title.svg", "title"), square,
-               quotes.block(exists)))
+               quotes.block(exists), quotes.REFERENCES_LINK))
     return frame("", style.TITLE, body)

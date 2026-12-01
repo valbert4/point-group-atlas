@@ -106,6 +106,32 @@ body.volume-home .bar { border-bottom: 4px solid; border-image: linear-gradient(
 .bar .tools { margin-left: auto; display: inline-flex; align-items: baseline; gap: 0.9em; }
 .daynight { font: inherit; font-size: 1.05rem; line-height: 1; color: inherit; background: none;
   border: 0; margin: 0; padding: 0; cursor: pointer; }
+/* the square of the four related groups at the right end of the bar of a group's files
+   (related.py): I and II above, III and IV below, as the home's square of volumes; each cell the
+   symbol of its volume's group in that volume's color on the ground of the file, its own group
+   filled with its color, the cells of one width and one height; the day and night button left of
+   it, centered on its two rows.  Below 40 rem it stands under the bar, right-aligned above the
+   breadcrumbs, at the same size; none in print. */
+body.group .bar { align-items: center; }
+body.group .bar .tools { align-items: center; }
+.related { display: inline-grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 1.4rem;
+  gap: 2px; padding: 2px; background: var(--background); border-radius: 3px;
+  font-size: 0.82rem; line-height: 1.4rem; }
+.related .cell { display: block; padding: 0 0.5rem; text-align: center; white-space: nowrap;
+  color: var(--accent); border-radius: 2px; }
+.bar .related a.cell, .bar .related a.cell:visited { color: var(--accent); text-decoration: none; }
+.bar .related a.cell:hover { background: var(--shade); text-decoration: underline; }
+.bar .related a.cell:focus-visible { outline: 2px solid var(--link); outline-offset: 0; }
+.related .cell.on { background: var(--accent); color: var(--on-accent); font-weight: bold; }
+.related sub, .related sup { font-size: 0.75em; line-height: 0; }
+.vh { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+@media (max-width: 40rem) {
+  body.group .bar { position: relative; margin-bottom: calc(2.8rem + 6px + 0.5rem); }
+  body.group .related { position: absolute; right: 16px; top: calc(100% + 0.5rem); }
+  body.group .crumbs { margin-top: 0; }
+}
+@media print { .related { display: none; } body.group .bar { margin-bottom: 0; } }
 .crumbs { max-width: 62rem; margin: 0.6rem auto 0; padding: 0 16px; font-family: var(--sans);
   font-size: 0.85rem; color: var(--muted); }
 .crumbs a { text-decoration: none; }
@@ -168,19 +194,36 @@ main > .logo + h1.title { margin-top: 0.55em; }
 /* the home's volumes, the double cover from I to II; each volume in its color with its small
    mark */
 .square { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-  align-items: center; justify-items: center; gap: 0.5rem 0.8rem; max-width: 36rem;
+  align-items: center; justify-items: center; gap: 0.5rem 0.8rem; max-width: 30rem;
   margin: 1.6rem auto; }
-.square .vol { display: flex; flex-direction: column; align-items: center; text-align: center;
-  gap: 0.1rem; }
+/* each volume a square cell, the whole cell one link to the volume: its mark, number, name and
+   note centered in it; a hover or a focus shades the cell, rules it in the volume's color and
+   underlines the number */
+.square .vol { box-sizing: border-box; width: 100%; aspect-ratio: 1 / 1; display: flex;
+  flex-direction: column; align-items: center; justify-content: center; text-align: center;
+  gap: 0.1rem; padding: 0.5rem; border: 1px solid var(--faint); border-radius: 6px;
+  color: var(--accent); text-decoration: none; }
+a.vol:visited { color: var(--accent); }
+a.vol:hover, a.vol:focus-visible { background: var(--shade); border-color: var(--accent); }
+a.vol:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+a.vol:hover .name, a.vol:focus-visible .name { text-decoration: underline; }
 .square .vol .logo { width: 2.2rem; height: 2.2rem; margin-bottom: 0.25rem; }
-.square .vol > a:hover .logo { opacity: 0.85; }
 .square .vol .name { font-family: var(--sans); font-weight: bold; color: var(--accent); }
-.square .vol .name a, .square .vol .what a { color: inherit; text-decoration: none; }
-/* a hover keeps the color, whose contrast the light variant lacks, and underlines */
-.square .vol .name a:hover, .square .vol .what a:hover { text-decoration: underline; }
 .square .vol .what { font-size: 0.95rem; color: var(--accent); }
-.square .vol > a { display: block; line-height: 0; }
 .square .vol .note { font-size: 0.82rem; color: var(--muted); }
+@media (max-width: 30rem) {
+  .square { gap: 0.4rem 0.4rem; }
+  .square .vol { padding: 0.3rem; }
+  .square .vol .logo { width: 1.7rem; height: 1.7rem; margin-bottom: 0.1rem; }
+  .square .vol .name { font-size: 0.92rem; }
+  .square .vol .what { font-size: 0.8rem; line-height: 1.3; }
+  .square .arrow .label { max-width: 3.6rem; text-align: center; }
+}
+/* the link to the references, centered under the volumes and the line, in the type of the
+   volumes' numbers */
+p.refs { text-align: center; font-family: var(--sans); font-weight: bold; margin: 0.6rem 0 1rem; }
+p.refs a, p.refs a:visited { color: var(--accent); text-decoration: none; }
+p.refs a:hover, p.refs a:focus-visible { text-decoration: underline; }
 .square .arrow { display: flex; align-items: center; gap: 0.3rem; color: var(--text);
   font-family: var(--sans); font-size: 0.78rem; }
 .square .arrow.across { flex-direction: column; gap: 0; }

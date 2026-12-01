@@ -4,16 +4,16 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 347658,
+          "bytes": 347681,
           "format": "markdown",
           "path": "rotation/CONVENTIONS.md",
-          "sha256": "212feae988a15247c309f1520006366872ebabf1d120d2e3390aa6ad097ed23e"
+          "sha256": "446aa378d4de406cf78bbb33a8107490a74da1ca95048e4562a1b423aa727ce3"
         },
         {
-          "bytes": 823721,
+          "bytes": 823777,
           "format": "pdf",
           "path": "rotation/CONVENTIONS.pdf",
-          "sha256": "cd70c409b830209965ea7c675ca4b7be380ce30d646084f22cf97f48a4a86bdb"
+          "sha256": "32ebe98520599aa6d27f143c1b5cb35ea11a1130073c72d68d2d56863c80b921"
         },
         {
           "bytes": 156100,
@@ -169,22 +169,22 @@
       "sha256": "375b6680e455e33464d3d25dd29f929a03a86927825968ad9c9d074a411ff024"
     },
     {
-      "bytes": 33017,
+      "bytes": 33358,
       "format": "markdown",
       "path": "REFERENCES.md",
-      "sha256": "5e43907d02c32aa0cb9b2919b5b7c5cc9e1ac4a31b411c0a437acfccd42121cd"
+      "sha256": "f20b097b882de750c26a137cacf1d473db97a7f819708541e0dcbcc5fc6c04c9"
     },
     {
-      "bytes": 186947,
+      "bytes": 187772,
       "format": "pdf",
       "path": "REFERENCES.pdf",
-      "sha256": "57ad293857035b96088e2bdefbb3ad108ed44f5a2638594dfc97306dd0523aa6"
+      "sha256": "61ada53f99bc9fba5c3e9a989dedaa2271bf8e75f079b11e33d43b93ffcfcc8a"
     },
     {
-      "bytes": 57170,
+      "bytes": 57698,
       "format": "bibtex",
       "path": "references.bib",
-      "sha256": "02146bb989cbb6519950619e6e18ca8af9ca90d4827aa9b90e3ae1ba68bac386"
+      "sha256": "79097e02bfe08b20acc42bef7cf44ed2dfca223df24ad655c976de752304ae64"
     },
     {
       "bytes": 913,

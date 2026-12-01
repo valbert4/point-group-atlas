@@ -1929,7 +1929,7 @@ The space `elastic` contains the trivial irrep once for each independent elastic
 These moduli number 21, 13, 9, 7 or 6, 7 or 6, 5 and 3 in the seven crystal systems, from triclinic to cubic. A
 choice of axes removes 3 moduli in $`\mathsf{C_{1}}`$ and $`\mathsf{C_{i}}`$ and 1 in the monoclinic classes and in
 $`\mathsf{C_{4}}`$, $`\mathsf{S_{4}}`$, $`\mathsf{C_{4h}}`$, $`\mathsf{C_{3}}`$ and $`\mathsf{S_{6}}`$, so each crystal system has
-one count [Jud82, section 2].
+one count [Jud82, section 2] and [LL86, section 10].
 
 ### 13.3 Selection rules
 
