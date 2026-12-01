@@ -292,10 +292,12 @@ def references_document(reports=None, labels=None):
                       r"\nonfrenchspacing\setlength{\emergencystretch}{0pt}"])
 
 
-def index_document():
-    """The LaTeX of the index of notation in the volume, its rows linked to the conventions."""
+def index_document(ref=None):
+    """The LaTeX of the index of notation in the volume, its rows linked to the conventions: a row
+    whose section the volume does not hold to its file on GitHub at the commit `ref`
+    (conventions.index_tex)."""
     return "\n".join([r"\startdocument{notation}{Index of notation}{\textsc{Index of notation}}"
-                      r"{Index of notation}", conventions.SPACING, conventions.index_tex(),
+                      r"{Index of notation}", conventions.SPACING, conventions.index_tex(ref=ref),
                       r"\nonfrenchspacing\setlength{\emergencystretch}{0pt}"])
 
 

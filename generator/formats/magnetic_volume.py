@@ -143,7 +143,7 @@ def render():
             parts.append(r"\addtocontents{toc}{\protect\familymark{%s}}" % block)
         parts.append(group_document(stem, serialize.read_json(names.record_path(stem)), known,
                                     held, ref, reports))
-    index = V.index_document()
+    index = V.index_document(ref)
     parts.append(V.references_document(reports, V.cited(parts, [index])))
     parts.append(index)
     lint.lint_compendium(reports, partial=True)

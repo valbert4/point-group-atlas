@@ -1117,9 +1117,10 @@ def section_level_operators(D):
         + r"A row gives the irreps $\Gamma$ of %s over $\mathbb{R}$ in the Hermitian operators on the space of each "
           r"member, with their multiplicities (operators), as functions of the index. A quantity even under time "
           r"reversal that transforms as $\Gamma$ acts inside the level once for each copy of $\Gamma$, and one odd "
-          r"under time reversal once for each copy of $\Gamma \irrprod \chi$ (CONVENTIONS.pdf, section 34.1). The "
-          r"trivial irrep occurs once in each row, and a quantity of another irrep of the row can split the level in "
-          r"first order." % rotation_linked(D.G))
+          r"under time reversal once for each copy of $\Gamma \irrprod \chi$ (CONVENTIONS.pdf, section 34.1). Each "
+          r"of these actions has one real constant, or a complex one when $\Gamma$ is a complex pair. The trivial "
+          r"irrep occurs once in each row, and a quantity of another irrep of the row can split the level in first "
+          r"order." % rotation_linked(D.G))
     rows = [["corep", "operators"]]
     for x in stored:
         rows.append(["$%s$" % D.corep_tex(x["corepresentation"], x.get("index")),

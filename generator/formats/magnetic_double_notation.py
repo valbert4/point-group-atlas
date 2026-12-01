@@ -115,7 +115,12 @@ MEANING = {
                                    r"$D^{\Lambda}(\elt{a}\elt{h}\elt{a}^{-1})^{*}$",
     "index.indicator.magnetic": r"the indicator of a spinor irrep of $\grp{2H}$: $+1$, $-1$ or $0$ in the cases (a), (b) "
                                 r"and (c)",
+    "mark.section.second": r"the second class of sections over a group of magnetic type III, after its symbol, such as "
+                           r"$\grp{D_{3d}}(\grp{S_{6}})\secondclass$",
 }
+# The patterns that this catalogue shows in the index in place of a record's own: the mark b after a magnetic group, as
+# section 40.3 names the section records.
+PATTERN = {"mark.section.second": r"<group:\grp{D_{3d}}(\grp{S_{6}})>\secondclass"}
 
 
 # The records whose place in the conventions is set here: the mark ^d of section 40.3, and the lift U(g), SL(2,q) and
@@ -139,6 +144,8 @@ def _placed(r):
         out = out._replace(meaning=MEANING[r.id])
     if r.id in GLYPH:
         out = out._replace(glyph=GLYPH[r.id])
+    if r.id in PATTERN:
+        out = out._replace(pattern=PATTERN[r.id])
     return out
 
 

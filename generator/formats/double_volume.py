@@ -213,7 +213,7 @@ def render():
             opened.add(block)
             parts.append(r"\addtocontents{toc}{\protect\familymark{%s}}" % block)
         parts.append(group_document(stem, read(stem), known, held, ref, reports))
-    index = V.index_document()
+    index = V.index_document(ref)
     parts.append(V.references_document(reports, V.cited(parts, [index])))
     parts.append(index)
     lint.lint_compendium(reports, partial=len(stems) < len(names.DOUBLE_NAMES))

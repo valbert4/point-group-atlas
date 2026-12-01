@@ -877,8 +877,9 @@ def section_level_operators(D):
           r"their multiplicities (operators). A quantity even under time reversal that transforms as $\Gamma$ acts "
           r"inside the level once for each copy of $\Gamma$ (CONVENTIONS.pdf, sections 34.1 and 45.1). A quantity "
           r"odd under time reversal acts once for each copy of the product of $\Gamma$ and the irrep of $%s$ with "
-          r"kernel $%s$. The trivial irrep occurs once in each row, and a quantity of another irrep of the row can "
-          r"split the level in first order." % (rotation_linked(D.Gstem), D.Gsym, D.Hsym))
+          r"kernel $%s$. Each of these actions has one real constant, or a complex one when $\Gamma$ is a complex "
+          r"pair. The trivial irrep occurs once in each row, and a quantity of another irrep of the row can split "
+          r"the level in first order." % (rotation_linked(D.Gstem), D.Gsym, D.Hsym))
     rows = [["corep", "operators"]]
     for entry in stored:
         rows.append(["$%s$" % D.label(entry["corepresentation"]),

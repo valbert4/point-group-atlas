@@ -466,8 +466,8 @@ A term of a decomposition is as in section 37.4. The index of a spinor family is
 number. The field `symmetrized_powers` gives the squares in the corepresentations of $`\mathsf{M}`$ and the cubes in
 the spinor corepresentations. In $`\mathsf{2SO(3)1'}`$, $`\mathsf{2O(3)1'}`$ and
 $`\mathsf{2O(3)}(\mathsf{SO(3)})`$ the terms have `index_range`, and `cubes` lists the cubes for $`J \le 7/2`$. The
-field `splitting` (magnetic type III) gives the restriction of the spinor families of $`\mathsf{2G}`$ over
-$`\mathbb{R}`$, as in section 44.1. The field `level_operators` (magnetic type III) gives the operators of section 45.1
+field `splitting` (magnetic type III) gives the restriction of the families of spinor corepresentations of
+$`\mathsf{2G1'}`$, as in section 44.1. The field `level_operators` (magnetic type III) gives the operators of section 45.1
 for the families of spinor corepresentations, as in section 37.4. The field `subduction_corepresentations` lists in `g`
 and `u` the terms for each half-integer $`J`$ up to `twoJ_max` over 2. Its `rule` states them for every half-integer $`J`$, with the pairs of
 case (c) of the rule of $`\mathsf{2H}`$ joined.
@@ -505,6 +505,9 @@ The field `subgroup_classes` has `classes`, the pointer to the closed subgroups 
 - `sections`: the pointers to the section records over $`\mathsf{K}`$, by record name, as in section 47. These are
   those of volume II over a group of magnetic type I and those of this catalogue over one of magnetic type III. A
   group of magnetic type II or a continuous group has none.
+  A pointer names a record, a class of sections in the parent (section 47), and so can stand for more than one
+  section of $`\mathsf{2K}`$. In the abelian parents $`\mathsf{2C_{\infty}1'}`$, $`\mathsf{2C_{\infty h}1'}`$ and
+  $`\mathsf{2C_{\infty h}}(\mathsf{C_{\infty}})`$, two sections that $`\mathsf{2K}`$ does not conjugate share a record.
 
 ## Index of notation
 
@@ -547,7 +550,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathrm{\scriptsize A}_{1/2}`$ | a one-dimensional spinor irrep ($`\chi(\bar{E}) = -1`$), its subscript the least half-integer $`J`$ at which it occurs in $`D^{(J,p)}`$ (section 23.2) | 42.3 |
 | ambivalent | whether each element of a class is conjugate to its inverse | 40.2 |
 | $`\mathrm{\scriptsize B}`$ | a one-dimensional irrep of an axial group with $`\chi(\mathsfit{g}_p) = -1`$, except for the small-$`N`$ renames | 6 |
-| $`\mathsf{S_{6}}\mathrm{b}`$ | the second class of sections over $`\mathsf{S_{2N}}`$, $`N`$ odd, after its symbol, such as $`\mathsf{S_{6}}\mathrm{b}`$ | 40.3 |
+| $`\mathsf{D_{3d}}(\mathsf{S_{6}})\mathrm{b}`$ | the second class of sections over a group of magnetic type III, after its symbol, such as $`\mathsf{D_{3d}}(\mathsf{S_{6}})\mathrm{b}`$ | 40.3 |
 | $`b(\mathsfit{g})`$ | the bit of the element $`\mathsfit{g}`$ in a section $`\{(\mathsfit{g}, b(\mathsfit{g}))\}`$, its lift $`(-1)^{b(\mathsfit{g})}\,U(\mathsfit{g})`$ | 47 |
 | Bilbao | the symbol of an irrep in the double point group tables of [EBW+17] (`bilbao`) | 0.1 |
 | $`C`$ | the block of Clebsch–Gordan coefficients of a coupling, $`C = \mathcal{E}/\sqrt{\mathcal{N}}`$ | 10 |

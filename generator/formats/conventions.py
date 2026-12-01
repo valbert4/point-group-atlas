@@ -536,8 +536,9 @@ def table(lines, anchors=None, links=None):
         if anchors:
             row[0] = ROW_ANCHOR % anchors[k] + row[0]
         if links:
-            # a destination in another file (FILE#name) is an external link
-            row[-1] = (r"\href{%s}{%s}" % (links[k].replace("#", r"\#"), row[-1]) if "#" in links[k]
+            # a destination in another file (FILE#name, or a file on GitHub) is an external link
+            row[-1] = (r"\href{%s}{%s}" % (links[k].replace("#", r"\#"), row[-1])
+                       if "#" in links[k] or links[k].startswith("https://")
                        else r"\hyperlink{%s}{%s}" % (links[k], row[-1]))
     head, *body = [" & ".join(row) for row in cells]
     spec = column_spec(len(rows[0]), size, widths)
@@ -724,17 +725,25 @@ def body(markdown_text, numbered=True, margin_max=NUMBER_MARGIN_MAX, index=True)
         out = [text(0, i), GENERATED[0] + "\n" + common_tex() + "\n" + GENERATED[1],
                text(j, k if index else h)]
     if index:
-        out.append(GENERATED[0] + "\n" + index_tex(outside=OUTSIDE.get(names.CATALOGUE)) + "\n"
+        out.append(GENERATED[0] + "\n" + index_tex(standalone=True) + "\n"
                    + GENERATED[1])
     return "\n\n".join(out)
 
 
-# The file that holds the sections of another catalogue that an index row may name: the index of
-# the double point groups names sections 0 to 19, which are in Rotation's CONVENTIONS.pdf, beside
-# its own CONVENTIONS.pdf in the volume's folder, and so does the index of the magnetic point
-# groups.  The first section of each catalogue's file (the files are numbered as one).
-OUTSIDE = {"double": "../rotation/CONVENTIONS.pdf", "magnetic": "../rotation/CONVENTIONS.pdf"}
-FIRST_SECTION = {"double": 20, "magnetic": 30, "magnetic-double": 40}
+# The catalogue whose file of conventions holds a section (the files are numbered as one): sections 0 to 19 are
+# Rotation's, 20 to 29 Double's, 30 to 39 Magnetic's, 40 and up Magnetic double's.  An index row whose section another
+# file holds links that file: in a catalogue's CONVENTIONS.pdf the file beside it in the repository
+# (../<catalogue>/CONVENTIONS.pdf, at the row's destination), in a volume, which holds Rotation's sections and its own
+# catalogue's, the file on GitHub at the commit of the title sheet (CONVENTIONS_URL), as the volume's citations of
+# those sections do.
+FIRST_SECTION = (("rotation", 0), ("double", 20), ("magnetic", 30), ("magnetic-double", 40))
+CONVENTIONS_URL = "https://github.com/valbert4/point-group-atlas/blob/%s/%s/CONVENTIONS.pdf"
+
+
+def section_holder(place):
+    """The catalogue whose CONVENTIONS.md holds the section `place` ("0.1", "25.1", ...)."""
+    top = int(place.split(".")[0])
+    return [c for c, first in FIRST_SECTION if top >= first][-1]
 
 
 # ---------------------------------------------------------------- the generated blocks (T6)
@@ -838,19 +847,30 @@ def common_tex(records=None):
     return "\n\n".join(out)
 
 
-def index_tex(records=None, outside=None):
+def index_tex(records=None, standalone=False, ref=None):
     """The LaTeX of the index of notation: its lead and its table, each row linked to its
-    defining place (a row of 0.1 or a section).  outside: the file of the sections before
-    FIRST_SECTION of the catalogue (the PDF of Rotation's conventions, for the standalone PDF of
-    the double point groups), into which those rows link; None in a volume that holds both."""
+    defining place (a row of 0.1 or a section).  A row whose section the file of another
+    catalogue holds (section_holder) links that file: the file beside the catalogue's own in
+    the repository when `standalone` (the catalogue's CONVENTIONS.pdf), else, in a volume, which
+    holds Rotation's sections and the catalogue's, the file on GitHub at the commit `ref`."""
     records = index_records(records)
     rows = notation.index_rows(records)
+    held = {names.CATALOGUE} if standalone else {"rotation", names.CATALOGUE}
+    # the rows of Rotation's 0.1, each with its named destination; a common record of another catalogue that it does
+    # not list (the quaternions of the magnetic point groups) links the heading of 0.1
+    listed = {rid for _, group in notation.common_rows(notation.BASE_RECORDS) for rid, _, _ in group}
 
     def link(rid, place):
-        name = "conv.0.1.%s" % rid if place == "0.1" else "conv.%s" % place
-        if outside and int(place.split(".")[0]) < FIRST_SECTION[names.CATALOGUE]:
-            return "%s#%s" % (outside, name)
-        return name
+        name = ("conv.0.1.%s" % rid if rid in listed else "conv.0.1") if place == "0.1" else "conv.%s" % place
+        holder = section_holder(place)
+        if holder in held:
+            return name
+        if standalone:
+            return "../%s/CONVENTIONS.pdf#%s" % (holder, name)
+        if ref is None:
+            raise ValueError("the index of the volume names section %s, which it does not hold, "
+                             "and no commit to link its file at" % place)
+        return CONVENTIONS_URL % (ref, holder)
     out = []
     for kind, data in blocks(notation.index_markdown(records).split("\n")):
         if kind == "table":

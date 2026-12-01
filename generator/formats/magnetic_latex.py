@@ -1025,8 +1025,9 @@ def section_level_operators(D):
           r"with their multiplicities (operators). Their labels are those of the rows of section~\ref{s:subduction}. "
           r"A quantity even under time reversal that transforms as $\Gamma$ acts inside the level once for each "
           r"copy of $\Gamma$, and one odd under time reversal once for each copy of $\Gamma \irrprod \chi$ "
-          r"(CONVENTIONS.pdf, section 34.1). The trivial irrep occurs once in each row, and a quantity of another "
-          r"irrep of the row can split the level in first order." % D.Gsym)
+          r"(CONVENTIONS.pdf, section 34.1). Each of these actions has one real constant, or a complex one when "
+          r"$\Gamma$ is a complex pair. The trivial irrep occurs once in each row, and a quantity of another irrep of "
+          r"the row can split the level in first order." % D.Gsym)
     rows = [["corep", "operators"]]
     for entry in stored:
         rows.append(["$%s$" % D.corep_label(D.corep_by_irrep(entry["corepresentation"])),

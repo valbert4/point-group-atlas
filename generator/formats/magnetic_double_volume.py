@@ -11,7 +11,8 @@ registry.  The documents are those of the records built, in the order of the cat
 grouped in the contents by the block of G in volume I.  A link to another document of the catalogue leads to it in the
 volume and is dropped when the volume does not hold it; a link to a document of volumes I to III leads to its PDF in the
 repository on GitHub, at the commit of the title sheet.  A citation of sections 20 to 39, which the files of conventions
-of volumes II and III hold, links that file on GitHub at the same commit.
+of volumes II and III hold, links that file on GitHub at the same commit, and so does a row of the index of notation
+that names one (conventions.index_tex).
 """
 import os
 import re
@@ -129,7 +130,7 @@ def render():
             opened.add(block)
             parts.append(r"\addtocontents{toc}{\protect\familymark{%s}}" % block)
         parts.append(group_document(stem, serialize.read_json(names.record_path(stem)), known, held, ref, reports))
-    index = V.index_document()
+    index = V.index_document(ref)
     parts.append(V.references_document(reports, V.cited(parts, [index])))
     parts.append(index)
     lint.lint_compendium(reports, partial=True)

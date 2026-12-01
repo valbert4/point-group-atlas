@@ -11,10 +11,12 @@ sections over volume III's closed subgroups), Descent of symmetry and Subduction
 written in the angle omega of the lift, as volume II's documents write them (double_continuous.py).  A value of a
 document is a field of the record, or a value of a record that the record points to."""
 import re
+import types
 from fractions import Fraction as F
 
 from .. import names
 from . import double_continuous as DCN
+from . import hasse
 from . import latex as L
 from . import magnetic_continuous as MC
 from . import magnetic_latex as ML
@@ -23,6 +25,7 @@ from .double_latex import follow, half_frac, record_of, target
 from .magnetic_double_latex import (COMPLEX_CONJUGATE, DOUBLE_PDF, PARENT, double_linked, group_cells,
                                     magnetic_linked, msym, own_linked, section_of)
 from .angular import PARENT_RULE
+from .subgroups import gray_letter
 from .typeset import (CONSTANTS, SNAKE_OFF, TEXT_WIDTH, fill_width, index_tex, irrep_label, labels_width, multiple,
                       row_end, snake_mark)
 
@@ -769,19 +772,26 @@ def section_subgroups(D):
     over it by record name (sections 47 and 49.6)."""
     sc = D.stored["subgroup_classes"]
     classes = follow(sc["classes"])
+    # K as volume III's document of M writes it: its stored symbol (C_s and C_i as there), with the gray letter of the
+    # classes of one symbol (magnetic_continuous.same_symbols); the cutoff N of its finite list as there
+    letter = MC.same_symbols(classes["finite"])
+    _, finite = MC.closed_subgroups(types.SimpleNamespace(stored={"subgroup_classes": classes}, grey=D.grey))
+    cutoff = max(x["family"]["N"] for x in finite if x["family"])
     D.section("Closed subgroups", "sections 15, 36, 47 and 49.6")
     D.w(r"A row is a class of closed subgroups $\grp{K}$ of %s, in the order of the section Closed subgroups of its "
-        r"document (\texttt{classes}). A row gives the preimage $\grp{2K}$ of $\grp{K}$ in $%s$, by its record "
-        r"(\texttt{preimage}), and the sections over $\grp{K}$, the subgroups of $%s$ that hold no $\elt{\barred{E}}$ "
-        r"and map onto $\grp{K}$ one to one, by their records (\texttt{sections}, CONVENTIONS.pdf, section 47). A "
-        r"continuous $\grp{K}$ has no section, and a dash stands for none." % (magnetic_linked(D.M), D.sym, D.sym))
+        r"document (\texttt{classes}), with its symbol there. A row gives the preimage $\grp{2K}$ of $\grp{K}$ in $%s$, "
+        r"by its record (\texttt{preimage}), and the sections over $\grp{K}$, the subgroups of $%s$ that hold no "
+        r"$\elt{\barred{E}}$ and map onto $\grp{K}$ one to one, by their records (\texttt{sections}, CONVENTIONS.pdf, "
+        r"section 47). A continuous $\grp{K}$ has no section, and a dash stands for none." % (
+            magnetic_linked(D.M), D.sym, D.sym)
+        + (gray_letter(D, group=D.Msym, uses="") if letter else "")
+        + r" Of the axial families, the record holds the members with at most %d rotations about the principal axis "
+          r"(\texttt{subgroup\symbol{95}classes})." % cutoff)
     rows = [["$\\grp{K}$", "preimage", "sections"]]
     for key in ("continuous", "finite"):
         for x, e in zip(classes[key], sc[key]):
-            # K by the name of its record, C_s and C_i as volume III's closed subgroups write them
-            k = names.display_symbol(target(x["record"])[1]) if isinstance(x["record"], str) else x["symbol"]
-            rows.append(["$%s$" % msym(k), linked_record(e["preimage"]),
-                         ", ".join(linked_record(s) for s in e["sections"]) or "---"])
+            k = "$%s$" % msym(MC.shown_symbol(x["symbol"])) + hasse.letter_tex(letter.get(id(x)))
+            rows.append([k, linked_record(e["preimage"]), ", ".join(linked_record(s) for s in e["sections"]) or "---"])
     D.w(r"{\small%s\begin{longtable}{@{}lll@{}}\toprule" % snake_mark(6.0, labels_width(rows, 6.0)))
     D.w(" & ".join(rows[0]) + r"\\\midrule\endhead")
     for r in rows[1:]:
@@ -851,7 +861,8 @@ def section_level_operators(D):
           r"member, with their multiplicities (operators), as functions of the index. A quantity even under time "
           r"reversal that transforms as $\Gamma$ acts inside the level once for each copy of $\Gamma$ "
           r"(CONVENTIONS.pdf, sections 34.1 and 45.1). A quantity odd under time reversal acts once for each copy of the "
-          r"product of $\Gamma$ and the irrep of $%s$ with kernel $%s$. The trivial irrep occurs once in each row, and "
+          r"product of $\Gamma$ and the irrep of $%s$ with kernel $%s$. Each of these actions has one real "
+          r"constant, or a complex one when $\Gamma$ is a complex pair. The trivial irrep occurs once in each row, and "
           r"a quantity of another irrep of the row can split the level in first order." % (
               rotation_linked(D.Gstem), L.grp(names.schoenflies_of(D.Gstem)), L.grp(names.schoenflies_of(D.Hstem))))
     rows = [["corep", "operators"]]

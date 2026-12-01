@@ -354,7 +354,8 @@ space form a real representation of $`\mathsf{M}`$, read on $`\mathsf{G}`$ throu
 and $`\chi_{\mathcal{D}}(\mathsfit{g}^{2})`$ at $`\mathsfit{g} \in \mathsf{G} \setminus \mathsf{H}`$, since
 $`(\varTheta\mathsfit{g})^{2} = \mathsfit{g}^{2}`$. The multiplicity of an irrep $`\Gamma`$ of $`\mathsf{G}`$ over
 $`\mathbb{R}`$ in this representation is the number of couplings of the level to a quantity even under time reversal
-that transforms as $`\Gamma`$. A quantity odd under time reversal that transforms as $`\Gamma`$ couples to the level as
+that transforms as $`\Gamma`$. Each coupling has one real constant, or a complex one when $`\Gamma`$ is a complex
+pair. A quantity odd under time reversal that transforms as $`\Gamma`$ couples to the level as
 many times as $`\Gamma \otimes \chi`$ occurs in this representation. The trivial irrep occurs once, and a displacement,
 a strain or a field that couples through another irrep splits the level in first order. Where the hypotheses of
 [Bac74, Theorem 3.2] hold, its test of the couplings between the states of a level and their images under an
@@ -419,7 +420,8 @@ alone and in one pair. It has these fields:
 - `multipoles`: one entry for each kind of multipole and each rank up to 4, with `kind`, `J` (the rank) and
   `multiplicity`, the pointer to its multiplicity in the field `subduction_o3` of $`\mathsf{G}`$ (section 11).
 - `bases`: the pointer to the symmetry-adapted bases of $`\mathsf{G}`$ (section 14), whose blocks give the forms
-  of the multipoles, each a hermitian operator.
+  of the multipoles, each a hermitian operator. A multipole of parity $`-(-1)^{J}`$ that transforms as $`\Gamma`$
+  takes the forms of the block of the product of $`\Gamma`$ and the determinant character (section 14.1, rule 6).
 - `two_vectors`: the invariants in a polar vector even under time reversal and an axial vector odd under time
   reversal, such as an electric polarization and a magnetization, with `kinds`, `counts` and `polynomials`.
 
