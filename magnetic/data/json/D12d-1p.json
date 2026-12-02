@@ -6533,7 +6533,7 @@
   },
   "group": {
     "G": "rotation/D12d#",
-    "abstract_type": "Dih(48) x Z_2",
+    "abstract_type": "Z_2 x Dih(48)",
     "alternative_names": [
       {
         "source": "ChenGuLiuWen2013",

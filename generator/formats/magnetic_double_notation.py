@@ -34,6 +34,7 @@ FROM_DOUBLE = ("group.pin.minus", "group.preimage", "mark.bar", "mark.section.se
 MORE_FORMS = {"matrix.lift.su2": (r"V^{\dagger}",)}
 # The records of Rotation that this catalogue uses beyond those of Magnetic.
 USED_MORE = ("group.su2", "matrix.wigner", "group.abstract.dihedral", "group.abstract.cyclic", "relation.semidirect",
+             "group.abstract.symmetric", "group.abstract.quasidihedral",
              "angle.euler.alpha", "angle.euler.beta", "angle.euler.gamma", "head.sym", "head.size",
              "head.classof", "index.element.inverse", "vector.pole")
 
@@ -57,11 +58,9 @@ MAGNETIC_DOUBLE = (
     S("element.antiunitary.any", "element", r"\elt{b}",
       r"an antiunitary element of the group, in the sum of the indicator", "b", "b^{#}",
       scope=SECTIONS + ("continuous|irreps|",), defined=("conv:42.1", "part:irreps")),
-    S("group.abstract.quasidihedral", "group", r"\grp{QD_{\mathnormal{n}}}", r"the quasidihedral group of order $n$",
-      r"\grp{QD_{#}}", r"\grp{QD_{\mathnormal{n}}}", defined=("conv:40.5",)),
     N.entry("group.abstract.gl", "group", r"\grp{GL}(2, #1)",
             r"the group of the invertible $2 \times 2$ matrices over the field of 3 elements",
-            command=r"\GL[1]{\grp{GL}(2,#1)}", defined="conv:40.5", data_field="group.abstract_type",
+            command=r"\GL[1]{\grp{GL}(2,#1)}", defined="conv:2", data_field="group.abstract_type",
             pattern=r"\GL{<integer:3>}"),
     H("head.order.element", "head", "ord", "the order of an element", "ord", defined=("part:elements", "conv:40.2")),
     H("head.inverse.class", "head", "inverse", "the class of the inverses of the elements of a class (of a continuous "
@@ -128,13 +127,13 @@ MEANING = {
 PATTERN = {"mark.section.second": r"<group:\grp{D_{3d}}(\grp{S_{6}})>\secondclass"}
 
 
-# The records whose place in the conventions is set here: the mark ^d of section 40.3, and the lift U(g), SL(2,q) and
-# D^(J), D^(J,p) where volume II defines them (the files are numbered as one); the bits b(g) of a section and the matrix
+# The records whose place in the conventions is set here: the mark ^d of section 40.3, and the lift U(g) and D^(J),
+# D^(J,p) where volume II defines them (the files are numbered as one); the bits b(g) of a section and the matrix
 # M(k) of its element, which the section Symmetry operations of a section's document defines (section 47).
 DEFINED = {"function.section": ("conv:47", "part:elements"), "group.su2": ("conv:40.4",),
            "matrix.lift.su2": ("conv:21.1",), "local.pin.sign": ("conv:40.4",),
            "matrix.frame": ("conv:40.4", "part:elements"), "matrix.element.pin": ("conv:40.2", "part:elements"),
-           "mark.double": ("conv:40.3", "part:identification"), "group.abstract.sl": ("conv:20.4",)}
+           "mark.double": ("conv:40.3", "part:identification")}
 # The places of records of Rotation that this catalogue reads with volume II's meaning, outside PLACES.
 BASE_DEFINED = {"irrep.o3": ("conv:25.1", "part:subduction_parent"), "irrep.so3": ("conv:25.1",)}
 # The notation that this catalogue shows in place of a record's own: its groups are preimages.
@@ -175,7 +174,7 @@ def _widened(r):
 DROP_UNUSED = (
     'angle.phi', 'class.rotation.angle', 'delimiter.bracket', 'element.binary.angle', 'element.mirror.angle',
     'element.rotation.axis', 'element.rotation.z', 'function.multiplicity.corep', 'group.abstract.alternating',
-    'group.abstract.quaternion', 'group.abstract.symmetric', 'group.timereversal', 'head.multipole.electric',
+    'group.timereversal', 'head.multipole.electric',
     'head.multipole.electric.toroidal', 'head.multipole.magnetic', 'head.multipole.magnetic.toroidal',
     'head.name.property', 'head.properties', 'head.spaces', 'index.family.N', 'index.rule.k', 'irrep.antiunitary',
     'label.jahn', 'local.dummy.g', 'local.dummy.h', 'matrix.cg.first', 'matrix.corep.unitary', 'matrix.element',
@@ -202,6 +201,9 @@ def records():
                 defined=tuple(replace[key]["defined"]))).defined)
     for key, defined in BASE_DEFINED.items():
         replace[key] = dict(replace[key], defined=defined)
-    out, _ = N.extend(extra, drop=tuple(r.id for r in N.BASE_RECORDS if r.id not in used and r.id not in double),
+    # a record of Rotation whose id a record of Double taken here holds (Q_n, set by Double's \Quat) is Double's
+    taken = {i for i in FROM_DOUBLE if i in double} - drop
+    out, _ = N.extend(extra, drop=tuple(r.id for r in N.BASE_RECORDS
+                                        if (r.id not in used and r.id not in double) or r.id in taken),
                       replace={k: v for k, v in replace.items() if k in base and k in used})
     return out

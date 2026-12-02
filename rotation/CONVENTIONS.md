@@ -360,17 +360,22 @@ are entries of REFERENCES.pdf. Every other field follows from the record by the 
 - `contains_sigma_h`: whether $`\mathsfit{\sigma_{z}} \in \mathsf{G}`$, in the frame of section 3. For an axial group $`\mathsfit{\sigma_{z}}`$ is the $`\mathsfit{\sigma_{h}}`$ of the
   principal axis. For the exceptional groups it is a statement about the frame: true for $`\mathsf{T_{h}}`$, $`\mathsf{O_{h}}`$ and $`\mathsf{I_{h}}`$,
   whose coordinate planes are mirror planes, false for $`\mathsf{T}`$, $`\mathsf{T_{d}}`$, $`\mathsf{O}`$ and $`\mathsf{I}`$.
-- `abstract_type`: the isomorphism class (for a continuous group, the table of section 12.3):
-  1. Finite abelian $`\mathsf{G}`$ (every class has one element): its invariant factors, largest first, `"Z_a x Z_b"`. Each
-     factor divides the one before, the trivial group is `"Z_1"` and `D2h` is `"Z_2 x Z_2 x Z_2"`.
-  2. Otherwise, if some element has order $`\lvert \mathsf{G}\rvert/2`$: `"Dih(n)"`, the dihedral group of order $`n = \lvert \mathsf{G}\rvert`$.
-  3. Otherwise, if $`\mathsfit{i} \in \mathsf{G}`$: `"X x Z_2"`. Here $`X =`$ `"Dih(n/2)"` if some element of $`\mathsf{G} \cap \mathsf{SO(3)}`$ has order $`\lvert \mathsf{G}\rvert/4`$,
-     otherwise $`X =`$ `"A_4"`, `"S_4"`, `"A_5"` for $`\lvert \mathsf{G} \cap \mathsf{SO(3)}\rvert = 12, 24, 60`$.
-  4. Otherwise: `"A_4"` ($`\mathsf{T}`$), `"S_4"` ($`\mathsf{O}`$ and $`\mathsf{T_{d}}`$) or `"A_5"` ($`\mathsf{I}`$) for $`\lvert \mathsf{G}\rvert = 12, 24, 60`$.
+- `abstract_type`: the isomorphism class (for a continuous group, the table of section 12.3). For a finite group it
+  is the `StructureDescription` that GAP [GAP25] gives the group `SmallGroup(o, n)` of its identifier
+  `gap_smallgroup_id` `[o, n]`, in GAP's order of the factors. GAP's letters `Cn`, `Dn` (the dihedral group of order
+  $`n`$), `Qn`, `QDn`, `An`, `Sn` and `1` are written `"Z_n"`, `"Dih(n)"`, `"Q_n"`, `"QD_n"`, `"A_n"`, `"S_n"` and
+  `"Z_1"`. The products `x`, `:` and `.`, the sign `=` between two names of one group, the parentheses, `SL(2,3)`,
+  `SL(2,5)` and `GL(2,3)` stay as GAP writes them (`D2h` is `"Z_2 x Z_2 x Z_2"` and `D6h` is `"Z_2 x Z_2 x S_3"`). Here
+  `SL(2,3)` and `SL(2,5)` are the groups of the $`2 \times 2`$ matrices of determinant 1 over the fields of 3 and 5
+  elements. The group `GL(2,3)` is the group of the invertible $`2 \times 2`$ matrices over the field of 3 elements. A
+  description is not unique to its group, so the identifier is the key: `"Dih(12) x Z_2"` also describes `D6h`, and
+  `"(Z_4 x Z_2) : Z_2"` describes the groups `[16, 3]` and `[16, 13]`.
 
-  The documents set `"Z_n"` as $`\mathsf{Z_{\mathnormal{n}}}`$ (the cyclic group of order $`n`$) and `"Dih(n)"` as $`\mathsf{Dih_{\mathnormal{n}}}`$. They set `"A_4"` and
-  `"A_5"` as $`\mathsf{Alt_{4}}`$ and $`\mathsf{Alt_{5}}`$ (the alternating groups of degree 4 and 5), `"S_4"` as $`\mathsf{Sym_{4}}`$ (the symmetric
-  group of degree 4) and `x` as $`\times`$.
+  The documents set `"Z_n"` as $`\mathsf{Z_{\mathnormal{n}}}`$ (the cyclic group of order $`n`$) and `"Dih(n)"` as
+  $`\mathsf{Dih_{\mathnormal{n}}}`$. They set `"Q_n"` as $`\mathsf{Q_{\mathnormal{n}}}`$ (the generalized quaternion group of order $`n`$)
+  and `"QD_n"` as $`\mathsf{QD_{\mathnormal{n}}}`$ (the quasidihedral group of order $`n`$). They set `"A_n"` and `"S_n"` as
+  $`\mathsf{Alt_{\mathnormal{n}}}`$ and $`\mathsf{Sym_{\mathnormal{n}}}`$ (the alternating and symmetric groups of degree $`n`$, such as
+  $`\mathsf{Sym_{3}}`$ for `"S_3"`), `x` as $`\times`$ and `:` as $`\rtimes`$ (section 12.3).
 - `hk` (type III only, otherwise null `not-defined-for-family`): `K` $`= \mathsf{G} \cap \mathsf{SO(3)}`$ and `H`
   $`= (\mathsf{G} \cap \mathsf{SO(3)}) \cup \{-\mathsfit{g} : \mathsfit{g} \in \mathsf{G},\ \det \mathsfit{g} = -1\}`$, the rotation group isomorphic to $`\mathsf{G}`$, as Schoenflies symbols chosen by
   size. For an axial $`\mathsf{G}`$, `K` $`= \mathsf{D}_{\lvert\mathsf{G}\cap\mathsf{SO(3)}\rvert/2}`$ if $`\mathsf{G}`$ has a class with `axis_type` `"perpendicular"` and
@@ -495,8 +500,8 @@ are entries of REFERENCES.pdf. Every other field follows from the record by the 
   The parts of these names are those of `olive`, with `(+)` ($`\oplus`$ in the documents) for `+`, `D_n^z` for `D_n^v`
   and `D_2n^d` for `D_2n^h` (`"D_3 (+) Z_2^c"` is $`\mathsf{D_{3d}}`$, `"D_3^z"` is $`\mathsf{C_{3v}}`$).
 - `altmann_T`: the number of the table of $`\mathsf{G}`$ in Altmann and Herzig [AH11], or null `not-in-source` for the 19
-  groups not tabulated in that work (`C11`, `C12`, `C11h`, `C12h`, `C11v`, `C12v`, `D11`, `D12`, `D11h`, `D12h`,
-  `D11d`, `D12d`, `S22`, `S24`, `Cinf`, `Cinfh`, `Dinf`, `SO3`, `O3`).
+  groups not tabulated in that work. These groups are `C11`, `C12`, `C11h`, `C12h`, `C11v`, `C12v`, `D11`, `D12`, `D11h`,
+  `D12h`, `D11d`, `D12d`, `S22`, `S24`, `Cinf`, `Cinfh`, `Dinf`, `SO3` and `O3`.
 - `conway_smith`: the algebraic name of $`\mathsf{G}`$ in Conway and Smith [CS03, Table 3.1], in ASCII. Its forms are `+G`
   for a group of type I, `+-G` ($`\pm \mathsf{G}`$) for a group with $`\mathsfit{i}`$, and the hybrids `CC(2n)` $`= +\mathsf{C_{\mathnormal{n}}} - \mathsf{C_{2\mathnormal{n}}}`$, `CD(n)`
   $`= +\mathsf{C_{\mathnormal{n}}} - \mathsf{D_{2\mathnormal{n}}}`$, `DD(2n)` $`= +\mathsf{D_{2\mathnormal{n}}} - \mathsf{D_{4\mathnormal{n}}}`$ and `TO` $`= +\mathsf{T} - \mathsf{O}`$, each subscript an order. The table's even and odd
@@ -3779,7 +3784,9 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\psi`$ | the azimuth of an element of an atom of the class space, $`\mathsfit{\sigma_v}(\psi)`$ or $`\mathsfit{C_2'}(\psi)`$ | 0.2 |
 | $`\mathsfit{Q}`$ | an element of $`\mathsf{O(3)}`$, the placement of a molecule, with $`\mathsf{G}\mathsfit{Q}`$ its coset | 17 |
 | $`q`$ | the exponent in $`\chi(\mathsfit{g}_p) = \zeta_{N_p}^q`$ (a least residue modulo $`N_p`$), or the residue modulo $`K`$ in $`n_K(J, q)`$ | 6 |
+| $`\mathsf{QD_{\mathnormal{n}}}`$ | the quasidihedral group of order $`n`$ | 2 |
 | $`q_m`$ | the integer coefficients of a vector stored with a common factor | 14 |
+| $`\mathsf{Q_{\mathnormal{n}}}`$ | the generalized quaternion group of order $`n`$ | 2 |
 | $`\mathbb{Q}(\zeta_{\mathcal{M}})`$ | the cyclotomic field of the $`\mathcal{M}`$-th roots of unity | 8 |
 | $`\mathsfit{R}`$ | the rotation part $`(\det \mathsfit{g})\,\mathsfit{g}`$ of an element $`\mathsfit{g}`$ | 4 |
 | $`\mathbb{R}`$ | the real numbers | 0.1 |

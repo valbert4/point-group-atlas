@@ -1120,7 +1120,7 @@ o3m = <|
   |>,
   "group" -> <|
     "G" -> "rotation/D12#",
-    "abstract_type" -> "Dih(24) x Z_2",
+    "abstract_type" -> "Z_2 x Dih(24)",
     "alternative_names" -> {<|"source" -> "ChenGuLiuWen2013", "symbol" -> "D_12 x Z_2^T"|>},
     "centralizer" -> <|"normalizer_index" -> 24, "symbol" -> "C_2h1'"|>,
     "gap_smallgroup_id" -> {48, 36},

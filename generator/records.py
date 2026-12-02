@@ -24,7 +24,7 @@ import re
 import sys
 from fractions import Fraction as F
 
-from . import names, serialize
+from . import abstract_types, names, serialize
 from .bases import section
 from .exact.cyclo import Cyc, csum
 from .groups import axial
@@ -1032,68 +1032,6 @@ def _hk(table, classes, contains_inversion):
     return {"H": fp[order], "K": fp[nK]}
 
 
-def _abelian_type(n, orders):
-    """The invariant factors of an abelian group of order n from the multiset of its element
-    orders: for each prime p the number of elements killed by p^k is p^(sum_i min(l_i, k)),
-    which gives the partition (l_i) of its p-part."""
-    if n == 1:
-        return "Z_1"
-    primes, m = [], n
-    d = 2
-    while d * d <= m:
-        if m % d == 0:
-            primes.append(d)
-            while m % d == 0:
-                m //= d
-        d += 1
-    if m > 1:
-        primes.append(m)
-    parts = {}
-    for p in primes:
-        lam, k, prev = [], 1, 0
-        while True:
-            pk = p ** k
-            a = sum(1 for o in orders if pk % o == 0)
-            e = 0
-            while p ** (e + 1) <= a:
-                e += 1
-            r = e - prev
-            if r == 0:
-                break
-            lam.append(r)
-            prev = e
-            k += 1
-        parts[p] = sorted((sum(1 for r in lam if r > i) for i in range(lam[0])), reverse=True)
-    rank = max(len(v) for v in parts.values())
-    facs = []
-    for i in range(rank):
-        f = 1
-        for p, lam in parts.items():
-            if i < len(lam):
-                f *= p ** lam[i]
-        facs.append(f)
-    return " x ".join("Z_%d" % f for f in facs)
-
-
-def _abstract_type(table, contains_inversion):
-    """Abelian: its invariant factors.  Otherwise Dih(n) when an element has order n/2, else
-    X x Z_2 with X = Dih(n/2) or A_4, S_4, A_5 when the inversion is present, else A_4, S_4, A_5
-    by the order."""
-    n = table["order"]
-    classes = table["classes"]
-    orders = [c["element_order"] for c in classes for _ in range(c["size"])]
-    if all(c["size"] == 1 for c in classes):
-        return _abelian_type(n, orders)
-    if any(o * 2 == n for o in orders):
-        return "Dih(%d)" % n
-    fp = {12: "A_4", 24: "S_4", 60: "A_5", 4: "Z_2 x Z_2"}
-    if contains_inversion:
-        half = n // 2
-        po = [c["element_order"] for c in classes if c["det"] == 1 for _ in range(c["size"])]
-        return "%s x Z_2" % ("Dih(%d)" % half if any(o * 2 == half for o in po) else fp[half])
-    return fp[n]
-
-
 # ---------------------------------------------------------------- finite records
 def _group_block(name, table, classes, irreps, elements):
     dets = [c["det"] for c in classes]
@@ -1107,6 +1045,7 @@ def _group_block(name, table, classes, irreps, elements):
             det_char = ir["id"]
             break
     fam = table["family"]
+    ident = identification(name)
     out = {
         "schoenflies": names.schoenflies_of(name),
         "hermann_mauguin": (hermann_mauguin_axial(fam["name"], fam["N"]) if fam
@@ -1115,7 +1054,7 @@ def _group_block(name, table, classes, irreps, elements):
         "order": table["order"],
         "type": ("I" if all(d == 1 for d in dets) else "II" if contains_inversion else "III"),
         "hk": _hk(table, classes, contains_inversion) or _null("not-defined-for-family"),
-        "abstract_type": _abstract_type(table, contains_inversion),
+        "abstract_type": abstract_types.abstract_type(ident["gap_smallgroup_id"]),
         "contains_inversion": contains_inversion,
         "contains_sigma_h": any(it["matrix"] == SIGMA_Z for it in elements["items"]),
         "principal_axis": [0, 0, 1] if fam else _null("not-defined-for-family"),
@@ -1129,7 +1068,7 @@ def _group_block(name, table, classes, irreps, elements):
         "crystallographic": all(it["order"] in (1, 2, 3, 4, 6) for it in elements["items"]),
         # center and commutator_subgroup: lattice_files.attach, from the subgroup lattice
     }
-    out.update(identification(name))
+    out.update(ident)
     return out
 
 

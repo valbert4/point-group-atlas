@@ -4145,7 +4145,7 @@ o3md = {
     },
     'group': {
         'G': 'double/2D8h#',
-        'abstract_type': 'Z_2 x (QD_32 : Z_2)',
+        'abstract_type': 'Z_2 x (Q_32 : Z_2)',
         'centralizer': {'normalizer_index': 32, 'symbol': "2C_i1'"},
         'cover_of': 'magnetic/D8h-1p#',
         'gap_smallgroup_id': [128, 2143],

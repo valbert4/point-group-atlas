@@ -638,7 +638,7 @@ o3m = {
     },
     'group': {
         'G': 'rotation/D8#',
-        'abstract_type': 'Dih(16) x Z_2',
+        'abstract_type': 'Z_2 x Dih(16)',
         'alternative_names': [{'source': 'ChenGuLiuWen2013', 'symbol': 'D_8 x Z_2^T'}],
         'centralizer': {'normalizer_index': 16, 'symbol': "C_2h1'"},
         'gap_smallgroup_id': [32, 39],

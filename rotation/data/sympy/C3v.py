@@ -1358,7 +1358,7 @@ o3t = {
         ]
     },
     'group': {
-        'abstract_type': 'Dih(6)',
+        'abstract_type': 'S_3',
         'allowed_properties': [
             {
                 'jahn': 'V',

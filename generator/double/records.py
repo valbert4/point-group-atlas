@@ -11,7 +11,7 @@ embedding where they are G's, and the geometry of every element and class (throu
 bits, its identification and its lattice; its representation data are G's and its half-integer
 data its preimage's, with the spinor irreps renamed (section 27).
 """
-from .. import names, serialize
+from .. import abstract_types, names, serialize
 from ..exact.cyclo import Cyc
 from ..tables import automorphisms as AU
 from ..tables import fusion, irrep_symbols
@@ -54,8 +54,8 @@ _IDS = None
 
 
 def identification(stem):
-    """GAP's IdGroup and StructureDescription of a preimage (generator/data/
-    double_identification.json, computed once by GAP from the multiplication tables)."""
+    """GAP's IdGroup of a preimage (generator/data/double_identification.json, computed once by
+    GAP from the multiplication tables)."""
     global _IDS
     if _IDS is None:
         _IDS = serialize.read_json(names.repository_path(names.DOUBLE_IDENTIFICATION_TABLE))
@@ -327,22 +327,6 @@ def embeddings_block(C, classes, info):
 
 
 # ---------------------------------------------------------------- the group block
-def o3_notation(sd):
-    """GAP's StructureDescription in the notation of Rotation's abstract_type: C_n -> Z_n, D_n
-    (order n) -> Dih(n), Q_n -> Q_n, SL(2,q) kept; the products x, : and . kept."""
-    import re
-    if sd.strip() == "1":
-        return "Z_1"
-
-    def tok(m):
-        name, n = m.group(1), m.group(2)
-        if name == "S" and n == "3":
-            return "Dih(6)"
-        return {"C": "Z_%s", "D": "Dih(%s)", "Q": "Q_%s", "QD": "QD_%s", "S": "S_%s",
-                "A": "A_%s"}[name] % n
-    return re.sub(r"\b(QD|C|D|Q|S|A)(\d+)\b", tok, sd)
-
-
 def _structure_node(C, lat, H, symbol_of):
     """The center or the commutator subgroup as a node of the record's lattice."""
     v = PL._view(C)
@@ -389,7 +373,7 @@ def group_block(C, lat, emb):
         ident = identification(C.name)
         hk = g0["hk"]
         out.update({
-            "abstract_type": o3_notation(ident["structure_description"]),
+            "abstract_type": abstract_types.abstract_type(ident["gap_smallgroup_id"]),
             "gap_smallgroup_id": ident["gap_smallgroup_id"],
             "su2_subgroup": pf["su2_subgroup"]["symbol"],
             "normalizer": normalizer, "centralizer": centralizer,

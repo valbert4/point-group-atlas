@@ -1297,7 +1297,7 @@ o3t := rec(
     ]
   ),
   ("group") := rec(
-    ("abstract_type") := "Dih(6)",
+    ("abstract_type") := "S_3",
     ("allowed_properties") := [
       rec(
         ("jahn") := "V",

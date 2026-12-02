@@ -54078,7 +54078,7 @@ o3t := rec(
     ]
   ),
   ("group") := rec(
-    ("abstract_type") := "A_5 x Z_2",
+    ("abstract_type") := "Z_2 x A_5",
     ("allowed_properties") := [],
     ("alternative_names") := [],
     ("altmann_T") := 75,
@@ -156622,7 +156622,7 @@ o3t := rec(
       rec(
         ("bases_location") := "data/subduction_unitary/Ih/Gu.json.gz",
         ("chain") := rec(
-          ("image") := rec( ("abstract_type") := "A_5 x Z_2" ),
+          ("image") := rec( ("abstract_type") := "Z_2 x A_5" ),
           ("kind") := "U(4) > O(4) > SO(4) > image",
           ("rule") := "Sym^v = sum over l of r^(v-l) H_l; the level is the product of the spin-1/2 irrep of SU(2) and its Galois twin, its matrices in SO(4): a matrix that turns two orthogonal planes by t1 and t2 gives H_l the character chi_(l/2)(t1 + t2) chi_(l/2)(t1 - t2), with t1 + t2 and t1 - t2 equal to w and w' up to sign at a rotation by w (w' = 3w at order 5, else w)"
         ),
@@ -157283,7 +157283,7 @@ o3t := rec(
         ("bases_location") := "data/subduction_unitary/Ih/Hu.json.gz",
         ("chain") := rec(
           ("image") := rec(
-            ("abstract_type") := "A_5 x Z_2",
+            ("abstract_type") := "Z_2 x A_5",
             ("o3_irrep") := rec( ("J") := 2, ("parity") := -1 )
           ),
           ("kind") := "U(5) > O(5) > O(3) > image",

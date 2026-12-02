@@ -8948,7 +8948,7 @@ o3t = {
         ]
     },
     'group': {
-        'abstract_type': 'S_4 x Z_2',
+        'abstract_type': 'Z_2 x S_4',
         'allowed_properties': [],
         'alternative_names': [],
         'altmann_T': 71,

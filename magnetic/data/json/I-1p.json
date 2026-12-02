@@ -52040,7 +52040,7 @@
   },
   "group": {
     "G": "rotation/I#",
-    "abstract_type": "A_5 x Z_2",
+    "abstract_type": "Z_2 x A_5",
     "alternative_names": [
       {
         "source": "ChenGuLiuWen2013",

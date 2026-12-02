@@ -2099,7 +2099,7 @@ o3md = {
     'group': {
         'G': 'double/2D4h#',
         'H': 'double/2C4h#',
-        'abstract_type': 'Dih(16) x Z_2',
+        'abstract_type': 'Z_2 x Dih(16)',
         'centralizer': {'normalizer_index': 16, 'symbol': "2C_i1'"},
         'cover_of': 'magnetic/D4h-C4h#',
         'gap_smallgroup_id': [32, 39],

@@ -1125,7 +1125,7 @@ o3md = <|
   |>,
   "group" -> <|
     "G" -> "double/2D4d#",
-    "abstract_type" -> "QD_32 : Z_2",
+    "abstract_type" -> "Q_32 : Z_2",
     "centralizer" -> <|"normalizer_index" -> 16, "symbol" -> "2C_i1'"|>,
     "cover_of" -> "magnetic/D4d-1p#",
     "gap_smallgroup_id" -> {64, 189},

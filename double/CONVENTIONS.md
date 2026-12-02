@@ -90,10 +90,7 @@ A record has these fields:
 
 A preimage adds these fields, as in section 2.2, computed in $`\mathsf{2G}`$:
 
-- `abstract_type`: GAP's `StructureDescription` in the notation of section 2.2, with `.` for an extension and
-  `=` between two names of one group. Here $`\mathsf{Q_{\mathnormal{n}}}`$ is the generalized quaternion group
-  of order $`n`$ and `SL(2,q)` the group of the $`2 \times 2`$ matrices of determinant 1 over the field of $`q`$
-  elements.
+- `abstract_type`: GAP's description of the group of its `gap_smallgroup_id`, in the letters of section 2.2.
 - `gap_smallgroup_id`: GAP's `IdGroup` of its table.
 - `su2_subgroup`: $`\mathsf{2G} \cap \mathsf{SU(2)}`$, in place of `rotation_subgroup` (`"2C_3"` for `2C3v`).
 - `hk`, `product_form`, `center` and `commutator_subgroup`.
@@ -997,7 +994,7 @@ This index lists the common notation of the documents and selected symbols of th
 | primary | the degrees of the primary invariants, a homogeneous system of parameters | 26.4 |
 | $`\psi`$ | the azimuth of an element of an atom of the class space, $`\mathsfit{\sigma_v}(\psi)`$ or $`\mathsfit{C_2'}(\psi)`$ | 0.2 |
 | $`\mathsfit{Q}`$ | an element of $`\mathsf{O(3)}`$, the placement of an object, with $`\mathsf{G}\mathsfit{Q}`$ its coset and with its lifts placing the object in $`\mathsf{Pin^{-}(3)}`$ | 21.3 |
-| $`\mathsf{Q_{\mathnormal{n}}}`$ | the generalized quaternion group of order $`n`$ | 20.4 |
+| $`\mathsf{Q_{\mathnormal{n}}}`$ | the generalized quaternion group of order $`n`$ | 2 |
 | $`q`$ | the exponent in $`\chi(\mathsfit{g}_p) = \zeta_{N_p}^q`$ (a least residue modulo $`N_p`$), or the residue modulo $`K`$ in $`n_K(J, q)`$ | 6 |
 | $`q_m`$ | the integer coefficients of a vector stored with a common factor | 14 |
 | $`\mathsfit{R}`$ | the rotation part $`(\det \mathsfit{g})\,\mathsfit{g}`$ of an element $`\mathsfit{g}`$ | 4 |
@@ -1020,7 +1017,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsfit{\sigma_v}`$ | a vertical mirror, in the class of $`\mathsfit{\sigma_v}(0)`$ | 5 |
 | $`\mathsfit{\sigma_v}(\psi)`$ | the mirror in the vertical plane at the azimuth $`\psi`$ (the $`xz`$ plane for $`\psi = 0`$) | 16 |
 | size | the number of elements of a class | 0.1 |
-| $`\mathsf{SL}(2,\mathnormal{q})`$ | the group of the $`2 \times 2`$ matrices of determinant 1 over the field of $`q`$ elements | 20.4 |
+| $`\mathsf{SL}(2,\mathnormal{q})`$ | the group of the $`2 \times 2`$ matrices of determinant 1 over the field of $`q`$ elements | 2 |
 | $`\mathsfit{S_{\mathnormal{n}}^{\mathnormal{k}}}`$ | the rotoreflection: $`\mathsfit{C_{\mathnormal{n}}^{\mathnormal{k}}}`$ and the reflection in the plane normal to its axis ($`k`$ odd) | 5 |
 | $`\mathsf{SO(3)}`$ | the group of all rotations, with $`\mathsf{SO(2)}`$ the rotations about one axis and $`\mathsf{SO(\mathnormal{N})}`$ the rotations of $`N`$ dimensions | 3 |
 | $`\mathsf{Spin(3)}`$ | the spin group in three dimensions, another name of $`\mathsf{SU(2)}`$ | 29 |

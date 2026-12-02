@@ -4985,7 +4985,7 @@ o3t = {
         ]
     },
     'group': {
-        'abstract_type': 'Dih(12) x Z_2',
+        'abstract_type': 'Z_2 x Z_2 x S_3',
         'allowed_properties': [
             {
                 'jahn': 'e[V2]V',

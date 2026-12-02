@@ -1215,7 +1215,7 @@ o3md = {
     'group': {
         'G': 'double/2D3d#',
         'H': 'double/2S6#',
-        'abstract_type': 'Dih(12) x Z_2',
+        'abstract_type': 'Z_2 x Z_2 x S_3',
         'centralizer': {'normalizer_index': 12, 'symbol': "2C_i1'"},
         'cover_of': 'magnetic/D3d-S6#',
         'gap_smallgroup_id': [24, 14],

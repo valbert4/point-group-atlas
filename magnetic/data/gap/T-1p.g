@@ -252,7 +252,7 @@ o3m := rec(
   ),
   ("group") := rec(
     ("G") := "rotation/T#",
-    ("abstract_type") := "A_4 x Z_2",
+    ("abstract_type") := "Z_2 x A_4",
     ("alternative_names") := [ rec( ("source") := "ChenGuLiuWen2013", ("symbol") := "T x Z_2^T" ) ],
     ("centralizer") := rec( ("normalizer_index") := 24, ("symbol") := "C_i1'" ),
     ("gap_smallgroup_id") := [ 24, 13 ],

@@ -3156,7 +3156,7 @@ o3md := rec(
   ("group") := rec(
     ("G") := "double/2D5d#",
     ("H") := "double/2S10#",
-    ("abstract_type") := "Dih(20) x Z_2",
+    ("abstract_type") := "Z_2 x Z_2 x Dih(10)",
     ("centralizer") := rec( ("normalizer_index") := 20, ("symbol") := "2C_i1'" ),
     ("cover_of") := "magnetic/D5d-S10#",
     ("gap_smallgroup_id") := [ 40, 13 ],

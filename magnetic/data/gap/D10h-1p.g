@@ -3290,7 +3290,7 @@ o3m := rec(
   ),
   ("group") := rec(
     ("G") := "rotation/D10h#",
-    ("abstract_type") := "Dih(20) x Z_2 x Z_2",
+    ("abstract_type") := "Z_2 x Z_2 x Z_2 x Dih(10)",
     ("alternative_names") := [ rec( ("source") := "ChenGuLiuWen2013", ("symbol") := "D_10h x Z_2^T" ) ],
     ("centralizer") := rec( ("normalizer_index") := 20, ("symbol") := "C_2h1'" ),
     ("gap_smallgroup_id") := [ 80, 51 ],

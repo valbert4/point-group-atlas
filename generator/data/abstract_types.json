@@ -1,0 +1,1302 @@
+{
+  "abstract_types": [
+    {
+      "abstract_type": "Z_1",
+      "gap_smallgroup_id": [
+        1,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_2",
+      "gap_smallgroup_id": [
+        2,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_3",
+      "gap_smallgroup_id": [
+        3,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_4",
+      "gap_smallgroup_id": [
+        4,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_2",
+      "gap_smallgroup_id": [
+        4,
+        2
+      ]
+    },
+    {
+      "abstract_type": "Z_5",
+      "gap_smallgroup_id": [
+        5,
+        1
+      ]
+    },
+    {
+      "abstract_type": "S_3",
+      "gap_smallgroup_id": [
+        6,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_6",
+      "gap_smallgroup_id": [
+        6,
+        2
+      ]
+    },
+    {
+      "abstract_type": "Z_7",
+      "gap_smallgroup_id": [
+        7,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_8",
+      "gap_smallgroup_id": [
+        8,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_4 x Z_2",
+      "gap_smallgroup_id": [
+        8,
+        2
+      ]
+    },
+    {
+      "abstract_type": "Dih(8)",
+      "gap_smallgroup_id": [
+        8,
+        3
+      ]
+    },
+    {
+      "abstract_type": "Q_8",
+      "gap_smallgroup_id": [
+        8,
+        4
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_2 x Z_2",
+      "gap_smallgroup_id": [
+        8,
+        5
+      ]
+    },
+    {
+      "abstract_type": "Z_9",
+      "gap_smallgroup_id": [
+        9,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Dih(10)",
+      "gap_smallgroup_id": [
+        10,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_10",
+      "gap_smallgroup_id": [
+        10,
+        2
+      ]
+    },
+    {
+      "abstract_type": "Z_11",
+      "gap_smallgroup_id": [
+        11,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_3 : Z_4",
+      "gap_smallgroup_id": [
+        12,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_12",
+      "gap_smallgroup_id": [
+        12,
+        2
+      ]
+    },
+    {
+      "abstract_type": "A_4",
+      "gap_smallgroup_id": [
+        12,
+        3
+      ]
+    },
+    {
+      "abstract_type": "Dih(12)",
+      "gap_smallgroup_id": [
+        12,
+        4
+      ]
+    },
+    {
+      "abstract_type": "Z_6 x Z_2",
+      "gap_smallgroup_id": [
+        12,
+        5
+      ]
+    },
+    {
+      "abstract_type": "Dih(14)",
+      "gap_smallgroup_id": [
+        14,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_14",
+      "gap_smallgroup_id": [
+        14,
+        2
+      ]
+    },
+    {
+      "abstract_type": "Z_16",
+      "gap_smallgroup_id": [
+        16,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_8 x Z_2",
+      "gap_smallgroup_id": [
+        16,
+        5
+      ]
+    },
+    {
+      "abstract_type": "Dih(16)",
+      "gap_smallgroup_id": [
+        16,
+        7
+      ]
+    },
+    {
+      "abstract_type": "QD_16",
+      "gap_smallgroup_id": [
+        16,
+        8
+      ]
+    },
+    {
+      "abstract_type": "Q_16",
+      "gap_smallgroup_id": [
+        16,
+        9
+      ]
+    },
+    {
+      "abstract_type": "Z_4 x Z_2 x Z_2",
+      "gap_smallgroup_id": [
+        16,
+        10
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Dih(8)",
+      "gap_smallgroup_id": [
+        16,
+        11
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Q_8",
+      "gap_smallgroup_id": [
+        16,
+        12
+      ]
+    },
+    {
+      "abstract_type": "(Z_4 x Z_2) : Z_2",
+      "gap_smallgroup_id": [
+        16,
+        13
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_2 x Z_2 x Z_2",
+      "gap_smallgroup_id": [
+        16,
+        14
+      ]
+    },
+    {
+      "abstract_type": "Dih(18)",
+      "gap_smallgroup_id": [
+        18,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_18",
+      "gap_smallgroup_id": [
+        18,
+        2
+      ]
+    },
+    {
+      "abstract_type": "Z_5 : Z_4",
+      "gap_smallgroup_id": [
+        20,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_20",
+      "gap_smallgroup_id": [
+        20,
+        2
+      ]
+    },
+    {
+      "abstract_type": "Dih(20)",
+      "gap_smallgroup_id": [
+        20,
+        4
+      ]
+    },
+    {
+      "abstract_type": "Z_10 x Z_2",
+      "gap_smallgroup_id": [
+        20,
+        5
+      ]
+    },
+    {
+      "abstract_type": "Dih(22)",
+      "gap_smallgroup_id": [
+        22,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_22",
+      "gap_smallgroup_id": [
+        22,
+        2
+      ]
+    },
+    {
+      "abstract_type": "Z_24",
+      "gap_smallgroup_id": [
+        24,
+        2
+      ]
+    },
+    {
+      "abstract_type": "SL(2,3)",
+      "gap_smallgroup_id": [
+        24,
+        3
+      ]
+    },
+    {
+      "abstract_type": "Z_3 : Q_8",
+      "gap_smallgroup_id": [
+        24,
+        4
+      ]
+    },
+    {
+      "abstract_type": "Z_4 x S_3",
+      "gap_smallgroup_id": [
+        24,
+        5
+      ]
+    },
+    {
+      "abstract_type": "Dih(24)",
+      "gap_smallgroup_id": [
+        24,
+        6
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x (Z_3 : Z_4)",
+      "gap_smallgroup_id": [
+        24,
+        7
+      ]
+    },
+    {
+      "abstract_type": "(Z_6 x Z_2) : Z_2",
+      "gap_smallgroup_id": [
+        24,
+        8
+      ]
+    },
+    {
+      "abstract_type": "Z_12 x Z_2",
+      "gap_smallgroup_id": [
+        24,
+        9
+      ]
+    },
+    {
+      "abstract_type": "S_4",
+      "gap_smallgroup_id": [
+        24,
+        12
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x A_4",
+      "gap_smallgroup_id": [
+        24,
+        13
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_2 x S_3",
+      "gap_smallgroup_id": [
+        24,
+        14
+      ]
+    },
+    {
+      "abstract_type": "Z_6 x Z_2 x Z_2",
+      "gap_smallgroup_id": [
+        24,
+        15
+      ]
+    },
+    {
+      "abstract_type": "Z_7 : Z_4",
+      "gap_smallgroup_id": [
+        28,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_28",
+      "gap_smallgroup_id": [
+        28,
+        2
+      ]
+    },
+    {
+      "abstract_type": "Dih(28)",
+      "gap_smallgroup_id": [
+        28,
+        3
+      ]
+    },
+    {
+      "abstract_type": "Z_14 x Z_2",
+      "gap_smallgroup_id": [
+        28,
+        4
+      ]
+    },
+    {
+      "abstract_type": "Z_32",
+      "gap_smallgroup_id": [
+        32,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_16 x Z_2",
+      "gap_smallgroup_id": [
+        32,
+        16
+      ]
+    },
+    {
+      "abstract_type": "Dih(32)",
+      "gap_smallgroup_id": [
+        32,
+        18
+      ]
+    },
+    {
+      "abstract_type": "QD_32",
+      "gap_smallgroup_id": [
+        32,
+        19
+      ]
+    },
+    {
+      "abstract_type": "Q_32",
+      "gap_smallgroup_id": [
+        32,
+        20
+      ]
+    },
+    {
+      "abstract_type": "Z_8 x Z_2 x Z_2",
+      "gap_smallgroup_id": [
+        32,
+        36
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Dih(16)",
+      "gap_smallgroup_id": [
+        32,
+        39
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x QD_16",
+      "gap_smallgroup_id": [
+        32,
+        40
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Q_16",
+      "gap_smallgroup_id": [
+        32,
+        41
+      ]
+    },
+    {
+      "abstract_type": "(Z_8 x Z_2) : Z_2",
+      "gap_smallgroup_id": [
+        32,
+        42
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_2 x Dih(8)",
+      "gap_smallgroup_id": [
+        32,
+        46
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x ((Z_4 x Z_2) : Z_2)",
+      "gap_smallgroup_id": [
+        32,
+        48
+      ]
+    },
+    {
+      "abstract_type": "Z_9 : Z_4",
+      "gap_smallgroup_id": [
+        36,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_36",
+      "gap_smallgroup_id": [
+        36,
+        2
+      ]
+    },
+    {
+      "abstract_type": "Dih(36)",
+      "gap_smallgroup_id": [
+        36,
+        4
+      ]
+    },
+    {
+      "abstract_type": "Z_18 x Z_2",
+      "gap_smallgroup_id": [
+        36,
+        5
+      ]
+    },
+    {
+      "abstract_type": "Z_40",
+      "gap_smallgroup_id": [
+        40,
+        2
+      ]
+    },
+    {
+      "abstract_type": "Z_5 : Q_8",
+      "gap_smallgroup_id": [
+        40,
+        4
+      ]
+    },
+    {
+      "abstract_type": "Z_4 x Dih(10)",
+      "gap_smallgroup_id": [
+        40,
+        5
+      ]
+    },
+    {
+      "abstract_type": "Dih(40)",
+      "gap_smallgroup_id": [
+        40,
+        6
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x (Z_5 : Z_4)",
+      "gap_smallgroup_id": [
+        40,
+        7
+      ]
+    },
+    {
+      "abstract_type": "(Z_10 x Z_2) : Z_2",
+      "gap_smallgroup_id": [
+        40,
+        8
+      ]
+    },
+    {
+      "abstract_type": "Z_20 x Z_2",
+      "gap_smallgroup_id": [
+        40,
+        9
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_2 x Dih(10)",
+      "gap_smallgroup_id": [
+        40,
+        13
+      ]
+    },
+    {
+      "abstract_type": "Z_10 x Z_2 x Z_2",
+      "gap_smallgroup_id": [
+        40,
+        14
+      ]
+    },
+    {
+      "abstract_type": "Z_11 : Z_4",
+      "gap_smallgroup_id": [
+        44,
+        1
+      ]
+    },
+    {
+      "abstract_type": "Z_44",
+      "gap_smallgroup_id": [
+        44,
+        2
+      ]
+    },
+    {
+      "abstract_type": "Dih(44)",
+      "gap_smallgroup_id": [
+        44,
+        3
+      ]
+    },
+    {
+      "abstract_type": "Z_22 x Z_2",
+      "gap_smallgroup_id": [
+        44,
+        4
+      ]
+    },
+    {
+      "abstract_type": "Z_48",
+      "gap_smallgroup_id": [
+        48,
+        2
+      ]
+    },
+    {
+      "abstract_type": "Z_24 : Z_2",
+      "gap_smallgroup_id": [
+        48,
+        6
+      ]
+    },
+    {
+      "abstract_type": "Dih(48)",
+      "gap_smallgroup_id": [
+        48,
+        7
+      ]
+    },
+    {
+      "abstract_type": "Z_3 : Q_16",
+      "gap_smallgroup_id": [
+        48,
+        8
+      ]
+    },
+    {
+      "abstract_type": "Z_24 x Z_2",
+      "gap_smallgroup_id": [
+        48,
+        23
+      ]
+    },
+    {
+      "abstract_type": "Z_2 . S_4 = SL(2,3) . Z_2",
+      "gap_smallgroup_id": [
+        48,
+        28
+      ]
+    },
+    {
+      "abstract_type": "GL(2,3)",
+      "gap_smallgroup_id": [
+        48,
+        29
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x SL(2,3)",
+      "gap_smallgroup_id": [
+        48,
+        32
+      ]
+    },
+    {
+      "abstract_type": "((Z_4 x Z_2) : Z_2) : Z_3",
+      "gap_smallgroup_id": [
+        48,
+        33
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x (Z_3 : Q_8)",
+      "gap_smallgroup_id": [
+        48,
+        34
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_4 x S_3",
+      "gap_smallgroup_id": [
+        48,
+        35
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Dih(24)",
+      "gap_smallgroup_id": [
+        48,
+        36
+      ]
+    },
+    {
+      "abstract_type": "(Z_12 x Z_2) : Z_2",
+      "gap_smallgroup_id": [
+        48,
+        37
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x ((Z_6 x Z_2) : Z_2)",
+      "gap_smallgroup_id": [
+        48,
+        43
+      ]
+    },
+    {
+      "abstract_type": "Z_12 x Z_2 x Z_2",
+      "gap_smallgroup_id": [
+        48,
+        44
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x S_4",
+      "gap_smallgroup_id": [
+        48,
+        48
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_2 x A_4",
+      "gap_smallgroup_id": [
+        48,
+        49
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_2 x Z_2 x S_3",
+      "gap_smallgroup_id": [
+        48,
+        51
+      ]
+    },
+    {
+      "abstract_type": "Z_7 : Q_8",
+      "gap_smallgroup_id": [
+        56,
+        3
+      ]
+    },
+    {
+      "abstract_type": "Z_4 x Dih(14)",
+      "gap_smallgroup_id": [
+        56,
+        4
+      ]
+    },
+    {
+      "abstract_type": "Dih(56)",
+      "gap_smallgroup_id": [
+        56,
+        5
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x (Z_7 : Z_4)",
+      "gap_smallgroup_id": [
+        56,
+        6
+      ]
+    },
+    {
+      "abstract_type": "(Z_14 x Z_2) : Z_2",
+      "gap_smallgroup_id": [
+        56,
+        7
+      ]
+    },
+    {
+      "abstract_type": "Z_28 x Z_2",
+      "gap_smallgroup_id": [
+        56,
+        8
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_2 x Dih(14)",
+      "gap_smallgroup_id": [
+        56,
+        12
+      ]
+    },
+    {
+      "abstract_type": "A_5",
+      "gap_smallgroup_id": [
+        60,
+        5
+      ]
+    },
+    {
+      "abstract_type": "Z_32 x Z_2",
+      "gap_smallgroup_id": [
+        64,
+        50
+      ]
+    },
+    {
+      "abstract_type": "Dih(64)",
+      "gap_smallgroup_id": [
+        64,
+        52
+      ]
+    },
+    {
+      "abstract_type": "QD_64",
+      "gap_smallgroup_id": [
+        64,
+        53
+      ]
+    },
+    {
+      "abstract_type": "Q_64",
+      "gap_smallgroup_id": [
+        64,
+        54
+      ]
+    },
+    {
+      "abstract_type": "Z_16 x Z_2 x Z_2",
+      "gap_smallgroup_id": [
+        64,
+        183
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Dih(32)",
+      "gap_smallgroup_id": [
+        64,
+        186
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x QD_32",
+      "gap_smallgroup_id": [
+        64,
+        187
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Q_32",
+      "gap_smallgroup_id": [
+        64,
+        188
+      ]
+    },
+    {
+      "abstract_type": "Q_32 : Z_2",
+      "gap_smallgroup_id": [
+        64,
+        189
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_2 x Dih(16)",
+      "gap_smallgroup_id": [
+        64,
+        250
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x ((Z_8 x Z_2) : Z_2)",
+      "gap_smallgroup_id": [
+        64,
+        253
+      ]
+    },
+    {
+      "abstract_type": "Z_9 : Q_8",
+      "gap_smallgroup_id": [
+        72,
+        4
+      ]
+    },
+    {
+      "abstract_type": "Z_4 x Dih(18)",
+      "gap_smallgroup_id": [
+        72,
+        5
+      ]
+    },
+    {
+      "abstract_type": "Dih(72)",
+      "gap_smallgroup_id": [
+        72,
+        6
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x (Z_9 : Z_4)",
+      "gap_smallgroup_id": [
+        72,
+        7
+      ]
+    },
+    {
+      "abstract_type": "(Z_18 x Z_2) : Z_2",
+      "gap_smallgroup_id": [
+        72,
+        8
+      ]
+    },
+    {
+      "abstract_type": "Z_36 x Z_2",
+      "gap_smallgroup_id": [
+        72,
+        9
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_2 x Dih(18)",
+      "gap_smallgroup_id": [
+        72,
+        17
+      ]
+    },
+    {
+      "abstract_type": "Z_40 : Z_2",
+      "gap_smallgroup_id": [
+        80,
+        6
+      ]
+    },
+    {
+      "abstract_type": "Dih(80)",
+      "gap_smallgroup_id": [
+        80,
+        7
+      ]
+    },
+    {
+      "abstract_type": "Z_5 : Q_16",
+      "gap_smallgroup_id": [
+        80,
+        8
+      ]
+    },
+    {
+      "abstract_type": "Z_40 x Z_2",
+      "gap_smallgroup_id": [
+        80,
+        23
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x (Z_5 : Q_8)",
+      "gap_smallgroup_id": [
+        80,
+        35
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_4 x Dih(10)",
+      "gap_smallgroup_id": [
+        80,
+        36
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Dih(40)",
+      "gap_smallgroup_id": [
+        80,
+        37
+      ]
+    },
+    {
+      "abstract_type": "(Z_20 x Z_2) : Z_2",
+      "gap_smallgroup_id": [
+        80,
+        38
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x ((Z_10 x Z_2) : Z_2)",
+      "gap_smallgroup_id": [
+        80,
+        44
+      ]
+    },
+    {
+      "abstract_type": "Z_20 x Z_2 x Z_2",
+      "gap_smallgroup_id": [
+        80,
+        45
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_2 x Z_2 x Dih(10)",
+      "gap_smallgroup_id": [
+        80,
+        51
+      ]
+    },
+    {
+      "abstract_type": "Z_11 : Q_8",
+      "gap_smallgroup_id": [
+        88,
+        3
+      ]
+    },
+    {
+      "abstract_type": "Z_4 x Dih(22)",
+      "gap_smallgroup_id": [
+        88,
+        4
+      ]
+    },
+    {
+      "abstract_type": "Dih(88)",
+      "gap_smallgroup_id": [
+        88,
+        5
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x (Z_11 : Z_4)",
+      "gap_smallgroup_id": [
+        88,
+        6
+      ]
+    },
+    {
+      "abstract_type": "(Z_22 x Z_2) : Z_2",
+      "gap_smallgroup_id": [
+        88,
+        7
+      ]
+    },
+    {
+      "abstract_type": "Z_44 x Z_2",
+      "gap_smallgroup_id": [
+        88,
+        8
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_2 x Dih(22)",
+      "gap_smallgroup_id": [
+        88,
+        11
+      ]
+    },
+    {
+      "abstract_type": "Dih(96)",
+      "gap_smallgroup_id": [
+        96,
+        6
+      ]
+    },
+    {
+      "abstract_type": "Z_3 : QD_32",
+      "gap_smallgroup_id": [
+        96,
+        7
+      ]
+    },
+    {
+      "abstract_type": "Z_3 : Q_32",
+      "gap_smallgroup_id": [
+        96,
+        8
+      ]
+    },
+    {
+      "abstract_type": "Z_48 x Z_2",
+      "gap_smallgroup_id": [
+        96,
+        59
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x (Z_24 : Z_2)",
+      "gap_smallgroup_id": [
+        96,
+        109
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Dih(48)",
+      "gap_smallgroup_id": [
+        96,
+        110
+      ]
+    },
+    {
+      "abstract_type": "Z_3 : ((Z_8 x Z_2) : Z_2)",
+      "gap_smallgroup_id": [
+        96,
+        111
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x (Z_3 : Q_16)",
+      "gap_smallgroup_id": [
+        96,
+        112
+      ]
+    },
+    {
+      "abstract_type": "Z_24 x Z_2 x Z_2",
+      "gap_smallgroup_id": [
+        96,
+        176
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x (Z_2 . S_4 = SL(2,3) . Z_2)",
+      "gap_smallgroup_id": [
+        96,
+        188
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x GL(2,3)",
+      "gap_smallgroup_id": [
+        96,
+        189
+      ]
+    },
+    {
+      "abstract_type": "((Z_4 x Z_2) : Z_2) : S_3",
+      "gap_smallgroup_id": [
+        96,
+        192
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x (((Z_4 x Z_2) : Z_2) : Z_3)",
+      "gap_smallgroup_id": [
+        96,
+        200
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_2 x Dih(24)",
+      "gap_smallgroup_id": [
+        96,
+        207
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x ((Z_12 x Z_2) : Z_2)",
+      "gap_smallgroup_id": [
+        96,
+        208
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_2 x S_4",
+      "gap_smallgroup_id": [
+        96,
+        226
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_4 x Dih(14)",
+      "gap_smallgroup_id": [
+        112,
+        28
+      ]
+    },
+    {
+      "abstract_type": "Z_7 : ((Z_4 x Z_2) : Z_2)",
+      "gap_smallgroup_id": [
+        112,
+        30
+      ]
+    },
+    {
+      "abstract_type": "SL(2,5)",
+      "gap_smallgroup_id": [
+        120,
+        5
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x A_5",
+      "gap_smallgroup_id": [
+        120,
+        35
+      ]
+    },
+    {
+      "abstract_type": "Q_64 : Z_2",
+      "gap_smallgroup_id": [
+        128,
+        994
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x (Q_32 : Z_2)",
+      "gap_smallgroup_id": [
+        128,
+        2143
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_4 x Dih(18)",
+      "gap_smallgroup_id": [
+        144,
+        38
+      ]
+    },
+    {
+      "abstract_type": "Z_9 : ((Z_4 x Z_2) : Z_2)",
+      "gap_smallgroup_id": [
+        144,
+        40
+      ]
+    },
+    {
+      "abstract_type": "Z_5 : ((Z_8 x Z_2) : Z_2)",
+      "gap_smallgroup_id": [
+        160,
+        125
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x ((Z_20 x Z_2) : Z_2)",
+      "gap_smallgroup_id": [
+        160,
+        216
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_4 x Dih(22)",
+      "gap_smallgroup_id": [
+        176,
+        28
+      ]
+    },
+    {
+      "abstract_type": "Z_11 : ((Z_4 x Z_2) : Z_2)",
+      "gap_smallgroup_id": [
+        176,
+        30
+      ]
+    },
+    {
+      "abstract_type": "Z_3 : (QD_32 : Z_2)",
+      "gap_smallgroup_id": [
+        192,
+        463
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x (Z_3 : ((Z_8 x Z_2) : Z_2))",
+      "gap_smallgroup_id": [
+        192,
+        1300
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x (((Z_4 x Z_2) : Z_2) : S_3)",
+      "gap_smallgroup_id": [
+        192,
+        1480
+      ]
+    },
+    {
+      "abstract_type": "SL(2,5) : Z_2",
+      "gap_smallgroup_id": [
+        240,
+        93
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x SL(2,5)",
+      "gap_smallgroup_id": [
+        240,
+        94
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x Z_2 x A_5",
+      "gap_smallgroup_id": [
+        240,
+        190
+      ]
+    },
+    {
+      "abstract_type": "Z_2 x (SL(2,5) : Z_2)",
+      "gap_smallgroup_id": [
+        480,
+        955
+      ]
+    }
+  ],
+  "command": "StructureDescription(SmallGroup(o, n))",
+  "gap_version": "4.15.1",
+  "letters": "GAP's Cm, Dm, Qm, QDm, Am, Sm and 1 written Z_m, Dih(m), Q_m, QD_m, A_m, S_m and Z_1, every other character kept"
+}

@@ -1150,7 +1150,7 @@
   "group": {
     "G": "double/2D2h#",
     "H": "double/2C2h#",
-    "abstract_type": "Dih(8) x Z_2",
+    "abstract_type": "Z_2 x Dih(8)",
     "centralizer": {
       "normalizer_index": 8,
       "symbol": "2C_i1'"

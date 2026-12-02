@@ -1836,7 +1836,7 @@
   },
   "group": {
     "G": "rotation/D5h#",
-    "abstract_type": "Dih(20) x Z_2",
+    "abstract_type": "Z_2 x Z_2 x Dih(10)",
     "alternative_names": [
       {
         "source": "ChenGuLiuWen2013",

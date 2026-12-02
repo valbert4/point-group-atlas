@@ -1420,7 +1420,7 @@ o3m = <|
   |>,
   "group" -> <|
     "G" -> "rotation/D7h#",
-    "abstract_type" -> "Dih(28) x Z_2",
+    "abstract_type" -> "Z_2 x Z_2 x Dih(14)",
     "alternative_names" -> {<|"source" -> "ChenGuLiuWen2013", "symbol" -> "D_7h x Z_2^T"|>},
     "centralizer" -> <|"normalizer_index" -> 14, "symbol" -> "C_2h1'"|>,
     "gap_smallgroup_id" -> {56, 12},

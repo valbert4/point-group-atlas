@@ -166,6 +166,7 @@ SMALLGROUP_IDS_TABLE = "generator/data/smallgroup_ids.json"
 DOUBLE_IDENTIFICATION_TABLE = "generator/data/double_identification.json"
 MAGNETIC_IDENTIFICATION_TABLE = "generator/data/magnetic_identification.json"
 MAGNETIC_DOUBLE_IDENTIFICATION_TABLE = "generator/data/magnetic_double_identification.json"
+ABSTRACT_TYPES_TABLE = "generator/data/abstract_types.json"
 IRREP_SYMBOLS_TABLE = "generator/data/irrep_symbols.json"
 MULTIPLIER_AUTOMORPHISMS_TABLE = "generator/data/multiplier_automorphisms.json"
 

@@ -1381,7 +1381,7 @@ o3t = <|
     }
   |>,
   "group" -> <|
-    "abstract_type" -> "Dih(6)",
+    "abstract_type" -> "S_3",
     "allowed_properties" -> {
       <|"jahn" -> "e[V2]", "properties" -> {"optical activity"}, "spaces" -> {"axial-2"}|>,
       <|

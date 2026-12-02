@@ -26246,7 +26246,7 @@ o3m = {
     },
     'group': {
         'G': 'rotation/Ih#',
-        'abstract_type': 'A_5 x Z_2 x Z_2',
+        'abstract_type': 'Z_2 x Z_2 x A_5',
         'alternative_names': [{'source': 'ChenGuLiuWen2013', 'symbol': 'I_h x Z_2^T'}],
         'centralizer': {'normalizer_index': 60, 'symbol': "C_i1'"},
         'gap_smallgroup_id': [240, 190],

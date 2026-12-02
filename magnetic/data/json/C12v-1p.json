@@ -2074,7 +2074,7 @@
   },
   "group": {
     "G": "rotation/C12v#",
-    "abstract_type": "Dih(24) x Z_2",
+    "abstract_type": "Z_2 x Dih(24)",
     "alternative_names": [
       {
         "source": "ChenGuLiuWen2013",

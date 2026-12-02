@@ -67382,7 +67382,7 @@ o3t = <|
     }
   |>,
   "group" -> <|
-    "abstract_type" -> "A_5 x Z_2",
+    "abstract_type" -> "Z_2 x A_5",
     "allowed_properties" -> {},
     "alternative_names" -> {},
     "altmann_T" -> 75,
@@ -176836,7 +176836,7 @@ o3t = <|
       <|
         "bases_location" -> "data/subduction_unitary/Ih/Gu.json.gz",
         "chain" -> <|
-          "image" -> <|"abstract_type" -> "A_5 x Z_2"|>,
+          "image" -> <|"abstract_type" -> "Z_2 x A_5"|>,
           "kind" -> "U(4) > O(4) > SO(4) > image",
           "rule" -> "Sym^v = sum over l of r^(v-l) H_l; the level is the product of the spin-1/2 irrep of SU(2) and its Galois twin, its matrices in SO(4): a matrix that turns two orthogonal planes by t1 and t2 gives H_l the character chi_(l/2)(t1 + t2) chi_(l/2)(t1 - t2), with t1 + t2 and t1 - t2 equal to w and w' up to sign at a rotation by w (w' = 3w at order 5, else w)"
         |>,
@@ -177496,7 +177496,7 @@ o3t = <|
       <|
         "bases_location" -> "data/subduction_unitary/Ih/Hu.json.gz",
         "chain" -> <|
-          "image" -> <|"abstract_type" -> "A_5 x Z_2", "o3_irrep" -> <|"J" -> 2, "parity" -> -1|>|>,
+          "image" -> <|"abstract_type" -> "Z_2 x A_5", "o3_irrep" -> <|"J" -> 2, "parity" -> -1|>|>,
           "kind" -> "U(5) > O(5) > O(3) > image",
           "rule" -> "Sym^v = sum over l of r^(v-l) H_l; the level is D^(2,p) restricted, and H_l, the harmonic polynomials of degree l in five variables, restricts to O(3) as the D^(L,p^l) with L = 2k, 2k-2, 2k-3, ..., k for k = l, l-3, l-6, ... >= 0"
         |>,

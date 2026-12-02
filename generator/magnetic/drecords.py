@@ -18,7 +18,7 @@ lattice by M's and, for each node of M's, the node of 2M's lattice that holds it
 import itertools
 import os
 
-from .. import names, serialize
+from .. import abstract_types, names, serialize
 from ..exact.cyclo import Cyc
 from . import pointer
 from . import clebsch_gordan as CGM
@@ -37,52 +37,11 @@ def _null(reason):
     return {"reason": reason, "value": None}
 
 
-_OLDER = {}
-
-
-def _resolved(value):
-    """A value of a record, or the value that a pointer of it names."""
-    if isinstance(value, str) and "#/" in value:
-        cat, rest = value.split("/", 1)
-        stem, path = rest.split("#", 1)
-        node = serialize.read_json(names.catalogue_path(cat, "%s/%s.json" % (names.RECORDS_DIR, stem)))
-        for tok in [x for x in path.split("/") if x]:
-            node = node[int(tok)] if isinstance(node, list) else node[tok]
-        return node
-    return value
-
-
-def older_abstract_types():
-    """{GAP identifier: abstract_type} of the finite records of volumes I to III, read once from their records (one string
-    for each identifier there, or this raises)."""
-    if not _OLDER:
-        found = {}
-        for cat in ("rotation", "double", "magnetic"):
-            folder = names.catalogue_path(cat, names.RECORDS_DIR)
-            for f in sorted(os.listdir(folder)):
-                g = serialize.read_json(os.path.join(folder, f)).get("group", {})
-                gid, at = _resolved(g.get("gap_smallgroup_id")), _resolved(g.get("abstract_type"))
-                if isinstance(gid, list) and isinstance(at, str):
-                    found.setdefault(tuple(gid), set()).add(at)
-        two = {k: v for k, v in found.items() if len(v) > 1}
-        if two:
-            raise AssertionError("volumes I to III write these identifiers two ways: %s" % two)
-        _OLDER.update({k: v.pop() for k, v in found.items()})
-    return _OLDER
-
-
 def abstract_type_of(stem):
-    """The abstract_type of the finite preimage `stem` (section 40.5): the string of volumes I to III where they hold a
-    group of its identifier; otherwise GAP's description (generator/data/magnetic_double_identification.json) of the
-    first preimage of that identifier in the order of the catalogue, so that every record of one identifier has one
-    string."""
-    from ..double.records import o3_notation
-    gid = tuple(_IDS[stem]["gap_smallgroup_id"])
-    older = older_abstract_types()
-    if gid in older:
-        return older[gid]
-    first = next(s for s in names.catalogue_names() if s in _IDS and tuple(_IDS[s]["gap_smallgroup_id"]) == gid)
-    return o3_notation(_IDS[first]["structure_description"])
+    """The abstract_type of the finite preimage `stem` (section 40.5): GAP's description of its identifier
+    (generator/data/magnetic_double_identification.json) in the letters of rotation/CONVENTIONS.md section 2.2
+    (generator.abstract_types)."""
+    return abstract_types.abstract_type(_IDS[stem]["gap_smallgroup_id"])
 
 
 def identification(stem, M):

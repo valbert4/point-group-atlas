@@ -7,8 +7,8 @@ that Rotation's build keeps Rotation's registry.
 DROP: the records of Rotation for the features the Double catalogue lacks (double/CONVENTIONS.md
 section 20.4): Cartesian tensors and the invariant polynomials, fundamental domains, the naming
 schemes of the covered group (its Rotation record holds them), the coset DFT of the cubic and
-icosahedral irreps, and the symbols whose glyph its documents give another meaning (U, U(R), the
-coset index j).
+icosahedral irreps, the symbols whose glyph its documents give another meaning (U, U(R), the
+coset index j), and the letters Q_n and QD_n of section 2.2 (its own record sets Q_n).
 REPLACE: the records of Rotation that the documents read with the meaning of this catalogue (the
 angular momentum J of the irreps D^(J,p) of Pin-(3), integer or half-integer; the angle omega of
 a lift, in [0, 4 pi)), and the records whose scope or defining places differ here.
@@ -47,6 +47,9 @@ DROP = (
     "element.presentation.generator", "local.presentation.brackets", "head.stratum",
     "head.order.point", "head.direction", "head.stabilizer", "head.size.orbit", "head.shape",
     "head.vertex.region", "head.angle", "head.normal.side", "head.partner", "head.sense",
+    # the letters Q_n and QD_n of section 2.2: this catalogue's own record sets Q_n (\Quat), and no preimage is
+    # quasidihedral
+    "group.abstract.quaternion", "group.abstract.quasidihedral",
 )
 
 # The records of Rotation that no document of this catalogue uses, nor its conventions (lint rule
@@ -284,11 +287,11 @@ DOUBLE = (
       defined=("conv:24", "part:clebsch_gordan")),
     C("group.abstract.quaternion", "group", r"\grp{Q_{#1}}",
       "the generalized quaternion group of order $n$",
-      command=r"\Quat[1]{\grp{Q_{#1}}}", defined="conv:20.4", data_field="group.abstract_type",
+      command=r"\Quat[1]{\grp{Q_{#1}}}", defined="conv:2", data_field="group.abstract_type",
       pattern=r"\Quat{<integer:\mathnormal{n}>}"),
     C("group.abstract.sl", "group", r"\grp{SL}(2, #1)",
       r"the group of the $2 \times 2$ matrices of determinant 1 over the field of $q$ elements",
-      command=r"\SL[1]{\grp{SL}(2,#1)}", defined="conv:20.4", data_field="group.abstract_type",
+      command=r"\SL[1]{\grp{SL}(2,#1)}", defined="conv:2", data_field="group.abstract_type",
       pattern=r"\SL{<integer:\mathnormal{q}>}"),
     C("mark.section.second", "mark", r"\mathrm{b}",
       r"the second class of sections over $\grp{S_{2N}}$, $N$ odd, after its symbol, such as "

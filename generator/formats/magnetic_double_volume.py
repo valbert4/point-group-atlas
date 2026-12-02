@@ -4,12 +4,12 @@ records, the references that it cites and the index of notation as one PDF:
     python3 -B -m generator.build volume --catalogue magnetic-double [--out PATH]
                                               (PATH by default point-group-atlas-magnetic-double.pdf)
 
-It is set as volume III's is (magnetic_volume.py, whose layout it takes): a title sheet, the contents without figures,
-Rotation's CONVENTIONS.md (sections 0 to 19) in Rotation's registry, the catalogue's CONVENTIONS.md (sections 40 and up),
+It is set as volume III's is (magnetic_volume.py, whose layout it takes): a title sheet, the contents as a table of the
+documents by point group (magnetic_volume.table_contents), Rotation's CONVENTIONS.md (sections 0 to 19) in Rotation's registry, the catalogue's CONVENTIONS.md (sections 40 and up),
 the documents, the references that the volume cites (volume.cited) and the index of notation in the catalogue's
 registry.  The documents are those of the records built, in the order of the volume's file on the site (built, BLOCKS):
 the preimages in the order of the catalogue (names.MAGNETIC_DOUBLE_NAMES), grouped in the contents by the block of G in
-volume I, then the sections (names.MAGNETIC_DOUBLE_SECTIONS) as a block of their own after the continuous groups, under
+volume I, the preimages over one G in one column, then the sections, one to a column, (names.MAGNETIC_DOUBLE_SECTIONS) as a block of their own after the continuous groups, under
 the mark of volume II's (double_volume.BLOCKS), as volume II has them.  A link to another document of the catalogue leads to it in the
 volume and is dropped when the volume does not hold it; a link to a document of volumes I to III leads to its PDF in the
 repository on GitHub, at the commit of the title sheet.  A citation of sections 20 to 39, which the files of conventions
@@ -31,7 +31,6 @@ SUBJECT = ("Point Group Atlas, volume IV: the conventions, the documents of the 
 CONVENTIONS_DOCS = ("conventions", "conventionsmagneticdouble")
 ROTATION_CONVENTIONS_ENTRY = "Conventions of the point groups"
 OWN_CONVENTIONS_ENTRY = "Conventions of the magnetic double point groups"
-COLUMNS, GAP = 5, "18pt"
 OWN_LINK = re.compile(r"\\href\{([\w-]+)\.pdf\}")
 OTHER_LINK = re.compile(r"\\href\{\.\./\.\./\.\./(rotation|double|magnetic)/data/pdf/([\w-]+)\.pdf\}")
 OTHER_PDF_URL = V.REPOSITORY + "/blob/%s/%s/data/pdf/%s.pdf"
@@ -71,6 +70,12 @@ def block_of(stem):
     if stem in names.MAGNETIC_DOUBLE_SECTIONS:
         return "sections"
     return MV.block_of(stem[1:])
+
+
+def point_group(stem):
+    """The column of a document in the contents (magnetic_volume.table_contents): the point group G of a preimage's
+    magnetic group, and for a section record the record itself, so that the sections stand one to a column."""
+    return stem if stem in names.MAGNETIC_DOUBLE_SECTIONS else MV.point_group(stem[1:])
 
 
 def conventions_reference(ref):
@@ -132,7 +137,7 @@ def render():
     parts = [r"\pdfinfoomitdate=1", r"\pdftrailerid{}", r"\pdfsuppressptexinfo=-1",
              r"\documentclass[10pt,a4paper]{article}", style.current(), macros(), latex.MACROS,
              conventions.MACROS, V.MACROS, BLOCK_MACROS, V.TITLE_PACKAGES,
-             DV.text_contents(COLUMNS, GAP),
+             MV.table_contents(),
              r"\expandafter\def\csname vol@text@%s\endcsname{}" % CONVENTIONS_DOCS[1],
              r"\hypersetup{pdftitle={%s},pdfsubject={%s}}" % (style.TITLES[names.CATALOGUE], SUBJECT),
              r"\begin{document}", V.title_sheet(style.VOLUMES[names.CATALOGUE])]
@@ -145,6 +150,7 @@ def render():
         if block not in opened:
             opened.add(block)
             parts.append(r"\addtocontents{toc}{\protect\familymark{%s}}" % block)
+        parts.append(r"\addtocontents{toc}{\protect\docgroup{%s}}" % point_group(stem))
         parts.append(group_document(stem, serialize.read_json(names.record_path(stem)), known, held, ref, reports))
     index = V.index_document(ref)
     parts.append(V.references_document(reports, V.cited(parts, [index])))

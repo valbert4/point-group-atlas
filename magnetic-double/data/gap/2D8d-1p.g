@@ -3673,7 +3673,7 @@ o3md := rec(
   ),
   ("group") := rec(
     ("G") := "double/2D8d#",
-    ("abstract_type") := "QD_64 : Z_2",
+    ("abstract_type") := "Q_64 : Z_2",
     ("centralizer") := rec( ("normalizer_index") := 32, ("symbol") := "2C_i1'" ),
     ("cover_of") := "magnetic/D8d-1p#",
     ("gap_smallgroup_id") := [ 128, 994 ],

@@ -5757,7 +5757,7 @@
   },
   "group": {
     "G": "rotation/Oh#",
-    "abstract_type": "S_4 x Z_2 x Z_2",
+    "abstract_type": "Z_2 x Z_2 x S_4",
     "alternative_names": [
       {
         "source": "ChenGuLiuWen2013",

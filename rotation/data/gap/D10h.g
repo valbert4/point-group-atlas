@@ -7931,7 +7931,7 @@ o3t := rec(
     ]
   ),
   ("group") := rec(
-    ("abstract_type") := "Dih(20) x Z_2",
+    ("abstract_type") := "Z_2 x Z_2 x Dih(10)",
     ("allowed_properties") := [
       rec(
         ("jahn") := "e[V2]V",

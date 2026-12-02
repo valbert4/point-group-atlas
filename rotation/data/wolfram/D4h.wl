@@ -3350,7 +3350,7 @@ o3t = <|
     }
   |>,
   "group" -> <|
-    "abstract_type" -> "Dih(8) x Z_2",
+    "abstract_type" -> "Z_2 x Dih(8)",
     "allowed_properties" -> {
       <|
         "jahn" -> "e[V2]V",

@@ -1297,7 +1297,7 @@
   },
   "group": {
     "G": "rotation/D8#",
-    "abstract_type": "Dih(16) x Z_2",
+    "abstract_type": "Z_2 x Dih(16)",
     "alternative_names": [
       {
         "source": "ChenGuLiuWen2013",

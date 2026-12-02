@@ -1579,7 +1579,7 @@ o3md = {
     'group': {
         'G': 'double/2Oh#',
         'H': 'double/2Td#',
-        'abstract_type': '((Z_4 x Z_2) : Z_2) : Dih(6)',
+        'abstract_type': '((Z_4 x Z_2) : Z_2) : S_3',
         'centralizer': {'normalizer_index': 24, 'symbol': "2C_i1'"},
         'cover_of': 'magnetic/Oh-Td#',
         'gap_smallgroup_id': [96, 192],

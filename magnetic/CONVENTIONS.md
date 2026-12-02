@@ -114,12 +114,10 @@ The `group` block of a record of this catalogue has these fields:
   $`\mathsf{G}`$ is the pointer to it. In magnetic type III both fields are such pointers, since the map that fixes
   the elements of $`\mathsf{H}`$ and takes each other element $`\mathsfit{g}`$ of $`\mathsf{G}`$ to
   $`\varTheta\mathsfit{g}`$ is an isomorphism of $`\mathsf{G}`$ onto $`\mathsf{M}`$. In magnetic type II,
-  $`\mathsf{M}`$ is isomorphic to $`\mathsf{G} \times \mathsf{Z_{2}}`$. A finite abelian $`\mathsf{M}`$ is written by
-  its invariant factors (`"Z_4 x Z_2"` for $`\mathsf{C_{4}1'}`$). A finite $`\mathsf{M}`$ that is not abelian and has an
-  element of order $`\lvert \mathsf{M}\rvert/2`$ is written `"Dih(n)"`, with $`n = \lvert \mathsf{M}\rvert`$
-  (`"Dih(12)"` for
-  $`\mathsf{C_{3v}1'}`$). Any other $`\mathsf{M}`$ is written as the `abstract_type` of $`\mathsf{G}`$ followed by
-  `" x Z_2"` (`"Dih(8) x Z_2"` for $`\mathsf{C_{4v}1'}`$, `"SO(3) x Z_2"` for $`\mathsf{SO(3)1'}`$).
+  $`\mathsf{M}`$ is isomorphic to $`\mathsf{G} \times \mathsf{Z_{2}}`$, and a finite $`\mathsf{M}`$ has the name of
+  section 2.2 (`"Z_4 x Z_2"` for $`\mathsf{C_{4}1'}`$, `"Dih(12)"` for $`\mathsf{C_{3v}1'}`$ and `"Z_2 x Dih(8)"` for
+  $`\mathsf{C_{4v}1'}`$). A continuous $`\mathsf{M}`$ of magnetic type II is written as the `abstract_type` of
+  $`\mathsf{G}`$ followed by `" x Z_2"` (`"SO(3) x Z_2"` for $`\mathsf{SO(3)1'}`$).
 - `alternative_names` (magnetic type II): the name $`\mathsf{G} \times \mathsf{Z_{2}^{T}}`$ of section 30.2, as a list
   of one object with the `symbol`, such as `"C_4v x Z_2^T"`, and the `source`, the key of the entry of references.bib.
 - `normalizer`, `centralizer`: the normalizer and the centralizer of $`\mathsf{M}`$ in the parent, each with its

@@ -1229,7 +1229,7 @@
   "group": {
     "G": "double/2D3d#",
     "H": "double/2C3v#",
-    "abstract_type": "Z_4 x Dih(6)",
+    "abstract_type": "Z_4 x S_3",
     "centralizer": {
       "normalizer_index": 12,
       "symbol": "2C_i1'"

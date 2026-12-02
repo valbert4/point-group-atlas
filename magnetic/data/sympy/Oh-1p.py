@@ -1940,7 +1940,7 @@ o3m = {
     },
     'group': {
         'G': 'rotation/Oh#',
-        'abstract_type': 'S_4 x Z_2 x Z_2',
+        'abstract_type': 'Z_2 x Z_2 x S_4',
         'alternative_names': [{'source': 'ChenGuLiuWen2013', 'symbol': 'O_h x Z_2^T'}],
         'centralizer': {'normalizer_index': 24, 'symbol': "C_i1'"},
         'gap_smallgroup_id': [96, 226],

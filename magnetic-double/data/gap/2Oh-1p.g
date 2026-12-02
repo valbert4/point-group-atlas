@@ -2515,7 +2515,7 @@ o3md := rec(
   ),
   ("group") := rec(
     ("G") := "double/2Oh#",
-    ("abstract_type") := "Z_2 x (((Z_4 x Z_2) : Z_2) : Dih(6))",
+    ("abstract_type") := "Z_2 x (((Z_4 x Z_2) : Z_2) : S_3)",
     ("centralizer") := rec( ("normalizer_index") := 24, ("symbol") := "2C_i1'" ),
     ("cover_of") := "magnetic/Oh-1p#",
     ("gap_smallgroup_id") := [ 192, 1480 ],

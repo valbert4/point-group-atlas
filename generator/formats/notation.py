@@ -269,6 +269,14 @@ COMMAND_RECORDS = (
       "the symmetric group of degree $n$",
       command=r"\Sym[1]{\grp{Sym_{#1}}}", defined="conv:2", data_field="group.abstract_type",
       pattern=r"\Sym{<integer:\mathnormal{n}>}"),
+    # the letters of section 2.2 that only the preimages' names hold, symbols without a command here (the
+    # registries of the catalogues double and magnetic-double set them, \Quat and QD_n)
+    C("group.abstract.quaternion", "group", r"\grp{Q_{\mathnormal{n}}}",
+      "the generalized quaternion group of order $n$", r"\grp{Q_{#}}", r"\grp{Q_{\mathnormal{n}}}",
+      defined="conv:2"),
+    C("group.abstract.quasidihedral", "group", r"\grp{QD_{\mathnormal{n}}}",
+      "the quasidihedral group of order $n$", r"\grp{QD_{#}}", r"\grp{QD_{\mathnormal{n}}}",
+      defined="conv:2"),
     C("vector.pole", "vector", r"(#1, #2, #3)",
       r"a direction (an axis or the normal of a mirror) as a triple of numbers, such as "
       r"$(0, 0, 1)$ for $z$",

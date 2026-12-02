@@ -5,11 +5,11 @@ its records, the references that it cites and the index of notation as one PDF (
                                               (PATH by default point-group-atlas-magnetic.pdf)
 
 It is set as Double's volume is (double_volume.py, whose helpers it uses): a title sheet, the
-contents without figures, Rotation's CONVENTIONS.md (sections 0 to 19) in Rotation's registry, the
+contents as a table of the documents by point group (table_contents), Rotation's CONVENTIONS.md (sections 0 to 19) in Rotation's registry, the
 catalogue's CONVENTIONS.md (sections 30 and up), the documents, the references that the volume
 cites (volume.cited) and the index of notation in the catalogue's registry.  The documents are those of the records built, in the order
 of the catalogue (names.MAGNETIC_NAMES: each point group G of volume I, its grey group first),
-grouped in the contents by the block of G in volume I.  A link to another document of the
+grouped in the contents by the block of G in volume I, the documents of one G in one column.  A link to another document of the
 catalogue leads to it in the volume and is dropped when the volume does not hold it; a link to a
 document of Rotation leads to its PDF in the repository on GitHub, at the commit of the title
 sheet (double_volume.commit), or at main outside a checkout.
@@ -29,9 +29,9 @@ SUBJECT = ("Point Group Atlas, volume III: the conventions, the documents of the
 CONVENTIONS_DOCS = ("conventions", "conventionsmagnetic")
 ROTATION_CONVENTIONS_ENTRY = "Conventions of the point groups"
 MAGNETIC_CONVENTIONS_ENTRY = "Conventions of the magnetic point groups"
-# The cells to a row of the contents and the gap between two: the symbol of a group of magnetic
-# type III is longer than that of a point group.
-COLUMNS, GAP = 5, "18pt"
+# The contents as a table (table_contents): one column per point group G, COLUMNS to a band, GAP between two columns
+# and BAND_GAP between two bands of a block.
+COLUMNS, GAP, BAND_GAP = 6, "5pt", "4pt"
 # A link of a Magnetic document to another beside it, and to a document of Rotation.
 MAGNETIC_LINK = re.compile(r"\\href\{([\w-]+)\.pdf\}")
 ROTATION_LINK = DV.ROTATION_LINK
@@ -62,6 +62,74 @@ def built():
     if set(out) != have:
         raise ValueError("records outside the catalogue: %s" % ", ".join(sorted(have - set(out))))
     return out
+
+
+def table_contents(columns=COLUMNS, gap=GAP, band_gap=BAND_GAP):
+    r"""The contents of volumes III and IV as tables: Rotation's contents (volume.MACROS) with its cells stacked by point
+    group.  The .toc names the point group G of each document (\docgroup{G}, written beside \docmark), and the documents
+    of one G, which the volume sets one after the other (the grey group first, then the groups over G in the order of
+    the catalogue), stand in one column, its sub-rows one under the other.  A block (\familymark) sets its columns
+    `columns` to a band, sub-row k of every column of a band on one line, with `band_gap` between two bands, a sheet
+    breaking between two bands and never inside one.  Every cell of a line is a box of the column's width, an empty one
+    where the column's point group has fewer documents than the line's sub-row (an empty \parbox would have no width
+    and move the cells after it to the left), so each column keeps its place on every line.  A cell is that of
+    double_volume.text_contents: the symbol and the first sheet (sans, small, the sheet at the right), a link to the
+    document, `gap` between two cells.  The lines of the conventions, the references and the index are set as in
+    Rotation's contents."""
+    return r"""\makeatletter
+\newcommand\docgroup[1]{}
+\newcount\vol@col \newcount\vol@row \newcount\vol@depth \newcount\vol@i \newcount\vol@j
+\newif\ifvol@firstband
+\def\vol@group{}\def\vol@nextgroup{}
+\renewcommand\vol@cell[3]{%
+  \ifx\vol@nextgroup\vol@group\else
+    \ifnum\vol@col=COLUMNS\relax\vol@band\fi
+    \advance\vol@col by 1\relax\vol@row=0\relax\let\vol@group\vol@nextgroup
+  \fi
+  \advance\vol@row by 1\relax
+  \expandafter\def\csname vol@c@\the\vol@col @\the\vol@row\endcsname{%
+    \hyperlink{#3}{\makebox[\dimexpr\textwidth/COLUMNS-GAP\relax]{\sffamily\small #1\hfill #2}}}%
+  \ifnum\vol@row>\vol@depth\relax\vol@depth=\vol@row\relax\fi
+  \ignorespaces}
+\newcommand\vol@band{%
+  \ifnum\vol@col>0\relax
+    \ifvol@firstband\vol@firstbandfalse\else\par\penalty0\addvspace{BANDGAP}\fi
+    \vol@i=0\relax\vol@rows\par
+    \vol@col=0\relax\vol@depth=0\relax\def\vol@group{}%
+  \fi}
+\newcommand\vol@rows{%
+  \ifnum\vol@i<\vol@depth\relax
+    \advance\vol@i by 1\relax
+    \ifnum\vol@i>1\relax\par\nobreak\fi
+    \noindent\vol@j=0\relax\vol@cols
+    \expandafter\vol@rows
+  \fi}
+\newcommand\vol@cols{%
+  \ifnum\vol@j<\vol@col\relax
+    \advance\vol@j by 1\relax
+    \makebox[\dimexpr\textwidth/COLUMNS\relax]{\csname vol@c@\the\vol@j @\the\vol@i\endcsname}%
+    \expandafter\let\csname vol@c@\the\vol@j @\the\vol@i\endcsname\relax
+    \expandafter\vol@cols
+  \fi}
+\renewcommand\vol@entry[3]{\ifcsname vol@text@\vol@name\endcsname
+    \vol@band\vol@gap{6pt}\tocline{0em}{0em}{\hyperlink{#3}{#1}}{\hyperlink{#3}{#2}}%
+    \else\vol@cell{#1}{#2}{#3}\fi}
+\renewcommand\volumecontents{{\makeatletter\setlength{\parskip}{0pt}\vol@col=0\relax\vol@depth=0\relax
+  \vol@spreadfalse\vol@firstbandfalse
+  \def\docmark##1{\def\vol@name{##1}\ignorespaces}%
+  \def\docgroup##1{\def\vol@nextgroup{##1}\ignorespaces}%
+  \def\familymark##1{\vol@band\vol@gap{7pt}\noindent{\sffamily\bfseries
+    \color{parttitle}\csname vol@block@##1\endcsname}\par\nobreak\addvspace{3pt}\vol@firstbandtrue
+    \def\vol@group{}}%
+  \def\contentsline##1##2##3##4{\def\vol@type{##1}\ifx\vol@type\vol@document
+    \vol@entry{##2}{##3}{##4}\fi}%
+  \@input{\jobname.toc}\vol@band\par\penalty-10000 }}
+\makeatother""".replace("BANDGAP", band_gap).replace("COLUMNS", str(columns)).replace("GAP", gap)
+
+
+def point_group(stem):
+    """The point group G of a record of this catalogue, its column in the contents (table_contents)."""
+    return stem.split("-")[0]
 
 
 def block_of(stem):
@@ -107,7 +175,7 @@ def bookmark(symbol):
 
 def render():
     """The LaTeX of the volume, and no files of figures ({}): the contents list the documents
-    without figures (double_volume.text_contents)."""
+    without figures, in a table by point group (table_contents)."""
     stems = built()
     held = set(stems)
     # Rotation's conventions as Rotation's build sets them: its catalogue and its registry
@@ -126,7 +194,7 @@ def render():
     parts = [r"\pdfinfoomitdate=1", r"\pdftrailerid{}", r"\pdfsuppressptexinfo=-1",
              r"\documentclass[10pt,a4paper]{article}", style.current(), macros(), latex.MACROS,
              conventions.MACROS, V.MACROS, BLOCK_MACROS, V.TITLE_PACKAGES,
-             DV.text_contents(COLUMNS, GAP),
+             table_contents(),
              r"\expandafter\def\csname vol@text@%s\endcsname{}" % CONVENTIONS_DOCS[1],
              r"\hypersetup{pdftitle={%s},pdfsubject={%s}}"
              % (style.TITLES[names.CATALOGUE], SUBJECT),
@@ -141,6 +209,7 @@ def render():
         if block not in opened:
             opened.add(block)
             parts.append(r"\addtocontents{toc}{\protect\familymark{%s}}" % block)
+        parts.append(r"\addtocontents{toc}{\protect\docgroup{%s}}" % point_group(stem))
         parts.append(group_document(stem, serialize.read_json(names.record_path(stem)), known,
                                     held, ref, reports))
     index = V.index_document(ref)
