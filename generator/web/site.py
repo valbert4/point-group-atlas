@@ -95,11 +95,12 @@ def family_html(family, catalogue):
 
 def placement(catalogue, stem):
     """Where a document stands in its volume: ("family", the family) or ("exceptional", None),
-    ("continuous", None) and, in Double, ("sections", None); in Magnetic where its point group G
-    stands in volume I."""
+    ("continuous", None) and, in Double and Magnetic double, ("sections", None); in Magnetic, and a
+    preimage in Magnetic double, where its point group G stands in volume I."""
     if catalogue == "magnetic-double":
-        m = stem[1:] if stem.startswith("2") else stem.rstrip("b")
-        return placement("rotation", m.split("-")[0])
+        if stem in names.MAGNETIC_DOUBLE_SECTIONS:
+            return "sections", None
+        return placement("rotation", stem[1:].split("-")[0])
     if catalogue == "magnetic":
         return placement("rotation", stem.split("-")[0])
     if catalogue == "double":
@@ -1054,10 +1055,33 @@ def symbol_of(stem, catalogue="rotation"):
     return group_html(names.schoenflies_of(stem))
 
 
+# The words of the sentence on what a section is that differ between volumes II and IV (sections_list): the group that
+# holds a section, its symbol and that of its image, what the image is, and the section of the conventions that
+# defines a section (double/CONVENTIONS.md section 27, magnetic-double/CONVENTIONS.md section 47).
+SECTION_WORDS = {"double": ("double group", "2G", "G", "a point group of volume I", "27"),
+                 "magnetic-double": ("preimage", "2G(H)", "G(H)", "a magnetic point group of volume III", "47")}
+
+
+def sections_list(site, here, cell, stems):
+    """The sections of volume II or IV as a block of their own: the list under its heading, Sections, then one sentence
+    in one wording for both volumes, what a section is as the conventions define it."""
+    noun, cover, image, what, number = SECTION_WORDS[site.cat]
+    target = "%s/conventions/%s/" % (site.cat, number)
+    section = ('<a href="%s">section %s</a>' % (rel(here, target), number) if site.exists(target)
+               else "section %s" % number)
+    e, e_bar = '<span class="grp"><i>E</i></span>', '<span class="grp"><i>Ē</i></span>'
+    sentence = ('A section is a subgroup of a %s <span class="grp">%s</span> that meets {%s, %s} in %s alone: the '
+                'covering map carries it one to one onto <span class="grp">%s</span>, %s, of which it is a copy, so '
+                'its name is that of <span class="grp">%s</span>, without the 2 of the %s, with b appended in the '
+                'second class (Conventions, %s).' % (noun, cover, e, e_bar, e, image, what, image, noun, section))
+    return ('<p class="family" id="family-sections"><span class="what">Sections</span> %s</p>\n<p>%s</p>\n'
+            % (" ".join(cell(s) for s in stems), sentence))
+
+
 def write_volume(site):
     """The volume: the conventions, the groups by family (built ones linked) and, in Double, the
-    preimages by family, the sections, and the exceptional and continuous preimages; the
-    references."""
+    preimages by family, the exceptional and continuous preimages, then the sections
+    (sections_list); the references."""
     cat = site.cat
     here = cat + "/"
     double = cat == "double"
@@ -1078,13 +1102,13 @@ def write_volume(site):
     grid = ('<div class="scroll"><table class="families"><thead><tr><th></th>%s</tr></thead>'
             '<tbody>%s</tbody></table></div>' % ("".join(
                 "<th><i>N</i> = %d</th>" % N for N in range(1, names.N_MAX + 1)), "".join(rows)))
-    lists = ((("sections", "Sections", names.DOUBLE_SECTIONS),
-              ("exceptional", "Exceptional groups", names.DOUBLE_EXCEPTIONAL),
+    lists = ((("exceptional", "Exceptional groups", names.DOUBLE_EXCEPTIONAL),
               ("continuous", "Continuous groups", names.DOUBLE_CONTINUOUS)) if double else
              (("exceptional", "Exceptional groups", names.EXCEPTIONAL),
               ("continuous", "Continuous groups", names.CONTINUOUS)))
-    others = "".join('<p class="family" id="family-%s"><span class="what">%s</span> %s</p>' % (
-        kind, title, " ".join(cell(s) for s in stems)) for kind, title, stems in lists)
+    others = ("".join('<p class="family" id="family-%s"><span class="what">%s</span> %s</p>' % (
+                  kind, title, " ".join(cell(s) for s in stems)) for kind, title, stems in lists)
+              + ("\n" + sections_list(site, here, cell, names.DOUBLE_SECTIONS) if double else ""))
     built = len(site.built)
     total = len(names.DOUBLE_NAMES if double else names.NAMES)
     conventions_line = ('<p><a href="conventions/">Conventions</a>: the definitions of the data '
@@ -1112,13 +1136,15 @@ def write_magnetic_volume(site, cell):
     """The volume of Magnetic: the conventions; the groups under the blocks of the contents of the
     volume PDF (magnetic_volume.block_of: the families of volume I, then the exceptional and the
     continuous groups), in its words and order, a row for each point group G with its grey group
-    G1′ first (built ones linked); the references."""
+    G1′ first (built ones linked); in Magnetic double the rows hold the preimages, and the sections
+    stand after the continuous groups as a block of their own, as in Double (sections_list); the
+    references."""
     from ..formats import magnetic_volume
     cat, here = site.cat, site.cat + "/"
     double = cat == "magnetic-double"
     blocks = collections.OrderedDict()
-    for stem in (names.MAGNETIC_DOUBLE_NAMES if double else names.MAGNETIC_NAMES):
-        m = (stem[1:] if stem.startswith("2") else stem.rstrip("b")) if double else stem
+    for stem in (names.MAGNETIC_DOUBLE_PREIMAGES if double else names.MAGNETIC_NAMES):
+        m = stem[1:] if double else stem
         rows = blocks.setdefault(magnetic_volume.block_of(m), collections.OrderedDict())
         rows.setdefault(m.split("-")[0], []).append(stem)
     lists = []
@@ -1128,13 +1154,16 @@ def write_magnetic_volume(site, cell):
         width = max(len(stems) for stems in rows)
         title = ('The <span class="grp">%s</span> family' % FAMILY_HTML[block]
                  if block in FAMILY_HTML else "The %s groups" % block)
-        lists.append('<p class="family" id="family-%s"><span class="what">%s</span></p>\n'
-                     '<div class="scroll"><table class="families groups"><tbody>%s</tbody>'
-                     '</table></div>' % (block, title, "".join(
-                         "<tr>%s</tr>" % ("".join("<td>%s</td>" % cell(x) for x in stems)
-                                          + "<td></td>" * (width - len(stems)))
-                         for stems in rows)))
-    groups = "\n".join(lists)
+        lists.append((block, '<p class="family" id="family-%s"><span class="what">%s</span></p>\n'
+                      '<div class="scroll"><table class="families groups"><tbody>%s</tbody>'
+                      '</table></div>' % (block, title, "".join(
+                          "<tr>%s</tr>" % ("".join("<td>%s</td>" % cell(x) for x in stems)
+                                           + "<td></td>" * (width - len(stems)))
+                          for stems in rows))))
+    if double:
+        # the sections after the continuous groups
+        lists.append(("sections", sections_list(site, here, cell, names.MAGNETIC_DOUBLE_SECTIONS).rstrip("\n")))
+    groups = "\n".join(text for _, text in lists)
     first = "rotation/conventions/"
     conventions_line = ('<p><a href="conventions/">Conventions</a>, sections %s: the '
                         'records of this volume, with its <a href="conventions/notation/">'
@@ -1143,11 +1172,11 @@ def write_magnetic_volume(site, cell):
                             '<a href="%s">those of volume I</a>' % rel(here, first)
                             if site.exists(first) else "those of volume I"))
     built, total = len(site.built), len(names.MAGNETIC_DOUBLE_NAMES if double else names.MAGNETIC_NAMES)
-    rows_text = ('A row holds the groups over one point group <span class="grp">G</span> of volume I: the preimage '
+    rows_text = ('A row holds the preimages over one point group <span class="grp">G</span> of volume I: the preimage '
                  '<span class="grp">2G1′</span> of magnetic type II, then the preimages <span class="grp">2G(H)'
-                 '</span> of magnetic type III, each followed by the sections over it. The rows stand in the order of '
-                 'volume I. The preimage of a group of magnetic type I is a double point group, and its document is '
-                 'in volume II.' if double else
+                 '</span> of magnetic type III. The rows stand in the order of volume I, and the sections follow the '
+                 'continuous groups, in the order of their images in volume III. The preimage of a group of magnetic '
+                 'type I is a double point group, and its document is in volume II.' if double else
                  'A row holds the groups with one point group '
                  '<span class="grp">G</span> of volume I: <span class="grp">G1′</span>, of magnetic '
                  'type II, and then the groups <span class="grp">G(H)</span> of magnetic type III. The '

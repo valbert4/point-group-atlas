@@ -7,8 +7,10 @@ records, the references that it cites and the index of notation as one PDF:
 It is set as volume III's is (magnetic_volume.py, whose layout it takes): a title sheet, the contents without figures,
 Rotation's CONVENTIONS.md (sections 0 to 19) in Rotation's registry, the catalogue's CONVENTIONS.md (sections 40 and up),
 the documents, the references that the volume cites (volume.cited) and the index of notation in the catalogue's
-registry.  The documents are those of the records built, in the order of the catalogue (names.MAGNETIC_DOUBLE_NAMES),
-grouped in the contents by the block of G in volume I.  A link to another document of the catalogue leads to it in the
+registry.  The documents are those of the records built, in the order of the volume's file on the site (built, BLOCKS):
+the preimages in the order of the catalogue (names.MAGNETIC_DOUBLE_NAMES), grouped in the contents by the block of G in
+volume I, then the sections (names.MAGNETIC_DOUBLE_SECTIONS) as a block of their own after the continuous groups, under
+the mark of volume II's (double_volume.BLOCKS), as volume II has them.  A link to another document of the catalogue leads to it in the
 volume and is dropped when the volume does not hold it; a link to a document of volumes I to III leads to its PDF in the
 repository on GitHub, at the commit of the title sheet.  A citation of sections 20 to 39, which the files of conventions
 of volumes II and III hold, links that file on GitHub at the same commit, and so does a row of the index of notation
@@ -43,18 +45,32 @@ def macros():
     return "\n".join([rotation] + [line for line in own.split("\n") if line not in have])
 
 
+# The blocks of the contents in their order: those of volume I (volume.BLOCKS) for the preimages, then the sections after
+# the continuous groups, under the label of volume II's (double_volume.BLOCKS).
+BLOCKS = dict([(f, V.BLOCKS[f]) for f in V.FAMILIES] + [(key, V.BLOCKS[key]) for key in ("exceptional", "continuous")]
+              + [("sections", DV.BLOCKS["sections"])])
+BLOCK_MACROS = "\n".join([r"\makeatletter"] + [
+    r"\expandafter\def\csname vol@block@%s\endcsname{%s}" % (key, label)
+    for key, label in BLOCKS.items()] + [r"\makeatother"])
+
+
 def built():
+    """The stems of the records in magnetic-double/data/json/, in the order of the volume: block by block (BLOCKS), each
+    in the order of the catalogue, which puts the sections in the order of their images in volume III."""
     have = {f[:-5] for f in os.listdir(names.path(names.RECORDS_DIR)) if f.endswith(".json")}
     out = [s for s in names.MAGNETIC_DOUBLE_NAMES if s in have]
     if set(out) != have:
         raise ValueError("records outside the catalogue: %s" % ", ".join(sorted(have - set(out))))
-    return out
+    rank = {key: k for k, key in enumerate(BLOCKS)}
+    return sorted(out, key=lambda s: rank[block_of(s)])
 
 
 def block_of(stem):
-    """The block of the contents of a document: that of the point group G of its magnetic group in volume I."""
-    m = stem[1:] if stem.startswith("2") else stem.rstrip("b")
-    return MV.block_of(m)
+    """The block of the contents of a document: the sections' for a section record, else that of the point group G of
+    its magnetic group in volume I."""
+    if stem in names.MAGNETIC_DOUBLE_SECTIONS:
+        return "sections"
+    return MV.block_of(stem[1:])
 
 
 def conventions_reference(ref):
@@ -115,7 +131,7 @@ def render():
                              own_conventions)
     parts = [r"\pdfinfoomitdate=1", r"\pdftrailerid{}", r"\pdfsuppressptexinfo=-1",
              r"\documentclass[10pt,a4paper]{article}", style.current(), macros(), latex.MACROS,
-             conventions.MACROS, V.MACROS, MV.BLOCK_MACROS, V.TITLE_PACKAGES,
+             conventions.MACROS, V.MACROS, BLOCK_MACROS, V.TITLE_PACKAGES,
              DV.text_contents(COLUMNS, GAP),
              r"\expandafter\def\csname vol@text@%s\endcsname{}" % CONVENTIONS_DOCS[1],
              r"\hypersetup{pdftitle={%s},pdfsubject={%s}}" % (style.TITLES[names.CATALOGUE], SUBJECT),

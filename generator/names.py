@@ -294,6 +294,10 @@ DOUBLE_NAMES = DOUBLE_FINITE + DOUBLE_CONTINUOUS
 # The records the records stage builds: the whole catalogue.
 DOUBLE_BUILT = DOUBLE_NAMES
 DOUBLE_EXCEPTIONAL = ("2T", "2Th", "2Td", "2O", "2Oh", "2I", "2Ih")
+# The order in which volume II's volume, its file on the site and the maps of the site list its records: the preimages
+# family by family, the exceptional preimages, the continuous preimages, then the sections; the catalogue's order
+# (DOUBLE_NAMES, index.json) is another.
+DOUBLE_LISTED = tuple(preimage_stem(G) for G in FINITE) + DOUBLE_CONTINUOUS + DOUBLE_SECTIONS
 DOUBLE_TWOJ_FILES = 21         # the Double's bases files in the tree: 2J = 1, 3, ..., 21
 DOUBLE_TWOJ_MAX = 121          # and in the release: 2J = 23, 25, ..., 121
 
@@ -373,6 +377,13 @@ MAGNETIC_DOUBLE_FINITE = tuple(x for m in MAGNETIC_FINITE for x in ["2" + m] + m
 MAGNETIC_DOUBLE_CONTINUOUS = tuple("2" + m for m in MAGNETIC_CONTINUOUS)
 MAGNETIC_DOUBLE_NAMES = MAGNETIC_DOUBLE_FINITE + MAGNETIC_DOUBLE_CONTINUOUS
 MAGNETIC_DOUBLE_PREIMAGES = tuple(x for x in MAGNETIC_DOUBLE_NAMES if x.startswith("2"))
+# The 39 section records in the order of their images in volume III, the first class before its b.  The volume, its file
+# on the site and the maps of the site list the records of volume IV as they list those of volume II (DOUBLE_LISTED):
+# the preimages family by family, the exceptional preimages, the continuous preimages, then the sections as a block of
+# their own (MAGNETIC_DOUBLE_LISTED); the catalogue's order (MAGNETIC_DOUBLE_NAMES, index.json) is another.
+MAGNETIC_DOUBLE_SECTIONS = tuple(x for m in MAGNETIC_FINITE for x in magnetic_double_sections(m))
+MAGNETIC_DOUBLE_LISTED = (tuple(x for x in MAGNETIC_DOUBLE_FINITE if x.startswith("2")) + MAGNETIC_DOUBLE_CONTINUOUS
+                          + MAGNETIC_DOUBLE_SECTIONS)
 
 
 def catalogue_names(catalogue=None):

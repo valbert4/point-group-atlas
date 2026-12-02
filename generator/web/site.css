@@ -1,5 +1,5 @@
 /* The stylesheet of the site: the colors of the PDFs (links #145494; headings #991A1A for volume
-   I, #295A2C for volume II) with their dark forms, STIX Two for text and math, tables ruled as
+   I, #9B690B for volume II) with their dark forms, STIX Two for text and math, tables ruled as
    booktabs rules them, equation numbers on the left as the PDFs set them (leqno); the background
    white (day) or black (night) as the reader sets it with the button of the bar (site.js), else
    as the system is set. */
@@ -23,9 +23,9 @@
   --text: #1b1b1b; --background: #ffffff; --muted: #5d6168; --rule: #1b1b1b;
   --faint: #d5d7db; --shade: #e6e6e6; --link: #145494; --letter: #737373; --on-accent: #ffffff;
   --on-accent-filter: brightness(0) invert(1);
-  --rotation: #991a1a; --rotation-light: #ec6b60; --double: #295a2c; --double-light: #6c9f6d;
-  --magnetic: #7a1466; --magnetic-light: #d66ebc; --magnetic-double: #9b690b;
-  --magnetic-double-light: #f2a618;
+  --rotation: #991a1a; --rotation-light: #ec6b60; --double: #9b690b; --double-light: #f2a618;
+  --magnetic: #7a1466; --magnetic-light: #d66ebc; --magnetic-double: #295a2c;
+  --magnetic-double-light: #6c9f6d;
   --sans: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
   color-scheme: light dark;
 }
@@ -34,9 +34,9 @@
     --text: #e4e5e7; --background: #121417; --muted: #a3a7ae; --rule: #c9ccd1;
     --faint: #3a3e45; --shade: #23262b; --link: #65a3e9; --letter: #9a9ea5; --on-accent: #121417;
     --on-accent-filter: brightness(0);
-    --rotation: #ec6b60; --rotation-light: #991a1a; --double: #6c9f6d; --double-light: #295a2c;
-    --magnetic: #d66ebc; --magnetic-light: #7a1466; --magnetic-double: #f2a618;
-    --magnetic-double-light: #9b690b;
+    --rotation: #ec6b60; --rotation-light: #991a1a; --double: #f2a618; --double-light: #9b690b;
+    --magnetic: #d66ebc; --magnetic-light: #7a1466; --magnetic-double: #6c9f6d;
+    --magnetic-double-light: #295a2c;
   }
 }
 :root[data-theme="light"] { color-scheme: light; }
@@ -44,9 +44,9 @@
   --text: #e4e5e7; --background: #121417; --muted: #a3a7ae; --rule: #c9ccd1;
   --faint: #3a3e45; --shade: #23262b; --link: #65a3e9; --letter: #9a9ea5; --on-accent: #121417;
   --on-accent-filter: brightness(0);
-  --rotation: #ec6b60; --rotation-light: #991a1a; --double: #6c9f6d; --double-light: #295a2c;
-  --magnetic: #d66ebc; --magnetic-light: #7a1466; --magnetic-double: #f2a618;
-  --magnetic-double-light: #9b690b; color-scheme: dark;
+  --rotation: #ec6b60; --rotation-light: #991a1a; --double: #f2a618; --double-light: #9b690b;
+  --magnetic: #d66ebc; --magnetic-light: #7a1466; --magnetic-double: #6c9f6d;
+  --magnetic-double-light: #295a2c; color-scheme: dark;
 }
 .volume-rotation { --accent: var(--rotation); --accent-light: var(--rotation-light); }
 .volume-double { --accent: var(--double); --accent-light: var(--double-light); }

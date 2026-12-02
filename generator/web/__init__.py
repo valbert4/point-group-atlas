@@ -219,8 +219,15 @@ def build(args, out, conditions=True):
     if magnetic_double:
         from ..formats import magnetic_double_notation, present
         notation.activate(magnetic_double_notation.records())
-    groups = chosen(args.web_groups, names.DOUBLE_NAMES if double else
-                    present() if magnetic or magnetic_double else names.NAMES)
+    # the documents in the order in which the volume's file and the maps list them (maps.py): in volumes II and IV the
+    # sections after the continuous preimages (names.DOUBLE_LISTED, names.MAGNETIC_DOUBLE_LISTED), the catalogue's
+    # order left as it is
+    if magnetic_double:
+        have = set(present())
+        catalogue = [s for s in names.MAGNETIC_DOUBLE_LISTED if s in have]
+    else:
+        catalogue = names.DOUBLE_LISTED if double else present() if magnetic else names.NAMES
+    groups = chosen(args.web_groups, catalogue)
     # what the build needs (index.json, KaTeX and node, latex and dvisvgm) before the old files go
     files = data.Files(serialize.read_json(names.repository_path("index.json")),
                        names.CATALOGUE, groups)

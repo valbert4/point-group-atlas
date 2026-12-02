@@ -419,7 +419,7 @@ With `--catalogue double` the stages write in `double/`:
 
 The stage `volume --catalogue double` writes `point-group-atlas-double.pdf`, with the conventions of the point
 groups before those of the double point groups and a contents without figures. Its groups come as on the site:
-the preimages family by family, then the sections, the exceptional preimages and the continuous preimages.
+the preimages family by family, then the exceptional preimages, the continuous preimages and the sections.
 
 With `--catalogue magnetic` the stages write in `magnetic/`, from the records of the point groups:
 
@@ -438,7 +438,8 @@ With `--catalogue magnetic-double` the stages write in `magnetic-double/`, from 
 
 The stage `volume --catalogue magnetic-double` writes `point-group-atlas-magnetic-double.pdf`, with the conventions
 of the point groups before those of the magnetic double point groups and a contents without figures. Its groups
-come as on the site, in the order of volume III, each preimage followed by the sections over it.
+come as on the site, as in volume II: the preimages family by family in the order of volume III, then the exceptional
+preimages, the continuous preimages and the sections, in the order of their images.
 
 ## References
 

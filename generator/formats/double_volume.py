@@ -19,8 +19,9 @@ and sections, compiled until its .aux file no longer changes.  What differs:
     reference to a section of the conventions resolves in whichever file holds it, and the
     preamble defines the commands of both registries (macros).
   - The documents are those of the records built, so that a catalogue built in part gives a
-    volume in part.  They follow the site's order (built, BLOCKS): the preimages family by
-    family, the sections, the exceptional preimages, then the continuous preimages.
+    volume in part.  They follow the site's order (built, BLOCKS, names.DOUBLE_LISTED): the
+    preimages family by family, the exceptional preimages, the continuous preimages, then the
+    sections.
   - A link to another document of the catalogue leads to it in the volume, and is dropped when the
     volume does not hold it; a link to a document of Rotation leads to its PDF in the repository
     on GitHub, at the commit of the title sheet (volume.commit_line), or at main outside a
@@ -88,14 +89,11 @@ def read(stem):
 
 
 def built():
-    """The stems of the records in double/data/json/, in the order of the volume, the site's:
-    the preimages family by family by increasing N, the sections, the exceptional preimages, then
-    the continuous preimages."""
+    """The stems of the records in double/data/json/, in the order of the volume, the site's
+    (names.DOUBLE_LISTED): the preimages family by family by increasing N, the exceptional
+    preimages, the continuous preimages, then the sections."""
     have = {f[:-5] for f in os.listdir(names.path(names.RECORDS_DIR)) if f.endswith(".json")}
-    stems = [names.preimage_stem(names.name_of(family, N)) for family in V.FAMILIES
-             for N in range(1, names.N_MAX + 1)]
-    stems += list(names.DOUBLE_SECTIONS + names.DOUBLE_EXCEPTIONAL + names.DOUBLE_CONTINUOUS)
-    out = [s for s in stems if s in have]
+    out = [s for s in names.DOUBLE_LISTED if s in have]
     if set(out) != have:
         raise ValueError("records outside the order of the volume: %s"
                          % ", ".join(sorted(have - set(out))))
@@ -103,10 +101,10 @@ def built():
 
 
 # The blocks of the contents, as the site groups the documents: the families of the preimages,
-# the sections, the exceptional and the continuous preimages (volume.BLOCKS for the others).
+# the exceptional and the continuous preimages, then the sections (volume.BLOCKS for the others).
 BLOCKS = dict([(f, r"The $\grp{2%s}$ family" % V.FAMILY_TEX[f]) for f in V.FAMILIES]
-              + [("sections", "The sections"), ("exceptional", "The exceptional groups"),
-                 ("continuous", "The continuous groups")])
+              + [("exceptional", "The exceptional groups"), ("continuous", "The continuous groups"),
+                 ("sections", "The sections")])
 BLOCK_MACROS = "\n".join([r"\makeatletter"] + [
     r"\expandafter\def\csname vol@block@%s\endcsname{%s}" % (key, label)
     for key, label in BLOCKS.items()] + [r"\makeatother"])

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
 <title>Point Group Atlas</title>
-<style>.c0{fill:#991A1A}.c0.l{fill:#EC6B60}.c1{fill:#295A2C}.c1.l{fill:#6C9F6D}.c2{fill:#7A1466}.c2.l{fill:#D66EBC}.c3{fill:#9B690B}.c3.l{fill:#F2A618}@media (prefers-color-scheme:dark){.c0{fill:#EC6B60}.c0.l{fill:#991A1A}.c1{fill:#6C9F6D}.c1.l{fill:#295A2C}.c2{fill:#D66EBC}.c2.l{fill:#7A1466}.c3{fill:#F2A618}.c3.l{fill:#9B690B}}</style>
+<style>.c0{fill:#991A1A}.c0.l{fill:#EC6B60}.c1{fill:#9B690B}.c1.l{fill:#F2A618}.c2{fill:#7A1466}.c2.l{fill:#D66EBC}.c3{fill:#295A2C}.c3.l{fill:#6C9F6D}@media (prefers-color-scheme:dark){.c0{fill:#EC6B60}.c0.l{fill:#991A1A}.c1{fill:#F2A618}.c1.l{fill:#9B690B}.c2{fill:#D66EBC}.c2.l{fill:#7A1466}.c3{fill:#6C9F6D}.c3.l{fill:#295A2C}}</style>
 <path class="c1" d="M55.55 47.7L95.94 47.7A46 46 0 0 0 84.11 19.14L55.55 47.7Z"/>
 <path class="c0" d="M47.7 44.45L47.7 4.06A46 46 0 0 0 19.14 15.89L47.7 44.45Z"/>
 <path class="c2" d="M44.45 52.3L4.06 52.3A46 46 0 0 0 15.89 80.86L44.45 52.3Z"/>
