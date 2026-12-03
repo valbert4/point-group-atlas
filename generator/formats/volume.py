@@ -22,12 +22,14 @@ T, Th, Td, O, Oh, I and Ih, then the seven continuous groups (names.CONTINUOUS).
 
 Each document is set from the same LaTeX as its own PDF (latex.body, conventions.body,
 conventions.references_body), from a fresh sheet: its title, its contents list (the references
-have none), its running head, then its parts and sections.  In the volume its equation labels and
-anchors carry its name, its links to another group's PDF lead to that group, its references to
-CONVENTIONS.pdf lead to the conventions, and the conventions' to REFERENCES.pdf lead to the
-references; the sheets are numbered through the volume from the title sheet, so that a sheet's
-number is its place in the file in every viewer, and the outline nests each document's parts and
-sections under it.  The volume is compiled as pdf.py
+have none), its running head, then its parts and sections.  A group's document shows the figure of
+its group right of its title and, in its simple drawing, in its running head (style.FIGURE_MACROS,
+FIGURE_MACROS), read from the files of solids.DOCFIGURES beside volume.tex that \nextfigure
+names.  In the volume its equation labels and anchors carry its name, its links to another group's
+PDF lead to that group, its references to CONVENTIONS.pdf lead to the conventions, and the
+conventions' to REFERENCES.pdf lead to the references; the sheets are numbered through the volume
+from the title sheet, so that a sheet's number is its place in the file in every viewer, and the
+outline nests each document's parts and sections under it.  The volume is compiled as pdf.py
 compiles a document, again until its .aux file no longer changes; it is written to PATH and is not
 part of the repository's data.  The notation of every document and of the whole volume is linted
 as in the formats stage (lint.py).
@@ -127,6 +129,24 @@ MACROS = MACROS.replace("FIGURES", FIGURES)
 MACROS += "\n".join([r"\makeatletter"]
                     + [r"\expandafter\def\csname vol@block@%s\endcsname{%s}" % (key, label)
                        for key, label in BLOCKS.items()] + [r"\makeatother"])
+# The documents of this volume show the figure of their group (solids.py, style.FIGURE_MACROS):
+# \nextfigure{name} before a document's \startdocument names it, and \startdocument, defined again,
+# sets it after its \clearpage (so that the last sheet of the document before keeps its own) from
+# the files of solids.DOCFIGURES beside volume.tex (compile_volume), the detailed drawing of
+# <name>.tex right of the title and the simple one of <name>-simple.tex in the running head.  The
+# volumes of the other catalogues take MACROS alone.
+START = re.search(r"\\newcommand\\startdocument\[4\]\{.*?\\end\{center\}\}", MACROS, re.S).group(0)
+FIGURE_MACROS = START.replace(
+    r"\newcommand\startdocument[4]{\clearpage",
+    r"\renewcommand\startdocument[4]{\clearpage\clearfigures" "\n"
+    r"  \ifx\vol@next\@empty\else\setdocfigures{\input{\vol@next}}{\input{\vol@simple}}\fi"
+    r"\global\let\vol@next\@empty",
+    1).replace(r"\fancyhead[L]{\small #3}", r"\fancyhead[L]{\small\headfigure #3}", 1)
+assert FIGURE_MACROS.count(r"\headfigure") == 1 and FIGURE_MACROS.count(r"\setdocfigures") == 1
+FIGURE_MACROS = "\n".join([r"\makeatletter\let\vol@next\@empty",
+                           r"\newcommand\nextfigure[1]{\gdef\vol@next{%s/#1.tex}\gdef\vol@simple{%s/#1%s.tex}}"
+                           % (solids.DOCFIGURES, solids.DOCFIGURES, solids.SIMPLE_FILE),
+                           FIGURE_MACROS, r"\makeatother"])
 
 # The outline levels of the sections of a document without parts (the conventions), and those of
 # the group documents, whose sections stand under their parts.
@@ -193,9 +213,9 @@ def group_document(name, rec, lattice, known, reports=None):
                              % (name, target))
     if r"\href{" in text or "CONVENTIONS.pdf" in text:
         raise ValueError("%s: a link or a reference to CONVENTIONS.pdf is left" % name)
-    return "\n".join([r"\startdocument{%s}{\texorpdfstring{$%s$}{%s}}{$%s$}{%s}" % (
-                          name, symbol, bookmark(rec["group"]["schoenflies"]), symbol,
-                          latex.title_text(symbol, name)),
+    start = r"\startdocument{%s}{\texorpdfstring{$%s$}{%s}}{$%s$}{%s}" % (
+        name, symbol, bookmark(rec["group"]["schoenflies"]), symbol, latex.title_text(symbol, name))
+    return "\n".join([solids.volume_figure(name) + start,
                       r"\documentcontents{%s}" % name, text])
 
 
@@ -399,8 +419,9 @@ def render():
     reports = []
     conv, known = conventions_document(reports)
     parts = [r"\pdfinfoomitdate=1", r"\pdftrailerid{}", r"\pdfsuppressptexinfo=-1",
-             r"\documentclass[10pt,a4paper]{article}", style.STYLE, notation.MACROS, latex.MACROS,
-             conventions.MACROS, MACROS, TITLE_PACKAGES,
+             r"\documentclass[10pt,a4paper]{article}", style.STYLE, style.FIGURE_MACROS,
+             notation.MACROS, latex.MACROS, conventions.MACROS, MACROS, FIGURE_MACROS,
+             TITLE_PACKAGES,
              r"\hypersetup{pdftitle={%s},pdfsubject={%s}}" % (style.TITLES["rotation"], SUBJECT),
              r"\begin{document}", title_sheet(style.VOLUMES["rotation"])]
     parts += [r"\clearpage\pagestyle{plain}\pdfbookmark[0]{Contents}{contents}",
@@ -421,8 +442,10 @@ def render():
 
 def compile_volume(tex, out, files=()):
     """Compile the volume until its .aux file no longer changes and write the PDF to `out`;
-    files, {path relative to the volume: text}, are written beside it."""
+    files, {path relative to the volume: text}, are written beside it, with the figures of its
+    documents (solids.volume_files)."""
     env = dict(os.environ, **pdf.ENVIRONMENT)
+    files = dict(files, **solids.volume_files(tex))
     with tempfile.TemporaryDirectory() as work:
         serialize.write_text(os.path.join(work, "volume.tex"), tex)
         for path, text in dict(files).items():

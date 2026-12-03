@@ -7,8 +7,9 @@ PDFs are built from: each section of a group's document is latex.sections() conv
 references their Markdown (markdown.py), all in the frame of site.py.  The site is written into
 DIR, outside the repository: DIR/<catalogue>/ (with DIR/<catalogue>/references/, the works that the
 volume cites, as its PDF lists them), DIR/references/ (every reference), DIR/static/ (site.css,
-site.js, the tab icons and the title of the bar from logo/, and the fonts, STIX Two from TeX
-Live with hints removed by fontTools, with their license OFL.txt beside them) and the home
+site.js, the tab icons and the title of the bar from logo/, the fonts, STIX Two from TeX Live
+with hints removed by fontTools, with their license OFL.txt beside them, and the figures of
+volume I's groups in static/solids/, all 94 in every build) and the home
 DIR/index.html, with a line of the bank quotes.json under the volumes (quotes.py); the data
 files are linked on GitHub at the commit (data.py); the volume as one PDF, as the volume stage
 builds it, is DIR/<catalogue>/<its file name> (--volume PDF serves a built one); a build
@@ -16,11 +17,12 @@ replaces the files of its catalogue there.
 --groups builds some groups only, their links to the others left as text, and no volume PDF
 without --volume.  --cache keeps the MathML of the formulas between builds (a SQLite file).
 
-Each group's diagram is compiled to SVG (figures.py), each numbered display has its info box
-(site.py), and the maps of the site are sitemap.json and llms.txt (maps.py).  Volume II links to
-volume I where DIR holds it, so volume I is built first; the square of related groups in the bar of
-a group's files (related.py) links the other three volumes where DIR holds them, so a full site
-builds the four volumes and then volumes I, II and III again.
+Each group's diagram and each figure of solids.py are compiled to SVG (figures.py), each
+numbered display has its info box (site.py), and the maps of the site are sitemap.json and
+llms.txt (maps.py).  Volume II links to volume I where DIR holds it, so volume I is built first;
+the square of related groups in the bar of a group's files (related.py) links the other three
+volumes where DIR holds them, so a full site builds the four volumes and then volumes I, II and
+III again.
 
 The build stops on a command or environment that the converter does not know, on a formula that
 KaTeX cannot read, and, once the files are written, on any TeX left in the text of a file, on any
@@ -270,6 +272,11 @@ def build(args, out, conditions=True):
         site.volume_pdf = volume_pdf(args, out)
         site.references = S.write_volume_references(site, references_md)
         S.write_volume(site)
+        # every figure into static/solids/, which each build empties: the files of volume I use them, whichever
+        # volume is built last
+        for name in names.NAMES:
+            if S.solids.tikz(name) is not None:
+                site.solid(name)
     finally:
         renderer.close()
         diagrams.close()

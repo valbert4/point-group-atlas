@@ -745,9 +745,10 @@ ROW_ORDER_TAG = ("row order", "The copies labeled row order are selected by the 
 
 def section_fusion(D):
     """The products of the corepresentations, the record's fusion (CONVENTIONS.md section 38), as
-    volume I sets its products: a grid where every product is one corepresentation, else the table
-    of the pairs, a square with its antisymmetrized square in braces, from the record's
-    symmetrized powers (section 34), which must add up to the square."""
+    volume I sets its products: a matrix by the line rule (representations.products_form), else the
+    grid in blocks of columns of a group whose every product is one corepresentation, else the
+    table of the pairs; a square with its antisymmetrized square in braces, from the record's
+    symmetrized powers (section 34), which must add up to the square (corep_cells)."""
     fus = D.stored["fusion"]
     order = [c["irrep"] for c in D.coreps]
     if fus["corepresentations"] != order:
@@ -756,7 +757,19 @@ def section_fusion(D):
 
     def label(i):
         return D.corep_label(D.corep_of[i])
-    if all(len(p["terms"]) == 1 and p["terms"][0]["multiplicity"] == 1 for p in fus["products"]):
+    cells = corep_cells(D, fus)
+    # the matrix where it fits the line, its long sums on two lines where only that fits
+    # (representations.products_form), else the grid in blocks of columns of a group whose every
+    # product is one corepresentation, else the list
+    lines, width = R.products_form(order, order, cells, label)
+    if lines:
+        D.w(D.define("matrix.corep.factors") + (
+            R.grid_sentence(r"\mathcal{D}", "corepresentation", COREP_ORDER) if R.one_each(cells)
+            else matrix_sentence(D, R.has_braces(cells), lines)))
+        R.product_matrix(D, order, order, cells, label, lines, width)
+        return
+    if R.GRID_IN_BLOCKS and all(len(p["terms"]) == 1 and p["terms"][0]["multiplicity"] == 1
+                                for p in fus["products"]):
         D.w(D.define("matrix.corep.factors")
             + R.grid_sentence(r"\mathcal{D}", "corepresentation", COREP_ORDER))
         product = {}
@@ -770,8 +783,17 @@ def section_fusion(D):
         + r"A row gives its factors $\mathcal{D}_1 \le \mathcal{D}_2$, in %s, and their product "
           r"$\mathcal{D}_1\irrprod\mathcal{D}_2$, a square with its antisymmetric part in braces."
         % COREP_ORDER)
+    rows = [(label(a), label(b), R.parts_tex(cells[(a, b)], label))
+            for a, b in ((p["a"], p["b"]) for p in fus["products"])]
+    R.product_table(D, rows, r"\mathcal{D}")
+
+
+def corep_cells(D, fus):
+    """{(a, b): the terms of a x b (representations.square_parts)} of the record's fusion, a square
+    with its antisymmetrized square apart, from the record's symmetrized powers (section 34), which
+    must add up to the square; in volumes III and IV."""
     powers = {x["corepresentation"]: x for x in D.stored["symmetrized_powers"]}
-    rows = []
+    cells = {}
     for p in fus["products"]:
         terms = [(t["corepresentation"], t["multiplicity"]) for t in p["terms"]]
         anti = {}
@@ -784,8 +806,18 @@ def section_fusion(D):
             if dict(whole) != dict(terms):
                 raise ValueError("%s: the powers of %s do not add up to its square" % (D.name,
                                                                                        p["a"]))
-        rows.append((label(p["a"]), label(p["b"]), R.square_sum(terms, anti, label)))
-    R.product_table(D, rows, r"\mathcal{D}")
+        cells[(p["a"], p["b"])] = R.square_parts(terms, anti)
+    return cells
+
+
+def matrix_sentence(D, square, lines):
+    """The sentence that leads a matrix of products that are sums, in volume III: the braces of a
+    square when one has an antisymmetric part, and the long sums on two lines (lines 2)."""
+    return (r"Row $\mathcal{D}_1$, column $\mathcal{D}_2$ gives the product "
+            r"$\mathcal{D}_1\irrprod\mathcal{D}_2$ of two corepresentations of $%s$, equal to "
+            r"$\mathcal{D}_2\irrprod\mathcal{D}_1$, for $\mathcal{D}_1 \le \mathcal{D}_2$ in %s.%s%s"
+            % (D.sym, COREP_ORDER, " A square has its antisymmetric part in braces." if square
+               else "", R.TWO_LINES if lines == 2 else ""))
 
 
 def separation_rules(c):

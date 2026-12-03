@@ -19,6 +19,9 @@ names.CATALOGUES, rotation by default), and the paths below are relative to that
     schema                            schema/
     index                             index.json at the repository root: every record of every
                                       catalogue with its files, their sizes and SHA-256 digests
+    widths                            generator/data/label_widths.json: TeX's widths of the labels
+                                      of the matrices of products of the four catalogues (not a
+                                      stage of all)
     all [--with-store] [--jobs N]     every stage, in the order that ORDER states
     volume [--out PATH]               the conventions, the documents, the references and the
                                       index of notation as one PDF (by default
@@ -57,6 +60,7 @@ STAGES = {
     "pdf": "generator.formats.pdf",
     "schema": "generator.schema",
     "index": "generator.index",
+    "widths": "generator.formats.widths",
     "volume": "generator.formats.volume",
     "web": "generator.web",
 }
@@ -156,6 +160,9 @@ def parser():
     jobs(p, "one group each")
     stage("schema", help="schema/")
     sub.add_parser("index", help="index.json: every record with its files")
+    sub.add_parser("widths", help="generator/data/label_widths.json: TeX's widths of the labels of "
+                                  "the matrices of products of the four catalogues (not a stage "
+                                  "of all)")
     p = stage("all", help="every stage (store only with --with-store)", epilog=ORDER)
     p.add_argument("--with-store", action="store_true",
                    help="also compute the bases of T, O, I")

@@ -1091,28 +1091,42 @@ COREP_ORDER = (r"the order of the corepresentations of the corepresentation tabl
 
 
 def section_fusion(D):
-    """The products of the corepresentations with a spinor factor, the record's fusion (CONVENTIONS.md section 46)."""
+    """The products of the corepresentations with a spinor factor, the record's fusion (CONVENTIONS.md section 46): a
+    matrix by the line rule (representations.products_form), its rows every corepresentation and its columns the
+    spinor ones, else the table of the pairs."""
     if D.section_record:
         return
     fus = D.stored["fusion"]
     D.section("Products of corepresentations", "sections 34, 38 and 46")
+    cells = ML.corep_cells(D, fus)
+    # the matrix where it fits the line, its long sums on two lines where only that fits
+    # (representations.products_form): its rows every corepresentation, its columns the spinor ones,
+    # the second factors of the products
+    order = fus["corepresentations"]
+    rows = [x for x in order if any(a == x for a, _ in cells)]
+    cols = [x for x in order if any(b == x for _, b in cells)]
+    lines, width = R.products_form(rows, cols, cells, D.label)
+    if lines:
+        product = (r"Every product $\mathcal{D}_1\irrprod\mathcal{D}_2$ with a spinor factor, equal to "
+                   r"$\mathcal{D}_2\irrprod\mathcal{D}_1$, is one corepresentation, in row $\mathcal{D}_1$, column "
+                   r"$\mathcal{D}_2$ for $\mathcal{D}_1 \le \mathcal{D}_2$. " if R.one_each(cells) else
+                   r"Row $\mathcal{D}_1$, column $\mathcal{D}_2$ gives a product $\mathcal{D}_1\irrprod\mathcal{D}_2$ "
+                   r"with a spinor factor, equal to $\mathcal{D}_2\irrprod\mathcal{D}_1$, for "
+                   r"$\mathcal{D}_1 \le \mathcal{D}_2$. ")
+        D.w(r"The products of two corepresentations of %s are those of its document. " % magnetic_linked(D.M)
+            + D.define("matrix.corep.factors") + product
+            + r"The rows are the corepresentations in %s, and the columns the spinor ones.%s%s"
+            % (COREP_ORDER, " A square has its antisymmetric part in braces." if R.has_braces(cells) else "",
+               R.TWO_LINES if lines == 2 else ""))
+        R.product_matrix(D, rows, cols, cells, D.label, lines, width)
+        return
     D.w(r"The products of two corepresentations of %s are those of its document. " % magnetic_linked(D.M)
         + D.define("matrix.corep.factors")
         + r"A row is a product $\mathcal{D}_1\irrprod\mathcal{D}_2$ with a spinor factor, $\mathcal{D}_1 \le "
           r"\mathcal{D}_2$ in %s. A row gives its factors and the product, a square with its antisymmetric part in "
           r"braces." % COREP_ORDER)
-    powers = {x["corepresentation"]: x for x in D.stored["symmetrized_powers"]}
-    rows = []
-    for p in fus["products"]:
-        terms = [(t["corepresentation"], t["multiplicity"]) for t in p["terms"]]
-        anti = {}
-        if p["a"] == p["b"]:
-            anti = {t["corepresentation"]: t["multiplicity"] for t in powers[p["a"]]["antisymmetrized_square"]}
-            whole = Counter(anti)
-            whole.update({t["corepresentation"]: t["multiplicity"] for t in powers[p["a"]]["symmetrized_square"]})
-            if dict(whole) != dict(terms):
-                raise ValueError("%s: the powers of %s do not add up to its square" % (D.name, p["a"]))
-        rows.append((D.label(p["a"]), D.label(p["b"]), R.square_sum(terms, anti, D.label)))
+    rows = [(D.label(p["a"]), D.label(p["b"]), R.parts_tex(cells[(p["a"], p["b"])], D.label))
+            for p in fus["products"]]
     R.product_table(D, rows, r"\mathcal{D}")
 
 

@@ -441,48 +441,24 @@ $k$ & sym & $\repD{\irr{e}_{1/2}}(g)$ & $\repD{\irr{e}_{3/2}}(g)$ & $\repD{\irr{
 28 & $\cls{C_{2}}$ & $\left(\begin{irmatrix}{0.2778em}0 & \rootunity{16}\\\rootunity{16}^{7} & 0\end{irmatrix}\right)$ & $\left(\begin{irmatrix}{0.2778em}0 & \rootunity{16}^{3}\\\rootunity{16}^{5} & 0\end{irmatrix}\right)$ & $\left(\begin{irmatrix}{0.2778em}0 & \rootunity{16}^{5}\\\rootunity{16}^{3} & 0\end{irmatrix}\right)$ & $\left(\begin{irmatrix}{0.2778em}0 & \rootunity{16}^{7}\\\rootunity{16} & 0\end{irmatrix}\right)$\\*\addlinespace[6pt]
 30 & $\cls{C_{2}}$ & $\left(\begin{irmatrix}{0.2778em}0 & \rootunity{16}^{3}\\\rootunity{16}^{5} & 0\end{irmatrix}\right)$ & $\left(\begin{irmatrix}{0.2778em}0 & -\rootunity{16}\\-\rootunity{16}^{7} & 0\end{irmatrix}\right)$ & $\left(\begin{irmatrix}{0.2778em}0 & -\rootunity{16}^{7}\\-\rootunity{16} & 0\end{irmatrix}\right)$ & $\left(\begin{irmatrix}{0.2778em}0 & \rootunity{16}^{5}\\\rootunity{16}^{3} & 0\end{irmatrix}\right)$\\
 \bottomrule\end{longtable}}
-\needspace{249pt}
+\needspace{340pt}
 \section{Direct products of irreps}\label{s:fusion}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../../rotation/CONVENTIONS.pdf\#conv.10}{10}.
-\leavevmode\label{n:irrep.Gamma.factors}Pairs $\Gamma_1 \le \Gamma_2$ in irrep order are listed, and a square $\Gamma_1\irrprod\Gamma_1$ has its antisymmetric part in braces.
-{\small\begin{longtable}{@{}lll@{\hspace{18pt}}lll@{}}\toprule
-$\Gamma_1$ & $\Gamma_2$ & $\Gamma_1 \irrprod \Gamma_2$ & $\Gamma_1$ & $\Gamma_2$ & $\Gamma_1 \irrprod \Gamma_2$\\\midrule\endhead
+\leavevmode\label{n:irrep.Gamma.factors}Row $\Gamma_1$, column $\Gamma_2$ gives the product $\Gamma_1\irrprod\Gamma_2$, equal to $\Gamma_2\irrprod\Gamma_1$, for $\Gamma_1 \le \Gamma_2$ in irrep order. A square $\Gamma_1\irrprod\Gamma_1$ has its antisymmetric part in braces. A product of three or more terms takes two lines, broken at a $\oplus$ that opens the second.
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}lccccccccccc@{}}\toprule
+$\irrprod$ & $\irr{a}_{1}$ & $\irr{a}_{2}$ & $\irr{b}_{1}$ & $\irr{b}_{2}$ & $\irr{e}_{1}$ & $\irr{e}_{2}$ & $\irr{e}_{3}$ & $\irr{e}_{1/2}$ & $\irr{e}_{3/2}$ & $\irr{e}_{5/2}$ & $\irr{e}_{7/2}$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
-$\irr{a}_{1}$ & $\irr{a}_{1}$ & $\irr{a}_{1}$ & $\irr{a}_{2}$ & $\irr{a}_{2}$ & $\irr{a}_{1}$\\*
-$\irr{a}_{1}$ & $\irr{a}_{2}$ & $\irr{a}_{2}$ & $\irr{a}_{2}$ & $\irr{b}_{1}$ & $\irr{b}_{2}$\\*
-$\irr{a}_{1}$ & $\irr{b}_{1}$ & $\irr{b}_{1}$ & $\irr{a}_{2}$ & $\irr{b}_{2}$ & $\irr{b}_{1}$\\*
-$\irr{a}_{1}$ & $\irr{b}_{2}$ & $\irr{b}_{2}$ & $\irr{a}_{2}$ & $\irr{e}_{1}$ & $\irr{e}_{1}$\\*
-$\irr{a}_{1}$ & $\irr{e}_{1}$ & $\irr{e}_{1}$ & $\irr{a}_{2}$ & $\irr{e}_{2}$ & $\irr{e}_{2}$\\*
-$\irr{a}_{1}$ & $\irr{e}_{2}$ & $\irr{e}_{2}$ & $\irr{a}_{2}$ & $\irr{e}_{3}$ & $\irr{e}_{3}$\\*
-$\irr{a}_{1}$ & $\irr{e}_{3}$ & $\irr{e}_{3}$ & $\irr{a}_{2}$ & $\irr{e}_{1/2}$ & $\irr{e}_{1/2}$\\*
-$\irr{a}_{1}$ & $\irr{e}_{1/2}$ & $\irr{e}_{1/2}$ & $\irr{a}_{2}$ & $\irr{e}_{3/2}$ & $\irr{e}_{3/2}$\\*
-$\irr{a}_{1}$ & $\irr{e}_{3/2}$ & $\irr{e}_{3/2}$ & $\irr{a}_{2}$ & $\irr{e}_{5/2}$ & $\irr{e}_{5/2}$\\*
-$\irr{a}_{1}$ & $\irr{e}_{5/2}$ & $\irr{e}_{5/2}$ & $\irr{a}_{2}$ & $\irr{e}_{7/2}$ & $\irr{e}_{7/2}$\\*
-$\irr{a}_{1}$ & $\irr{e}_{7/2}$ & $\irr{e}_{7/2}$ & $\irr{b}_{1}$ & $\irr{b}_{1}$ & $\irr{a}_{1}$\\
-\grouprule{0pt}{\heavyrulewidth}
-$\irr{b}_{1}$ & $\irr{b}_{2}$ & $\irr{a}_{2}$ & $\irr{b}_{2}$ & $\irr{e}_{3}$ & $\irr{e}_{1}$\\*
-$\irr{b}_{1}$ & $\irr{e}_{1}$ & $\irr{e}_{3}$ & $\irr{b}_{2}$ & $\irr{e}_{1/2}$ & $\irr{e}_{7/2}$\\*
-$\irr{b}_{1}$ & $\irr{e}_{2}$ & $\irr{e}_{2}$ & $\irr{b}_{2}$ & $\irr{e}_{3/2}$ & $\irr{e}_{5/2}$\\*
-$\irr{b}_{1}$ & $\irr{e}_{3}$ & $\irr{e}_{1}$ & $\irr{b}_{2}$ & $\irr{e}_{5/2}$ & $\irr{e}_{3/2}$\\*
-$\irr{b}_{1}$ & $\irr{e}_{1/2}$ & $\irr{e}_{7/2}$ & $\irr{b}_{2}$ & $\irr{e}_{7/2}$ & $\irr{e}_{1/2}$\\*
-$\irr{b}_{1}$ & $\irr{e}_{3/2}$ & $\irr{e}_{5/2}$ & $\irr{e}_{1}$ & $\irr{e}_{1}$ & $\irr{a}_{1} \oplus \{\irr{a}_{2}\} \oplus \irr{e}_{2}$\\*
-$\irr{b}_{1}$ & $\irr{e}_{5/2}$ & $\irr{e}_{3/2}$ & $\irr{e}_{1}$ & $\irr{e}_{2}$ & $\irr{e}_{1} \oplus \irr{e}_{3}$\\*
-$\irr{b}_{1}$ & $\irr{e}_{7/2}$ & $\irr{e}_{1/2}$ & $\irr{e}_{1}$ & $\irr{e}_{3}$ & $\irr{b}_{1} \oplus \irr{b}_{2} \oplus \irr{e}_{2}$\\*
-$\irr{b}_{2}$ & $\irr{b}_{2}$ & $\irr{a}_{1}$ & $\irr{e}_{1}$ & $\irr{e}_{1/2}$ & $\irr{e}_{1/2} \oplus \irr{e}_{3/2}$\\*
-$\irr{b}_{2}$ & $\irr{e}_{1}$ & $\irr{e}_{3}$ & $\irr{e}_{1}$ & $\irr{e}_{3/2}$ & $\irr{e}_{1/2} \oplus \irr{e}_{5/2}$\\*
-$\irr{b}_{2}$ & $\irr{e}_{2}$ & $\irr{e}_{2}$ & $\irr{e}_{1}$ & $\irr{e}_{5/2}$ & $\irr{e}_{3/2} \oplus \irr{e}_{7/2}$\\
-\grouprule{0pt}{\heavyrulewidth}
-$\irr{e}_{1}$ & $\irr{e}_{7/2}$ & $\irr{e}_{5/2} \oplus \irr{e}_{7/2}$ & $\irr{e}_{3}$ & $\irr{e}_{7/2}$ & $\irr{e}_{1/2} \oplus \irr{e}_{3/2}$\\*
-$\irr{e}_{2}$ & $\irr{e}_{2}$ & $\irr{a}_{1} \oplus \{\irr{a}_{2}\} \oplus \irr{b}_{1} \oplus \irr{b}_{2}$ & $\irr{e}_{1/2}$ & $\irr{e}_{1/2}$ & $\{\irr{a}_{1}\} \oplus \irr{a}_{2} \oplus \irr{e}_{1}$\\*
-$\irr{e}_{2}$ & $\irr{e}_{3}$ & $\irr{e}_{1} \oplus \irr{e}_{3}$ & $\irr{e}_{1/2}$ & $\irr{e}_{3/2}$ & $\irr{e}_{1} \oplus \irr{e}_{2}$\\*
-$\irr{e}_{2}$ & $\irr{e}_{1/2}$ & $\irr{e}_{3/2} \oplus \irr{e}_{5/2}$ & $\irr{e}_{1/2}$ & $\irr{e}_{5/2}$ & $\irr{e}_{2} \oplus \irr{e}_{3}$\\*
-$\irr{e}_{2}$ & $\irr{e}_{3/2}$ & $\irr{e}_{1/2} \oplus \irr{e}_{7/2}$ & $\irr{e}_{1/2}$ & $\irr{e}_{7/2}$ & $\irr{b}_{1} \oplus \irr{b}_{2} \oplus \irr{e}_{3}$\\*
-$\irr{e}_{2}$ & $\irr{e}_{5/2}$ & $\irr{e}_{1/2} \oplus \irr{e}_{7/2}$ & $\irr{e}_{3/2}$ & $\irr{e}_{3/2}$ & $\{\irr{a}_{1}\} \oplus \irr{a}_{2} \oplus \irr{e}_{3}$\\*
-$\irr{e}_{2}$ & $\irr{e}_{7/2}$ & $\irr{e}_{3/2} \oplus \irr{e}_{5/2}$ & $\irr{e}_{3/2}$ & $\irr{e}_{5/2}$ & $\irr{b}_{1} \oplus \irr{b}_{2} \oplus \irr{e}_{1}$\\*
-$\irr{e}_{3}$ & $\irr{e}_{3}$ & $\irr{a}_{1} \oplus \{\irr{a}_{2}\} \oplus \irr{e}_{2}$ & $\irr{e}_{3/2}$ & $\irr{e}_{7/2}$ & $\irr{e}_{2} \oplus \irr{e}_{3}$\\*
-$\irr{e}_{3}$ & $\irr{e}_{1/2}$ & $\irr{e}_{5/2} \oplus \irr{e}_{7/2}$ & $\irr{e}_{5/2}$ & $\irr{e}_{5/2}$ & $\{\irr{a}_{1}\} \oplus \irr{a}_{2} \oplus \irr{e}_{3}$\\*
-$\irr{e}_{3}$ & $\irr{e}_{3/2}$ & $\irr{e}_{3/2} \oplus \irr{e}_{7/2}$ & $\irr{e}_{5/2}$ & $\irr{e}_{7/2}$ & $\irr{e}_{1} \oplus \irr{e}_{2}$\\*
-$\irr{e}_{3}$ & $\irr{e}_{5/2}$ & $\irr{e}_{1/2} \oplus \irr{e}_{5/2}$ & $\irr{e}_{7/2}$ & $\irr{e}_{7/2}$ & $\{\irr{a}_{1}\} \oplus \irr{a}_{2} \oplus \irr{e}_{1}$\\
+$\irr{a}_{1}$ & $\irr{a}_{1}$ & $\irr{a}_{2}$ & $\irr{b}_{1}$ & $\irr{b}_{2}$ & $\irr{e}_{1}$ & $\irr{e}_{2}$ & $\irr{e}_{3}$ & $\irr{e}_{1/2}$ & $\irr{e}_{3/2}$ & $\irr{e}_{5/2}$ & $\irr{e}_{7/2}$\\*
+$\irr{a}_{2}$ &  & $\irr{a}_{1}$ & $\irr{b}_{2}$ & $\irr{b}_{1}$ & $\irr{e}_{1}$ & $\irr{e}_{2}$ & $\irr{e}_{3}$ & $\irr{e}_{1/2}$ & $\irr{e}_{3/2}$ & $\irr{e}_{5/2}$ & $\irr{e}_{7/2}$\\*
+$\irr{b}_{1}$ &  &  & $\irr{a}_{1}$ & $\irr{a}_{2}$ & $\irr{e}_{3}$ & $\irr{e}_{2}$ & $\irr{e}_{1}$ & $\irr{e}_{7/2}$ & $\irr{e}_{5/2}$ & $\irr{e}_{3/2}$ & $\irr{e}_{1/2}$\\*
+$\irr{b}_{2}$ &  &  &  & $\irr{a}_{1}$ & $\irr{e}_{3}$ & $\irr{e}_{2}$ & $\irr{e}_{1}$ & $\irr{e}_{7/2}$ & $\irr{e}_{5/2}$ & $\irr{e}_{3/2}$ & $\irr{e}_{1/2}$\\*
+$\irr{e}_{1}$ &  &  &  &  & \begin{tabular}[t]{@{}c@{}}$\irr{a}_{1} \oplus \{\irr{a}_{2}\}$\\${}\oplus \irr{e}_{2}$\end{tabular} & $\irr{e}_{1} \oplus \irr{e}_{3}$ & \begin{tabular}[t]{@{}c@{}}$\irr{b}_{1} \oplus \irr{b}_{2}$\\${}\oplus \irr{e}_{2}$\end{tabular} & $\irr{e}_{1/2} \oplus \irr{e}_{3/2}$ & $\irr{e}_{1/2} \oplus \irr{e}_{5/2}$ & $\irr{e}_{3/2} \oplus \irr{e}_{7/2}$ & $\irr{e}_{5/2} \oplus \irr{e}_{7/2}$\\*
+$\irr{e}_{2}$ &  &  &  &  &  & \begin{tabular}[t]{@{}c@{}}$\irr{a}_{1} \oplus \{\irr{a}_{2}\}$\\${}\oplus \irr{b}_{1} \oplus \irr{b}_{2}$\end{tabular} & $\irr{e}_{1} \oplus \irr{e}_{3}$ & $\irr{e}_{3/2} \oplus \irr{e}_{5/2}$ & $\irr{e}_{1/2} \oplus \irr{e}_{7/2}$ & $\irr{e}_{1/2} \oplus \irr{e}_{7/2}$ & $\irr{e}_{3/2} \oplus \irr{e}_{5/2}$\\*
+$\irr{e}_{3}$ &  &  &  &  &  &  & \begin{tabular}[t]{@{}c@{}}$\irr{a}_{1} \oplus \{\irr{a}_{2}\}$\\${}\oplus \irr{e}_{2}$\end{tabular} & $\irr{e}_{5/2} \oplus \irr{e}_{7/2}$ & $\irr{e}_{3/2} \oplus \irr{e}_{7/2}$ & $\irr{e}_{1/2} \oplus \irr{e}_{5/2}$ & $\irr{e}_{1/2} \oplus \irr{e}_{3/2}$\\*
+$\irr{e}_{1/2}$ &  &  &  &  &  &  &  & \begin{tabular}[t]{@{}c@{}}$\{\irr{a}_{1}\} \oplus \irr{a}_{2}$\\${}\oplus \irr{e}_{1}$\end{tabular} & $\irr{e}_{1} \oplus \irr{e}_{2}$ & $\irr{e}_{2} \oplus \irr{e}_{3}$ & \begin{tabular}[t]{@{}c@{}}$\irr{b}_{1} \oplus \irr{b}_{2}$\\${}\oplus \irr{e}_{3}$\end{tabular}\\*
+$\irr{e}_{3/2}$ &  &  &  &  &  &  &  &  & \begin{tabular}[t]{@{}c@{}}$\{\irr{a}_{1}\} \oplus \irr{a}_{2}$\\${}\oplus \irr{e}_{3}$\end{tabular} & \begin{tabular}[t]{@{}c@{}}$\irr{b}_{1} \oplus \irr{b}_{2}$\\${}\oplus \irr{e}_{1}$\end{tabular} & $\irr{e}_{2} \oplus \irr{e}_{3}$\\*
+$\irr{e}_{5/2}$ &  &  &  &  &  &  &  &  &  & \begin{tabular}[t]{@{}c@{}}$\{\irr{a}_{1}\} \oplus \irr{a}_{2}$\\${}\oplus \irr{e}_{3}$\end{tabular} & $\irr{e}_{1} \oplus \irr{e}_{2}$\\*
+$\irr{e}_{7/2}$ &  &  &  &  &  &  &  &  &  &  & \begin{tabular}[t]{@{}c@{}}$\{\irr{a}_{1}\} \oplus \irr{a}_{2}$\\${}\oplus \irr{e}_{1}$\end{tabular}\\
 \bottomrule\end{longtable}}
 \needspace{110pt}
 \section{Clebsch--Gordan coefficients}\label{s:clebsch_gordan}

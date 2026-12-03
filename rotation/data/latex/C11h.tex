@@ -123,8 +123,25 @@
 \makeatother
 \fancypagestyle{opening}{\fancyhf{}\fancyfoot[C]{\small\thepage}%
   \fancyhead[L]{\smash{\raisebox{-9.5mm}{\volumemark{12mm}}}}}
+\makeatletter
+\newbox\docfig@box
+\newcommand\docfigunit{1cm}
+\newcommand\setdocfigure[3]{\setbox\docfig@box\hbox{\def\docfigunit{#2}#3}%
+  \immediate\pdfxform resources {\pgf@sys@pdf@possible@resources}\docfig@box
+  \expandafter\xdef\csname docfig@#1\endcsname{\the\pdflastxform}}
+\newcommand\setdocfigures[2]{\setdocfigure{title}{1cm}{#1}\setdocfigure{head}{0.44cm}{#2}}
+\newcommand\clearfigures{\global\let\docfig@title\@empty\global\let\docfig@head\@empty}
+\clearfigures
+\newcommand\titlefigure{\ifx\docfig@title\@empty\else
+  \smash{\raisebox{\dimexpr-9.5mm-(16mm-12mm)/2\relax}{\vbox to 16mm{\vfil
+  \hbox to 16mm{\hss\pdfrefxform\docfig@title\relax\hss}\vfil}}}\fi}
+\newcommand\headfigure{\ifx\docfig@head\@empty\else
+  \smash{\raisebox{-0.8pt}{\pdfrefxform\docfig@head\relax}}\hspace{0.6em}\fi}
+\makeatother
+\fancypagestyle{opening}{\fancyhf{}\fancyfoot[C]{\small\thepage}%
+  \fancyhead[L]{\smash{\raisebox{-9.5mm}{\volumemark{12mm}}}}\fancyhead[R]{\titlefigure}}
 \hypersetup{pdftitle={C11h: Point Group Atlas, volume I: point groups}, pdfsubject={Point Group Atlas record C11h, schema point-group-atlas/group/1}}
-\fancyhead[L]{\small $\grp{C_{11h}}$}
+\fancyhead[L]{\small\headfigure $\grp{C_{11h}}$}
 \DeclareMathAlphabet{\mathelt}{OT1}{cmss}{m}{sl}
 \DeclareSymbolFont{eltgreek}{OML}{cmssm}{m}{it}
 \DeclareMathSymbol{\eltsigma}{\mathord}{eltgreek}{"1B}
@@ -231,6 +248,188 @@
 \newcommand{\fillcap}{\ifdim\colwidth<\fillwidth\setlength{\fillwidth}{\colwidth}\fi}
 \newcommand{\signbreak}{\penalty100\relax}
 \begin{document}
+\setdocfigures{%
+\begin{tikzpicture}[x=\docfigunit,y=\docfigunit]
+\fill[linkblue!25, fill opacity=0.42] (0.116,0.283) -- (0.009,0.076) -- (0.009,0.348) -- (0.116,0.555) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.009,0.076) -- (-0.271,0.255) -- (-0.271,0.527) -- (0.009,0.348) -- cycle;
+\fill[linkblue!41, fill opacity=0.42] (0.194,0.040) -- (0.116,0.283) -- (0.116,0.555) -- (0.194,0.312) -- cycle;
+\fill[linkblue!29, fill opacity=0.42] (0.465,0.178) -- (0.194,0.040) -- (0.194,0.312) -- (0.465,0.450) -- cycle;
+\fill[linkblue!36, fill opacity=0.42] (-0.179,0.046) -- (-0.571,0.103) -- (-0.571,0.375) -- (-0.179,0.317) -- cycle;
+\fill[linkblue!34, fill opacity=0.42] (0.667,-0.027) -- (0.317,-0.053) -- (0.317,0.219) -- (0.667,0.245) -- cycle;
+\fill[linkblue!48, fill opacity=0.42] (-0.266,-0.271) -- (-0.590,-0.356) -- (-0.343,-0.161) -- (-0.690,-0.125) -- (-0.310,-0.043) -- (-0.571,0.103) -- (-0.179,0.046) -- (-0.271,0.255) -- (0.009,0.076) -- (0.116,0.283) -- (0.194,0.040) -- (0.465,0.178) -- (0.317,-0.053) -- (0.667,-0.027) -- (0.340,-0.171) -- (0.657,-0.266) -- (0.255,-0.279) -- (0.438,-0.464) -- (0.089,-0.341) -- (0.081,-0.558) -- (-0.106,-0.338) -- (-0.302,-0.518) -- cycle;
+\fill[linkblue!32, fill opacity=0.42] (-0.310,-0.043) -- (-0.690,-0.125) -- (-0.690,0.147) -- (-0.310,0.229) -- cycle;
+\fill[linkblue!38, fill opacity=0.42] (0.657,-0.266) -- (0.340,-0.171) -- (0.340,0.100) -- (0.657,0.006) -- cycle;
+\fill[linkblue!27, fill opacity=0.42] (-0.343,-0.161) -- (-0.590,-0.356) -- (-0.590,-0.085) -- (-0.343,0.111) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.438,-0.464) -- (0.255,-0.279) -- (0.255,-0.007) -- (0.438,-0.192) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.266,-0.271) -- (-0.302,-0.518) -- (-0.302,-0.246) -- (-0.266,0.001) -- cycle;
+\fill[linkblue!23, fill opacity=0.42] (-0.271,0.255) -- (-0.179,0.046) -- (-0.179,0.317) -- (-0.271,0.527) -- cycle;
+\fill[linkblue!39, fill opacity=0.42] (0.317,-0.053) -- (0.465,0.178) -- (0.465,0.450) -- (0.317,0.219) -- cycle;
+\fill[linkblue!25, fill opacity=0.42] (-0.571,0.103) -- (-0.310,-0.043) -- (-0.310,0.229) -- (-0.571,0.375) -- cycle;
+\fill[linkblue!35, fill opacity=0.42] (0.340,-0.171) -- (0.667,-0.027) -- (0.667,0.245) -- (0.340,0.100) -- cycle;
+\fill[linkblue!28, fill opacity=0.42] (-0.690,-0.125) -- (-0.343,-0.161) -- (-0.343,0.111) -- (-0.690,0.147) -- cycle;
+\fill[linkblue!16, fill opacity=0.42] (-0.302,-0.246) -- (-0.106,-0.066) -- (0.081,-0.286) -- (0.089,-0.069) -- (0.438,-0.192) -- (0.255,-0.007) -- (0.657,0.006) -- (0.340,0.100) -- (0.667,0.245) -- (0.317,0.219) -- (0.465,0.450) -- (0.194,0.312) -- (0.116,0.555) -- (0.009,0.348) -- (-0.271,0.527) -- (-0.179,0.317) -- (-0.571,0.375) -- (-0.310,0.229) -- (-0.690,0.147) -- (-0.343,0.111) -- (-0.590,-0.085) -- (-0.266,0.001) -- cycle;
+\fill[linkblue!30, fill opacity=0.42] (0.255,-0.279) -- (0.657,-0.266) -- (0.657,0.006) -- (0.255,-0.007) -- cycle;
+\fill[linkblue!33, fill opacity=0.42] (-0.590,-0.356) -- (-0.266,-0.271) -- (-0.266,0.001) -- (-0.590,-0.085) -- cycle;
+\fill[linkblue!26, fill opacity=0.42] (0.089,-0.341) -- (0.438,-0.464) -- (0.438,-0.192) -- (0.089,-0.069) -- cycle;
+\fill[linkblue!37, fill opacity=0.42] (-0.302,-0.518) -- (-0.106,-0.338) -- (-0.106,-0.066) -- (-0.302,-0.246) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.106,-0.338) -- (0.081,-0.558) -- (0.081,-0.286) -- (-0.106,-0.066) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.081,-0.558) -- (0.089,-0.341) -- (0.089,-0.069) -- (0.081,-0.286) -- cycle;
+\draw[black!85, line width=0.24pt, line cap=round] (-0.271,0.331) -- (-0.271,0.527);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.179,0.317) -- (-0.179,0.317);
+\draw[black!85, line width=0.24pt, line cap=round] (0.465,0.230) -- (0.465,0.450);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.571,0.173) -- (-0.571,0.375);
+\draw[black!85, line width=0.24pt, line cap=round] (0.317,0.219) -- (0.317,0.219);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.310,0.229) -- (-0.310,0.229);
+\draw[black!85, line width=0.24pt, line cap=round] (0.657,-0.031) -- (0.667,-0.027);
+\draw[black!85, line width=0.24pt, line cap=round] (0.667,-0.027) -- (0.667,0.245);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.690,-0.125) -- (-0.590,-0.135);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.690,-0.125) -- (-0.690,0.147);
+\draw[black!85, line width=0.24pt, line cap=round] (0.340,0.100) -- (0.340,0.100);
+\draw[black!85, line width=0.24pt, line cap=round] (0.657,0.006) -- (0.340,0.100);
+\draw[black!85, line width=0.24pt, line cap=round] (0.340,0.100) -- (0.667,0.245);
+\draw[black!85, line width=0.24pt, line cap=round] (0.667,0.245) -- (0.317,0.219);
+\draw[black!85, line width=0.24pt, line cap=round] (0.317,0.219) -- (0.465,0.450);
+\draw[black!85, line width=0.24pt, line cap=round] (0.465,0.450) -- (0.194,0.312);
+\draw[black!85, line width=0.24pt, line cap=round] (0.194,0.312) -- (0.116,0.555);
+\draw[black!85, line width=0.24pt, line cap=round] (0.116,0.555) -- (0.009,0.348);
+\draw[black!85, line width=0.24pt, line cap=round] (0.009,0.348) -- (-0.271,0.527);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.271,0.527) -- (-0.179,0.317);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.179,0.317) -- (-0.571,0.375);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.571,0.375) -- (-0.310,0.229);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.310,0.229) -- (-0.690,0.147);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.690,0.147) -- (-0.343,0.111);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.343,0.111) -- (-0.590,-0.085);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.343,0.111) -- (-0.343,0.111);
+\draw[black!85, line width=0.24pt, line cap=round] (0.438,-0.273) -- (0.657,-0.266);
+\draw[black!85, line width=0.24pt, line cap=round] (0.255,-0.007) -- (0.657,0.006);
+\draw[black!85, line width=0.24pt, line cap=round] (0.657,-0.266) -- (0.657,0.006);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.590,-0.356) -- (-0.302,-0.280);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.590,-0.085) -- (-0.266,0.001);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.590,-0.356) -- (-0.590,-0.085);
+\draw[black!85, line width=0.24pt, line cap=round] (0.438,-0.192) -- (0.255,-0.007);
+\draw[black!85, line width=0.24pt, line cap=round] (0.255,-0.007) -- (0.255,-0.007);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.302,-0.246) -- (-0.266,0.001);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.266,0.001) -- (-0.266,0.001);
+\draw[black!85, line width=0.24pt, line cap=round] (0.089,-0.341) -- (0.438,-0.464);
+\draw[black!85, line width=0.24pt, line cap=round] (0.089,-0.069) -- (0.438,-0.192);
+\draw[black!85, line width=0.24pt, line cap=round] (0.438,-0.464) -- (0.438,-0.192);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.302,-0.518) -- (-0.106,-0.338);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.302,-0.246) -- (-0.106,-0.066);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.302,-0.518) -- (-0.302,-0.246);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.106,-0.338) -- (0.081,-0.558);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.106,-0.066) -- (0.081,-0.286);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.106,-0.338) -- (-0.106,-0.066);
+\draw[black!85, line width=0.24pt, line cap=round] (0.081,-0.558) -- (0.089,-0.341);
+\draw[black!85, line width=0.24pt, line cap=round] (0.081,-0.286) -- (0.089,-0.069);
+\draw[black!85, line width=0.24pt, line cap=round] (0.081,-0.558) -- (0.081,-0.286);
+\draw[black!85, line width=0.24pt, line cap=round] (0.089,-0.341) -- (0.089,-0.069);
+\fill[black] (-0.302,-0.518) circle (0.66pt);
+\fill[black] (-0.106,-0.338) circle (0.66pt);
+\fill[black] (0.081,-0.558) circle (0.66pt);
+\fill[black] (0.089,-0.341) circle (0.66pt);
+\fill[black] (0.438,-0.464) circle (0.66pt);
+\fill[black] (0.657,-0.266) circle (0.66pt);
+\fill[black] (0.667,-0.027) circle (0.66pt);
+\fill[black] (-0.690,-0.125) circle (0.66pt);
+\fill[black] (-0.590,-0.356) circle (0.66pt);
+\fill[black] (-0.302,-0.246) circle (0.66pt);
+\fill[black] (-0.106,-0.066) circle (0.66pt);
+\fill[black] (0.081,-0.286) circle (0.66pt);
+\fill[black] (0.089,-0.069) circle (0.66pt);
+\fill[black] (0.438,-0.192) circle (0.66pt);
+\fill[black] (0.255,-0.007) circle (0.66pt);
+\fill[black] (0.657,0.006) circle (0.66pt);
+\fill[black] (0.340,0.100) circle (0.66pt);
+\fill[black] (0.667,0.245) circle (0.66pt);
+\fill[black] (0.317,0.219) circle (0.66pt);
+\fill[black] (0.465,0.450) circle (0.66pt);
+\fill[black] (0.194,0.312) circle (0.66pt);
+\fill[black] (0.116,0.555) circle (0.66pt);
+\fill[black] (0.009,0.348) circle (0.66pt);
+\fill[black] (-0.271,0.527) circle (0.66pt);
+\fill[black] (-0.179,0.317) circle (0.66pt);
+\fill[black] (-0.571,0.375) circle (0.66pt);
+\fill[black] (-0.310,0.229) circle (0.66pt);
+\fill[black] (-0.690,0.147) circle (0.66pt);
+\fill[black] (-0.343,0.111) circle (0.66pt);
+\fill[black] (-0.590,-0.085) circle (0.66pt);
+\fill[black] (-0.266,0.001) circle (0.66pt);
+\end{tikzpicture}}{%
+\begin{tikzpicture}[x=\docfigunit,y=\docfigunit]
+\fill[linkblue!25, fill opacity=0.42] (0.116,0.283) -- (0.009,0.076) -- (0.009,0.348) -- (0.116,0.555) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.009,0.076) -- (-0.271,0.255) -- (-0.271,0.527) -- (0.009,0.348) -- cycle;
+\fill[linkblue!41, fill opacity=0.42] (0.194,0.040) -- (0.116,0.283) -- (0.116,0.555) -- (0.194,0.312) -- cycle;
+\fill[linkblue!29, fill opacity=0.42] (0.465,0.178) -- (0.194,0.040) -- (0.194,0.312) -- (0.465,0.450) -- cycle;
+\fill[linkblue!36, fill opacity=0.42] (-0.179,0.046) -- (-0.571,0.103) -- (-0.571,0.375) -- (-0.179,0.317) -- cycle;
+\fill[linkblue!34, fill opacity=0.42] (0.667,-0.027) -- (0.317,-0.053) -- (0.317,0.219) -- (0.667,0.245) -- cycle;
+\fill[linkblue!48, fill opacity=0.42] (-0.266,-0.271) -- (-0.590,-0.356) -- (-0.343,-0.161) -- (-0.690,-0.125) -- (-0.310,-0.043) -- (-0.571,0.103) -- (-0.179,0.046) -- (-0.271,0.255) -- (0.009,0.076) -- (0.116,0.283) -- (0.194,0.040) -- (0.465,0.178) -- (0.317,-0.053) -- (0.667,-0.027) -- (0.340,-0.171) -- (0.657,-0.266) -- (0.255,-0.279) -- (0.438,-0.464) -- (0.089,-0.341) -- (0.081,-0.558) -- (-0.106,-0.338) -- (-0.302,-0.518) -- cycle;
+\fill[linkblue!32, fill opacity=0.42] (-0.310,-0.043) -- (-0.690,-0.125) -- (-0.690,0.147) -- (-0.310,0.229) -- cycle;
+\fill[linkblue!38, fill opacity=0.42] (0.657,-0.266) -- (0.340,-0.171) -- (0.340,0.100) -- (0.657,0.006) -- cycle;
+\fill[linkblue!27, fill opacity=0.42] (-0.343,-0.161) -- (-0.590,-0.356) -- (-0.590,-0.085) -- (-0.343,0.111) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.438,-0.464) -- (0.255,-0.279) -- (0.255,-0.007) -- (0.438,-0.192) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.266,-0.271) -- (-0.302,-0.518) -- (-0.302,-0.246) -- (-0.266,0.001) -- cycle;
+\fill[linkblue!23, fill opacity=0.42] (-0.271,0.255) -- (-0.179,0.046) -- (-0.179,0.317) -- (-0.271,0.527) -- cycle;
+\fill[linkblue!39, fill opacity=0.42] (0.317,-0.053) -- (0.465,0.178) -- (0.465,0.450) -- (0.317,0.219) -- cycle;
+\fill[linkblue!25, fill opacity=0.42] (-0.571,0.103) -- (-0.310,-0.043) -- (-0.310,0.229) -- (-0.571,0.375) -- cycle;
+\fill[linkblue!35, fill opacity=0.42] (0.340,-0.171) -- (0.667,-0.027) -- (0.667,0.245) -- (0.340,0.100) -- cycle;
+\fill[linkblue!28, fill opacity=0.42] (-0.690,-0.125) -- (-0.343,-0.161) -- (-0.343,0.111) -- (-0.690,0.147) -- cycle;
+\fill[linkblue!16, fill opacity=0.42] (-0.302,-0.246) -- (-0.106,-0.066) -- (0.081,-0.286) -- (0.089,-0.069) -- (0.438,-0.192) -- (0.255,-0.007) -- (0.657,0.006) -- (0.340,0.100) -- (0.667,0.245) -- (0.317,0.219) -- (0.465,0.450) -- (0.194,0.312) -- (0.116,0.555) -- (0.009,0.348) -- (-0.271,0.527) -- (-0.179,0.317) -- (-0.571,0.375) -- (-0.310,0.229) -- (-0.690,0.147) -- (-0.343,0.111) -- (-0.590,-0.085) -- (-0.266,0.001) -- cycle;
+\fill[linkblue!30, fill opacity=0.42] (0.255,-0.279) -- (0.657,-0.266) -- (0.657,0.006) -- (0.255,-0.007) -- cycle;
+\fill[linkblue!33, fill opacity=0.42] (-0.590,-0.356) -- (-0.266,-0.271) -- (-0.266,0.001) -- (-0.590,-0.085) -- cycle;
+\fill[linkblue!26, fill opacity=0.42] (0.089,-0.341) -- (0.438,-0.464) -- (0.438,-0.192) -- (0.089,-0.069) -- cycle;
+\fill[linkblue!37, fill opacity=0.42] (-0.302,-0.518) -- (-0.106,-0.338) -- (-0.106,-0.066) -- (-0.302,-0.246) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.106,-0.338) -- (0.081,-0.558) -- (0.081,-0.286) -- (-0.106,-0.066) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.081,-0.558) -- (0.089,-0.341) -- (0.089,-0.069) -- (0.081,-0.286) -- cycle;
+\draw[black!85, line width=0.6pt, line cap=round] (-0.271,0.331) -- (-0.271,0.527);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.179,0.317) -- (-0.179,0.317);
+\draw[black!85, line width=0.6pt, line cap=round] (0.465,0.230) -- (0.465,0.450);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.571,0.173) -- (-0.571,0.375);
+\draw[black!85, line width=0.6pt, line cap=round] (0.317,0.219) -- (0.317,0.219);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.310,0.229) -- (-0.310,0.229);
+\draw[black!85, line width=0.6pt, line cap=round] (0.657,-0.031) -- (0.667,-0.027);
+\draw[black!85, line width=0.6pt, line cap=round] (0.667,-0.027) -- (0.667,0.245);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.690,-0.125) -- (-0.590,-0.135);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.690,-0.125) -- (-0.690,0.147);
+\draw[black!85, line width=0.6pt, line cap=round] (0.340,0.100) -- (0.340,0.100);
+\draw[black!85, line width=0.6pt, line cap=round] (0.657,0.006) -- (0.340,0.100);
+\draw[black!85, line width=0.6pt, line cap=round] (0.340,0.100) -- (0.667,0.245);
+\draw[black!85, line width=0.6pt, line cap=round] (0.667,0.245) -- (0.317,0.219);
+\draw[black!85, line width=0.6pt, line cap=round] (0.317,0.219) -- (0.465,0.450);
+\draw[black!85, line width=0.6pt, line cap=round] (0.465,0.450) -- (0.194,0.312);
+\draw[black!85, line width=0.6pt, line cap=round] (0.194,0.312) -- (0.116,0.555);
+\draw[black!85, line width=0.6pt, line cap=round] (0.116,0.555) -- (0.009,0.348);
+\draw[black!85, line width=0.6pt, line cap=round] (0.009,0.348) -- (-0.271,0.527);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.271,0.527) -- (-0.179,0.317);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.179,0.317) -- (-0.571,0.375);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.571,0.375) -- (-0.310,0.229);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.310,0.229) -- (-0.690,0.147);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.690,0.147) -- (-0.343,0.111);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.343,0.111) -- (-0.590,-0.085);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.343,0.111) -- (-0.343,0.111);
+\draw[black!85, line width=0.6pt, line cap=round] (0.438,-0.273) -- (0.657,-0.266);
+\draw[black!85, line width=0.6pt, line cap=round] (0.255,-0.007) -- (0.657,0.006);
+\draw[black!85, line width=0.6pt, line cap=round] (0.657,-0.266) -- (0.657,0.006);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.590,-0.356) -- (-0.302,-0.280);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.590,-0.085) -- (-0.266,0.001);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.590,-0.356) -- (-0.590,-0.085);
+\draw[black!85, line width=0.6pt, line cap=round] (0.438,-0.192) -- (0.255,-0.007);
+\draw[black!85, line width=0.6pt, line cap=round] (0.255,-0.007) -- (0.255,-0.007);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.302,-0.246) -- (-0.266,0.001);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.266,0.001) -- (-0.266,0.001);
+\draw[black!85, line width=0.6pt, line cap=round] (0.089,-0.341) -- (0.438,-0.464);
+\draw[black!85, line width=0.6pt, line cap=round] (0.089,-0.069) -- (0.438,-0.192);
+\draw[black!85, line width=0.6pt, line cap=round] (0.438,-0.464) -- (0.438,-0.192);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.302,-0.518) -- (-0.106,-0.338);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.302,-0.246) -- (-0.106,-0.066);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.302,-0.518) -- (-0.302,-0.246);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.106,-0.338) -- (0.081,-0.558);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.106,-0.066) -- (0.081,-0.286);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.106,-0.338) -- (-0.106,-0.066);
+\draw[black!85, line width=0.6pt, line cap=round] (0.081,-0.558) -- (0.089,-0.341);
+\draw[black!85, line width=0.6pt, line cap=round] (0.081,-0.286) -- (0.089,-0.069);
+\draw[black!85, line width=0.6pt, line cap=round] (0.081,-0.558) -- (0.081,-0.286);
+\draw[black!85, line width=0.6pt, line cap=round] (0.089,-0.341) -- (0.089,-0.069);
+\end{tikzpicture}}
 \thispagestyle{opening}
 \begin{center}
 {\LARGE\sffamily\bfseries\color{parttitle}The $\grp{C_{11h}}$ subgroup of $\grp{O(3)}$}
@@ -599,50 +798,35 @@ $k$ & sym & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpa
 20 & $\cls{S_{11}^{9}}$ & $-\rootunity{11}^{5}$ & $-\rootunity{11}^{6}$ & $-\rootunity{11}^{3}$ & $-\rootunity{11}^{8}$ & $-\rootunity{11}$ & $-\rootunity{11}^{10}$\\*
 21 & $\cls{S_{11}^{21}}$ & $-\rootunity{11}^{8}$ & $-\rootunity{11}^{3}$ & $-\rootunity{11}^{7}$ & $-\rootunity{11}^{4}$ & $-\rootunity{11}^{6}$ & $-\rootunity{11}^{5}$\\
 \bottomrule\end{longtable}}
-\needspace{243pt}
+\needspace{375pt}
 \section{Direct products of irreps}\label{s:fusion}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.10}{10}.
 \leavevmode\label{n:irrep.Gamma.factors}Every product $\Gamma_1\irrprod\Gamma_2$, equal to $\Gamma_2\irrprod\Gamma_1$, is one irrep, in row $\Gamma_1$, column $\Gamma_2$ for $\Gamma_1 \le \Gamma_2$ in irrep order.
-{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}lccccccccccc@{}}\toprule
-$\irrprod$ & $\irr{a}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{5}'$\\\midrule\endhead
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}lcccccccccccccccccccccc@{}}\toprule
+$\irrprod$ & $\irr{a}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{5}'$ & $\irr{a}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{5}''$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
-$\irr{a}'$ & $\irr{a}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{5}'$\\*
-$\conjpair{1}\irr{e}_{1}'$ &  & $\conjpair{1}\irr{e}_{2}'$ & $\irr{a}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{4}'$\\*
-$\conjpair{2}\irr{e}_{1}'$ &  &  & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{5}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{5}'$\\*
-$\conjpair{1}\irr{e}_{2}'$ &  &  &  & $\conjpair{1}\irr{e}_{4}'$ & $\irr{a}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{3}'$\\*
-$\conjpair{2}\irr{e}_{2}'$ &  &  &  &  & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{5}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{4}'$\\*
-$\conjpair{1}\irr{e}_{3}'$ &  &  &  &  &  & $\conjpair{2}\irr{e}_{5}'$ & $\irr{a}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{2}'$\\*
-$\conjpair{2}\irr{e}_{3}'$ &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{3}'$\\*
-$\conjpair{1}\irr{e}_{4}'$ &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{3}'$ & $\irr{a}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{1}'$\\*
-$\conjpair{2}\irr{e}_{4}'$ &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{2}'$\\*
-$\conjpair{1}\irr{e}_{5}'$ &  &  &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{1}'$ & $\irr{a}'$\\*
-$\conjpair{2}\irr{e}_{5}'$ &  &  &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{1}'$\\
-\bottomrule\end{longtable}}
-{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}lccccccccccc@{}}\toprule
-$\irrprod$ & $\irr{a}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{5}''$\\\midrule\endhead
-\bottomrule\endfoot\endlastfoot
-$\irr{a}'$ & $\irr{a}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{5}''$\\*
-$\conjpair{1}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\irr{a}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{4}''$\\
-$\conjpair{2}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{1}''$ & $\irr{a}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{5}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{5}''$\\
-$\conjpair{1}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\irr{a}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{2}\irr{e}_{3}''$\\
-$\conjpair{2}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\irr{a}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{5}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{1}\irr{e}_{4}''$\\
-$\conjpair{1}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{5}''$ & $\irr{a}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{2}''$\\
-$\conjpair{2}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{5}''$ & $\irr{a}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{3}''$\\
-$\conjpair{1}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{5}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\irr{a}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{2}\irr{e}_{1}''$\\
-$\conjpair{2}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\irr{a}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{1}\irr{e}_{2}''$\\
-$\conjpair{1}\irr{e}_{5}'$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{5}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\irr{a}''$\\
-$\conjpair{2}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\irr{a}''$ & $\conjpair{1}\irr{e}_{1}''$\\
-$\irr{a}''$ & $\irr{a}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{5}'$\\
-$\conjpair{1}\irr{e}_{1}''$ &  & $\conjpair{1}\irr{e}_{2}'$ & $\irr{a}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{4}'$\\
-$\conjpair{2}\irr{e}_{1}''$ &  &  & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{5}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{5}'$\\
-$\conjpair{1}\irr{e}_{2}''$ &  &  &  & $\conjpair{1}\irr{e}_{4}'$ & $\irr{a}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{3}'$\\
-$\conjpair{2}\irr{e}_{2}''$ &  &  &  &  & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{5}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{4}'$\\
-$\conjpair{1}\irr{e}_{3}''$ &  &  &  &  &  & $\conjpair{2}\irr{e}_{5}'$ & $\irr{a}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{2}'$\\
-$\conjpair{2}\irr{e}_{3}''$ &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{3}'$\\
-$\conjpair{1}\irr{e}_{4}''$ &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{3}'$ & $\irr{a}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{1}'$\\
-$\conjpair{2}\irr{e}_{4}''$ &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{2}'$\\
-$\conjpair{1}\irr{e}_{5}''$ &  &  &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{1}'$ & $\irr{a}'$\\*
-$\conjpair{2}\irr{e}_{5}''$ &  &  &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{1}'$\\
+$\irr{a}'$ & $\irr{a}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{5}'$ & $\irr{a}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{5}''$\\*
+$\conjpair{1}\irr{e}_{1}'$ &  & $\conjpair{1}\irr{e}_{2}'$ & $\irr{a}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\irr{a}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{4}''$\\*
+$\conjpair{2}\irr{e}_{1}'$ &  &  & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{5}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{1}''$ & $\irr{a}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{5}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{5}''$\\*
+$\conjpair{1}\irr{e}_{2}'$ &  &  &  & $\conjpair{1}\irr{e}_{4}'$ & $\irr{a}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\irr{a}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{2}\irr{e}_{3}''$\\*
+$\conjpair{2}\irr{e}_{2}'$ &  &  &  &  & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{5}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\irr{a}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{5}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{1}\irr{e}_{4}''$\\*
+$\conjpair{1}\irr{e}_{3}'$ &  &  &  &  &  & $\conjpair{2}\irr{e}_{5}'$ & $\irr{a}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{5}''$ & $\irr{a}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{2}''$\\*
+$\conjpair{2}\irr{e}_{3}'$ &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{5}''$ & $\irr{a}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{3}''$\\*
+$\conjpair{1}\irr{e}_{4}'$ &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{3}'$ & $\irr{a}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{5}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\irr{a}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{2}\irr{e}_{1}''$\\*
+$\conjpair{2}\irr{e}_{4}'$ &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\irr{a}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{1}\irr{e}_{2}''$\\*
+$\conjpair{1}\irr{e}_{5}'$ &  &  &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{1}'$ & $\irr{a}'$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{5}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{1}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\irr{a}''$\\*
+$\conjpair{2}\irr{e}_{5}'$ &  &  &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{4}''$ & $\conjpair{1}\irr{e}_{5}''$ & $\conjpair{2}\irr{e}_{3}''$ & $\conjpair{1}\irr{e}_{4}''$ & $\conjpair{2}\irr{e}_{2}''$ & $\conjpair{1}\irr{e}_{3}''$ & $\conjpair{2}\irr{e}_{1}''$ & $\conjpair{1}\irr{e}_{2}''$ & $\irr{a}''$ & $\conjpair{1}\irr{e}_{1}''$\\*
+$\irr{a}''$ &  &  &  &  &  &  &  &  &  &  &  & $\irr{a}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{5}'$\\*
+$\conjpair{1}\irr{e}_{1}''$ &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{2}'$ & $\irr{a}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{4}'$\\*
+$\conjpair{2}\irr{e}_{1}''$ &  &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{5}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{5}'$\\*
+$\conjpair{1}\irr{e}_{2}''$ &  &  &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{4}'$ & $\irr{a}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{5}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{3}'$\\*
+$\conjpair{2}\irr{e}_{2}''$ &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{5}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{4}'$\\*
+$\conjpair{1}\irr{e}_{3}''$ &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{5}'$ & $\irr{a}'$ & $\conjpair{2}\irr{e}_{4}'$ & $\conjpair{2}\irr{e}_{1}'$ & $\conjpair{2}\irr{e}_{3}'$ & $\conjpair{2}\irr{e}_{2}'$\\*
+$\conjpair{2}\irr{e}_{3}''$ &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{5}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{4}'$ & $\conjpair{1}\irr{e}_{2}'$ & $\conjpair{1}\irr{e}_{3}'$\\*
+$\conjpair{1}\irr{e}_{4}''$ &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{3}'$ & $\irr{a}'$ & $\conjpair{2}\irr{e}_{2}'$ & $\conjpair{2}\irr{e}_{1}'$\\*
+$\conjpair{2}\irr{e}_{4}''$ &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{3}'$ & $\conjpair{1}\irr{e}_{1}'$ & $\conjpair{1}\irr{e}_{2}'$\\*
+$\conjpair{1}\irr{e}_{5}''$ &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{1}'$ & $\irr{a}'$\\*
+$\conjpair{2}\irr{e}_{5}''$ &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{1}'$\\
 \bottomrule\end{longtable}}
 \needspace{78pt}
 \section{Clebsch--Gordan coefficients}\label{s:clebsch_gordan}

@@ -123,8 +123,25 @@
 \makeatother
 \fancypagestyle{opening}{\fancyhf{}\fancyfoot[C]{\small\thepage}%
   \fancyhead[L]{\smash{\raisebox{-9.5mm}{\volumemark{12mm}}}}}
+\makeatletter
+\newbox\docfig@box
+\newcommand\docfigunit{1cm}
+\newcommand\setdocfigure[3]{\setbox\docfig@box\hbox{\def\docfigunit{#2}#3}%
+  \immediate\pdfxform resources {\pgf@sys@pdf@possible@resources}\docfig@box
+  \expandafter\xdef\csname docfig@#1\endcsname{\the\pdflastxform}}
+\newcommand\setdocfigures[2]{\setdocfigure{title}{1cm}{#1}\setdocfigure{head}{0.44cm}{#2}}
+\newcommand\clearfigures{\global\let\docfig@title\@empty\global\let\docfig@head\@empty}
+\clearfigures
+\newcommand\titlefigure{\ifx\docfig@title\@empty\else
+  \smash{\raisebox{\dimexpr-9.5mm-(16mm-12mm)/2\relax}{\vbox to 16mm{\vfil
+  \hbox to 16mm{\hss\pdfrefxform\docfig@title\relax\hss}\vfil}}}\fi}
+\newcommand\headfigure{\ifx\docfig@head\@empty\else
+  \smash{\raisebox{-0.8pt}{\pdfrefxform\docfig@head\relax}}\hspace{0.6em}\fi}
+\makeatother
+\fancypagestyle{opening}{\fancyhf{}\fancyfoot[C]{\small\thepage}%
+  \fancyhead[L]{\smash{\raisebox{-9.5mm}{\volumemark{12mm}}}}\fancyhead[R]{\titlefigure}}
 \hypersetup{pdftitle={D4: Point Group Atlas, volume I: point groups}, pdfsubject={Point Group Atlas record D4, schema point-group-atlas/group/1}}
-\fancyhead[L]{\small $\grp{D_{4}}$}
+\fancyhead[L]{\small\headfigure $\grp{D_{4}}$}
 \DeclareMathAlphabet{\mathelt}{OT1}{cmss}{m}{sl}
 \DeclareSymbolFont{eltgreek}{OML}{cmssm}{m}{it}
 \DeclareMathSymbol{\eltsigma}{\mathord}{eltgreek}{"1B}
@@ -231,6 +248,66 @@
 \newcommand{\fillcap}{\ifdim\colwidth<\fillwidth\setlength{\fillwidth}{\colwidth}\fi}
 \newcommand{\signbreak}{\penalty100\relax}
 \begin{document}
+\setdocfigures{%
+\begin{tikzpicture}[x=\docfigunit,y=\docfigunit]
+\fill[linkblue!39, fill opacity=0.42] (-0.601,-0.247) -- (0.106,0.644) -- (0.366,-0.159) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.106,0.644) -- (0.696,0.344) -- (0.366,-0.159) -- cycle;
+\fill[linkblue!30, fill opacity=0.42] (-0.601,-0.247) -- (-0.696,0.424) -- (0.106,0.644) -- cycle;
+\fill[linkblue!47, fill opacity=0.42] (0.601,-0.521) -- (-0.366,-0.609) -- (-0.601,-0.247) -- (0.366,-0.159) -- cycle;
+\fill[linkblue!44, fill opacity=0.42] (0.366,-0.159) -- (0.696,0.344) -- (0.601,-0.521) -- cycle;
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (0.106,0.644) -- (0.366,-0.159);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (0.106,0.644) -- (-0.601,-0.247);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (0.366,-0.159) -- (-0.601,-0.247);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (0.696,0.344) -- (0.366,-0.159);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (0.366,-0.159) -- (0.601,-0.521);
+\draw[black!55, fill=white, line width=0.18pt] (0.366,-0.159) circle (0.51pt);
+\fill[linkblue!25, fill opacity=0.42] (-0.366,-0.609) -- (-0.696,0.424) -- (-0.601,-0.247) -- cycle;
+\fill[linkblue!17, fill opacity=0.42] (-0.696,0.424) -- (-0.106,0.123) -- (0.696,0.344) -- (0.106,0.644) -- cycle;
+\fill[linkblue!29, fill opacity=0.42] (0.696,0.344) -- (-0.106,0.123) -- (0.601,-0.521) -- cycle;
+\fill[linkblue!19, fill opacity=0.42] (-0.366,-0.609) -- (-0.106,0.123) -- (-0.696,0.424) -- cycle;
+\fill[linkblue!30, fill opacity=0.42] (0.601,-0.521) -- (-0.106,0.123) -- (-0.366,-0.609) -- cycle;
+\draw[black!85, line width=0.24pt, line cap=round] (-0.696,0.424) -- (-0.601,-0.247);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.366,-0.609) -- (-0.601,-0.247);
+\draw[black!85, line width=0.24pt, line cap=round] (0.696,0.344) -- (0.106,0.644);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.696,0.424) -- (0.106,0.644);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.106,0.123) -- (0.696,0.344);
+\draw[black!85, line width=0.24pt, line cap=round] (0.696,0.344) -- (0.601,-0.521);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.106,0.123) -- (-0.696,0.424);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.696,0.424) -- (-0.366,-0.609);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.106,0.123) -- (0.601,-0.521);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.106,0.123) -- (-0.366,-0.609);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.366,-0.609) -- (0.601,-0.521);
+\fill[black] (-0.106,0.123) circle (0.66pt);
+\fill[black] (0.696,0.344) circle (0.66pt);
+\fill[black] (-0.696,0.424) circle (0.66pt);
+\fill[black] (0.106,0.644) circle (0.66pt);
+\fill[black] (-0.366,-0.609) circle (0.66pt);
+\fill[black] (0.601,-0.521) circle (0.66pt);
+\fill[black] (-0.601,-0.247) circle (0.66pt);
+\end{tikzpicture}}{%
+\begin{tikzpicture}[x=\docfigunit,y=\docfigunit]
+\fill[linkblue!39, fill opacity=0.42] (-0.601,-0.247) -- (0.106,0.644) -- (0.366,-0.159) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.106,0.644) -- (0.696,0.344) -- (0.366,-0.159) -- cycle;
+\fill[linkblue!30, fill opacity=0.42] (-0.601,-0.247) -- (-0.696,0.424) -- (0.106,0.644) -- cycle;
+\fill[linkblue!47, fill opacity=0.42] (0.601,-0.521) -- (-0.366,-0.609) -- (-0.601,-0.247) -- (0.366,-0.159) -- cycle;
+\fill[linkblue!44, fill opacity=0.42] (0.366,-0.159) -- (0.696,0.344) -- (0.601,-0.521) -- cycle;
+\fill[linkblue!25, fill opacity=0.42] (-0.366,-0.609) -- (-0.696,0.424) -- (-0.601,-0.247) -- cycle;
+\fill[linkblue!17, fill opacity=0.42] (-0.696,0.424) -- (-0.106,0.123) -- (0.696,0.344) -- (0.106,0.644) -- cycle;
+\fill[linkblue!29, fill opacity=0.42] (0.696,0.344) -- (-0.106,0.123) -- (0.601,-0.521) -- cycle;
+\fill[linkblue!19, fill opacity=0.42] (-0.366,-0.609) -- (-0.106,0.123) -- (-0.696,0.424) -- cycle;
+\fill[linkblue!30, fill opacity=0.42] (0.601,-0.521) -- (-0.106,0.123) -- (-0.366,-0.609) -- cycle;
+\draw[black!85, line width=0.6pt, line cap=round] (-0.696,0.424) -- (-0.601,-0.247);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.366,-0.609) -- (-0.601,-0.247);
+\draw[black!85, line width=0.6pt, line cap=round] (0.696,0.344) -- (0.106,0.644);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.696,0.424) -- (0.106,0.644);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.106,0.123) -- (0.696,0.344);
+\draw[black!85, line width=0.6pt, line cap=round] (0.696,0.344) -- (0.601,-0.521);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.106,0.123) -- (-0.696,0.424);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.696,0.424) -- (-0.366,-0.609);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.106,0.123) -- (0.601,-0.521);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.106,0.123) -- (-0.366,-0.609);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.366,-0.609) -- (0.601,-0.521);
+\end{tikzpicture}}
 \thispagestyle{opening}
 \begin{center}
 {\LARGE\sffamily\bfseries\color{parttitle}The $\grp{D_{4}}$ subgroup of $\grp{O(3)}$}
@@ -446,21 +523,18 @@ $k$ & sym & $\repD{\irr{e}}(g)$ & $k$ & sym & $\repD{\irr{e}}(g)$\\\midrule\endh
 2 & $\cls{C_{4}^{3}}$ & $\left(\begin{irmatrix}{0.2778em}\iunit{} & 0\\0 & -\iunit{}\end{irmatrix}\right)$ & 6 & $\cls{C_{2}}$ & $\left(\begin{irmatrix}{0.2778em}0 & \iunit{}\\-\iunit{} & 0\end{irmatrix}\right)$\\*\addlinespace[6pt]
 3 & $\cls{C_{2}}$ & $\left(\begin{irmatrix}{0.2778em}-1 & 0\\0 & -1\end{irmatrix}\right)$ & 7 & $\cls{C_{2}}$ & $\left(\begin{irmatrix}{0.2778em}0 & -\iunit{}\\\iunit{} & 0\end{irmatrix}\right)$\\
 \bottomrule\end{longtable}}
-\needspace{206pt}
+\needspace{183pt}
 \section{Direct products of irreps}\label{s:fusion}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.10}{10}.
-\leavevmode\label{n:irrep.Gamma.factors}Pairs $\Gamma_1 \le \Gamma_2$ in irrep order are listed, and a square $\Gamma_1\irrprod\Gamma_1$ has its antisymmetric part in braces.
-{\small\begin{longtable}{@{}lll@{\hspace{18pt}}lll@{}}\toprule
-$\Gamma_1$ & $\Gamma_2$ & $\Gamma_1 \irrprod \Gamma_2$ & $\Gamma_1$ & $\Gamma_2$ & $\Gamma_1 \irrprod \Gamma_2$\\\midrule\endhead
+\leavevmode\label{n:irrep.Gamma.factors}Row $\Gamma_1$, column $\Gamma_2$ gives the product $\Gamma_1\irrprod\Gamma_2$, equal to $\Gamma_2\irrprod\Gamma_1$, for $\Gamma_1 \le \Gamma_2$ in irrep order. A square $\Gamma_1\irrprod\Gamma_1$ has its antisymmetric part in braces.
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}lccccc@{}}\toprule
+$\irrprod$ & $\irr{a}_{1}$ & $\irr{a}_{2}$ & $\irr{b}_{1}$ & $\irr{b}_{2}$ & $\irr{e}$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
-$\irr{a}_{1}$ & $\irr{a}_{1}$ & $\irr{a}_{1}$ & $\irr{a}_{2}$ & $\irr{e}$ & $\irr{e}$\\*
-$\irr{a}_{1}$ & $\irr{a}_{2}$ & $\irr{a}_{2}$ & $\irr{b}_{1}$ & $\irr{b}_{1}$ & $\irr{a}_{1}$\\*
-$\irr{a}_{1}$ & $\irr{b}_{1}$ & $\irr{b}_{1}$ & $\irr{b}_{1}$ & $\irr{b}_{2}$ & $\irr{a}_{2}$\\*
-$\irr{a}_{1}$ & $\irr{b}_{2}$ & $\irr{b}_{2}$ & $\irr{b}_{1}$ & $\irr{e}$ & $\irr{e}$\\*
-$\irr{a}_{1}$ & $\irr{e}$ & $\irr{e}$ & $\irr{b}_{2}$ & $\irr{b}_{2}$ & $\irr{a}_{1}$\\*
-$\irr{a}_{2}$ & $\irr{a}_{2}$ & $\irr{a}_{1}$ & $\irr{b}_{2}$ & $\irr{e}$ & $\irr{e}$\\*
-$\irr{a}_{2}$ & $\irr{b}_{1}$ & $\irr{b}_{2}$ & $\irr{e}$ & $\irr{e}$ & $\irr{a}_{1} \oplus \{\irr{a}_{2}\} \oplus \irr{b}_{1} \oplus \irr{b}_{2}$\\*
-$\irr{a}_{2}$ & $\irr{b}_{2}$ & $\irr{b}_{1}$ &  &  & \\
+$\irr{a}_{1}$ & $\irr{a}_{1}$ & $\irr{a}_{2}$ & $\irr{b}_{1}$ & $\irr{b}_{2}$ & $\irr{e}$\\*
+$\irr{a}_{2}$ &  & $\irr{a}_{1}$ & $\irr{b}_{2}$ & $\irr{b}_{1}$ & $\irr{e}$\\*
+$\irr{b}_{1}$ &  &  & $\irr{a}_{1}$ & $\irr{a}_{2}$ & $\irr{e}$\\*
+$\irr{b}_{2}$ &  &  &  & $\irr{a}_{1}$ & $\irr{e}$\\*
+$\irr{e}$ &  &  &  &  & $\irr{a}_{1} \oplus \{\irr{a}_{2}\} \oplus \irr{b}_{1} \oplus \irr{b}_{2}$\\
 \bottomrule\end{longtable}}
 \needspace{110pt}
 \section{Clebsch--Gordan coefficients}\label{s:clebsch_gordan}

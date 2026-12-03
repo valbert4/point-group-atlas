@@ -374,3 +374,22 @@ ol.labelled > li { display: grid; grid-template-columns: 6.2em minmax(0, 1fr); g
 /* a long address in an entry breaks rather than run past a narrow line */
 ol.labelled .entry { overflow-wrap: anywhere; }
 ol.labelled .label { font-family: var(--sans); font-size: 0.9em; }
+
+/* the figure of a group of volume I (solids.py), from its file static/solids/<name>.svg
+   (figures.py), whose colors are these properties, which the symbol takes through the use element:
+   the faces in the link color on the ground, the edges and marks in the ink, so that the figure
+   follows the day and the night; in the bar of every file of the group, on a tile of the square's
+   height and ground left of the square, a link to the contents; below 40 rem under the bar with
+   the square; none in print */
+svg.solid { --solid-face: var(--link); --solid-ink: var(--text); --solid-ground: var(--background);
+  overflow: visible; vertical-align: middle; }
+.emblems { display: inline-flex; align-items: center; gap: 0.5rem; }
+.bar .solid-link { display: inline-flex; align-items: center; justify-content: center;
+  height: calc(2.8rem + 6px); min-width: calc(2.8rem + 6px); padding: 0 5px; box-sizing: border-box;
+  background: var(--background); border-radius: 3px; line-height: 0; }
+.bar .solid-link:focus-visible { outline: 2px solid var(--link); outline-offset: 0; }
+@media (max-width: 40rem) {
+  body.group .emblems { position: absolute; right: 16px; top: calc(100% + 0.5rem); }
+  body.group .emblems .related { position: static; }
+}
+@media print { .solid-link { display: none; } }

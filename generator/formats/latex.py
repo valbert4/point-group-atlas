@@ -34,7 +34,7 @@ for j1 <= j2 <= CG_TYPESET_JMAX, of the records' J <= 10.
 import re
 
 from .. import names
-from . import lint, notation, style
+from . import lint, notation, solids, style
 from .typeset import (CONSTANTS, group_breaks, grp, keep_headings, keep_rows, snake_tables,
                       stretch_fraction_tables)
 from .group import (section_class_space, section_classes, section_elements,
@@ -89,12 +89,19 @@ MACROS = r"""\newcommand{\hairsp}{\mkern1mu}
 
 
 def preamble(group, name="", subject=""):
-    """The preamble, title block and table of contents of a group's document."""
+    """The preamble, title block and table of contents of a group's document; in volume I with the
+    figure of its group (style.FIGURE_MACROS, solids.document_figure) right of the title and, in its
+    simple drawing, in the running head."""
+    figure = names.CATALOGUE == "rotation"
+    head = r"\small\headfigure $" if figure else r"\small $"
+    figure_style = "\n" + style.FIGURE_MACROS if figure else ""
     return "\n".join([
         r"\pdfinfoomitdate=1", r"\pdftrailerid{}", r"\pdfsuppressptexinfo=-1",
-        r"\documentclass[10pt,a4paper]{article}", style.current() + style.metadata(name, subject),
-        r"\fancyhead[L]{\small $" + group + "$}", notation.MACROS, MACROS,
-        r"\begin{document}", r"\thispagestyle{opening}", r"\begin{center}",
+        r"\documentclass[10pt,a4paper]{article}",
+        style.current() + figure_style + style.metadata(name, subject),
+        r"\fancyhead[L]{" + head + group + "$}", notation.MACROS, MACROS,
+        r"\begin{document}"] + (solids.document_figure(name) if figure else []) + [
+        r"\thispagestyle{opening}", r"\begin{center}",
         r"{\LARGE\sffamily\bfseries\color{parttitle}" + title_text(group, name) + "}",
         r"\end{center}", r"\contentspage"])
 

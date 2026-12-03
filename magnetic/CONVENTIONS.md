@@ -722,7 +722,8 @@ $`\mathcal{D}`$, `kappa` ($`\kappa = 1, 2, \dots`$) and `separation`, and then o
 - `N` and `partners`: every other copy, stored as in section 10.3 with all its columns.
 
 The second equation gives the other columns of a copy that a pointer names, as in section 38. A document sets the
-products in a table, each square with its antisymmetrized square in braces (section 34). It sets every block that its
+products as a matrix or a list of the pairs, as section 18 states, each square with its antisymmetrized square in
+braces (section 34). It sets every block that its
 record stores, with $`\kappa`$ and the separation where $`\mathcal{D}`$ occurs more than once. A copy that a pointer
 names is not set: the document names the section of the document of $`\mathsf{H}`$ that sets its block, and it lists
 the couplings of phase $`\mathrm{i}`$.

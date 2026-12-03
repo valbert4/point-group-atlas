@@ -312,32 +312,21 @@ $\irr{a}_{2}$ & $\irr{a}_{1}$ & $0$ & $\irr{a}_{2}$ & $\irr{e}_{3}$ & $\irr{a}_{
 $\irr{b}_{1}\,\irr{b}_{2}$ & $2\,\irr{a}_{1} \oplus \irr{a}_{2}$ & $\irr{a}_{2}$ & $2\,\irr{b}_{1}\,\irr{b}_{2}$ & $\irr{e}_{4}$ & $\irr{a}_{1} \oplus \irr{e}_{4}$ & $\irr{a}_{2}$ & $\irr{a}_{1} \oplus \irr{a}_{2} \oplus \irr{e}_{4}$\\*
 $\irr{e}_{1}$ & $\irr{a}_{1} \oplus \irr{e}_{2}$ & $\irr{a}_{2}$ & $\irr{e}_{1} \oplus \irr{e}_{3}$ & $\irr{e}_{5}$ & $\irr{a}_{1} \oplus \irr{e}_{2}$ & $\irr{a}_{2}$ & $\irr{e}_{3} \oplus \irr{e}_{5}$\\
 \bottomrule\end{longtable}}
-\needspace{237pt}
+\needspace{219pt}
 \section{Products of corepresentations}\label{s:fusion}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.10.1}{10.1}, \href{../../CONVENTIONS.pdf\#conv.34}{34} and \href{../../CONVENTIONS.pdf\#conv.38}{38}.
-A row is a product of two corepresentations of $\grp{D_{12d}}(\grp{D_{12}})$. \label{n:matrix.corep.factors}A row gives its factors $\mathcal{D}_1 \le \mathcal{D}_2$, in the order of the corepresentation table (section~\ref{s:character_table}), and their product $\mathcal{D}_1\irrprod\mathcal{D}_2$, a square with its antisymmetric part in braces.
-{\small\begin{longtable}{@{}lll@{\hspace{18pt}}lll@{}}\toprule
-$\mathcal{D}_1$ & $\mathcal{D}_2$ & $\mathcal{D}_1 \irrprod \mathcal{D}_2$ & $\mathcal{D}_1$ & $\mathcal{D}_2$ & $\mathcal{D}_1 \irrprod \mathcal{D}_2$\\\midrule\endhead
+\leavevmode\label{n:matrix.corep.factors}Row $\mathcal{D}_1$, column $\mathcal{D}_2$ gives the product $\mathcal{D}_1\irrprod\mathcal{D}_2$ of two corepresentations of $\grp{D_{12d}}(\grp{D_{12}})$, equal to $\mathcal{D}_2\irrprod\mathcal{D}_1$, for $\mathcal{D}_1 \le \mathcal{D}_2$ in the order of the corepresentation table (section~\ref{s:character_table}). A square has its antisymmetric part in braces.
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}lcccccccc@{}}\toprule
+$\irrprod$ & $\irr{a}_{1}$ & $\irr{a}_{2}$ & $\irr{b}_{1}\,\irr{b}_{2}$ & $\irr{e}_{1}$ & $\irr{e}_{2}$ & $\irr{e}_{3}$ & $\irr{e}_{4}$ & $\irr{e}_{5}$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
-$\irr{a}_{1}$ & $\irr{a}_{1}$ & $\irr{a}_{1}$ & $\irr{a}_{2}$ & $\irr{b}_{1}\,\irr{b}_{2}$ & $\irr{b}_{1}\,\irr{b}_{2}$\\*
-$\irr{a}_{1}$ & $\irr{a}_{2}$ & $\irr{a}_{2}$ & $\irr{a}_{2}$ & $\irr{e}_{1}$ & $\irr{e}_{1}$\\*
-$\irr{a}_{1}$ & $\irr{b}_{1}\,\irr{b}_{2}$ & $\irr{b}_{1}\,\irr{b}_{2}$ & $\irr{a}_{2}$ & $\irr{e}_{2}$ & $\irr{e}_{2}$\\*
-$\irr{a}_{1}$ & $\irr{e}_{1}$ & $\irr{e}_{1}$ & $\irr{a}_{2}$ & $\irr{e}_{3}$ & $\irr{e}_{3}$\\*
-$\irr{a}_{1}$ & $\irr{e}_{2}$ & $\irr{e}_{2}$ & $\irr{a}_{2}$ & $\irr{e}_{4}$ & $\irr{e}_{4}$\\*
-$\irr{a}_{1}$ & $\irr{e}_{3}$ & $\irr{e}_{3}$ & $\irr{a}_{2}$ & $\irr{e}_{5}$ & $\irr{e}_{5}$\\*
-$\irr{a}_{1}$ & $\irr{e}_{4}$ & $\irr{e}_{4}$ & $\irr{b}_{1}\,\irr{b}_{2}$ & $\irr{b}_{1}\,\irr{b}_{2}$ & $2\,\irr{a}_{1} \oplus \irr{a}_{2} \oplus \{\irr{a}_{2}\}$\\*
-$\irr{a}_{1}$ & $\irr{e}_{5}$ & $\irr{e}_{5}$ & $\irr{b}_{1}\,\irr{b}_{2}$ & $\irr{e}_{1}$ & $2\,\irr{e}_{5}$\\*
-$\irr{a}_{2}$ & $\irr{a}_{2}$ & $\irr{a}_{1}$ & $\irr{b}_{1}\,\irr{b}_{2}$ & $\irr{e}_{2}$ & $2\,\irr{e}_{4}$\\
-\grouprule{0pt}{\heavyrulewidth}
-$\irr{b}_{1}\,\irr{b}_{2}$ & $\irr{e}_{3}$ & $2\,\irr{e}_{3}$ & $\irr{e}_{2}$ & $\irr{e}_{3}$ & $\irr{e}_{1} \oplus \irr{e}_{5}$\\*
-$\irr{b}_{1}\,\irr{b}_{2}$ & $\irr{e}_{4}$ & $2\,\irr{e}_{2}$ & $\irr{e}_{2}$ & $\irr{e}_{4}$ & $\irr{b}_{1}\,\irr{b}_{2} \oplus \irr{e}_{2}$\\*
-$\irr{b}_{1}\,\irr{b}_{2}$ & $\irr{e}_{5}$ & $2\,\irr{e}_{1}$ & $\irr{e}_{2}$ & $\irr{e}_{5}$ & $\irr{e}_{3} \oplus \irr{e}_{5}$\\*
-$\irr{e}_{1}$ & $\irr{e}_{1}$ & $\irr{a}_{1} \oplus \{\irr{a}_{2}\} \oplus \irr{e}_{2}$ & $\irr{e}_{3}$ & $\irr{e}_{3}$ & $\irr{a}_{1} \oplus \{\irr{a}_{2}\} \oplus \irr{b}_{1}\,\irr{b}_{2}$\\*
-$\irr{e}_{1}$ & $\irr{e}_{2}$ & $\irr{e}_{1} \oplus \irr{e}_{3}$ & $\irr{e}_{3}$ & $\irr{e}_{4}$ & $\irr{e}_{1} \oplus \irr{e}_{5}$\\*
-$\irr{e}_{1}$ & $\irr{e}_{3}$ & $\irr{e}_{2} \oplus \irr{e}_{4}$ & $\irr{e}_{3}$ & $\irr{e}_{5}$ & $\irr{e}_{2} \oplus \irr{e}_{4}$\\*
-$\irr{e}_{1}$ & $\irr{e}_{4}$ & $\irr{e}_{3} \oplus \irr{e}_{5}$ & $\irr{e}_{4}$ & $\irr{e}_{4}$ & $\irr{a}_{1} \oplus \{\irr{a}_{2}\} \oplus \irr{e}_{4}$\\*
-$\irr{e}_{1}$ & $\irr{e}_{5}$ & $\irr{b}_{1}\,\irr{b}_{2} \oplus \irr{e}_{4}$ & $\irr{e}_{4}$ & $\irr{e}_{5}$ & $\irr{e}_{1} \oplus \irr{e}_{3}$\\*
-$\irr{e}_{2}$ & $\irr{e}_{2}$ & $\irr{a}_{1} \oplus \{\irr{a}_{2}\} \oplus \irr{e}_{4}$ & $\irr{e}_{5}$ & $\irr{e}_{5}$ & $\irr{a}_{1} \oplus \{\irr{a}_{2}\} \oplus \irr{e}_{2}$\\
+$\irr{a}_{1}$ & $\irr{a}_{1}$ & $\irr{a}_{2}$ & $\irr{b}_{1}\,\irr{b}_{2}$ & $\irr{e}_{1}$ & $\irr{e}_{2}$ & $\irr{e}_{3}$ & $\irr{e}_{4}$ & $\irr{e}_{5}$\\*
+$\irr{a}_{2}$ &  & $\irr{a}_{1}$ & $\irr{b}_{1}\,\irr{b}_{2}$ & $\irr{e}_{1}$ & $\irr{e}_{2}$ & $\irr{e}_{3}$ & $\irr{e}_{4}$ & $\irr{e}_{5}$\\*
+$\irr{b}_{1}\,\irr{b}_{2}$ &  &  & $2\,\irr{a}_{1} \oplus \irr{a}_{2} \oplus \{\irr{a}_{2}\}$ & $2\,\irr{e}_{5}$ & $2\,\irr{e}_{4}$ & $2\,\irr{e}_{3}$ & $2\,\irr{e}_{2}$ & $2\,\irr{e}_{1}$\\*
+$\irr{e}_{1}$ &  &  &  & $\irr{a}_{1} \oplus \{\irr{a}_{2}\} \oplus \irr{e}_{2}$ & $\irr{e}_{1} \oplus \irr{e}_{3}$ & $\irr{e}_{2} \oplus \irr{e}_{4}$ & $\irr{e}_{3} \oplus \irr{e}_{5}$ & $\irr{b}_{1}\,\irr{b}_{2} \oplus \irr{e}_{4}$\\*
+$\irr{e}_{2}$ &  &  &  &  & $\irr{a}_{1} \oplus \{\irr{a}_{2}\} \oplus \irr{e}_{4}$ & $\irr{e}_{1} \oplus \irr{e}_{5}$ & $\irr{b}_{1}\,\irr{b}_{2} \oplus \irr{e}_{2}$ & $\irr{e}_{3} \oplus \irr{e}_{5}$\\*
+$\irr{e}_{3}$ &  &  &  &  &  & $\irr{a}_{1} \oplus \{\irr{a}_{2}\} \oplus \irr{b}_{1}\,\irr{b}_{2}$ & $\irr{e}_{1} \oplus \irr{e}_{5}$ & $\irr{e}_{2} \oplus \irr{e}_{4}$\\*
+$\irr{e}_{4}$ &  &  &  &  &  &  & $\irr{a}_{1} \oplus \{\irr{a}_{2}\} \oplus \irr{e}_{4}$ & $\irr{e}_{1} \oplus \irr{e}_{3}$\\*
+$\irr{e}_{5}$ &  &  &  &  &  &  &  & $\irr{a}_{1} \oplus \{\irr{a}_{2}\} \oplus \irr{e}_{2}$\\
 \bottomrule\end{longtable}}
 \needspace{103pt}
 \section{Clebsch--Gordan coefficients}\label{s:clebsch_gordan}

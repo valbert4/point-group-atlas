@@ -298,21 +298,18 @@ $\irr{t}_{2}$ & $\irr{a} \oplus \irr{h}$ & $\irr{t}_{2}$ & $\irr{t}_{1} \oplus \
 $\irr{g}$ & $\irr{a} \oplus \irr{g} \oplus \irr{h}$ & $\irr{t}_{1} \oplus \irr{t}_{2}$ & $\irr{a} \oplus \irr{t}_{1} \oplus \irr{t}_{2} \oplus 2\,\irr{g} \oplus \irr{h}$\\*
 $\irr{h}$ & $\irr{a} \oplus \irr{g} \oplus 2\,\irr{h}$ & $\irr{t}_{1} \oplus \irr{t}_{2} \oplus \irr{g}$ & $2\,\irr{a} \oplus \irr{t}_{1} \oplus \irr{t}_{2} \oplus 3\,\irr{g} \oplus 3\,\irr{h}$\\
 \bottomrule\end{longtable}}
-\needspace{219pt}
+\needspace{183pt}
 \section{Products of corepresentations}\label{s:fusion}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.10.1}{10.1}, \href{../../CONVENTIONS.pdf\#conv.34}{34} and \href{../../CONVENTIONS.pdf\#conv.38}{38}.
-A row is a product of two corepresentations of $\grp{I_{h}}(\grp{I})$. \label{n:matrix.corep.factors}A row gives its factors $\mathcal{D}_1 \le \mathcal{D}_2$, in the order of the corepresentation table (section~\ref{s:character_table}), and their product $\mathcal{D}_1\irrprod\mathcal{D}_2$, a square with its antisymmetric part in braces.
-{\small\begin{longtable}{@{}lll@{\hspace{18pt}}lll@{}}\toprule
-$\mathcal{D}_1$ & $\mathcal{D}_2$ & $\mathcal{D}_1 \irrprod \mathcal{D}_2$ & $\mathcal{D}_1$ & $\mathcal{D}_2$ & $\mathcal{D}_1 \irrprod \mathcal{D}_2$\\\midrule\endhead
+\leavevmode\label{n:matrix.corep.factors}Row $\mathcal{D}_1$, column $\mathcal{D}_2$ gives the product $\mathcal{D}_1\irrprod\mathcal{D}_2$ of two corepresentations of $\grp{I_{h}}(\grp{I})$, equal to $\mathcal{D}_2\irrprod\mathcal{D}_1$, for $\mathcal{D}_1 \le \mathcal{D}_2$ in the order of the corepresentation table (section~\ref{s:character_table}). A square has its antisymmetric part in braces.
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}lccccc@{}}\toprule
+$\irrprod$ & $\irr{a}$ & $\irr{t}_{1}$ & $\irr{t}_{2}$ & $\irr{g}$ & $\irr{h}$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
-$\irr{a}$ & $\irr{a}$ & $\irr{a}$ & $\irr{t}_{1}$ & $\irr{h}$ & $\irr{t}_{1} \oplus \irr{t}_{2} \oplus \irr{g} \oplus \irr{h}$\\*
-$\irr{a}$ & $\irr{t}_{1}$ & $\irr{t}_{1}$ & $\irr{t}_{2}$ & $\irr{t}_{2}$ & $\irr{a} \oplus \{\irr{t}_{2}\} \oplus \irr{h}$\\*
-$\irr{a}$ & $\irr{t}_{2}$ & $\irr{t}_{2}$ & $\irr{t}_{2}$ & $\irr{g}$ & $\irr{t}_{1} \oplus \irr{g} \oplus \irr{h}$\\*
-$\irr{a}$ & $\irr{g}$ & $\irr{g}$ & $\irr{t}_{2}$ & $\irr{h}$ & $\irr{t}_{1} \oplus \irr{t}_{2} \oplus \irr{g} \oplus \irr{h}$\\*
-$\irr{a}$ & $\irr{h}$ & $\irr{h}$ & $\irr{g}$ & $\irr{g}$ & $\irr{a} \oplus \{\irr{t}_{1}\} \oplus \{\irr{t}_{2}\} \oplus \irr{g} \oplus \irr{h}$\\*
-$\irr{t}_{1}$ & $\irr{t}_{1}$ & $\irr{a} \oplus \{\irr{t}_{1}\} \oplus \irr{h}$ & $\irr{g}$ & $\irr{h}$ & $\irr{t}_{1} \oplus \irr{t}_{2} \oplus \irr{g} \oplus 2\,\irr{h}$\\*
-$\irr{t}_{1}$ & $\irr{t}_{2}$ & $\irr{g} \oplus \irr{h}$ & $\irr{h}$ & $\irr{h}$ & $\irr{a} \oplus \{\irr{t}_{1}\} \oplus \{\irr{t}_{2}\} \oplus \irr{g} \oplus \{\irr{g}\} \oplus 2\,\irr{h}$\\*
-$\irr{t}_{1}$ & $\irr{g}$ & $\irr{t}_{2} \oplus \irr{g} \oplus \irr{h}$ &  &  & \\
+$\irr{a}$ & $\irr{a}$ & $\irr{t}_{1}$ & $\irr{t}_{2}$ & $\irr{g}$ & $\irr{h}$\\*
+$\irr{t}_{1}$ &  & $\irr{a} \oplus \{\irr{t}_{1}\} \oplus \irr{h}$ & $\irr{g} \oplus \irr{h}$ & $\irr{t}_{2} \oplus \irr{g} \oplus \irr{h}$ & $\irr{t}_{1} \oplus \irr{t}_{2} \oplus \irr{g} \oplus \irr{h}$\\*
+$\irr{t}_{2}$ &  &  & $\irr{a} \oplus \{\irr{t}_{2}\} \oplus \irr{h}$ & $\irr{t}_{1} \oplus \irr{g} \oplus \irr{h}$ & $\irr{t}_{1} \oplus \irr{t}_{2} \oplus \irr{g} \oplus \irr{h}$\\*
+$\irr{g}$ &  &  &  & $\irr{a} \oplus \{\irr{t}_{1}\} \oplus \{\irr{t}_{2}\} \oplus \irr{g} \oplus \irr{h}$ & $\irr{t}_{1} \oplus \irr{t}_{2} \oplus \irr{g} \oplus 2\,\irr{h}$\\*
+$\irr{h}$ &  &  &  &  & $\irr{a} \oplus \{\irr{t}_{1}\} \oplus \{\irr{t}_{2}\} \oplus \irr{g} \oplus \{\irr{g}\} \oplus 2\,\irr{h}$\\
 \bottomrule\end{longtable}}
 \needspace{103pt}
 \section{Clebsch--Gordan coefficients}\label{s:clebsch_gordan}

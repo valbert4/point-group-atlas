@@ -881,15 +881,18 @@ def group_breaks(text):
 
 def table_room(table):
     """The room (pt) of a longtable's headings and its rows up to the first row after which it
-    may break."""
+    may break; in the matrix of products (headed by \\irrprod), a row as tall as its tallest
+    stack of lines (representations.matrix_cell)."""
     parts = longtable_parts(table)
     if parts is None:
         return TABLE_HEAD + 3 * TABLE_ROW
     rows = parts[2][parts[3]:]
+    products = parts[2][0][0][0].strip() == r"$\irrprod$"
     room = TABLE_HEAD + TABLE_ROW * (parts[3] - 1)
     for cells, ending, after in rows:
         lines = max([0] + [m.group(1).count(r"\\") + 1 for c in cells for m in MATRIX.finditer(c)])
-        room += max(TABLE_ROW, MATRIX_LINE * lines) + (6 if r"\addlinespace" in after else 0)
+        stack = 1 + max([0] + [c.count(r"\\") for c in cells if products and r"\begin{tabular}" in c])
+        room += max(TABLE_ROW * stack, MATRIX_LINE * lines) + (6 if r"\addlinespace" in after else 0)
         room += 6 * after.count("rule") + (8 if r"\leaders" in "".join(cells) else 0)
         if not ending.startswith("\\\\*"):
             break

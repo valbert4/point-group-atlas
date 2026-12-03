@@ -186,7 +186,114 @@ class Figures:
         return LINK.sub(lambda a: '<a href="%s" aria-label="%s">' % (
             rel(here, a.group(1)), attr(name(a.group(1)))), s)
 
+    def submit_text(self, text):
+        """Start the compilation of a whole document (a figure of solids.py, SOLID); its key."""
+        key = hashlib.sha256((self.salt + "\n" + text).encode()).hexdigest()
+        if key in self.done or key in self.futures:
+            return key
+        row = self.db.execute("select svg from figures where key = ?", (key,)).fetchone() \
+            if self.db else None
+        if row:
+            self.done[key] = row[0]
+            self.reused += 1
+        else:
+            self.futures[key] = self.pool.submit(compile_svg, text)
+        return key
+
     def close(self):
         self.pool.shutdown(wait=True)
         if self.db:
             self.db.close()
+
+
+# ---------------------------------------------------------------- the figures of the groups
+# The figure of a group (solids.py) is compiled from the TikZ of its simple drawing, which the
+# running heads of volume I's PDFs typeset, by latex and dvisvgm with pgf's driver for dvisvgm
+# (which writes the ball of O(3) as a gradient), into one file of static/solids/ shared by every
+# file of the group in volume I: an svg element that holds the symbol SOLID_ID, whose colors are
+# the stylesheet's custom properties, set on the svg element that uses the symbol (svg.solid), so
+# that the figure follows the reader's day and night.
+# A color of the PDF that is N percent of black on white (the edges, the hidden edges in their
+# grays, the marks; white is 0) is N percent of --solid-ink on --solid-ground, and one that is N
+# percent of linkblue on white (the faces) N percent of --solid-face on --solid-ground, at the PDF's
+# opacity; each such mix is named once in the file, on its outer group (--i85, --f40), and its
+# elements use the name.  The ball's gradient keeps the PDF's colors (the stops of a gradient do
+# not take the properties of the element that uses it).
+SOLIDS = "static/solids"
+SOLID_ID = "s"
+SOLID = "\n".join([r"\def\pgfsysdriver{pgfsys-dvisvgm.def}", r"\documentclass{article}",
+                   r"\usepackage{xcolor,tikz}",
+                   r"\usepackage[paperwidth=50cm,paperheight=50cm,margin=1cm]{geometry}",
+                   r"\definecolor{linkblue}{rgb}{0.08,0.33,0.58}", r"\newcommand\docfigunit{1cm}",
+                   r"\pagestyle{empty}", r"\begin{document}", "%s", r"\end{document}"])
+LINKBLUE = (0.08, 0.33, 0.58)
+INKS = (((0, 0, 0), "--solid-ink", "--i"), (LINKBLUE, "--solid-face", "--f"))
+PAINT = re.compile(r"""\s(fill|stroke)=(['"])\s*(#[0-9a-fA-F]{3,6})\s*\2""")
+START = re.compile(r"<(path|g|circle|rect|polygon|polyline|line|ellipse)\b[^>]*>")
+
+
+def solid_text(tikz):
+    """The document that compiles a figure's TikZ (solids.tikz) alone, at the size of the volume's
+    pictorial contents."""
+    return SOLID % tikz.rstrip("\n")
+
+
+def mixed(color, base):
+    """N of a color that is N percent of the color `base` (r, g, b in [0, 1]) on white, as xcolor
+    mixes it and dvisvgm rounds it; None for another color."""
+    h = color.lstrip("#")
+    if len(h) == 3:
+        h = "".join(c + c for c in h)
+    rgb = [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+    for n in range(101):
+        mix = [1 - n / 100 * (1 - c) for c in base]
+        if all(abs(a - b) <= 1.5 / 255 for a, b in zip(rgb, mix)):
+            return n
+    return None
+
+
+def paint(color, shades):
+    """The CSS value of a color of the PDF: the ground, the ink or the face, or the name of their
+    mix, entered in `shades` (name: value)."""
+    for base, prop, short in INKS:
+        n = mixed(color.lower(), base)
+        if n is None:
+            continue
+        if n in (0, 100):
+            return "var(%s)" % ("--solid-ground" if n == 0 else prop)
+        name = "%s%d" % (short, n)
+        shades[name] = "color-mix(in srgb,var(%s) %d%%,var(--solid-ground))" % (prop, n)
+        return "var(%s)" % name
+    raise Unknown("a figure has the color %s, which the site does not map" % color)
+
+
+def solid_file(raw):
+    """The text of the file of a figure from dvisvgm's SVG: the symbol SOLID_ID with the ink's
+    viewBox, every fill and stroke of the PDF's colors a style of the custom properties; and the
+    figure's width and height in pt."""
+    s = DECLARATION.sub("", raw).strip()
+    m = re.search(r"<svg [^>]*?width='([\d.]+)pt' height='([\d.]+)pt' viewBox='([^']*)'>", s)
+    if m is None:
+        raise Unknown("dvisvgm wrote no root element with a width, a height and a viewBox")
+    width, height, box = float(m.group(1)), float(m.group(2)), m.group(3)
+    inner = s[m.end():s.rindex("</svg>")].strip()
+    shades = {}
+
+    def tag(t):
+        text = t.group(0)
+        props = ["%s:%s" % (p.group(1), paint(p.group(3), shades)) for p in PAINT.finditer(text)]
+        if not props:
+            return text
+        closed = text.endswith("/>")
+        text = PAINT.sub("", text).rstrip(">").rstrip("/").rstrip()
+        return text + " style='%s'%s>" % (";".join(props), "/" if closed else "")
+    inner = START.sub(tag, inner)
+    if "<g id='page1'>" not in inner:
+        raise Unknown("dvisvgm wrote no group page1 to hold the shades of a figure")
+    names = sorted(shades, key=lambda k: (k[2], int(k[3:])))
+    inner = inner.replace("<g id='page1'>", "<g style='%s'>" % ";".join(
+        "%s:%s" % (k, shades[k]) for k in names) if names else "<g>", 1)
+    inner = re.sub(r"(id='|url\(#)(pgf[a-z]+\d+)", r"\1%s-\2" % SOLID_ID, inner)
+    text = ("<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink'>"
+            "<symbol id='%s' viewBox='%s'>\n%s\n</symbol></svg>\n" % (SOLID_ID, box, inner))
+    return text, width, height

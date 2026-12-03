@@ -123,8 +123,25 @@
 \makeatother
 \fancypagestyle{opening}{\fancyhf{}\fancyfoot[C]{\small\thepage}%
   \fancyhead[L]{\smash{\raisebox{-9.5mm}{\volumemark{12mm}}}}}
+\makeatletter
+\newbox\docfig@box
+\newcommand\docfigunit{1cm}
+\newcommand\setdocfigure[3]{\setbox\docfig@box\hbox{\def\docfigunit{#2}#3}%
+  \immediate\pdfxform resources {\pgf@sys@pdf@possible@resources}\docfig@box
+  \expandafter\xdef\csname docfig@#1\endcsname{\the\pdflastxform}}
+\newcommand\setdocfigures[2]{\setdocfigure{title}{1cm}{#1}\setdocfigure{head}{0.44cm}{#2}}
+\newcommand\clearfigures{\global\let\docfig@title\@empty\global\let\docfig@head\@empty}
+\clearfigures
+\newcommand\titlefigure{\ifx\docfig@title\@empty\else
+  \smash{\raisebox{\dimexpr-9.5mm-(16mm-12mm)/2\relax}{\vbox to 16mm{\vfil
+  \hbox to 16mm{\hss\pdfrefxform\docfig@title\relax\hss}\vfil}}}\fi}
+\newcommand\headfigure{\ifx\docfig@head\@empty\else
+  \smash{\raisebox{-0.8pt}{\pdfrefxform\docfig@head\relax}}\hspace{0.6em}\fi}
+\makeatother
+\fancypagestyle{opening}{\fancyhf{}\fancyfoot[C]{\small\thepage}%
+  \fancyhead[L]{\smash{\raisebox{-9.5mm}{\volumemark{12mm}}}}\fancyhead[R]{\titlefigure}}
 \hypersetup{pdftitle={C3: Point Group Atlas, volume I: point groups}, pdfsubject={Point Group Atlas record C3, schema point-group-atlas/group/1}}
-\fancyhead[L]{\small $\grp{C_{3}}$}
+\fancyhead[L]{\small\headfigure $\grp{C_{3}}$}
 \DeclareMathAlphabet{\mathelt}{OT1}{cmss}{m}{sl}
 \DeclareSymbolFont{eltgreek}{OML}{cmssm}{m}{it}
 \DeclareMathSymbol{\eltsigma}{\mathord}{eltgreek}{"1B}
@@ -231,6 +248,54 @@
 \newcommand{\fillcap}{\ifdim\colwidth<\fillwidth\setlength{\fillwidth}{\colwidth}\fi}
 \newcommand{\signbreak}{\penalty100\relax}
 \begin{document}
+\setdocfigures{%
+\begin{tikzpicture}[x=\docfigunit,y=\docfigunit]
+\fill[linkblue!36, fill opacity=0.42] (-0.583,-0.265) -- (0.067,0.745) -- (0.383,-0.135) -- cycle;
+\fill[linkblue!47, fill opacity=0.42] (0.383,-0.135) -- (0.200,-0.514) -- (-0.583,-0.265) -- cycle;
+\fill[linkblue!37, fill opacity=0.42] (0.067,0.745) -- (0.279,0.520) -- (0.383,-0.135) -- cycle;
+\fill[linkblue!26, fill opacity=0.42] (-0.346,0.564) -- (0.067,0.745) -- (-0.583,-0.265) -- cycle;
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (0.383,-0.135) -- (-0.583,-0.265);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (0.067,0.745) -- (0.383,-0.135);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (0.067,0.745) -- (-0.583,-0.265);
+\fill[linkblue!39, fill opacity=0.42] (0.383,-0.135) -- (0.279,0.520) -- (0.200,-0.514) -- cycle;
+\fill[linkblue!22, fill opacity=0.42] (0.200,-0.514) -- (-0.346,0.564) -- (-0.583,-0.265) -- cycle;
+\fill[linkblue!17, fill opacity=0.42] (-0.346,0.564) -- (0.279,0.520) -- (0.067,0.745) -- cycle;
+\fill[linkblue!20, fill opacity=0.42] (0.200,-0.514) -- (0.279,0.520) -- (-0.346,0.564) -- cycle;
+\draw[black!85, line width=0.24pt, line cap=round] (0.279,0.520) -- (0.383,-0.135);
+\draw[black!85, line width=0.24pt, line cap=round] (0.200,-0.514) -- (0.383,-0.135);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.346,0.564) -- (-0.583,-0.265);
+\draw[black!85, line width=0.24pt, line cap=round] (0.200,-0.514) -- (-0.583,-0.265);
+\draw[black!85, line width=0.24pt, line cap=round] (0.279,0.520) -- (0.067,0.745);
+\draw[black!85, line width=0.24pt, line cap=round] (0.067,0.745) -- (-0.346,0.564);
+\draw[black!85, line width=0.24pt, line cap=round] (0.279,0.520) -- (-0.346,0.564);
+\draw[black!85, line width=0.24pt, line cap=round] (0.279,0.520) -- (0.200,-0.514);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.346,0.564) -- (0.200,-0.514);
+\fill[black] (0.279,0.520) circle (0.66pt);
+\fill[black] (0.067,0.745) circle (0.66pt);
+\fill[black] (-0.346,0.564) circle (0.66pt);
+\fill[black] (0.200,-0.514) circle (0.66pt);
+\fill[black] (0.383,-0.135) circle (0.66pt);
+\fill[black] (-0.583,-0.265) circle (0.66pt);
+\end{tikzpicture}}{%
+\begin{tikzpicture}[x=\docfigunit,y=\docfigunit]
+\fill[linkblue!36, fill opacity=0.42] (-0.583,-0.265) -- (0.067,0.745) -- (0.383,-0.135) -- cycle;
+\fill[linkblue!47, fill opacity=0.42] (0.383,-0.135) -- (0.200,-0.514) -- (-0.583,-0.265) -- cycle;
+\fill[linkblue!37, fill opacity=0.42] (0.067,0.745) -- (0.279,0.520) -- (0.383,-0.135) -- cycle;
+\fill[linkblue!26, fill opacity=0.42] (-0.346,0.564) -- (0.067,0.745) -- (-0.583,-0.265) -- cycle;
+\fill[linkblue!39, fill opacity=0.42] (0.383,-0.135) -- (0.279,0.520) -- (0.200,-0.514) -- cycle;
+\fill[linkblue!22, fill opacity=0.42] (0.200,-0.514) -- (-0.346,0.564) -- (-0.583,-0.265) -- cycle;
+\fill[linkblue!17, fill opacity=0.42] (-0.346,0.564) -- (0.279,0.520) -- (0.067,0.745) -- cycle;
+\fill[linkblue!20, fill opacity=0.42] (0.200,-0.514) -- (0.279,0.520) -- (-0.346,0.564) -- cycle;
+\draw[black!85, line width=0.6pt, line cap=round] (0.279,0.520) -- (0.383,-0.135);
+\draw[black!85, line width=0.6pt, line cap=round] (0.200,-0.514) -- (0.383,-0.135);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.346,0.564) -- (-0.583,-0.265);
+\draw[black!85, line width=0.6pt, line cap=round] (0.200,-0.514) -- (-0.583,-0.265);
+\draw[black!85, line width=0.6pt, line cap=round] (0.279,0.520) -- (0.067,0.745);
+\draw[black!85, line width=0.6pt, line cap=round] (0.067,0.745) -- (-0.346,0.564);
+\draw[black!85, line width=0.6pt, line cap=round] (0.279,0.520) -- (-0.346,0.564);
+\draw[black!85, line width=0.6pt, line cap=round] (0.279,0.520) -- (0.200,-0.514);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.346,0.564) -- (0.200,-0.514);
+\end{tikzpicture}}
 \thispagestyle{opening}
 \begin{center}
 {\LARGE\sffamily\bfseries\color{parttitle}The $\grp{C_{3}}$ subgroup of $\grp{O(3)}$}

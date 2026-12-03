@@ -1,6 +1,8 @@
 """The part Representations of a document of every catalogue: Irreducible representations,
 Character table, Representation matrices, Families of irreps, Representation matrices of the
-continuous groups, Direct products of irreps and Clebsch--Gordan coefficients.
+continuous groups, Direct products of irreps and Clebsch--Gordan coefficients.  The products of a
+finite group are a matrix where it fits the line, by TeX's widths of the labels (widths.py) and
+the line rule of products_form, the same rule in the sections of volumes III and IV.
 """
 import math
 import re
@@ -11,9 +13,10 @@ from ..exact import readable
 from ..exact.value import rat, to_float
 from ..tables import irrep_symbols
 from .typeset import (CHARACTER_GRID_MAX_WIDTH, CHAR_WIDTH, CONSTANTS, GAP_SAVING, GRID_LABEL,
-                      LOOSE_PAR, MATRIX_SAFETY, MATRIX_WIDTH, NORMAL_GAP, NORMAL_TABCOLSEP,
+                      KEEP_MAX, LOOSE_PAR, MATRIX_SAFETY, MATRIX_WIDTH, NORMAL_GAP, NORMAL_TABCOLSEP,
                       SNAKE_GAP, SNAKE_MAX_COPIES, SNAKE_MIN_ROWS, SNAKE_OFF, SNAKE_SLACK, SU2,
-                      TABLE_MAX_WIDTH, TEXT_WIDTH, TIGHT_GAP, TIGHT_MARGIN, TIGHT_TABCOLSEP,
+                      TABLE_HEAD, TABLE_MAX_WIDTH, TABLE_ROW, TEXT_WIDTH, TIGHT_GAP, TIGHT_MARGIN,
+                      TIGHT_TABCOLSEP,
                       VALUE_WIDTH, VECTOR_LINE, VECTOR_LINES, VECTOR_LINES_TEXT, affine, affine_J,
                       angle, cell_width, chunks, componentwise, fill_columns, fill_width, grp,
                       harmonic, index_tex, integers, irrep, irrep_label, labels_width, linked_group,
@@ -2054,6 +2057,154 @@ def grid_sentence(factor, noun, order):
                                                                  + (factor,) * 4 + (order,)))
 
 
+# ---------------------------------------------------------------- the products as a matrix
+# The products of a finite group are set as a matrix (product_matrix) when it fits the line: row a,
+# column b holds a x b for a <= b in the table's order, at \small and a \tabcolsep of
+# MATRIX_TABCOLSEP pt, as the grid of products that are one irrep has always been set.  The matrix
+# fits when its width, the widest label of the rows and of each column's label and products, and
+# 2 MATRIX_TABCOLSEP for each column, stays within TEXT_WIDTH and TIGHT_MARGIN of each margin.
+# That width is TeX's, from the labels' widths as pdflatex sets them (widths.py), so that the PDF
+# and the site set every group in one form.  The line rule (products_form):
+#   1. every product on one line, as the list writes it (square_sum), when the matrix fits so;
+#   2. otherwise, when the matrix fits so, each long sum, a product of LONG_SUM terms or more, on two
+#      lines in its cell (split_parts): broken at the plus sign where the wider line is narrowest,
+#      the second line opening with its plus sign, as a row of the Clebsch-Gordan tables does, at
+#      the first such sign when two are as good; the other products stay on one line;
+#   3. otherwise no matrix: a group whose every product is one irrep keeps its grid in blocks of
+#      columns (product_grid), and any other group lists its pairs (product_table).
+# A sum thus takes two lines only in a matrix that needs it.  A matrix whose rows fit on one sheet
+# (KEEP_MAX, its rows TABLE_ROW pt a line) is not broken across sheets: every row but the last ends
+# with \\*, and the \needspace before its heading asks for all of it (typeset.table_room).
+MATRIX_TABCOLSEP = 3.0
+LONG_SUM = 3
+# Whether a group whose every product is one irrep and whose matrix does not fit keeps its grid in
+# blocks of columns (product_grid); otherwise it lists its pairs (the scope's option b).
+GRID_IN_BLOCKS = True
+
+
+def square_parts(terms, anti):
+    """A decomposition [(id, multiplicity)] as the terms that square_sum writes, [(id, multiplicity,
+    braced)]: the symmetric part of each term, then its antisymmetric part ({id: multiplicity}),
+    braced."""
+    parts = []
+    for i, mult in terms:
+        nb = anti.get(i, 0)
+        if mult - nb:
+            parts.append((i, mult - nb, False))
+        if nb:
+            parts.append((i, nb, True))
+    return parts
+
+
+def parts_tex(parts, label):
+    """The terms of square_parts as a sum of labels, a braced term in braces."""
+    return " \\oplus ".join((r"\{%s\}" if braced else "%s") % multiple(n, label(i))
+                            for i, n, braced in parts)
+
+
+def split_parts(parts, label):
+    """The two lines of a long sum (square_parts), (first terms, other terms): the break at the plus
+    sign where the wider line is narrowest (widths.terms; the second line counts the plus sign that
+    opens it), the first such sign when two are as good."""
+    from . import widths
+    plus = widths.load()["plus"]
+    best = min(range(1, len(parts)), key=lambda m: (max(widths.terms(parts[:m], label),
+                                                        plus + widths.terms(parts[m:], label)), m))
+    return parts[:best], parts[best:]
+
+
+def product_width(parts, label, lines):
+    """The width (sp) of a product in its cell: one line, or (lines 2) a long sum on two lines."""
+    from . import widths
+    if lines == 1 or len(parts) < LONG_SUM:
+        return widths.terms(parts, label)
+    first, rest = split_parts(parts, label)
+    return max(widths.terms(first, label), widths.load()["plus"] + widths.terms(rest, label))
+
+
+def products_width(rows, cols, cells, label, lines=1):
+    """The width (pt) that TeX gives the matrix of products (product_matrix), its long sums on
+    `lines` lines: the widest of the labels of the rows and the head \\irrprod, the widest of each
+    column's label and products, and 2 MATRIX_TABCOLSEP for each column."""
+    from . import widths
+    first = max(widths.label(x) for x in [r"\irrprod"] + [label(a) for a in rows])
+    total = first
+    for b in cols:
+        total += max([widths.label(label(b))] + [product_width(cells[(a, b)], label, lines)
+                                                  for a in rows if (a, b) in cells])
+    return total / widths.SP + 2 * MATRIX_TABCOLSEP * len(cols)
+
+
+def products_form(rows, cols, cells, label):
+    """The line rule of the matrix of products: (1, width) when it fits the line with every product
+    on one line, (2, width) when it fits only with its long sums on two lines, (None, the width on
+    one line) when it fits neither way; the width in pt, TEXT_WIDTH and TIGHT_MARGIN of each margin
+    the limit."""
+    limit = TEXT_WIDTH + 2 * TIGHT_MARGIN
+    width = products_width(rows, cols, cells, label)
+    if width <= limit:
+        return 1, width
+    if any(len(c) >= LONG_SUM for c in cells.values()):
+        two = products_width(rows, cols, cells, label, 2)
+        if two <= limit:
+            return 2, two
+    return None, width
+
+
+def one_each(cells):
+    """Whether every product of the cells is one irrep or corepresentation, of multiplicity 1."""
+    return all(len(c) == 1 and c[0][1] == 1 for c in cells.values())
+
+
+def has_braces(cells):
+    """Whether a product of the cells has an antisymmetric part in braces."""
+    return any(b for c in cells.values() for _, _, b in c)
+
+
+# The sentence of a matrix with its long sums on two lines, LONG_SUM in words.
+TWO_LINES = (r" A product of %s or more terms takes two lines, broken at a $\oplus$ that opens the second."
+             % {2: "two", 3: "three", 4: "four"}[LONG_SUM])
+
+
+def matrix_sentence(factor, order, square, lines):
+    """The sentence that leads a matrix of products that are sums, in volumes I and II: the symbol
+    of the factors and the order of the rows and columns, the braces of a square when one has an
+    antisymmetric part, and the long sums on two lines (lines 2)."""
+    return (r"Row $%s_1$, column $%s_2$ gives the product $%s_1\irrprod%s_2$, equal to "
+            r"$%s_2\irrprod%s_1$, for $%s_1 \le %s_2$ in %s.%s%s" % ((factor,) * 8 + (order, (
+                r" A square $%s_1\irrprod%s_1$ has its antisymmetric part in braces."
+                % (factor, factor)) if square else "", TWO_LINES if lines == 2 else "")))
+
+
+def matrix_cell(parts, label, lines):
+    """A product in its cell: one line, or (lines 2) a long sum as a stack of two lines, the second
+    opening with its plus sign (split_parts)."""
+    if lines == 1 or len(parts) < LONG_SUM:
+        return "$%s$" % parts_tex(parts, label)
+    first, rest = split_parts(parts, label)
+    return (r"\begin{tabular}[t]{@{}c@{}}$%s$\\${}\oplus %s$\end{tabular}"
+            % (parts_tex(first, label), parts_tex(rest, label)))
+
+
+def product_matrix(D, rows, cols, cells, label, lines, width):
+    """The products as a matrix (products_form): row a, column b the product of the pair (a, b) where
+    cells holds one (matrix_cell), else empty; one copy (SNAKE_OFF), centered, up to TIGHT_MARGIN
+    into each margin when wider than the text, and kept on one sheet when it fits one: its rows
+    joined by \\\\*."""
+    margins = (r"\setlength{\LTleft}{-%gpt plus 1fill}\setlength{\LTright}{-%gpt plus 1fill}"
+               % (TIGHT_MARGIN, TIGHT_MARGIN) if width > TEXT_WIDTH else "")
+    stacked = [any(lines == 2 and len(cells.get((a, b), ())) >= LONG_SUM for b in cols) for a in rows]
+    whole = TABLE_HEAD + sum(TABLE_ROW * (2 if s else 1) for s in stacked) <= KEEP_MAX
+    D.w(r"{\small\setlength{\tabcolsep}{%gpt}%s%s\begin{longtable}{@{}l%s@{}}\toprule"
+        % (MATRIX_TABCOLSEP, margins, SNAKE_OFF, "c" * len(cols)))
+    D.w(r"$\irrprod$ & %s\\\midrule\endhead" % " & ".join("$%s$" % label(b) for b in cols))
+    for k, a in enumerate(rows):
+        D.w(r"$%s$ & %s\\%s" % (label(a), " & ".join(
+            matrix_cell(cells[(a, b)], label, lines) if (a, b) in cells else "" for b in cols),
+            "*" if whole and k < len(rows) - 1 else ""))
+    D.w(r"\bottomrule\end{longtable}}")
+
+
 def fusion_grid(D, fus):
     """The fusion rules of a group whose every product is one irrep, as a grid (product_grid)."""
     D.w(D.define("irrep.Gamma.factors") + grid_sentence(r"\Gamma", "irrep", "irrep order"))
@@ -2178,15 +2329,7 @@ def pairs_sentence(factor, order):
 def square_sum(terms, anti, label):
     """A decomposition [(id, multiplicity)] as a sum of labels, the antisymmetric part of each term
     of a square ({id: multiplicity}) in braces after its symmetric part."""
-    parts = []
-    for i, mult in terms:
-        nb = anti.get(i, 0)
-        ns = mult - nb
-        if ns:
-            parts.append(multiple(ns, label(i)))
-        if nb:
-            parts.append(r"\{" + multiple(nb, label(i)) + r"\}")
-    return " \\oplus ".join(parts)
+    return parts_tex(square_parts(terms, anti), label)
 
 
 def product_table(D, rows, factor):
@@ -2234,12 +2377,14 @@ def rules_table(D, groups):
 
 
 def section_fusion(D):
-    """The products of the irreps, in every catalogue: a grid where every product is one irrep,
-    else the table of the pairs; in a continuous group the rules of the products of its families.
-    A table of products that would be one copy is set as two, its products breaking over lines
-    (wrapped_copies), and a continuous preimage, whose record holds the rules with a spinor factor
-    (those of two vector families are G's, vector_rules), lists its rules by the kinds of their
-    factors; those of SU(2) and Pin-(3) take one form (spherical_fusion)."""
+    """The products of the irreps, in every catalogue: of a finite group a matrix by the line rule
+    (products_form: every product on one line where the matrix fits so, else its long sums on two
+    lines where it fits so), else the grid in blocks of columns of a group whose every product is
+    one irrep, else the table of the pairs; in a continuous group the rules of the products of its
+    families.  A table of the pairs that would be one copy is set as two, its products breaking
+    over lines (wrapped_copies), and a continuous preimage, whose record holds the rules with a
+    spinor factor (those of two vector families are G's, vector_rules), lists its rules by the
+    kinds of their factors; those of SU(2) and Pin-(3) take one form (spherical_fusion)."""
     if D.cover and not D.preimage:
         return
     fus = D.rec.get("fusion")
@@ -2247,8 +2392,23 @@ def section_fusion(D):
         return
     D.section("Direct products of irreps", {"rotation": "section 10", "double": (
         "section 10" if fus["kind"] == "table" else "sections 10.2 and 29.3")})
-    if fus["kind"] == "table" and all(len(p["terms"]) == 1 and p["terms"][0]["mult"] == 1
-                                      for p in fus["products"]):
+    if fus["kind"] == "table":
+        # the matrix where it fits the line, its long sums on two lines where only that fits
+        # (products_form), else the grid in blocks of columns of a group whose every product is one
+        # irrep, else the list
+        cells = {(p["a"], p["b"]): square_parts(
+            [(t["irrep"], t["mult"]) for t in p["terms"]],
+            {t["irrep"]: t["mult"] for t in p.get("antisymmetric", [])})
+            for p in fus["products"]}
+        order = D.irrep_order
+        lines, width = products_form(order, order, cells, D.irrep_id)
+        if lines:
+            D.w(D.define("irrep.Gamma.factors") + (
+                grid_sentence(r"\Gamma", "irrep", "irrep order") if one_each(cells)
+                else matrix_sentence(r"\Gamma", "irrep order", has_braces(cells), lines)))
+            return product_matrix(D, order, order, cells, D.irrep_id, lines, width)
+    if fus["kind"] == "table" and GRID_IN_BLOCKS and all(
+            len(p["terms"]) == 1 and p["terms"][0]["mult"] == 1 for p in fus["products"]):
         return fusion_grid(D, fus)
     if fus["kind"] == "table":
         D.w(D.define("irrep.Gamma.factors") + pairs_sentence(r"\Gamma", "irrep order"))

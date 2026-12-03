@@ -373,7 +373,8 @@ Loading `rotation/data/sympy/*.py` needs SymPy.
 
 The stages run from the repository root, and the table gives their approximate times on one workstation. Every
 stage writes in the folder of the catalogue that `--catalogue` names, `rotation` by default, except `index`, the
-volume stage and the file `REFERENCES.pdf` of `pdf`, which write at the repository root:
+volume stage and the file `REFERENCES.pdf` of `pdf`, which write at the repository root, and `widths`, which writes
+in `generator/data/`:
 
 | command | writes | time |
 |---|---|---|
@@ -383,8 +384,14 @@ volume stage and the file `REFERENCES.pdf` of `pdf`, which write at the reposito
 | `python3 -B -m generator.build pdf [--jobs N]` | `rotation/data/pdf/`, `rotation/CONVENTIONS.pdf` and `REFERENCES.pdf` | 2 min, 40 s with 4 jobs |
 | `python3 -B -m generator.build schema` | `rotation/schema/` | 1 s |
 | `python3 -B -m generator.build index` | `index.json` | 2 s |
+| `python3 -B -m generator.build widths` | `generator/data/label_widths.json`, TeX's widths of the labels of the matrices of products of the four catalogues (not a stage of `all`) | 6 s |
 | `python3 -B -m generator.build all [--jobs N]` | all of the above, in this order | 8 min with 4 jobs |
 | `python3 -B -m generator.build volume [--out PATH]` | `point-group-atlas.pdf`, the volume (below) | 1 min |
+
+A document sets its products as a matrix when the matrix fits the width of the text (CONVENTIONS.md section 18).
+That width comes from TeX's widths of the labels, which the stage `widths` measures for the four catalogues in one
+pdflatex run and writes to `generator/data/label_widths.json`. The stage `formats` reads this file and stops on a
+label without a width.
 
 The volume stage sets the conventions, the 98 documents, the references that the volume cites and the index of
 notation in one PDF. Each volume lists only the works that it cites, each with its label in REFERENCES.pdf. The

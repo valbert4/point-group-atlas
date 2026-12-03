@@ -35,11 +35,20 @@ mark at every vertex, filled where it is visible and hollow where it is hidden. 
 leaves its hidden edges and marks out, and the spindle's axle is drawn only where no slab covers
 it.  Lengths are in cm at SIZE times the unit of the solids, coordinates with three decimals, and
 the line widths, dashes and marks scale with SIZE.
+
+The simple drawing.  Where the figure is small, in the running head of the later sheets of a
+document of volume I and on the tile of the site's bar (web/site.py), it is drawn simple
+(figure(name, records, simple=True)): the faces and the visible edges alone, the edges SIMPLE_EDGE
+wide in the units of line_widths (0.6 pt at SIZE, two and a half times the 0.24 pt of the detailed
+drawing), with no hidden edge and no mark at a vertex, so that the edges, not the marks, carry the
+shape.  The cone, the cylinder and the ball (C_infv, D_infh, O(3)) are drawn the same in both.  The
+title of a document and the volume's pictorial contents keep the detailed drawing.
 """
 import math
+import re
 from fractions import Fraction
 
-from .. import names
+from .. import names, serialize
 from ..exact.value import to_float
 from ..groups.elements import cos_sin
 
@@ -77,6 +86,7 @@ BACK = r"\draw[black!%d, line width=%spt, dash pattern=on %spt off %spt, line ca
 FILL = r"\fill[linkblue!%d, fill opacity=0.42] %s -- cycle;"
 MARK = r"\fill[black] (%s,%s) circle (%spt);"
 HOLLOW = r"\draw[black!55, fill=white, line width=%spt] (%s,%s) circle (%spt);"
+SIMPLE_EDGE = 1.0                                   # the edges of the simple drawing (0.6 pt)
 
 
 # ---- vectors
@@ -661,19 +671,22 @@ def visible_runs(scene, a, b, skip):
     return out
 
 
-def line_widths():
-    """(solid, dashed, dash on, dash off) in points at SIZE."""
+def line_widths(simple=False):
+    """(solid, dashed, dash on, dash off) in points at SIZE; the solid line SIMPLE_EDGE wide in the
+    simple drawing."""
     s = SIZE / 1.15
-    return pt_value(0.4 * s), pt_value(0.3 * s), pt_value(1.3 * s), pt_value(1.1 * s)
+    return (pt_value((SIMPLE_EDGE if simple else 0.4) * s), pt_value(0.3 * s), pt_value(1.3 * s),
+            pt_value(1.1 * s))
 
 
 def shade(view, n):
     return int(round(14 + 36 * (1 - dot(n, view.L)) / 2))
 
 
-def render(view, sols, scene, edges_of=None):
-    """Four layers of TikZ lines: back faces, hidden edges, front faces, visible edges."""
-    wide, thin, on, off = line_widths()
+def render(view, sols, scene, edges_of=None, simple=False):
+    """Four layers of TikZ lines: back faces, hidden edges, front faces, visible edges (as wide as
+    the simple drawing's when simple)."""
+    wide, thin, on, off = line_widths(simple)
     back_faces, hidden_edges, front_faces, visible_edges = [], [], [], []
     for si, S in enumerate(sols):
         if edges_of is not None and si not in edges_of:
@@ -763,10 +776,11 @@ def covered(view, p, occluders, samples=12):
     return False
 
 
-def axle_lines(view, sp):
+def axle_lines(view, sp, simple=False):
     """The axle of a spindle in the glass style where no slab covers it: (back faces, back
-    edges, front faces, front edges)."""
-    wide, thin, on, off = line_widths()
+    edges, front faces, front edges), the front edges as wide as the simple drawing's when
+    simple."""
+    wide, thin, on, off = line_widths(simple)
     z_lo, z_hi, r, m, occluders = sp.z_lo, sp.z_hi, sp.r, sp.m, sp.occluders
     gap, step = 0.008, 0.01
     n = max(8, int(round((z_hi - z_lo) / step)))
@@ -852,21 +866,26 @@ def axle_lines(view, sp):
 
 # ---- the pictures
 
-def picture(view, fig, clean=False, marked=True):
+def picture(view, fig, clean=False, marked=True, simple=False):
     """The TikZ lines of the figure; clean leaves the hidden edges and marks out (the slabs and
-    the spindles), marked puts a mark at every vertex."""
+    the spindles), marked puts a mark at every vertex, and simple draws the simple drawing: the
+    faces and the visible edges alone, SIMPLE_EDGE wide, no hidden edge and no mark."""
     begin = [r"\begin{tikzpicture}[x=1cm,y=1cm]"]
     end = [r"\end{tikzpicture}"]
     if isinstance(fig, Spindle):
         sols = fig.solids
         scene = Scene(view, sols)
-        bf, be, ff, fe = render(view, sols, scene, edges_of={0, 1})
-        ab, abe, af, afe = axle_lines(view, fig)
+        bf, be, ff, fe = render(view, sols, scene, edges_of={0, 1}, simple=simple)
+        ab, abe, af, afe = axle_lines(view, fig, simple=simple)
+        if simple:
+            return begin + bf + ff + fe + ab + af + afe + end
         mb, mf = marks(view, scene, sols, points_of([fig.top, fig.bot]))
         return begin + bf + ff + fe + ab + af + afe + mf + end
     sols = fig
     scene = Scene(view, sols)
-    bf, be, ff, fe = render(view, sols, scene)
+    bf, be, ff, fe = render(view, sols, scene, simple=simple)
+    if simple:
+        return begin + bf + ff + fe + end
     mb, mf = marks(view, scene, sols, points_of([S for S in sols if not S.smooth])) \
         if marked else ([], [])
     if clean:
@@ -918,10 +937,11 @@ def fitted(fig, view):
     return [S.turned(lambda v: mul(v, s)) for S in fig]
 
 
-def figure(name, records):
+def figure(name, records, simple=False):
     """The lines of the TikZ picture of the figure of a group, tested against its record; None
     for a group that has none.  records holds the records by name (the second group of a
-    conjugacy class needs the first's)."""
+    conjugacy class needs the first's).  simple gives the simple drawing, the same as the
+    detailed one for the cone, the cylinder and the ball."""
     found = seeds(name)
     if found is None:
         return None
@@ -940,7 +960,8 @@ def figure(name, records):
         fig = fitted(fig, view)
     if name in names.FINITE:
         check_symmetry(name, records[name], solids_of(fig))
-    return picture(view, fig, clean=gear, marked=name in names.FINITE)
+    return picture(view, fig, clean=gear, marked=name in names.FINITE,
+                   simple=simple and name in names.FINITE)
 
 
 def files(records):
@@ -953,4 +974,67 @@ def files(records):
         pic = figure(name, records)
         if pic is not None:
             out[name] = "\n".join(pic) + "\n"
+    return out
+
+
+# ---- the figure of a document of volume I
+
+# Each document of volume I shows the figure of its group, none for a group of NOFIG; volumes II to
+# IV show none.  A document sets the figure's two drawings once, the detailed one and the simple
+# one, their unit of length the macro \docfigunit (document_figure), and style.FIGURE_MACROS sets
+# the detailed drawing right of the title on the first sheet and the simple one small in the
+# running head of the others.  Volume I reads the two from files of DOCFIGURES beside its .tex,
+# <name>.tex and <name>SIMPLE_FILE.tex (volume_files), named by \nextfigure before each document
+# (volume_figure).  The site's tile draws the simple drawing (web/site.py).
+DOCFIGURES = "docfigures"
+SIMPLE_FILE = "-simple"
+UNIT = r"\begin{tikzpicture}[x=1cm,y=1cm]"
+_TIKZ = {}
+
+
+class _Rotation(dict):
+    """The records of volume I by name, read when first asked for."""
+
+    def __missing__(self, name):
+        self[name] = serialize.read_json(names.catalogue_path(
+            "rotation", "%s/%s.json" % (names.RECORDS_DIR, name)))
+        return self[name]
+
+
+def tikz(name, simple=False):
+    r"""The TikZ of the figure of the group `name` of volume I, the detailed drawing or the simple
+    one, with \docfigunit for its unit of length; None for a group of NOFIG.  Computed once."""
+    if (name, simple) not in _TIKZ:
+        pic = figure(name, _Rotation(), simple=simple)
+        text = None
+        if pic is not None:
+            text = "\n".join(pic) + "\n"
+            assert text.startswith(UNIT), text[:60]
+            text = r"\begin{tikzpicture}[x=\docfigunit,y=\docfigunit]" + text[len(UNIT):]
+        _TIKZ[(name, simple)] = text
+    return _TIKZ[(name, simple)]
+
+
+def document_figure(name):
+    r"""The lines after \begin{document} that set the figure of the document `name` of volume I,
+    its detailed drawing and its simple one (\setdocfigures), none for a group of NOFIG."""
+    if tikz(name) is None:
+        return []
+    return [r"\setdocfigures{%", tikz(name).rstrip("\n") + "}{%",
+            tikz(name, simple=True).rstrip("\n") + "}"]
+
+
+def volume_figure(name):
+    r"""\nextfigure{name} before the \startdocument of the document `name` in volume I, or "" for
+    none."""
+    return "" if tikz(name) is None else r"\nextfigure{%s}" % name
+
+
+def volume_files(tex):
+    """{DOCFIGURES/<name>.tex: the detailed drawing's TikZ, DOCFIGURES/<name>SIMPLE_FILE.tex: the
+    simple drawing's} of every figure that volume I's text names."""
+    out = {}
+    for name in sorted(set(re.findall(r"\\nextfigure\{([^{}]+)\}", tex))):
+        out["%s/%s.tex" % (DOCFIGURES, name)] = tikz(name)
+        out["%s/%s%s.tex" % (DOCFIGURES, name, SIMPLE_FILE)] = tikz(name, simple=True)
     return out

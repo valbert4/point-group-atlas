@@ -123,8 +123,25 @@
 \makeatother
 \fancypagestyle{opening}{\fancyhf{}\fancyfoot[C]{\small\thepage}%
   \fancyhead[L]{\smash{\raisebox{-9.5mm}{\volumemark{12mm}}}}}
+\makeatletter
+\newbox\docfig@box
+\newcommand\docfigunit{1cm}
+\newcommand\setdocfigure[3]{\setbox\docfig@box\hbox{\def\docfigunit{#2}#3}%
+  \immediate\pdfxform resources {\pgf@sys@pdf@possible@resources}\docfig@box
+  \expandafter\xdef\csname docfig@#1\endcsname{\the\pdflastxform}}
+\newcommand\setdocfigures[2]{\setdocfigure{title}{1cm}{#1}\setdocfigure{head}{0.44cm}{#2}}
+\newcommand\clearfigures{\global\let\docfig@title\@empty\global\let\docfig@head\@empty}
+\clearfigures
+\newcommand\titlefigure{\ifx\docfig@title\@empty\else
+  \smash{\raisebox{\dimexpr-9.5mm-(16mm-12mm)/2\relax}{\vbox to 16mm{\vfil
+  \hbox to 16mm{\hss\pdfrefxform\docfig@title\relax\hss}\vfil}}}\fi}
+\newcommand\headfigure{\ifx\docfig@head\@empty\else
+  \smash{\raisebox{-0.8pt}{\pdfrefxform\docfig@head\relax}}\hspace{0.6em}\fi}
+\makeatother
+\fancypagestyle{opening}{\fancyhf{}\fancyfoot[C]{\small\thepage}%
+  \fancyhead[L]{\smash{\raisebox{-9.5mm}{\volumemark{12mm}}}}\fancyhead[R]{\titlefigure}}
 \hypersetup{pdftitle={D11d: Point Group Atlas, volume I: point groups}, pdfsubject={Point Group Atlas record D11d, schema point-group-atlas/group/1}}
-\fancyhead[L]{\small $\grp{D_{11d}}$}
+\fancyhead[L]{\small\headfigure $\grp{D_{11d}}$}
 \DeclareMathAlphabet{\mathelt}{OT1}{cmss}{m}{sl}
 \DeclareSymbolFont{eltgreek}{OML}{cmssm}{m}{it}
 \DeclareMathSymbol{\eltsigma}{\mathord}{eltgreek}{"1B}
@@ -231,6 +248,154 @@
 \newcommand{\fillcap}{\ifdim\colwidth<\fillwidth\setlength{\fillwidth}{\colwidth}\fi}
 \newcommand{\signbreak}{\penalty100\relax}
 \begin{document}
+\setdocfigures{%
+\begin{tikzpicture}[x=\docfigunit,y=\docfigunit]
+\fill[linkblue!39, fill opacity=0.42] (-0.201,-0.073) -- (-0.007,0.578) -- (0.188,-0.071) -- cycle;
+\fill[linkblue!43, fill opacity=0.42] (0.188,-0.071) -- (0.367,0.539) -- (0.517,-0.149) -- cycle;
+\fill[linkblue!34, fill opacity=0.42] (-0.526,-0.152) -- (-0.379,0.536) -- (-0.201,-0.073) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (-0.007,0.578) -- (0.367,0.539) -- (0.188,-0.071) -- cycle;
+\fill[linkblue!36, fill opacity=0.42] (-0.201,-0.073) -- (-0.379,0.536) -- (-0.007,0.578) -- cycle;
+\fill[linkblue!42, fill opacity=0.42] (0.367,0.539) -- (0.625,0.429) -- (0.517,-0.149) -- cycle;
+\fill[linkblue!30, fill opacity=0.42] (-0.526,-0.152) -- (-0.630,0.425) -- (-0.379,0.536) -- cycle;
+\fill[linkblue!43, fill opacity=0.42] (0.517,-0.149) -- (0.625,0.429) -- (0.682,-0.281) -- cycle;
+\fill[linkblue!28, fill opacity=0.42] (-0.684,-0.286) -- (-0.630,0.425) -- (-0.526,-0.152) -- cycle;
+\fill[linkblue!47, fill opacity=0.42] (0.517,-0.149) -- (0.682,-0.281) -- (0.630,-0.425) -- (0.379,-0.536) -- (0.007,-0.578) -- (-0.367,-0.539) -- (-0.625,-0.429) -- (-0.684,-0.286) -- (-0.526,-0.152) -- (-0.201,-0.073) -- (0.188,-0.071) -- cycle;
+\fill[linkblue!41, fill opacity=0.42] (0.625,0.429) -- (0.684,0.286) -- (0.682,-0.281) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.684,-0.286) -- (-0.682,0.281) -- (-0.630,0.425) -- cycle;
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (0.367,0.539) -- (0.188,-0.071);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (-0.007,0.578) -- (0.188,-0.071);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (-0.379,0.536) -- (-0.201,-0.073);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (-0.007,0.578) -- (-0.201,-0.073);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (0.367,0.539) -- (0.517,-0.149);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (-0.379,0.536) -- (-0.526,-0.152);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (0.625,0.429) -- (0.517,-0.149);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (-0.630,0.425) -- (-0.526,-0.152);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (-0.526,-0.152) -- (-0.684,-0.286);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (0.682,-0.281) -- (0.517,-0.149);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (-0.201,-0.073) -- (-0.526,-0.152);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (0.517,-0.149) -- (0.188,-0.071);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (0.188,-0.071) -- (-0.201,-0.073);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (0.625,0.429) -- (0.682,-0.281);
+\draw[black!60, line width=0.18pt, dash pattern=on 0.78pt off 0.66pt, line cap=round] (-0.630,0.425) -- (-0.684,-0.286);
+\draw[black!55, fill=white, line width=0.18pt] (0.517,-0.149) circle (0.51pt);
+\draw[black!55, fill=white, line width=0.18pt] (0.188,-0.071) circle (0.51pt);
+\draw[black!55, fill=white, line width=0.18pt] (-0.201,-0.073) circle (0.51pt);
+\draw[black!55, fill=white, line width=0.18pt] (-0.526,-0.152) circle (0.51pt);
+\fill[linkblue!40, fill opacity=0.42] (0.682,-0.281) -- (0.684,0.286) -- (0.630,-0.425) -- cycle;
+\fill[linkblue!23, fill opacity=0.42] (-0.625,-0.429) -- (-0.682,0.281) -- (-0.684,-0.286) -- cycle;
+\fill[linkblue!17, fill opacity=0.42] (-0.007,0.578) -- (-0.379,0.536) -- (-0.630,0.425) -- (-0.682,0.281) -- (-0.517,0.149) -- (-0.188,0.071) -- (0.201,0.073) -- (0.526,0.152) -- (0.684,0.286) -- (0.625,0.429) -- (0.367,0.539) -- cycle;
+\fill[linkblue!36, fill opacity=0.42] (0.684,0.286) -- (0.526,0.152) -- (0.630,-0.425) -- cycle;
+\fill[linkblue!21, fill opacity=0.42] (-0.625,-0.429) -- (-0.517,0.149) -- (-0.682,0.281) -- cycle;
+\fill[linkblue!34, fill opacity=0.42] (0.630,-0.425) -- (0.526,0.152) -- (0.379,-0.536) -- cycle;
+\fill[linkblue!22, fill opacity=0.42] (-0.367,-0.539) -- (-0.517,0.149) -- (-0.625,-0.429) -- cycle;
+\fill[linkblue!28, fill opacity=0.42] (0.379,-0.536) -- (0.201,0.073) -- (0.007,-0.578) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (0.007,-0.578) -- (-0.188,0.071) -- (-0.367,-0.539) -- cycle;
+\fill[linkblue!30, fill opacity=0.42] (0.526,0.152) -- (0.201,0.073) -- (0.379,-0.536) -- cycle;
+\fill[linkblue!21, fill opacity=0.42] (-0.367,-0.539) -- (-0.188,0.071) -- (-0.517,0.149) -- cycle;
+\fill[linkblue!25, fill opacity=0.42] (0.201,0.073) -- (-0.188,0.071) -- (0.007,-0.578) -- cycle;
+\draw[black!85, line width=0.24pt, line cap=round] (0.684,0.286) -- (0.682,-0.281);
+\draw[black!85, line width=0.24pt, line cap=round] (0.630,-0.425) -- (0.682,-0.281);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.682,0.281) -- (-0.684,-0.286);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.684,-0.286) -- (-0.625,-0.429);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.379,0.536) -- (-0.007,0.578);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.630,0.425) -- (-0.379,0.536);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.682,0.281) -- (-0.630,0.425);
+\draw[black!85, line width=0.24pt, line cap=round] (0.684,0.286) -- (0.625,0.429);
+\draw[black!85, line width=0.24pt, line cap=round] (0.625,0.429) -- (0.367,0.539);
+\draw[black!85, line width=0.24pt, line cap=round] (0.367,0.539) -- (-0.007,0.578);
+\draw[black!85, line width=0.24pt, line cap=round] (0.526,0.152) -- (0.684,0.286);
+\draw[black!85, line width=0.24pt, line cap=round] (0.684,0.286) -- (0.630,-0.425);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.517,0.149) -- (-0.682,0.281);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.682,0.281) -- (-0.625,-0.429);
+\draw[black!85, line width=0.24pt, line cap=round] (0.526,0.152) -- (0.630,-0.425);
+\draw[black!85, line width=0.24pt, line cap=round] (0.379,-0.536) -- (0.630,-0.425);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.517,0.149) -- (-0.625,-0.429);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.367,-0.539) -- (-0.625,-0.429);
+\draw[black!85, line width=0.24pt, line cap=round] (0.007,-0.578) -- (0.379,-0.536);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.367,-0.539) -- (0.007,-0.578);
+\draw[black!85, line width=0.24pt, line cap=round] (0.201,0.073) -- (0.526,0.152);
+\draw[black!85, line width=0.24pt, line cap=round] (0.201,0.073) -- (0.379,-0.536);
+\draw[black!85, line width=0.24pt, line cap=round] (0.526,0.152) -- (0.379,-0.536);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.188,0.071) -- (-0.517,0.149);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.188,0.071) -- (-0.367,-0.539);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.517,0.149) -- (-0.367,-0.539);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.188,0.071) -- (0.201,0.073);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.188,0.071) -- (0.007,-0.578);
+\draw[black!85, line width=0.24pt, line cap=round] (0.201,0.073) -- (0.007,-0.578);
+\fill[black] (-0.188,0.071) circle (0.66pt);
+\fill[black] (0.201,0.073) circle (0.66pt);
+\fill[black] (-0.517,0.149) circle (0.66pt);
+\fill[black] (0.526,0.152) circle (0.66pt);
+\fill[black] (-0.682,0.281) circle (0.66pt);
+\fill[black] (0.684,0.286) circle (0.66pt);
+\fill[black] (-0.630,0.425) circle (0.66pt);
+\fill[black] (0.625,0.429) circle (0.66pt);
+\fill[black] (-0.379,0.536) circle (0.66pt);
+\fill[black] (0.367,0.539) circle (0.66pt);
+\fill[black] (-0.007,0.578) circle (0.66pt);
+\fill[black] (-0.367,-0.539) circle (0.66pt);
+\fill[black] (0.007,-0.578) circle (0.66pt);
+\fill[black] (0.379,-0.536) circle (0.66pt);
+\fill[black] (0.630,-0.425) circle (0.66pt);
+\fill[black] (0.682,-0.281) circle (0.66pt);
+\fill[black] (-0.684,-0.286) circle (0.66pt);
+\fill[black] (-0.625,-0.429) circle (0.66pt);
+\end{tikzpicture}}{%
+\begin{tikzpicture}[x=\docfigunit,y=\docfigunit]
+\fill[linkblue!39, fill opacity=0.42] (-0.201,-0.073) -- (-0.007,0.578) -- (0.188,-0.071) -- cycle;
+\fill[linkblue!43, fill opacity=0.42] (0.188,-0.071) -- (0.367,0.539) -- (0.517,-0.149) -- cycle;
+\fill[linkblue!34, fill opacity=0.42] (-0.526,-0.152) -- (-0.379,0.536) -- (-0.201,-0.073) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (-0.007,0.578) -- (0.367,0.539) -- (0.188,-0.071) -- cycle;
+\fill[linkblue!36, fill opacity=0.42] (-0.201,-0.073) -- (-0.379,0.536) -- (-0.007,0.578) -- cycle;
+\fill[linkblue!42, fill opacity=0.42] (0.367,0.539) -- (0.625,0.429) -- (0.517,-0.149) -- cycle;
+\fill[linkblue!30, fill opacity=0.42] (-0.526,-0.152) -- (-0.630,0.425) -- (-0.379,0.536) -- cycle;
+\fill[linkblue!43, fill opacity=0.42] (0.517,-0.149) -- (0.625,0.429) -- (0.682,-0.281) -- cycle;
+\fill[linkblue!28, fill opacity=0.42] (-0.684,-0.286) -- (-0.630,0.425) -- (-0.526,-0.152) -- cycle;
+\fill[linkblue!47, fill opacity=0.42] (0.517,-0.149) -- (0.682,-0.281) -- (0.630,-0.425) -- (0.379,-0.536) -- (0.007,-0.578) -- (-0.367,-0.539) -- (-0.625,-0.429) -- (-0.684,-0.286) -- (-0.526,-0.152) -- (-0.201,-0.073) -- (0.188,-0.071) -- cycle;
+\fill[linkblue!41, fill opacity=0.42] (0.625,0.429) -- (0.684,0.286) -- (0.682,-0.281) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.684,-0.286) -- (-0.682,0.281) -- (-0.630,0.425) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.682,-0.281) -- (0.684,0.286) -- (0.630,-0.425) -- cycle;
+\fill[linkblue!23, fill opacity=0.42] (-0.625,-0.429) -- (-0.682,0.281) -- (-0.684,-0.286) -- cycle;
+\fill[linkblue!17, fill opacity=0.42] (-0.007,0.578) -- (-0.379,0.536) -- (-0.630,0.425) -- (-0.682,0.281) -- (-0.517,0.149) -- (-0.188,0.071) -- (0.201,0.073) -- (0.526,0.152) -- (0.684,0.286) -- (0.625,0.429) -- (0.367,0.539) -- cycle;
+\fill[linkblue!36, fill opacity=0.42] (0.684,0.286) -- (0.526,0.152) -- (0.630,-0.425) -- cycle;
+\fill[linkblue!21, fill opacity=0.42] (-0.625,-0.429) -- (-0.517,0.149) -- (-0.682,0.281) -- cycle;
+\fill[linkblue!34, fill opacity=0.42] (0.630,-0.425) -- (0.526,0.152) -- (0.379,-0.536) -- cycle;
+\fill[linkblue!22, fill opacity=0.42] (-0.367,-0.539) -- (-0.517,0.149) -- (-0.625,-0.429) -- cycle;
+\fill[linkblue!28, fill opacity=0.42] (0.379,-0.536) -- (0.201,0.073) -- (0.007,-0.578) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (0.007,-0.578) -- (-0.188,0.071) -- (-0.367,-0.539) -- cycle;
+\fill[linkblue!30, fill opacity=0.42] (0.526,0.152) -- (0.201,0.073) -- (0.379,-0.536) -- cycle;
+\fill[linkblue!21, fill opacity=0.42] (-0.367,-0.539) -- (-0.188,0.071) -- (-0.517,0.149) -- cycle;
+\fill[linkblue!25, fill opacity=0.42] (0.201,0.073) -- (-0.188,0.071) -- (0.007,-0.578) -- cycle;
+\draw[black!85, line width=0.6pt, line cap=round] (0.684,0.286) -- (0.682,-0.281);
+\draw[black!85, line width=0.6pt, line cap=round] (0.630,-0.425) -- (0.682,-0.281);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.682,0.281) -- (-0.684,-0.286);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.684,-0.286) -- (-0.625,-0.429);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.379,0.536) -- (-0.007,0.578);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.630,0.425) -- (-0.379,0.536);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.682,0.281) -- (-0.630,0.425);
+\draw[black!85, line width=0.6pt, line cap=round] (0.684,0.286) -- (0.625,0.429);
+\draw[black!85, line width=0.6pt, line cap=round] (0.625,0.429) -- (0.367,0.539);
+\draw[black!85, line width=0.6pt, line cap=round] (0.367,0.539) -- (-0.007,0.578);
+\draw[black!85, line width=0.6pt, line cap=round] (0.526,0.152) -- (0.684,0.286);
+\draw[black!85, line width=0.6pt, line cap=round] (0.684,0.286) -- (0.630,-0.425);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.517,0.149) -- (-0.682,0.281);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.682,0.281) -- (-0.625,-0.429);
+\draw[black!85, line width=0.6pt, line cap=round] (0.526,0.152) -- (0.630,-0.425);
+\draw[black!85, line width=0.6pt, line cap=round] (0.379,-0.536) -- (0.630,-0.425);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.517,0.149) -- (-0.625,-0.429);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.367,-0.539) -- (-0.625,-0.429);
+\draw[black!85, line width=0.6pt, line cap=round] (0.007,-0.578) -- (0.379,-0.536);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.367,-0.539) -- (0.007,-0.578);
+\draw[black!85, line width=0.6pt, line cap=round] (0.201,0.073) -- (0.526,0.152);
+\draw[black!85, line width=0.6pt, line cap=round] (0.201,0.073) -- (0.379,-0.536);
+\draw[black!85, line width=0.6pt, line cap=round] (0.526,0.152) -- (0.379,-0.536);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.188,0.071) -- (-0.517,0.149);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.188,0.071) -- (-0.367,-0.539);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.517,0.149) -- (-0.367,-0.539);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.188,0.071) -- (0.201,0.073);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.188,0.071) -- (0.007,-0.578);
+\draw[black!85, line width=0.6pt, line cap=round] (0.201,0.073) -- (0.007,-0.578);
+\end{tikzpicture}}
 \thispagestyle{opening}
 \begin{center}
 {\LARGE\sffamily\bfseries\color{parttitle}The $\grp{D_{11d}}$ subgroup of $\grp{O(3)}$}

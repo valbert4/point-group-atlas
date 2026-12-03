@@ -3098,11 +3098,14 @@ The section Orbifold of a finite group sets the strata of the orbifold and the v
 region in two tables, and the presentation in a display. For a continuous group it states the orbit space
 of section 17.6 in sentences.
 
-For a finite group, the character table is split into blocks of columns fitting the line. The fusion rules of
-a group whose every product is one irrep are a grid of the products $`\Gamma_1 \otimes \Gamma_2`$,
-$`\Gamma_1 \le \Gamma_2`$ in irrep order. A Clebsch–Gordan block whose two factors are one-dimensional is not
-set: it is $`\lvert\Gamma\rangle = \lvert\Gamma_1\rangle\lvert\Gamma_2\rangle`$ with $`\mathcal{N} = 1`$
-(section 10.3).
+For a finite group, the character table is split into blocks of columns fitting the line. The products
+$`\Gamma_1 \otimes \Gamma_2`$, $`\Gamma_1 \le \Gamma_2`$ in irrep order, are a matrix with $`\Gamma_1`$ on the
+rows and $`\Gamma_2`$ on the columns when it fits the width of the text, and a list of the pairs otherwise. When
+the matrix fits only with each product of three or more terms on two lines, those products take two lines,
+broken at a $`\oplus`$ so that the lines are as even as possible. A group whose every product is one irrep sets
+a matrix too wide for the text in blocks of columns. A Clebsch–Gordan block whose two factors are
+one-dimensional is not set: it is $`\lvert\Gamma\rangle = \lvert\Gamma_1\rangle\lvert\Gamma_2\rangle`$ with
+$`\mathcal{N} = 1`$ (section 10.3).
 
 For a finite group the document sets its `subgroup_lattice` (section 15.1) as a table and as a Hasse diagram.
 The table has the classes of $`\mathsf{G}`$ that each representative meets and those of its normalizer and its
@@ -3188,6 +3191,9 @@ every finite figure's vertices is computed and must be the record's group, with 
 drawn see-through, hidden edges dashed and hidden vertices hollow. Its viewpoint is 22° above the $`xy`$-plane
 (38° for a slab or a spindle), at the azimuth near 40° where the vertices stay clear of one another and of the
 edges in the picture.
+
+Each document of this catalogue sets its group's figure right of its title, and smaller beside the group's symbol
+in the running head of every later sheet.
 
 ### 18.1 Pointers
 

@@ -123,8 +123,25 @@
 \makeatother
 \fancypagestyle{opening}{\fancyhf{}\fancyfoot[C]{\small\thepage}%
   \fancyhead[L]{\smash{\raisebox{-9.5mm}{\volumemark{12mm}}}}}
+\makeatletter
+\newbox\docfig@box
+\newcommand\docfigunit{1cm}
+\newcommand\setdocfigure[3]{\setbox\docfig@box\hbox{\def\docfigunit{#2}#3}%
+  \immediate\pdfxform resources {\pgf@sys@pdf@possible@resources}\docfig@box
+  \expandafter\xdef\csname docfig@#1\endcsname{\the\pdflastxform}}
+\newcommand\setdocfigures[2]{\setdocfigure{title}{1cm}{#1}\setdocfigure{head}{0.44cm}{#2}}
+\newcommand\clearfigures{\global\let\docfig@title\@empty\global\let\docfig@head\@empty}
+\clearfigures
+\newcommand\titlefigure{\ifx\docfig@title\@empty\else
+  \smash{\raisebox{\dimexpr-9.5mm-(16mm-12mm)/2\relax}{\vbox to 16mm{\vfil
+  \hbox to 16mm{\hss\pdfrefxform\docfig@title\relax\hss}\vfil}}}\fi}
+\newcommand\headfigure{\ifx\docfig@head\@empty\else
+  \smash{\raisebox{-0.8pt}{\pdfrefxform\docfig@head\relax}}\hspace{0.6em}\fi}
+\makeatother
+\fancypagestyle{opening}{\fancyhf{}\fancyfoot[C]{\small\thepage}%
+  \fancyhead[L]{\smash{\raisebox{-9.5mm}{\volumemark{12mm}}}}\fancyhead[R]{\titlefigure}}
 \hypersetup{pdftitle={S18: Point Group Atlas, volume I: point groups}, pdfsubject={Point Group Atlas record S18, schema point-group-atlas/group/1}}
-\fancyhead[L]{\small $\grp{S_{18}}$}
+\fancyhead[L]{\small\headfigure $\grp{S_{18}}$}
 \DeclareMathAlphabet{\mathelt}{OT1}{cmss}{m}{sl}
 \DeclareSymbolFont{eltgreek}{OML}{cmssm}{m}{it}
 \DeclareMathSymbol{\eltsigma}{\mathord}{eltgreek}{"1B}
@@ -231,6 +248,390 @@
 \newcommand{\fillcap}{\ifdim\colwidth<\fillwidth\setlength{\fillwidth}{\colwidth}\fi}
 \newcommand{\signbreak}{\penalty100\relax}
 \begin{document}
+\setdocfigures{%
+\begin{tikzpicture}[x=\docfigunit,y=\docfigunit]
+\fill[linkblue!24, fill opacity=0.42] (0.000,0.071) -- (-0.060,-0.144) -- (-0.060,0.019) -- (0.000,0.235) -- cycle;
+\fill[linkblue!41, fill opacity=0.42] (0.172,-0.169) -- (0.000,0.071) -- (0.000,0.235) -- (0.172,-0.006) -- cycle;
+\fill[linkblue!38, fill opacity=0.42] (-0.060,-0.144) -- (-0.444,-0.028) -- (-0.444,0.135) -- (-0.060,0.019) -- cycle;
+\fill[linkblue!29, fill opacity=0.42] (0.444,-0.028) -- (0.172,-0.169) -- (0.172,-0.006) -- (0.444,0.135) -- cycle;
+\fill[linkblue!33, fill opacity=0.42] (-0.264,-0.217) -- (-0.680,-0.280) -- (-0.680,-0.117) -- (-0.264,-0.054) -- cycle;
+\fill[linkblue!35, fill opacity=0.42] (0.680,-0.280) -- (0.324,-0.281) -- (0.324,-0.118) -- (0.680,-0.117) -- cycle;
+\fill[linkblue!48, fill opacity=0.42] (-0.264,-0.490) -- (-0.598,-0.566) -- (-0.345,-0.353) -- (-0.680,-0.280) -- (-0.264,-0.217) -- (-0.444,-0.028) -- (-0.060,-0.144) -- (0.000,0.071) -- (0.172,-0.169) -- (0.444,-0.028) -- (0.324,-0.281) -- (0.680,-0.280) -- (0.324,-0.426) -- (0.598,-0.566) -- (0.172,-0.537) -- (0.236,-0.753) -- (-0.060,-0.563) -- (-0.236,-0.753) -- cycle;
+\fill[linkblue!26, fill opacity=0.42] (0.236,0.589) -- (0.060,0.399) -- (0.060,0.563) -- (0.236,0.753) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.060,0.399) -- (-0.236,0.589) -- (-0.236,0.753) -- (0.060,0.563) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.264,0.327) -- (0.236,0.589) -- (0.236,0.753) -- (0.264,0.490) -- cycle;
+\fill[linkblue!27, fill opacity=0.42] (-0.345,-0.353) -- (-0.598,-0.566) -- (-0.598,-0.403) -- (-0.345,-0.190) -- cycle;
+\fill[linkblue!35, fill opacity=0.42] (-0.172,0.374) -- (-0.598,0.403) -- (-0.598,0.566) -- (-0.172,0.537) -- cycle;
+\fill[linkblue!39, fill opacity=0.42] (0.598,-0.566) -- (0.324,-0.426) -- (0.324,-0.263) -- (0.598,-0.403) -- cycle;
+\fill[linkblue!32, fill opacity=0.42] (0.598,0.403) -- (0.264,0.327) -- (0.264,0.490) -- (0.598,0.566) -- cycle;
+\fill[linkblue!48, fill opacity=0.42] (-0.324,0.118) -- (-0.680,0.117) -- (-0.324,0.263) -- (-0.598,0.403) -- (-0.172,0.374) -- (-0.236,0.589) -- (0.060,0.399) -- (0.236,0.589) -- (0.264,0.327) -- (0.598,0.403) -- (0.345,0.190) -- (0.680,0.117) -- (0.264,0.054) -- (0.444,-0.135) -- (0.060,-0.019) -- (0.000,-0.235) -- (-0.172,0.006) -- (-0.444,-0.135) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.236,-0.753) -- (0.172,-0.537) -- (0.172,-0.374) -- (0.236,-0.589) -- cycle;
+\fill[linkblue!30, fill opacity=0.42] (-0.324,0.263) -- (-0.680,0.117) -- (-0.680,0.280) -- (-0.324,0.426) -- cycle;
+\fill[linkblue!37, fill opacity=0.42] (0.680,0.117) -- (0.345,0.190) -- (0.345,0.353) -- (0.680,0.280) -- cycle;
+\fill[linkblue!25, fill opacity=0.42] (-0.324,0.118) -- (-0.444,-0.135) -- (-0.444,0.028) -- (-0.324,0.281) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.444,-0.135) -- (0.264,0.054) -- (0.264,0.217) -- (0.444,0.028) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.444,-0.028) -- (-0.264,-0.217) -- (-0.264,-0.054) -- (-0.444,0.135) -- cycle;
+\fill[linkblue!39, fill opacity=0.42] (0.324,-0.281) -- (0.444,-0.028) -- (0.444,0.135) -- (0.324,-0.118) -- cycle;
+\fill[linkblue!27, fill opacity=0.42] (-0.680,-0.280) -- (-0.345,-0.353) -- (-0.345,-0.190) -- (-0.680,-0.117) -- cycle;
+\fill[linkblue!34, fill opacity=0.42] (0.324,-0.426) -- (0.680,-0.280) -- (0.680,-0.117) -- (0.324,-0.263) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.236,0.589) -- (-0.172,0.374) -- (-0.172,0.537) -- (-0.236,0.753) -- cycle;
+\fill[linkblue!16, fill opacity=0.42] (-0.236,-0.589) -- (-0.060,-0.399) -- (0.236,-0.589) -- (0.172,-0.374) -- (0.598,-0.403) -- (0.324,-0.263) -- (0.680,-0.117) -- (0.324,-0.118) -- (0.444,0.135) -- (0.172,-0.006) -- (0.000,0.235) -- (-0.060,0.019) -- (-0.444,0.135) -- (-0.264,-0.054) -- (-0.680,-0.117) -- (-0.345,-0.190) -- (-0.598,-0.403) -- (-0.264,-0.327) -- cycle;
+\fill[linkblue!32, fill opacity=0.42] (-0.598,-0.566) -- (-0.264,-0.490) -- (-0.264,-0.327) -- (-0.598,-0.403) -- cycle;
+\fill[linkblue!25, fill opacity=0.42] (-0.598,0.403) -- (-0.324,0.263) -- (-0.324,0.426) -- (-0.598,0.566) -- cycle;
+\fill[linkblue!29, fill opacity=0.42] (0.172,-0.537) -- (0.598,-0.566) -- (0.598,-0.403) -- (0.172,-0.374) -- cycle;
+\fill[linkblue!37, fill opacity=0.42] (0.345,0.190) -- (0.598,0.403) -- (0.598,0.566) -- (0.345,0.353) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.264,-0.490) -- (-0.236,-0.753) -- (-0.236,-0.589) -- (-0.264,-0.327) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.060,-0.563) -- (0.236,-0.753) -- (0.236,-0.589) -- (-0.060,-0.399) -- cycle;
+\fill[linkblue!38, fill opacity=0.42] (-0.236,-0.753) -- (-0.060,-0.563) -- (-0.060,-0.399) -- (-0.236,-0.589) -- cycle;
+\fill[linkblue!16, fill opacity=0.42] (-0.444,0.028) -- (-0.172,0.169) -- (0.000,-0.071) -- (0.060,0.144) -- (0.444,0.028) -- (0.264,0.217) -- (0.680,0.280) -- (0.345,0.353) -- (0.598,0.566) -- (0.264,0.490) -- (0.236,0.753) -- (0.060,0.563) -- (-0.236,0.753) -- (-0.172,0.537) -- (-0.598,0.566) -- (-0.324,0.426) -- (-0.680,0.280) -- (-0.324,0.281) -- cycle;
+\fill[linkblue!29, fill opacity=0.42] (-0.680,0.117) -- (-0.324,0.118) -- (-0.324,0.281) -- (-0.680,0.280) -- cycle;
+\fill[linkblue!31, fill opacity=0.42] (0.264,0.054) -- (0.680,0.117) -- (0.680,0.280) -- (0.264,0.217) -- cycle;
+\fill[linkblue!35, fill opacity=0.42] (-0.444,-0.135) -- (-0.172,0.006) -- (-0.172,0.169) -- (-0.444,0.028) -- cycle;
+\fill[linkblue!26, fill opacity=0.42] (0.060,-0.019) -- (0.444,-0.135) -- (0.444,0.028) -- (0.060,0.144) -- cycle;
+\fill[linkblue!23, fill opacity=0.42] (-0.172,0.006) -- (0.000,-0.235) -- (0.000,-0.071) -- (-0.172,0.169) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.000,-0.235) -- (0.060,-0.019) -- (0.060,0.144) -- (0.000,-0.071) -- cycle;
+\draw[black!85, line width=0.24pt, line cap=round] (-0.444,0.028) -- (-0.444,0.117);
+\draw[black!85, line width=0.24pt, line cap=round] (0.444,0.028) -- (0.444,0.081);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.264,-0.054) -- (-0.264,-0.054);
+\draw[black!85, line width=0.24pt, line cap=round] (0.324,-0.118) -- (0.324,-0.118);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.680,-0.280) -- (-0.499,-0.320);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.680,-0.280) -- (-0.680,-0.117);
+\draw[black!85, line width=0.24pt, line cap=round] (0.501,-0.353) -- (0.680,-0.280);
+\draw[black!85, line width=0.24pt, line cap=round] (0.680,-0.280) -- (0.680,-0.117);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.236,0.589) -- (-0.236,0.753);
+\draw[black!85, line width=0.24pt, line cap=round] (0.324,-0.263) -- (0.680,-0.117);
+\draw[black!85, line width=0.24pt, line cap=round] (0.680,-0.117) -- (0.444,-0.117);
+\draw[black!85, line width=0.24pt, line cap=round] (0.385,-0.117) -- (0.324,-0.118);
+\draw[black!85, line width=0.24pt, line cap=round] (0.324,-0.118) -- (0.332,-0.101);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.427,0.117) -- (-0.410,0.100);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.272,-0.046) -- (-0.264,-0.054);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.264,-0.054) -- (-0.297,-0.059);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.444,-0.081) -- (-0.680,-0.117);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.680,-0.117) -- (-0.345,-0.190);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.345,-0.190) -- (-0.598,-0.403);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.345,-0.190) -- (-0.345,-0.190);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.172,0.537) -- (-0.172,0.537);
+\draw[black!85, line width=0.24pt, line cap=round] (0.598,-0.403) -- (0.324,-0.263);
+\draw[black!85, line width=0.24pt, line cap=round] (0.324,-0.263) -- (0.324,-0.263);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.598,-0.566) -- (-0.264,-0.490);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.598,-0.403) -- (-0.264,-0.327);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.598,-0.566) -- (-0.598,-0.403);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.598,0.403) -- (-0.598,0.566);
+\draw[black!85, line width=0.24pt, line cap=round] (0.222,-0.541) -- (0.598,-0.566);
+\draw[black!85, line width=0.24pt, line cap=round] (0.172,-0.374) -- (0.598,-0.403);
+\draw[black!85, line width=0.24pt, line cap=round] (0.598,-0.566) -- (0.598,-0.403);
+\draw[black!85, line width=0.24pt, line cap=round] (0.598,0.403) -- (0.598,0.566);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.236,-0.753) -- (-0.264,-0.490);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.236,-0.589) -- (-0.264,-0.327);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.264,-0.490) -- (-0.264,-0.327);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.598,0.403) -- (-0.501,0.353);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.236,0.589) -- (-0.222,0.541);
+\draw[black!85, line width=0.24pt, line cap=round] (0.499,0.320) -- (0.598,0.403);
+\draw[black!85, line width=0.24pt, line cap=round] (0.236,-0.589) -- (0.172,-0.374);
+\draw[black!85, line width=0.24pt, line cap=round] (0.172,-0.374) -- (0.172,-0.374);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.060,-0.563) -- (0.236,-0.753);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.060,-0.399) -- (0.236,-0.589);
+\draw[black!85, line width=0.24pt, line cap=round] (0.236,-0.753) -- (0.236,-0.589);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.236,-0.753) -- (-0.060,-0.563);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.236,-0.589) -- (-0.060,-0.399);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.060,-0.563) -- (-0.060,-0.399);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.236,-0.753) -- (-0.236,-0.589);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.324,0.426) -- (-0.324,0.426);
+\draw[black!85, line width=0.24pt, line cap=round] (0.345,0.353) -- (0.345,0.353);
+\draw[black!85, line width=0.24pt, line cap=round] (0.680,0.280) -- (0.345,0.353);
+\draw[black!85, line width=0.24pt, line cap=round] (0.345,0.353) -- (0.598,0.566);
+\draw[black!85, line width=0.24pt, line cap=round] (0.598,0.566) -- (0.264,0.490);
+\draw[black!85, line width=0.24pt, line cap=round] (0.264,0.490) -- (0.236,0.753);
+\draw[black!85, line width=0.24pt, line cap=round] (0.236,0.753) -- (0.060,0.563);
+\draw[black!85, line width=0.24pt, line cap=round] (0.060,0.563) -- (-0.236,0.753);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.236,0.753) -- (-0.172,0.537);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.172,0.537) -- (-0.598,0.566);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.598,0.566) -- (-0.324,0.426);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.324,0.426) -- (-0.680,0.280);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.680,0.117) -- (-0.401,0.117);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.680,0.280) -- (-0.324,0.281);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.680,0.117) -- (-0.680,0.280);
+\draw[black!85, line width=0.24pt, line cap=round] (0.400,0.074) -- (0.680,0.117);
+\draw[black!85, line width=0.24pt, line cap=round] (0.264,0.217) -- (0.680,0.280);
+\draw[black!85, line width=0.24pt, line cap=round] (0.680,0.117) -- (0.680,0.280);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.444,0.028) -- (-0.324,0.281);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.324,0.281) -- (-0.324,0.281);
+\draw[black!85, line width=0.24pt, line cap=round] (0.444,0.028) -- (0.264,0.217);
+\draw[black!85, line width=0.24pt, line cap=round] (0.264,0.217) -- (0.264,0.217);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.444,-0.135) -- (-0.172,0.006);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.444,0.028) -- (-0.172,0.169);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.444,-0.135) -- (-0.444,0.028);
+\draw[black!85, line width=0.24pt, line cap=round] (0.060,-0.019) -- (0.444,-0.135);
+\draw[black!85, line width=0.24pt, line cap=round] (0.060,0.144) -- (0.444,0.028);
+\draw[black!85, line width=0.24pt, line cap=round] (0.444,-0.135) -- (0.444,0.028);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.172,0.006) -- (0.000,-0.235);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.172,0.169) -- (0.000,-0.071);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.172,0.006) -- (-0.172,0.169);
+\draw[black!85, line width=0.24pt, line cap=round] (0.000,-0.235) -- (0.060,-0.019);
+\draw[black!85, line width=0.24pt, line cap=round] (0.000,-0.071) -- (0.060,0.144);
+\draw[black!85, line width=0.24pt, line cap=round] (0.000,-0.235) -- (0.000,-0.071);
+\draw[black!85, line width=0.24pt, line cap=round] (0.060,-0.019) -- (0.060,0.144);
+\fill[linkblue!40, fill opacity=0.42] (0.069,-0.190) -- (0.069,-0.026) -- (0.068,-0.026) -- (0.068,-0.183) -- cycle;
+\fill[linkblue!41, fill opacity=0.42] (0.068,-0.183) -- (0.068,-0.026) -- (0.065,-0.025) -- (0.065,-0.176) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.065,-0.176) -- (0.065,-0.025) -- (0.060,-0.024) -- (0.060,-0.169) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.060,-0.169) -- (0.060,-0.024) -- (0.053,-0.049) -- (0.053,-0.163) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.053,-0.163) -- (0.053,-0.049) -- (0.044,-0.079) -- (0.044,-0.158) -- cycle;
+\fill[linkblue!39, fill opacity=0.42] (0.044,-0.158) -- (0.044,-0.079) -- (0.035,-0.115) -- (0.035,-0.154) -- cycle;
+\fill[linkblue!26, fill opacity=0.42] (-0.060,-0.169) -- (-0.060,-0.155) -- (-0.065,-0.148) -- (-0.065,-0.176) -- cycle;
+\fill[linkblue!25, fill opacity=0.42] (-0.065,-0.176) -- (-0.065,-0.148) -- (-0.068,-0.144) -- (-0.068,-0.183) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.068,-0.183) -- (-0.068,-0.144) -- (-0.069,-0.143) -- (-0.069,-0.190) -- cycle;
+\fill[linkblue!48, fill opacity=0.42] (-0.044,-0.223) -- (-0.034,-0.227) -- (-0.024,-0.230) -- (-0.012,-0.232) -- (0.012,-0.232) -- (0.024,-0.230) -- (0.034,-0.227) -- (0.044,-0.223) -- (0.053,-0.218) -- (0.060,-0.212) -- (0.065,-0.205) -- (0.068,-0.198) -- (0.069,-0.190) -- (0.068,-0.183) -- (0.065,-0.176) -- (0.060,-0.169) -- (0.053,-0.163) -- (0.044,-0.158) -- (0.035,-0.154) -- (0.024,-0.150) -- (-0.053,-0.163) -- (-0.060,-0.169) -- (-0.065,-0.176) -- (-0.068,-0.183) -- (-0.069,-0.190) -- (-0.068,-0.198) -- (-0.065,-0.205) -- (-0.060,-0.212) -- (-0.053,-0.218) -- cycle;
+\fill[linkblue!25, fill opacity=0.42] (-0.044,-0.223) -- (-0.044,-0.177) -- (-0.034,-0.191) -- (-0.034,-0.227) -- cycle;
+\fill[linkblue!26, fill opacity=0.42] (-0.034,-0.227) -- (-0.034,-0.191) -- (-0.024,-0.206) -- (-0.024,-0.230) -- cycle;
+\fill[linkblue!27, fill opacity=0.42] (-0.024,-0.230) -- (-0.024,-0.206) -- (-0.012,-0.222) -- (-0.012,-0.232) -- cycle;
+\fill[linkblue!32, fill opacity=0.42] (0.012,-0.232) -- (0.012,-0.196) -- (0.024,-0.154) -- (0.024,-0.230) -- cycle;
+\fill[linkblue!33, fill opacity=0.42] (0.024,-0.230) -- (0.024,-0.154) -- (0.034,-0.115) -- (0.034,-0.227) -- cycle;
+\fill[linkblue!35, fill opacity=0.42] (0.034,-0.227) -- (0.034,-0.115) -- (0.044,-0.079) -- (0.044,-0.223) -- cycle;
+\fill[linkblue!36, fill opacity=0.42] (0.044,-0.223) -- (0.044,-0.079) -- (0.053,-0.049) -- (0.053,-0.218) -- cycle;
+\fill[linkblue!37, fill opacity=0.42] (0.053,-0.218) -- (0.053,-0.049) -- (0.060,-0.024) -- (0.060,-0.212) -- cycle;
+\fill[linkblue!38, fill opacity=0.42] (0.060,-0.212) -- (0.060,-0.024) -- (0.065,-0.025) -- (0.065,-0.205) -- cycle;
+\fill[linkblue!39, fill opacity=0.42] (0.065,-0.205) -- (0.065,-0.025) -- (0.068,-0.026) -- (0.068,-0.198) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.068,-0.198) -- (0.068,-0.026) -- (0.069,-0.026) -- (0.069,-0.190) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.069,-0.190) -- (-0.069,-0.143) -- (-0.068,-0.144) -- (-0.068,-0.198) -- cycle;
+\fill[linkblue!23, fill opacity=0.42] (-0.068,-0.198) -- (-0.068,-0.144) -- (-0.065,-0.148) -- (-0.065,-0.205) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.065,-0.205) -- (-0.065,-0.148) -- (-0.060,-0.155) -- (-0.060,-0.212) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.060,-0.212) -- (-0.060,-0.155) -- (-0.053,-0.165) -- (-0.053,-0.218) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.053,-0.218) -- (-0.053,-0.165) -- (-0.044,-0.177) -- (-0.044,-0.223) -- cycle;
+\draw[black!85, line width=0.24pt, line cap=round] (-0.044,-0.223) -- (-0.034,-0.227);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.034,-0.227) -- (-0.024,-0.230);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.024,-0.230) -- (-0.012,-0.232);
+\draw[black!85, line width=0.24pt, line cap=round] (0.012,-0.232) -- (0.024,-0.230);
+\draw[black!85, line width=0.24pt, line cap=round] (0.024,-0.230) -- (0.034,-0.227);
+\draw[black!85, line width=0.24pt, line cap=round] (0.034,-0.227) -- (0.044,-0.223);
+\draw[black!85, line width=0.24pt, line cap=round] (0.044,-0.223) -- (0.053,-0.218);
+\draw[black!85, line width=0.24pt, line cap=round] (0.053,-0.218) -- (0.060,-0.212);
+\draw[black!85, line width=0.24pt, line cap=round] (0.060,-0.212) -- (0.065,-0.205);
+\draw[black!85, line width=0.24pt, line cap=round] (0.065,-0.205) -- (0.068,-0.198);
+\draw[black!85, line width=0.24pt, line cap=round] (0.068,-0.198) -- (0.069,-0.190);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.069,-0.190) -- (-0.068,-0.198);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.068,-0.198) -- (-0.065,-0.205);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.065,-0.205) -- (-0.060,-0.212);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.060,-0.212) -- (-0.053,-0.218);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.053,-0.218) -- (-0.044,-0.223);
+\draw[black!85, line width=0.24pt, line cap=round] (0.069,-0.190) -- (0.069,-0.026);
+\draw[black!85, line width=0.24pt, line cap=round] (-0.069,-0.190) -- (-0.069,-0.143);
+\fill[black] (-0.444,-0.135) circle (0.66pt);
+\fill[black] (-0.172,0.006) circle (0.66pt);
+\fill[black] (0.000,-0.235) circle (0.66pt);
+\fill[black] (0.060,-0.019) circle (0.66pt);
+\fill[black] (0.444,-0.135) circle (0.66pt);
+\fill[black] (0.680,0.117) circle (0.66pt);
+\fill[black] (0.598,0.403) circle (0.66pt);
+\fill[black] (-0.236,0.589) circle (0.66pt);
+\fill[black] (-0.598,0.403) circle (0.66pt);
+\fill[black] (-0.680,0.117) circle (0.66pt);
+\fill[black] (-0.444,0.028) circle (0.66pt);
+\fill[black] (-0.172,0.169) circle (0.66pt);
+\fill[black] (0.000,-0.071) circle (0.66pt);
+\fill[black] (0.060,0.144) circle (0.66pt);
+\fill[black] (0.444,0.028) circle (0.66pt);
+\fill[black] (0.264,0.217) circle (0.66pt);
+\fill[black] (0.680,0.280) circle (0.66pt);
+\fill[black] (0.345,0.353) circle (0.66pt);
+\fill[black] (0.598,0.566) circle (0.66pt);
+\fill[black] (0.264,0.490) circle (0.66pt);
+\fill[black] (0.236,0.753) circle (0.66pt);
+\fill[black] (0.060,0.563) circle (0.66pt);
+\fill[black] (-0.236,0.753) circle (0.66pt);
+\fill[black] (-0.172,0.537) circle (0.66pt);
+\fill[black] (-0.598,0.566) circle (0.66pt);
+\fill[black] (-0.324,0.426) circle (0.66pt);
+\fill[black] (-0.680,0.280) circle (0.66pt);
+\fill[black] (-0.324,0.281) circle (0.66pt);
+\fill[black] (-0.236,-0.753) circle (0.66pt);
+\fill[black] (-0.060,-0.563) circle (0.66pt);
+\fill[black] (0.236,-0.753) circle (0.66pt);
+\fill[black] (0.598,-0.566) circle (0.66pt);
+\fill[black] (0.680,-0.280) circle (0.66pt);
+\fill[black] (-0.680,-0.280) circle (0.66pt);
+\fill[black] (-0.598,-0.566) circle (0.66pt);
+\fill[black] (-0.264,-0.490) circle (0.66pt);
+\fill[black] (-0.236,-0.589) circle (0.66pt);
+\fill[black] (-0.060,-0.399) circle (0.66pt);
+\fill[black] (0.236,-0.589) circle (0.66pt);
+\fill[black] (0.172,-0.374) circle (0.66pt);
+\fill[black] (0.598,-0.403) circle (0.66pt);
+\fill[black] (0.324,-0.263) circle (0.66pt);
+\fill[black] (0.680,-0.117) circle (0.66pt);
+\fill[black] (0.324,-0.118) circle (0.66pt);
+\fill[black] (-0.264,-0.054) circle (0.66pt);
+\fill[black] (-0.680,-0.117) circle (0.66pt);
+\fill[black] (-0.345,-0.190) circle (0.66pt);
+\fill[black] (-0.598,-0.403) circle (0.66pt);
+\fill[black] (-0.264,-0.327) circle (0.66pt);
+\end{tikzpicture}}{%
+\begin{tikzpicture}[x=\docfigunit,y=\docfigunit]
+\fill[linkblue!24, fill opacity=0.42] (0.000,0.071) -- (-0.060,-0.144) -- (-0.060,0.019) -- (0.000,0.235) -- cycle;
+\fill[linkblue!41, fill opacity=0.42] (0.172,-0.169) -- (0.000,0.071) -- (0.000,0.235) -- (0.172,-0.006) -- cycle;
+\fill[linkblue!38, fill opacity=0.42] (-0.060,-0.144) -- (-0.444,-0.028) -- (-0.444,0.135) -- (-0.060,0.019) -- cycle;
+\fill[linkblue!29, fill opacity=0.42] (0.444,-0.028) -- (0.172,-0.169) -- (0.172,-0.006) -- (0.444,0.135) -- cycle;
+\fill[linkblue!33, fill opacity=0.42] (-0.264,-0.217) -- (-0.680,-0.280) -- (-0.680,-0.117) -- (-0.264,-0.054) -- cycle;
+\fill[linkblue!35, fill opacity=0.42] (0.680,-0.280) -- (0.324,-0.281) -- (0.324,-0.118) -- (0.680,-0.117) -- cycle;
+\fill[linkblue!48, fill opacity=0.42] (-0.264,-0.490) -- (-0.598,-0.566) -- (-0.345,-0.353) -- (-0.680,-0.280) -- (-0.264,-0.217) -- (-0.444,-0.028) -- (-0.060,-0.144) -- (0.000,0.071) -- (0.172,-0.169) -- (0.444,-0.028) -- (0.324,-0.281) -- (0.680,-0.280) -- (0.324,-0.426) -- (0.598,-0.566) -- (0.172,-0.537) -- (0.236,-0.753) -- (-0.060,-0.563) -- (-0.236,-0.753) -- cycle;
+\fill[linkblue!26, fill opacity=0.42] (0.236,0.589) -- (0.060,0.399) -- (0.060,0.563) -- (0.236,0.753) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.060,0.399) -- (-0.236,0.589) -- (-0.236,0.753) -- (0.060,0.563) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.264,0.327) -- (0.236,0.589) -- (0.236,0.753) -- (0.264,0.490) -- cycle;
+\fill[linkblue!27, fill opacity=0.42] (-0.345,-0.353) -- (-0.598,-0.566) -- (-0.598,-0.403) -- (-0.345,-0.190) -- cycle;
+\fill[linkblue!35, fill opacity=0.42] (-0.172,0.374) -- (-0.598,0.403) -- (-0.598,0.566) -- (-0.172,0.537) -- cycle;
+\fill[linkblue!39, fill opacity=0.42] (0.598,-0.566) -- (0.324,-0.426) -- (0.324,-0.263) -- (0.598,-0.403) -- cycle;
+\fill[linkblue!32, fill opacity=0.42] (0.598,0.403) -- (0.264,0.327) -- (0.264,0.490) -- (0.598,0.566) -- cycle;
+\fill[linkblue!48, fill opacity=0.42] (-0.324,0.118) -- (-0.680,0.117) -- (-0.324,0.263) -- (-0.598,0.403) -- (-0.172,0.374) -- (-0.236,0.589) -- (0.060,0.399) -- (0.236,0.589) -- (0.264,0.327) -- (0.598,0.403) -- (0.345,0.190) -- (0.680,0.117) -- (0.264,0.054) -- (0.444,-0.135) -- (0.060,-0.019) -- (0.000,-0.235) -- (-0.172,0.006) -- (-0.444,-0.135) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.236,-0.753) -- (0.172,-0.537) -- (0.172,-0.374) -- (0.236,-0.589) -- cycle;
+\fill[linkblue!30, fill opacity=0.42] (-0.324,0.263) -- (-0.680,0.117) -- (-0.680,0.280) -- (-0.324,0.426) -- cycle;
+\fill[linkblue!37, fill opacity=0.42] (0.680,0.117) -- (0.345,0.190) -- (0.345,0.353) -- (0.680,0.280) -- cycle;
+\fill[linkblue!25, fill opacity=0.42] (-0.324,0.118) -- (-0.444,-0.135) -- (-0.444,0.028) -- (-0.324,0.281) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.444,-0.135) -- (0.264,0.054) -- (0.264,0.217) -- (0.444,0.028) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.444,-0.028) -- (-0.264,-0.217) -- (-0.264,-0.054) -- (-0.444,0.135) -- cycle;
+\fill[linkblue!39, fill opacity=0.42] (0.324,-0.281) -- (0.444,-0.028) -- (0.444,0.135) -- (0.324,-0.118) -- cycle;
+\fill[linkblue!27, fill opacity=0.42] (-0.680,-0.280) -- (-0.345,-0.353) -- (-0.345,-0.190) -- (-0.680,-0.117) -- cycle;
+\fill[linkblue!34, fill opacity=0.42] (0.324,-0.426) -- (0.680,-0.280) -- (0.680,-0.117) -- (0.324,-0.263) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.236,0.589) -- (-0.172,0.374) -- (-0.172,0.537) -- (-0.236,0.753) -- cycle;
+\fill[linkblue!16, fill opacity=0.42] (-0.236,-0.589) -- (-0.060,-0.399) -- (0.236,-0.589) -- (0.172,-0.374) -- (0.598,-0.403) -- (0.324,-0.263) -- (0.680,-0.117) -- (0.324,-0.118) -- (0.444,0.135) -- (0.172,-0.006) -- (0.000,0.235) -- (-0.060,0.019) -- (-0.444,0.135) -- (-0.264,-0.054) -- (-0.680,-0.117) -- (-0.345,-0.190) -- (-0.598,-0.403) -- (-0.264,-0.327) -- cycle;
+\fill[linkblue!32, fill opacity=0.42] (-0.598,-0.566) -- (-0.264,-0.490) -- (-0.264,-0.327) -- (-0.598,-0.403) -- cycle;
+\fill[linkblue!25, fill opacity=0.42] (-0.598,0.403) -- (-0.324,0.263) -- (-0.324,0.426) -- (-0.598,0.566) -- cycle;
+\fill[linkblue!29, fill opacity=0.42] (0.172,-0.537) -- (0.598,-0.566) -- (0.598,-0.403) -- (0.172,-0.374) -- cycle;
+\fill[linkblue!37, fill opacity=0.42] (0.345,0.190) -- (0.598,0.403) -- (0.598,0.566) -- (0.345,0.353) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.264,-0.490) -- (-0.236,-0.753) -- (-0.236,-0.589) -- (-0.264,-0.327) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.060,-0.563) -- (0.236,-0.753) -- (0.236,-0.589) -- (-0.060,-0.399) -- cycle;
+\fill[linkblue!38, fill opacity=0.42] (-0.236,-0.753) -- (-0.060,-0.563) -- (-0.060,-0.399) -- (-0.236,-0.589) -- cycle;
+\fill[linkblue!16, fill opacity=0.42] (-0.444,0.028) -- (-0.172,0.169) -- (0.000,-0.071) -- (0.060,0.144) -- (0.444,0.028) -- (0.264,0.217) -- (0.680,0.280) -- (0.345,0.353) -- (0.598,0.566) -- (0.264,0.490) -- (0.236,0.753) -- (0.060,0.563) -- (-0.236,0.753) -- (-0.172,0.537) -- (-0.598,0.566) -- (-0.324,0.426) -- (-0.680,0.280) -- (-0.324,0.281) -- cycle;
+\fill[linkblue!29, fill opacity=0.42] (-0.680,0.117) -- (-0.324,0.118) -- (-0.324,0.281) -- (-0.680,0.280) -- cycle;
+\fill[linkblue!31, fill opacity=0.42] (0.264,0.054) -- (0.680,0.117) -- (0.680,0.280) -- (0.264,0.217) -- cycle;
+\fill[linkblue!35, fill opacity=0.42] (-0.444,-0.135) -- (-0.172,0.006) -- (-0.172,0.169) -- (-0.444,0.028) -- cycle;
+\fill[linkblue!26, fill opacity=0.42] (0.060,-0.019) -- (0.444,-0.135) -- (0.444,0.028) -- (0.060,0.144) -- cycle;
+\fill[linkblue!23, fill opacity=0.42] (-0.172,0.006) -- (0.000,-0.235) -- (0.000,-0.071) -- (-0.172,0.169) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.000,-0.235) -- (0.060,-0.019) -- (0.060,0.144) -- (0.000,-0.071) -- cycle;
+\draw[black!85, line width=0.6pt, line cap=round] (-0.444,0.028) -- (-0.444,0.117);
+\draw[black!85, line width=0.6pt, line cap=round] (0.444,0.028) -- (0.444,0.081);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.264,-0.054) -- (-0.264,-0.054);
+\draw[black!85, line width=0.6pt, line cap=round] (0.324,-0.118) -- (0.324,-0.118);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.680,-0.280) -- (-0.499,-0.320);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.680,-0.280) -- (-0.680,-0.117);
+\draw[black!85, line width=0.6pt, line cap=round] (0.501,-0.353) -- (0.680,-0.280);
+\draw[black!85, line width=0.6pt, line cap=round] (0.680,-0.280) -- (0.680,-0.117);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.236,0.589) -- (-0.236,0.753);
+\draw[black!85, line width=0.6pt, line cap=round] (0.324,-0.263) -- (0.680,-0.117);
+\draw[black!85, line width=0.6pt, line cap=round] (0.680,-0.117) -- (0.444,-0.117);
+\draw[black!85, line width=0.6pt, line cap=round] (0.385,-0.117) -- (0.324,-0.118);
+\draw[black!85, line width=0.6pt, line cap=round] (0.324,-0.118) -- (0.332,-0.101);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.427,0.117) -- (-0.410,0.100);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.272,-0.046) -- (-0.264,-0.054);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.264,-0.054) -- (-0.297,-0.059);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.444,-0.081) -- (-0.680,-0.117);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.680,-0.117) -- (-0.345,-0.190);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.345,-0.190) -- (-0.598,-0.403);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.345,-0.190) -- (-0.345,-0.190);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.172,0.537) -- (-0.172,0.537);
+\draw[black!85, line width=0.6pt, line cap=round] (0.598,-0.403) -- (0.324,-0.263);
+\draw[black!85, line width=0.6pt, line cap=round] (0.324,-0.263) -- (0.324,-0.263);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.598,-0.566) -- (-0.264,-0.490);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.598,-0.403) -- (-0.264,-0.327);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.598,-0.566) -- (-0.598,-0.403);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.598,0.403) -- (-0.598,0.566);
+\draw[black!85, line width=0.6pt, line cap=round] (0.222,-0.541) -- (0.598,-0.566);
+\draw[black!85, line width=0.6pt, line cap=round] (0.172,-0.374) -- (0.598,-0.403);
+\draw[black!85, line width=0.6pt, line cap=round] (0.598,-0.566) -- (0.598,-0.403);
+\draw[black!85, line width=0.6pt, line cap=round] (0.598,0.403) -- (0.598,0.566);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.236,-0.753) -- (-0.264,-0.490);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.236,-0.589) -- (-0.264,-0.327);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.264,-0.490) -- (-0.264,-0.327);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.598,0.403) -- (-0.501,0.353);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.236,0.589) -- (-0.222,0.541);
+\draw[black!85, line width=0.6pt, line cap=round] (0.499,0.320) -- (0.598,0.403);
+\draw[black!85, line width=0.6pt, line cap=round] (0.236,-0.589) -- (0.172,-0.374);
+\draw[black!85, line width=0.6pt, line cap=round] (0.172,-0.374) -- (0.172,-0.374);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.060,-0.563) -- (0.236,-0.753);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.060,-0.399) -- (0.236,-0.589);
+\draw[black!85, line width=0.6pt, line cap=round] (0.236,-0.753) -- (0.236,-0.589);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.236,-0.753) -- (-0.060,-0.563);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.236,-0.589) -- (-0.060,-0.399);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.060,-0.563) -- (-0.060,-0.399);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.236,-0.753) -- (-0.236,-0.589);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.324,0.426) -- (-0.324,0.426);
+\draw[black!85, line width=0.6pt, line cap=round] (0.345,0.353) -- (0.345,0.353);
+\draw[black!85, line width=0.6pt, line cap=round] (0.680,0.280) -- (0.345,0.353);
+\draw[black!85, line width=0.6pt, line cap=round] (0.345,0.353) -- (0.598,0.566);
+\draw[black!85, line width=0.6pt, line cap=round] (0.598,0.566) -- (0.264,0.490);
+\draw[black!85, line width=0.6pt, line cap=round] (0.264,0.490) -- (0.236,0.753);
+\draw[black!85, line width=0.6pt, line cap=round] (0.236,0.753) -- (0.060,0.563);
+\draw[black!85, line width=0.6pt, line cap=round] (0.060,0.563) -- (-0.236,0.753);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.236,0.753) -- (-0.172,0.537);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.172,0.537) -- (-0.598,0.566);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.598,0.566) -- (-0.324,0.426);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.324,0.426) -- (-0.680,0.280);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.680,0.117) -- (-0.401,0.117);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.680,0.280) -- (-0.324,0.281);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.680,0.117) -- (-0.680,0.280);
+\draw[black!85, line width=0.6pt, line cap=round] (0.400,0.074) -- (0.680,0.117);
+\draw[black!85, line width=0.6pt, line cap=round] (0.264,0.217) -- (0.680,0.280);
+\draw[black!85, line width=0.6pt, line cap=round] (0.680,0.117) -- (0.680,0.280);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.444,0.028) -- (-0.324,0.281);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.324,0.281) -- (-0.324,0.281);
+\draw[black!85, line width=0.6pt, line cap=round] (0.444,0.028) -- (0.264,0.217);
+\draw[black!85, line width=0.6pt, line cap=round] (0.264,0.217) -- (0.264,0.217);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.444,-0.135) -- (-0.172,0.006);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.444,0.028) -- (-0.172,0.169);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.444,-0.135) -- (-0.444,0.028);
+\draw[black!85, line width=0.6pt, line cap=round] (0.060,-0.019) -- (0.444,-0.135);
+\draw[black!85, line width=0.6pt, line cap=round] (0.060,0.144) -- (0.444,0.028);
+\draw[black!85, line width=0.6pt, line cap=round] (0.444,-0.135) -- (0.444,0.028);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.172,0.006) -- (0.000,-0.235);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.172,0.169) -- (0.000,-0.071);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.172,0.006) -- (-0.172,0.169);
+\draw[black!85, line width=0.6pt, line cap=round] (0.000,-0.235) -- (0.060,-0.019);
+\draw[black!85, line width=0.6pt, line cap=round] (0.000,-0.071) -- (0.060,0.144);
+\draw[black!85, line width=0.6pt, line cap=round] (0.000,-0.235) -- (0.000,-0.071);
+\draw[black!85, line width=0.6pt, line cap=round] (0.060,-0.019) -- (0.060,0.144);
+\fill[linkblue!40, fill opacity=0.42] (0.069,-0.190) -- (0.069,-0.026) -- (0.068,-0.026) -- (0.068,-0.183) -- cycle;
+\fill[linkblue!41, fill opacity=0.42] (0.068,-0.183) -- (0.068,-0.026) -- (0.065,-0.025) -- (0.065,-0.176) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.065,-0.176) -- (0.065,-0.025) -- (0.060,-0.024) -- (0.060,-0.169) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.060,-0.169) -- (0.060,-0.024) -- (0.053,-0.049) -- (0.053,-0.163) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.053,-0.163) -- (0.053,-0.049) -- (0.044,-0.079) -- (0.044,-0.158) -- cycle;
+\fill[linkblue!39, fill opacity=0.42] (0.044,-0.158) -- (0.044,-0.079) -- (0.035,-0.115) -- (0.035,-0.154) -- cycle;
+\fill[linkblue!26, fill opacity=0.42] (-0.060,-0.169) -- (-0.060,-0.155) -- (-0.065,-0.148) -- (-0.065,-0.176) -- cycle;
+\fill[linkblue!25, fill opacity=0.42] (-0.065,-0.176) -- (-0.065,-0.148) -- (-0.068,-0.144) -- (-0.068,-0.183) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.068,-0.183) -- (-0.068,-0.144) -- (-0.069,-0.143) -- (-0.069,-0.190) -- cycle;
+\fill[linkblue!48, fill opacity=0.42] (-0.044,-0.223) -- (-0.034,-0.227) -- (-0.024,-0.230) -- (-0.012,-0.232) -- (0.012,-0.232) -- (0.024,-0.230) -- (0.034,-0.227) -- (0.044,-0.223) -- (0.053,-0.218) -- (0.060,-0.212) -- (0.065,-0.205) -- (0.068,-0.198) -- (0.069,-0.190) -- (0.068,-0.183) -- (0.065,-0.176) -- (0.060,-0.169) -- (0.053,-0.163) -- (0.044,-0.158) -- (0.035,-0.154) -- (0.024,-0.150) -- (-0.053,-0.163) -- (-0.060,-0.169) -- (-0.065,-0.176) -- (-0.068,-0.183) -- (-0.069,-0.190) -- (-0.068,-0.198) -- (-0.065,-0.205) -- (-0.060,-0.212) -- (-0.053,-0.218) -- cycle;
+\fill[linkblue!25, fill opacity=0.42] (-0.044,-0.223) -- (-0.044,-0.177) -- (-0.034,-0.191) -- (-0.034,-0.227) -- cycle;
+\fill[linkblue!26, fill opacity=0.42] (-0.034,-0.227) -- (-0.034,-0.191) -- (-0.024,-0.206) -- (-0.024,-0.230) -- cycle;
+\fill[linkblue!27, fill opacity=0.42] (-0.024,-0.230) -- (-0.024,-0.206) -- (-0.012,-0.222) -- (-0.012,-0.232) -- cycle;
+\fill[linkblue!32, fill opacity=0.42] (0.012,-0.232) -- (0.012,-0.196) -- (0.024,-0.154) -- (0.024,-0.230) -- cycle;
+\fill[linkblue!33, fill opacity=0.42] (0.024,-0.230) -- (0.024,-0.154) -- (0.034,-0.115) -- (0.034,-0.227) -- cycle;
+\fill[linkblue!35, fill opacity=0.42] (0.034,-0.227) -- (0.034,-0.115) -- (0.044,-0.079) -- (0.044,-0.223) -- cycle;
+\fill[linkblue!36, fill opacity=0.42] (0.044,-0.223) -- (0.044,-0.079) -- (0.053,-0.049) -- (0.053,-0.218) -- cycle;
+\fill[linkblue!37, fill opacity=0.42] (0.053,-0.218) -- (0.053,-0.049) -- (0.060,-0.024) -- (0.060,-0.212) -- cycle;
+\fill[linkblue!38, fill opacity=0.42] (0.060,-0.212) -- (0.060,-0.024) -- (0.065,-0.025) -- (0.065,-0.205) -- cycle;
+\fill[linkblue!39, fill opacity=0.42] (0.065,-0.205) -- (0.065,-0.025) -- (0.068,-0.026) -- (0.068,-0.198) -- cycle;
+\fill[linkblue!40, fill opacity=0.42] (0.068,-0.198) -- (0.068,-0.026) -- (0.069,-0.026) -- (0.069,-0.190) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.069,-0.190) -- (-0.069,-0.143) -- (-0.068,-0.144) -- (-0.068,-0.198) -- cycle;
+\fill[linkblue!23, fill opacity=0.42] (-0.068,-0.198) -- (-0.068,-0.144) -- (-0.065,-0.148) -- (-0.065,-0.205) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.065,-0.205) -- (-0.065,-0.148) -- (-0.060,-0.155) -- (-0.060,-0.212) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.060,-0.212) -- (-0.060,-0.155) -- (-0.053,-0.165) -- (-0.053,-0.218) -- cycle;
+\fill[linkblue!24, fill opacity=0.42] (-0.053,-0.218) -- (-0.053,-0.165) -- (-0.044,-0.177) -- (-0.044,-0.223) -- cycle;
+\draw[black!85, line width=0.6pt, line cap=round] (-0.044,-0.223) -- (-0.034,-0.227);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.034,-0.227) -- (-0.024,-0.230);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.024,-0.230) -- (-0.012,-0.232);
+\draw[black!85, line width=0.6pt, line cap=round] (0.012,-0.232) -- (0.024,-0.230);
+\draw[black!85, line width=0.6pt, line cap=round] (0.024,-0.230) -- (0.034,-0.227);
+\draw[black!85, line width=0.6pt, line cap=round] (0.034,-0.227) -- (0.044,-0.223);
+\draw[black!85, line width=0.6pt, line cap=round] (0.044,-0.223) -- (0.053,-0.218);
+\draw[black!85, line width=0.6pt, line cap=round] (0.053,-0.218) -- (0.060,-0.212);
+\draw[black!85, line width=0.6pt, line cap=round] (0.060,-0.212) -- (0.065,-0.205);
+\draw[black!85, line width=0.6pt, line cap=round] (0.065,-0.205) -- (0.068,-0.198);
+\draw[black!85, line width=0.6pt, line cap=round] (0.068,-0.198) -- (0.069,-0.190);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.069,-0.190) -- (-0.068,-0.198);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.068,-0.198) -- (-0.065,-0.205);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.065,-0.205) -- (-0.060,-0.212);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.060,-0.212) -- (-0.053,-0.218);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.053,-0.218) -- (-0.044,-0.223);
+\draw[black!85, line width=0.6pt, line cap=round] (0.069,-0.190) -- (0.069,-0.026);
+\draw[black!85, line width=0.6pt, line cap=round] (-0.069,-0.190) -- (-0.069,-0.143);
+\end{tikzpicture}}
 \thispagestyle{opening}
 \begin{center}
 {\LARGE\sffamily\bfseries\color{parttitle}The $\grp{S_{18}}$ subgroup of $\grp{O(3)}$}
@@ -519,7 +920,7 @@ $k$ & sym & $\irr{a}_{\ptag{u}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$ & $\conjpai
 16 & $\cls{S_{6}^{5}}$ & $-1$ & $-\rootunity{3}$ & $-\rootunity{3}^{2}$ & $-\rootunity{3}^{2}$ & $-\rootunity{3}$ & $-1$ & $-1$ & $-\rootunity{3}$ & $-\rootunity{3}^{2}$\\*
 17 & $\cls{S_{18}^{17}}$ & $-1$ & $-\rootunity{9}^{4}$ & $-\rootunity{9}^{5}$ & $-\rootunity{9}^{8}$ & $-\rootunity{9}$ & $-\rootunity{3}$ & $-\rootunity{3}^{2}$ & $-\rootunity{9}^{7}$ & $-\rootunity{9}^{2}$\\
 \bottomrule\end{longtable}}
-\needspace{128pt}
+\needspace{327pt}
 \section{Direct products of irreps}\label{s:fusion}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.10}{10}.
 \leavevmode\label{n:irrep.Gamma.factors}Every product $\Gamma_1\irrprod\Gamma_2$, equal to $\Gamma_2\irrprod\Gamma_1$, is one irrep, in row $\Gamma_1$, column $\Gamma_2$ for $\Gamma_1 \le \Gamma_2$ in irrep order.
@@ -527,21 +928,21 @@ Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../
 $\irrprod$ & $\irr{a}_{\ptag{g}}$ & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\conjpair{2}\irr{e}_{1\ptag{g}}$ & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\conjpair{1}\irr{e}_{3\ptag{g}}$ & $\conjpair{2}\irr{e}_{3\ptag{g}}$ & $\conjpair{1}\irr{e}_{4\ptag{g}}$ & $\conjpair{2}\irr{e}_{4\ptag{g}}$ & $\irr{a}_{\ptag{u}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$ & $\conjpair{2}\irr{e}_{1\ptag{u}}$ & $\conjpair{1}\irr{e}_{2\ptag{u}}$ & $\conjpair{2}\irr{e}_{2\ptag{u}}$ & $\conjpair{1}\irr{e}_{3\ptag{u}}$ & $\conjpair{2}\irr{e}_{3\ptag{u}}$ & $\conjpair{1}\irr{e}_{4\ptag{u}}$ & $\conjpair{2}\irr{e}_{4\ptag{u}}$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
 $\irr{a}_{\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\conjpair{2}\irr{e}_{1\ptag{g}}$ & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\conjpair{1}\irr{e}_{3\ptag{g}}$ & $\conjpair{2}\irr{e}_{3\ptag{g}}$ & $\conjpair{1}\irr{e}_{4\ptag{g}}$ & $\conjpair{2}\irr{e}_{4\ptag{g}}$ & $\irr{a}_{\ptag{u}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$ & $\conjpair{2}\irr{e}_{1\ptag{u}}$ & $\conjpair{1}\irr{e}_{2\ptag{u}}$ & $\conjpair{2}\irr{e}_{2\ptag{u}}$ & $\conjpair{1}\irr{e}_{3\ptag{u}}$ & $\conjpair{2}\irr{e}_{3\ptag{u}}$ & $\conjpair{1}\irr{e}_{4\ptag{u}}$ & $\conjpair{2}\irr{e}_{4\ptag{u}}$\\*
-$\conjpair{1}\irr{e}_{1\ptag{g}}$ &  & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & $\conjpair{1}\irr{e}_{3\ptag{g}}$ & $\conjpair{2}\irr{e}_{1\ptag{g}}$ & $\conjpair{1}\irr{e}_{4\ptag{g}}$ & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\conjpair{2}\irr{e}_{4\ptag{g}}$ & $\conjpair{2}\irr{e}_{3\ptag{g}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$ & $\conjpair{1}\irr{e}_{2\ptag{u}}$ & $\irr{a}_{\ptag{u}}$ & $\conjpair{1}\irr{e}_{3\ptag{u}}$ & $\conjpair{2}\irr{e}_{1\ptag{u}}$ & $\conjpair{1}\irr{e}_{4\ptag{u}}$ & $\conjpair{2}\irr{e}_{2\ptag{u}}$ & $\conjpair{2}\irr{e}_{4\ptag{u}}$ & $\conjpair{2}\irr{e}_{3\ptag{u}}$\\
-$\conjpair{2}\irr{e}_{1\ptag{g}}$ &  &  & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\conjpair{2}\irr{e}_{3\ptag{g}}$ & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\conjpair{2}\irr{e}_{4\ptag{g}}$ & $\conjpair{1}\irr{e}_{3\ptag{g}}$ & $\conjpair{1}\irr{e}_{4\ptag{g}}$ & $\conjpair{2}\irr{e}_{1\ptag{u}}$ & $\irr{a}_{\ptag{u}}$ & $\conjpair{2}\irr{e}_{2\ptag{u}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$ & $\conjpair{2}\irr{e}_{3\ptag{u}}$ & $\conjpair{1}\irr{e}_{2\ptag{u}}$ & $\conjpair{2}\irr{e}_{4\ptag{u}}$ & $\conjpair{1}\irr{e}_{3\ptag{u}}$ & $\conjpair{1}\irr{e}_{4\ptag{u}}$\\
-$\conjpair{1}\irr{e}_{2\ptag{g}}$ &  &  &  & $\conjpair{1}\irr{e}_{4\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & $\conjpair{2}\irr{e}_{4\ptag{g}}$ & $\conjpair{2}\irr{e}_{1\ptag{g}}$ & $\conjpair{2}\irr{e}_{3\ptag{g}}$ & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\conjpair{1}\irr{e}_{2\ptag{u}}$ & $\conjpair{1}\irr{e}_{3\ptag{u}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$ & $\conjpair{1}\irr{e}_{4\ptag{u}}$ & $\irr{a}_{\ptag{u}}$ & $\conjpair{2}\irr{e}_{4\ptag{u}}$ & $\conjpair{2}\irr{e}_{1\ptag{u}}$ & $\conjpair{2}\irr{e}_{3\ptag{u}}$ & $\conjpair{2}\irr{e}_{2\ptag{u}}$\\
-$\conjpair{2}\irr{e}_{2\ptag{g}}$ &  &  &  &  & $\conjpair{2}\irr{e}_{4\ptag{g}}$ & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\conjpair{1}\irr{e}_{4\ptag{g}}$ & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\conjpair{1}\irr{e}_{3\ptag{g}}$ & $\conjpair{2}\irr{e}_{2\ptag{u}}$ & $\conjpair{2}\irr{e}_{1\ptag{u}}$ & $\conjpair{2}\irr{e}_{3\ptag{u}}$ & $\irr{a}_{\ptag{u}}$ & $\conjpair{2}\irr{e}_{4\ptag{u}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$ & $\conjpair{1}\irr{e}_{4\ptag{u}}$ & $\conjpair{1}\irr{e}_{2\ptag{u}}$ & $\conjpair{1}\irr{e}_{3\ptag{u}}$\\
-$\conjpair{1}\irr{e}_{3\ptag{g}}$ &  &  &  &  &  & $\conjpair{2}\irr{e}_{3\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\conjpair{2}\irr{e}_{1\ptag{g}}$ & $\conjpair{1}\irr{e}_{3\ptag{u}}$ & $\conjpair{1}\irr{e}_{4\ptag{u}}$ & $\conjpair{1}\irr{e}_{2\ptag{u}}$ & $\conjpair{2}\irr{e}_{4\ptag{u}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$ & $\conjpair{2}\irr{e}_{3\ptag{u}}$ & $\irr{a}_{\ptag{u}}$ & $\conjpair{2}\irr{e}_{2\ptag{u}}$ & $\conjpair{2}\irr{e}_{1\ptag{u}}$\\
-$\conjpair{2}\irr{e}_{3\ptag{g}}$ &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{3\ptag{g}}$ & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\conjpair{2}\irr{e}_{3\ptag{u}}$ & $\conjpair{2}\irr{e}_{2\ptag{u}}$ & $\conjpair{2}\irr{e}_{4\ptag{u}}$ & $\conjpair{2}\irr{e}_{1\ptag{u}}$ & $\conjpair{1}\irr{e}_{4\ptag{u}}$ & $\irr{a}_{\ptag{u}}$ & $\conjpair{1}\irr{e}_{3\ptag{u}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$ & $\conjpair{1}\irr{e}_{2\ptag{u}}$\\
-$\conjpair{1}\irr{e}_{4\ptag{g}}$ &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{1\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & $\conjpair{1}\irr{e}_{4\ptag{u}}$ & $\conjpair{2}\irr{e}_{4\ptag{u}}$ & $\conjpair{1}\irr{e}_{3\ptag{u}}$ & $\conjpair{2}\irr{e}_{3\ptag{u}}$ & $\conjpair{1}\irr{e}_{2\ptag{u}}$ & $\conjpair{2}\irr{e}_{2\ptag{u}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$ & $\conjpair{2}\irr{e}_{1\ptag{u}}$ & $\irr{a}_{\ptag{u}}$\\
-$\conjpair{2}\irr{e}_{4\ptag{g}}$ &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\conjpair{2}\irr{e}_{4\ptag{u}}$ & $\conjpair{2}\irr{e}_{3\ptag{u}}$ & $\conjpair{1}\irr{e}_{4\ptag{u}}$ & $\conjpair{2}\irr{e}_{2\ptag{u}}$ & $\conjpair{1}\irr{e}_{3\ptag{u}}$ & $\conjpair{2}\irr{e}_{1\ptag{u}}$ & $\conjpair{1}\irr{e}_{2\ptag{u}}$ & $\irr{a}_{\ptag{u}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$\\
-$\irr{a}_{\ptag{u}}$ &  &  &  &  &  &  &  &  &  & $\irr{a}_{\ptag{g}}$ & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\conjpair{2}\irr{e}_{1\ptag{g}}$ & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\conjpair{1}\irr{e}_{3\ptag{g}}$ & $\conjpair{2}\irr{e}_{3\ptag{g}}$ & $\conjpair{1}\irr{e}_{4\ptag{g}}$ & $\conjpair{2}\irr{e}_{4\ptag{g}}$\\
-$\conjpair{1}\irr{e}_{1\ptag{u}}$ &  &  &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & $\conjpair{1}\irr{e}_{3\ptag{g}}$ & $\conjpair{2}\irr{e}_{1\ptag{g}}$ & $\conjpair{1}\irr{e}_{4\ptag{g}}$ & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\conjpair{2}\irr{e}_{4\ptag{g}}$ & $\conjpair{2}\irr{e}_{3\ptag{g}}$\\
-$\conjpair{2}\irr{e}_{1\ptag{u}}$ &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\conjpair{2}\irr{e}_{3\ptag{g}}$ & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\conjpair{2}\irr{e}_{4\ptag{g}}$ & $\conjpair{1}\irr{e}_{3\ptag{g}}$ & $\conjpair{1}\irr{e}_{4\ptag{g}}$\\
-$\conjpair{1}\irr{e}_{2\ptag{u}}$ &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{4\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & $\conjpair{2}\irr{e}_{4\ptag{g}}$ & $\conjpair{2}\irr{e}_{1\ptag{g}}$ & $\conjpair{2}\irr{e}_{3\ptag{g}}$ & $\conjpair{2}\irr{e}_{2\ptag{g}}$\\
-$\conjpair{2}\irr{e}_{2\ptag{u}}$ &  &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{4\ptag{g}}$ & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\conjpair{1}\irr{e}_{4\ptag{g}}$ & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\conjpair{1}\irr{e}_{3\ptag{g}}$\\
-$\conjpair{1}\irr{e}_{3\ptag{u}}$ &  &  &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{3\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\conjpair{2}\irr{e}_{1\ptag{g}}$\\
-$\conjpair{2}\irr{e}_{3\ptag{u}}$ &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{3\ptag{g}}$ & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\conjpair{1}\irr{e}_{2\ptag{g}}$\\
+$\conjpair{1}\irr{e}_{1\ptag{g}}$ &  & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & $\conjpair{1}\irr{e}_{3\ptag{g}}$ & $\conjpair{2}\irr{e}_{1\ptag{g}}$ & $\conjpair{1}\irr{e}_{4\ptag{g}}$ & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\conjpair{2}\irr{e}_{4\ptag{g}}$ & $\conjpair{2}\irr{e}_{3\ptag{g}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$ & $\conjpair{1}\irr{e}_{2\ptag{u}}$ & $\irr{a}_{\ptag{u}}$ & $\conjpair{1}\irr{e}_{3\ptag{u}}$ & $\conjpair{2}\irr{e}_{1\ptag{u}}$ & $\conjpair{1}\irr{e}_{4\ptag{u}}$ & $\conjpair{2}\irr{e}_{2\ptag{u}}$ & $\conjpair{2}\irr{e}_{4\ptag{u}}$ & $\conjpair{2}\irr{e}_{3\ptag{u}}$\\*
+$\conjpair{2}\irr{e}_{1\ptag{g}}$ &  &  & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\conjpair{2}\irr{e}_{3\ptag{g}}$ & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\conjpair{2}\irr{e}_{4\ptag{g}}$ & $\conjpair{1}\irr{e}_{3\ptag{g}}$ & $\conjpair{1}\irr{e}_{4\ptag{g}}$ & $\conjpair{2}\irr{e}_{1\ptag{u}}$ & $\irr{a}_{\ptag{u}}$ & $\conjpair{2}\irr{e}_{2\ptag{u}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$ & $\conjpair{2}\irr{e}_{3\ptag{u}}$ & $\conjpair{1}\irr{e}_{2\ptag{u}}$ & $\conjpair{2}\irr{e}_{4\ptag{u}}$ & $\conjpair{1}\irr{e}_{3\ptag{u}}$ & $\conjpair{1}\irr{e}_{4\ptag{u}}$\\*
+$\conjpair{1}\irr{e}_{2\ptag{g}}$ &  &  &  & $\conjpair{1}\irr{e}_{4\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & $\conjpair{2}\irr{e}_{4\ptag{g}}$ & $\conjpair{2}\irr{e}_{1\ptag{g}}$ & $\conjpair{2}\irr{e}_{3\ptag{g}}$ & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\conjpair{1}\irr{e}_{2\ptag{u}}$ & $\conjpair{1}\irr{e}_{3\ptag{u}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$ & $\conjpair{1}\irr{e}_{4\ptag{u}}$ & $\irr{a}_{\ptag{u}}$ & $\conjpair{2}\irr{e}_{4\ptag{u}}$ & $\conjpair{2}\irr{e}_{1\ptag{u}}$ & $\conjpair{2}\irr{e}_{3\ptag{u}}$ & $\conjpair{2}\irr{e}_{2\ptag{u}}$\\*
+$\conjpair{2}\irr{e}_{2\ptag{g}}$ &  &  &  &  & $\conjpair{2}\irr{e}_{4\ptag{g}}$ & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\conjpair{1}\irr{e}_{4\ptag{g}}$ & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\conjpair{1}\irr{e}_{3\ptag{g}}$ & $\conjpair{2}\irr{e}_{2\ptag{u}}$ & $\conjpair{2}\irr{e}_{1\ptag{u}}$ & $\conjpair{2}\irr{e}_{3\ptag{u}}$ & $\irr{a}_{\ptag{u}}$ & $\conjpair{2}\irr{e}_{4\ptag{u}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$ & $\conjpair{1}\irr{e}_{4\ptag{u}}$ & $\conjpair{1}\irr{e}_{2\ptag{u}}$ & $\conjpair{1}\irr{e}_{3\ptag{u}}$\\*
+$\conjpair{1}\irr{e}_{3\ptag{g}}$ &  &  &  &  &  & $\conjpair{2}\irr{e}_{3\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\conjpair{2}\irr{e}_{1\ptag{g}}$ & $\conjpair{1}\irr{e}_{3\ptag{u}}$ & $\conjpair{1}\irr{e}_{4\ptag{u}}$ & $\conjpair{1}\irr{e}_{2\ptag{u}}$ & $\conjpair{2}\irr{e}_{4\ptag{u}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$ & $\conjpair{2}\irr{e}_{3\ptag{u}}$ & $\irr{a}_{\ptag{u}}$ & $\conjpair{2}\irr{e}_{2\ptag{u}}$ & $\conjpair{2}\irr{e}_{1\ptag{u}}$\\*
+$\conjpair{2}\irr{e}_{3\ptag{g}}$ &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{3\ptag{g}}$ & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\conjpair{2}\irr{e}_{3\ptag{u}}$ & $\conjpair{2}\irr{e}_{2\ptag{u}}$ & $\conjpair{2}\irr{e}_{4\ptag{u}}$ & $\conjpair{2}\irr{e}_{1\ptag{u}}$ & $\conjpair{1}\irr{e}_{4\ptag{u}}$ & $\irr{a}_{\ptag{u}}$ & $\conjpair{1}\irr{e}_{3\ptag{u}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$ & $\conjpair{1}\irr{e}_{2\ptag{u}}$\\*
+$\conjpair{1}\irr{e}_{4\ptag{g}}$ &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{1\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & $\conjpair{1}\irr{e}_{4\ptag{u}}$ & $\conjpair{2}\irr{e}_{4\ptag{u}}$ & $\conjpair{1}\irr{e}_{3\ptag{u}}$ & $\conjpair{2}\irr{e}_{3\ptag{u}}$ & $\conjpair{1}\irr{e}_{2\ptag{u}}$ & $\conjpair{2}\irr{e}_{2\ptag{u}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$ & $\conjpair{2}\irr{e}_{1\ptag{u}}$ & $\irr{a}_{\ptag{u}}$\\*
+$\conjpair{2}\irr{e}_{4\ptag{g}}$ &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\conjpair{2}\irr{e}_{4\ptag{u}}$ & $\conjpair{2}\irr{e}_{3\ptag{u}}$ & $\conjpair{1}\irr{e}_{4\ptag{u}}$ & $\conjpair{2}\irr{e}_{2\ptag{u}}$ & $\conjpair{1}\irr{e}_{3\ptag{u}}$ & $\conjpair{2}\irr{e}_{1\ptag{u}}$ & $\conjpair{1}\irr{e}_{2\ptag{u}}$ & $\irr{a}_{\ptag{u}}$ & $\conjpair{1}\irr{e}_{1\ptag{u}}$\\*
+$\irr{a}_{\ptag{u}}$ &  &  &  &  &  &  &  &  &  & $\irr{a}_{\ptag{g}}$ & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\conjpair{2}\irr{e}_{1\ptag{g}}$ & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\conjpair{1}\irr{e}_{3\ptag{g}}$ & $\conjpair{2}\irr{e}_{3\ptag{g}}$ & $\conjpair{1}\irr{e}_{4\ptag{g}}$ & $\conjpair{2}\irr{e}_{4\ptag{g}}$\\*
+$\conjpair{1}\irr{e}_{1\ptag{u}}$ &  &  &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & $\conjpair{1}\irr{e}_{3\ptag{g}}$ & $\conjpair{2}\irr{e}_{1\ptag{g}}$ & $\conjpair{1}\irr{e}_{4\ptag{g}}$ & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\conjpair{2}\irr{e}_{4\ptag{g}}$ & $\conjpair{2}\irr{e}_{3\ptag{g}}$\\*
+$\conjpair{2}\irr{e}_{1\ptag{u}}$ &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\conjpair{2}\irr{e}_{3\ptag{g}}$ & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\conjpair{2}\irr{e}_{4\ptag{g}}$ & $\conjpair{1}\irr{e}_{3\ptag{g}}$ & $\conjpair{1}\irr{e}_{4\ptag{g}}$\\*
+$\conjpair{1}\irr{e}_{2\ptag{u}}$ &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{4\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & $\conjpair{2}\irr{e}_{4\ptag{g}}$ & $\conjpair{2}\irr{e}_{1\ptag{g}}$ & $\conjpair{2}\irr{e}_{3\ptag{g}}$ & $\conjpair{2}\irr{e}_{2\ptag{g}}$\\*
+$\conjpair{2}\irr{e}_{2\ptag{u}}$ &  &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{4\ptag{g}}$ & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\conjpair{1}\irr{e}_{4\ptag{g}}$ & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\conjpair{1}\irr{e}_{3\ptag{g}}$\\*
+$\conjpair{1}\irr{e}_{3\ptag{u}}$ &  &  &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{3\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\conjpair{2}\irr{e}_{1\ptag{g}}$\\*
+$\conjpair{2}\irr{e}_{3\ptag{u}}$ &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{3\ptag{g}}$ & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\conjpair{1}\irr{e}_{2\ptag{g}}$\\*
 $\conjpair{1}\irr{e}_{4\ptag{u}}$ &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{2}\irr{e}_{1\ptag{g}}$ & $\irr{a}_{\ptag{g}}$\\*
 $\conjpair{2}\irr{e}_{4\ptag{u}}$ &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  & $\conjpair{1}\irr{e}_{1\ptag{g}}$\\
 \bottomrule\end{longtable}}

@@ -307,7 +307,8 @@ The products of the corepresentations of $`\mathsf{M}`$ are those of section 38 
 `corepresentations` lists those of $`\mathsf{M}`$, then the spinor ones, and their `products` the pairs
 $`\mathcal{D}_{1} \le \mathcal{D}_{2}`$ in that order with a spinor factor. The product of a corepresentation of
 $`\mathsf{M}`$ and a spinor one is a sum of spinor corepresentations, and the product of two spinor ones a sum of
-corepresentations of $`\mathsf{M}`$.
+corepresentations of $`\mathsf{M}`$. A document sets these products by the rule of section 18. Its matrix has
+every corepresentation on the rows and the spinor ones on the columns.
 
 A copy of a corepresentation in a product follows section 38.1, with the blocks of the table of $`\mathsf{2H}`$ and
 their separations (section 24) in the place of those of sections 10.3 and 10.4. An inherited copy that the parentage in

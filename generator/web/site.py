@@ -11,7 +11,7 @@ index.html, and every link is relative (rel), so that the site works from any fo
     <catalogue>/<stem>/                 a group: its title and contents
     <catalogue>/<stem>/<key>/           a section of the group's document
     references/                         the references, every entry of REFERENCES.md
-    static/                             the stylesheet and the fonts
+    static/                             the stylesheet, the fonts and the figures (static/solids/)
 
 A link of a document to a file of the repository (an \href of the TeX, relative to the PDF) goes
 to the site's file for it (Site.resolve); a link to a group outside the build is left as its
@@ -28,7 +28,7 @@ import urllib.parse
 import xml.etree.ElementTree as ET
 
 from .. import names
-from ..formats import conventions, latex, lint, notation, style, volume
+from ..formats import conventions, latex, lint, notation, solids, style, volume
 from . import data, figures, markdown, quotes, related, tex
 from . import math as wmath
 from .tex import Unknown, attr, esc
@@ -361,11 +361,12 @@ def report_url(here, title):
                                  urllib.parse.urlencode(query, quote_via=urllib.parse.quote))
 
 
-def frame(here, title, body, catalogue=None, crumbs=(), tabs="", pager="", square=""):
+def frame(here, title, body, catalogue=None, crumbs=(), tabs="", pager="", square="", tile=""):
     """A file of the site at `here`: the tab icon, the link preview (DESCRIPTION, CARD), the bar
     (the mark and the atlas, the volume,
     the repository, the day and night button of site.js and, on a file of a group, the square of
-    its four related groups right of the button, related.square), the breadcrumbs (pairs of (site
+    its four related groups right of the button, related.square, and in volume I the tile of the
+    group's figure at its left, figure_tile), the breadcrumbs (pairs of (site
     path or None, html)), the tabs, the body, the pager and the foot (the repository and its form
     for reporting an error, report_url).  The files of a volume carry its
     class volume-<catalogue> and its icon, and a file of a group the class group too; those of the
@@ -390,7 +391,7 @@ def frame(here, title, body, catalogue=None, crumbs=(), tabs="", pager="", squar
         "card": attr("%sstatic/%s?v=%s" % (ADDRESS, CARD, digest_of(CARD, LOGO))),
         "card_alt": attr(CARD_ALT), "root": root,
         "volume": "volume-" + (catalogue or "home") + (" group" if square else ""),
-        "related": square,
+        "related": '<span class="emblems">%s%s</span>' % (tile, square) if tile else square,
         "favicon": "favicon-%s.svg" % catalogue if catalogue else "favicon.svg",
         "mark": mark("small"), "atlas": esc(style.TITLE), "wordmark": wordmark_size(),
         "volume_link": volume_link, "crumbs": trail,
@@ -399,6 +400,31 @@ def frame(here, title, body, catalogue=None, crumbs=(), tabs="", pager="", squar
         "foot": '%s &middot; <a href="%s">GitHub</a> &middot; <a class="report" href="%s" '
                 'target="_blank" rel="noopener">Report an error</a>' % (
                     esc(style.TITLE), volume.REPOSITORY, attr(report_url(here, title)))}
+
+
+# ---------------------------------------------------------------- the figure of a group
+# Every file of a group of volume I (its contents and each section) shows the group's figure, on a
+# tile left of the square of related groups in the bar, a link to the group's contents
+# (figure_tile), from the file static/solids/<name>.svg of the figure's simple drawing (solids.py,
+# figures.py): an svg element of the class solid uses its symbol, and the stylesheet sets the
+# properties of its colors for the day and the night.  A group of solids.NOFIG shows none, and so
+# do the files of volumes II to IV.
+# SOLID_PX: px per pt of the figure's picture at the size of the volume's pictorial contents, so
+# that the figures keep their sizes relative to one another.
+SOLID_PX = 0.95
+
+
+def figure_tile(site, here, stem, symbol):
+    """The tile of the figure of the group `stem` in the bar of a file of its document at `here`,
+    a link to its contents; "" for a group without a figure and in volumes II to IV."""
+    if site.cat != "rotation" or solids.tikz(stem) is None:
+        return ""
+    path, width, height = site.solid(stem)
+    label = "Contents of %s, with its figure" % plain(symbol)
+    return ('<a class="solid-link" href="%s" aria-label="%s" title="%s"><svg class="solid" aria-hidden="true" '
+            'viewBox="0 0 %.2f %.2f" width="%.0f" height="%.0f"><use href="%s#%s"/></svg></a>' % (
+                rel(here, "rotation/%s/" % stem), attr(label), attr(label), width, height, width * SOLID_PX,
+                height * SOLID_PX, rel(here, path), figures.SOLID_ID))
 
 
 # ---------------------------------------------------------------- the site
@@ -422,6 +448,7 @@ class Site:
         self.volume_pdf = None          # the site path of the volume as one PDF, if built
         self.references = None          # the site path of the volume's references, if built
         self.conventions = []           # its sections of the conventions: number, title, path
+        self.solids = {}                # the figures of the groups: name -> (site path, w, h)
 
     def resolve(self, base, target):
         """The site path of a link target of a file whose PDF lies in the repository folder
@@ -463,6 +490,20 @@ class Site:
         if repo == "REFERENCES.pdf":
             return "references/" + ("#" + frag if frag else "")
         raise Unknown("a link to %s" % target)
+
+    def solid(self, name):
+        """(site path, width, height in pt) of the file of the figure `name`, its simple drawing
+        (solids.py), compiled and written into static/solids/ when first asked for."""
+        if name not in self.solids:
+            key = self.diagrams.submit_text(figures.solid_text(solids.tikz(name, simple=True)))
+            text, width, height = figures.solid_file(self.diagrams.raw(key))
+            path = "%s/%s.svg" % (figures.SOLIDS, name)
+            full = os.path.join(self.out, *path.split("/"))
+            os.makedirs(os.path.dirname(full), exist_ok=True)
+            with open(full, "w", encoding="utf-8") as fh:
+                fh.write(text)
+            self.solids[name] = (path, width, height)
+        return self.solids[name]
 
     def exists(self, path):
         """Whether the file of the site path `path` (a directory) is in DIR."""
@@ -848,7 +889,8 @@ class Document:
                 self.path(key), "%s %s \u00b7 %s \u00b7 %s" % (number, plain(filled(title)), stem,
                                                              style.TITLE),
                 filled(body), self.site.cat, self.crumbs(key), filled(self.tabs(key)),
-                filled(self.pager(key)), self.square(key)))
+                filled(self.pager(key)), self.square(key),
+                figure_tile(self.site, self.path(key), stem, self.symbol)))
         contents = []
         for title, secs in self.toc:
             contents.append('<li class="part">%s<ol>%s</ol></li>' % (
@@ -860,7 +902,9 @@ class Document:
         self.site.put(self.path(), frame(self.path(), "%s \u00b7 %s" % (stem, style.TITLE),
                                          fill(body, self.formulas, rendered), self.site.cat,
                                          self.crumbs()[:-1] + [(None, self.symbol)],
-                                         pager=filled(self.pager()), square=self.square()))
+                                         pager=filled(self.pager()), square=self.square(),
+                                         tile=figure_tile(self.site, self.path(), stem,
+                                                          self.symbol)))
 
 
 # ---------------------------------------------------------------- conventions and references

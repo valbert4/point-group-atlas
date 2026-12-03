@@ -25,7 +25,9 @@ break the routine leaves the rule, and the space above it, out of the sheet, whi
 row before them, and skips back under the head on the next sheet over the space that the break
 leaves there (held by a mark of class \LTgroupmarks), so that no rule or space stands beside
 the foot's rule or under the head.  The first sheet of a document (sheet style opening, plain
-with the mark of the atlas at the left of its head, MARK) carries \volumemark{12mm}."""
+with the mark of the atlas at the left of its head, MARK) carries \volumemark{12mm}, and a
+document of volume I the figure of its group at the right of its head, which the running head
+of every other sheet carries small, in its simple drawing (FIGURE_MACROS)."""
 import os
 
 STYLE = r"""\usepackage{cmap}
@@ -133,6 +135,37 @@ MARK = mark_tex()
 OPENING = r"""\fancypagestyle{opening}{\fancyhf{}\fancyfoot[C]{\small\thepage}%
   \fancyhead[L]{\smash{\raisebox{-9.5mm}{\volumemark{12mm}}}}}"""
 STYLE = "\n".join([STYLE, MARK, OPENING])
+# The figure of a document of volume I (solids.py), which latex.preamble and volume.py add after
+# the style: \setdocfigures{detailed}{simple} sets its two drawings' TikZ, whose unit of length is
+# \docfigunit, as two form XObjects, each written once (with pgf's resources, which hold its
+# opacities): the detailed drawing at TITLE_UNIT, the size of the volume's pictorial contents, for
+# \titlefigure, right of the title on the first sheet (the sheet style opening, defined again with
+# it), in a square box FIGURE_BOX wide centered on the mark's at the left; and the simple drawing at
+# HEAD_UNIT for \headfigure, left of the group's symbol in the running head of every other sheet,
+# its foot on the head's baseline.  Both are smashed, so
+# that no line of a sheet moves, and empty without a figure (\clearfigures), so that a document
+# without one is set as without the macros.  A sheet draws its form by reference, so a document
+# holds its figure twice whatever its number of sheets.
+TITLE_UNIT, HEAD_UNIT, FIGURE_BOX = "1cm", "0.44cm", "16mm"
+FIGURE_MACROS = r"""\makeatletter
+\newbox\docfig@box
+\newcommand\docfigunit{1cm}
+\newcommand\setdocfigure[3]{\setbox\docfig@box\hbox{\def\docfigunit{#2}#3}%
+  \immediate\pdfxform resources {\pgf@sys@pdf@possible@resources}\docfig@box
+  \expandafter\xdef\csname docfig@#1\endcsname{\the\pdflastxform}}
+\newcommand\setdocfigures[2]{\setdocfigure{title}{TITLE}{#1}\setdocfigure{head}{HEAD}{#2}}
+\newcommand\clearfigures{\global\let\docfig@title\@empty\global\let\docfig@head\@empty}
+\clearfigures
+\newcommand\titlefigure{\ifx\docfig@title\@empty\else
+  \smash{\raisebox{\dimexpr-9.5mm-(BOX-12mm)/2\relax}{\vbox to BOX{\vfil
+  \hbox to BOX{\hss\pdfrefxform\docfig@title\relax\hss}\vfil}}}\fi}
+\newcommand\headfigure{\ifx\docfig@head\@empty\else
+  \smash{\raisebox{-0.8pt}{\pdfrefxform\docfig@head\relax}}\hspace{0.6em}\fi}
+\makeatother"""
+FIGURE_MACROS = FIGURE_MACROS.replace("TITLE", TITLE_UNIT).replace("HEAD", HEAD_UNIT).replace(
+    "BOX", FIGURE_BOX)
+assert OPENING.endswith("}}}}}")
+FIGURE_MACROS += "\n" + OPENING[:-1] + r"\fancyhead[R]{\titlefigure}}"
 
 
 # The PDF metadata: the title names the document and the collection, the Point Group Atlas, with
