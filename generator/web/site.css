@@ -297,10 +297,22 @@ table.families th, table.families td { text-align: center; padding: 0.2em 0.45em
 table.families tbody th { text-align: right; font-family: var(--sans); }
 p.family .what { font-family: var(--sans); font-weight: bold; margin-right: 0.6em; }
 p.family a, p.family .unbuilt { margin-right: 0.6em; }
-/* the groups of volume III, a row for each point group, under the heading of its block */
-p.family + .scroll { margin-top: 0.3em; }
-.scroll > table.groups { margin-left: 0; }
+/* the groups of volumes III and IV under the heading of their block, as the contents of the volume's PDF set them
+   (site.py, contents_table): a column for each point group G, the columns of one width, six to a band, the groups
+   over G one under the other and empty cells below them; below 40 rem a row for each G instead (contents_rows), and
+   the sections of volume IV in one list, as in volume II.  One of the two forms shows, so a screen reader reads one. */
+p.family + .scroll, p.family + .by-column + .by-row { margin-top: 0.3em; }
+.scroll > table.groups, .scroll > table.columns { margin-left: 0; }
 table.groups td { text-align: left; padding: 0.15em 1.1em 0.15em 0; }
+table.columns { table-layout: fixed; width: 100%; }
+table.columns td { text-align: left; padding: 0.15em 0.5em 0.15em 0; white-space: nowrap; }
+table.columns tbody + tbody > tr:first-child > td { padding-top: 0.75em; }
+.by-row { display: none; }
+@media (max-width: 40rem) {
+  .by-column { display: none; }
+  div.by-row { display: block; }
+  span.by-row { display: inline; }
+}
 /* a long narrow table set as copies side by side, as in the PDF (latex.snake_plan): one band of
    the copies, each with its head, centered; on a narrow screen they wrap below one another in
    their order */
