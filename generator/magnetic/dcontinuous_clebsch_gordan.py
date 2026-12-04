@@ -462,8 +462,8 @@ def spherical_rules(M):
                "(N1 (x) N2) C = (-1)^J C N, N = (-1)^(j+m) on the spinor kets (U_Theta, CONVENTIONS.md 41.1) and "
                "(-1)^m on the vector kets, in the row of m and the column of -m")
     if M.m == "O3-1p":
-        yield ("2O(3)1' only: the coefficients do not depend on the parities; the table lists the blocks of SU(2), whose "
-               "labels carry no parity, and c has the parity p1 p2")
+        yield ("Pin^-(3)1' only: the coefficients do not depend on the parities; the table lists the blocks of SU(2), "
+               "whose labels carry no parity, and c has the parity p1 p2")
 
 
 def tables(M, coreps, vector, group):

@@ -26,7 +26,7 @@
       "D",
       "Dhalf"
     ],
-    "group": "2SO(3)1'",
+    "group": "SU(2)1'",
     "kind": "table",
     "products": [
       {
@@ -9104,6 +9104,12 @@
   "group": {
     "G": "double/SU2#",
     "abstract_type": "SU(2) o Z_4",
+    "alternative_names": [
+      {
+        "source": null,
+        "symbol": "2SO(3)1'"
+      }
+    ],
     "centralizer": {
       "normalizer_index": {
         "reason": "continuous-group",
@@ -9117,9 +9123,9 @@
     "magnetic_type": "II",
     "normalizer": {
       "index": 2,
-      "symbol": "2O(3)1'"
+      "symbol": "Pin^-(3)1'"
     },
-    "symbol": "2SO(3)1'"
+    "symbol": "SU(2)1'"
   },
   "schema": "point-group-atlas/magnetic-double/group-continuous/1",
   "subduction_corepresentations": {
@@ -9216,7 +9222,7 @@
         }
       ]
     ],
-    "rule": "D^(J,p) | 2SO(3)1' = D^(J)   [independent of p]",
+    "rule": "D^(J,p) | SU(2)1' = D^(J)   [independent of p]",
     "twoJ_max": 13,
     "u": [
       [

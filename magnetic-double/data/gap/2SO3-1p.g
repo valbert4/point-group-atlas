@@ -1,4 +1,4 @@
-# 2SO3-1p (2SO(3)1'): data/json/2SO3-1p.json as a GAP record.
+# 2SO3-1p (SU(2)1'): data/json/2SO3-1p.json as a GAP record.
 # Matrices of elements act on row vectors, a product of elements applies its left factor first, and a corepresentation is written in the order of operators (CONVENTIONS.md, sections 4.3 and 42.2).
 o3md := rec(
   ("antiunitary_components") := [
@@ -11,7 +11,7 @@ o3md := rec(
   ("class_space") := "double/SU2#/character_functions/class_space",
   ("clebsch_gordan") := rec(
     ("corepresentations") := [ "D", "Dhalf" ],
-    ("group") := "2SO(3)1'",
+    ("group") := "SU(2)1'",
     ("kind") := "table",
     ("products") := [
       rec(
@@ -2679,6 +2679,7 @@ o3md := rec(
   ("group") := rec(
     ("G") := "double/SU2#",
     ("abstract_type") := "SU(2) o Z_4",
+    ("alternative_names") := [ rec( ("source") := fail, ("symbol") := "2SO(3)1'" ) ],
     ("centralizer") := rec(
       ("normalizer_index") := rec( ("reason") := "continuous-group", ("value") := fail ),
       ("symbol") := "2C_i1'"
@@ -2687,8 +2688,8 @@ o3md := rec(
     ("gap_smallgroup_id") := "double/SU2#/group/gap_smallgroup_id",
     ("hermann_mauguin") := "^dinfinf1'",
     ("magnetic_type") := "II",
-    ("normalizer") := rec( ("index") := 2, ("symbol") := "2O(3)1'" ),
-    ("symbol") := "2SO(3)1'"
+    ("normalizer") := rec( ("index") := 2, ("symbol") := "Pin^-(3)1'" ),
+    ("symbol") := "SU(2)1'"
   ),
   ("schema") := "point-group-atlas/magnetic-double/group-continuous/1",
   ("subduction_corepresentations") := rec(
@@ -2715,7 +2716,7 @@ o3md := rec(
         rec( ("corepresentation") := "Dhalf", ("index") := 13/2, ("multiplicity") := 1 )
       ]
     ],
-    ("rule") := "D^(J,p) | 2SO(3)1' = D^(J)   [independent of p]",
+    ("rule") := "D^(J,p) | SU(2)1' = D^(J)   [independent of p]",
     ("twoJ_max") := 13,
     ("u") := [
       [

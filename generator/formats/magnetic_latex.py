@@ -86,14 +86,22 @@ def halves_of(s):
 
 def msym(s):
     r"""A symbol of the catalogue in math mode: C_3v(C_3) -> \grp{C_{3v}}(\grp{C_{3}}),
-    O_h1' -> \grp{O_{h}1'}, C_infh1' -> \grp{C_{\infty h}1'}."""
+    O_h1' -> \grp{O_{h}1'}, C_infh1' -> \grp{C_{\infty h}1'}; the parent Pin^-(3) of volume II as
+    volume II sets it, Pin^-(3)1' -> \grp{Pin^{-}(3)1'} and Pin^-(3)(SU(2)) ->
+    \grp{Pin^{-}(3)}(\grp{SU(2)}) (the symbols of volume IV)."""
     s = str(s)
     if s.endswith("1'"):
-        return L.grp(s[:-2])[:-1] + "1'}"
+        return one_group(s[:-2])[:-1] + "1'}"
     pair = halves_of(s)
     if pair:
-        return r"%s(%s)" % (L.grp(pair[0]), L.grp(pair[1]))
-    return L.grp(s)
+        return r"%s(%s)" % (one_group(pair[0]), one_group(pair[1]))
+    return one_group(s)
+
+
+def one_group(s):
+    r"""A group symbol without its 1' or its subgroup in math mode (latex.grp), Pin^-(3) as
+    \grp{Pin^{-}(3)}."""
+    return r"\grp{Pin^{-}(3)}" if s == "Pin^-(3)" else L.grp(s)
 
 
 def stem_of(s):

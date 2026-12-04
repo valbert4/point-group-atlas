@@ -1,4 +1,4 @@
-# 2SO3-1p (2SO(3)1'): data/json/2SO3-1p.json as a Python dict of SymPy values.
+# 2SO3-1p (SU(2)1'): data/json/2SO3-1p.json as a Python dict of SymPy values.
 # Matrices of elements act on row vectors, a product of elements applies its left factor first, and a corepresentation is written in the order of operators (CONVENTIONS.md, sections 4.3 and 42.2).
 from sympy import I, Rational, S, exp, pi
 
@@ -13,7 +13,7 @@ o3md = {
     'class_space': 'double/SU2#/character_functions/class_space',
     'clebsch_gordan': {
         'corepresentations': ['D', 'Dhalf'],
-        'group': "2SO(3)1'",
+        'group': "SU(2)1'",
         'kind': 'table',
         'products': [
             {
@@ -2661,6 +2661,7 @@ o3md = {
     'group': {
         'G': 'double/SU2#',
         'abstract_type': 'SU(2) o Z_4',
+        'alternative_names': [{'source': None, 'symbol': "2SO(3)1'"}],
         'centralizer': {
             'normalizer_index': {'reason': 'continuous-group', 'value': None},
             'symbol': "2C_i1'"
@@ -2669,8 +2670,8 @@ o3md = {
         'gap_smallgroup_id': 'double/SU2#/group/gap_smallgroup_id',
         'hermann_mauguin': "^dinfinf1'",
         'magnetic_type': 'II',
-        'normalizer': {'index': 2, 'symbol': "2O(3)1'"},
-        'symbol': "2SO(3)1'"
+        'normalizer': {'index': 2, 'symbol': "Pin^-(3)1'"},
+        'symbol': "SU(2)1'"
     },
     'schema': 'point-group-atlas/magnetic-double/group-continuous/1',
     'subduction_corepresentations': {
@@ -2683,7 +2684,7 @@ o3md = {
             [{'corepresentation': 'Dhalf', 'index': Rational(11,2), 'multiplicity': 1}],
             [{'corepresentation': 'Dhalf', 'index': Rational(13,2), 'multiplicity': 1}]
         ],
-        'rule': "D^(J,p) | 2SO(3)1' = D^(J)   [independent of p]",
+        'rule': "D^(J,p) | SU(2)1' = D^(J)   [independent of p]",
         'twoJ_max': 13,
         'u': [
             [{'corepresentation': 'Dhalf', 'index': Rational(1,2), 'multiplicity': 1}],

@@ -135,7 +135,7 @@ o3md := rec(
     ("G") := "double/2S2#",
     ("H") := "double/2C1#",
     ("abstract_type") := "Z_4",
-    ("centralizer") := rec( ("normalizer_index") := 1, ("symbol") := "2O(3)1'" ),
+    ("centralizer") := rec( ("normalizer_index") := 1, ("symbol") := "Pin^-(3)1'" ),
     ("cover_of") := "magnetic/S2-C1#",
     ("gap_smallgroup_id") := [ 4, 1 ],
     ("hermann_mauguin") := "^d-1'",
@@ -143,7 +143,7 @@ o3md := rec(
     ("node") := "n01",
     ("normalizer") := rec(
       ("index") := rec( ("reason") := "continuous-group", ("value") := fail ),
-      ("symbol") := "2O(3)1'"
+      ("symbol") := "Pin^-(3)1'"
     ),
     ("symbol") := "2S_2(C_1)"
   ),

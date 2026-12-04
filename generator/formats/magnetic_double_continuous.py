@@ -201,7 +201,7 @@ def index_text(s):
 ROWS = (("symbol", "magnetic_type", "cover_of", "G", "H"),
         ("abstract_type",),
         ("normalizer", "centralizer"),
-        ("hermann_mauguin",))
+        ("alternative_names", "hermann_mauguin"))
 
 
 def representative(D):
@@ -238,6 +238,10 @@ def section_identification(D):
                 cell = "$%s$" % abstract_tex(follow(v) if "#" in v else v)
             elif k in ("normalizer", "centralizer"):
                 cell = group_cells(v, k)
+            elif k == "alternative_names":
+                # the symbol with the prefix 2 of a spherical preimage, linked to the document as volume II links the
+                # other names of its records
+                cell = ", ".join(own_linked(D.name, a["symbol"]) for a in v)
             elif k == "hermann_mauguin":
                 cell = r"$\dmark%s$" % ML.hm_magnetic(v[2:], D.Gstem, D.grey)[1:-1]
             rows.append((k, cell))
@@ -738,12 +742,13 @@ def section_clebsch_gordan(D):
 # ---------------------------------------------------------------- Subgroups: Closed subgroups
 def shown_symbol(stem):
     """The symbol of a record of volume II or of this catalogue by its name, with the names C_s for C1v and C_i for S2 of
-    the closed subgroups of volume III (names.display_symbol): 2C1v -> 2C_s, 2C2h-C1v -> 2C_2h(C_s), C1v-C1 -> C_s(C_1);
-    a section of the second class, b at the end of its name, without its b."""
+    the closed subgroups of volume III (names.display_symbol): 2C1v -> 2C_s, 2C2h-C1v -> 2C_2h(C_s), C1v-C1 -> C_s(C_1),
+    and a spherical preimage by its name (names.magnetic_double_symbol), 2SO3-1p -> SU(2)1'; a section of the second
+    class, b at the end of its name, without its b."""
     two = stem.startswith("2")
     base = stem[1:] if two else stem
     base = base[:-1] if base.endswith("b") and not base.endswith("1p") else base
-    return ("2" if two else "") + names.display_symbol(base)
+    return names.magnetic_double_symbol(names.display_symbol(base)) if two else names.display_symbol(base)
 
 
 def double_shown(symbol):

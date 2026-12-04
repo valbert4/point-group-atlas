@@ -331,7 +331,7 @@
     "abstract_type": "Z_4",
     "centralizer": {
       "normalizer_index": 1,
-      "symbol": "2O(3)1'"
+      "symbol": "Pin^-(3)1'"
     },
     "cover_of": "magnetic/S2-C1#",
     "gap_smallgroup_id": [
@@ -346,7 +346,7 @@
         "reason": "continuous-group",
         "value": null
       },
-      "symbol": "2O(3)1'"
+      "symbol": "Pin^-(3)1'"
     },
     "symbol": "2S_2(C_1)"
   },

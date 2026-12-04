@@ -385,6 +385,18 @@ MAGNETIC_DOUBLE_PREIMAGES = tuple(x for x in MAGNETIC_DOUBLE_NAMES if x.startswi
 MAGNETIC_DOUBLE_SECTIONS = tuple(x for m in MAGNETIC_FINITE for x in magnetic_double_sections(m))
 MAGNETIC_DOUBLE_LISTED = (tuple(x for x in MAGNETIC_DOUBLE_FINITE if x.startswith("2")) + MAGNETIC_DOUBLE_CONTINUOUS
                           + MAGNETIC_DOUBLE_SECTIONS)
+# The symbols of the preimages of the three spherical groups of Magnetic, by the symbol of the group: they are written
+# as volume II writes the preimages SU(2) and Pin^-(3) of SO(3) and O(3) (magnetic-double/CONVENTIONS.md section 40.3),
+# and the preimage of O(3)1' is the parent Pin^-(3)1'.  The symbol with the prefix 2 (2O(3)1') is their alternative
+# name.
+MAGNETIC_DOUBLE_SPHERICAL = {"SO(3)1'": "SU(2)1'", "O(3)1'": "Pin^-(3)1'", "O(3)(SO(3))": "Pin^-(3)(SU(2))"}
+
+
+def magnetic_double_symbol(symbol):
+    """The symbol of the preimage in Pin^-(3)1' of the group of Magnetic whose symbol is `symbol` (section 40.3): the
+    prefix 2 and that symbol (C_3v(C_3) -> 2C_3v(C_3), O_h1' -> 2O_h1'), and for SO(3)1', O(3)1' and O(3)(SO(3)) the
+    names of MAGNETIC_DOUBLE_SPHERICAL, SU(2)1', Pin^-(3)1' and Pin^-(3)(SU(2))."""
+    return MAGNETIC_DOUBLE_SPHERICAL.get(symbol, "2" + symbol)
 
 
 def catalogue_names(catalogue=None):

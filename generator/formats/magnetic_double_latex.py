@@ -286,8 +286,13 @@ def section_identification(D):
 
 def symbol_linked(symbol):
     """A group of this catalogue by its symbol, linked to the document of its record when the catalogue holds one, as
-    volumes II and III link their normalizers: 2D_6h1' -> 2D6h-1p, 2C_i1' -> 2S2-1p, 2O(3)1' -> 2O3-1p."""
-    stem = "2" + ML.stem_of(symbol[1:]) if symbol.startswith("2") else ML.stem_of(symbol)
+    volumes II and III link their normalizers: 2D_6h1' -> 2D6h-1p, 2C_i1' -> 2S2-1p, and the spherical preimages by
+    their names (names.MAGNETIC_DOUBLE_SPHERICAL), Pin^-(3)1' -> 2O3-1p."""
+    spherical = {v: k for k, v in names.MAGNETIC_DOUBLE_SPHERICAL.items()}
+    if symbol in spherical:
+        stem = "2" + ML.stem_of(spherical[symbol])
+    else:
+        stem = "2" + ML.stem_of(symbol[1:]) if symbol.startswith("2") else ML.stem_of(symbol)
     return own_linked(stem, symbol)
 
 
@@ -1465,7 +1470,10 @@ def link_conventions(text):
 
 
 def title_text(group):
-    r"""The title of a document: The $\grp{2C_{3v}}(\grp{C_{3}})$ subgroup of $\grp{Pin^{-}(3)1'}$."""
+    r"""The title of a document: The $\grp{2C_{3v}}(\grp{C_{3}})$ subgroup of $\grp{Pin^{-}(3)1'}$; for the parent
+    itself, the preimage of O(3)1', The group $\grp{Pin^{-}(3)1'}$, as volumes I to III title their parents."""
+    if group == PARENT:
+        return r"The group $%s$" % group
     return r"The $%s$ subgroup of $%s$" % (group, PARENT)
 
 

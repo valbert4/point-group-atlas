@@ -76,8 +76,9 @@ The record of a preimage is named `2M`, the prefix 2 followed by the name of the
 (section 30.2), such as `2C3v-C3` and `2C3v-1p`. A section record takes the name of the record
 of its image, with `b` appended in its second class (section 47), such as `C2h-S2b`. The Schoenflies symbol of a
 preimage is that of $`\mathsf{M}`$ with the prefix 2, such as $`\mathsf{2C_{3v}}(\mathsf{C_{3}})`$ and
-$`\mathsf{2C_{3v}1'}`$. Its magnetic Hermann–Mauguin symbol is that of $`\mathsf{M}`$ (section 30.2) with the prefix
-`^d`, the mark of a double group in [EBW+17], such as `^d3m'`.
+$`\mathsf{2C_{3v}1'}`$, except for the preimages of $`\mathsf{SO(3)1'}`$, $`\mathsf{O(3)1'}`$ and
+$`\mathsf{O(3)}(\mathsf{SO(3)})`$ (section 40.5). Its magnetic Hermann–Mauguin symbol is that of $`\mathsf{M}`$
+(section 30.2) with the prefix `^d`, the mark of a double group in [EBW+17], such as `^d3m'`.
 
 ### 40.4 Pointers
 
@@ -113,6 +114,9 @@ the index in $`\mathsf{2G}`$ of the element of index $`k`$ of the record of $`\m
 The `group` block of a record of a preimage has these fields:
 
 - `symbol` and `hermann_mauguin`: the symbols of section 40.3.
+- `alternative_names` (the preimages of $`\mathsf{SO(3)1'}`$, $`\mathsf{O(3)1'}`$ and
+  $`\mathsf{O(3)}(\mathsf{SO(3)})`$): a list of one object with the `symbol` of $`\mathsf{M}`$ with the prefix 2, such
+  as `"2O(3)1'"`, and the `source` null (section 20.4).
 - `magnetic_type`: `"II"` or `"III"`, that of $`\mathsf{M}`$.
 - `cover_of`, `G` and, in magnetic type III, `H` and `node`: the pointers and the node of section 40.4.
 - `abstract_type` and `gap_smallgroup_id`: the isomorphism class of the group and its identifier, as in section 2.2,
@@ -124,11 +128,13 @@ The `group` block of a record of a preimage has these fields:
 
 The normalizer of the group is the preimage of the normalizer of $`\mathsf{M}`$ (section 30.4), of the same `index`.
 Since $`\varTheta`$ and $`\bar{\mathsfit{E}}`$ are central, the centralizer of the group is the group
-$`\mathsf{2C1'}`$ over the centralizer $`\mathsf{2C}`$ of $`\mathsf{2G}`$ (section 20.4). A `symbol` writes the parent
-as `"2O(3)1'"`, the preimage of $`\mathsf{O(3)1'}`$. Its `normalizer_index` is the
+$`\mathsf{2C1'}`$ over the centralizer $`\mathsf{2C}`$ of $`\mathsf{2G}`$ (section 20.4). Its `normalizer_index` is the
 index of the centralizer of $`\mathsf{M}`$ in its normalizer (section 30.4) times that of $`\mathsf{2C}`$ in the
 normalizer of $`\mathsf{2G}`$ (section 20.4). That product is divided by the index of the centralizer of
-$`\mathsf{G}`$ in its normalizer (section 2.2).
+$`\mathsf{G}`$ in its normalizer (section 2.2). A `symbol` writes the preimages of $`\mathsf{SO(3)1'}`$,
+$`\mathsf{O(3)1'}`$ and $`\mathsf{O(3)}(\mathsf{SO(3)})`$ as `"SU(2)1'"`, `"Pin^-(3)1'"` and `"Pin^-(3)(SU(2))"`, as
+the preimages of $`\mathsf{SO(3)}`$ and $`\mathsf{O(3)}`$ are written $`\mathsf{SU(2)}`$ and $`\mathsf{Pin^{-}(3)}`$
+(section 20.2).
 
 An element of the group acts on vectors, tensors and the functions of the directions as its image in $`\mathsf{M}`$
 does, since $`\bar{\mathsfit{E}}`$ acts on them as the identity. A record of this catalogue therefore repeats none of
@@ -411,7 +417,7 @@ record of $`\mathsf{2G}`$ (section 29). Its `gap_smallgroup_id` is the pointer t
 `continuous-group`. Its `abstract_type` is a direct product where a central element squares to
 $`\bar{\mathsfit{E}}`$, such as $`\mathsf{SO(2)} \times \mathsf{Z_{2}}`$ for $`\mathsf{2C_{\infty}1'}`$. Otherwise
 it is a central product $`\circ`$, in which the elements $`\bar{\mathsfit{E}}`$ of the two factors are identified,
-such as $`\mathsf{SU(2)} \circ \mathsf{Z_{4}}`$ for $`\mathsf{2SO(3)1'}`$. A value equal to that of $`\mathsf{2G}`$ or
+such as $`\mathsf{SU(2)} \circ \mathsf{Z_{4}}`$ for $`\mathsf{SU(2)1'}`$. A value equal to that of $`\mathsf{2G}`$ or
 of $`\mathsf{M}`$ is the pointer to it, and where the record of $`\mathsf{M}`$ holds a pointer, the same pointer. The groups $`\mathsf{2C_{\infty v}}(\mathsf{C_{\infty}})`$ and
 $`\mathsf{2D_{\infty}}(\mathsf{C_{\infty}})`$ are $`\mathsf{O(2)}`$, whereas $`\mathsf{2C_{\infty v}}`$ is
 $`\mathsf{Pin^{-}(2)}`$.
@@ -469,8 +475,8 @@ $`\psi`$.
 
 A term of a decomposition is as in section 37.4. The index of a spinor family is a half-integer, written as an exact
 number. The field `symmetrized_powers` gives the squares in the corepresentations of $`\mathsf{M}`$ and the cubes in
-the spinor corepresentations. In $`\mathsf{2SO(3)1'}`$, $`\mathsf{2O(3)1'}`$ and
-$`\mathsf{2O(3)}(\mathsf{SO(3)})`$ the terms have `index_range`, and `cubes` lists the cubes for $`J \le 7/2`$. The
+the spinor corepresentations. In $`\mathsf{SU(2)1'}`$, $`\mathsf{Pin^{-}(3)1'}`$ and
+$`\mathsf{Pin^{-}(3)}(\mathsf{SU(2)})`$ the terms have `index_range`, and `cubes` lists the cubes for $`J \le 7/2`$. The
 field `splitting` (magnetic type III) gives the restriction of the families of spinor corepresentations of
 $`\mathsf{2G1'}`$, as in section 44.1. The field `level_operators` (magnetic type III) gives the operators of section 45.1
 for the families of spinor corepresentations, as in section 37.4. The field `subduction_corepresentations` lists in `g`
@@ -492,13 +498,13 @@ families of $`\mathsf{2D_{\infty}}`$ carry the factor $`\mathrm{i}^{2n}`$, and t
 carry $`(-1)^n`$. There a block depends on the parity of the vector index among the three corepresentations, $`m`$ for
 a vector factor and $`m + n`$ for a vector result. Its condition then names that parity, such as `"m > n, m even"`.
 
-The field `clebsch_gordan` of $`\mathsf{2SO(3)1'}`$, $`\mathsf{2O(3)1'}`$ and $`\mathsf{2O(3)}(\mathsf{SO(3)})`$
-(`kind` `"table"`) points to the blocks of the record `SU2` (section 29.3) with a spinor factor, up to its
-`twoJ_max_tabulated`, the largest $`2J_2`$ of that table. A product has `a`, `b`, `table`, the entry of the file of
-`SU2` that holds it, and `product`, its place in that file. Its couplings follow the order of that file, each with its
-`phase`. The second equation of section 38 makes that phase $`\mathrm{i}`$ when the integer one of $`J_1`$, $`J_2`$
-and $`J`$ is odd in $`\mathsf{2SO(3)1'}`$ and $`\mathsf{2O(3)1'}`$. It makes every phase 1 in
-$`\mathsf{2O(3)}(\mathsf{SO(3)})`$.
+The field `clebsch_gordan` of $`\mathsf{SU(2)1'}`$, $`\mathsf{Pin^{-}(3)1'}`$ and
+$`\mathsf{Pin^{-}(3)}(\mathsf{SU(2)})`$ (`kind` `"table"`) points to the blocks of the record `SU2` (section 29.3)
+with a spinor factor, up to its `twoJ_max_tabulated`, the largest $`2J_2`$ of that table. A product has `a`, `b`,
+`table`, the entry of the file of `SU2` that holds it, and `product`, its place in that file. Its couplings follow
+the order of that file, each with its `phase`. The second equation of section 38 makes that phase $`\mathrm{i}`$
+when the integer one of $`J_1`$, $`J_2`$ and $`J`$ is odd in $`\mathsf{SU(2)1'}`$ and $`\mathsf{Pin^{-}(3)1'}`$. It
+makes every phase 1 in $`\mathsf{Pin^{-}(3)}(\mathsf{SU(2)})`$.
 
 ### 49.6 Closed subgroups
 

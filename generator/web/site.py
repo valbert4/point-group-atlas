@@ -1078,9 +1078,14 @@ def references_line(site, here):
 # ---------------------------------------------------------------- the volume and the home
 def symbol_of(stem, catalogue="rotation"):
     """The HTML symbol of a document of the catalogue: in Magnetic, G(H) or G1′ by its
-    stem."""
+    stem; in Magnetic double, the preimages of SO(3)1′, O(3)1′ and O(3)(SO(3)) by their names
+    (names.magnetic_double_symbol), with Pin^-(3) as group_html sets it."""
     if catalogue == "magnetic-double":
         if stem.startswith("2"):
+            name = names.magnetic_double_symbol(names.display_symbol(stem[1:]))
+            if not name.startswith("2"):
+                return '<span class="grp">%s</span>' % name.replace(
+                    "Pin^-(3)", "Pin<sup>\u2212</sup>(3)").replace("'", "\u2032")
             inner = re.sub(r'^<span class="grp">|</span>$', "", symbol_of(stem[1:], "magnetic"))
             return '<span class="grp">2%s</span>' % inner
         inner = re.sub(r'^<span class="grp">|</span>$', "", symbol_of(stem.rstrip("b"), "magnetic"))

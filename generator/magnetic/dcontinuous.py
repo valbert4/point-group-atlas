@@ -749,7 +749,9 @@ def subduction_rule(M, coreps):
 
 
 def symbol_of(M):
-    return "2" + M.M3["group"]["symbol"]
+    """The symbol of 2M (section 40.3, names.magnetic_double_symbol): SU(2)1', Pin^-(3)1' and Pin^-(3)(SU(2)) for the
+    preimages of SO(3)1', O(3)1' and O(3)(SO(3)), the prefix 2 and M's symbol otherwise."""
+    return names.magnetic_double_symbol(M.M3["group"]["symbol"])
 
 
 def subduction(M, coreps):
@@ -877,8 +879,8 @@ def level_operators(M, coreps):
     """level_operators of a group of magnetic type III (sections 45.1 and 49.4): for each family of spinor
     corepresentations with an instance of dimension 2 or more, the irreps of G over R of the Hermitian operators on its
     space, as functions of its index, decomposed at the large index and confirmed for every index up to INDEX_LAST;
-    in 2O(3)(SO(3)) the instances D^(K,(-1)^K), K = 0, 1, ..., 2j, two ranges of K of step 2, confirmed for j up to
-    7/2.  Each instance must hold the trivial irrep once."""
+    in Pin^-(3)(SU(2)) the instances D^(K,(-1)^K), K = 0, 1, ..., 2j, two ranges of K of step 2, confirmed for j up
+    to 7/2.  Each instance must hold the trivial irrep once."""
     G, H = M.G, M.H
     P = G.rot
     trivial = CO.unit_family(P.trivial())[0]
@@ -999,8 +1001,8 @@ def entry_of_h(M):
 
 
 def normalizer_centralizer(M):
-    """The normalizer of 2M in Pin^-(3)1', the preimage of M's, of the same index; its centralizer C(2G)1', as for the
-    finite groups (drecords.normalizer_centralizer)."""
+    """The normalizer of 2M in Pin^-(3)1', the preimage of M's, of the same index; its centralizer C(2G)1', both named
+    as for the finite groups (drecords.normalizer_centralizer)."""
     n3, c3 = M.M3["group"]["normalizer"], M.M3["group"]["centralizer"]
     c2, c1 = M.G.group["centralizer"], M.G.rot.group["centralizer"]
     idx = [c3["normalizer_index"], c2["normalizer_index"], c1["normalizer_index"]]
@@ -1011,9 +1013,8 @@ def normalizer_centralizer(M):
         ni = q // idx[2]
     else:
         ni = _null(CONTINUOUS_GROUP)
-    from .drecords import preimage_name
-    return ({"index": n3["index"], "symbol": "2" + n3["symbol"]},
-            {"normalizer_index": ni, "symbol": preimage_name(c2["symbol"]) + "1'"})
+    return ({"index": n3["index"], "symbol": names.magnetic_double_symbol(n3["symbol"])},
+            {"normalizer_index": ni, "symbol": c2["symbol"] + "1'"})
 
 
 def abstract_type(M):
@@ -1071,9 +1072,13 @@ def record(stem):
     from . import dcontinuous_clebsch_gordan as DCC
     M = DMagnetic(stem)
     g3 = M.M3["group"]
-    grp = {"symbol": "2" + g3["symbol"], "hermann_mauguin": "^d" + g3["hermann_mauguin"],
+    grp = {"symbol": symbol_of(M), "hermann_mauguin": "^d" + g3["hermann_mauguin"],
            "magnetic_type": g3["magnetic_type"], "cover_of": pointer("magnetic", M.m),
            "G": pointer("double", M.G.stem)}
+    if grp["symbol"] != "2" + g3["symbol"]:
+        # a spherical preimage, named as volume II names SU(2) and Pin^-(3): the prefix 2 and M's symbol is its other
+        # name, listed as volume II lists the other names of its records (section 49.1)
+        grp["alternative_names"] = [{"source": None, "symbol": "2" + g3["symbol"]}]
     if not M.grey:
         grp.update({"H": pointer("double", M.H.stem), "subgroup": entry_of_h(M)})
     grp["abstract_type"] = abstract_type(M)

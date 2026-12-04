@@ -125,7 +125,7 @@
 \fancypagestyle{opening}{\fancyhf{}\fancyfoot[C]{\small\thepage}%
   \fancyhead[L]{\smash{\raisebox{-9.5mm}{\volumemark{12mm}}}}}
 \hypersetup{pdftitle={2O3-SO3: Point Group Atlas, volume IV: magnetic double point groups}, pdfsubject={Point Group Atlas magnetic double record 2O3-SO3, schema point-group-atlas/magnetic-double/group-continuous/1}}
-\fancyhead[L]{\small $\grp{2O(3)}(\grp{SO(3)})$}
+\fancyhead[L]{\small $\grp{Pin^{-}(3)}(\grp{SU(2)})$}
 \DeclareMathAlphabet{\mathelt}{OT1}{cmss}{m}{sl}
 \DeclareSymbolFont{eltgreek}{OML}{cmssm}{m}{it}
 \DeclareMathSymbol{\eltsigma}{\mathord}{eltgreek}{"1B}
@@ -199,7 +199,7 @@
 \begin{document}
 \thispagestyle{opening}
 \begin{center}
-{\LARGE\sffamily\bfseries\color{parttitle}The $\grp{2O(3)}(\grp{SO(3)})$ subgroup of $\grp{Pin^{-}(3)1'}$}
+{\LARGE\sffamily\bfseries\color{parttitle}The $\grp{Pin^{-}(3)}(\grp{SU(2)})$ subgroup of $\grp{Pin^{-}(3)1'}$}
 \end{center}
 \contentspage
 \needspace{194pt}
@@ -207,7 +207,7 @@
 \section{Names and structure}\label{s:identification}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.0.1}{0.1}, \href{../../../rotation/CONVENTIONS.pdf\#conv.2}{2}, \href{../../../double/CONVENTIONS.pdf\#conv.20.4}{20.4}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.30.4}{30.4}, \href{../../CONVENTIONS.pdf\#conv.40.5}{40.5} and \href{../../CONVENTIONS.pdf\#conv.49.1}{49.1}.
 {\small\begin{longtable}{@{}ll@{}}\toprule
-\texttt{symbol} & $\grp{2O(3)}(\grp{SO(3)})$\\
+\texttt{symbol} & $\grp{Pin^{-}(3)}(\grp{SU(2)})$\\
 \texttt{magnetic\symbol{95}type} & III\\
 \texttt{cover\symbol{95}of} & \href{../../../magnetic/data/pdf/O3-SO3.pdf}{$\grp{O(3)}(\grp{SO(3)})$}\\
 \texttt{G} & \href{../../../double/data/pdf/Pinminus3.pdf}{$\grp{Pin^{-}(3)}$}\\
@@ -215,16 +215,17 @@ Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../..
 \grouprule{0pt}{\lightrulewidth}
 \texttt{abstract\symbol{95}type} & $\grp{SU(2)}\centprod \Cyc{4}$\\
 \grouprule{0pt}{\lightrulewidth}
-\texttt{normalizer} & \href{2O3-1p.pdf}{$\grp{2O(3)1'}$}, index 2\\
+\texttt{normalizer} & \href{2O3-1p.pdf}{$\grp{Pin^{-}(3)1'}$}, index 2\\
 \texttt{centralizer} & \href{2S2-1p.pdf}{$\grp{2C_{i}1'}$}\\
 \grouprule{0pt}{\lightrulewidth}
+\texttt{alternative\symbol{95}names} & \href{2O3-SO3.pdf}{$\grp{2O(3)}(\grp{SO(3)})$}\\
 \texttt{hermann\symbol{95}mauguin} & $\dmark\hmname{\infty \infty m'}$\\
 \bottomrule\end{longtable}}
-The field \texttt{magnetic\symbol{95}type} is III, so $\grp{2O(3)}(\grp{SO(3)})$ contains the elements of $\grp{SU(2)}$ and the products of time reversal $\varTheta$ with the other elements of $\grp{Pin^{-}(3)}$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.1}{40.1}). The field \texttt{subgroup} names the entry of $\grp{SU(2)}$ among the closed subgroups of the record of $\grp{Pin^{-}(3)}$. The field \texttt{cover\symbol{95}of} names the magnetic group \href{../../../magnetic/data/pdf/O3-SO3.pdf}{$\grp{O(3)}(\grp{SO(3)})$} that it covers, and \texttt{G} and \texttt{H} name the preimages of its groups (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.4}{40.4}). \label{n:relation.central}The abstract type is that of section 49.1, where $\centprod$ is the product of two groups whose elements $\elt{\barred{E}}$ are identified. The group is continuous, so it has no identifier of [\href{../../../REFERENCES.pdf\#ref.GAP25}{GAP25}] (\texttt{gap\symbol{95}smallgroup\symbol{95}id}). The fields \texttt{normalizer} and \texttt{centralizer} are taken in $\grp{Pin^{-}(3)1'}$. An element of $\grp{2O(3)}(\grp{SO(3)})$ acts on vectors, tensors and the functions of the directions as its image in $\grp{O(3)}(\grp{SO(3)})$ does (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.5}{40.5}). The document of \href{../../../magnetic/data/pdf/O3-SO3.pdf}{$\grp{O(3)}(\grp{SO(3)})$} sets its images, tensor properties, multipoles and invariants.
+The field \texttt{magnetic\symbol{95}type} is III, so $\grp{Pin^{-}(3)}(\grp{SU(2)})$ contains the elements of $\grp{SU(2)}$ and the products of time reversal $\varTheta$ with the other elements of $\grp{Pin^{-}(3)}$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.1}{40.1}). The field \texttt{subgroup} names the entry of $\grp{SU(2)}$ among the closed subgroups of the record of $\grp{Pin^{-}(3)}$. The field \texttt{cover\symbol{95}of} names the magnetic group \href{../../../magnetic/data/pdf/O3-SO3.pdf}{$\grp{O(3)}(\grp{SO(3)})$} that it covers, and \texttt{G} and \texttt{H} name the preimages of its groups (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.4}{40.4}). \label{n:relation.central}The abstract type is that of section 49.1, where $\centprod$ is the product of two groups whose elements $\elt{\barred{E}}$ are identified. The group is continuous, so it has no identifier of [\href{../../../REFERENCES.pdf\#ref.GAP25}{GAP25}] (\texttt{gap\symbol{95}smallgroup\symbol{95}id}). The fields \texttt{normalizer} and \texttt{centralizer} are taken in $\grp{Pin^{-}(3)1'}$. An element of $\grp{Pin^{-}(3)}(\grp{SU(2)})$ acts on vectors, tensors and the functions of the directions as its image in $\grp{O(3)}(\grp{SO(3)})$ does (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.5}{40.5}). The document of \href{../../../magnetic/data/pdf/O3-SO3.pdf}{$\grp{O(3)}(\grp{SO(3)})$} sets its images, tensor properties, multipoles and invariants.
 \needspace{103pt}
 \section{Class space}\label{s:elements}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.21}{21}, \href{../../../double/CONVENTIONS.pdf\#conv.29.1}{29.1}, \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2} and \href{../../CONVENTIONS.pdf\#conv.49.1}{49.1}.
-\leavevmode\label{n:head.component}A row is a component of the class space of $\grp{Pin^{-}(3)}$, as in the section Class space of the document of \href{../../../double/data/pdf/Pinminus3.pdf}{$\grp{Pin^{-}(3)}$}. \label{n:head.element}\label{n:angle.omega}A row gives the element $\elt{g}$ at each angle and the sign $\theta$ of the element of $\grp{2O(3)}(\grp{SO(3)})$ over it (\texttt{signs}). An element of sign $-1$ is antiunitary, the product $\varTheta\elt{g}$ of time reversal and an element $\elt{g}$ of $\grp{Pin^{-}(3)}$ outside $\grp{SU(2)}$. The row of such an element gives its square $\elt{\barred{E}}\elt{g}^{2}$ and its inverse $\varTheta\elt{\barred{E}}\elt{g}^{-1}$, which follow from the law of \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2} (\texttt{antiunitary\symbol{95}components}). The antiunitary representative $\elt{a}$ of the corepresentations is $\varTheta\elt{\lift{i}}$ (\texttt{representative}). The field \texttt{frame} names the frame of \href{../../../magnetic/data/pdf/O3-SO3.pdf}{$\grp{O(3)}(\grp{SO(3)})$}, the identity, so the elements of the record of $\grp{SU(2)}$ are those of $\grp{Pin^{-}(3)}$ with the same matrices.
+\leavevmode\label{n:head.component}A row is a component of the class space of $\grp{Pin^{-}(3)}$, as in the section Class space of the document of \href{../../../double/data/pdf/Pinminus3.pdf}{$\grp{Pin^{-}(3)}$}. \label{n:head.element}\label{n:angle.omega}A row gives the element $\elt{g}$ at each angle and the sign $\theta$ of the element of $\grp{Pin^{-}(3)}(\grp{SU(2)})$ over it (\texttt{signs}). An element of sign $-1$ is antiunitary, the product $\varTheta\elt{g}$ of time reversal and an element $\elt{g}$ of $\grp{Pin^{-}(3)}$ outside $\grp{SU(2)}$. The row of such an element gives its square $\elt{\barred{E}}\elt{g}^{2}$ and its inverse $\varTheta\elt{\barred{E}}\elt{g}^{-1}$, which follow from the law of \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2} (\texttt{antiunitary\symbol{95}components}). The antiunitary representative $\elt{a}$ of the corepresentations is $\varTheta\elt{\lift{i}}$ (\texttt{representative}). The field \texttt{frame} names the frame of \href{../../../magnetic/data/pdf/O3-SO3.pdf}{$\grp{O(3)}(\grp{SO(3)})$}, the identity, so the elements of the record of $\grp{SU(2)}$ are those of $\grp{Pin^{-}(3)}$ with the same matrices.
 {\small\begin{longtable}{@{}llrll@{}}\toprule
 component & element & $\theta$ & square & inverse\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
@@ -246,9 +247,9 @@ $\irrJ{J}$ & $2J+1$ & $-1$ & $J \ge \tfrac{1}{2}$ & $-\sum_{m=-J}^{J}\expe^{\iun
 \needspace{103pt}
 \section{Corepresentation table}\label{s:character_table}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.29.1}{29.1}, \href{../../CONVENTIONS.pdf\#conv.43}{43} and \href{../../CONVENTIONS.pdf\#conv.49.4}{49.4}.
-A row is a family of spinor corepresentations of $\grp{2O(3)}(\grp{SO(3)})$, named by its irreps (section~\ref{s:irreps}), with the range of its index (index). A column is a component of the class space of $\grp{SU(2)}$ (the section Class space of the document of \href{../../../double/data/pdf/SU2.pdf}{$\grp{SU(2)}$}). Its merged classes are each the union of a class and of its image under $h \mapsto \elt{a} h^{-1} \elt{a}^{-1}$. Each merged class of $\grp{2O(3)}(\grp{SO(3)})$ is one class. The entry of a row is the character of its corepresentations on the classes, the sum of the characters of its irreps, in the angle $\omega$ of the lift. The rows on which $\elt{\barred{E}}$ acts as $+1$ are those of the corepresentation table of \href{../../../magnetic/data/pdf/O3-SO3.pdf}{$\grp{O(3)}(\grp{SO(3)})$}, read on the elements over its classes (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.43}{43}).
+A row is a family of spinor corepresentations of $\grp{Pin^{-}(3)}(\grp{SU(2)})$, named by its irreps (section~\ref{s:irreps}), with the range of its index (index). A column is a component of the class space of $\grp{SU(2)}$ (the section Class space of the document of \href{../../../double/data/pdf/SU2.pdf}{$\grp{SU(2)}$}). Its merged classes are each the union of a class and of its image under $h \mapsto \elt{a} h^{-1} \elt{a}^{-1}$. Each merged class of $\grp{Pin^{-}(3)}(\grp{SU(2)})$ is one class. The entry of a row is the character of its corepresentations on the classes, the sum of the characters of its irreps, in the angle $\omega$ of the lift. The rows on which $\elt{\barred{E}}$ acts as $+1$ are those of the corepresentation table of \href{../../../magnetic/data/pdf/O3-SO3.pdf}{$\grp{O(3)}(\grp{SO(3)})$}, read on the elements over its classes (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.43}{43}).
 {\small{\renewcommand{\arraystretch}{1.3}\begin{longtable}{@{}lll@{}}\toprule
-$\grp{2O(3)}(\grp{SO(3)})$ & index & $\comp{\lift{C}(\omega)}$\\\midrule\endhead
+$\grp{Pin^{-}(3)}(\grp{SU(2)})$ & index & $\comp{\lift{C}(\omega)}$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
 $\irrJ{J}$ & $J \ge \tfrac{1}{2}$ & $\sum_{m=-J}^{J}\expe^{\iunit m\omega}$\\
 \bottomrule\end{longtable}}}
@@ -263,7 +264,7 @@ Where a function moves with the points (\href{../../CONVENTIONS.pdf}{CONVENTIONS
 \needspace{148pt}
 \section{Symmetrized powers}\label{s:symmetrized_powers}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../magnetic/CONVENTIONS.pdf\#conv.34}{34}, \href{../../CONVENTIONS.pdf\#conv.45}{45} and \href{../../CONVENTIONS.pdf\#conv.49.4}{49.4}.
-\leavevmode\label{n:operator.power.symmetrized}\label{n:operator.power.antisymmetrized}The symmetrized square $\sympow{\mathcal{D}}{2}$, the antisymmetrized square $\altpow{\mathcal{D}}{2}$ and the symmetrized cube $\sympow{\mathcal{D}}{3}$ of the spinor corepresentation $\mathcal{D} = \irrJ{J}$ of $\grp{2O(3)}(\grp{SO(3)})$, at half-integer $J$, decompose as
+\leavevmode\label{n:operator.power.symmetrized}\label{n:operator.power.antisymmetrized}The symmetrized square $\sympow{\mathcal{D}}{2}$, the antisymmetrized square $\altpow{\mathcal{D}}{2}$ and the symmetrized cube $\sympow{\mathcal{D}}{3}$ of the spinor corepresentation $\mathcal{D} = \irrJ{J}$ of $\grp{Pin^{-}(3)}(\grp{SU(2)})$, at half-integer $J$, decompose as
 \begin{equation}\label{e:powers}\begin{aligned}{}\sympow{\mathcal{D}}{2} &= \bigoplus_{K=1,3,\dots,2J} \irrJ{K},\\{}\altpow{\mathcal{D}}{2} &= \bigoplus_{K=0,2,\dots,2J - 1} \irrJ{K},\\{}\sympow{\mathcal{D}}{3} &= \bigoplus_{K=\tfrac{1}{2}}^{3J} c_{K}\,\irrJ{K},\end{aligned}\end{equation}
 \leavevmode\label{n:index.cube}\label{n:index.generating.variable}where $c_{K}$ is the coefficient of $t^{3J-K}$ in
 \begin{equation}\label{e:cube}\frac{(1-t^{2J+1})(1-t^{2J+2})(1-t^{2J+3})}{(1-t^{2})(1-t^{3})}.\end{equation}
@@ -290,7 +291,7 @@ Each block of $\irrJ{J_1}\irrprod\irrJ{J_2}\to\irrJ{J}$ with a spinor factor and
 \partbox{Subgroups}
 \section{Closed subgroups}\label{s:subgroups}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.15}{15}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.36}{36}, \href{../../CONVENTIONS.pdf\#conv.47}{47} and \href{../../CONVENTIONS.pdf\#conv.49.6}{49.6}.
-A row is a class of closed subgroups $\grp{K}$ of \href{../../../magnetic/data/pdf/O3-SO3.pdf}{$\grp{O(3)}(\grp{SO(3)})$}, in the order of the section Closed subgroups of its document (\texttt{classes}), with its symbol there. A row gives the preimage $\grp{2K}$ of $\grp{K}$ in $\grp{2O(3)}(\grp{SO(3)})$, by its record (\texttt{preimage}), and the sections over $\grp{K}$, the subgroups of $\grp{2O(3)}(\grp{SO(3)})$ that hold no $\elt{\barred{E}}$ and map onto $\grp{K}$ one to one, by their records (\texttt{sections}, \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.47}{47}). A continuous $\grp{K}$ has no section, and a dash stands for none. Of the axial families, the record holds the members with at most 12 rotations about the principal axis (\texttt{subgroup\symbol{95}classes}).
+A row is a class of closed subgroups $\grp{K}$ of \href{../../../magnetic/data/pdf/O3-SO3.pdf}{$\grp{O(3)}(\grp{SO(3)})$}, in the order of the section Closed subgroups of its document (\texttt{classes}), with its symbol there. A row gives the preimage $\grp{2K}$ of $\grp{K}$ in $\grp{Pin^{-}(3)}(\grp{SU(2)})$, by its record (\texttt{preimage}), and the sections over $\grp{K}$, the subgroups of $\grp{Pin^{-}(3)}(\grp{SU(2)})$ that hold no $\elt{\barred{E}}$ and map onto $\grp{K}$ one to one, by their records (\texttt{sections}, \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.47}{47}). A continuous $\grp{K}$ has no section, and a dash stands for none. Of the axial families, the record holds the members with at most 12 rotations about the principal axis (\texttt{subgroup\symbol{95}classes}).
 {\small\begin{longtable}{@{}lll@{\hspace{18pt}}lll@{}}\toprule
 $\grp{K}$ & preimage & sections & $\grp{K}$ & preimage & sections\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
@@ -348,9 +349,9 @@ $\grp{D_{9d}}(\grp{D_{9}})$ & \href{2D9d-D9.pdf}{$\grp{2D_{9d}}(\grp{D_{9}})$} &
 \needspace{103pt}
 \section{Descent of symmetry}\label{s:subduction}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../CONVENTIONS.pdf\#conv.44.1}{44.1} and \href{../../CONVENTIONS.pdf\#conv.49.4}{49.4}.
-A row is a family of spinor corepresentations of $\grp{Pin^{-}(3)}1'$, named by the spinor irreps of $\grp{Pin^{-}(3)}$ that it contains, a pseudoreal family alone and a complex family with its conjugate (the section Families of irreps of the document of \href{../../../double/data/pdf/Pinminus3.pdf}{$\grp{Pin^{-}(3)}$}). A row gives its restriction to $\grp{2O(3)}(\grp{SO(3)})$ (\texttt{splitting}), as a function of the index, the Kramers pairs that the magnetic order splits.
+A row is a family of spinor corepresentations of $\grp{Pin^{-}(3)}1'$, named by the spinor irreps of $\grp{Pin^{-}(3)}$ that it contains, a pseudoreal family alone and a complex family with its conjugate (the section Families of irreps of the document of \href{../../../double/data/pdf/Pinminus3.pdf}{$\grp{Pin^{-}(3)}$}). A row gives its restriction to $\grp{Pin^{-}(3)}(\grp{SU(2)})$ (\texttt{splitting}), as a function of the index, the Kramers pairs that the magnetic order splits.
 {\small\begin{longtable}{@{}ll@{}}\toprule
-$\grp{Pin^{-}(3)}1'$ & $\grp{2O(3)}(\grp{SO(3)})$\\\midrule\endhead
+$\grp{Pin^{-}(3)}1'$ & $\grp{Pin^{-}(3)}(\grp{SU(2)})$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
 $\irrJp{J}{+}$ & $\irrJ{J}$\\*
 $\irrJp{J}{-}$ & $\irrJ{J}$\\
@@ -358,7 +359,7 @@ $\irrJp{J}{-}$ & $\irrJ{J}$\\
 \needspace{103pt}
 \section{Operators inside a level}\label{s:level_operators}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../magnetic/CONVENTIONS.pdf\#conv.34.1}{34.1}, \href{../../CONVENTIONS.pdf\#conv.45.1}{45.1} and \href{../../CONVENTIONS.pdf\#conv.49.4}{49.4}.
-A row is a family of spinor corepresentations of $\grp{2O(3)}(\grp{SO(3)})$, named by its irreps, whose members of dimension 2 or more are spinor levels. \label{n:head.operators}A row gives the irreps $\Gamma$ of \href{../../../rotation/data/pdf/O3.pdf}{$\grp{O(3)}$} over $\mathbb{R}$ in the Hermitian operators on the space of each member, with their multiplicities (operators), as functions of the index. A quantity even under time reversal that transforms as $\Gamma$ acts inside the level once for each copy of $\Gamma$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../magnetic/CONVENTIONS.pdf\#conv.34.1}{34.1} and \href{../../CONVENTIONS.pdf\#conv.45.1}{45.1}). A quantity odd under time reversal acts once for each copy of the product of $\Gamma$ and the irrep of $\grp{O(3)}$ with kernel $\grp{SO(3)}$. Each of these actions has one real constant, or a complex one when $\Gamma$ is a complex pair. The trivial irrep occurs once in each row, and a quantity of another irrep of the row can split the level in first order.
+A row is a family of spinor corepresentations of $\grp{Pin^{-}(3)}(\grp{SU(2)})$, named by its irreps, whose members of dimension 2 or more are spinor levels. \label{n:head.operators}A row gives the irreps $\Gamma$ of \href{../../../rotation/data/pdf/O3.pdf}{$\grp{O(3)}$} over $\mathbb{R}$ in the Hermitian operators on the space of each member, with their multiplicities (operators), as functions of the index. A quantity even under time reversal that transforms as $\Gamma$ acts inside the level once for each copy of $\Gamma$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../magnetic/CONVENTIONS.pdf\#conv.34.1}{34.1} and \href{../../CONVENTIONS.pdf\#conv.45.1}{45.1}). A quantity odd under time reversal acts once for each copy of the product of $\Gamma$ and the irrep of $\grp{O(3)}$ with kernel $\grp{SO(3)}$. Each of these actions has one real constant, or a complex one when $\Gamma$ is a complex pair. The trivial irrep occurs once in each row, and a quantity of another irrep of the row can split the level in first order.
 {\small\begin{longtable}{@{}ll@{}}\toprule
 corep & operators\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
@@ -368,7 +369,7 @@ $\irrJ{J}$ & $\bigoplus_{K=0,2,\dots,2J - 1} \irrJp{K}{+} \oplus \bigoplus_{K=1,
 \partbox{Angular momentum}
 \section{Subduction from \texorpdfstring{$\grp{Pin^{-}(3)1'}$}{Pin\unichar{8315}(3)1\unichar{8242}}}\label{s:subduction_parent}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.25.1}{25.1}, \href{../../CONVENTIONS.pdf\#conv.41.1}{41.1}, \href{../../CONVENTIONS.pdf\#conv.44.2}{44.2} and \href{../../CONVENTIONS.pdf\#conv.49.4}{49.4}.
-\leavevmode\label{n:index.J}\label{n:index.parity}At half-integer $J$, the spinor corepresentation $\irrJp{J}{p}$ of $\grp{Pin^{-}(3)1'}$ has angular momentum $J$ and parity $p$ ($\ptag{g}$ for $p = +1$, $\ptag{u}$ for $p = -1$), and time reversal acts on its kets as in \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.41.1}{41.1}. A spinor corepresentation occurs in its restriction to $\grp{2O(3)}(\grp{SO(3)})$ as often as its first irrep occurs in the restriction to $\grp{SU(2)}$ (the section Subduction from $\grp{Pin^{-}(3)}$ of the document of \href{../../../double/data/pdf/SU2.pdf}{$\grp{SU(2)}$}). For every half-integer $J$ (\texttt{rule}),
-\begin{equation}\label{e:pinrule}\restr{\irrJp{J}{p}}{\grp{2O(3)}(\grp{SO(3)})} = \irrJ{J}.\end{equation}
+\leavevmode\label{n:index.J}\label{n:index.parity}At half-integer $J$, the spinor corepresentation $\irrJp{J}{p}$ of $\grp{Pin^{-}(3)1'}$ has angular momentum $J$ and parity $p$ ($\ptag{g}$ for $p = +1$, $\ptag{u}$ for $p = -1$), and time reversal acts on its kets as in \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.41.1}{41.1}. A spinor corepresentation occurs in its restriction to $\grp{Pin^{-}(3)}(\grp{SU(2)})$ as often as its first irrep occurs in the restriction to $\grp{SU(2)}$ (the section Subduction from $\grp{Pin^{-}(3)}$ of the document of \href{../../../double/data/pdf/SU2.pdf}{$\grp{SU(2)}$}). For every half-integer $J$ (\texttt{rule}),
+\begin{equation}\label{e:pinrule}\restr{\irrJp{J}{p}}{\grp{Pin^{-}(3)}(\grp{SU(2)})} = \irrJ{J}.\end{equation}
 The record also holds the restrictions for $J \le \tfrac{13}{2}$ (\texttt{subduction\symbol{95}corepresentations}).
 \end{document}

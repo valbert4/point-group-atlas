@@ -63,9 +63,11 @@ def identification(stem, M):
 
 
 def normalizer_centralizer(M):
-    """The normalizer of 2M in Pin^-(3)1', the preimage of M's (volume III), of the same index; its centralizer, the
-    group C(2G)1' (Theta and E-bar are central, so an element commutes with 2M when its part in Pin^-(3) commutes with
-    2G), of index [N(M) : C(M)] [N(2G) : C(2G)] / [N(G) : C(G)] in the normalizer."""
+    """The normalizer of 2M in Pin^-(3)1', the preimage of M's (volume III), of the same index, named as section 40.3
+    names a preimage (names.magnetic_double_symbol: the parent is Pin^-(3)1'); its centralizer, the group C(2G)1'
+    (Theta and E-bar are central, so an element commutes with 2M when its part in Pin^-(3) commutes with 2G), of index
+    [N(M) : C(M)] [N(2G) : C(2G)] / [N(G) : C(G)] in the normalizer, C(2G) named as volume II names it (the parent
+    Pin^-(3), whose group C(2G)1' is the parent Pin^-(3)1')."""
     n3, c3 = M.M3["group"]["normalizer"], M.M3["group"]["centralizer"]
     c2 = M.G.group["centralizer"]
     c1 = M.G.G.group["centralizer"]
@@ -77,14 +79,8 @@ def normalizer_centralizer(M):
         ni = q // idx[2]
     else:
         ni = _null("continuous-group")
-    return ({"index": n3["index"], "symbol": "2" + n3["symbol"]},
-            {"normalizer_index": ni, "symbol": preimage_name(c2["symbol"]) + "1'"})
-
-
-def preimage_name(symbol):
-    """The symbol of a group of volume II as this catalogue names it: the parent Pin^-(3) is 2O(3), the preimage of O(3),
-    as in the normalizers (section 40.5); every other symbol unchanged."""
-    return "2O(3)" if symbol == "Pin^-(3)" else symbol
+    return ({"index": n3["index"], "symbol": names.magnetic_double_symbol(n3["symbol"])},
+            {"normalizer_index": ni, "symbol": c2["symbol"] + "1'"})
 
 
 def characters(M, merged, rows):
@@ -127,7 +123,7 @@ def record(stem):
     m = stem[1:]
     M = DC.MagneticDouble(m)
     g3 = M.M3["group"]
-    grp = {"symbol": "2" + g3["symbol"], "hermann_mauguin": "^d" + g3["hermann_mauguin"],
+    grp = {"symbol": names.magnetic_double_symbol(g3["symbol"]), "hermann_mauguin": "^d" + g3["hermann_mauguin"],
            "magnetic_type": g3["magnetic_type"], "cover_of": pointer("magnetic", m),
            "G": pointer("double", M.G.stem)}
     if not M.grey:

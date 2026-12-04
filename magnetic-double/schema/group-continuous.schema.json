@@ -1060,6 +1060,29 @@
           "description": "See CONVENTIONS.md section 49.1.",
           "type": "string"
         },
+        "alternative_names": {
+          "description": "See CONVENTIONS.md section 49.1.",
+          "items": {
+            "additionalProperties": false,
+            "description": "See CONVENTIONS.md section 49.1.",
+            "properties": {
+              "source": {
+                "description": "See CONVENTIONS.md section 49.1.",
+                "type": "null"
+              },
+              "symbol": {
+                "description": "See CONVENTIONS.md section 49.1.",
+                "type": "string"
+              }
+            },
+            "required": [
+              "source",
+              "symbol"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
         "centralizer": {
           "additionalProperties": false,
           "description": "See CONVENTIONS.md section 49.1.",

@@ -84,16 +84,16 @@
       "catalogue": "magnetic",
       "files": [
         {
-          "bytes": 72149,
+          "bytes": 72270,
           "format": "markdown",
           "path": "magnetic/CONVENTIONS.md",
-          "sha256": "7187d233e2e257296074ddbc8cd952c228257885d8879c5e062a5911737cc09b"
+          "sha256": "28a0167b37b23d03b07426154614995e5f1fe61500a9c420b8e5db7d64dc807f"
         },
         {
-          "bytes": 422551,
+          "bytes": 422835,
           "format": "pdf",
           "path": "magnetic/CONVENTIONS.pdf",
-          "sha256": "36eb97e7acb31fa3ccd62cb0f89d92f448ab189dad3b22db9ed80fc447d8cbe8"
+          "sha256": "4dc2ecee676d1109aa2dd81c5b9e3370e4343ac18f3a8ed0b7eca915c31e6e3d"
         },
         {
           "bytes": 46059,
@@ -121,22 +121,22 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 58785,
+          "bytes": 59421,
           "format": "markdown",
           "path": "magnetic-double/CONVENTIONS.md",
-          "sha256": "2af3d8f29d54b55d6a7134e767db8d1dae91026aa5f09f2a0585a59a39d3e93b"
+          "sha256": "5a09dfc5857578ca8e45a04abb1fbdb74a07f1ff33289491943299d24e514a01"
         },
         {
-          "bytes": 384549,
+          "bytes": 385178,
           "format": "pdf",
           "path": "magnetic-double/CONVENTIONS.pdf",
-          "sha256": "7e56afbca4de57855448c1c2a5fcb80f849f695ed53c4f8a359edeb8db961b23"
+          "sha256": "7c2d199122153b88f4abab9eab04bcaba916abe96a49f0bcfc36e4a5aac23ef4"
         },
         {
-          "bytes": 68516,
+          "bytes": 68521,
           "format": "json",
           "path": "magnetic-double/data/magnetic_double_groups.json",
-          "sha256": "df419560eb83ca8030177341e5d0a67061f3fe2ecd052ad1a28ef22581950c96"
+          "sha256": "34c4dc95d7c925601eb23f1359323b43f25fb83316cd9dea20e421d5df53dd26"
         },
         {
           "bytes": 29205,
@@ -151,10 +151,10 @@
           "sha256": "c7b9c6cc6d51c7d9dbc3c04882a08be02222ee001f35f3b6d8a539e1648f7e33"
         },
         {
-          "bytes": 60478,
+          "bytes": 61190,
           "format": "json",
           "path": "magnetic-double/schema/group-continuous.schema.json",
-          "sha256": "740a3ee1ff2548edc1c4be217d2ca33bb785afa27e5b73bc67231d803b802cbd"
+          "sha256": "786ff106df96363e5daface563b5c6da8386e1ad877637e6587e05fa2732d13b"
         }
       ],
       "parent": "Pin^-(3)1'",
@@ -29468,16 +29468,16 @@
           "sha256": "cdab27a225d2b77f763f2a45fc81e7c852fece1beeb7f28d1583ad64f0e821f5"
         },
         {
-          "bytes": 34994,
+          "bytes": 34992,
           "format": "latex",
           "path": "magnetic/data/latex/SO3-1p.tex",
-          "sha256": "0753eaa46bde30bc07beba707cf50c127843905784e439593ed2774539ec2f2e"
+          "sha256": "97ab6c06cb3c93cd9cfdadf8e24191e6b2f78043922d08eb3ce59feed321ffc3"
         },
         {
-          "bytes": 315595,
+          "bytes": 315788,
           "format": "pdf",
           "path": "magnetic/data/pdf/SO3-1p.pdf",
-          "sha256": "37b7e9fae349dd9d95a3732ec3001c298a1e9e825f284eb588138e78ee271077"
+          "sha256": "415fa58ecb00b7aed37dd592c2fce726464801e8a5e65389e14fd06103776d5e"
         }
       ],
       "requires": [
@@ -29597,16 +29597,16 @@
           "sha256": "062e45d03c42ff3092ee89d02c9788c8b1455be62c0538473c5db695aad81a7e"
         },
         {
-          "bytes": 50883,
+          "bytes": 50893,
           "format": "latex",
           "path": "magnetic/data/latex/O3-1p.tex",
-          "sha256": "340771f3acf3547c95de045b156ac267e8d80d071cf73784c8999feffe7b8a2c"
+          "sha256": "06689264153b75f13167b7d9eef5cde6e77e8130ba62cd2a1e069a12578a8a31"
         },
         {
-          "bytes": 326253,
+          "bytes": 326730,
           "format": "pdf",
           "path": "magnetic/data/pdf/O3-1p.pdf",
-          "sha256": "62d18bc2851fded499aa3d302a2deb383843461ae0fb09fd610059ad2a6d9f0a"
+          "sha256": "e038cc85d37fc7b78feaf2470f1879f206aab995c3e4334eeffc098b4b4cc1a4"
         }
       ],
       "requires": [
@@ -29996,16 +29996,16 @@
           "sha256": "c2ab405a6e9bea1700ec4ad2b3d368a07c8ef0a14d873cf32739b11749f551aa"
         },
         {
-          "bytes": 44191,
+          "bytes": 44201,
           "format": "latex",
           "path": "magnetic/data/latex/O3-SO3.tex",
-          "sha256": "6b91d004912571a7a4963ae0bc59e888a746d59abb40263ee9d64e76d6a2da4a"
+          "sha256": "36c139b73f186c87a463bdad135cd4eadc45c8f9c9d856dccc7aa4434cf4046e"
         },
         {
-          "bytes": 332201,
+          "bytes": 333015,
           "format": "pdf",
           "path": "magnetic/data/pdf/O3-SO3.pdf",
-          "sha256": "205b3648f983e6ba9c4a0c5e0cf1f1dd80183e44f273c756e718da27458f1906"
+          "sha256": "bacfb26dee82878ad8f25cc2166c356c0f47dd29bd547de85c77eca12a3367ca"
         }
       ],
       "requires": [
@@ -30113,40 +30113,40 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 9366,
+          "bytes": 9372,
           "format": "json",
           "path": "magnetic-double/data/json/2C1-1p.json",
-          "sha256": "eb6849dddf816fbabaeca0ae1b4d89105e9d13e82e8f68f3c4e9eed01d489e87"
+          "sha256": "5850c4bc13bc9a8ca8b98b99e6ac2237a5aa9c8c61c8b97dcd26a5c78762a80f"
         },
         {
-          "bytes": 6587,
+          "bytes": 6593,
           "format": "gap",
           "path": "magnetic-double/data/gap/2C1-1p.g",
-          "sha256": "8ed0d485339650a03e55ede94c53a3c6d22db3751d57876414e08e5ac7712aae"
+          "sha256": "8f3dd4557e8eebe02c33ef3f3c04889321840ff5bfe715a18d4b188a4c972cd3"
         },
         {
-          "bytes": 6017,
+          "bytes": 6023,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2C1-1p.wl",
-          "sha256": "c85150532b3dfa575d7d93bfb33541d899f6f7e463df110d6f8a1b6143ed827c"
+          "sha256": "c74e0df2d7451e25ce5a84b9ee6d3f17cf4e5c52bec5fb744453921123b97f39"
         },
         {
-          "bytes": 7108,
+          "bytes": 7114,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2C1-1p.py",
-          "sha256": "5f092368ede04679f7132f0496b4da67a5f600d3824f6f4fac5820f10dc2bb4b"
+          "sha256": "616fa67a051d224d65055cadca2671e104b6bba20e9cfd1cc47b5ae080c269cd"
         },
         {
-          "bytes": 32733,
+          "bytes": 32743,
           "format": "latex",
           "path": "magnetic-double/data/latex/2C1-1p.tex",
-          "sha256": "ca4d00f69810312a01ecc0a40381a9837665cbdc848c6ecbbd7ca65465e73822"
+          "sha256": "dd461d266b36d0ad47df2d729b1587154169e9ce2d116ab154f6629dc4c31490"
         },
         {
-          "bytes": 308980,
+          "bytes": 308857,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2C1-1p.pdf",
-          "sha256": "08415a8297f4418d5f31b6f04c76533ed212524e8eb0a99f01c8fa744e4b901d"
+          "sha256": "992ca98987870f10927640d45642a44522b45da63a19244dbf4ce0dd4b2b52bd"
         }
       ],
       "requires": [
@@ -31242,40 +31242,40 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 24383,
+          "bytes": 24389,
           "format": "json",
           "path": "magnetic-double/data/json/2S2-1p.json",
-          "sha256": "31bd60132aa27f577e89e075cc220f3775975b080d411126e976094ec2d9711c"
+          "sha256": "d4efa08e10890e98e914b7cf31733fe2e538688eaf3cad770ed8be706fa66361"
         },
         {
-          "bytes": 15246,
+          "bytes": 15252,
           "format": "gap",
           "path": "magnetic-double/data/gap/2S2-1p.g",
-          "sha256": "13a749438adfdfccdfaa41e2780854e2ab9686c93e8c7903f413438a2f25af58"
+          "sha256": "b8d283eacc872423f66fe8c44a6ddc7ccb23855bdd695270bae635fe0850daf0"
         },
         {
-          "bytes": 13876,
+          "bytes": 13882,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2S2-1p.wl",
-          "sha256": "52f8a27122e5ea42a27f2e6c5b5b6603a87c82cfa311c9028442f5fd4e906219"
+          "sha256": "cea0bca6dfbd15a31f2b6f37a812ea0b67151013cc1db161365d3a210c7c16be"
         },
         {
-          "bytes": 17899,
+          "bytes": 17905,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2S2-1p.py",
-          "sha256": "9af02c37ff91e1f9a2f37a7854060c56b8ec8bd16a28d692c001f4008b1cc88c"
+          "sha256": "591fa5ba3a7b683231adc69ec0ee4413d686034ad74bf6d46accb1c18a508f63"
         },
         {
-          "bytes": 38631,
+          "bytes": 38641,
           "format": "latex",
           "path": "magnetic-double/data/latex/2S2-1p.tex",
-          "sha256": "36c9f469b978db436b1f35c29404e8425a05c9cb0c1649a442d80144179b5de1"
+          "sha256": "7bd14ce416e9574d2c3024914056aa76c8db7dd2cdb8bce353079c63924725e9"
         },
         {
-          "bytes": 322425,
+          "bytes": 322302,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2S2-1p.pdf",
-          "sha256": "8814f4c2e5e31e407e5a829c820dc952c111c7c5d927105c509c81a0eb361db3"
+          "sha256": "91c60aebdc83735a483ca0457b61c1dc3da9172f717c6f29f3e881295e95cd67"
         }
       ],
       "requires": [
@@ -31296,40 +31296,40 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 10733,
+          "bytes": 10739,
           "format": "json",
           "path": "magnetic-double/data/json/2S2-C1.json",
-          "sha256": "641e611fc906cad0f0b54ac5eb926c9f5b49be23425c0bd436ca3eb10c271f3f"
+          "sha256": "639daf684af0e8f0ff54ba127412edb69cb7051eb9384298dde96b3350836eee"
         },
         {
-          "bytes": 7580,
+          "bytes": 7586,
           "format": "gap",
           "path": "magnetic-double/data/gap/2S2-C1.g",
-          "sha256": "a82467c6db4cb47653cc4f972d6b6cca349ab923a503a5561f0df93ec93939f3"
+          "sha256": "75548c2def2fc84034945fcaecb8d1f9a375ffe7fd798a8cb19551045f7a8935"
         },
         {
-          "bytes": 6883,
+          "bytes": 6889,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2S2-C1.wl",
-          "sha256": "ededd70f52081c6be3bfb985371d91651d203e47f6db8f1d660263c6c0015d5e"
+          "sha256": "49952a38aad5c8ee0d21a7cb09a8eeaccddee5be8d7bcc8cd318b142e4b595df"
         },
         {
-          "bytes": 7912,
+          "bytes": 7918,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2S2-C1.py",
-          "sha256": "14070abf79535cddbc1e693ff15c7585c47ffa9704a00758edd3a2dd19ba3da3"
+          "sha256": "358b68155b50a590f736da490808e6e9d17c9dcf6d6c3aad476a4b080c9d3b91"
         },
         {
-          "bytes": 36127,
+          "bytes": 36137,
           "format": "latex",
           "path": "magnetic-double/data/latex/2S2-C1.tex",
-          "sha256": "a6bd7bb3d45ba4b15aa0660bf4feeadd382826cc60532a2ee4757511cf5ea26e"
+          "sha256": "3a5a82d674e3473034c2bdd20d898cb7403c36d17153fd6eae2b6d5766e4ded0"
         },
         {
-          "bytes": 327421,
+          "bytes": 327415,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2S2-C1.pdf",
-          "sha256": "19ff15031c1236f6d4d94d3f581ba8a921fec91beb695404f1c20275a64a5791"
+          "sha256": "e478b144409af509b9985d2bd9bac9b86374412776441470fed878d45b73425c"
         }
       ],
       "requires": [
@@ -51342,40 +51342,40 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 225367,
+          "bytes": 225470,
           "format": "json",
           "path": "magnetic-double/data/json/2SO3-1p.json",
-          "sha256": "c3583e765288dd5f081548917d395f623edcaf882938a4c27a35e20f0b58879e"
+          "sha256": "54d7200afca673c7ef60957418e33e4b6e1c1fa55bb7b4ed34d3c8c53aa9fc97"
         },
         {
-          "bytes": 173476,
+          "bytes": 173561,
           "format": "gap",
           "path": "magnetic-double/data/gap/2SO3-1p.g",
-          "sha256": "1c2da8775edf1a3d6d86340eb64ebd06380f9a05788b2f90422a34f8bbf8201b"
+          "sha256": "9b3e055e802800874056cc19e606ec1abc125d8e890e4f4fabefa64644927f43"
         },
         {
-          "bytes": 156102,
+          "bytes": 156176,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2SO3-1p.wl",
-          "sha256": "9c3db43ddcd7291799968383402e9a17257fbedf39c26945ec9aab2b9f915e56"
+          "sha256": "e0113385c354855c6542d5a65f8571beb9082b99141d62b8f28374e66453fb21"
         },
         {
-          "bytes": 164847,
+          "bytes": 164917,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2SO3-1p.py",
-          "sha256": "3fa596918eb9173c912cf349db0a28b8be54a7ccc7d8d07741f42e55de0df402"
+          "sha256": "4eb3227f1cda8f0d9b719237d0a18b57cc36d1ba3fc957b821e0ac2820b55d1a"
         },
         {
-          "bytes": 34707,
+          "bytes": 34776,
           "format": "latex",
           "path": "magnetic-double/data/latex/2SO3-1p.tex",
-          "sha256": "e660f775c481ef6998c79145c648c17f379964ac5c5dc41d07e935203792e013"
+          "sha256": "50285b8ef7421de3436c5bfe20cc7f2d2a77ff75726a96e2bffd0ce834a20788"
         },
         {
-          "bytes": 313004,
+          "bytes": 313185,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2SO3-1p.pdf",
-          "sha256": "215add20f0f588f9975715da1f804358fa0ec1e213dc862268602345ebb56606"
+          "sha256": "9d6cd5d155dcf7be4f60335f5c5dd0d2e46cfc544779d52a6fc874ee144c7c97"
         }
       ],
       "requires": [
@@ -51477,47 +51477,47 @@
         "magnetic/SO3-1p"
       ],
       "stem": "2SO3-1p",
-      "symbol": "2SO(3)1'",
+      "symbol": "SU(2)1'",
       "type": "I"
     },
     {
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 263050,
+          "bytes": 263167,
           "format": "json",
           "path": "magnetic-double/data/json/2O3-1p.json",
-          "sha256": "9391e4387e7d3b6844905e8c09c30b7a0e95e78b3ca9b1a47eeed67f5877a6c9"
+          "sha256": "78e46f42757c78d3f32a9b484a2206350639398f0afcff2b4a7ff7ae9dee38eb"
         },
         {
-          "bytes": 203323,
+          "bytes": 203426,
           "format": "gap",
           "path": "magnetic-double/data/gap/2O3-1p.g",
-          "sha256": "d2f6701f4977b47c54e3d8c13efbcbbb3136dc205031135a159f531e2b95826d"
+          "sha256": "51b9b5f19a4405bc5dacbccfd209fbad5b229b6ec7f81683daec384d3bbbb732"
         },
         {
-          "bytes": 183302,
+          "bytes": 183394,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2O3-1p.wl",
-          "sha256": "02d2b5e2b01c236cb0ad8a73e292c1c4080dd45b0738d54eb85d5abfe631e2fd"
+          "sha256": "c4418d126303f0cf9685be1e6cf58fca0aef7a2eead01d642cb345eddf322d09"
         },
         {
-          "bytes": 193695,
+          "bytes": 193783,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2O3-1p.py",
-          "sha256": "027c53bf3b72d678626c32b8159e551b51fdfc984a6157e6f9c2ac239379a244"
+          "sha256": "0a304c755d2373520b9d25b62317604b4c7b1ad6dc5f87e5b072948f04adb8c4"
         },
         {
-          "bytes": 60097,
+          "bytes": 60225,
           "format": "latex",
           "path": "magnetic-double/data/latex/2O3-1p.tex",
-          "sha256": "7b3ecb24a484252c2f42a3eda1bec232ef2b3cbd3e032413ca5be1a8968fd6f1"
+          "sha256": "d8c6668b9cb999546b798d180454f1dc02b9b4220c2df4f2e782b26d902a2c0e"
         },
         {
-          "bytes": 334811,
+          "bytes": 334768,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2O3-1p.pdf",
-          "sha256": "ca36a35b7659f9fd964af0be6414785152f839aa6f9bc6d8e835577366112762"
+          "sha256": "a1814059194b1272978291342422953fde4e2099c074524bb76da683b30db7b2"
         }
       ],
       "requires": [
@@ -51929,47 +51929,47 @@
         "magnetic/O3-1p"
       ],
       "stem": "2O3-1p",
-      "symbol": "2O(3)1'",
+      "symbol": "Pin^-(3)1'",
       "type": "II"
     },
     {
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 229262,
+          "bytes": 229381,
           "format": "json",
           "path": "magnetic-double/data/json/2O3-SO3.json",
-          "sha256": "7c87db42e4028ea6f3ee1dfefdc7a88df3717405b0c7bb848fc2d9ccd8433715"
+          "sha256": "4844c98a4d5837e428ce1c688d81f1fadfc85686c04c422709bae81af4860157"
         },
         {
-          "bytes": 176809,
+          "bytes": 176914,
           "format": "gap",
           "path": "magnetic-double/data/gap/2O3-SO3.g",
-          "sha256": "7d148388ce614f630c825bc421f93337293ba3d7720747c38bbdcdc9e2594a62"
+          "sha256": "0db7e5a8221970b99510a275d80a67df633d3ea17674a8aaec222aed49a31683"
         },
         {
-          "bytes": 159143,
+          "bytes": 159237,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2O3-SO3.wl",
-          "sha256": "c304024382f35caba3b6abb0fc12ac288f52382378343431af3a86e52461116c"
+          "sha256": "8a61f2758755d304d356e163289dac1decffd01f89ecf7621139b35c2daed3f7"
         },
         {
-          "bytes": 168328,
+          "bytes": 168418,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2O3-SO3.py",
-          "sha256": "4df01ce9f109a6efe34935ffdd990028fabb9a775be39c470bc5dd0dbafeeb61"
+          "sha256": "61bf8f6d5e4d8496aa89e1d30f8074fa65f11b8ab7547637f82c0077efeb5792"
         },
         {
-          "bytes": 40925,
+          "bytes": 41103,
           "format": "latex",
           "path": "magnetic-double/data/latex/2O3-SO3.tex",
-          "sha256": "5c66e7827d735bdd50386dd25ba45e27f22d13765e8259dd6e0225fcf0ef44a1"
+          "sha256": "304a4af3847d22a0b05412a81051bba33d2793819624a667dbff2abdb7ad6a56"
         },
         {
-          "bytes": 327375,
+          "bytes": 327687,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2O3-SO3.pdf",
-          "sha256": "65a20f0ff41340406afc5745c26791f6fe19c23b7672802ed540129a63408987"
+          "sha256": "c7c6ad3a4f96cb7d391a915ee73d59a9bb08a8dee84f5ee2a2ac830c8eb571be"
         }
       ],
       "requires": [
@@ -52087,7 +52087,7 @@
         "magnetic/O3-SO3"
       ],
       "stem": "2O3-SO3",
-      "symbol": "2O(3)(SO(3))",
+      "symbol": "Pin^-(3)(SU(2))",
       "type": "II"
     }
   ],

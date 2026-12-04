@@ -3122,7 +3122,7 @@
       "id": "2SO3-1p",
       "kind": "preimage",
       "magnetic_type": "II",
-      "symbol": "2SO(3)1'"
+      "symbol": "SU(2)1'"
     },
     {
       "G": "Pinminus3",
@@ -3131,7 +3131,7 @@
       "id": "2O3-1p",
       "kind": "preimage",
       "magnetic_type": "II",
-      "symbol": "2O(3)1'"
+      "symbol": "Pin^-(3)1'"
     },
     {
       "G": "Pinminus3",
@@ -3141,7 +3141,7 @@
       "id": "2O3-SO3",
       "kind": "preimage",
       "magnetic_type": "III",
-      "symbol": "2O(3)(SO(3))"
+      "symbol": "Pin^-(3)(SU(2))"
     }
   ],
   "schema": "point-group-atlas/magnetic-double/groups/1"

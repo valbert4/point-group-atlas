@@ -1,4 +1,4 @@
-# 2O3-SO3 (2O(3)(SO(3))): data/json/2O3-SO3.json as a GAP record.
+# 2O3-SO3 (Pin^-(3)(SU(2))): data/json/2O3-SO3.json as a GAP record.
 # Matrices of elements act on row vectors, a product of elements applies its left factor first, and a corepresentation is written in the order of operators (CONVENTIONS.md, sections 4.3 and 42.2).
 o3md := rec(
   ("antiunitary_components") := [
@@ -11,7 +11,7 @@ o3md := rec(
   ("class_space") := "double/SU2#/character_functions/class_space",
   ("clebsch_gordan") := rec(
     ("corepresentations") := [ "D", "Dhalf" ],
-    ("group") := "2O(3)(SO(3))",
+    ("group") := "Pin^-(3)(SU(2))",
     ("kind") := "table",
     ("products") := [
       rec(
@@ -2710,6 +2710,7 @@ o3md := rec(
     ("G") := "double/Pinminus3#",
     ("H") := "double/SU2#",
     ("abstract_type") := "SU(2) o Z_4",
+    ("alternative_names") := [ rec( ("source") := fail, ("symbol") := "2O(3)(SO(3))" ) ],
     ("centralizer") := rec(
       ("normalizer_index") := rec( ("reason") := "continuous-group", ("value") := fail ),
       ("symbol") := "2C_i1'"
@@ -2718,9 +2719,9 @@ o3md := rec(
     ("gap_smallgroup_id") := "double/Pinminus3#/group/gap_smallgroup_id",
     ("hermann_mauguin") := "^dinfinfm'",
     ("magnetic_type") := "III",
-    ("normalizer") := rec( ("index") := 2, ("symbol") := "2O(3)1'" ),
+    ("normalizer") := rec( ("index") := 2, ("symbol") := "Pin^-(3)1'" ),
     ("subgroup") := "double/Pinminus3#/subgroup_classes/continuous/5",
-    ("symbol") := "2O(3)(SO(3))"
+    ("symbol") := "Pin^-(3)(SU(2))"
   ),
   ("level_operators") := [
     rec(
@@ -2786,7 +2787,7 @@ o3md := rec(
         rec( ("corepresentation") := "Dhalf", ("index") := 13/2, ("multiplicity") := 1 )
       ]
     ],
-    ("rule") := "D^(J,p) | 2O(3)(SO(3)) = D^(J)   [independent of p]",
+    ("rule") := "D^(J,p) | Pin^-(3)(SU(2)) = D^(J)   [independent of p]",
     ("twoJ_max") := 13,
     ("u") := [
       [

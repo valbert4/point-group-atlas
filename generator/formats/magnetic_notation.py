@@ -199,6 +199,9 @@ REPLACE = {"function.timereversal": {"glyph": r"\varTheta", "forms": (r"\varThet
                                        "conv:32.1")},
            # the angle of a character of a corepresentation, in a document without a class space
            "angle.phi": {"defined": ("part:class_space", "part:character_table", "conv:0.2")},
+           # SU(2) of section 19, also in the symbols SU(2)1' and Pin^-(3)(SU(2)) of the preimages of
+           # SO(3)1' and O(3)(SO(3)) in volume IV, which the field preimage names (section 30.4)
+           "group.su2": {"defined": ("conv:19", "conv:30.4")},
            # the variable of the generating function of the cubes (section 37.4)
            "index.generating.variable": {"defined": ("e:gf", "part:subduction",
                                                      "part:symmetrized_powers", "conv:14")},
@@ -260,7 +263,7 @@ USED = (
     "group.schoenflies.th", "group.schoenflies.td", "group.schoenflies.o", "group.schoenflies.oh",
     "group.schoenflies.i", "group.schoenflies.ih", "group.schoenflies.cinf",
     "group.schoenflies.cinfh", "group.schoenflies.cinfv", "group.schoenflies.dinf",
-    "group.schoenflies.dinfh", "group.so3", "group.o3", "element.identity", "element.inversion",
+    "group.schoenflies.dinfh", "group.so3", "group.o3", "group.su2", "element.identity", "element.inversion",
     "class.size", "element.inversion.class", "element.rotation", "element.rotation.binary",
     "element.rotation.axis", "element.rotation.z", "element.binary.angle", "class.rotation.angle",
     "element.rotoreflection", "element.mirror.h", "element.mirror.v", "element.mirror.d",

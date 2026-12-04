@@ -32,6 +32,8 @@ MAGNETIC_CONVENTIONS_ENTRY = "Conventions of the magnetic point groups"
 # The contents as a table (table_contents): one column per point group G, COLUMNS to a band, GAP between two columns
 # and BAND_GAP between two bands of a block.
 COLUMNS, GAP, BAND_GAP = 6, "5pt", "4pt"
+# The least space between the symbol of a cell of the contents and its first sheet, where the two fill the cell.
+FIT_GAP = "3pt"
 # A link of a Magnetic document to another beside it, and to a document of Rotation.
 MAGNETIC_LINK = re.compile(r"\\href\{([\w-]+)\.pdf\}")
 ROTATION_LINK = DV.ROTATION_LINK
@@ -74,10 +76,17 @@ def table_contents(columns=COLUMNS, gap=GAP, band_gap=BAND_GAP):
     where the column's point group has fewer documents than the line's sub-row (an empty \parbox would have no width
     and move the cells after it to the left), so each column keeps its place on every line.  A cell is that of
     double_volume.text_contents: the symbol and the first sheet (sans, small, the sheet at the right), a link to the
-    document, `gap` between two cells.  The lines of the conventions, the references and the index are set as in
+    document, `gap` between two cells.  A cell whose symbol and sheet, FIT_GAP apart, are wider than the box (the
+    symbol Pin^-(3)(SU(2)) of volume IV) is scaled down to the box's width, so that its sheet neither touches the
+    symbol nor reaches into the next cell.  The lines of the conventions, the references and the index are set as in
     Rotation's contents."""
     return r"""\makeatletter
 \newcommand\docgroup[1]{}
+\newsavebox\vol@fitbox
+\newcommand\vol@fit[2]{\sbox\vol@fitbox{\sffamily\small #1\hspace{FITGAP}#2}%
+  \ifdim\wd\vol@fitbox>\dimexpr\textwidth/COLUMNS-GAP\relax
+    \resizebox{\dimexpr\textwidth/COLUMNS-GAP\relax}{!}{\usebox\vol@fitbox}%
+  \else\makebox[\dimexpr\textwidth/COLUMNS-GAP\relax]{\sffamily\small #1\hfill #2}\fi}
 \newcount\vol@col \newcount\vol@row \newcount\vol@depth \newcount\vol@i \newcount\vol@j
 \newif\ifvol@firstband
 \def\vol@group{}\def\vol@nextgroup{}
@@ -88,7 +97,7 @@ def table_contents(columns=COLUMNS, gap=GAP, band_gap=BAND_GAP):
   \fi
   \advance\vol@row by 1\relax
   \expandafter\def\csname vol@c@\the\vol@col @\the\vol@row\endcsname{%
-    \hyperlink{#3}{\makebox[\dimexpr\textwidth/COLUMNS-GAP\relax]{\sffamily\small #1\hfill #2}}}%
+    \hyperlink{#3}{\vol@fit{#1}{#2}}}%
   \ifnum\vol@row>\vol@depth\relax\vol@depth=\vol@row\relax\fi
   \ignorespaces}
 \newcommand\vol@band{%
@@ -124,7 +133,8 @@ def table_contents(columns=COLUMNS, gap=GAP, band_gap=BAND_GAP):
   \def\contentsline##1##2##3##4{\def\vol@type{##1}\ifx\vol@type\vol@document
     \vol@entry{##2}{##3}{##4}\fi}%
   \@input{\jobname.toc}\vol@band\par\penalty-10000 }}
-\makeatother""".replace("BANDGAP", band_gap).replace("COLUMNS", str(columns)).replace("GAP", gap)
+\makeatother""".replace("BANDGAP", band_gap).replace("FITGAP", FIT_GAP).replace("COLUMNS", str(columns)).replace(
+        "GAP", gap)
 
 
 def point_group(stem):

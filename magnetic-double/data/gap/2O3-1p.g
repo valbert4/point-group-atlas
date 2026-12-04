@@ -1,4 +1,4 @@
-# 2O3-1p (2O(3)1'): data/json/2O3-1p.json as a GAP record.
+# 2O3-1p (Pin^-(3)1'): data/json/2O3-1p.json as a GAP record.
 # Matrices of elements act on row vectors, a product of elements applies its left factor first, and a corepresentation is written in the order of operators (CONVENTIONS.md, sections 4.3 and 42.2).
 o3md := rec(
   ("antiunitary_components") := [
@@ -16,7 +16,7 @@ o3md := rec(
   ("class_space") := "double/Pinminus3#/character_functions/class_space",
   ("clebsch_gordan") := rec(
     ("corepresentations") := [ "Dg", "Dhalfg" ],
-    ("group") := "2O(3)1'",
+    ("group") := "Pin^-(3)1'",
     ("kind") := "table",
     ("products") := [
       rec(
@@ -2608,7 +2608,7 @@ o3md := rec(
     ("rules") := [
       "D^(J1) (x) D^(j2) = sum_{j=|J1-j2|}^{J1+j2} D^(j) and D^(j1) (x) D^(j2) = sum_{J=|j1-j2|}^{j1+j2} D^(J), each once; the table lists the blocks of volume II's SU(2) table with a spinor factor, j1 <= j2 <= 10, in its order (the field clebsch_gordan of volume II's record SU2, one file per 2j1)",
       "every coupling is volume II's Condon-Shortley block C with the phase 1 when the integer J among j1, j2 and j is even and i when it is odd: <j1 -m1 j2 -m2 | j -M> = (-1)^(j1+j2-j) <j1 m1 j2 m2 | j M> gives (N1 (x) N2) C = (-1)^J C N, N = (-1)^(j+m) on the spinor kets (U_Theta, CONVENTIONS.md 41.1) and (-1)^m on the vector kets, in the row of m and the column of -m",
-      "2O(3)1' only: the coefficients do not depend on the parities; the table lists the blocks of SU(2), whose labels carry no parity, and c has the parity p1 p2"
+      "Pin^-(3)1' only: the coefficients do not depend on the parities; the table lists the blocks of SU(2), whose labels carry no parity, and c has the parity p1 p2"
     ],
     ("twoJ_max_tabulated") := 20
   ),
@@ -2816,6 +2816,7 @@ o3md := rec(
   ("group") := rec(
     ("G") := "double/Pinminus3#",
     ("abstract_type") := "SU(2) o Z_4 x Z_2",
+    ("alternative_names") := [ rec( ("source") := fail, ("symbol") := "2O(3)1'" ) ],
     ("centralizer") := rec(
       ("normalizer_index") := rec( ("reason") := "continuous-group", ("value") := fail ),
       ("symbol") := "2C_i1'"
@@ -2824,8 +2825,8 @@ o3md := rec(
     ("gap_smallgroup_id") := "double/Pinminus3#/group/gap_smallgroup_id",
     ("hermann_mauguin") := "^dinfinfm1'",
     ("magnetic_type") := "II",
-    ("normalizer") := rec( ("index") := 1, ("symbol") := "2O(3)1'" ),
-    ("symbol") := "2O(3)1'"
+    ("normalizer") := rec( ("index") := 1, ("symbol") := "Pin^-(3)1'" ),
+    ("symbol") := "Pin^-(3)1'"
   ),
   ("schema") := "point-group-atlas/magnetic-double/group-continuous/1",
   ("subduction_corepresentations") := rec(
@@ -2852,7 +2853,7 @@ o3md := rec(
         rec( ("corepresentation") := "Dhalfg", ("index") := 13/2, ("multiplicity") := 1 )
       ]
     ],
-    ("rule") := "D^(J,p) | 2O(3)1' = D^(J,p)",
+    ("rule") := "D^(J,p) | Pin^-(3)1' = D^(J,p)",
     ("twoJ_max") := 13,
     ("u") := [
       [
