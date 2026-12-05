@@ -358,6 +358,7 @@ MAGNETIC_MAP_PATHS = {
     "$.subduction_corepresentations.g[]",
     "$.subduction_corepresentations.u[]",
     "$.invariants.two_vectors.polynomials[].basis[]",
+    "$.vector_series[].bivariate[].counts",
 }
 MAGNETIC_SECTIONS = [
     ("$", "30"),
@@ -383,6 +384,8 @@ MAGNETIC_SECTIONS = [
     ("$.clebsch_gordan", "38"),
     ("$.subgroup_lattice", "36"),
     ("$.invariants", "35.1"),
+    ("$.level_couplings", "35.2"),
+    ("$.vector_series", "35.2"),
 ]
 MAGNETIC_CONTINUOUS_MAP_PATHS = {
     "$.corepresentation_table.characters[]",
@@ -424,6 +427,7 @@ MAGNETIC_TAGS = {"group": names.MAGNETIC_RECORD_TAG,
 MAGNETIC_DOUBLE_MAP_PATHS = {
     "$.subduction_corepresentations.g[]",
     "$.subduction_corepresentations.u[]",
+    "$.vector_series[].bivariate[].counts",
 }
 MAGNETIC_DOUBLE_SECTIONS = [
     ("$", "40"),
@@ -446,6 +450,8 @@ MAGNETIC_DOUBLE_SECTIONS = [
     ("$.vector_products", "46"),
     ("$.clebsch_gordan", "46"),
     ("$.subgroup_lattice", "48"),
+    ("$.level_couplings", "45.2"),
+    ("$.vector_series", "45.2"),
 ]
 MAGNETIC_DOUBLE_SECTION_SECTIONS = [
     ("$", "47"),
@@ -559,6 +565,13 @@ FILE_FORMATS = {
                                     "the PDFs", "40.6", {"$.documents", "$.documents.*"}),
     "magnetic-double/groups": ("Point Group Atlas list of the magnetic double point groups of the "
                                "records", "40.6", {"$.aliases"}),
+    "magnetic/level-couplings": ("Point Group Atlas couplings of the levels of a magnetic point group", "35.2",
+                                 {"$.levels[].rows.%s.couplings[][].c" % k for k in
+                                  ("electric", "electric-toroidal", "magnetic-toroidal", "magnetic")}),
+    "magnetic-double/level-couplings": ("Point Group Atlas couplings of the spinor levels of a magnetic double point "
+                                        "group", "45.2",
+                                        {"$.levels[].rows.%s.couplings[][].c" % k for k in
+                                         ("electric", "electric-toroidal", "magnetic-toroidal", "magnetic")}),
 }
 
 

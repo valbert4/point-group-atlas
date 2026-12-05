@@ -33,6 +33,7 @@ from . import geometry as GE
 from . import groups_file
 from . import hm as HM
 from . import invariants as INV
+from . import level_couplings as LC
 from . import lattice as LA
 from . import point as PT
 from . import tensors as TE
@@ -220,6 +221,8 @@ def record(stem):
                                       for k, s in img.items()}}
     doc["subgroup_lattice"] = LA.subgroup_lattice(M)
     doc["invariants"] = invariants(M, img)
+    # the couplings of the levels (section 35.2): level_couplings and vector_series, and the record's file of tensors
+    LC.add_to_record(CATALOGUE, stem, doc)
     return doc
 
 

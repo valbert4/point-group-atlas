@@ -672,6 +672,207 @@ o3md = {
         'normalizer': {'index': 4, 'symbol': "2D_10h1'"},
         'symbol': '2D_5h(D_5)'
     },
+    'level_couplings': {
+        'file': 'data/level_couplings/2D5h-D5.json.gz',
+        'levels': [
+            {
+                'case': 'a',
+                'dimension': 2,
+                'kramers': False,
+                'level': 'E1h',
+                'operators': {
+                    'terms': [
+                        {'irrep': 'A1p', 'multiplicity': 1},
+                        {'irrep': 'E1p', 'multiplicity': 1},
+                        {'irrep': 'A2pp', 'multiplicity': 1}
+                    ]
+                },
+                'properties': {
+                    'dipolar': 3,
+                    'first_rank_splitting': {'even': 1, 'odd': 1},
+                    'g_matrix_rank': 3,
+                    'octupolar': 0,
+                    'operator_span': 3,
+                    'splits_first_order': {
+                        'electric': [1],
+                        'electric-toroidal': [2],
+                        'magnetic': [1],
+                        'magnetic-toroidal': [2]
+                    }
+                },
+                'rows': {
+                    'electric': {'count': [1, 2, 1, 2, 2]},
+                    'electric-toroidal': {'count': [0, 0, 1, 0, 1]},
+                    'magnetic': {'count': [1, 2, 1, 2, 2]},
+                    'magnetic-toroidal': {'count': [0, 0, 1, 0, 1]}
+                },
+                'series': {
+                    'electric': {'denominator': [2, 5], 'numerator': [1, 2, 0, 0, 1]},
+                    'electric-toroidal': {'denominator': [2, 5], 'numerator': [0, 0, 1, 0, 0, 2, 1]},
+                    'magnetic': {'denominator': [2, 5], 'numerator': [1, 2, 0, 0, 1]},
+                    'magnetic-toroidal': {'denominator': [2, 5], 'numerator': [0, 0, 1, 0, 0, 2, 1]}
+                }
+            },
+            {
+                'case': 'a',
+                'dimension': 2,
+                'kramers': False,
+                'level': 'E3h',
+                'operators': {
+                    'terms': [
+                        {'irrep': 'A1p', 'multiplicity': 1},
+                        {'irrep': 'E2p', 'multiplicity': 1},
+                        {'irrep': 'A2pp', 'multiplicity': 1}
+                    ]
+                },
+                'properties': {
+                    'dipolar': 1,
+                    'first_rank_splitting': {'even': 1, 'odd': 1},
+                    'g_matrix_rank': 1,
+                    'octupolar': 2,
+                    'operator_span': 1,
+                    'splits_first_order': {'electric': [1, 2], 'magnetic': [1, 2]}
+                },
+                'rows': {
+                    'electric': {'count': [1, 1, 2, 2, 2]},
+                    'electric-toroidal': {'count': [0, 0, 0, 1, 1]},
+                    'magnetic': {'count': [1, 1, 2, 2, 2]},
+                    'magnetic-toroidal': {'count': [0, 0, 0, 1, 1]}
+                },
+                'series': {
+                    'electric': {'denominator': [1, 5], 'numerator': [1, 0, 1]},
+                    'electric-toroidal': {'denominator': [1, 5], 'numerator': [0, 0, 0, 1, 0, 1]},
+                    'magnetic': {'denominator': [1, 5], 'numerator': [1, 0, 1]},
+                    'magnetic-toroidal': {'denominator': [1, 5], 'numerator': [0, 0, 0, 1, 0, 1]}
+                }
+            },
+            {
+                'case': 'a',
+                'dimension': 1,
+                'kramers': False,
+                'level': '1E5h',
+                'operators': {'terms': [{'irrep': 'A1p', 'multiplicity': 1}]},
+                'properties': {
+                    'first_rank_splitting': {},
+                    'g_matrix_rank': 0,
+                    'operator_span': 0,
+                    'splits_first_order': {}
+                },
+                'rows': {
+                    'electric': {'count': [1, 0, 1, 0, 1]},
+                    'electric-toroidal': {'count': [0, 0, 0, 0, 0]},
+                    'magnetic': {'count': [1, 0, 1, 0, 1]},
+                    'magnetic-toroidal': {'count': [0, 0, 0, 0, 0]}
+                },
+                'series': {
+                    'electric': {'denominator': [2, 5], 'numerator': [1]},
+                    'electric-toroidal': {'denominator': [2, 5], 'numerator': [0, 0, 0, 0, 0, 0, 1]},
+                    'magnetic': {'denominator': [2, 5], 'numerator': [1]},
+                    'magnetic-toroidal': {'denominator': [2, 5], 'numerator': [0, 0, 0, 0, 0, 0, 1]}
+                }
+            },
+            {
+                'case': 'a',
+                'dimension': 1,
+                'kramers': False,
+                'level': '2E5h',
+                'operators': {'terms': [{'irrep': 'A1p', 'multiplicity': 1}]},
+                'properties': {
+                    'first_rank_splitting': {},
+                    'g_matrix_rank': 0,
+                    'operator_span': 0,
+                    'splits_first_order': {}
+                },
+                'rows': {
+                    'electric': {'count': [1, 0, 1, 0, 1]},
+                    'electric-toroidal': {'count': [0, 0, 0, 0, 0]},
+                    'magnetic': {'count': [1, 0, 1, 0, 1]},
+                    'magnetic-toroidal': {'count': [0, 0, 0, 0, 0]}
+                },
+                'series': {
+                    'electric': {'denominator': [2, 5], 'numerator': [1]},
+                    'electric-toroidal': {'denominator': [2, 5], 'numerator': [0, 0, 0, 0, 0, 0, 1]},
+                    'magnetic': {'denominator': [2, 5], 'numerator': [1]},
+                    'magnetic-toroidal': {'denominator': [2, 5], 'numerator': [0, 0, 0, 0, 0, 0, 1]}
+                }
+            },
+            {
+                'dimension': 2,
+                'kramers': False,
+                'level': 'D(1/2)',
+                'operators': {
+                    'terms': [
+                        {'irrep': 'A1p', 'multiplicity': 1},
+                        {'irrep': 'E1p', 'multiplicity': 1},
+                        {'irrep': 'A2pp', 'multiplicity': 1}
+                    ]
+                },
+                'properties': {
+                    'dipolar': 3,
+                    'first_rank_splitting': {'even': 1, 'odd': 1},
+                    'g_matrix_rank': 3,
+                    'octupolar': 0,
+                    'operator_span': 3,
+                    'splits_first_order': {
+                        'electric': [1],
+                        'electric-toroidal': [2],
+                        'magnetic': [1],
+                        'magnetic-toroidal': [2]
+                    }
+                },
+                'rows': {
+                    'electric': {'count': [1, 2, 1, 2, 2]},
+                    'electric-toroidal': {'count': [0, 0, 1, 0, 1]},
+                    'magnetic': {'count': [1, 2, 1, 2, 2]},
+                    'magnetic-toroidal': {'count': [0, 0, 1, 0, 1]}
+                },
+                'series': {
+                    'electric': {'denominator': [2, 5], 'numerator': [1, 2, 0, 0, 1]},
+                    'electric-toroidal': {'denominator': [2, 5], 'numerator': [0, 0, 1, 0, 0, 2, 1]},
+                    'magnetic': {'denominator': [2, 5], 'numerator': [1, 2, 0, 0, 1]},
+                    'magnetic-toroidal': {'denominator': [2, 5], 'numerator': [0, 0, 1, 0, 0, 2, 1]}
+                }
+            },
+            {
+                'dimension': 4,
+                'kramers': False,
+                'level': 'D(3/2)',
+                'operators': {
+                    'terms': [
+                        {'irrep': 'A1p', 'multiplicity': 2},
+                        {'irrep': 'E1p', 'multiplicity': 2},
+                        {'irrep': 'E2p', 'multiplicity': 2},
+                        {'irrep': 'A2pp', 'multiplicity': 2},
+                        {'irrep': 'E1pp', 'multiplicity': 1},
+                        {'irrep': 'E2pp', 'multiplicity': 1}
+                    ]
+                },
+                'properties': {
+                    'first_rank_splitting': {'even': 0, 'odd': 0},
+                    'g_matrix_rank': 3,
+                    'operator_span': 6,
+                    'splits_first_order': {
+                        'electric': [0, 1, 2],
+                        'electric-toroidal': [1, 2],
+                        'magnetic': [0, 1, 2],
+                        'magnetic-toroidal': [1, 2]
+                    }
+                },
+                'rows': {
+                    'electric': {'count': [2, 4, 5, 7, 8]},
+                    'electric-toroidal': {'count': [0, 1, 3, 4, 6]},
+                    'magnetic': {'count': [2, 4, 5, 7, 8]},
+                    'magnetic-toroidal': {'count': [0, 1, 3, 4, 6]}
+                },
+                'series': {
+                    'electric': {'denominator': [1, 5], 'numerator': [2, 2, 1, 2, 1]},
+                    'electric-toroidal': {'denominator': [1, 5], 'numerator': [0, 1, 2, 1, 2, 2]},
+                    'magnetic': {'denominator': [1, 5], 'numerator': [2, 2, 1, 2, 1]},
+                    'magnetic-toroidal': {'denominator': [1, 5], 'numerator': [0, 1, 2, 1, 2, 2]}
+                }
+            }
+        ]
+    },
     'level_operators': [
         {
             'corepresentation': 'E1h',
@@ -1011,5 +1212,169 @@ o3md = {
     ],
     'unitary_irreps': 'double/2D5#/character_table/irreps',
     'vector_corepresentations': 'magnetic/D5h-D5#/corepresentations',
-    'vector_products': 'magnetic/D5h-D5#/fusion'
+    'vector_products': 'magnetic/D5h-D5#/fusion',
+    'vector_series': [
+        {
+            'bivariate': [
+                {
+                    'counts': {'1,1': 2, '1,2': 7, '1,3': 5, '2,1': 7, '2,2': 7, '3,1': 5},
+                    'vectors': ['axial_odd', 'polar_even']
+                },
+                {
+                    'counts': {'1,1': 2, '1,2': 7, '1,3': 5, '2,1': 7, '2,2': 7, '3,1': 5},
+                    'vectors': ['axial_odd', 'axial_odd']
+                },
+                {
+                    'counts': {'1,1': 3, '1,2': 1, '1,3': 7, '2,1': 7, '2,2': 7, '3,1': 7},
+                    'vectors': ['polar_odd', 'axial_odd']
+                },
+                {
+                    'counts': {'1,1': 3, '1,2': 7, '1,3': 7, '2,1': 1, '2,2': 7, '3,1': 7},
+                    'vectors': ['polar_even', 'polar_odd']
+                }
+            ],
+            'level': 'E1h',
+            'series': {
+                'axial_even': {'denominator': [2, 2, 10], 'numerator': [1, 0, 0, 0, 1, 2, 2, 1, 0, 0, 0, 1]},
+                'axial_odd': {'denominator': [2, 2, 5], 'numerator': [1, 2, 0, 0, 1]},
+                'polar_even': {'denominator': [2, 2, 5], 'numerator': [1, 2, 0, 0, 1]},
+                'polar_odd': {'denominator': [2, 2, 10], 'numerator': [1, 0, 0, 0, 1, 2, 2, 1, 0, 0, 0, 1]}
+            }
+        },
+        {
+            'bivariate': [
+                {
+                    'counts': {'1,1': 3, '1,2': 4, '1,3': 8, '2,1': 4, '2,2': 11, '3,1': 8},
+                    'vectors': ['axial_odd', 'polar_even']
+                },
+                {
+                    'counts': {'1,1': 3, '1,2': 4, '1,3': 8, '2,1': 4, '2,2': 11, '3,1': 8},
+                    'vectors': ['axial_odd', 'axial_odd']
+                },
+                {
+                    'counts': {'1,1': 1, '1,2': 3, '1,3': 4, '2,1': 4, '2,2': 11, '3,1': 4},
+                    'vectors': ['polar_odd', 'axial_odd']
+                },
+                {
+                    'counts': {'1,1': 1, '1,2': 4, '1,3': 4, '2,1': 3, '2,2': 11, '3,1': 4},
+                    'vectors': ['polar_even', 'polar_odd']
+                }
+            ],
+            'level': 'E3h',
+            'series': {
+                'axial_even': {'denominator': [2, 2, 10], 'numerator': [1, 0, 1, 1, 0, 1, 1, 0, 1, 1, 0, 1]},
+                'axial_odd': {'denominator': [1, 2, 5], 'numerator': [1, 0, 1]},
+                'polar_even': {'denominator': [1, 2, 5], 'numerator': [1, 0, 1]},
+                'polar_odd': {'denominator': [2, 2, 10], 'numerator': [1, 0, 1, 1, 0, 1, 1, 0, 1, 1, 0, 1]}
+            }
+        },
+        {
+            'bivariate': [
+                {
+                    'counts': {'1,1': 2, '1,2': 0, '1,3': 4, '2,1': 0, '2,2': 6, '3,1': 4},
+                    'vectors': ['axial_odd', 'polar_even']
+                },
+                {
+                    'counts': {'1,1': 2, '1,2': 0, '1,3': 4, '2,1': 0, '2,2': 6, '3,1': 4},
+                    'vectors': ['axial_odd', 'axial_odd']
+                },
+                {
+                    'counts': {'1,1': 0, '1,2': 1, '1,3': 0, '2,1': 0, '2,2': 6, '3,1': 0},
+                    'vectors': ['polar_odd', 'axial_odd']
+                },
+                {
+                    'counts': {'1,1': 0, '1,2': 0, '1,3': 0, '2,1': 1, '2,2': 6, '3,1': 0},
+                    'vectors': ['polar_even', 'polar_odd']
+                }
+            ],
+            'level': '1E5h',
+            'series': {
+                'axial_even': {'denominator': [2, 2, 10], 'numerator': [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]},
+                'axial_odd': {'denominator': [2, 2, 5], 'numerator': [1]},
+                'polar_even': {'denominator': [2, 2, 5], 'numerator': [1]},
+                'polar_odd': {'denominator': [2, 2, 10], 'numerator': [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]}
+            }
+        },
+        {
+            'bivariate': [
+                {
+                    'counts': {'1,1': 2, '1,2': 0, '1,3': 4, '2,1': 0, '2,2': 6, '3,1': 4},
+                    'vectors': ['axial_odd', 'polar_even']
+                },
+                {
+                    'counts': {'1,1': 2, '1,2': 0, '1,3': 4, '2,1': 0, '2,2': 6, '3,1': 4},
+                    'vectors': ['axial_odd', 'axial_odd']
+                },
+                {
+                    'counts': {'1,1': 0, '1,2': 1, '1,3': 0, '2,1': 0, '2,2': 6, '3,1': 0},
+                    'vectors': ['polar_odd', 'axial_odd']
+                },
+                {
+                    'counts': {'1,1': 0, '1,2': 0, '1,3': 0, '2,1': 1, '2,2': 6, '3,1': 0},
+                    'vectors': ['polar_even', 'polar_odd']
+                }
+            ],
+            'level': '2E5h',
+            'series': {
+                'axial_even': {'denominator': [2, 2, 10], 'numerator': [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]},
+                'axial_odd': {'denominator': [2, 2, 5], 'numerator': [1]},
+                'polar_even': {'denominator': [2, 2, 5], 'numerator': [1]},
+                'polar_odd': {'denominator': [2, 2, 10], 'numerator': [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]}
+            }
+        },
+        {
+            'bivariate': [
+                {
+                    'counts': {'1,1': 2, '1,2': 7, '1,3': 5, '2,1': 7, '2,2': 7, '3,1': 5},
+                    'vectors': ['axial_odd', 'polar_even']
+                },
+                {
+                    'counts': {'1,1': 2, '1,2': 7, '1,3': 5, '2,1': 7, '2,2': 7, '3,1': 5},
+                    'vectors': ['axial_odd', 'axial_odd']
+                },
+                {
+                    'counts': {'1,1': 3, '1,2': 1, '1,3': 7, '2,1': 7, '2,2': 7, '3,1': 7},
+                    'vectors': ['polar_odd', 'axial_odd']
+                },
+                {
+                    'counts': {'1,1': 3, '1,2': 7, '1,3': 7, '2,1': 1, '2,2': 7, '3,1': 7},
+                    'vectors': ['polar_even', 'polar_odd']
+                }
+            ],
+            'level': 'D(1/2)',
+            'series': {
+                'axial_even': {'denominator': [2, 2, 10], 'numerator': [1, 0, 0, 0, 1, 2, 2, 1, 0, 0, 0, 1]},
+                'axial_odd': {'denominator': [2, 2, 5], 'numerator': [1, 2, 0, 0, 1]},
+                'polar_even': {'denominator': [2, 2, 5], 'numerator': [1, 2, 0, 0, 1]},
+                'polar_odd': {'denominator': [2, 2, 10], 'numerator': [1, 0, 0, 0, 1, 2, 2, 1, 0, 0, 0, 1]}
+            }
+        },
+        {
+            'bivariate': [
+                {
+                    'counts': {'1,1': 8, '1,2': 18, '1,3': 25, '2,1': 18, '2,2': 32, '3,1': 25},
+                    'vectors': ['axial_odd', 'polar_even']
+                },
+                {
+                    'counts': {'1,1': 8, '1,2': 18, '1,3': 25, '2,1': 18, '2,2': 32, '3,1': 25},
+                    'vectors': ['axial_odd', 'axial_odd']
+                },
+                {
+                    'counts': {'1,1': 7, '1,2': 11, '1,3': 23, '2,1': 18, '2,2': 32, '3,1': 23},
+                    'vectors': ['polar_odd', 'axial_odd']
+                },
+                {
+                    'counts': {'1,1': 7, '1,2': 18, '1,3': 23, '2,1': 11, '2,2': 32, '3,1': 23},
+                    'vectors': ['polar_even', 'polar_odd']
+                }
+            ],
+            'level': 'D(3/2)',
+            'series': {
+                'axial_even': {'denominator': [2, 2, 10], 'numerator': [2, 1, 3, 3, 3, 4, 4, 3, 3, 3, 1, 2]},
+                'axial_odd': {'denominator': [1, 1, 5], 'numerator': [2, 0, 1, 1]},
+                'polar_even': {'denominator': [1, 1, 5], 'numerator': [2, 0, 1, 1]},
+                'polar_odd': {'denominator': [2, 2, 10], 'numerator': [2, 1, 3, 3, 3, 4, 4, 3, 3, 3, 1, 2]}
+            }
+        }
+    ]
 }

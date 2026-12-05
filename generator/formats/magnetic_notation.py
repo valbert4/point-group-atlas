@@ -19,7 +19,8 @@ SECTIONS = tuple("conventions|conv:%d|" % n for n in range(30, 40))
 # Rotation's registry gives another meaning hold too.
 PARTS = ("identification", "elements", "class_space", "irreps", "families", "character_table",
          "corep_matrices", "symmetrized_powers", "fusion", "clebsch_gordan", "subgroups",
-         "subduction", "level_operators", "subduction_o3", "time_odd", "multipoles", "invariants")
+         "subduction", "level_operators", "subduction_o3", "time_odd", "multipoles", "level_couplings",
+         "invariants")
 DOCUMENTS = tuple("*|%s|" % k for k in ("title",) + PARTS)
 LOCAL = SECTIONS + DOCUMENTS
 H = N.entry
@@ -127,6 +128,61 @@ MAGNETIC = (
     H("head.multipole.magnetic", "head", "magnetic",
       "the magnetic multipoles of a rank, by their number", "magnetic",
       defined=("part:multipoles", "conv:35.1")),
+    # the couplings of a level (section 35.2): the heads of the table of a document and the symbols of the section
+    H("head.coupling.level", "head", "level",
+      r"a level of the group: a corepresentation of dimension at least 2, or the restriction of $\irrJp{J}{p}$",
+      "level", defined=("part:level_couplings", "conv:35.2")),
+    H("head.coupling.electric", "head", "E",
+      "the couplings of a level to an electric quantity at the ranks 0 to 4, by their number", "E",
+      defined=("part:level_couplings", "conv:35.2")),
+    H("head.coupling.electric.toroidal", "head", "ET",
+      "the couplings of a level to an electric toroidal quantity at the ranks 0 to 4, by their number", "ET",
+      defined=("part:level_couplings", "conv:35.2")),
+    H("head.coupling.magnetic.toroidal", "head", "MT",
+      "the couplings of a level to a magnetic toroidal quantity at the ranks 0 to 4, by their number", "MT",
+      defined=("part:level_couplings", "conv:35.2")),
+    H("head.coupling.magnetic", "head", "M",
+      "the couplings of a level to a magnetic quantity at the ranks 0 to 4, by their number", "M",
+      defined=("part:level_couplings", "conv:35.2")),
+    H("head.coupling.span", "head", r"$\mathnormal{g}$ span",
+      "the operator span of a level, the dimension of the real span of the operators of its couplings of magnetic "
+      "rank 1", "span", defined=("part:level_couplings", "conv:35.2")),
+    H("head.coupling.rank", "head", r"$\mathnormal{g}$ rank",
+      r"the $\mathnormal{g}$-matrix rank of a level, the rank of a generic combination of its couplings of magnetic "
+      r"rank 1", "rank", defined=("part:level_couplings", "conv:35.2")),
+    S("index.g.letter", "index", r"\mathnormal{g}",
+      r"the letter of the $\mathnormal{g}$ span and the $\mathnormal{g}$ rank of a level, as in its "
+      r"$\mathnormal{g}$-matrix", r"\mathnormal{g}", scope=("*|level_couplings|",),
+      defined=("part:level_couplings", "conv:35.2"), index=True),
+    H("head.coupling.splits", "head", "splits",
+      "the kinds and the ranks up to 2 that split a level in first order, each kind by its letters and its ranks",
+      "splits", defined=("part:level_couplings", "conv:35.2")),
+    H("head.coupling.parity", "head", "even, odd",
+      "the least rank at which a quantity even or odd under time reversal splits a level", "even", "odd",
+      defined=("part:level_couplings", "conv:35.2")),
+    S("operator.coupling", "operator", "H",
+      r"a coupling of a level to a quantity, an invariant Hermitian operator", "H",
+      scope=("conventions|conv:35|",), defined="conv:35.2", index=True),
+    S("operator.quantity.component", "operator", r"T^{(J)}_{m}",
+      r"the spherical component $m$ of a quantity of rank $J$, which transforms as the ket "
+      r"$\bigl\lvert{}^{J}_{\,m}\bigr\rangle$", r"T^{(*)}_{*}",
+      scope=("conventions|conv:35|",), defined="conv:35.2", index=True),
+    S("index.coupling.coefficient", "index", r"c_{\mu\nu m}",
+      r"the coefficient of $\lvert\mu\rangle\langle\nu\rvert \otimes T^{(J)}_{m}$ in a coupling", r"c_{*}",
+      r"c_{*}^{*}", scope=("conventions|conv:35|",), defined="conv:35.2", index=True),
+    S("index.coupling.value", "index", r"e\sqrt{r}",
+      r"the stored value of a coefficient of a coupling, $e$ an exact value and $r = w/\mathcal{N}$, with $w$ its "
+      r"weight", "e", "r", "w", r"e_{*}", r"e_{*}^{*}", scope=("conventions|conv:35|",), defined="conv:35.2",
+      index=True),
+    S("local.coupling.operator", "local", "X",
+      r"an operator on the space of a level, or the sum of the products of the partners of two copies of a complex "
+      r"pair", "X", "X^{*}", r"X^{\dagger}", scope=("conventions|conv:35|",), defined="conv:35.2"),
+    S("local.coupling.partners", "local", r"A_{\mu}, B_{\mu}",
+      r"the partners of a copy of a corepresentation in the operators on a level and in a quantity", r"A_{*}",
+      r"B_{*}", r"B_{*}^{\dagger}", scope=("conventions|conv:35|",), defined="conv:35.2"),
+    S("local.coupling.rank", "local", "k",
+      r"the rank of a unit tensor operator on the space of a restriction", "k", scope=("conventions|conv:35|",),
+      defined="conv:35.2"),
     S("matrix.corep.n", "matrix", "N",
       r"the unitary matrix of the representative in the cases (a) and (b), with "
       r"$D^{\Lambda}(\elt{h})^{\top} N = N\, D^{\Lambda^{\elt{a}}}(\elt{h})^{\top}$",
@@ -177,7 +233,7 @@ MAGNETIC = (
       defined=("part:fusion", "part:clebsch_gordan", "conv:38")),
     S("matrix.corep.unitary", "matrix", "U",
       r"the unitary part of the matrix of the representative in a corepresentation, "
-      r"$\mathcal{D}(\elt{a}) = UK$, with $U_1$ and $U_2$ those of two factors", "U", "U_{#}",
+      r"$\mathcal{D}(\elt{a}) = UK$, with $U_1$ and $U_2$ those of two factors", "U", "U_{#}", "U^{*}", r"U^{\top}",
       scope=SECTIONS, index=True, defined="conv:38"),
     S("matrix.cg.first", "matrix", r"C_{\Lambda}",
       r"the first $d_{\Lambda}$ columns of a Clebsch–Gordan block $C$ of a corepresentation, "
@@ -191,7 +247,8 @@ MAGNETIC = (
 
 # Time reversal is written \varTheta, slanted as the elements of a group are, in every catalogue (the
 # record of Rotation's registry, section 7); this catalogue gives it its first use, section 30.1.
-REPLACE = {"function.timereversal": {"glyph": r"\varTheta", "forms": (r"\varTheta", r"\varTheta^{#}"),
+REPLACE = {"function.timereversal": {"glyph": r"\varTheta", "forms": (r"\varTheta", r"\varTheta^{#}",
+                                                                      r"\varTheta^{-#}"),
                                      "defined": ("conv:30.1",)},
            # an irrep of the unitary half H, whose irreps a document lists with their
            # corepresentations
@@ -281,7 +338,8 @@ USED = (
     "local.dummy.h", "local.dummy.n", "head.class", "head.irrep", "head.bilbao", "head.reality",
     "head.conjugate", "head.subgroup", "head.order", "head.conjugates", "head.normal",
     "head.index.family", "head.parity", "head.polynomial", "head.component", "head.element",
-    "head.family.irreps", "set.cell",
+    "head.family.irreps", "set.cell", "operator.real", "operator.imaginary", "index.partner.summed",
+    "matrix.operator", "matrix.rotation", "index.ketweight",
 )
 
 

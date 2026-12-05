@@ -146,6 +146,7 @@ record of $`\mathsf{M}`$.
 The files of this catalogue are in the folder `magnetic-double/`, laid out and written as in section 18:
 
 - `data/json/<2M>.json` and `data/json/<M>.json`: the records of the preimages and of the sections.
+- `data/level_couplings/<2M>.json.gz`: the couplings of the spinor levels of a finite preimage (section 45.2).
 - `data/gap/`, `data/wolfram/`, `data/sympy/`, `data/latex/` and `data/pdf/`: the records in the other formats, the
   literal of each GAP, Wolfram and SymPy file bound to `o3md`.
 - `data/magnetic_double_groups.json`: one entry for each record.
@@ -160,8 +161,8 @@ also has `G`, and in magnetic type III `H` and `node`, and an entry of a section
 each section over a group in a second setting to the record of its class, a section of the second class to the second
 class. Its `counts` give the records, the classes, the preimages of each magnetic type and the sections. The `schema`
 of a file is `"point-group-atlas/magnetic-double/<format>/1"`. Here `<format>` is `group` for the record of a finite
-preimage, `group-continuous` for that of a continuous one, `section` for that of a section, `groups` for
-`data/magnetic_double_groups.json` and `pdf-numbers` for the numbers.
+preimage, `group-continuous` for that of a continuous one and `section` for that of a section. It is `groups` for
+`data/magnetic_double_groups.json`, `level-couplings` for a file of couplings and `pdf-numbers` for the numbers.
 
 ## 41. Time reversal on spinors
 
@@ -305,6 +306,23 @@ follows the law of section 40.2. Its multiplicities count the couplings of the l
 type II the two squares exchange: a quantity even under time reversal couples to a spinor level through the
 antisymmetrized square, and one odd under it through the symmetrized square (section 13.3). The field `level_operators`
 (magnetic type III) has the form of section 34.1, with the spinor levels in the order of `corepresentations`.
+
+### 45.2 Couplings of a level
+
+The couplings of a spinor level are those of section 35.2, with the spinor corepresentations of section 42 and the
+restrictions of $`D^{(J,p)}`$ of the parent with $`p = +1`$ and $`J = 1/2`$ or $`3/2`$. Time reversal acts on the kets
+of these restrictions as in section 41.1. The element $`\bar{\mathsfit{E}}`$ acts as $`+1`$ on the operators on a
+spinor level, so they form a representation of $`\mathsf{M}`$ (section 45.1). In magnetic type II time reversal
+squares to $`-1`$ on a spinor level. A copy in the operators of section 35.2 thus has the time parity opposite to its
+sign under the exchange of the two factors, and the even operators are those of the antisymmetrized square.
+
+The field `level_couplings` of a preimage lists the spinor corepresentations in the order of `corepresentations`,
+then the restrictions `"D(1/2)"` and `"D(3/2)"`, and names the file `data/level_couplings/<2M>.json.gz`. Its other
+fields, the field `vector_series` and the file are those of section 35.2. A section record has neither field. Its
+corepresentations are those of $`\mathsf{M}`$, and its spins couple as those of its preimage, since
+$`\bar{\mathsfit{E}}`$ acts on their operators as the identity. The document of a preimage sets the table of
+section 35.2 in its part Spinors and tensors, and the document of a section points to the tables of $`\mathsf{M}`$
+and of its preimage.
 
 ## 46. Products and Clebsch–Gordan coefficients
 
@@ -605,11 +623,14 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsf{D_{\mathnormal{N}d}}`$ | $`\mathsf{D_{\mathnormal{N}}}`$ with $`N`$ dihedral mirrors | 3 |
 | $`\mathsf{D_{\mathnormal{N}h}}`$ | $`\mathsf{D_{\mathnormal{N}}}`$ with the horizontal mirror | 3 |
 | $`\mathsfit{E}`$ | the identity | 5 |
+| E | the couplings of a level to an electric quantity at the ranks 0 to 4, by their number | 45.2 |
 | $`\mathrm{\scriptsize E}`$ | a two-dimensional irrep, with $`{}^1\mathrm{\scriptsize E}`$ and $`{}^2\mathrm{\scriptsize E}`$ the one-dimensional irreps of a complex-conjugate pair, which together form the irrep $`\mathrm{\scriptsize E}`$ over $`\mathbb{R}`$ | 6 |
 | $`\mathcal{E}`$ | the exact, scaled block of a Clebsch–Gordan or subduction coupling, $`\mathcal{E}^\dagger \mathcal{E} = \mathcal{N}\,1`$ | 10 |
 | $`\mathrm{e}`$ | the base of the natural logarithm | 0.1 |
 | $`\mathrm{\scriptsize E}_{1/2}`$ | a two-dimensional spinor irrep, with $`{}^1\mathrm{\scriptsize E}_{J}`$ and $`{}^2\mathrm{\scriptsize E}_{J}`$ the one-dimensional spinor irreps of a complex-conjugate pair | 42.3 |
 | element | the element of a component at its angle | 0.1 |
+| ET | the couplings of a level to an electric toroidal quantity at the ranks 0 to 4, by their number | 45.2 |
+| even, odd | the least rank at which a quantity even or odd under time reversal splits a level | 45.2 |
 | even, odd | the columns for even and for odd angular momentum $`J`$ | 0.1 |
 | exch. sym., exch. anti. | symmetric and antisymmetric under the exchange of the two factors: the rule that distinguishes two copies of an irrep or of a corepresentation in a square | 0.1 |
 | $`F`$ | the exact rotation of the field `frame`, which carries the elements of the record of $`\mathsf{H}`$ to their images in $`\mathsf{G}`$ | 40.4 |
@@ -617,12 +638,15 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsf{G}`$ | a group of this catalogue (a document names its own group) | 0.1 |
 | $`\mathrm{\scriptsize G}`$ | a four-dimensional irrep | 6 |
 | $`\mathsfit{g}`$ | an element of the group | 0.1 |
+| $`\mathnormal{g}`$ | the letter of the $`\mathnormal{g}`$ span and the $`\mathnormal{g}`$ rank of a level, as in its $`\mathnormal{g}`$-matrix | 45.2 |
 | $`\mathsfit{g}^{k}`$ | the $`k`$-th power of $`\mathsfit{g}`$ | 0.1 |
 | $`\mathsfit{g}^{-1}`$ | the inverse of $`\mathsfit{g}`$ | 0.1 |
 | $`\mathrm{\scriptsize G}_{3/2}`$ | a four-dimensional spinor irrep, with $`{}^1\mathrm{\scriptsize G}_{J}`$ and $`{}^2\mathrm{\scriptsize G}_{J}`$ the two-dimensional spinor irreps of a complex-conjugate pair | 42.3 |
 | $`\Gamma`$ | an irrep of $`\mathsf{G}`$, with $`\Gamma'`$ an irrep of the parent record $`\mathsf{T}`$, $`\mathsf{O}`$ or $`\mathsf{I}`$ whose bases a derived record relabels | 6 |
 | $`\gamma`$ | the third Euler angle | 4 |
 | $`\mathsf{GL}(2,3)`$ | the group of the invertible $`2 \times 2`$ matrices over the field of 3 elements | 2 |
+| $`\mathnormal{g}`$ rank | the $`\mathnormal{g}`$-matrix rank of a level, the rank of a generic combination of its couplings of magnetic rank 1 | 45.2 |
+| $`\mathnormal{g}`$ span | the operator span of a level, the dimension of the real span of the operators of its couplings of magnetic rank 1 | 45.2 |
 | $`\mathrm{g}, \mathrm{u}`$ | the parity tags of an irrep label: gerade (even under the inversion $`\mathsfit{i}`$) and ungerade (odd) | 6 |
 | $`\mathsf{H}`$ | a subgroup of $`\mathsf{G}`$: its own record, or the representative of its class | 12 |
 | $`\mathrm{\scriptsize H}`$ | a five-dimensional irrep | 6 |
@@ -647,11 +671,14 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\kappa`$ | the copy index of an irrep or of a corepresentation | 0.1 |
 | $`\Lambda`$ | an irrep of a subgroup | 12 |
 | $`\Lambda^{\mathsfit{a}}`$ | the conjugate irrep of a spinor irrep $`\Lambda`$, of matrices $`D^{\Lambda}(\mathsfit{a}\mathsfit{h}\mathsfit{a}^{-1})^{*}`$ | 42.1 |
+| level | a level of the group: a corepresentation of dimension at least 2, or the restriction of $`D^{(J,p)}`$ | 45.2 |
 | $`\mathsf{M}`$ | a magnetic point group, a closed subgroup of the parent $`\mathsf{O(3)1'}`$, whose preimage a record of this catalogue holds | 40.1 |
+| M | the couplings of a level to a magnetic quantity at the ranks 0 to 4, by their number | 45.2 |
 | $`m`$ | a mirror plane in a `hermann_mauguin` symbol, as in $`2/m`$ (with $`\mathsf{C_{2h}}`$) | 2 |
 | $`m`$ | the $`z`$ component of the angular momentum | 4 |
 | $`M(k)`$ | the $`2\times2`$ matrix of the element of index $`k`$ of a section, the transpose of the $`\mathsf{SU(2)}`$ part of its label, so that $`M(k)\,M(k') = (-1)^{tu}\,M(kk')`$ | 40.2 |
 | $`n \bmod N`$ | the residue of $`n`$ modulo $`N`$ in $`0, 1, \dots, N - 1`$ | 0.1 |
+| MT | the couplings of a level to a magnetic toroidal quantity at the ranks 0 to 4, by their number | 45.2 |
 | $`\mu`$ | the partner index of an irrep | 0.1 |
 | $`\mu_1, \mu_2`$ | the partners of the two factors of a product | 10 |
 | $`\mathcal{N}`$ | the normalization of a Clebsch–Gordan or subduction block $`\mathcal{E}/\sqrt{\mathcal{N}}`$ | 10 |
@@ -691,6 +718,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsf{SL}(2,\mathnormal{q})`$ | the group of the $`2 \times 2`$ matrices of determinant 1 over the field of $`q`$ elements | 2 |
 | $`\mathsfit{S_{\mathnormal{n}}^{\mathnormal{k}}}`$ | the rotoreflection: $`\mathsfit{C_{\mathnormal{n}}^{\mathnormal{k}}}`$ and the reflection in the plane normal to its axis ($`k`$ odd) | 5 |
 | $`\mathsf{SO(3)}`$ | the group of all rotations, with $`\mathsf{SO(2)}`$ the rotations about one axis and $`\mathsf{SO(\mathnormal{N})}`$ the rotations of $`N`$ dimensions | 3 |
+| splits | the kinds and the ranks up to 2 that split a level in first order, each kind by its letters and its ranks | 45.2 |
 | square | the class of the squares of the elements of a class (of a continuous group, the square of each antiunitary element of a component) | 40.2 |
 | $`\mathsf{SU(2)}`$ | the unitary $`2\times2`$ matrices of determinant 1, the double cover of $`\mathsf{SO(3)}`$ | 40.4 |
 | subgrp | a subgroup, the representative of its class | 0.1 |

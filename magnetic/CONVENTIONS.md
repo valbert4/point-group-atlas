@@ -139,6 +139,7 @@ normalizer and the centralizer of $`\mathsf{G}`$. Thus the `symbol` of each ends
 The files of this catalogue are in the folder `magnetic/`, laid out and written as in section 18:
 
 - `data/json/<M>.json`: the records.
+- `data/level_couplings/<M>.json.gz`: the couplings of the levels of the record of a finite group (section 35.2).
 - `data/gap/`, `data/wolfram/`, `data/sympy/`, `data/latex/` and `data/pdf/`: the records in the other formats,
   the literal of each GAP, Wolfram and SymPy file bound to `o3m`.
 - `data/magnetic_groups.json`: one entry for each record, with its `id` (the record's name), `magnetic_type`,
@@ -150,8 +151,8 @@ The files of this catalogue are in the folder `magnetic/`, laid out and written 
 
 The file `data/magnetic_groups.json` also holds `magnetic_type_I`, the pointer to the point groups, and
 `aliases` (section 15.2). Their `schema` is `"point-group-atlas/magnetic/<format>/1"`. Here `<format>` is
-`group` for the record of a finite group, `group-continuous` for that of a continuous group, `groups` for that file
-and `pdf-numbers` for the numbers.
+`group` for the record of a finite group, `group-continuous` for that of a continuous group, `groups` for that file,
+`level-couplings` for a file of couplings and `pdf-numbers` for the numbers.
 
 ## 31. Time reversal
 
@@ -442,6 +443,112 @@ in the axial vector. The degrees `a` and `b` are at least 1 and their sum is at 
 gives the `basis` of these invariants for a sum of degrees at most 4. It is the reduced row echelon basis in the
 monomials ordered by their keys descending, each vector scaled to coprime integer coordinates with a positive
 pivot, as in section 13.
+
+### 35.2 Couplings of a level
+
+A level of $`\mathsf{M}`$ is a corepresentation $`\mathcal{D}`$ of $`\mathsf{M}`$ (section 32.2) of any dimension, or
+the restriction to $`\mathsf{M}`$ of $`D^{(J,p)}`$ (section 11) with $`p = +1`$ and $`J = 1`$ or 2. The kets of such a
+restriction are $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$, $`m = J, \dots, -J`$, with time reversal as in section 31.1.
+A quantity of rank $`J`$ has one of the four kinds of section 35.1, which fixes its parity $`p`$ and its time
+parity. The time parity is $`+1`$ for the two electric kinds and $`-1`$ for the two magnetic ones. The spherical
+components $`T^{(J)}_{m}`$ of the quantity transform as the kets of $`D^{(J,p)}`$, and time reversal takes
+$`T^{(J)}_{m}`$ to the time parity times $`(-1)^{m} T^{(J)}_{-m}`$. A coupling of a level to a quantity of rank $`J`$ is a Hermitian operator
+
+```math
+H = \sum_{\mu,\nu,m} c_{\mu\nu m}\, \lvert\mu\rangle\langle\nu\rvert \otimes T^{(J)}_{m}, \qquad \sum_{\mu,\nu,m} \lvert c_{\mu\nu m}\rvert^{2} = 1,
+```
+
+invariant under $`\mathsf{M}`$, where $`\mu`$ and $`\nu`$ run over the partners of the level. Its coefficients
+satisfy $`c_{\nu\mu,-m} = (-1)^{m} c_{\mu\nu m}^{*}`$. The count of a kind and a rank is the number of linearly
+independent couplings, a sum of characters over the elements of $`\mathsf{M}`$.
+
+The elements act on the space of a level by the complex conjugate of $`\mathcal{D}`$, as where a function moves with
+the points (section 32.2). A unitary element $`\mathsfit{h}`$ thus takes an operator $`X`$ on the space to
+$`\mathcal{D}(\mathsfit{h})^{*} X\, \mathcal{D}(\mathsfit{h})^{\top}`$. An antiunitary element, of matrix $`U K`$ in
+$`\mathcal{D}`$ (section 38), takes $`X`$ to $`U^{*} X^{*} U^{\top}`$. In the same convention a unitary
+element of rotation part $`\mathsfit{R}`$ moves the components $`T^{(J)}_{m}`$ as the kets under
+$`U(\mathsfit{R})`$ (section 4.3), times $`p`$ when it is improper. On a restriction, the complex conjugate of
+$`\mathcal{D}(\mathsfit{h})`$ is $`U(\mathsfit{R})`$, and that of $`\mathcal{D}(\varTheta)`$ is the matrix of
+time reversal of section 31.1. The partner law of the records (section 4.1) is the action of the inverses of the
+elements, so the couplings are invariant in both conventions.
+
+The file `data/level_couplings/<M>.json.gz` of a record, gzipped as the bases files are (section 14.2), holds the
+couplings. It has the fields `schema`, `group` (the name of the record) and `levels`. Each level has `level` and
+`rows`, which gives for each kind the `couplings`, a list for each rank from 0 to 4. A coupling has `copy` (1, 2,
+...), its labels and `c`, which maps the key of each nonzero coefficient, such as `"1,2,-1"`, to its value. In a key,
+$`\mu`$ and $`\nu`$ count from 1 in the order of the partners, and $`m`$ runs from $`J`$ down to $`-J`$. A value has
+the fields `e` and `r` of the amplitude $`e\sqrt{r}`$, as in the bases files. Here $`r = w/\mathcal{N}`$, with
+$`w`$ the weight $`F_m`$ of the component (section 14), times the weights of the kets $`\mu`$ and $`\nu`$ on a
+restriction. The sum $`\mathcal{N}`$ of $`\lvert e\rvert^{2} w`$ over the keys normalizes the coupling. Since
+$`r`$ is unchanged when $`\mu`$, $`\nu`$, $`m`$ become $`\nu`$, $`\mu`$, $`-m`$, the Hermiticity holds for $`e`$ alone,
+$`e_{\nu\mu,-m} = (-1)^{m} e_{\mu\nu m}^{*}`$. The file is listed in `index.json` with its size and digest.
+
+In magnetic type II the couplings inherit the copies of the records. A corepresentation $`\Gamma`$ of
+$`\mathsf{M}`$ runs in the order of `corepresentations`, then its copies in the operators, then its copies in the
+quantity, with the labels `via` ($`\Gamma`$), `kappa_op` and `kappa_q`. A copy of $`\Gamma`$ in the operators is a
+copy of $`\Gamma`$ in $`\mathcal{D} \otimes \mathcal{D}`$ (section 38.1). Each of its columns is read as a matrix
+and multiplied on the right by $`U^{*}`$, where $`\mathcal{D}(\varTheta) = U K`$. Its time parity (`time_parity`)
+is its sign under the exchange of the two factors times the sign of $`\varTheta^{2}`$ on the level. A copy of
+$`\Gamma`$ in the quantity is a block of section 14 at $`J`$, adapted to time reversal. At the parity
+$`-(-1)^{J}`$ it is the block of $`\Gamma \otimes \det`$ with the intertwiner and the factor of section 14.3, the
+factor 1 for a complex pair. Two copies of the time parity of the kind give the coupling
+$`\sum_{\mu} A_{\mu} \otimes B_{\mu}^{\dagger}`$, normalized and multiplied by the factor `xi`, 1 or
+$`\mathrm{i}`$, that makes it Hermitian. Here $`A_{\mu}`$ and $`B_{\mu}`$ are the partners of the two copies. For a complex
+pair $`\Gamma`$ the sum $`X`$ runs over the partners of its first irrep, and the couplings are $`X + X^{\dagger}`$
+(`xi` 1) and then $`\mathrm{i}(X - X^{\dagger})`$ (`xi` i), each kept when it is nonzero. Both copies of a pair are
+adapted to time reversal by the matrix of the representative of section 32.2. Thus
+$`\varTheta X \varTheta^{-1} = X^{\dagger}`$ for two copies of equal time parity, and both couplings are invariant.
+On a restriction, the copies in the operators are the blocks at the ranks $`k = 0, \dots, 2J`$ applied to the unit
+tensor operators of $`D^{(J,p)}`$, of time parity $`(-1)^{k}`$. They are numbered by `kappa_op` in the order of
+$`k`$, then of the blocks.
+
+In magnetic type III a coupling has `copy` and `c` only. The couplings of a kind and a rank are the reduced row
+echelon basis of the invariant Hermitian tensors in their real coordinates. These coordinates are, in the order of
+the keys, $`\operatorname{Re} e`$ and $`\operatorname{Im} e`$ of each key whose conjugate key $`(\nu, \mu, -m)`$ comes
+later, and $`e`$ of each key equal to its conjugate.
+
+The field `level_couplings` of a finite record has `file`, the name of the file, and `levels`. These are the
+corepresentations in the order of `corepresentations`, then the restrictions of $`D^{(1,+)}`$ and $`D^{(2,+)}`$. Each
+level has these fields:
+
+- `level`: the id of the first irrep of a corepresentation, or `"D(1)"` and `"D(2)"` for the restrictions.
+- `dimension`, `case` (a corepresentation) and `kramers`, whether an antiunitary element squares to $`-1`$ on its
+  space.
+- `blocks` (case (c)): the irreps $`\Lambda`$ and $`\Lambda^{\mathsfit{a}}`$ in the order of the blocks of the
+  matrices.
+- `operators`: the Hermitian operators on the level, by their irreps of $`\mathsf{G}`$ over $`\mathbb{R}`$ in
+  `terms`, as `level_operators` lists them (section 34.1). In magnetic type II, `even` and `odd` list them by time
+  parity as corepresentations, the terms of the symmetrized and the antisymmetrized square.
+- `rows`: for each kind, the `count` at each rank from 0 to 4.
+- `series`: for each kind, the generating function of the counts at every rank in the form of section 14, with
+  `numerator` and `denominator`. The counts up to rank 12 reproduce it term by term.
+- `properties`: the properties of the level, with the fields below.
+
+The field `properties` has these fields:
+
+- `operator_span`: the dimension of the real span of the operators of the components of the couplings of magnetic
+  rank 1.
+- `g_matrix_rank`: the rank of a generic combination of these couplings, read as a map from the three components
+  of the quantity to the operators.
+- `dipolar`, `octupolar` (a level of dimension 2): the dimension of the traceless operators reached at magnetic rank
+  1, and that of those first reached at magnetic rank 3.
+- `splits_first_order`: for each kind that splits the level, its ranks up to 2 with more couplings than the
+  multipoles of section 35.1.
+- `first_rank_splitting`: the least rank at which a quantity even (`even`) and one odd (`odd`) under time reversal
+  splits the level, absent for none up to rank 12.
+
+The field `vector_series` lists for each level, in the same order, the series in one vector of each kind of
+section 31.2 whose coefficient at $`t^{n}`$ counts the couplings to the polynomials of degree $`n`$. Its `series` gives them
+by kind (`polar_even`, `polar_odd`, `axial_even`, `axial_odd`) in the form of section 14 with three factors. Its
+`bivariate` gives the counts in two vectors for the pairs `axial_odd` and `polar_even`, `axial_odd` and `axial_odd`,
+`polar_odd` and `axial_odd`, `polar_even` and `polar_odd`. Each pair has `vectors` and `counts`, keyed by `"a,b"`,
+the degrees in the first and the second vector, at least 1 with a sum at most 4, as in section 35.1.
+
+A document sets in its section Couplings of a level the counts, `operator_span`, `g_matrix_rank`,
+`splits_first_order` and `first_rank_splitting` of each level of dimension at least 2 and of each restriction. A
+level of dimension 1 couples to a quantity only through the multipoles of the section Multipoles.
+
+Continuous groups. A record of a continuous group has neither field.
 
 ## 36. Subgroup lattices
 
@@ -781,6 +888,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsf{C_{\infty v}}`$ | $`\mathsf{C_{\infty}}`$ with the vertical mirrors | 3 |
 | $`C_{\Lambda}`$ | the first $`d_{\Lambda}`$ columns of a Clebsch–Gordan block $`C`$ of a corepresentation, those of its first irrep $`\Lambda`$ | 38 |
 | class | the class of an element, or a class | 0.1 |
+| $`c_{\mu\nu m}`$ | the coefficient of $`\lvert\mu\rangle\langle\nu\rvert \otimes T^{(J)}_{m}`$ in a coupling | 35.2 |
 | $`\mathsf{C_{\mathnormal{N}}}`$ | the cyclic group of the $`N`$ rotations about $`z`$ | 3 |
 | $`\mathsf{C_{\mathnormal{N}h}}`$ | $`\mathsf{C_{\mathnormal{N}}}`$ with the horizontal mirror | 3 |
 | $`\mathsfit{C_{\mathnormal{n}}^{\mathnormal{k}}}`$ | the rotation by $`2\pi k/n`$ about an axis, written $`\mathsfit{C_{\mathnormal{n}}}`$ when $`k = 1`$ | 5 |
@@ -808,28 +916,37 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsf{D_{\mathnormal{N}d}}`$ | $`\mathsf{D_{\mathnormal{N}}}`$ with $`N`$ dihedral mirrors | 3 |
 | $`\mathsf{D_{\mathnormal{N}h}}`$ | $`\mathsf{D_{\mathnormal{N}}}`$ with the horizontal mirror | 3 |
 | $`\mathsfit{E}`$ | the identity | 5 |
+| E | the couplings of a level to an electric quantity at the ranks 0 to 4, by their number | 35.2 |
 | $`\mathrm{\scriptsize E}`$ | a two-dimensional irrep, with $`{}^1\mathrm{\scriptsize E}`$ and $`{}^2\mathrm{\scriptsize E}`$ the one-dimensional irreps of a complex-conjugate pair, which together form the irrep $`\mathrm{\scriptsize E}`$ over $`\mathbb{R}`$ | 6 |
 | $`\mathcal{E}`$ | the exact, scaled block of a Clebsch–Gordan or subduction coupling, $`\mathcal{E}^\dagger \mathcal{E} = \mathcal{N}\,1`$ | 10 |
 | $`\mathrm{e}`$ | the base of the natural logarithm | 0.1 |
 | electric | the electric multipoles of a rank, by their number | 35.1 |
 | electric toroidal | the electric toroidal multipoles of a rank, by their number | 35.1 |
 | element | the element of a component at its angle | 0.1 |
+| $`e\sqrt{r}`$ | the stored value of a coefficient of a coupling, $`e`$ an exact value and $`r = w/\mathcal{N}`$, with $`w`$ its weight | 35.2 |
+| ET | the couplings of a level to an electric toroidal quantity at the ranks 0 to 4, by their number | 35.2 |
 | $`\mathrm{e[V^{2}]}`$ | the Jahn symbol of a space of Cartesian tensors: V a polar vector, e an axial factor, a power the number of factors, brackets their symmetrized product, braces their antisymmetrized one | 13 |
+| even, odd | the least rank at which a quantity even or odd under time reversal splits a level | 35.2 |
 | even, odd | the columns for even and for odd angular momentum $`J`$ | 0.1 |
 | exch. sym., exch. anti. | symmetric and antisymmetric under the exchange of the two factors: the rule that distinguishes two copies of an irrep or of a corepresentation in a square | 0.1 |
 | $`F`$ | the exact rotation of the field `frame`, which carries the elements of the record of $`\mathsf{H}`$ to their images in $`\mathsf{G}`$ | 30.3 |
 | family | a family of irreps | 0.1 |
+| $`F_m`$ | the weight $`(J + m)!\,(J - m)!`$ of the ket $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$ | 14 |
 | $`\mathsf{G}`$ | a group of this catalogue (a document names its own group) | 0.1 |
 | $`\mathrm{\scriptsize G}`$ | a four-dimensional irrep | 6 |
 | $`\mathsfit{g}`$ | an element of the group | 0.1 |
+| $`\mathnormal{g}`$ | the letter of the $`\mathnormal{g}`$ span and the $`\mathnormal{g}`$ rank of a level, as in its $`\mathnormal{g}`$-matrix | 35.2 |
 | $`\mathsfit{g}^{k}`$ | the $`k`$-th power of $`\mathsfit{g}`$ | 0.1 |
 | $`\mathsf{G1'}`$ | the group $`\mathsf{G} \times \{\mathsfit{E}, \varTheta\}`$ of magnetic type II, with $`\mathsf{O(3)1'}`$ the parent | 30.1 |
 | $`\mathsfit{g}^{-1}`$ | the inverse of $`\mathsfit{g}`$ | 0.1 |
 | $`\Gamma`$ | an irrep of $`\mathsf{G}`$, with $`\Gamma'`$ an irrep of the parent record $`\mathsf{T}`$, $`\mathsf{O}`$ or $`\mathsf{I}`$ whose bases a derived record relabels | 6 |
 | $`\mathsf{G}(\mathsf{H})`$ | the group $`\mathsf{H} \cup \varTheta(\mathsf{G} \setminus \mathsf{H})`$ of magnetic type III | 30.1 |
+| $`\mathnormal{g}`$ rank | the $`\mathnormal{g}`$-matrix rank of a level, the rank of a generic combination of its couplings of magnetic rank 1 | 35.2 |
+| $`\mathnormal{g}`$ span | the operator span of a level, the dimension of the real span of the operators of its couplings of magnetic rank 1 | 35.2 |
 | $`\mathrm{g}, \mathrm{u}`$ | the parity tags of an irrep label: gerade (even under the inversion $`\mathsfit{i}`$) and ungerade (odd) | 6 |
 | $`\mathsf{H}`$ | a subgroup of $`\mathsf{G}`$: its own record, or the representative of its class | 12 |
 | $`\mathrm{\scriptsize H}`$ | a five-dimensional irrep | 6 |
+| $`H`$ | a coupling of a level to a quantity, an invariant Hermitian operator | 35.2 |
 | $`\mathbb{H}`$ | the quaternions | 0.1 |
 | $`\mathsf{H}\,{\scriptstyle\mathrm{a}}`$ | the small letter, gray in the documents, that distinguishes classes of subgroups of $`\mathsf{G}`$ with the same symbol as $`\mathsf{H}`$ | 0.1 |
 | $`\mathsfit{h}`$ | a second element, or an element of a subgroup | 0.1 |
@@ -838,6 +955,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathrm{i}`$ | the imaginary unit | 0.1 |
 | $`\mathsfit{i}`$ | the inversion | 0.1 |
 | $`\mathsf{I_{h}}`$ | $`\mathsf{I}`$ with the inversion | 3 |
+| $`\operatorname{Im}`$ | the imaginary part | 0.1 |
 | index | the range of the index of the irreps of a family, such as $`n \ge 1`$ | 0.1 |
 | $`\mathsfit{\infty\sigma_v}`$ | an atom of the class space: the class of all the $`\mathsfit{\sigma_v}(\psi)`$, or of all the $`\mathsfit{C_2'}(\psi)`$ | 0.1 |
 | $`\iota`$ | the indicator of an irrep of $`\mathsf{H}`$: $`+1`$, $`-1`$ or $`0`$ in the cases (a), (b) and (c) | 32.1 |
@@ -849,13 +967,16 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\kappa`$ | the copy index of an irrep or of a corepresentation | 0.1 |
 | $`\Lambda`$ | an irrep of a subgroup | 12 |
 | $`\Lambda^{\mathsfit{a}}`$ | the conjugate irrep of $`\Lambda`$, of matrices $`D^{\Lambda}(\mathsfit{a}\mathsfit{h}\mathsfit{a}^{-1})^{*}`$ | 32.1 |
+| level | a level of the group: a corepresentation of dimension at least 2, or the restriction of $`D^{(J,p)}`$ | 35.2 |
 | $`\mathsf{M}`$ | a magnetic point group, a closed subgroup of the parent $`\mathsf{O(3)1'}`$ | 30.1 |
+| M | the couplings of a level to a magnetic quantity at the ranks 0 to 4, by their number | 35.2 |
 | $`m`$ | a mirror plane in a `hermann_mauguin` symbol, as in $`2/m`$ (with $`\mathsf{C_{2h}}`$) | 2 |
 | $`m`$ | the $`z`$ component of the angular momentum | 4 |
 | $`\mathbf{m}`$ | a magnetic moment, an axial vector odd under time reversal | 31.2 |
 | magnetic | the magnetic multipoles of a rank, by their number | 35.1 |
 | magnetic toroidal | the magnetic toroidal multipoles of a rank, by their number | 35.1 |
 | $`n \bmod N`$ | the residue of $`n`$ modulo $`N`$ in $`0, 1, \dots, N - 1`$ | 0.1 |
+| MT | the couplings of a level to a magnetic toroidal quantity at the ranks 0 to 4, by their number | 35.2 |
 | $`\mu`$ | the partner index of an irrep | 0.1 |
 | $`\mu_1, \mu_2`$ | the partners of the two factors of a product | 10 |
 | $`N`$ | the parameter of an axial family, the number of its rotations about the principal axis | 1 |
@@ -866,6 +987,7 @@ This index lists the common notation of the documents and selected symbols of th
 | name | a tensor property odd under time reversal, by its Jahn symbol | 35 |
 | normal | whether a subgroup is normal | 0.1 |
 | normalizer | the normalizer of a subgroup in the group, by its class | 36 |
+| $`\nu`$ | a second partner index | 9 |
 | $`\nu_{\mathrm{FS}}`$ | the Frobenius–Schur indicator of an irrep: $`+1`$ (real), $`-1`$ (pseudoreal) or $`0`$ (complex) | 7 |
 | $`\mathsf{O}`$ | the rotations of the cube | 3 |
 | $`\mathsf{O(3)}`$ | the orthogonal group, $`\mathsf{SO(3)} \cup \mathsfit{i}\,\mathsf{SO(3)}`$, with $`\mathsf{O(2)}`$ the orthogonal group of the plane and $`\mathsf{O(\mathnormal{N})}`$ that of $`N`$ dimensions | 3 |
@@ -881,7 +1003,9 @@ This index lists the common notation of the documents and selected symbols of th
 | polynomial | the polynomial in $`x`$, $`y`$, $`z`$ of a function or of an invariant, or in the components of two vectors | 0.1 |
 | properties | the tensor properties that a row names, in words | 35 |
 | $`\psi`$ | the azimuth of an element of an atom of the class space, $`\mathsfit{\sigma_v}(\psi)`$ or $`\mathsfit{C_2'}(\psi)`$ | 0.2 |
+| $`\mathsfit{R}`$ | the rotation part $`(\det \mathsfit{g})\,\mathsfit{g}`$ of an element $`\mathsfit{g}`$ | 4 |
 | $`\mathbb{R}`$ | the real numbers | 0.1 |
+| $`\operatorname{Re}`$ | the real part | 0.1 |
 | reality | the reality of an irrep: real, pseudoreal or complex | 0.1 |
 | $`\mathsfit{R_{\mathbf{v}}}(\omega)`$ | the rotation by $`\omega`$ about the axis $`\mathbf{v}`$, counterclockwise as seen from its tip ($`\mathsfit{R_z}`$ and $`\mathsfit{R_y}`$ for $`\mathbf{v}`$ along $`z`$ and $`y`$), or the element with matrix $`P(\mathsfit{R_{\mathbf{v}}}(\omega))`$ | 4 |
 | $`\mathsf{S_{2\mathnormal{N}}}`$ | the cyclic group generated by the rotoreflection $`\mathsfit{\sigma_h} \mathsfit{R_z}(\pi/N)`$ | 3 |
@@ -893,6 +1017,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsfit{S_{\mathnormal{n}}^{\mathnormal{k}}}`$ | the rotoreflection: $`\mathsfit{C_{\mathnormal{n}}^{\mathnormal{k}}}`$ and the reflection in the plane normal to its axis ($`k`$ odd) | 5 |
 | $`\mathsf{SO(3)}`$ | the group of all rotations, with $`\mathsf{SO(2)}`$ the rotations about one axis and $`\mathsf{SO(\mathnormal{N})}`$ the rotations of $`N`$ dimensions | 3 |
 | spaces | the spaces of Cartesian tensors whose sum is the tensor of a property | 35 |
+| splits | the kinds and the ranks up to 2 that split a level in first order, each kind by its letters and its ranks | 35.2 |
 | $`\mathsf{SU(2)}`$ | the unitary $`2\times2`$ matrices of determinant 1, the double cover of $`\mathsf{SO(3)}`$ | 19 |
 | subgrp | a subgroup, the representative of its class | 0.1 |
 | $`\mathsf{Sym_{\mathnormal{n}}}`$ | the symmetric group of degree $`n`$ | 2 |
@@ -903,8 +1028,10 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsf{T_{h}}`$ | $`\mathsf{T}`$ with the inversion | 3 |
 | $`\theta`$ | the sign of an element of the parent: $`+1`$ when it is unitary, $`-1`$ when it is antiunitary | 30.1 |
 | $`\varTheta`$ | time reversal | 30.1 |
+| $`T^{(J)}_{m}`$ | the spherical component $`m`$ of a quantity of rank $`J`$, which transforms as the ket $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$ | 35.2 |
 | type | the magnetic type of a subgroup, I, II or III | 36 |
 | $`U`$ | the unitary part of the matrix of the representative in a corepresentation, $`\mathcal{D}(\mathsfit{a}) = UK`$, with $`U_1`$ and $`U_2`$ those of two factors | 38 |
+| $`U(\mathsfit{R})`$ | the rotation operator $`\mathrm{e}^{-\mathrm{i}\gamma J_z}\mathrm{e}^{-\mathrm{i}\beta J_y}\mathrm{e}^{-\mathrm{i}\alpha J_z}`$ of $`\mathsfit{R}`$, with $`\mathsfit{R}`$ acting on the kets as $`U(\mathsfit{R}^{-1})`$ | 9 |
 | $`\mathbf{v}`$ | the axis of an element, or the normal of its mirror | 4 |
 | $`x, y, z`$ | the coordinates of a point and the coordinate axes, or the variables of the polynomials | 4 |
 | $`\mathsf{Z_{\mathnormal{n}}}`$ | the cyclic group of order $`n`$ | 2 |

@@ -96,7 +96,7 @@ PLACES = {"conv:20": "conv:40.1", "conv:20.1": "conv:40.1", "conv:20.2": "conv:4
           "conv:30": "conv:40", "conv:30.1": "conv:40.1", "conv:30.2": "conv:40.3", "conv:30.4": "conv:40.5",
           "conv:31.1": "conv:41.1", "conv:32": "conv:42", "conv:32.1": "conv:42.1", "conv:32.2": "conv:42.2",
           "conv:32.3": "conv:42.3", "conv:33": "conv:43", "conv:33.1": "conv:44.1", "conv:34": "conv:45",
-          "conv:34.1": "conv:45.1",
+          "conv:34.1": "conv:45.1", "conv:35.2": "conv:45.2",
           "conv:36": "conv:48", "conv:38": "conv:46", "conv:38.1": "conv:46", "conv:38.2": "conv:46"}
 # The records of Magnetic and Double read with this catalogue's meaning.
 MEANING = {
@@ -179,7 +179,10 @@ DROP_UNUSED = (
     'head.name.property', 'head.properties', 'head.spaces', 'index.family.N', 'index.rule.k', 'irrep.antiunitary',
     'label.jahn', 'local.dummy.g', 'local.dummy.h', 'matrix.cg.first', 'matrix.corep.unitary', 'matrix.element',
     'matrix.wigner', 'operator.intersection', 'set.cell', 'set.complex', 'set.quaternion', 'vector.any',
-    'vector.moment',)
+    'vector.moment', 'operator.coupling', 'operator.quantity.component', 'index.coupling.coefficient',
+    'index.coupling.value', 'local.coupling.operator', 'local.coupling.partners', 'local.coupling.rank',
+    'operator.real', 'operator.imaginary', 'index.partner.summed', 'matrix.operator', 'matrix.rotation',
+    'index.ketweight',)
 
 
 def records():

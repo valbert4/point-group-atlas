@@ -708,6 +708,9 @@ def section_tensor_invariants(D):
            r"the catalogue has no document of an image outside it." % names_them if outside else
            r"The invariant polynomials in one vector of a kind are those of the image of that kind that %s names, in the "
            r"section Invariant polynomials of the image's document (\texttt{rings})." % names_them))
+    D.w(r"The couplings of its levels to a quantity are those of %s, and those of its spins are those of its preimage "
+        r"%s (the sections Couplings of a level of their documents, CONVENTIONS.pdf, section 45.2)." % (
+            magnetic_linked(D.M), own_linked(D.P2, D.P2rec["group"]["symbol"])))
     tv = inv["two_vectors"]
     counts = {(c["a"], c["b"]): c["count"] for c in tv["counts"]}
     top = max(a for a, _ in counts)
@@ -1419,6 +1422,41 @@ def section_subduction_parent(D):
             D.w(r"\bottomrule\end{longtable}}")
 
 
+# ---------------------------------------------------------------- Spinors and tensors: the couplings of a level
+def section_level_couplings(D):
+    """The couplings of the spinor levels of the group (CONVENTIONS.md sections 35.2 and 45.2): a row for each spinor
+    corepresentation of dimension 2 or more, then for the restrictions of D^(1/2,+) and D^(3/2,+), and a line on the
+    spinor levels of dimension 1, which couple through the multipoles of M (volume III's document of M)."""
+    if D.section_record:
+        return
+    lc = D.stored.get("level_couplings")
+    if not lc:
+        return
+    D.section("Couplings of a level", "sections 35.2 and 45.2")
+    levels = lc["levels"]
+    spins = [e for e in levels if e["level"].startswith("D(")]
+    big = [e for e in levels if e not in spins and e["dimension"] >= 2]
+    small = [e for e in levels if e not in spins and e["dimension"] < 2]
+    restrictions = [r"\irrJp{\nicefrac{1}{2}}{+1}", r"\irrJp{\nicefrac{3}{2}}{+1}"]
+    spin_label = dict(zip([e["level"] for e in spins], restrictions))
+
+    def label(e):
+        if e in spins:
+            return "$%s$" % spin_label[e["level"]]
+        return "$%s$" % D.label(e["level"])
+    lead = r"the spinor corepresentations of section~\ref{s:irreps}" if big else None
+    D.w(ML.couplings_lead(D, lead, restrictions, r"\grp{Pin^{-}(3)1'}", "spinor corepresentation"))
+    ML.couplings_table(D, ML.couplings_rows(big + spins, label))
+    if small:
+        D.w(r"The spinor %s %s of dimension 1 %s to a quantity only through the multipoles of %s (the section "
+            r"Multipoles of its document)." % (
+                "levels" if len(small) > 1 else "level", L.listed([label(e) for e in small]),
+                "couple" if len(small) > 1 else "couples", magnetic_linked(D.M)))
+    else:
+        D.w(r"Every spinor level of $%s$ has dimension at least 2, and the couplings of a level through the identity "
+            r"are the multipoles of %s (the section Multipoles of its document)." % (D.sym, magnetic_linked(D.M)))
+
+
 # ---------------------------------------------------------------- assembly
 PARTS = (
     ("The group", (("identification", section_identification), ("elements", section_operations))),
@@ -1428,6 +1466,7 @@ PARTS = (
     ("Subgroups", (("subgroups", section_subgroups), ("subduction", section_splitting),
                    ("level_operators", section_level_operators))),
     ("Angular momentum", (("subduction_parent", section_subduction_parent),)),
+    ("Spinors and tensors", (("level_couplings", section_level_couplings),)),
 )
 # The parts of a section's document (section 47): the sections of volume II's section documents that volume III's document
 # of the image M has, in volume II's order and with volume III's titles and keys, the invariants in volume III's part.

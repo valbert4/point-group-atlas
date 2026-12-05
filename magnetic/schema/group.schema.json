@@ -951,6 +951,433 @@
       ],
       "type": "object"
     },
+    "level_couplings": {
+      "additionalProperties": false,
+      "description": "See CONVENTIONS.md section 35.2.",
+      "properties": {
+        "file": {
+          "description": "See CONVENTIONS.md section 35.2.",
+          "type": "string"
+        },
+        "levels": {
+          "description": "See CONVENTIONS.md section 35.2.",
+          "items": {
+            "additionalProperties": false,
+            "description": "See CONVENTIONS.md section 35.2.",
+            "properties": {
+              "blocks": {
+                "description": "See CONVENTIONS.md section 35.2.",
+                "items": {
+                  "description": "See CONVENTIONS.md section 35.2.",
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "case": {
+                "description": "See CONVENTIONS.md section 35.2.",
+                "type": "string"
+              },
+              "dimension": {
+                "description": "See CONVENTIONS.md section 35.2.",
+                "type": "integer"
+              },
+              "kramers": {
+                "description": "See CONVENTIONS.md section 35.2.",
+                "type": "boolean"
+              },
+              "level": {
+                "description": "See CONVENTIONS.md section 35.2.",
+                "type": "string"
+              },
+              "operators": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 35.2.",
+                "properties": {
+                  "even": {
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "items": {
+                      "additionalProperties": false,
+                      "description": "See CONVENTIONS.md section 35.2.",
+                      "properties": {
+                        "corepresentation": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "string"
+                        },
+                        "multiplicity": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "corepresentation",
+                        "multiplicity"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "odd": {
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "items": {
+                      "additionalProperties": false,
+                      "description": "See CONVENTIONS.md section 35.2.",
+                      "properties": {
+                        "corepresentation": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "string"
+                        },
+                        "multiplicity": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "corepresentation",
+                        "multiplicity"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "terms": {
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "items": {
+                      "additionalProperties": false,
+                      "description": "See CONVENTIONS.md section 35.2.",
+                      "properties": {
+                        "irrep": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "string"
+                        },
+                        "multiplicity": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "irrep",
+                        "multiplicity"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  }
+                },
+                "required": [],
+                "type": "object"
+              },
+              "properties": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 35.2.",
+                "properties": {
+                  "dipolar": {
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "type": "integer"
+                  },
+                  "first_rank_splitting": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "properties": {
+                      "even": {
+                        "description": "See CONVENTIONS.md section 35.2.",
+                        "type": "integer"
+                      },
+                      "odd": {
+                        "description": "See CONVENTIONS.md section 35.2.",
+                        "type": "integer"
+                      }
+                    },
+                    "required": [],
+                    "type": "object"
+                  },
+                  "g_matrix_rank": {
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "type": "integer"
+                  },
+                  "octupolar": {
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "type": "integer"
+                  },
+                  "operator_span": {
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "type": "integer"
+                  },
+                  "splits_first_order": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "properties": {
+                      "electric": {
+                        "description": "See CONVENTIONS.md section 35.2.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      },
+                      "electric-toroidal": {
+                        "description": "See CONVENTIONS.md section 35.2.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      },
+                      "magnetic": {
+                        "description": "See CONVENTIONS.md section 35.2.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      },
+                      "magnetic-toroidal": {
+                        "description": "See CONVENTIONS.md section 35.2.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "required": [],
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "first_rank_splitting",
+                  "g_matrix_rank",
+                  "operator_span",
+                  "splits_first_order"
+                ],
+                "type": "object"
+              },
+              "rows": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 35.2.",
+                "properties": {
+                  "electric": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "properties": {
+                      "count": {
+                        "description": "See CONVENTIONS.md section 35.2.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "required": [
+                      "count"
+                    ],
+                    "type": "object"
+                  },
+                  "electric-toroidal": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "properties": {
+                      "count": {
+                        "description": "See CONVENTIONS.md section 35.2.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "required": [
+                      "count"
+                    ],
+                    "type": "object"
+                  },
+                  "magnetic": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "properties": {
+                      "count": {
+                        "description": "See CONVENTIONS.md section 35.2.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "required": [
+                      "count"
+                    ],
+                    "type": "object"
+                  },
+                  "magnetic-toroidal": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "properties": {
+                      "count": {
+                        "description": "See CONVENTIONS.md section 35.2.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "required": [
+                      "count"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "electric",
+                  "electric-toroidal",
+                  "magnetic",
+                  "magnetic-toroidal"
+                ],
+                "type": "object"
+              },
+              "series": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 35.2.",
+                "properties": {
+                  "electric": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "properties": {
+                      "denominator": {
+                        "description": "See CONVENTIONS.md section 35.2.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      },
+                      "numerator": {
+                        "description": "See CONVENTIONS.md section 35.2.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "required": [
+                      "denominator",
+                      "numerator"
+                    ],
+                    "type": "object"
+                  },
+                  "electric-toroidal": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "properties": {
+                      "denominator": {
+                        "description": "See CONVENTIONS.md section 35.2.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      },
+                      "numerator": {
+                        "description": "See CONVENTIONS.md section 35.2.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "required": [
+                      "denominator",
+                      "numerator"
+                    ],
+                    "type": "object"
+                  },
+                  "magnetic": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "properties": {
+                      "denominator": {
+                        "description": "See CONVENTIONS.md section 35.2.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      },
+                      "numerator": {
+                        "description": "See CONVENTIONS.md section 35.2.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "required": [
+                      "denominator",
+                      "numerator"
+                    ],
+                    "type": "object"
+                  },
+                  "magnetic-toroidal": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "properties": {
+                      "denominator": {
+                        "description": "See CONVENTIONS.md section 35.2.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      },
+                      "numerator": {
+                        "description": "See CONVENTIONS.md section 35.2.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 35.2.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "required": [
+                      "denominator",
+                      "numerator"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "electric",
+                  "electric-toroidal",
+                  "magnetic",
+                  "magnetic-toroidal"
+                ],
+                "type": "object"
+              }
+            },
+            "required": [
+              "dimension",
+              "kramers",
+              "level",
+              "operators",
+              "properties",
+              "rows",
+              "series"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "file",
+        "levels"
+      ],
+      "type": "object"
+    },
     "level_operators": {
       "description": "See CONVENTIONS.md section 34.1.",
       "items": {
@@ -1384,6 +1811,178 @@
     "unitary_irreps": {
       "description": "See CONVENTIONS.md section 32.1.",
       "type": "string"
+    },
+    "vector_series": {
+      "description": "See CONVENTIONS.md section 35.2.",
+      "items": {
+        "additionalProperties": false,
+        "description": "See CONVENTIONS.md section 35.2.",
+        "properties": {
+          "bivariate": {
+            "description": "See CONVENTIONS.md section 35.2.",
+            "items": {
+              "additionalProperties": false,
+              "description": "See CONVENTIONS.md section 35.2.",
+              "properties": {
+                "counts": {
+                  "additionalProperties": {
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "type": "integer"
+                  },
+                  "description": "See CONVENTIONS.md section 35.2.",
+                  "type": "object"
+                },
+                "vectors": {
+                  "description": "See CONVENTIONS.md section 35.2.",
+                  "items": {
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "type": "string"
+                  },
+                  "type": "array"
+                }
+              },
+              "required": [
+                "counts",
+                "vectors"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "level": {
+            "description": "See CONVENTIONS.md section 35.2.",
+            "type": "string"
+          },
+          "series": {
+            "additionalProperties": false,
+            "description": "See CONVENTIONS.md section 35.2.",
+            "properties": {
+              "axial_even": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 35.2.",
+                "properties": {
+                  "denominator": {
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "items": {
+                      "description": "See CONVENTIONS.md section 35.2.",
+                      "type": "integer"
+                    },
+                    "type": "array"
+                  },
+                  "numerator": {
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "items": {
+                      "description": "See CONVENTIONS.md section 35.2.",
+                      "type": "integer"
+                    },
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "denominator",
+                  "numerator"
+                ],
+                "type": "object"
+              },
+              "axial_odd": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 35.2.",
+                "properties": {
+                  "denominator": {
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "items": {
+                      "description": "See CONVENTIONS.md section 35.2.",
+                      "type": "integer"
+                    },
+                    "type": "array"
+                  },
+                  "numerator": {
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "items": {
+                      "description": "See CONVENTIONS.md section 35.2.",
+                      "type": "integer"
+                    },
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "denominator",
+                  "numerator"
+                ],
+                "type": "object"
+              },
+              "polar_even": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 35.2.",
+                "properties": {
+                  "denominator": {
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "items": {
+                      "description": "See CONVENTIONS.md section 35.2.",
+                      "type": "integer"
+                    },
+                    "type": "array"
+                  },
+                  "numerator": {
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "items": {
+                      "description": "See CONVENTIONS.md section 35.2.",
+                      "type": "integer"
+                    },
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "denominator",
+                  "numerator"
+                ],
+                "type": "object"
+              },
+              "polar_odd": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 35.2.",
+                "properties": {
+                  "denominator": {
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "items": {
+                      "description": "See CONVENTIONS.md section 35.2.",
+                      "type": "integer"
+                    },
+                    "type": "array"
+                  },
+                  "numerator": {
+                    "description": "See CONVENTIONS.md section 35.2.",
+                    "items": {
+                      "description": "See CONVENTIONS.md section 35.2.",
+                      "type": "integer"
+                    },
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "denominator",
+                  "numerator"
+                ],
+                "type": "object"
+              }
+            },
+            "required": [
+              "axial_even",
+              "axial_odd",
+              "polar_even",
+              "polar_odd"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "bivariate",
+          "level",
+          "series"
+        ],
+        "type": "object"
+      },
+      "type": "array"
     }
   },
   "required": [
@@ -1393,13 +1992,15 @@
     "fusion",
     "group",
     "invariants",
+    "level_couplings",
     "permutation_representations",
     "schema",
     "subduction_corepresentations",
     "subduction_o3",
     "subgroup_lattice",
     "symmetrized_powers",
-    "unitary_irreps"
+    "unitary_irreps",
+    "vector_series"
   ],
   "title": "Point Group Atlas magnetic point-group record",
   "type": "object"

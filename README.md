@@ -178,8 +178,9 @@ The record of each finite group and the files that it names hold these contents,
   restriction of each irrep of G over ℝ to the group and the irreps of G over ℝ in the Hermitian operators on each
   level of dimension 2 or more.
 - Angular momentum: the restriction of each irrep of O(3)1′ to the group, for J ≤ 6.
-- Tensors: the tensor properties odd under time reversal that the group allows, its multipoles, and the invariant
-  polynomials of a polar vector even and an axial vector odd under time reversal.
+- Tensors: the tensor properties odd under time reversal that the group allows, its multipoles, the couplings of
+  each level and of the spins 1 and 2 to the quantities of the four kinds up to rank 4, and the invariant polynomials
+  of a polar vector even and an axial vector odd under time reversal.
 
 The record of each continuous group holds the same contents for its families of corepresentations, with their
 indicators as Haar integrals, and its closed subgroups in place of a subgroup lattice. Each record names its
@@ -194,6 +195,7 @@ The files of the magnetic point groups are in the folder `magnetic/`.
 | `magnetic/data/json/<M>.json` | the record of each group (270), named `<G>-1p` for G1′ and `<G>-<H>` for G(H) |
 | `magnetic/data/gap/`, `wolfram/`, `sympy/`, `latex/`, `pdf/` | the record in the other formats, as for the point groups (the literal is bound to `o3m`) |
 | `magnetic/data/magnetic_groups.json` | each record with its magnetic type, its symbols, G and H, and the records of one class under two names (`aliases`) |
+| `magnetic/data/level_couplings/<M>.json.gz` | the coupling tensors of the levels of each finite group, whose counts, series and properties its record holds (`level_couplings`) |
 | `magnetic/schema/` | JSON Schemas of the finite and the continuous records, and of the other files of the folder |
 
 ## Volume IV: magnetic double point groups
@@ -228,6 +230,8 @@ The record of each finite preimage and the files that it names hold these conten
   the spinor corepresentations of 2G1′ and the irreps of G over ℝ in the Hermitian operators on each spinor level of
   dimension 2 or more.
 - Angular momentum: the multiplicities of the spinor corepresentations in the irreps of Pin⁻(3)1′ for J ≤ 13/2.
+- Spinors and tensors: the couplings of each spinor level and of the spins 1/2 and 3/2 to the quantities of the four
+  kinds of volume III up to rank 4.
 
 An element of 2M acts on vectors, tensors and the functions of the directions as its image in M does, so volume
 III sets those contents. A section record holds its lift bits and its identification, and points to the records of its
@@ -244,6 +248,7 @@ The files of the magnetic double point groups are in the folder `magnetic-double
 | `magnetic-double/data/json/<2M>.json` | the record of each preimage (270), named `2<M>` (2C3v-1p, 2C3v-C3), and of each section (39), named as its image in volume III |
 | `magnetic-double/data/gap/`, `wolfram/`, `sympy/`, `latex/`, `pdf/` | the record in the other formats, as for the point groups (the literal is bound to `o3md`) |
 | `magnetic-double/data/magnetic_double_groups.json` | each record with its kind, its magnetic type, its symbols, the magnetic group that it covers and 2G |
+| `magnetic-double/data/level_couplings/<2M>.json.gz` | the coupling tensors of the spinor levels of each finite preimage, whose counts, series and properties its record holds (`level_couplings`) |
 | `magnetic-double/schema/` | JSON Schemas of the finite, the continuous and the section records, and of the other files of the folder |
 
 ## Groups

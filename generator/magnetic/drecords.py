@@ -26,6 +26,7 @@ from . import dclebsch_gordan as DCG
 from . import dcoreps as DC
 from . import dlattice as DL
 from . import dpoint as DP
+from . import level_couplings as LC
 from . import point as PT
 
 # The multiplicities of the spinor corepresentations in D^(J,p) that the records hold (section 44), 2J <= TWOJ_MAX.
@@ -169,6 +170,9 @@ def record(stem):
     doc["fusion"], doc["clebsch_gordan"] = DCG.tables(M, coreps, n_matrices)
     doc["subduction_corepresentations"] = subduction_corepresentations(M, coreps)
     doc["subgroup_lattice"] = DL.subgroup_lattice(M)
+    # the couplings of the spinor levels (section 45.2): level_couplings and vector_series, and the record's file of
+    # tensors
+    LC.add_to_record(names.CATALOGUE, stem, doc)
     return doc
 
 

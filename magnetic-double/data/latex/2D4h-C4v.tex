@@ -498,4 +498,26 @@ $\tfrac{9}{2}$ & 3 & 2\\*
 $\tfrac{11}{2}$ & 3 & 3\\*
 $\tfrac{13}{2}$ & 3 & 4\\
 \bottomrule\end{longtable}}}
+\needspace{171pt}
+\partbox{Spinors and tensors}
+\section{Couplings of a level}\label{s:level_couplings}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../magnetic/CONVENTIONS.pdf\#conv.35.2}{35.2} and \href{../../CONVENTIONS.pdf\#conv.45.2}{45.2}.
+\leavevmode\label{n:head.coupling.level}A row is a level of dimension $d$ at least 2: the spinor corepresentations of section~\ref{s:irreps}, then the restrictions of $\irrJp{\nicefrac{1}{2}}{+1}$ and $\irrJp{\nicefrac{3}{2}}{+1}$ of $\grp{Pin^{-}(3)1'}$. \label{n:head.coupling.electric}\label{n:head.coupling.electric.toroidal}\label{n:head.coupling.magnetic.toroidal}\label{n:head.coupling.magnetic}A row gives the numbers of couplings of the level to a quantity of the electric (E), electric toroidal (ET), magnetic toroidal (MT) and magnetic (M) kinds at the ranks $J = 0$ to 4. \label{n:index.g.letter}\label{n:head.coupling.span}\label{n:head.coupling.rank}It also gives the operator span (\mbox{$\mathnormal{g}$~span}) and the \mbox{$\mathnormal{g}$-matrix} rank (\mbox{$\mathnormal{g}$~rank}) of its couplings of magnetic rank 1. \label{n:head.coupling.splits}The column splits lists the kinds and ranks $J \le 2$ that split it in first order. \label{n:head.coupling.parity}The columns even and odd give the least rank at which a quantity even or odd under time reversal splits it (a dash for none up to rank 12). The record and its file of couplings hold every coupling and the series (\texttt{level\symbol{95}couplings}, \texttt{vector\symbol{95}series}).
+{\small\begin{longtable}{@{}lrllll@{}}\toprule
+level & $d$ & E & ET & MT & M\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irr{e}_{1/2}$ & 2 & 1~1~1~2~2 & 1~0~2~0~4 & 0~1~1~1~3 & 0~2~0~3~1\\*
+$\irr{e}_{3/2}$ & 2 & 1~1~1~2~2 & 1~0~2~0~4 & 0~1~1~1~3 & 0~2~0~3~1\\*
+$\irrJp{\nicefrac{1}{2}}{+1}$ & 2 & 1~1~1~2~2 & 1~0~2~0~4 & 0~1~1~1~3 & 0~2~0~3~1\\*
+$\irrJp{\nicefrac{3}{2}}{+1}$ & 4 & 2~3~5~8~8 & 2~1~7~4~12 & 0~3~5~6~10 & 0~5~3~10~6\\
+\bottomrule\end{longtable}}
+{\small\begin{longtable}{@{}lrrlrr@{}}\toprule
+level & \mbox{$\mathnormal{g}$ span} & \mbox{$\mathnormal{g}$ rank} & splits & even & odd\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irr{e}_{1/2}$ & 3 & 3 & E1~ET0,2~MT2~M1 & 0 & 1\\*
+$\irr{e}_{3/2}$ & 3 & 3 & E1~ET0,2~MT2~M1 & 0 & 1\\*
+$\irrJp{\nicefrac{1}{2}}{+1}$ & 3 & 3 & E1~ET0,2~MT2~M1 & 0 & 1\\*
+$\irrJp{\nicefrac{3}{2}}{+1}$ & 8 & 3 & E0,1,2~ET0,1,2~MT1,2~M1,2 & 0 & 1\\
+\bottomrule\end{longtable}}
+Every spinor level of $\grp{2D_{4h}}(\grp{C_{4v}})$ has dimension at least 2, and the couplings of a level through the identity are the multipoles of \href{../../../magnetic/data/pdf/D4h-C4v.pdf}{$\grp{D_{4h}}(\grp{C_{4v}})$} (the section Multipoles of its document).
 \end{document}
