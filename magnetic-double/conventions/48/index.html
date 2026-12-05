@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>48. Subgroup lattices · Conventions · Point Group Atlas</title>
+<meta name="description" content="Exact tables of the 98 point groups, 116 double point groups, 270 magnetic point groups and 309 magnetic double point groups: characters, Clebsch–Gordan coefficients and bases, in JSON, GAP, Wolfram Language and SymPy.">
+<link rel="canonical" href="https://valbert4.github.io/point-group-atlas/magnetic-double/conventions/48/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Point Group Atlas">
+<meta property="og:title" content="48. Subgroup lattices · Conventions · Point Group Atlas">
+<meta property="og:description" content="Exact tables of the 98 point groups, 116 double point groups, 270 magnetic point groups and 309 magnetic double point groups: characters, Clebsch–Gordan coefficients and bases, in JSON, GAP, Wolfram Language and SymPy.">
+<meta property="og:url" content="https://valbert4.github.io/point-group-atlas/magnetic-double/conventions/48/">
+<meta property="og:image" content="https://valbert4.github.io/point-group-atlas/static/social.png?v=43552ccfbf">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The mark and the title of the Point Group Atlas">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+try { var t = localStorage.getItem("atlas-theme");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+} catch (e) {}
+</script>
+<link rel="icon" type="image/svg+xml" href="../../../static/favicon-magnetic-double.svg">
+<link rel="stylesheet" href="../../../static/site.css?v=52a9046ef8">
+<script src="../../../static/site.js?v=333a2d9dca" defer></script>
+</head>
+<body class="volume-magnetic-double">
+<header class="bar"><a class="atlas" href="../../../"><svg class="logo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="c1" d="M55.55 47.7L95.94 47.7A46 46 0 0 0 84.11 19.14L55.55 47.7Z"/><path class="c0" d="M47.7 44.45L47.7 4.06A46 46 0 0 0 19.14 15.89L47.7 44.45Z"/><path class="c2" d="M44.45 52.3L4.06 52.3A46 46 0 0 0 15.89 80.86L44.45 52.3Z"/><path class="c3" d="M52.3 55.55L52.3 95.94A46 46 0 0 0 80.86 84.11L52.3 55.55Z"/><path class="c1 l" d="M52.3 44.45L80.86 15.89A46 46 0 0 0 52.3 4.06L52.3 44.45Z"/><path class="c0 l" d="M44.45 47.7L15.89 19.14A46 46 0 0 0 4.06 47.7L44.45 47.7Z"/><path class="c2 l" d="M47.7 55.55L19.14 84.11A46 46 0 0 0 47.7 95.94L47.7 55.55Z"/><path class="c3 l" d="M55.55 52.3L84.11 80.86A46 46 0 0 0 95.94 52.3L55.55 52.3Z"/></svg><img class="wordmark"
+ src="../../../static/wordmark.svg" alt="Point Group Atlas" width="816" height="91"></a><a class="volume" href="../../">Volume IV: magnetic double point groups</a>
+<span class="tools"><button type="button" class="daynight" title="Day or night"
+ aria-label="Switch between day and night">&#x1F312;</button></span></header>
+<nav class="crumbs" aria-label="breadcrumbs"><a href="../../../">Point Group Atlas</a> › <a href="../../">Volume IV</a> › <a href="../">Conventions</a></nav>
+<nav class="tabs conv" aria-label="sections"><ul class="parts"><li><a href="../40/" title="The parent and the records"><span class="no">40</span> <span class="t">The parent and the records</span></a></li><li><a href="../41/" title="Time reversal on spinors"><span class="no">41</span> <span class="t">Time reversal on spinors</span></a></li><li><a href="../42/" title="Spinor corepresentations"><span class="no">42</span> <span class="t">Spinor corepresentations</span></a></li><li><a href="../43/" title="The corepresentation table"><span class="no">43</span> <span class="t">The corepresentation table</span></a></li><li><a href="../44/" title="Restrictions"><span class="no">44</span> <span class="t">Restrictions</span></a></li><li><a href="../45/" title="Symmetrized powers"><span class="no">45</span> <span class="t">Symmetrized powers</span></a></li><li><a href="../46/" title="Products and Clebsch–Gordan coefficients"><span class="no">46</span> <span class="t">Products and Clebsch–Gordan coefficients</span></a></li><li><a href="../47/" title="Sections"><span class="no">47</span> <span class="t">Sections</span></a></li><li class="on"><a href="./" title="Subgroup lattices"><span class="no">48</span> <span class="t">Subgroup lattices</span></a></li><li><a href="../49/" title="Continuous groups"><span class="no">49</span> <span class="t">Continuous groups</span></a></li><li><a href="../notation/" title="Index of notation">Index of notation</a></li></ul></nav>
+<main>
+<h1 id="conv.48"><span class="no">48</span> Subgroup lattices <a class="mark-link" href="#conv.48" aria-label="link to this heading">¶</a></h1>
+<p>The subgroups of a group of this catalogue are taken up to conjugation by its elements. A subgroup that contains
+<math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mi>𝘌</mi><mo>ˉ</mo></mover></mrow><annotation encoding="application/x-tex">\bar{\mathsfit{E}}</annotation></semantics></math> is the preimage of its image, a subgroup of <span class="nowrap"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝖬</mi></mrow><annotation encoding="application/x-tex">\mathsf{M}</annotation></semantics></math>,</span> and any other is a section over its
+image (section 47). Thus the classes of the preimages are those of the subgroups of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝖬</mi></mrow><annotation encoding="application/x-tex">\mathsf{M}</annotation></semantics></math> (section 36). Over
+each of them lie the classes of its sections, the orbits under the preimage of its normalizer in <span class="nowrap"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝖬</mi></mrow><annotation encoding="application/x-tex">\mathsf{M}</annotation></semantics></math>.</span></p>
+<p>The field <code>subgroup_lattice</code> of a preimage has <code>lattice</code>, the pointer to the lattice of <span class="nowrap"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝖬</mi></mrow><annotation encoding="application/x-tex">\mathsf{M}</annotation></semantics></math>,</span> and <code>nodes</code>,
+one for each class. The nodes are sorted by order, then by the place of their node in the lattice of <span class="nowrap"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝖬</mi></mrow><annotation encoding="application/x-tex">\mathsf{M}</annotation></semantics></math>.</span> A section has
+half the order of the preimage over the same node, so the two never tie. The classes of sections over one node are in
+the order of their least members over the
+representative of the node. A member is read as the sorted list of the numbers of its elements, and the lists are in
+lexicographic order. An element is numbered by the index of its label in <span class="nowrap"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><mi>𝖦</mi></mrow><annotation encoding="application/x-tex">\mathsf{2G}</annotation></semantics></math>,</span> plus
+<math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">∣</mo><mrow><mn>𝟤</mn><mi>𝖦</mi></mrow><mo stretchy="false">∣</mo></mrow><annotation encoding="application/x-tex">\lvert\mathsf{2G}\rvert</annotation></semantics></math> for an antiunitary element of a group of magnetic type II. Each node has these fields:</p>
+<ol class="roman"><li><code>id</code>: <code>n00</code>, <code>n01</code>, ….</li><li><code>node</code>: the node of the lattice of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝖬</mi></mrow><annotation encoding="application/x-tex">\mathsf{M}</annotation></semantics></math> that the class lies over.</li><li><code>kind</code>: <code>"preimage"</code> or <code>"section"</code>.</li><li><code>magnetic_type</code> and <code>symbol</code>: those of that node, the symbol with the prefix 2 for a preimage and with b appended for
+the second class of sections.</li><li><code>record</code>: the record of the subgroup, among the double point groups in magnetic type I and in this catalogue
+otherwise, or the null <code>outside-the-catalogue</code>.</li><li><code>order</code>, <code>class_size</code>, <code>normal</code>: as in section 15.1.</li><li><code>normalizer</code>, <code>centralizer</code>: the ids of the classes of the normalizer and of the centralizer of the representative
+in the group.</li><li><code>covers</code>: the ids of the classes that the class covers, as in section 15.1.</li></ol>
+<p>A document draws the lattice when it has at most 60 classes.</p>
+</main>
+<nav class="pager"><a class="prev" href="../47/">← 47. Sections</a><a class="next" href="../49/">49. Continuous groups →</a></nav>
+<footer class="foot">Point Group Atlas &middot; <a href="https://github.com/valbert4/point-group-atlas">GitHub</a> &middot; <a class="report" href="https://github.com/valbert4/point-group-atlas/issues/new?template=error.yml&amp;title=Conventions%2C%2048.%20Subgroup%20lattices%3A%20&amp;address=https%3A%2F%2Fvalbert4.github.io%2Fpoint-group-atlas%2Fmagnetic-double%2Fconventions%2F48%2F&amp;version=a7c254261b53862325809fc662dc4bc3772737cb" target="_blank" rel="noopener">Report an error</a></footer>
+</body>
+</html>

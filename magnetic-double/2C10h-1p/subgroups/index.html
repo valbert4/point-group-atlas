@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.1 Subgroup lattice · 2C10h-1p · Point Group Atlas</title>
+<meta name="description" content="Exact tables of the 98 point groups, 116 double point groups, 270 magnetic point groups and 309 magnetic double point groups: characters, Clebsch–Gordan coefficients and bases, in JSON, GAP, Wolfram Language and SymPy.">
+<link rel="canonical" href="https://valbert4.github.io/point-group-atlas/magnetic-double/2C10h-1p/subgroups/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Point Group Atlas">
+<meta property="og:title" content="3.1 Subgroup lattice · 2C10h-1p · Point Group Atlas">
+<meta property="og:description" content="Exact tables of the 98 point groups, 116 double point groups, 270 magnetic point groups and 309 magnetic double point groups: characters, Clebsch–Gordan coefficients and bases, in JSON, GAP, Wolfram Language and SymPy.">
+<meta property="og:url" content="https://valbert4.github.io/point-group-atlas/magnetic-double/2C10h-1p/subgroups/">
+<meta property="og:image" content="https://valbert4.github.io/point-group-atlas/static/social.png?v=43552ccfbf">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The mark and the title of the Point Group Atlas">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+try { var t = localStorage.getItem("atlas-theme");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+} catch (e) {}
+</script>
+<link rel="icon" type="image/svg+xml" href="../../../static/favicon-magnetic-double.svg">
+<link rel="stylesheet" href="../../../static/site.css?v=52a9046ef8">
+<script src="../../../static/site.js?v=333a2d9dca" defer></script>
+</head>
+<body class="volume-magnetic-double group">
+<header class="bar"><a class="atlas" href="../../../"><svg class="logo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="c1" d="M55.55 47.7L95.94 47.7A46 46 0 0 0 84.11 19.14L55.55 47.7Z"/><path class="c0" d="M47.7 44.45L47.7 4.06A46 46 0 0 0 19.14 15.89L47.7 44.45Z"/><path class="c2" d="M44.45 52.3L4.06 52.3A46 46 0 0 0 15.89 80.86L44.45 52.3Z"/><path class="c3" d="M52.3 55.55L52.3 95.94A46 46 0 0 0 80.86 84.11L52.3 55.55Z"/><path class="c1 l" d="M52.3 44.45L80.86 15.89A46 46 0 0 0 52.3 4.06L52.3 44.45Z"/><path class="c0 l" d="M44.45 47.7L15.89 19.14A46 46 0 0 0 4.06 47.7L44.45 47.7Z"/><path class="c2 l" d="M47.7 55.55L19.14 84.11A46 46 0 0 0 47.7 95.94L47.7 55.55Z"/><path class="c3 l" d="M55.55 52.3L84.11 80.86A46 46 0 0 0 95.94 52.3L55.55 52.3Z"/></svg><img class="wordmark"
+ src="../../../static/wordmark.svg" alt="Point Group Atlas" width="816" height="91"></a><a class="volume" href="../../">Volume IV: magnetic double point groups</a>
+<span class="tools"><button type="button" class="daynight" title="Day or night"
+ aria-label="Switch between day and night">&#x1F312;</button><nav class="related" aria-label="related groups"><a class="cell volume-rotation" href="../../../rotation/C10h/subgroups/" aria-label="Volume I: C10h"><span class="grp">C<sub>10h</sub></span></a><a class="cell volume-double" href="../../../double/2C10h/subgroups/" aria-label="Volume II: 2C10h"><span class="grp">2C<sub>10h</sub></span></a><a class="cell volume-magnetic" href="../../../magnetic/C10h-1p/subgroups/" aria-label="Volume III: C10h1′"><span class="grp">C<sub>10h</sub>1′</span></a><span class="cell volume-magnetic-double on" aria-current="true"><span class="vh">Volume IV: </span><span class="grp">2C<sub>10h</sub>1′</span></span></nav></span></header>
+<nav class="crumbs" aria-label="breadcrumbs"><a href="../../../">Point Group Atlas</a> › <a href="../../">Volume IV</a> › <a href="../../#family-Cnh">C<sub><i>N</i>h</sub></a> › <a href="../"><span class="grp">2C<sub>10h</sub>1′</span></a> › <span><span class="no">3</span> Subgroups</span></nav>
+<nav class="tabs" aria-label="parts and sections"><ul class="parts"><li><a href="../identification/"><span class="no">1</span> The group</a></li><li><a href="../irreps/"><span class="no">2</span> Representations</a></li><li class="on"><a href="./"><span class="no">3</span> Subgroups</a></li><li><a href="../subduction_parent/"><span class="no">4</span> Angular momentum</a></li></ul><ul class="sections"><li class="on"><a href="./"><span class="no">3.1</span> Subgroup lattice</a></li></ul></nav>
+<main>
+<h1 id="s:subgroups"><span class="no">3.1</span> Subgroup lattice <a class="mark-link" href="#s:subgroups" aria-label="link to this heading">¶</a></h1>
+<p class="data">Data: <code>subgroup_lattice</code> in <a class="dl" href="https://github.com/valbert4/point-group-atlas/raw/a7c254261b53862325809fc662dc4bc3772737cb/magnetic-double/data/json/2C10h-1p.json" data-raw="https://raw.githubusercontent.com/valbert4/point-group-atlas/a7c254261b53862325809fc662dc4bc3772737cb/magnetic-double/data/json/2C10h-1p.json" download="2C10h-1p.json">JSON</a> · <a class="dl" href="https://github.com/valbert4/point-group-atlas/raw/a7c254261b53862325809fc662dc4bc3772737cb/magnetic-double/data/gap/2C10h-1p.g" data-raw="https://raw.githubusercontent.com/valbert4/point-group-atlas/a7c254261b53862325809fc662dc4bc3772737cb/magnetic-double/data/gap/2C10h-1p.g" download="2C10h-1p.g">GAP</a> · <a class="dl" href="https://github.com/valbert4/point-group-atlas/raw/a7c254261b53862325809fc662dc4bc3772737cb/magnetic-double/data/wolfram/2C10h-1p.wl" data-raw="https://raw.githubusercontent.com/valbert4/point-group-atlas/a7c254261b53862325809fc662dc4bc3772737cb/magnetic-double/data/wolfram/2C10h-1p.wl" download="2C10h-1p.wl">Wolfram Language</a> · <a class="dl" href="https://github.com/valbert4/point-group-atlas/raw/a7c254261b53862325809fc662dc4bc3772737cb/magnetic-double/data/sympy/2C10h-1p.py" data-raw="https://raw.githubusercontent.com/valbert4/point-group-atlas/a7c254261b53862325809fc662dc4bc3772737cb/magnetic-double/data/sympy/2C10h-1p.py" download="2C10h-1p.py">SymPy</a></p>
+<p>Conventions: sections <a href="../../../rotation/conventions/15/#conv.15">15</a>, <a href="../../../magnetic/conventions/36/#conv.36">36</a> and <a href="../../conventions/48/#conv.48">48</a>. The diagram shows the conjugacy classes of subgroups, each joined to the classes of its maximal subgroups, and the orders increase upward. <span class="anchor" id="n:index.conjugates.c"></span>A normal subgroup is framed, and <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo lspace="0em" rspace="0em">×</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">{\times}c</annotation></semantics></math> is the number <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">c &gt; 1</annotation></semantics></math> of conjugate subgroups. <span class="anchor" id="n:mark.letter"></span>A gray letter after a symbol distinguishes the classes of subgroups with that symbol, which are not conjugate in <span class="nowrap"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math>.</span> The table uses the same letters. A class of subgroups that contains <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mi>𝘌</mi><mo>ˉ</mo></mover></mrow><annotation encoding="application/x-tex">\mathsfit{\bar{E}}</annotation></semantics></math> is the preimage of a class of subgroups of <span class="nowrap"><a aria-label="C10h1′" href="../../../magnetic/C10h-1p/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{C_{10h}1'}</annotation></semantics></math></a>,</span> and any other is a class of sections over one (<a href="../../conventions/">Conventions</a>, section <a href="../../conventions/48/#conv.48">48</a>). The table lists the classes by order, then in the order of the classes of subgroups of <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{C_{10h}1'}</annotation></semantics></math> that they lie over. <span class="anchor" id="n:head.subgroup"></span><span class="anchor" id="n:head.magnetic.type"></span><span class="anchor" id="n:head.order"></span><span class="anchor" id="n:head.conjugates"></span><span class="anchor" id="n:head.normal"></span>A row gives the representative of a class of subgroups (subgrp), its magnetic type (type), its order, the number of subgroups in the class (conjugates) and whether the representative is normal. <span class="anchor" id="n:head.normalizer"></span><span class="anchor" id="n:head.centralizer"></span>It also gives its normalizer and its centralizer in <span class="nowrap"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math>,</span> by their classes.</p>
+<div class="center"><figure class="diagram"><div class="scroll"><svg class="diagram" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-28.711 -43.66 482.388 520.207" width="772" height="832">
+<defs>
+<path id='d15adc27a-g0-48' d='M2.917-1.943C2.917-2.23 2.917-2.929 2.636-3.419C2.331-3.957 1.871-4.047 1.584-4.047C1.315-4.047 .849-3.963 .55-3.449C.263-2.971 .251-2.319 .251-1.943C.251-1.5 .275-.956 .526-.502C.789-.018 1.231 .126 1.584 .126C2.182 .126 2.511-.221 2.69-.598C2.899-1.022 2.917-1.572 2.917-1.943ZM1.584-.269C1.333-.269 1.046-.412 .897-.843C.777-1.207 .771-1.584 .771-2.02C.771-2.57 .771-3.652 1.584-3.652S2.397-2.57 2.397-2.02C2.397-1.626 2.397-1.178 2.254-.795C2.086-.365 1.781-.269 1.584-.269Z'/>
+<path id='d15adc27a-g0-49' d='M1.919-4.047H1.787C1.399-3.688 .909-3.664 .55-3.652V-3.276C.783-3.282 1.082-3.294 1.381-3.413V-.377H.586V0H2.714V-.377H1.919V-4.047Z'/>
+<path id='d15adc27a-g0-50' d='M1.692-.46C1.62-.46 1.548-.454 1.476-.454H.795L1.722-1.273C1.829-1.369 2.122-1.59 2.236-1.686C2.499-1.925 2.851-2.236 2.851-2.756C2.851-3.431 2.349-4.047 1.494-4.047C.861-4.047 .466-3.706 .263-3.096L.544-2.744C.681-3.246 .891-3.634 1.411-3.634C1.913-3.634 2.295-3.282 2.295-2.744C2.295-2.248 2.002-1.967 1.644-1.626C1.524-1.506 1.201-1.237 1.076-1.118C.903-.962 .49-.562 .317-.412V0H2.851V-.46H1.692Z'/>
+<path id='d15adc27a-g0-53' d='M.98-3.509H2.636V-3.921H.502V-1.686H.938C1.082-2.008 1.363-2.152 1.632-2.152C1.877-2.152 2.248-1.985 2.248-1.225C2.248-.442 1.751-.269 1.447-.269C1.052-.269 .669-.478 .466-.819L.239-.46C.532-.096 .974 .126 1.447 .126C2.236 .126 2.851-.484 2.851-1.213C2.851-1.955 2.301-2.546 1.644-2.546C1.387-2.546 1.16-2.457 .98-2.307V-3.509Z'/>
+<path id='d15adc27a-g0-67' d='M3.7-.729C3.282-.472 3.09-.359 2.493-.359C1.566-.359 1.004-1.225 1.004-2.086C1.004-2.971 1.62-3.802 2.493-3.802C2.887-3.802 3.294-3.676 3.569-3.467L3.664-4.011C3.246-4.166 2.911-4.214 2.475-4.214C1.291-4.214 .406-3.234 .406-2.08C.406-.849 1.345 .06 2.511 .06C3.096 .06 3.341-.06 3.736-.275L3.7-.729Z'/>
+<path id='d15adc27a-g0-83' d='M2.953-3.981C2.57-4.178 2.23-4.274 1.787-4.274C.885-4.274 .353-3.664 .353-3.09C.353-2.845 .43-2.558 .723-2.283C.986-2.038 1.261-1.979 1.632-1.889C2.134-1.769 2.271-1.739 2.445-1.56C2.558-1.447 2.654-1.279 2.654-1.076C2.654-.705 2.319-.323 1.739-.323C1.399-.323 .849-.424 .377-.825L.281-.287C.58-.114 1.076 .126 1.745 .126C2.576 .126 3.168-.478 3.168-1.148C3.168-1.632 2.887-1.907 2.768-2.032C2.517-2.277 2.242-2.343 1.781-2.451C1.417-2.534 1.225-2.582 1.082-2.72C1.004-2.798 .867-2.935 .867-3.162C.867-3.497 1.201-3.844 1.781-3.844C2.236-3.844 2.552-3.7 2.857-3.443L2.953-3.981Z'/>
+<path id='d15adc27a-g0-104' d='M2.78-1.769C2.78-2.236 2.642-2.714 1.907-2.714C1.393-2.714 1.118-2.415 .998-2.289V-4.148H.496V0H1.016V-1.453C1.016-1.847 1.184-2.319 1.644-2.319C2.26-2.319 2.26-1.901 2.26-1.728V0H2.78V-1.769Z'/>
+<path id='d15adc27a-g0-105' d='M1.052-4.101H.448V-3.497H1.052V-4.101ZM1.004-2.654H.502V0H1.004V-2.654Z'/>
+<path id='d15adc27a-g0-115' d='M2.182-2.558C1.775-2.726 1.476-2.744 1.261-2.744C1.112-2.744 .209-2.744 .209-1.949C.209-1.668 .365-1.512 .442-1.441C.652-1.231 .903-1.184 1.219-1.124C1.5-1.07 1.823-1.01 1.823-.723C1.823-.347 1.327-.347 1.243-.347C.861-.347 .502-.484 .263-.652L.179-.203C.383-.102 .747 .06 1.243 .06C1.512 .06 1.775 .018 1.997-.143C2.218-.311 2.289-.574 2.289-.777C2.289-.885 2.277-1.118 2.026-1.345C1.805-1.542 1.59-1.584 1.303-1.638C.95-1.704 .675-1.757 .675-2.02C.675-2.361 1.112-2.361 1.201-2.361C1.542-2.361 1.805-2.289 2.104-2.134L2.182-2.558Z'/>
+<use id='d15adc27a-g1-49' xlink:href='#d15adc27a-g0-49' transform='scale(1.333)'/>
+<use id='d15adc27a-g1-50' xlink:href='#d15adc27a-g0-50' transform='scale(1.333)'/>
+<use id='d15adc27a-g1-67' xlink:href='#d15adc27a-g0-67' transform='scale(1.333)'/>
+<use id='d15adc27a-g1-83' xlink:href='#d15adc27a-g0-83' transform='scale(1.333)'/>
+<path id='d15adc27a-g2-48' d='M1.877-2.809C1.919-2.899 1.931-2.965 1.931-3.001C1.931-3.186 1.763-3.341 1.566-3.341C1.327-3.341 1.255-3.132 1.231-3.049L.395-.49C.383-.454 .365-.406 .365-.383C.365-.281 .604-.233 .61-.233C.664-.233 .687-.287 .711-.335L1.877-2.809Z'/>
+<path id='d15adc27a-g3-40' d='M2.654 1.993C2.718 1.993 2.813 1.993 2.813 1.897C2.813 1.865 2.805 1.857 2.702 1.753C1.61 .725 1.339-.757 1.339-1.993C1.339-4.288 2.287-5.364 2.694-5.731C2.805-5.834 2.813-5.842 2.813-5.882S2.782-5.978 2.702-5.978C2.574-5.978 2.176-5.571 2.112-5.499C1.044-4.384 .821-2.949 .821-1.993C.821-.207 1.57 1.227 2.654 1.993Z'/>
+<path id='d15adc27a-g3-41' d='M2.463-1.993C2.463-2.75 2.335-3.658 1.841-4.599C1.451-5.332 .725-5.978 .582-5.978C.502-5.978 .478-5.922 .478-5.882C.478-5.85 .478-5.834 .574-5.738C1.69-4.678 1.945-3.22 1.945-1.993C1.945 .295 .996 1.379 .59 1.745C.486 1.849 .478 1.857 .478 1.897S.502 1.993 .582 1.993C.709 1.993 1.108 1.586 1.172 1.514C2.24 .399 2.463-1.036 2.463-1.993Z'/>
+<path id='d15adc27a-g3-98' d='M1.467-5.531L.279-5.444V-5.181C.821-5.181 .885-5.125 .885-4.734V0H1.132L1.419-.494C1.61-.223 1.985 .08 2.527 .08C3.539 .08 4.415-.701 4.415-1.722C4.415-2.726 3.595-3.515 2.622-3.515C1.993-3.515 1.602-3.172 1.467-3.029V-5.531ZM1.49-2.519C1.49-2.67 1.49-2.686 1.61-2.829C1.841-3.124 2.216-3.292 2.574-3.292C2.989-3.292 3.3-3.045 3.459-2.805C3.595-2.59 3.706-2.311 3.706-1.73C3.706-1.546 3.706-.98 3.419-.606C3.132-.247 2.758-.143 2.495-.143C2.112-.143 1.793-.343 1.586-.654C1.49-.805 1.49-.813 1.49-.964V-2.519Z'/>
+<path id='d15adc27a-g4-97' d='M3.11-1.869C3.11-2.239 3.11-2.504 2.79-2.762C2.504-2.999 2.169-3.11 1.757-3.11C1.095-3.11 .628-2.859 .628-2.434C.628-2.211 .781-2.092 .962-2.092C1.151-2.092 1.29-2.232 1.29-2.42C1.29-2.538 1.234-2.685 1.046-2.741C1.297-2.915 1.702-2.915 1.743-2.915C2.134-2.915 2.559-2.657 2.559-2.071V-1.855C2.176-1.841 1.716-1.82 1.206-1.632C.579-1.402 .384-1.018 .384-.704C.384-.105 1.109 .07 1.604 .07C2.162 .07 2.49-.244 2.636-.516C2.664-.23 2.852 .035 3.173 .035C3.187 .035 3.864 .035 3.864-.628V-1.011H3.626V-.635C3.626-.565 3.626-.23 3.368-.23S3.11-.558 3.11-.649V-1.869ZM2.559-.983C2.559-.314 1.974-.126 1.66-.126C1.304-.126 .969-.363 .969-.704C.969-1.088 1.304-1.625 2.559-1.674V-.983Z'/>
+<path id='d15adc27a-g4-98' d='M1.388-4.84L.342-4.763V-4.512C.816-4.512 .865-4.456 .865-4.108V0H1.102L1.346-.425C1.611-.077 1.995 .07 2.364 .07C3.285 .07 4.073-.621 4.073-1.506C4.073-2.357 3.354-3.075 2.441-3.075C2.022-3.075 1.639-2.908 1.388-2.657V-4.84ZM1.416-2.336C1.611-2.657 1.988-2.88 2.406-2.88C2.797-2.88 3.075-2.657 3.215-2.448C3.354-2.246 3.438-1.974 3.438-1.513C3.438-1.353 3.438-.83 3.152-.502C2.873-.188 2.532-.126 2.329-.126C1.771-.126 1.492-.565 1.416-.711V-2.336Z'/>
+</defs>
+<g id='d15adc27a-page1'>
+<path d='M212.313 471.563L-17.863 414.871' stroke='#808080' fill='none' stroke-width='.399'/>
+<path d='M212.313 471.563L188.219 414.871' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M212.313 471.563L250.016 414.871' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M212.313 471.563L21.539 414.871' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M212.313 471.563L322.582 414.871' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M212.313 471.563L369.641 414.871' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M212.313 471.563L282.898 414.871' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-17.863 414.871L39.113 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-17.863 414.871L101.195 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M188.219 414.871L101.195 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M250.016 414.871L101.195 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-17.863 414.871L64.625 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-17.863 414.871L186.801 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-17.863 414.871L152.219 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M21.539 414.871L152.219 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M322.582 414.871L152.219 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-17.863 414.871L-8.508 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-17.863 414.871L220.816 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M369.641 414.871L220.816 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M282.898 414.871L220.816 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M188.219 414.871L344.695 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M21.539 414.871L344.695 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M369.641 414.871L344.695 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M188.219 414.871L386.648 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M322.582 414.871L386.648 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M282.898 414.871L386.648 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M250.016 414.871L264.473 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M21.539 414.871L264.473 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M282.898 414.871L264.473 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M250.016 414.871L432.285 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M322.582 414.871L432.285 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M369.641 414.871L432.285 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M39.113 358.176L232.156 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M101.195 358.176L232.156 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M64.625 358.176L232.156 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M39.113 358.176L312.094 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M186.801 358.176L312.094 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M101.195 358.176L198.141 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M186.801 358.176L198.141 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-8.508 358.176L198.141 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M186.801 358.176L341.574 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M220.816 358.176L341.574 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M39.113 358.176L136.344 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-8.508 358.176L136.344 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M220.816 358.176L136.344 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M101.195 358.176L384.094 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M152.219 358.176L384.094 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M220.816 358.176L384.094 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M344.695 358.176L384.094 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M386.648 358.176L384.094 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M264.473 358.176L384.094 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M432.285 358.176L384.094 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M64.625 358.176L94.391 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M152.219 358.176L94.391 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-8.508 358.176L94.391 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-17.863 414.871L100.344 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M220.816 301.484L100.344 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M250.016 414.871L207.496 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M220.816 301.484L207.496 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M21.539 414.871L145.984 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M220.816 301.484L145.984 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M322.582 414.871L257.387 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M369.641 414.871L356.598 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M220.816 301.484L356.598 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M220.816 301.484L307.277 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M341.574 244.789L440.223 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M384.094 244.789L440.223 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M39.113 358.176L39.684 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M100.344 188.098L39.684 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M101.195 358.176L134.645 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M100.344 188.098L134.645 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M183.684 188.098L134.645 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M207.496 188.098L134.645 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M64.625 358.176L66.328 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M100.344 188.098L66.328 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M186.801 358.176L162.422 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M100.344 188.098L162.422 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M100.344 188.098L100.629 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M145.984 188.098L100.629 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M257.387 188.098L100.629 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-8.508 358.176L-4.539 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M100.344 188.098L-4.539 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M100.344 188.098L198.707 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M356.598 188.098L198.707 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M307.277 188.098L198.707 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M183.684 188.098L301.606 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M145.984 188.098L301.606 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M356.598 188.098L301.606 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M183.684 188.098L350.93 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M257.387 188.098L350.93 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M307.277 188.098L350.93 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M207.496 188.098L248.316 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M145.984 188.098L248.316 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M307.277 188.098L248.316 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M432.285 358.176L403.938 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M207.496 188.098L403.938 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M257.387 188.098L403.938 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M356.598 188.098L403.938 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M39.684 74.707L112.531 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M134.645 74.707L112.531 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M66.328 74.707L112.531 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M39.684 74.707L144 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M162.422 74.707L144 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M100.629 74.707L144 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M134.645 74.707L81.352 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M162.422 74.707L81.352 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-4.539 74.707L81.352 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M66.328 74.707L176.879 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M162.422 74.707L176.879 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M198.707 74.707L176.879 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M39.684 74.707L41.098 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-4.539 74.707L41.098 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M198.707 74.707L41.098 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M134.645 74.707L235.273 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M100.629 74.707L235.273 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M198.707 74.707L235.273 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M301.606 74.707L235.273 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M350.93 74.707L235.273 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M248.316 74.707L235.273 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M403.938 74.707L235.273 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M94.391 244.789L-7.656 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M66.328 74.707L-7.656 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M100.629 74.707L-7.656 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-4.539 74.707L-7.656 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M112.531 18.016L212.313-38.68' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M144 18.016L212.313-38.68' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M81.352 18.016L212.313-38.68' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M176.879 18.016L212.313-38.68' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M41.098 18.016L212.313-38.68' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M235.273 18.016L212.313-38.68' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-7.656 18.016L212.313-38.68' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M206.277 476.348H218.352V466.781H206.277Z' fill='#fff'/>
+<path d='M206.277 476.348H218.352V466.781H206.277Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -4.542 1.993)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+</g>
+<path d='M-26.016 419.652H-9.707V410.09H-26.016Z' fill='#fff'/>
+<path d='M-26.016 419.652H-9.707V410.09H-26.016Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -236.835 -54.701)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+</g>
+<path d='M183.012 419.652H193.426V410.09H183.012Z' fill='#fff'/>
+<path d='M183.012 419.652H193.426V410.09H183.012Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -27.807 -54.701)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.915' xlink:href='#d15adc27a-g0-105'/>
+</g>
+<path d='M242.457 419.652H257.574V410.09H242.457Z' fill='#fff'/>
+<path d='M242.457 419.652H257.574V410.09H242.457Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 31.637 -54.701)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.915' xlink:href='#d15adc27a-g0-105'/>
+<use x='219.738' y='471.564' xlink:href='#d15adc27a-g3-98'/>
+</g>
+<path d='M4.977 419.652H38.105V410.09H4.977Z' fill='#fff'/>
+<path d='M4.977 419.652H38.105V410.09H4.977Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -205.843 -54.701)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.741' xlink:href='#d15adc27a-g0-50'/>
+<use x='221.398' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='224.691' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='230.102' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='233.775' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 -205.843 -54.701)'>
+<use x='238.48' y='471.564' xlink:href='#d15adc27a-g4-97'/>
+</g>
+<path d='M305.805 419.652H339.359V410.09H305.805Z' fill='#fff'/>
+<path d='M305.805 419.652H339.359V410.09H305.805Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 94.986 -54.701)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.741' xlink:href='#d15adc27a-g0-50'/>
+<use x='221.398' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='224.691' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='230.102' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='233.775' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 94.986 -54.701)'>
+<use x='238.48' y='471.564' xlink:href='#d15adc27a-g4-98'/>
+</g>
+<path d='M353.445 419.652H385.832V410.09H353.445Z' fill='#fff'/>
+<path d='M353.445 419.652H385.832V410.09H353.445Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 142.626 -54.701)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.56' xlink:href='#d15adc27a-g0-115'/>
+<use x='220.657' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='223.95' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='229.361' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='233.034' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 142.626 -54.701)'>
+<use x='237.739' y='471.564' xlink:href='#d15adc27a-g4-97'/>
+</g>
+<path d='M266.492 419.652H299.305V410.09H266.492Z' fill='#fff'/>
+<path d='M266.492 419.652H299.305V410.09H266.492Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 55.671 -54.701)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.56' xlink:href='#d15adc27a-g0-115'/>
+<use x='220.657' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='223.95' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='229.361' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='233.034' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 55.671 -54.701)'>
+<use x='237.739' y='471.564' xlink:href='#d15adc27a-g4-98'/>
+</g>
+<path d='M30.961 362.957H47.27V353.395H30.961Z' fill='#fff'/>
+<path d='M30.961 362.957H47.27V353.395H30.961Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -179.858 -111.395)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.741' xlink:href='#d15adc27a-g0-50'/>
+</g>
+<path d='M93.871 362.957H108.52V353.395H93.871Z' fill='#fff'/>
+<path d='M93.871 362.957H108.52V353.395H93.871Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -116.948 -111.395)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.915' xlink:href='#d15adc27a-g0-105'/>
+</g>
+<path d='M56.844 362.957H72.41V353.395H56.844Z' fill='#fff'/>
+<path d='M56.844 362.957H72.41V353.395H56.844Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -153.976 -111.395)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.56' xlink:href='#d15adc27a-g0-115'/>
+</g>
+<path d='M175.188 362.957H198.414V353.395H175.188Z' fill='#fff'/>
+<path d='M175.188 362.957H198.414V353.395H175.188Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -35.63 -111.395)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='225.632' y='471.564' xlink:href='#d15adc27a-g1-49'/>
+<use x='229.866' y='468.751' xlink:href='#d15adc27a-g2-48'/>
+</g>
+<path d='M136.231 362.957H168.207V353.395H136.231Z' fill='#fff'/>
+<path d='M136.231 362.957H168.207V353.395H136.231Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -74.59 -111.395)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.741' xlink:href='#d15adc27a-g0-50'/>
+<use x='225.632' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='228.926' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='234.336' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='238.01' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<path d='M-23.668 362.957H6.652V353.395H-23.668Z' fill='#fff'/>
+<path d='M-23.668 362.957H6.652V353.395H-23.668Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -234.486 -111.395)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.915' xlink:href='#d15adc27a-g0-105'/>
+<use x='223.972' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='227.265' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='232.675' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='236.349' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<path d='M205.199 362.957H236.438V353.395H205.199Z' fill='#fff'/>
+<path d='M205.199 362.957H236.438V353.395H205.199Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -5.62 -111.395)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.56' xlink:href='#d15adc27a-g0-115'/>
+<use x='224.891' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='228.185' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='233.595' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='237.269' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<path d='M327.32 362.957H362.066V353.395H327.32Z' fill='#fff'/>
+<path d='M327.32 362.957H362.066V353.395H327.32Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 116.501 -111.395)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.97' xlink:href='#d15adc27a-g0-50'/>
+<use x='220.9' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='224.677' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='227.971' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='233.381' y='472.915' xlink:href='#d15adc27a-g0-105'/>
+<use x='235.394' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 116.501 -111.395)'>
+<use x='240.099' y='471.564' xlink:href='#d15adc27a-g4-97'/>
+</g>
+<path d='M369.059 362.957H404.234V353.395H369.059Z' fill='#fff'/>
+<path d='M369.059 362.957H404.234V353.395H369.059Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 158.24 -111.395)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.97' xlink:href='#d15adc27a-g0-50'/>
+<use x='220.9' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='224.677' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='227.971' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='233.381' y='472.915' xlink:href='#d15adc27a-g0-105'/>
+<use x='235.394' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 158.24 -111.395)'>
+<use x='240.099' y='471.564' xlink:href='#d15adc27a-g4-98'/>
+</g>
+<path d='M244.746 362.957H284.199V353.395H244.746Z' fill='#fff'/>
+<path d='M244.746 362.957H284.199V353.395H244.746Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 33.927 -111.395)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.97' xlink:href='#d15adc27a-g0-50'/>
+<use x='220.9' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='224.677' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='227.971' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='233.381' y='472.915' xlink:href='#d15adc27a-g0-105'/>
+<use x='235.394' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+<use x='238.688' y='471.564' xlink:href='#d15adc27a-g3-98'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 33.927 -111.395)'>
+<use x='244.804' y='471.564' xlink:href='#d15adc27a-g4-97'/>
+</g>
+<path d='M412.344 362.957H452.227V353.395H412.344Z' fill='#fff'/>
+<path d='M412.344 362.957H452.227V353.395H412.344Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 201.526 -111.395)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.97' xlink:href='#d15adc27a-g0-50'/>
+<use x='220.9' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='224.677' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='227.971' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='233.381' y='472.915' xlink:href='#d15adc27a-g0-105'/>
+<use x='235.394' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+<use x='238.688' y='471.564' xlink:href='#d15adc27a-g3-98'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 201.526 -111.395)'>
+<use x='244.804' y='471.564' xlink:href='#d15adc27a-g4-98'/>
+</g>
+<path d='M214.781 306.266H226.856V296.699H214.781Z' fill='#fff'/>
+<path d='M214.781 306.266H226.856V296.699H214.781Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 3.962 -168.088)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.741' xlink:href='#d15adc27a-g0-53'/>
+</g>
+<path d='M222.363 249.57H241.949V240.008H222.363Z' fill='#fff'/>
+<path d='M222.363 249.57H241.949V240.008H222.363Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 11.544 -224.782)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.97' xlink:href='#d15adc27a-g0-50'/>
+<use x='225.134' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+</g>
+<path d='M300.481 249.57H323.707V240.008H300.481Z' fill='#fff'/>
+<path d='M300.481 249.57H323.707V240.008H300.481Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 89.662 -224.782)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.741' xlink:href='#d15adc27a-g0-50'/>
+<use x='225.632' y='471.564' xlink:href='#d15adc27a-g1-49'/>
+<use x='229.866' y='468.751' xlink:href='#d15adc27a-g2-48'/>
+</g>
+<path d='M187.359 249.57H208.922V240.008H187.359Z' fill='#fff'/>
+<path d='M187.359 249.57H208.922V240.008H187.359Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -23.462 -224.782)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.915' xlink:href='#d15adc27a-g0-105'/>
+<use x='223.972' y='471.564' xlink:href='#d15adc27a-g1-49'/>
+<use x='228.206' y='468.751' xlink:href='#d15adc27a-g2-48'/>
+</g>
+<path d='M330.332 249.57H352.816V240.008H330.332Z' fill='#fff'/>
+<path d='M330.332 249.57H352.816V240.008H330.332Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 119.513 -224.782)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.56' xlink:href='#d15adc27a-g0-115'/>
+<use x='224.891' y='471.564' xlink:href='#d15adc27a-g1-49'/>
+<use x='229.125' y='468.751' xlink:href='#d15adc27a-g2-48'/>
+</g>
+<path d='M118.715 249.57H153.973V240.008H118.715Z' fill='#fff'/>
+<path d='M118.715 249.57H153.973V240.008H118.715Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -92.104 -224.782)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.97' xlink:href='#d15adc27a-g0-50'/>
+<use x='225.134' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='228.912' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='232.205' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='237.615' y='472.741' xlink:href='#d15adc27a-g0-50'/>
+<use x='241.289' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<path d='M367.297 249.57H400.895V240.008H367.297Z' fill='#fff'/>
+<path d='M367.297 249.57H400.895V240.008H367.297Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 156.477 -224.782)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.97' xlink:href='#d15adc27a-g0-50'/>
+<use x='225.134' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='228.912' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='232.205' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='237.615' y='472.915' xlink:href='#d15adc27a-g0-105'/>
+<use x='239.629' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<path d='M77.133 249.57H111.648V240.008H77.133Z' fill='#fff'/>
+<path d='M77.133 249.57H111.648V240.008H77.133Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -133.687 -224.782)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.97' xlink:href='#d15adc27a-g0-50'/>
+<use x='225.134' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='228.912' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='232.205' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='237.615' y='472.56' xlink:href='#d15adc27a-g0-115'/>
+<use x='240.548' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<path d='M92.191 192.879H108.496V183.313H92.191Z' fill='#fff'/>
+<path d='M92.191 192.879H108.496V183.313H92.191Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -118.629 -281.476)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.741' xlink:href='#d15adc27a-g0-53'/>
+</g>
+<path d='M176.414 192.879H190.957V183.313H176.414Z' fill='#fff'/>
+<path d='M176.414 192.879H190.957V183.313H176.414Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -34.407 -281.476)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-83'/>
+<use x='217.019' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='220.194' y='472.741' xlink:href='#d15adc27a-g0-48'/>
+</g>
+<path d='M197.871 192.879H217.117V183.313H197.871Z' fill='#fff'/>
+<path d='M197.871 192.879H217.117V183.313H197.871Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -12.948 -281.476)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-83'/>
+<use x='217.019' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='220.194' y='472.741' xlink:href='#d15adc27a-g0-48'/>
+<use x='223.868' y='471.564' xlink:href='#d15adc27a-g3-98'/>
+</g>
+<path d='M127.832 192.879H164.133V183.313H127.832Z' fill='#fff'/>
+<path d='M127.832 192.879H164.133V183.313H127.832Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -82.988 -281.476)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='220.9' y='472.741' xlink:href='#d15adc27a-g0-48'/>
+<use x='224.574' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='227.867' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='233.277' y='472.741' xlink:href='#d15adc27a-g0-53'/>
+<use x='236.951' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 -82.988 -281.476)'>
+<use x='241.656' y='471.564' xlink:href='#d15adc27a-g4-97'/>
+</g>
+<path d='M239.02 192.879H275.75V183.313H239.02Z' fill='#fff'/>
+<path d='M239.02 192.879H275.75V183.313H239.02Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 28.2 -281.476)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='220.9' y='472.741' xlink:href='#d15adc27a-g0-48'/>
+<use x='224.574' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='227.867' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='233.277' y='472.741' xlink:href='#d15adc27a-g0-53'/>
+<use x='236.951' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 28.2 -281.476)'>
+<use x='241.656' y='471.564' xlink:href='#d15adc27a-g4-98'/>
+</g>
+<path d='M338.395 192.879H374.801V183.313H338.395Z' fill='#fff'/>
+<path d='M338.395 192.879H374.801V183.313H338.395Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 127.576 -281.476)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.97' xlink:href='#d15adc27a-g0-53'/>
+<use x='220.9' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='224.677' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='227.971' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='233.381' y='472.741' xlink:href='#d15adc27a-g0-53'/>
+<use x='237.055' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 127.576 -281.476)'>
+<use x='241.76' y='471.564' xlink:href='#d15adc27a-g4-97'/>
+</g>
+<path d='M288.859 192.879H325.695V183.313H288.859Z' fill='#fff'/>
+<path d='M288.859 192.879H325.695V183.313H288.859Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 78.039 -281.476)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.97' xlink:href='#d15adc27a-g0-53'/>
+<use x='220.9' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='224.677' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='227.971' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='233.381' y='472.741' xlink:href='#d15adc27a-g0-53'/>
+<use x='237.055' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 78.039 -281.476)'>
+<use x='241.76' y='471.564' xlink:href='#d15adc27a-g4-98'/>
+</g>
+<path d='M426.969 136.184H453.477V126.621H426.969Z' fill='#fff'/>
+<path d='M426.969 136.184H453.477V126.621H426.969Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 216.15 -338.169)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.97' xlink:href='#d15adc27a-g0-50'/>
+<use x='225.134' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='228.912' y='471.564' xlink:href='#d15adc27a-g1-49'/>
+<use x='233.146' y='468.751' xlink:href='#d15adc27a-g2-48'/>
+</g>
+<path d='M29.941 79.492H49.422V69.926H29.941Z' fill='#fff'/>
+<path d='M29.941 79.492H49.422V69.926H29.941Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -180.879 -394.863)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='225.134' y='472.741' xlink:href='#d15adc27a-g0-48'/>
+</g>
+<path d='M125.254 79.492H144.031V69.926H125.254Z' fill='#fff'/>
+<path d='M125.254 79.492H144.031V69.926H125.254Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -85.565 -394.863)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-83'/>
+<use x='221.253' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='224.428' y='472.741' xlink:href='#d15adc27a-g0-48'/>
+</g>
+<path d='M56.535 79.492H76.121V69.926H56.535Z' fill='#fff'/>
+<path d='M56.535 79.492H76.121V69.926H56.535Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -154.285 -394.863)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.97' xlink:href='#d15adc27a-g0-53'/>
+<use x='225.134' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+</g>
+<path d='M150.813 79.492H174.035V69.926H150.813Z' fill='#fff'/>
+<path d='M150.813 79.492H174.035V69.926H150.813Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -60.009 -394.863)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.741' xlink:href='#d15adc27a-g0-53'/>
+<use x='225.632' y='471.564' xlink:href='#d15adc27a-g1-49'/>
+<use x='229.866' y='468.751' xlink:href='#d15adc27a-g2-48'/>
+</g>
+<path d='M83.051 79.492H118.203V69.926H83.051Z' fill='#fff'/>
+<path d='M83.051 79.492H118.203V69.926H83.051Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -127.769 -394.863)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='225.134' y='472.741' xlink:href='#d15adc27a-g0-48'/>
+<use x='228.808' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='232.101' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='237.512' y='472.741' xlink:href='#d15adc27a-g0-53'/>
+<use x='241.185' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<path d='M-21.762 79.492H12.684V69.926H-21.762Z' fill='#fff'/>
+<path d='M-21.762 79.492H12.684V69.926H-21.762Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -232.583 -394.863)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-83'/>
+<use x='221.253' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='224.428' y='472.741' xlink:href='#d15adc27a-g0-48'/>
+<use x='228.102' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='231.395' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='236.806' y='472.741' xlink:href='#d15adc27a-g0-53'/>
+<use x='240.48' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<path d='M181.078 79.492H216.336V69.926H181.078Z' fill='#fff'/>
+<path d='M181.078 79.492H216.336V69.926H181.078Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -29.741 -394.863)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.97' xlink:href='#d15adc27a-g0-53'/>
+<use x='225.134' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='228.912' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='232.205' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='237.615' y='472.741' xlink:href='#d15adc27a-g0-53'/>
+<use x='241.289' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<path d='M280.582 79.492H322.633V69.926H280.582Z' fill='#fff'/>
+<path d='M280.582 79.492H322.633V69.926H280.582Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 69.761 -394.863)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.97' xlink:href='#d15adc27a-g0-49'/>
+<use x='220.9' y='472.97' xlink:href='#d15adc27a-g0-48'/>
+<use x='224.076' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='227.853' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='231.146' y='471.564' xlink:href='#d15adc27a-g1-83'/>
+<use x='235.851' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='239.027' y='472.741' xlink:href='#d15adc27a-g0-48'/>
+<use x='242.7' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 69.761 -394.863)'>
+<use x='247.405' y='471.564' xlink:href='#d15adc27a-g4-97'/>
+</g>
+<path d='M329.688 79.492H372.172V69.926H329.688Z' fill='#fff'/>
+<path d='M329.688 79.492H372.172V69.926H329.688Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 118.87 -394.863)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.97' xlink:href='#d15adc27a-g0-49'/>
+<use x='220.9' y='472.97' xlink:href='#d15adc27a-g0-48'/>
+<use x='224.076' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='227.853' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='231.146' y='471.564' xlink:href='#d15adc27a-g1-83'/>
+<use x='235.851' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='239.027' y='472.741' xlink:href='#d15adc27a-g0-48'/>
+<use x='242.7' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 118.87 -394.863)'>
+<use x='247.405' y='471.564' xlink:href='#d15adc27a-g4-98'/>
+</g>
+<path d='M224.938 79.492H271.691V69.926H224.938Z' fill='#fff'/>
+<path d='M224.938 79.492H271.691V69.926H224.938Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 14.117 -394.863)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.97' xlink:href='#d15adc27a-g0-49'/>
+<use x='220.9' y='472.97' xlink:href='#d15adc27a-g0-48'/>
+<use x='224.076' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='227.853' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='231.146' y='471.564' xlink:href='#d15adc27a-g1-83'/>
+<use x='235.851' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='239.027' y='472.741' xlink:href='#d15adc27a-g0-48'/>
+<use x='242.7' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+<use x='245.994' y='471.564' xlink:href='#d15adc27a-g3-98'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 14.117 -394.863)'>
+<use x='252.11' y='471.564' xlink:href='#d15adc27a-g4-97'/>
+</g>
+<path d='M380.344 79.492H427.531V69.926H380.344Z' fill='#fff'/>
+<path d='M380.344 79.492H427.531V69.926H380.344Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 169.526 -394.863)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='217.724' y='472.97' xlink:href='#d15adc27a-g0-49'/>
+<use x='220.9' y='472.97' xlink:href='#d15adc27a-g0-48'/>
+<use x='224.076' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='227.853' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='231.146' y='471.564' xlink:href='#d15adc27a-g1-83'/>
+<use x='235.851' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='239.027' y='472.741' xlink:href='#d15adc27a-g0-48'/>
+<use x='242.7' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+<use x='245.994' y='471.564' xlink:href='#d15adc27a-g3-98'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 169.526 -394.863)'>
+<use x='252.11' y='471.564' xlink:href='#d15adc27a-g4-98'/>
+</g>
+<path d='M101.152 22.797H123.914V13.234H101.152Z' fill='#fff'/>
+<path d='M101.152 22.797H123.914V13.234H101.152Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -109.668 -451.557)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.97' xlink:href='#d15adc27a-g0-49'/>
+<use x='225.134' y='472.97' xlink:href='#d15adc27a-g0-48'/>
+<use x='228.31' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+</g>
+<path d='M130.797 22.797H157.199V13.234H130.797Z' fill='#fff'/>
+<path d='M130.797 22.797H157.199V13.234H130.797Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -80.022 -451.557)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='225.134' y='472.741' xlink:href='#d15adc27a-g0-48'/>
+<use x='228.808' y='471.564' xlink:href='#d15adc27a-g1-49'/>
+<use x='233.042' y='468.751' xlink:href='#d15adc27a-g2-48'/>
+</g>
+<path d='M68.504 22.797H94.199V13.234H68.504Z' fill='#fff'/>
+<path d='M68.504 22.797H94.199V13.234H68.504Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -142.316 -451.557)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-83'/>
+<use x='221.253' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='224.428' y='472.741' xlink:href='#d15adc27a-g0-48'/>
+<use x='228.102' y='471.564' xlink:href='#d15adc27a-g1-49'/>
+<use x='232.336' y='468.751' xlink:href='#d15adc27a-g2-48'/>
+</g>
+<path d='M163.629 22.797H190.133V13.234H163.629Z' fill='#fff'/>
+<path d='M163.629 22.797H190.133V13.234H163.629Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -47.192 -451.557)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.97' xlink:href='#d15adc27a-g0-53'/>
+<use x='225.134' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='228.912' y='471.564' xlink:href='#d15adc27a-g1-49'/>
+<use x='233.146' y='468.751' xlink:href='#d15adc27a-g2-48'/>
+</g>
+<path d='M20.297 22.797H61.902V13.234H20.297Z' fill='#fff'/>
+<path d='M20.297 22.797H61.902V13.234H20.297Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -190.525 -451.557)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.97' xlink:href='#d15adc27a-g0-49'/>
+<use x='225.134' y='472.97' xlink:href='#d15adc27a-g0-48'/>
+<use x='228.31' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='232.087' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='235.381' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='240.791' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='243.967' y='472.741' xlink:href='#d15adc27a-g0-48'/>
+<use x='247.64' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<path d='M214.824 22.797H255.727V13.234H214.824Z' fill='#fff'/>
+<path d='M214.824 22.797H255.727V13.234H214.824Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 4.004 -451.557)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.97' xlink:href='#d15adc27a-g0-49'/>
+<use x='225.134' y='472.97' xlink:href='#d15adc27a-g0-48'/>
+<use x='228.31' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='232.087' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='235.381' y='471.564' xlink:href='#d15adc27a-g1-83'/>
+<use x='240.085' y='472.741' xlink:href='#d15adc27a-g0-49'/>
+<use x='243.261' y='472.741' xlink:href='#d15adc27a-g0-48'/>
+<use x='246.935' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<path d='M-28.512 22.797H13.199V13.234H-28.512Z' fill='#fff'/>
+<path d='M-28.512 22.797H13.199V13.234H-28.512Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -239.333 -451.557)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.97' xlink:href='#d15adc27a-g0-49'/>
+<use x='225.134' y='472.97' xlink:href='#d15adc27a-g0-48'/>
+<use x='228.31' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='232.087' y='471.564' xlink:href='#d15adc27a-g3-40'/>
+<use x='235.381' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='240.791' y='472.97' xlink:href='#d15adc27a-g0-53'/>
+<use x='243.967' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='247.744' y='471.564' xlink:href='#d15adc27a-g3-41'/>
+</g>
+<path d='M197.473-33.898H227.156V-43.461H197.473Z' fill='#fff'/>
+<path d='M197.473-33.898H227.156V-43.461H197.473Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -13.346 -508.25)'>
+<use x='212.314' y='471.564' xlink:href='#d15adc27a-g1-50'/>
+<use x='216.548' y='471.564' xlink:href='#d15adc27a-g1-67'/>
+<use x='221.959' y='472.97' xlink:href='#d15adc27a-g0-49'/>
+<use x='225.134' y='472.97' xlink:href='#d15adc27a-g0-48'/>
+<use x='228.31' y='472.97' xlink:href='#d15adc27a-g0-104'/>
+<use x='232.087' y='471.564' xlink:href='#d15adc27a-g1-49'/>
+<use x='236.321' y='468.751' xlink:href='#d15adc27a-g2-48'/>
+</g>
+<path d='M212.563 466.582L220.57 306.465' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M159.238 353.195L305.082 249.77' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M72.609 354.922L330.133 249.457' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M188.121 409.891L183.781 193.078' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M219.188 296.5L185.313 193.078' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M222.426 296.5L255.781 193.078' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M283.434 409.891L306.742 193.078' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M241.293 239.809L431.094 136.383' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M317.723 239.809L434.602 136.383' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M208.77 239.809L429.602 136.383' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M149.688 239.809L426.891 136.383' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M109.582 239.809L426.77 135.793' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M151.313 353.195L101.531 79.691' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M220.43 353.195L199.094 79.691' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M343.938 353.195L302.363 79.691' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M386.02 353.195L351.555 79.691' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M264.188 353.195L248.598 79.691' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M229.531 239.809L115.152 22.996' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M308.406 239.809L147.68 22.996' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M195.578 239.809L83.91 22.996' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M337.961 239.809L180.488 22.996' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M134.254 239.809L43.184 22.996' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M380.832 239.809L238.535 22.996' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M433.555 126.422L218.973-33.699' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+</g>
+</svg></div></figure></div>
+<div class="scroll"><table><thead><tr><th class="c-l">subgrp</th><th class="c-l">type</th><th class="c-r">order</th><th class="c-r">conjugates</th><th class="c-l">normal</th><th class="c-l">normalizer</th><th class="c-l">centralizer</th></tr></thead><tbody><tr><td class="c-l"><a aria-label="C1" href="../../../double/C1/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mn>𝟣</mn></msub></mrow><annotation encoding="application/x-tex">\mathsf{C_{1}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">1</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C1" href="../../../double/2C1/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟣</mn></msub></mrow><annotation encoding="application/x-tex">\mathsf{2C_{1}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">2</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="Ci" href="../../../double/S2/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mi>𝗂</mi></msub></mrow><annotation encoding="application/x-tex">\mathsf{C_{i}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">2</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="Cib" href="../../../double/S2b/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mi>𝗂</mi></msub><mi mathvariant="normal">b</mi></mrow><annotation encoding="application/x-tex">\mathsf{C_{i}}\mathrm{b}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">2</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C2(C1)" href="../../C2-C1/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mn>𝟤</mn></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟣</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{2}}(\mathsf{C_{1}})</annotation></semantics></math></a> </span><span class="mark letter">a</span></td><td class="c-l">III</td><td class="c-r">2</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C2(C1)" href="../../C2-C1/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mn>𝟤</mn></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟣</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{2}}(\mathsf{C_{1}})</annotation></semantics></math></a> </span><span class="mark letter">b</span></td><td class="c-l">III</td><td class="c-r">2</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="Cs(C1)" href="../../C1v-C1/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mi>𝗌</mi></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟣</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{s}}(\mathsf{C_{1}})</annotation></semantics></math></a> </span><span class="mark letter">a</span></td><td class="c-l">III</td><td class="c-r">2</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="Cs(C1)" href="../../C1v-C1/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mi>𝗌</mi></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟣</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{s}}(\mathsf{C_{1}})</annotation></semantics></math></a> </span><span class="mark letter">b</span></td><td class="c-l">III</td><td class="c-r">2</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C2" href="../../../double/2C2/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟤</mn></msub></mrow><annotation encoding="application/x-tex">\mathsf{2C_{2}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2Ci" href="../../../double/2S2/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mi>𝗂</mi></msub></mrow><annotation encoding="application/x-tex">\mathsf{2C_{i}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2Cs" href="../../../double/2C1v/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mi>𝗌</mi></msub></mrow><annotation encoding="application/x-tex">\mathsf{2C_{s}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C11′" href="../../2C1-1p/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟣</mn></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{1}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C2(C1)" href="../../2C2-C1/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟤</mn></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟣</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{2}}(\mathsf{C_{1}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2Ci(C1)" href="../../2S2-C1/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mi>𝗂</mi></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟣</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{i}}(\mathsf{C_{1}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2Cs(C1)" href="../../2C1v-C1/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mi>𝗌</mi></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟣</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{s}}(\mathsf{C_{1}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C2h(Ci)" href="../../C2h-S2/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟤</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mi>𝗂</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{2h}}(\mathsf{C_{i}})</annotation></semantics></math></a> </span><span class="mark letter">a</span></td><td class="c-l">III</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C2h(Ci)" href="../../C2h-S2/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟤</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mi>𝗂</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{2h}}(\mathsf{C_{i}})</annotation></semantics></math></a> </span><span class="mark letter">b</span></td><td class="c-l">III</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C2h(Ci)b" href="../../C2h-S2b/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟤</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mi>𝗂</mi></msub><mo stretchy="false">)</mo><mi mathvariant="normal">b</mi></mrow><annotation encoding="application/x-tex">\mathsf{C_{2h}}(\mathsf{C_{i}})\mathrm{b}</annotation></semantics></math></a> </span><span class="mark letter">a</span></td><td class="c-l">III</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C2h(Ci)b" href="../../C2h-S2b/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟤</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mi>𝗂</mi></msub><mo stretchy="false">)</mo><mi mathvariant="normal">b</mi></mrow><annotation encoding="application/x-tex">\mathsf{C_{2h}}(\mathsf{C_{i}})\mathrm{b}</annotation></semantics></math></a> </span><span class="mark letter">b</span></td><td class="c-l">III</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="C5" href="../../../double/C5/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mn>𝟧</mn></msub></mrow><annotation encoding="application/x-tex">\mathsf{C_{5}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">5</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C2h" href="../../../double/2C2h/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟤</mn><mi>𝗁</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\mathsf{2C_{2h}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">8</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C21′" href="../../2C2-1p/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟤</mn></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{2}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">8</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2Ci1′" href="../../2S2-1p/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mi>𝗂</mi></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{i}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">8</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2Cs1′" href="../../2C1v-1p/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mi>𝗌</mi></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{s}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">8</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C2h(C2)" href="../../2C2h-C2/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟤</mn><mi>𝗁</mi></mrow></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟤</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{2h}}(\mathsf{C_{2}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">8</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C2h(Ci)" href="../../2C2h-S2/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟤</mn><mi>𝗁</mi></mrow></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mi>𝗂</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{2h}}(\mathsf{C_{i}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">8</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C2h(Cs)" href="../../2C2h-C1v/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟤</mn><mi>𝗁</mi></mrow></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mi>𝗌</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{2h}}(\mathsf{C_{s}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">8</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C5" href="../../../double/2C5/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟧</mn></msub></mrow><annotation encoding="application/x-tex">\mathsf{2C_{5}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">10</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="S10" href="../../../double/S10/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖲</mi><mn>𝟣𝟢</mn></msub></mrow><annotation encoding="application/x-tex">\mathsf{S_{10}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">10</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="S10b" href="../../../double/S10b/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖲</mi><mn>𝟣𝟢</mn></msub><mi mathvariant="normal">b</mi></mrow><annotation encoding="application/x-tex">\mathsf{S_{10}}\mathrm{b}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">10</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C10(C5)" href="../../C10-C5/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mn>𝟣𝟢</mn></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟧</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{10}}(\mathsf{C_{5}})</annotation></semantics></math></a> </span><span class="mark letter">a</span></td><td class="c-l">III</td><td class="c-r">10</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C10(C5)" href="../../C10-C5/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mn>𝟣𝟢</mn></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟧</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{10}}(\mathsf{C_{5}})</annotation></semantics></math></a> </span><span class="mark letter">b</span></td><td class="c-l">III</td><td class="c-r">10</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C5h(C5)" href="../../C5h-C5/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟧</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟧</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{5h}}(\mathsf{C_{5}})</annotation></semantics></math></a> </span><span class="mark letter">a</span></td><td class="c-l">III</td><td class="c-r">10</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C5h(C5)" href="../../C5h-C5/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟧</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟧</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{5h}}(\mathsf{C_{5}})</annotation></semantics></math></a> </span><span class="mark letter">b</span></td><td class="c-l">III</td><td class="c-r">10</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C2h1′" href="../../2C2h-1p/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟤</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{2h}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">16</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C10" href="../../../double/2C10/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟣𝟢</mn></msub></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">20</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2S10" href="../../../double/2S10/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖲</mi><mn>𝟣𝟢</mn></msub></mrow><annotation encoding="application/x-tex">\mathsf{2S_{10}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">20</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C5h" href="../../../double/2C5h/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟧</mn><mi>𝗁</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\mathsf{2C_{5h}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">20</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C51′" href="../../2C5-1p/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟧</mn></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{5}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">20</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C10(C5)" href="../../2C10-C5/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟣𝟢</mn></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟧</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10}}(\mathsf{C_{5}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">20</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2S10(C5)" href="../../2S10-C5/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖲</mi><mn>𝟣𝟢</mn></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟧</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2S_{10}}(\mathsf{C_{5}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">20</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C5h(C5)" href="../../2C5h-C5/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟧</mn><mi>𝗁</mi></mrow></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟧</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{5h}}(\mathsf{C_{5}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">20</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C10h(S10)" href="../../C10h-S10/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖲</mi><mn>𝟣𝟢</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{10h}}(\mathsf{S_{10}})</annotation></semantics></math></a> </span><span class="mark letter">a</span></td><td class="c-l">III</td><td class="c-r">20</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C10h(S10)" href="../../C10h-S10/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖲</mi><mn>𝟣𝟢</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{10h}}(\mathsf{S_{10}})</annotation></semantics></math></a> </span><span class="mark letter">b</span></td><td class="c-l">III</td><td class="c-r">20</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C10h(S10)b" href="../../C10h-S10b/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖲</mi><mn>𝟣𝟢</mn></msub><mo stretchy="false">)</mo><mi mathvariant="normal">b</mi></mrow><annotation encoding="application/x-tex">\mathsf{C_{10h}}(\mathsf{S_{10}})\mathrm{b}</annotation></semantics></math></a> </span><span class="mark letter">a</span></td><td class="c-l">III</td><td class="c-r">20</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C10h(S10)b" href="../../C10h-S10b/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖲</mi><mn>𝟣𝟢</mn></msub><mo stretchy="false">)</mo><mi mathvariant="normal">b</mi></mrow><annotation encoding="application/x-tex">\mathsf{C_{10h}}(\mathsf{S_{10}})\mathrm{b}</annotation></semantics></math></a> </span><span class="mark letter">b</span></td><td class="c-l">III</td><td class="c-r">20</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C10h" href="../../../double/2C10h/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">40</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C101′" href="../../2C10-1p/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟣𝟢</mn></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">40</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2S101′" href="../../2S10-1p/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖲</mi><mn>𝟣𝟢</mn></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2S_{10}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">40</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C5h1′" href="../../2C5h-1p/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟧</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{5h}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">40</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C10h(C10)" href="../../2C10h-C10/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟣𝟢</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}}(\mathsf{C_{10}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">40</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C10h(S10)" href="../../2C10h-S10/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖲</mi><mn>𝟣𝟢</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}}(\mathsf{S_{10}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">40</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C10h(C5h)" href="../../2C10h-C5h/"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mrow><mn>𝟧</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}}(\mathsf{C_{5h}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">40</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">80</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C10h1′" href="../"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟣𝟢</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{10h}1'}</annotation></semantics></math></a></td></tr></tbody></table></div>
+</main>
+<nav class="pager"><a class="prev" href="../clebsch_gordan/">← <span class="no">2.6</span> Clebsch–Gordan coefficients</a><a class="next" href="../subduction_parent/"><span class="no">4.1</span> Subduction from <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝖯</mi><mi>𝗂</mi><msup><mi>𝗇</mi><mo lspace="0em" rspace="0em">−</mo></msup><mo stretchy="false">(</mo><mn>𝟥</mn><mo stretchy="false">)</mo><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{Pin^{-}(3)1'}</annotation></semantics></math> →</a></nav>
+<footer class="foot">Point Group Atlas &middot; <a href="https://github.com/valbert4/point-group-atlas">GitHub</a> &middot; <a class="report" href="https://github.com/valbert4/point-group-atlas/issues/new?template=error.yml&amp;title=2C10h-1p%2C%203.1%20Subgroup%20lattice%3A%20&amp;address=https%3A%2F%2Fvalbert4.github.io%2Fpoint-group-atlas%2Fmagnetic-double%2F2C10h-1p%2Fsubgroups%2F&amp;version=a7c254261b53862325809fc662dc4bc3772737cb" target="_blank" rel="noopener">Report an error</a></footer>
+</body>
+</html>

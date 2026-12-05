@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conventions · Conventions · Point Group Atlas</title>
+<meta name="description" content="Exact tables of the 98 point groups, 116 double point groups, 270 magnetic point groups and 309 magnetic double point groups: characters, Clebsch–Gordan coefficients and bases, in JSON, GAP, Wolfram Language and SymPy.">
+<link rel="canonical" href="https://valbert4.github.io/point-group-atlas/magnetic-double/conventions/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Point Group Atlas">
+<meta property="og:title" content="Conventions · Conventions · Point Group Atlas">
+<meta property="og:description" content="Exact tables of the 98 point groups, 116 double point groups, 270 magnetic point groups and 309 magnetic double point groups: characters, Clebsch–Gordan coefficients and bases, in JSON, GAP, Wolfram Language and SymPy.">
+<meta property="og:url" content="https://valbert4.github.io/point-group-atlas/magnetic-double/conventions/">
+<meta property="og:image" content="https://valbert4.github.io/point-group-atlas/static/social.png?v=43552ccfbf">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The mark and the title of the Point Group Atlas">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+try { var t = localStorage.getItem("atlas-theme");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+} catch (e) {}
+</script>
+<link rel="icon" type="image/svg+xml" href="../../static/favicon-magnetic-double.svg">
+<link rel="stylesheet" href="../../static/site.css?v=52a9046ef8">
+<script src="../../static/site.js?v=333a2d9dca" defer></script>
+</head>
+<body class="volume-magnetic-double">
+<header class="bar"><a class="atlas" href="../../"><svg class="logo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="c1" d="M55.55 47.7L95.94 47.7A46 46 0 0 0 84.11 19.14L55.55 47.7Z"/><path class="c0" d="M47.7 44.45L47.7 4.06A46 46 0 0 0 19.14 15.89L47.7 44.45Z"/><path class="c2" d="M44.45 52.3L4.06 52.3A46 46 0 0 0 15.89 80.86L44.45 52.3Z"/><path class="c3" d="M52.3 55.55L52.3 95.94A46 46 0 0 0 80.86 84.11L52.3 55.55Z"/><path class="c1 l" d="M52.3 44.45L80.86 15.89A46 46 0 0 0 52.3 4.06L52.3 44.45Z"/><path class="c0 l" d="M44.45 47.7L15.89 19.14A46 46 0 0 0 4.06 47.7L44.45 47.7Z"/><path class="c2 l" d="M47.7 55.55L19.14 84.11A46 46 0 0 0 47.7 95.94L47.7 55.55Z"/><path class="c3 l" d="M55.55 52.3L84.11 80.86A46 46 0 0 0 95.94 52.3L55.55 52.3Z"/></svg><img class="wordmark"
+ src="../../static/wordmark.svg" alt="Point Group Atlas" width="816" height="91"></a><a class="volume" href="../">Volume IV: magnetic double point groups</a>
+<span class="tools"><button type="button" class="daynight" title="Day or night"
+ aria-label="Switch between day and night">&#x1F312;</button></span></header>
+<nav class="crumbs" aria-label="breadcrumbs"><a href="../../">Point Group Atlas</a> › <a href="../">Volume IV</a> › <span>Conventions</span></nav>
+<nav class="tabs conv" aria-label="sections"><ul class="parts"><li><a href="40/" title="The parent and the records"><span class="no">40</span> <span class="t">The parent and the records</span></a></li><li><a href="41/" title="Time reversal on spinors"><span class="no">41</span> <span class="t">Time reversal on spinors</span></a></li><li><a href="42/" title="Spinor corepresentations"><span class="no">42</span> <span class="t">Spinor corepresentations</span></a></li><li><a href="43/" title="The corepresentation table"><span class="no">43</span> <span class="t">The corepresentation table</span></a></li><li><a href="44/" title="Restrictions"><span class="no">44</span> <span class="t">Restrictions</span></a></li><li><a href="45/" title="Symmetrized powers"><span class="no">45</span> <span class="t">Symmetrized powers</span></a></li><li><a href="46/" title="Products and Clebsch–Gordan coefficients"><span class="no">46</span> <span class="t">Products and Clebsch–Gordan coefficients</span></a></li><li><a href="47/" title="Sections"><span class="no">47</span> <span class="t">Sections</span></a></li><li><a href="48/" title="Subgroup lattices"><span class="no">48</span> <span class="t">Subgroup lattices</span></a></li><li><a href="49/" title="Continuous groups"><span class="no">49</span> <span class="t">Continuous groups</span></a></li><li><a href="notation/" title="Index of notation">Index of notation</a></li></ul></nav>
+<main>
+<h1 class="title">Conventions</h1>
+<p>This document defines the conventions of the records of the magnetic double point groups, the closed subgroups of the
+parent <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝖯</mi><mi>𝗂</mi><msup><mi>𝗇</mi><mo lspace="0em" rspace="0em">−</mo></msup><mo stretchy="false">(</mo><mn>𝟥</mn><mo stretchy="false">)</mo><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{Pin^{-}(3)1'}</annotation></semantics></math> that contain <span class="nowrap"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mi>𝘌</mi><mo>ˉ</mo></mover></mrow><annotation encoding="application/x-tex">\bar{\mathsfit{E}}</annotation></semantics></math>,</span> up to conjugacy, and of the sections over them
+(section 40.1). It continues the conventions of the point groups (<code>rotation/CONVENTIONS.md</code>), of the double point
+groups (<code>double/CONVENTIONS.md</code>) and of the magnetic point groups (<code>magnetic/CONVENTIONS.md</code>). The files of conventions
+are numbered as one: sections 0 to 19, 20 to 29 and 30 to 38 are in those files, in that order, and sections 40 to 49 in
+this one. It cites their sections by number and uses their notation, adding the law of the elements (section 40.2) and
+the spinor corepresentations (section 42). A record of this catalogue names each value that it takes from a record of
+those catalogues by a pointer (section 40.4). It stores the values that it derives from them by a rule, such as the
+characters of its corepresentations (section 43).</p>
+<ol class="contents conv"><li><a href="40/">40. The parent and the records</a><ol><li><a href="40/#conv.40.1"><span class="no">40.1</span> The parent</a></li><li><a href="40/#conv.40.2"><span class="no">40.2</span> Elements and classes</a></li><li><a href="40/#conv.40.3"><span class="no">40.3</span> Names</a></li><li><a href="40/#conv.40.4"><span class="no">40.4</span> Pointers</a></li><li><a href="40/#conv.40.5"><span class="no">40.5</span> The <code>group</code> block</a></li><li><a href="40/#conv.40.6"><span class="no">40.6</span> Files</a></li></ol></li><li><a href="41/">41. Time reversal on spinors</a><ol><li><a href="41/#conv.41.1"><span class="no">41.1</span> Kets</a></li><li><a href="41/#conv.41.2"><span class="no">41.2</span> Kramers degeneracy</a></li></ol></li><li><a href="42/">42. Spinor corepresentations</a><ol><li><a href="42/#conv.42.1"><span class="no">42.1</span> The case of a spinor irrep</a></li><li><a href="42/#conv.42.2"><span class="no">42.2</span> The matrices</a></li><li><a href="42/#conv.42.3"><span class="no">42.3</span> Labels</a></li></ol></li><li><a href="43/">43. The corepresentation table</a></li><li><a href="44/">44. Restrictions</a><ol><li><a href="44/#conv.44.1"><span class="no">44.1</span> The splitting table</a></li><li><a href="44/#conv.44.2"><span class="no">44.2</span> Subduction from the parent</a></li></ol></li><li><a href="45/">45. Symmetrized powers</a><ol><li><a href="45/#conv.45.1"><span class="no">45.1</span> Operators inside a level</a></li></ol></li><li><a href="46/">46. Products and Clebsch–Gordan coefficients</a></li><li><a href="47/">47. Sections</a></li><li><a href="48/">48. Subgroup lattices</a></li><li><a href="49/">49. Continuous groups</a><ol><li><a href="49/#conv.49.1"><span class="no">49.1</span> The record</a></li><li><a href="49/#conv.49.2"><span class="no">49.2</span> Families of corepresentations</a></li><li><a href="49/#conv.49.3"><span class="no">49.3</span> The matrices N</a></li><li><a href="49/#conv.49.4"><span class="no">49.4</span> Tables, powers and restrictions</a></li><li><a href="49/#conv.49.5"><span class="no">49.5</span> Products and Clebsch–Gordan coefficients</a></li><li><a href="49/#conv.49.6"><span class="no">49.6</span> Closed subgroups</a></li></ol></li><li><a href="notation/">Index of notation</a></li></ol>
+</main>
+<footer class="foot">Point Group Atlas &middot; <a href="https://github.com/valbert4/point-group-atlas">GitHub</a> &middot; <a class="report" href="https://github.com/valbert4/point-group-atlas/issues/new?template=error.yml&amp;title=Conventions%2C%20Conventions%3A%20&amp;address=https%3A%2F%2Fvalbert4.github.io%2Fpoint-group-atlas%2Fmagnetic-double%2Fconventions%2F&amp;version=a7c254261b53862325809fc662dc4bc3772737cb" target="_blank" rel="noopener">Report an error</a></footer>
+</body>
+</html>
