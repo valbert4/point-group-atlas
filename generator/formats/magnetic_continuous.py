@@ -11,6 +11,7 @@ the multipoles and the invariants.  A value of a document is a field of the reco
 record that the record points to.  Doc is magnetic_latex.Doc for a record of families.
 """
 import re
+from fractions import Fraction as F
 
 from .. import names, serialize
 from . import hasse
@@ -24,7 +25,7 @@ from . import representations as R
 from .representations import CASES, DETBOX_STRETCH, dimension, family_index
 from .subgroups import (CONTINUOUS_DIAGRAM, CONTINUOUS_FAMILIES, ONE_MEMBER, affine_n,
                         also_gives, gray_letter, row_gives)
-from .typeset import (CONSTANTS, ROTATION_PDF, index_tex, irrep_label, labels_width, multiple,
+from .typeset import (CONSTANTS, ROTATION_PDF, index_tex, irrep_label, label_width, labels_width, multiple,
                       negate, pi_multiple, rotation_linked, row_end, snake_mark)
 
 # The indices of the instances J that the tables of the cubes of D^(J) list (the record's).
@@ -1236,6 +1237,143 @@ def section_multipoles(D):
     D.w(ML.spin_sentence(D, kinds))
 
 
+# ---------------------------------------------------------------- Tensors: the couplings of a level
+RULE_ATOMS = {"even": "%s even", "odd": "%s odd", "<": "%s < %s", ">=": r"%s \ge %s", "<=": r"%s \le %s",
+              ">": "%s > %s"}
+
+
+def rule_condition_tex(cond):
+    r"""A condition of a rule (CONVENTIONS.md section 37.8) as the documents set it: "J even, J < 2n" -> $J$ even and
+    $J < 2n$; the index j of a spinor family of D^(j) is set as J, as in the documents of volume IV."""
+    out = []
+    for term in cond.split(", "):
+        parts = term.split()
+        if len(parts) == 2:
+            out.append(RULE_ATOMS[parts[1]] % ("$%s$" % parts[0]))
+        else:
+            r, op, v = parts
+            out.append("$%s$" % (RULE_ATOMS[op] % (r, v.replace("j", "J"))))
+    return " and ".join(out)
+
+
+def rule_cell_width(cell):
+    """An estimate of the width (pt, the \\small font) of a cell of the rules (spaces counted, which label_width
+    drops): the characters by ML.couplings_cell_width's glyphs, a relation such as \\ge as an uppercase letter."""
+    t = re.sub(r"\\(ge|le)\b", "X", cell)
+    t = re.sub(r"\\[A-Za-z]+", "", t).replace("$", "").replace("{", "").replace("}", "")
+    return sum(ML.COUPLINGS_GLYPHS.get(c, ML.COUPLINGS_DIGIT if c.isdigit() else
+                                       ML.COUPLINGS_UPPER if c.isupper() or c in "<>" else ML.COUPLINGS_LOWER)
+               for c in t)
+
+
+def rules_width(rows, tabcolsep):
+    """The estimated width (pt) of the table of the rules: its labels by label_width, its kinds and rules by
+    rule_cell_width, and the space between the columns."""
+    return (max(label_width(r[0]) for r in rows) + max(rule_cell_width(r[1]) for r in rows)
+            + max(rule_cell_width(r[2]) for r in rows) + 2 * tabcolsep * 2)
+
+
+def coupling_rule_tex(pieces):
+    """A rule of the couplings of a family as the documents set it: its nonzero counts, each with its condition, or
+    0."""
+    out = []
+    for p in pieces:
+        if p["count"] == 0:
+            continue
+        out.append("%d" % p["count"] if p["condition"] == "always" else
+                   "%d for %s" % (p["count"], rule_condition_tex(p["condition"])))
+    return ", ".join(out) or "0"
+
+
+def couplings_section(D, lc, label, spins, spin_labels, parent, symbols, tail, spinor=""):
+    """The section Couplings of a level of a continuous group (CONVENTIONS.md sections 35.2 and 37.8): the rule of each
+    family with a member of dimension 2 or more for each kind, the table of section 35.2 for those members up to the
+    cap and for the restrictions, and a sentence on the levels of dimension 1, ended by `tail` (where their couplings
+    are).  `label(family, index)` sets a corepresentation at an index (a symbol, a number or None); `symbols` are the
+    index and the rank as the document sets them; `spinor` qualifies the corepresentations ("spinor " in volume IV)."""
+    levels = lc["levels"]
+    members = [e for e in levels if not e["level"].startswith("D(")]
+    restricted = [e for e in levels if e["level"].startswith("D(")]
+    big = {e["level"] for e in members if e["dimension"] >= 2}
+    fams = [x for x in lc["families"] if x["family"] in big]
+    index, rank = symbols
+    if fams:
+        D.w(D.define("head.corep", "head.coupling.kind", "head.coupling.rule")
+            + r"A row is a family of %scorepresentations of $%s$ with a member of dimension 2 or more, and a kind of "
+              r"quantity (kind), electric (E), electric toroidal (ET), magnetic toroidal (MT) or magnetic (M). A row "
+              r"gives the number of couplings of each member to a quantity of that kind at every index $%s$ and rank "
+              r"$%s$ (rule): the numbers other than 0, each with its condition, and 0 at every other index and rank "
+              r"(\texttt{rules})." % (spinor, D.sym, index, rank))
+        rows = [["corep", "kind", "rule"]]
+        for x in fams:
+            f = x["family"]
+            for kind, w in ML.COUPLING_KINDS:
+                rows.append(["$%s$" % label(f, x.get("index")), w, coupling_rule_tex(x["rules"][kind])])
+        D.w(r"{\small%s\begin{longtable}{@{}lll@{}}\toprule" % snake_mark(6.0, rules_width(rows, 6.0)))
+        D.w(" & ".join(rows[0]) + r"\\\midrule\endhead")
+        for r in rows[1:]:
+            D.w(" & ".join(r) + r"\\")
+        D.w(r"\bottomrule\end{longtable}}")
+    shown = [e for e in members if e["dimension"] >= 2] + restricted
+    spin_label = dict(zip([e["level"] for e in restricted], spin_labels))
+
+    def row_label(e):
+        if e["level"].startswith("D("):
+            return "$%s$" % spin_label[e["level"]]
+        return "$%s$" % label(e["level"], F(e["index"]) if "index" in e else None)
+    if shown:
+        if fams and spins:
+            rows_text = (r"A row is a level: a member of dimension $d$ at least 2 and of index $%s \le 4$, then %s. "
+                         % (index, spins))
+        elif fams:
+            rows_text = (r"A row is a level: a member of dimension $d$ at least 2 and of index $%s \le %s$. "
+                         % (index, "4" if not D.half else r"\nicefrac{7}{2}"))
+        else:
+            rows_text = (r"Every %scorepresentation of $%s$ has dimension 1, so the rows are %s. "
+                         % (spinor, D.sym, spins))
+        D.w(ML.couplings_lead(D, None, None, parent, rows=rows_text, rank=rank))
+        ML.couplings_table(D, ML.couplings_rows(shown, row_label))
+    # the levels of dimension 1: the families without a larger member, and the members of dimension 1 of the others
+    single = [x for x in lc["families"] if x["family"] not in big and "index" not in x]
+    indexed = [x for x in lc["families"] if x["family"] not in big and "index" in x]
+    alone = [e for e in members if e["dimension"] < 2 and e["level"] in big]
+    parts = []
+    if single:
+        parts.append("the %scorepresentation%s %s" % (spinor, "s" if len(single) > 1 else "",
+                                                       L.listed(["$%s$" % label(x["family"], None) for x in single])))
+    if indexed:
+        parts.append("the members of %s" % L.listed(["$%s$" % label(x["family"], x["index"]) for x in indexed]))
+    if alone:
+        parts.append("the member%s %s" % ("s" if len(alone) > 1 else "", L.listed([row_label(e) for e in alone])))
+    if parts:
+        one = len(parts) == 1 and not indexed and len(single) + len(alone) == 1
+        text = L.listed(parts)
+        D.w(r"%s%s %s dimension 1 and %s to a quantity only through %s" % (
+            text[0].upper(), text[1:], "has" if one else "have", "couples" if one else "couple", tail))
+
+
+def section_level_couplings(D):
+    """The couplings of the levels of M (CONVENTIONS.md sections 35.2 and 37.8), after the multipoles."""
+    lc = D.stored.get("level_couplings")
+    if not lc:
+        return
+    D.section("Couplings of a level", "sections 35.2 and 37.8")
+    D.half = False
+    restrictions = [r"\irrJp{1}{+1}", r"\irrJp{2}{+1}"]
+    spins = (None if D.spherical else
+             r"the restrictions of $%s$ and $%s$ of $%s$" % (restrictions[0], restrictions[1], PARENT))
+    index = "J" if D.spherical else "n"
+    rank = "K" if D.spherical else "J"
+
+    def label(f, n):
+        if isinstance(n, F):
+            n = int(n)
+        return D.corep_tex(f, n)
+
+    couplings_section(D, lc, label, spins, restrictions, PARENT, (index, rank),
+                      r"the multipoles of section~\ref{s:multipoles}.")
+
+
 # ---------------------------------------------------------------- assembly
 PARTS = (
     ("The group", (("identification", L.section_identification),
@@ -1249,7 +1387,7 @@ PARTS = (
                    ("level_operators", section_level_operators))),
     ("Angular momentum", (("subduction_o3", section_subduction_parent),)),
     ("Tensors", (("time_odd", ML.section_time_odd), ("multipoles", section_multipoles),
-                 ("invariants", ML.section_invariants))),
+                 ("level_couplings", section_level_couplings), ("invariants", ML.section_invariants))),
 )
 
 

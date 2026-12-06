@@ -160,6 +160,12 @@ MAGNETIC = (
     H("head.coupling.parity", "head", "even, odd",
       "the least rank at which a quantity even or odd under time reversal splits a level", "even", "odd",
       defined=("part:level_couplings", "conv:35.2")),
+    H("head.coupling.kind", "head", "kind",
+      "the kind of a quantity by its letters, E, ET, MT or M, in the rules of a continuous group", "kind",
+      defined=("part:level_couplings", "conv:37.8")),
+    H("head.coupling.rule", "head", "rule",
+      "the number of couplings of each member of a family to a quantity of a kind at every index and rank, by "
+      "its conditions", "rule", defined=("part:level_couplings", "conv:37.8")),
     S("operator.coupling", "operator", "H",
       r"a coupling of a level to a quantity, an invariant Hermitian operator", "H",
       scope=("conventions|conv:35|",), defined="conv:35.2", index=True),

@@ -344,4 +344,26 @@ Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../..
 \leavevmode\label{n:index.J}\label{n:index.parity}At half-integer $J$, the spinor corepresentation $\irrJp{J}{p}$ of $\grp{Pin^{-}(3)1'}$ has angular momentum $J$ and parity $p$ ($\ptag{g}$ for $p = +1$, $\ptag{u}$ for $p = -1$), and time reversal acts on its kets as in \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.41.1}{41.1}. A spinor corepresentation occurs in its restriction to $\grp{SU(2)1'}$ as often as its first irrep occurs in the restriction to $\grp{SU(2)}$ (the section Subduction from $\grp{Pin^{-}(3)}$ of the document of \href{../../../double/data/pdf/SU2.pdf}{$\grp{SU(2)}$}). For every half-integer $J$ (\texttt{rule}),
 \begin{equation}\label{e:pinrule}\restr{\irrJp{J}{p}}{\grp{SU(2)1'}} = \irrJ{J}.\end{equation}
 The record also holds the restrictions for $J \le \tfrac{13}{2}$ (\texttt{subduction\symbol{95}corepresentations}).
+\needspace{171pt}
+\partbox{Spinors and tensors}
+\section{Couplings of a level}\label{s:level_couplings}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../magnetic/CONVENTIONS.pdf\#conv.37.8}{37.8} and \href{../../CONVENTIONS.pdf\#conv.49.7}{49.7}.
+\leavevmode\label{n:head.coupling.kind}\label{n:head.coupling.rule}A row is a family of spinor corepresentations of $\grp{SU(2)1'}$ with a member of dimension 2 or more, and a kind of quantity (kind), electric (E), electric toroidal (ET), magnetic toroidal (MT) or magnetic (M). A row gives the number of couplings of each member to a quantity of that kind at every index $J$ and rank $K$ (rule): the numbers other than 0, each with its condition, and 0 at every other index and rank (\texttt{rules}).
+{\small\begin{longtable}{@{}lll@{}}\toprule
+corep & kind & rule\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irrJ{J}$ & E & 1 for $K$ even and $K \le 2J$\\*
+$\irrJ{J}$ & ET & 1 for $K$ even and $K \le 2J$\\*
+$\irrJ{J}$ & MT & 1 for $K$ odd and $K \le 2J$\\*
+$\irrJ{J}$ & M & 1 for $K$ odd and $K \le 2J$\\
+\bottomrule\end{longtable}}
+\leavevmode\label{n:head.coupling.level}A row is a level: a member of dimension $d$ at least 2 and of index $J \le \nicefrac{7}{2}$. \label{n:head.coupling.electric}\label{n:head.coupling.electric.toroidal}\label{n:head.coupling.magnetic.toroidal}\label{n:head.coupling.magnetic}A row gives the numbers of couplings of the level to a quantity of the electric (E), electric toroidal (ET), magnetic toroidal (MT) and magnetic (M) kinds at the ranks $K = 0$ to 4. \label{n:index.g.letter}\label{n:head.coupling.span}\label{n:head.coupling.rank}It also gives the operator span (\mbox{$\mathnormal{g}$~span}) and the \mbox{$\mathnormal{g}$-matrix} rank (\mbox{$\mathnormal{g}$~rank}) of its couplings of magnetic rank 1. \label{n:head.coupling.splits}The column splits lists the kinds and ranks $K \le 2$ that split it in first order. \label{n:head.coupling.parity}The columns even and odd give the least rank at which a quantity even or odd under time reversal splits it (a dash for none up to rank 12). The record and its file of couplings hold every coupling and the series (\texttt{level\symbol{95}couplings}, \texttt{vector\symbol{95}series}).
+{\small\begin{longtable}{@{}lrllllrrlrr@{}}\toprule
+level & $d$ & E & ET & MT & M & \mbox{$\mathnormal{g}$ span} & \mbox{$\mathnormal{g}$ rank} & splits & even & odd\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irrJ{\nicefrac{1}{2}}$ & 2 & 1~0~0~0~0 & 1~0~0~0~0 & 0~1~0~0~0 & 0~1~0~0~0 & 3 & 3 & MT1~M1 & --- & 1\\*
+$\irrJ{\nicefrac{3}{2}}$ & 4 & 1~0~1~0~0 & 1~0~1~0~0 & 0~1~0~1~0 & 0~1~0~1~0 & 3 & 3 & E2~ET2~MT1~M1 & 2 & 1\\*
+$\irrJ{\nicefrac{5}{2}}$ & 6 & 1~0~1~0~1 & 1~0~1~0~1 & 0~1~0~1~0 & 0~1~0~1~0 & 3 & 3 & E2~ET2~MT1~M1 & 2 & 1\\*
+$\irrJ{\nicefrac{7}{2}}$ & 8 & 1~0~1~0~1 & 1~0~1~0~1 & 0~1~0~1~0 & 0~1~0~1~0 & 3 & 3 & E2~ET2~MT1~M1 & 2 & 1\\
+\bottomrule\end{longtable}}
 \end{document}

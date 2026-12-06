@@ -391,6 +391,7 @@ MAGNETIC_CONTINUOUS_MAP_PATHS = {
     "$.corepresentation_table.characters[]",
     "$.invariants.every_rank",
     "$.invariants.two_vectors.polynomials[].basis[]",
+    "$.vector_series[].bivariate[].counts",
 }
 MAGNETIC_CONTINUOUS_SECTIONS = [
     ("$", "37"),
@@ -415,6 +416,8 @@ MAGNETIC_CONTINUOUS_SECTIONS = [
     ("$.clebsch_gordan", "37.7"),
     ("$.subgroup_classes", "37.5"),
     ("$.invariants", "37.6"),
+    ("$.level_couplings", "37.8"),
+    ("$.vector_series", "37.8"),
 ]
 MAGNETIC_NULL_REASONS = sorted(NULL_REASONS + ["outside-the-catalogue"])
 MAGNETIC_TITLES = {"group": "Point Group Atlas magnetic point-group record",
@@ -462,6 +465,7 @@ MAGNETIC_DOUBLE_SECTION_SECTIONS = [
 # records, with the sections of this catalogue's conventions.
 MAGNETIC_DOUBLE_CONTINUOUS_MAP_PATHS = {
     "$.corepresentation_table.characters[]",
+    "$.vector_series[].bivariate[].counts",
 }
 MAGNETIC_DOUBLE_CONTINUOUS_SECTIONS = [
     ("$", "49"),
@@ -484,6 +488,8 @@ MAGNETIC_DOUBLE_CONTINUOUS_SECTIONS = [
     ("$.fusion", "49.5"),
     ("$.clebsch_gordan", "49.5"),
     ("$.subgroup_classes", "49.6"),
+    ("$.level_couplings", "49.7"),
+    ("$.vector_series", "49.7"),
 ]
 MAGNETIC_DOUBLE_TITLES = {"group": "Point Group Atlas magnetic double point-group record",
                           "section": "Point Group Atlas magnetic double point-group record (a section)",

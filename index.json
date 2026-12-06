@@ -84,16 +84,16 @@
       "catalogue": "magnetic",
       "files": [
         {
-          "bytes": 83567,
+          "bytes": 88570,
           "format": "markdown",
           "path": "magnetic/CONVENTIONS.md",
-          "sha256": "ac2a299f1f3cd0cf12b1cbcde1534969d4c37c42e19064fa7c11ea98f8c00181"
+          "sha256": "b8b78b09a7c5029d335118ea86d4eb052fd184ee25857151a25826a001e9e04d"
         },
         {
-          "bytes": 447427,
+          "bytes": 452830,
           "format": "pdf",
           "path": "magnetic/CONVENTIONS.pdf",
-          "sha256": "28ae1e68d966bb41b9e10bb5c0e2f4c0a3e7606e36809308bed7f28eaf0a8ae3"
+          "sha256": "6cb6e6fec27fd83d9a3fad978a0d98d1247a8b8d7937baa7543573be356e0436"
         },
         {
           "bytes": 46059,
@@ -108,10 +108,10 @@
           "sha256": "a8a03d3a2660e039f4c2644c01237209e029f8c3e33d23f84300179d479ffcc0"
         },
         {
-          "bytes": 75627,
+          "bytes": 105556,
           "format": "json",
           "path": "magnetic/schema/group-continuous.schema.json",
-          "sha256": "137d4ff2fa33ad67721777e430a029823e9ffd88d40f395cc217f889e22f51aa"
+          "sha256": "c6646ccaf58294688a2f4094e014fefea7a5fe38bf4e9a1a8cf0bad4e2dd05a1"
         }
       ],
       "parent": "O(3)1'",
@@ -121,16 +121,16 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 62224,
+          "bytes": 63667,
           "format": "markdown",
           "path": "magnetic-double/CONVENTIONS.md",
-          "sha256": "7ae809eeb5403c8229f8ef95b44d29338b56a9a22f973dd9cd601846db8c29c9"
+          "sha256": "5ae148f75dc827bfadc989ab73892995e2f25c08f2c0817979f9c3adff6630c0"
         },
         {
-          "bytes": 388414,
+          "bytes": 390284,
           "format": "pdf",
           "path": "magnetic-double/CONVENTIONS.pdf",
-          "sha256": "37e80b6e4d666cc3167adc770e05b0db7cc0f84de3c1e95504fd8f23152f13f2"
+          "sha256": "a3851f4b043baeebdcbab9e7694df350afe0b94c7e9ce5a826844b2bd1731219"
         },
         {
           "bytes": 68521,
@@ -151,10 +151,10 @@
           "sha256": "c7b9c6cc6d51c7d9dbc3c04882a08be02222ee001f35f3b6d8a539e1648f7e33"
         },
         {
-          "bytes": 61190,
+          "bytes": 91164,
           "format": "json",
           "path": "magnetic-double/schema/group-continuous.schema.json",
-          "sha256": "786ff106df96363e5daface563b5c6da8386e1ad877637e6587e05fa2732d13b"
+          "sha256": "eae0085f18002601597978ba21229da5932b95c4a05f3a1dfc4974a537a31402"
         }
       ],
       "parent": "Pin^-(3)1'",
@@ -29456,40 +29456,46 @@
       "catalogue": "magnetic",
       "files": [
         {
-          "bytes": 47658,
+          "bytes": 82293,
           "format": "json",
           "path": "magnetic/data/json/Cinf-1p.json",
-          "sha256": "3d27fc631536efad0658a928945d39b67a1d5871cd421bd9a6244d17bffc12b3"
+          "sha256": "4807de29a50e42e69705269f50d5774961298391ef5f38461cd598687f096847"
         },
         {
-          "bytes": 31418,
+          "bytes": 53999,
           "format": "gap",
           "path": "magnetic/data/gap/Cinf-1p.g",
-          "sha256": "23ed6cf6302472cad144e8d0c775000e7e8f24d7e8a47e0a10d877b2767ffd38"
+          "sha256": "9b123352816eef01690e96729bd133aafffc74991eefeb8314557e30c3519b51"
         },
         {
-          "bytes": 28323,
+          "bytes": 47960,
           "format": "wolfram",
           "path": "magnetic/data/wolfram/Cinf-1p.wl",
-          "sha256": "fbc604991a2bb5f36f671914263d88de751baecd61479004ec82935367076840"
+          "sha256": "f11dc7c29f7e13cae50a582ebec6b02620c02173e1d8d1d930b80dd439dffd53"
         },
         {
-          "bytes": 33936,
+          "bytes": 55661,
           "format": "sympy",
           "path": "magnetic/data/sympy/Cinf-1p.py",
-          "sha256": "7c9d6b8fcd6d64abb8381e5dde512af7d73a5497cab0f97031ea353557b9a658"
+          "sha256": "50fb948222e7da4b982a23712679ae880f433587b3afabecec9eafd830c5edeb"
         },
         {
-          "bytes": 38000,
+          "bytes": 41968,
           "format": "latex",
           "path": "magnetic/data/latex/Cinf-1p.tex",
-          "sha256": "4ab6768019c7f285f07b843d0040245b2737ab1ecccf24e00e38bb30bb20893b"
+          "sha256": "3e24ffc6ac1d870700868ca6554dc8485afa64c243df98a6905ba487f95f954a"
         },
         {
-          "bytes": 319129,
+          "bytes": 324206,
           "format": "pdf",
           "path": "magnetic/data/pdf/Cinf-1p.pdf",
-          "sha256": "9d465451cb7a72ee246e244e370bc644da956bd864b95a6a77446d4390f5a8dc"
+          "sha256": "c6821d467eca6eaf88fe5b26a5dc6a98042a7219616a05e4f7e29ae3141a6adf"
+        },
+        {
+          "bytes": 11384,
+          "format": "json.gz",
+          "path": "magnetic/data/level_couplings/Cinf-1p.json.gz",
+          "sha256": "dff3f425f44cdf2bcdf0a0a21d2570e9c1493bc3b32d46d0ff8a731defa873b7"
         }
       ],
       "requires": [
@@ -29535,40 +29541,46 @@
       "catalogue": "magnetic",
       "files": [
         {
-          "bytes": 111411,
+          "bytes": 170859,
           "format": "json",
           "path": "magnetic/data/json/Cinfh-1p.json",
-          "sha256": "e52ea8ae839bd2e57f622f40da6d61bd3e28319e2240418475da091d129a2b4c"
+          "sha256": "e4c100ed99214ec4f57b404222492a229d8a4a90151e995829fef65b486db692"
         },
         {
-          "bytes": 82131,
+          "bytes": 120467,
           "format": "gap",
           "path": "magnetic/data/gap/Cinfh-1p.g",
-          "sha256": "13e2d80d16d9f8c649937708c11fa26695d0952708b44bbf791ca4949220e1df"
+          "sha256": "fa1d28d273e25f0a6eaee4fd360e679676d47b49453ec7b528c90d3dc66208d9"
         },
         {
-          "bytes": 74381,
+          "bytes": 108309,
           "format": "wolfram",
           "path": "magnetic/data/wolfram/Cinfh-1p.wl",
-          "sha256": "a1065489aaa81d9f2a2aa6ca1c83072e0bfa127e58e0c8c00d79dbb3d3bc16b6"
+          "sha256": "17a3889e910018b41db17a8dc82caf08b1418cdb40741df006b2944ad535c4f3"
         },
         {
-          "bytes": 88804,
+          "bytes": 126082,
           "format": "sympy",
           "path": "magnetic/data/sympy/Cinfh-1p.py",
-          "sha256": "d39e79d25c25089f600aed619bf312a0c06d5afdb02863faf69a9e806f5b923b"
+          "sha256": "b99d1e21fd42ead3dcab1cc567f7e175206e222d03a444e3f9e263f58eb8f988"
         },
         {
-          "bytes": 53063,
+          "bytes": 58626,
           "format": "latex",
           "path": "magnetic/data/latex/Cinfh-1p.tex",
-          "sha256": "754390c4cd2fbcafb8c72f97136c91c046f19bf4591056cb8d738a378c400b1c"
+          "sha256": "db1c29711efa0266cb711e154d218c381dbfe4d81077471ce4e6f606794bca01"
         },
         {
-          "bytes": 328153,
+          "bytes": 333283,
           "format": "pdf",
           "path": "magnetic/data/pdf/Cinfh-1p.pdf",
-          "sha256": "e5956b27e205e9de299749dc4f38e32c551849983f91667704f5a785034ed07d"
+          "sha256": "2be0199acaf05d7fedd6ab61c2f19bba7b18c0fd571ee1889d9a2f00b8c72e7c"
+        },
+        {
+          "bytes": 6920,
+          "format": "json.gz",
+          "path": "magnetic/data/level_couplings/Cinfh-1p.json.gz",
+          "sha256": "69b03a4525b2406afb53678ee9ce8ff70a7aeb7c07e6776cfc4f28f0155ccb22"
         }
       ],
       "requires": [
@@ -29700,40 +29712,46 @@
       "catalogue": "magnetic",
       "files": [
         {
-          "bytes": 57879,
+          "bytes": 94382,
           "format": "json",
           "path": "magnetic/data/json/Cinfh-Cinf.json",
-          "sha256": "b43e8ac60495f2cf954bddfd0e2214869a1002434c6a094c64dc315fedf78602"
+          "sha256": "8b1e352ac4f21bf31e03a36ad98f70ec7e8d3dd5248d0f615bbaaacee9e16c79"
         },
         {
-          "bytes": 36031,
+          "bytes": 59502,
           "format": "gap",
           "path": "magnetic/data/gap/Cinfh-Cinf.g",
-          "sha256": "fe6d1dfae81dd0630cf00b2ce7db5cce989036fa8bd7390d5ba2a6d5c53fd59c"
+          "sha256": "b8910e00c1776923ff34d0bc05fbd57697b0136cf336d55aa8bc9210a5fb74b5"
         },
         {
-          "bytes": 32376,
+          "bytes": 52869,
           "format": "wolfram",
           "path": "magnetic/data/wolfram/Cinfh-Cinf.wl",
-          "sha256": "14e231a31ad747d53edbf7bb7239526be9bbe248c17bf59414c47b6330fe900f"
+          "sha256": "34d54c8139d0dd62d66f36362345b08ddc7132b8f6cba0bbfcc6abb276d86244"
         },
         {
-          "bytes": 39697,
+          "bytes": 62474,
           "format": "sympy",
           "path": "magnetic/data/sympy/Cinfh-Cinf.py",
-          "sha256": "63b87fa4e825eac984f2250e5189f7d16bfb4493e2ed307db1da755793a1fb4c"
+          "sha256": "795175eb2ad3bca6e708d948d2cf22f3850c9a850040c18184300736dedf5394"
         },
         {
-          "bytes": 48364,
+          "bytes": 52583,
           "format": "latex",
           "path": "magnetic/data/latex/Cinfh-Cinf.tex",
-          "sha256": "d426e15f0555c50bfe5b4dd0b9c6fc892975a68e8efafe9f46eab1f01ebd6b1e"
+          "sha256": "87cc121ffb8ff1b79cf61b2be3bb8858914d0aa65d6b50626a92b8ee7bc3c87a"
         },
         {
-          "bytes": 337577,
+          "bytes": 342530,
           "format": "pdf",
           "path": "magnetic/data/pdf/Cinfh-Cinf.pdf",
-          "sha256": "9dfe27e0ae377936b3ec6c8a5ad138e28c323acdc2147b0399e9da6a4f28157c"
+          "sha256": "8a167de8b72732df0a3de210126812d7926d5bc19398a2ab0740d7a9b2e3dbc6"
+        },
+        {
+          "bytes": 6103,
+          "format": "json.gz",
+          "path": "magnetic/data/level_couplings/Cinfh-Cinf.json.gz",
+          "sha256": "49850d5e6ec9747b42e2e37805a3a5f118198ecb25c3bcadc8adab7802e0f84d"
         }
       ],
       "requires": [
@@ -29785,40 +29803,46 @@
       "catalogue": "magnetic",
       "files": [
         {
-          "bytes": 72674,
+          "bytes": 110550,
           "format": "json",
           "path": "magnetic/data/json/Cinfv-1p.json",
-          "sha256": "d4cd6db12854a7efae283b4f6e738fae421f649f00b54a714cf7e889b1ff12f3"
+          "sha256": "018105dc246a27b5e47b2c07088cd7db3931a35c9323bb0abfe7f2a8137f2e1b"
         },
         {
-          "bytes": 54532,
+          "bytes": 79332,
           "format": "gap",
           "path": "magnetic/data/gap/Cinfv-1p.g",
-          "sha256": "ce149088592d86aab32dc55ff7a2bc946c475edb9a894759c944c038d8e70e33"
+          "sha256": "11e064963e36106a1ab349161da090a43d8caf1734d0f1883f912fc5e2e1b4e5"
         },
         {
-          "bytes": 49230,
+          "bytes": 71136,
           "format": "wolfram",
           "path": "magnetic/data/wolfram/Cinfv-1p.wl",
-          "sha256": "87ccc606533fbc4711347099e27cec8255f0a091e06babe32efbbfe5f194e4e0"
+          "sha256": "52a3818d278e076f1da0de007f27c15cb05c6e9319ad04b0c6416ffecac6de12"
         },
         {
-          "bytes": 58151,
+          "bytes": 82357,
           "format": "sympy",
           "path": "magnetic/data/sympy/Cinfv-1p.py",
-          "sha256": "a974c743ae763d52f85d9730dad4432f6dbcd2dc4fd4b97e8650ff016a7e5e92"
+          "sha256": "32925866dd3c2296aebd4e908519d9fbb7713c288ca0d0d63f79b8804693c425"
         },
         {
-          "bytes": 40122,
+          "bytes": 43605,
           "format": "latex",
           "path": "magnetic/data/latex/Cinfv-1p.tex",
-          "sha256": "976d0300eb91cbf5262a8dca169b1eafd8a011a335245d5b346f9b86ae578978"
+          "sha256": "0eaec7e08d0e3dfd025fd021b2bafa0a110b59fc848bd305b791beb294a39fe3"
         },
         {
-          "bytes": 328256,
+          "bytes": 332937,
           "format": "pdf",
           "path": "magnetic/data/pdf/Cinfv-1p.pdf",
-          "sha256": "268f5a8bca9197d62b7512be33fca4a27a07ea7de8ef0e048d4fc3a933fd9cc6"
+          "sha256": "7774255a4f0113c2acf7206eee7943560ff0eb1689f8ddb0a2dc409b508d6ec9"
+        },
+        {
+          "bytes": 5705,
+          "format": "json.gz",
+          "path": "magnetic/data/level_couplings/Cinfv-1p.json.gz",
+          "sha256": "e587cee8a6018edca3f48a526deaf2337b30fc7d9f5eaadc16b9380cd59e61b1"
         }
       ],
       "requires": [
@@ -29910,40 +29934,46 @@
       "catalogue": "magnetic",
       "files": [
         {
-          "bytes": 59102,
+          "bytes": 102356,
           "format": "json",
           "path": "magnetic/data/json/Cinfv-Cinf.json",
-          "sha256": "0d1e3473eb05377ec555777075db5ab6130ae0d1c5f5e5a784f3f387f2e7c715"
+          "sha256": "01b86b10f3c9c45d69ad9e11afd4b91c32674dea14d82397db3abe8ffdcec16e"
         },
         {
-          "bytes": 39162,
+          "bytes": 68764,
           "format": "gap",
           "path": "magnetic/data/gap/Cinfv-Cinf.g",
-          "sha256": "f5fbddd4c969ddc543b9bd92804f62847655dce68d469da25988f4cd645c6617"
+          "sha256": "789bada2eb9cb95c242b6d91c40c95f0306756c08603cd8fd10615710e6c7874"
         },
         {
-          "bytes": 35007,
+          "bytes": 60779,
           "format": "wolfram",
           "path": "magnetic/data/wolfram/Cinfv-Cinf.wl",
-          "sha256": "b4425cb6d05301fe4d09c0ef3dae16f7693725628d0a254bdf244d2adf1ab191"
+          "sha256": "6b647491200daef932602bf7e617a31ef9c0c86c63951fa825edd02075fef2a6"
         },
         {
-          "bytes": 42076,
+          "bytes": 70604,
           "format": "sympy",
           "path": "magnetic/data/sympy/Cinfv-Cinf.py",
-          "sha256": "eb8bf105a827da4a5d303e2c76cf38b9250b6b3e6c22e9a9d56ea1d33b8c982f"
+          "sha256": "d1cfaa0f652cfeb3daf328bc0c12f59e1f7380e92c876c798acf04c422e97d7d"
         },
         {
-          "bytes": 45649,
+          "bytes": 47965,
           "format": "latex",
           "path": "magnetic/data/latex/Cinfv-Cinf.tex",
-          "sha256": "638335baea6f0b8c367322560fe4109df0b60310f7eaf84a6b0a4721e6f775fa"
+          "sha256": "42c891354cadd8283290b43d234d843e63bf2a3f4ee3fcb3c4379fe5ca682e22"
         },
         {
-          "bytes": 337140,
+          "bytes": 340337,
           "format": "pdf",
           "path": "magnetic/data/pdf/Cinfv-Cinf.pdf",
-          "sha256": "07e109458bd13f95a9a07aeee01f60b4e1a4482c710814723eb7c1bcf1c6bdb9"
+          "sha256": "3659bc2e3f8e72782c30e5ad7ad27febda4f0920323b114f09dc2b563bcfbd39"
+        },
+        {
+          "bytes": 3711,
+          "format": "json.gz",
+          "path": "magnetic/data/level_couplings/Cinfv-Cinf.json.gz",
+          "sha256": "590847772b7ddd664168a98c1c62b3cbd286cc5b221098d2253a40e242a91462"
         }
       ],
       "requires": [
@@ -29984,40 +30014,46 @@
       "catalogue": "magnetic",
       "files": [
         {
-          "bytes": 71935,
+          "bytes": 111620,
           "format": "json",
           "path": "magnetic/data/json/Dinf-1p.json",
-          "sha256": "3256f31ceabf08e809482e4525721f55e0a9a721ef1474700122dda33cbb9648"
+          "sha256": "ccb73b3b41fb3763436664d2a79813e8ff1bdd67e17b882453d78f7c58924372"
         },
         {
-          "bytes": 54188,
+          "bytes": 79969,
           "format": "gap",
           "path": "magnetic/data/gap/Dinf-1p.g",
-          "sha256": "2328b4382ada349932f018ea72d070cca3926aff0aeccbca17b666fa8ad734f1"
+          "sha256": "682af8879a57ac5a340bb73658a8e364780972ff26820d4fbe48a71e2be83d62"
         },
         {
-          "bytes": 48856,
+          "bytes": 71621,
           "format": "wolfram",
           "path": "magnetic/data/wolfram/Dinf-1p.wl",
-          "sha256": "4a2ed43c0a5a0c0b478bc8f033572ac624d9ec1863eaaefa2c6c271350bcee0e"
+          "sha256": "166a3ed2113c39d8f964bf1e72881ed708f18b2788b93f6e1d225ba2ca419f2a"
         },
         {
-          "bytes": 57745,
+          "bytes": 82742,
           "format": "sympy",
           "path": "magnetic/data/sympy/Dinf-1p.py",
-          "sha256": "a8345708d8904a368d6f626a803854f2224c6da05b73e01ad1266600a66acb37"
+          "sha256": "201e40a8f30b047ddd8c73ba0880a6a9b6650542fa8a5153302a345cf9b01c62"
         },
         {
-          "bytes": 39156,
+          "bytes": 42789,
           "format": "latex",
           "path": "magnetic/data/latex/Dinf-1p.tex",
-          "sha256": "78166175fadc827c6895290784da8a94994c131b59bca73d990235c3d1fb8856"
+          "sha256": "61de91c2714e660bdc5075440889b7f1993f229dfc49d02aa15c789f06cc0521"
         },
         {
-          "bytes": 319735,
+          "bytes": 325620,
           "format": "pdf",
           "path": "magnetic/data/pdf/Dinf-1p.pdf",
-          "sha256": "e70d542f616dce0a9c261aa470c3365437e031cce5881cc3d96fb30ddf8234e6"
+          "sha256": "4dc433385d549e77aa49792ff967452451ea5586cead22223d1798df6d2035a9"
+        },
+        {
+          "bytes": 6410,
+          "format": "json.gz",
+          "path": "magnetic/data/level_couplings/Dinf-1p.json.gz",
+          "sha256": "52c9165389264455bf7bc6f97cf810e9c97d6399030a4131e7366cdc02b3c6eb"
         }
       ],
       "requires": [
@@ -30107,40 +30143,46 @@
       "catalogue": "magnetic",
       "files": [
         {
-          "bytes": 57514,
+          "bytes": 103333,
           "format": "json",
           "path": "magnetic/data/json/Dinf-Cinf.json",
-          "sha256": "de04eccf58da2c5eb51ef4f78b7b4d1eafab6771288af63a2f10d6b30a6a0840"
+          "sha256": "3b8aee5c300bb4d9ec8de2ac140301785f8e435f7f76a10c83a28cd9cbb7a1b8"
         },
         {
-          "bytes": 38947,
+          "bytes": 69730,
           "format": "gap",
           "path": "magnetic/data/gap/Dinf-Cinf.g",
-          "sha256": "e0ce8d26afc9caee29fa0752f3af9111bb32b4392a22dcf674440f3d9bd5d247"
+          "sha256": "5c23063166b44d070beedc38525fdbabf1fca77420c10071a443bed46d1299c2"
         },
         {
-          "bytes": 34738,
+          "bytes": 61559,
           "format": "wolfram",
           "path": "magnetic/data/wolfram/Dinf-Cinf.wl",
-          "sha256": "93ccaaf541b58d9020708795e7df70986e093860872fa9367702e721d757cd76"
+          "sha256": "f951eda9ab238ae856e952a22cda183007d18c4f4292a559304bdf2225973187"
         },
         {
-          "bytes": 41671,
+          "bytes": 70744,
           "format": "sympy",
           "path": "magnetic/data/sympy/Dinf-Cinf.py",
-          "sha256": "c1bec448c05b4eee161306ca9c9e71e848bf777d87d21dcd2b57d1f3df77f697"
+          "sha256": "1598a42858775a07055c9afbb10be068a4233b1746efb21b2bdd7d0a6095f678"
         },
         {
-          "bytes": 45444,
+          "bytes": 47758,
           "format": "latex",
           "path": "magnetic/data/latex/Dinf-Cinf.tex",
-          "sha256": "608cb4d0f6153ec147d6fff312eaba1b7bc24e2772dd64365e65f6d38276e369"
+          "sha256": "4b911e0585e4b239762fdfcda3cf9c40daaf503fdc441e6bb68c26c4d2b42a79"
         },
         {
-          "bytes": 322476,
+          "bytes": 325633,
           "format": "pdf",
           "path": "magnetic/data/pdf/Dinf-Cinf.pdf",
-          "sha256": "dd35d4b65a0baac1d5748bb0e61c60cc91ff8a0e26c52c4fd2d0a60c5ca1c490"
+          "sha256": "c54c989102593ef2a6b3c0d902b690e24971ebabb3a79e18ead0a8ef15fd7a52"
+        },
+        {
+          "bytes": 3771,
+          "format": "json.gz",
+          "path": "magnetic/data/level_couplings/Dinf-Cinf.json.gz",
+          "sha256": "6b162b57c48e0690676c28dfeeb91e66c6a801f482285bf478ae280d20508bc7"
         }
       ],
       "requires": [
@@ -30181,40 +30223,46 @@
       "catalogue": "magnetic",
       "files": [
         {
-          "bytes": 236783,
+          "bytes": 302764,
           "format": "json",
           "path": "magnetic/data/json/Dinfh-1p.json",
-          "sha256": "7641508277ae1e371c788a52aa146c3233e7049701138d7ceddfad41b864e6d5"
+          "sha256": "dbc55ab42d450cf16c1614b7b9830df07d5fc6b8de8cc87e056b307b44c3d9e2"
         },
         {
-          "bytes": 196579,
+          "bytes": 240036,
           "format": "gap",
           "path": "magnetic/data/gap/Dinfh-1p.g",
-          "sha256": "e80ffed206ca1ea9b4e7e55981ff7d214153b8f1fd831dbcf074d562b3c3a056"
+          "sha256": "8d98bc58c36f8ae822e7ef9e5d04e3269c8aa305d163d9426b4ef733a54e932c"
         },
         {
-          "bytes": 178035,
+          "bytes": 216552,
           "format": "wolfram",
           "path": "magnetic/data/wolfram/Dinfh-1p.wl",
-          "sha256": "3951223bc925bc89fc81527c9ce951c4272847a27da5bed71380ace8519557d0"
+          "sha256": "cdce9756ae14b65a1d241c3cb6845c93679ce8aeee7d9eb9bc5cf7622fc7596e"
         },
         {
-          "bytes": 208632,
+          "bytes": 251123,
           "format": "sympy",
           "path": "magnetic/data/sympy/Dinfh-1p.py",
-          "sha256": "fce246cc0e30d32331f4975d763c250194988cc84543ed81d51fc63a03792491"
+          "sha256": "c83a324523ac62bc4448cdd89512473eabc15853b6e68977b5fa1316159e4c07"
         },
         {
-          "bytes": 64132,
+          "bytes": 68153,
           "format": "latex",
           "path": "magnetic/data/latex/Dinfh-1p.tex",
-          "sha256": "c8e58b2fb05dba25886f7c8fef4e48d9e42049a9392c5318ee58ae89f05afe3c"
+          "sha256": "9d153da2a382c3bfd7b23e263b7bc85e77793c8fbf59ef3c10bae1d834f1da56"
         },
         {
-          "bytes": 343654,
+          "bytes": 349000,
           "format": "pdf",
           "path": "magnetic/data/pdf/Dinfh-1p.pdf",
-          "sha256": "a5ea57ac4188294c82c4a9e46f102ecf3e9f281ff9c4a9180adaa9a1de2ea72a"
+          "sha256": "b1128cabf976f2a887122f57c34bedd776b527352af00459fa53e865ae79dd87"
+        },
+        {
+          "bytes": 3890,
+          "format": "json.gz",
+          "path": "magnetic/data/level_couplings/Dinfh-1p.json.gz",
+          "sha256": "1cf97e0bd65e84b5e1779f941b752ff43442a8a8c4dbeadcf4d7dc0330d3dbd0"
         }
       ],
       "requires": [
@@ -30569,40 +30617,46 @@
       "catalogue": "magnetic",
       "files": [
         {
-          "bytes": 77305,
+          "bytes": 116912,
           "format": "json",
           "path": "magnetic/data/json/Dinfh-Dinf.json",
-          "sha256": "8ac0020ec65d16398ebe01c3c067866861eaee958975a0e58725d64e05cf35cb"
+          "sha256": "ef11a810bfc6763544083f250d44f8ee9353c7da16824800dfdd270353137660"
         },
         {
-          "bytes": 54484,
+          "bytes": 79741,
           "format": "gap",
           "path": "magnetic/data/gap/Dinfh-Dinf.g",
-          "sha256": "2061640a09699c1c3cca6b3dfd886f6a0392b2f8a37be5d45e56e2727fa7c22d"
+          "sha256": "e784b413a82f49506d4761890d33e0ccaa47195ee7d59e991baa848566fcf739"
         },
         {
-          "bytes": 49096,
+          "bytes": 71423,
           "format": "wolfram",
           "path": "magnetic/data/wolfram/Dinfh-Dinf.wl",
-          "sha256": "fdcebdd077cee1c38347d1f50b3266d12d93faab4f185983c228ec56aa64df38"
+          "sha256": "caea12ab4f84aeedfe9a27332347dd36893aaa3497ad042699816130928896c7"
         },
         {
-          "bytes": 60067,
+          "bytes": 84696,
           "format": "sympy",
           "path": "magnetic/data/sympy/Dinfh-Dinf.py",
-          "sha256": "15a25c6f4ad004acd99a4388ea8637147a23117acfbaeb8e2323d7072b055f19"
+          "sha256": "86a979a19eb055189b1f4493010086058aafb45ba28a4d79c7ae1d05b8258749"
         },
         {
-          "bytes": 50043,
+          "bytes": 53687,
           "format": "latex",
           "path": "magnetic/data/latex/Dinfh-Dinf.tex",
-          "sha256": "21dcefab22b3c27ba5e3cfe604f814f7994012840cd7292d2847e5679fa14436"
+          "sha256": "8d7b7b9b6f2ed8ab95f2d4a4febc3e1de1d8718d41c2085b442c5a868a1c32a6"
         },
         {
-          "bytes": 354058,
+          "bytes": 359073,
           "format": "pdf",
           "path": "magnetic/data/pdf/Dinfh-Dinf.pdf",
-          "sha256": "2ba7b693c918175e1a93767dfabbfa382fd8f1f25abd0c0bc28d5f2c373b9682"
+          "sha256": "a19b2216fddb5e2f29b77fd9bef94190bd5d678feff8ed318f699713246d3c08"
+        },
+        {
+          "bytes": 3498,
+          "format": "json.gz",
+          "path": "magnetic/data/level_couplings/Dinfh-Dinf.json.gz",
+          "sha256": "79f26caa153a5d43e14b19c5f3c61f46a23a26e1d8d7dc480259f0df03651346"
         }
       ],
       "requires": [
@@ -30705,40 +30759,46 @@
       "catalogue": "magnetic",
       "files": [
         {
-          "bytes": 113307,
+          "bytes": 191274,
           "format": "json",
           "path": "magnetic/data/json/Dinfh-Cinfh.json",
-          "sha256": "fab52ef4ca68a900ca0339fe923122e0c638b609439e15e7ef8bff4431db9a2c"
+          "sha256": "509bfc754e225f318b2660bfd1d68dedf7f3f9836a280177425e1d4d19b84ae8"
         },
         {
-          "bytes": 81391,
+          "bytes": 134688,
           "format": "gap",
           "path": "magnetic/data/gap/Dinfh-Cinfh.g",
-          "sha256": "e5978d3a897bd6758007c3232c4c6325923dbd01216bfcb53c887344a0c37997"
+          "sha256": "5df4e4ac33489bd492b12602f970625a3673e02415c2f2b3cb180ac5e195e5e1"
         },
         {
-          "bytes": 72207,
+          "bytes": 119274,
           "format": "wolfram",
           "path": "magnetic/data/wolfram/Dinfh-Cinfh.wl",
-          "sha256": "392aba8f65b9387b003d0a616e0b99faa6a4b92338eeccb0552c63be1a2602bc"
+          "sha256": "d721c1fa758c041ac294375a21863d5cba3010c53aff27e64eff5244fe15bd44"
         },
         {
-          "bytes": 87366,
+          "bytes": 138823,
           "format": "sympy",
           "path": "magnetic/data/sympy/Dinfh-Cinfh.py",
-          "sha256": "19b506b8ada3bdc09e287f3afb945f0b819515a1ff41ce91ada2244bc9d4e01c"
+          "sha256": "cee3ce9c947ac8900b8b3b96b1d8dfaba00bfe3f55c26106a2003efc1380b1b1"
         },
         {
-          "bytes": 55592,
+          "bytes": 57850,
           "format": "latex",
           "path": "magnetic/data/latex/Dinfh-Cinfh.tex",
-          "sha256": "af48f37f7c068a028760921bcc7a5273f71b54b22ebe2b490e5ef58cf10268ea"
+          "sha256": "f01766d9a8110a76ddfe206ac41c37d07e112077ec5c0f7cbfefa082cdc5d2a6"
         },
         {
-          "bytes": 345142,
+          "bytes": 347870,
           "format": "pdf",
           "path": "magnetic/data/pdf/Dinfh-Cinfh.pdf",
-          "sha256": "f0d36eb7dd4ec2c6ab40ea291ca11c87bcac71be65c45532ed3901930adaea03"
+          "sha256": "8422e33a600a659a13dc673bf7a4f222b229523b50f6c3d513ebb5026a6d86b2"
+        },
+        {
+          "bytes": 2376,
+          "format": "json.gz",
+          "path": "magnetic/data/level_couplings/Dinfh-Cinfh.json.gz",
+          "sha256": "31bc4ed6d2c4160e3784e8a789af03a646343d6d24932f3223b6a04bdee1f8fb"
         }
       ],
       "requires": [
@@ -30843,40 +30903,46 @@
       "catalogue": "magnetic",
       "files": [
         {
-          "bytes": 75617,
+          "bytes": 115358,
           "format": "json",
           "path": "magnetic/data/json/Dinfh-Cinfv.json",
-          "sha256": "ee1cb1e2e12afb92d4ff59ff928ebb20f72b58613b7f50f050c6dbe273955974"
+          "sha256": "b0184e5cf16b029908d230c466709ef51d987bdbfb73710b489ff89c0559de18"
         },
         {
-          "bytes": 54553,
+          "bytes": 79966,
           "format": "gap",
           "path": "magnetic/data/gap/Dinfh-Cinfv.g",
-          "sha256": "4ddc139d82658015481101a781747d94b6dc8109a0a82e5a2406b0d35413c145"
+          "sha256": "449786d33344154e6e2772fbcb3eb7ac8ca758c3d72635677ee747f796679084"
         },
         {
-          "bytes": 49051,
+          "bytes": 71556,
           "format": "wolfram",
           "path": "magnetic/data/wolfram/Dinfh-Cinfv.wl",
-          "sha256": "297804ccdbc2cdc004bdf1521805ad3359ce46f8939c6863a8ae6db80da26352"
+          "sha256": "1bf221bf1f765cd02def27a8d9a38d50817e72c34429e9a57cd7844a5cce8ed1"
         },
         {
-          "bytes": 59618,
+          "bytes": 84453,
           "format": "sympy",
           "path": "magnetic/data/sympy/Dinfh-Cinfv.py",
-          "sha256": "5eee4b8fcda0b2857b9348dd19ce3250b1517b44f099153e95491ecdb4c8f521"
+          "sha256": "9dfb6d41db4f2c478827955f80908aae2f88adb5f45049251331da1b250dd1bb"
         },
         {
-          "bytes": 50605,
+          "bytes": 54264,
           "format": "latex",
           "path": "magnetic/data/latex/Dinfh-Cinfv.tex",
-          "sha256": "fc69307a325e2c587e39bc4905042094789db0b6032519cc78226e77d21ac548"
+          "sha256": "ba392ac5d7c6ab8ef815af88a95da7b2bde5778381b00fd6c57f7ef39be6ef03"
         },
         {
-          "bytes": 354333,
+          "bytes": 359503,
           "format": "pdf",
           "path": "magnetic/data/pdf/Dinfh-Cinfv.pdf",
-          "sha256": "fff0f7fa2a751fad899469ec32d77b3a6dc1aa47643bfc85e1fe8fe83fbfb199"
+          "sha256": "287ae446707809fb823c4026500a2664f389e881b488a353bc460d690d3ea234"
+        },
+        {
+          "bytes": 3497,
+          "format": "json.gz",
+          "path": "magnetic/data/level_couplings/Dinfh-Cinfv.json.gz",
+          "sha256": "a412daf745b1c8719be54b3687d536a8c2865292171ff2e379b6fb62f171c5f1"
         }
       ],
       "requires": [
@@ -30980,40 +31046,46 @@
       "catalogue": "magnetic",
       "files": [
         {
-          "bytes": 170491,
+          "bytes": 196059,
           "format": "json",
           "path": "magnetic/data/json/SO3-1p.json",
-          "sha256": "7baee416a95d39462809dd9fb426e505fec91aab2eb9d0e511ba436bceb3d195"
+          "sha256": "ec39cd437b60a6f7017bbecb54145d7a49771458bbaf5b6046f9dec7f38eecf7"
         },
         {
-          "bytes": 174346,
+          "bytes": 191290,
           "format": "gap",
           "path": "magnetic/data/gap/SO3-1p.g",
-          "sha256": "d72557ce4979b7f2a8226f963ae63d4b80b28ae279c6bdef37e17e2fe1d88bbd"
+          "sha256": "e1e6712fcd02747ceb318c3a4ed6f94cec0be13a3c8f17bdf8acd6650980fa82"
         },
         {
-          "bytes": 164180,
+          "bytes": 179334,
           "format": "wolfram",
           "path": "magnetic/data/wolfram/SO3-1p.wl",
-          "sha256": "42247f2dfb70b5146170b5c952881708e10ff39cd6db847fc6eb8b95d0925c1a"
+          "sha256": "f7f7249d027835be7c1ffbad304d9f3b746ea4c42e2674710c38193025bf09f4"
         },
         {
-          "bytes": 207565,
+          "bytes": 224491,
           "format": "sympy",
           "path": "magnetic/data/sympy/SO3-1p.py",
-          "sha256": "cdab27a225d2b77f763f2a45fc81e7c852fece1beeb7f28d1583ad64f0e821f5"
+          "sha256": "978caa24f828d9d6b1783dd449c2d46473f0dd918ab03d5866cffef455f803fc"
         },
         {
-          "bytes": 34992,
+          "bytes": 37956,
           "format": "latex",
           "path": "magnetic/data/latex/SO3-1p.tex",
-          "sha256": "97ab6c06cb3c93cd9cfdadf8e24191e6b2f78043922d08eb3ce59feed321ffc3"
+          "sha256": "401e1eea87bf592324346d4924a045cc5042b3f7b55331219ce1bd992ebbdbbd"
         },
         {
-          "bytes": 315788,
+          "bytes": 320614,
           "format": "pdf",
           "path": "magnetic/data/pdf/SO3-1p.pdf",
-          "sha256": "415fa58ecb00b7aed37dd592c2fce726464801e8a5e65389e14fd06103776d5e"
+          "sha256": "484fe30787dc416f80255751316898085cb73dc85643bc04f1a7e2bf2c3b1afb"
+        },
+        {
+          "bytes": 6826,
+          "format": "json.gz",
+          "path": "magnetic/data/level_couplings/SO3-1p.json.gz",
+          "sha256": "41102f80f9c6c831faffd881dd9259dd0c9ca73cbb9c71e814bf3bcdec5382df"
         }
       ],
       "requires": [
@@ -31109,40 +31181,46 @@
       "catalogue": "magnetic",
       "files": [
         {
-          "bytes": 301168,
+          "bytes": 348479,
           "format": "json",
           "path": "magnetic/data/json/O3-1p.json",
-          "sha256": "ff93139cd77c1d8f359bdd701901b5ed47c5e512e3571ee8b5e9d369da8c7070"
+          "sha256": "696f6a5a912db8b07328a2ffd3d0d3e7e6e09e6970c49446db11da28e5e9176f"
         },
         {
-          "bytes": 301645,
+          "bytes": 333416,
           "format": "gap",
           "path": "magnetic/data/gap/O3-1p.g",
-          "sha256": "d0fe277bd3cc124b7319171095aa82359751e8df57b69e4b2b9bb7d8dcbca87a"
+          "sha256": "b992507e826a14dd465ba16bb1b728c19d229f848945c544da5488df811ea4f0"
         },
         {
-          "bytes": 280518,
+          "bytes": 308865,
           "format": "wolfram",
           "path": "magnetic/data/wolfram/O3-1p.wl",
-          "sha256": "9be9db82177ecc456413f0f686b9a5f2156d7442f1c2eb688fb4d90da93d8325"
+          "sha256": "ada1095cb12d0bf1ebbc848b48f5fc0fbfd227066c3a857c5a2923297b43c7eb"
         },
         {
-          "bytes": 339613,
+          "bytes": 371038,
           "format": "sympy",
           "path": "magnetic/data/sympy/O3-1p.py",
-          "sha256": "062e45d03c42ff3092ee89d02c9788c8b1455be62c0538473c5db695aad81a7e"
+          "sha256": "a0a5b2a7ed7ecffe548291aeb2d681cabbef213d673f197aab2d898fd0b745da"
         },
         {
-          "bytes": 50893,
+          "bytes": 54399,
           "format": "latex",
           "path": "magnetic/data/latex/O3-1p.tex",
-          "sha256": "06689264153b75f13167b7d9eef5cde6e77e8130ba62cd2a1e069a12578a8a31"
+          "sha256": "d51c3fd74d95c14ba2b752c00b9791b960e3550c77acd7940be3e2908bb87014"
         },
         {
-          "bytes": 326730,
+          "bytes": 332192,
           "format": "pdf",
           "path": "magnetic/data/pdf/O3-1p.pdf",
-          "sha256": "e038cc85d37fc7b78feaf2470f1879f206aab995c3e4334eeffc098b4b4cc1a4"
+          "sha256": "bed0d2b06e032e332857f3233becf3f0fc3f43c8090f11ff46d97059ae3e1644"
+        },
+        {
+          "bytes": 7664,
+          "format": "json.gz",
+          "path": "magnetic/data/level_couplings/O3-1p.json.gz",
+          "sha256": "8dcd2e1e7e040e3cf642109e8269d31d76702f91cfd8a5a4a3ba2323c409b88d"
         }
       ],
       "requires": [
@@ -31508,40 +31586,46 @@
       "catalogue": "magnetic",
       "files": [
         {
-          "bytes": 169106,
+          "bytes": 192510,
           "format": "json",
           "path": "magnetic/data/json/O3-SO3.json",
-          "sha256": "4c615822639b065043baf7a3549257b64113b69853f03d808c09eae1473e4a4c"
+          "sha256": "221ef2997c8d88fa5fbbe645648fd4f1b551b118934dcb274b7a89800b53fc89"
         },
         {
-          "bytes": 169758,
+          "bytes": 185254,
           "format": "gap",
           "path": "magnetic/data/gap/O3-SO3.g",
-          "sha256": "def0fd34280a0b60eaafafc38d5f739571efa24a06bbaed19d6a935380121a20"
+          "sha256": "39bf9945352b63658e2ec7ac6de6297cdc8dbe6ab64e3e36178e4076d3886150"
         },
         {
-          "bytes": 160341,
+          "bytes": 174117,
           "format": "wolfram",
           "path": "magnetic/data/wolfram/O3-SO3.wl",
-          "sha256": "632df883a3411b12bb2669c3aaa2e718bdf4d016a923a90926242143a5555fa7"
+          "sha256": "1752fb6eaf8b7b0db550e29f29ed27c6a764570676a0ed4aa4103469c31984e8"
         },
         {
-          "bytes": 204964,
+          "bytes": 220058,
           "format": "sympy",
           "path": "magnetic/data/sympy/O3-SO3.py",
-          "sha256": "c2ab405a6e9bea1700ec4ad2b3d368a07c8ef0a14d873cf32739b11749f551aa"
+          "sha256": "1a5a2167733bf4181298f942e16b89b08b308a590e0606c847233246b11ad8c5"
         },
         {
-          "bytes": 44201,
+          "bytes": 47079,
           "format": "latex",
           "path": "magnetic/data/latex/O3-SO3.tex",
-          "sha256": "36c139b73f186c87a463bdad135cd4eadc45c8f9c9d856dccc7aa4434cf4046e"
+          "sha256": "433685956b99ea110e78b89d2cabc8829fb37c04c7d3e9c3ed871ebddc9eb453"
         },
         {
-          "bytes": 333015,
+          "bytes": 337590,
           "format": "pdf",
           "path": "magnetic/data/pdf/O3-SO3.pdf",
-          "sha256": "bacfb26dee82878ad8f25cc2166c356c0f47dd29bd547de85c77eca12a3367ca"
+          "sha256": "87f2c2f9858feec76784e1ee21ff88071da5cf903b13a60f4cb69932ad6b1bcb"
+        },
+        {
+          "bytes": 6772,
+          "format": "json.gz",
+          "path": "magnetic/data/level_couplings/O3-SO3.json.gz",
+          "sha256": "1b18982a36a824508f16892c48a349ca75afa634a5d372bf8272f5cfb1b0f71d"
         }
       ],
       "requires": [
@@ -52653,40 +52737,46 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 37563,
+          "bytes": 66164,
           "format": "json",
           "path": "magnetic-double/data/json/2Cinf-1p.json",
-          "sha256": "0045f3d558fdaa07392d4a8c01f305259f85a33a27f1b3c4026ddc7bf213052b"
+          "sha256": "74d7741ca505ab35bf3e1eff020e7a332b5faa85d8a50db98734d1d822a4ec05"
         },
         {
-          "bytes": 21236,
+          "bytes": 40097,
           "format": "gap",
           "path": "magnetic-double/data/gap/2Cinf-1p.g",
-          "sha256": "a7ac96ea16317161b97a5eef81d3fbc91d54dea4f90ba32b35572ec0ddf1fcf5"
+          "sha256": "a3ab3fc81a5c5fa7e3dafd8ddaa7b731d400727a3b514dcf7f36d651677bd2fc"
         },
         {
-          "bytes": 19416,
+          "bytes": 35899,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2Cinf-1p.wl",
-          "sha256": "fea07f43f38c8de43aeb8ac0b175fbaabcfe97440bb24697e2f53d2dcd28c5ca"
+          "sha256": "e326626f13d2fc5c25a0e0b6d4757eface7be5fc695db641a834c276d7e3bf56"
         },
         {
-          "bytes": 22017,
+          "bytes": 40236,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2Cinf-1p.py",
-          "sha256": "254e8163bdcaaea1998e22d7982ffc636bbe56f2f697e4baa5d54f1a53d5190b"
+          "sha256": "c55f00179910343329158e1be520394a70b9b29db4f4262bd74bd30ca1513aca"
         },
         {
-          "bytes": 39734,
+          "bytes": 43724,
           "format": "latex",
           "path": "magnetic-double/data/latex/2Cinf-1p.tex",
-          "sha256": "06765969d3826bf824bdbf112837a952da5d47ced385d4d818e94a54cd71c21c"
+          "sha256": "0bccc085eb7bf4d9a08c5c77d6cd29af776e13f0c0f4d50eb851a56848e6a6eb"
         },
         {
-          "bytes": 319303,
+          "bytes": 324614,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2Cinf-1p.pdf",
-          "sha256": "93faad1919c415e9d5d806020423782c9af6c4f9a53acb7c0e119775a07d9392"
+          "sha256": "8cd76962c6def41d07ae8d8f8146947e04eecf0a2de5f1b2eb463204c646c2de"
+        },
+        {
+          "bytes": 5668,
+          "format": "json.gz",
+          "path": "magnetic-double/data/level_couplings/2Cinf-1p.json.gz",
+          "sha256": "cc7ddcd334c36c3b64f025cc1802f333eb668f6c8774ae7aefcf0dc0e20bdd3f"
         }
       ],
       "requires": [
@@ -52740,40 +52830,46 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 92907,
+          "bytes": 140577,
           "format": "json",
           "path": "magnetic-double/data/json/2Cinfh-1p.json",
-          "sha256": "e9100dbba785daf8f2c72c1698026654c89a8a7288a5aba579a2b445299da478"
+          "sha256": "a4c4adae9e1ec7e7d772e727c53a6949e1b10d2739a50b75feb266368c676401"
         },
         {
-          "bytes": 53177,
+          "bytes": 84607,
           "format": "gap",
           "path": "magnetic-double/data/gap/2Cinfh-1p.g",
-          "sha256": "1f1838b5e91355242141ef2525999f5a9f90fe3a7cfbdec04d12fb487cce632b"
+          "sha256": "1cf855717e5117be5a9c555c8f67298b269d76454066afe007721a711078805b"
         },
         {
-          "bytes": 48079,
+          "bytes": 75965,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2Cinfh-1p.wl",
-          "sha256": "d52571896f4fced13ce01d2ccabe287940951dc4b01950d5ab85f1c39f0d721e"
+          "sha256": "9440d123fe8fe66638fb4973a067efe930614da5cb2d5bc574e65c0053ecd664"
         },
         {
-          "bytes": 55426,
+          "bytes": 86312,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2Cinfh-1p.py",
-          "sha256": "0b6721578b5470666d5a0594c2d835d52eeeded33a0209116f60eb8a54b0e246"
+          "sha256": "84534abdf0535488969c3cd7f497b8b3547fc6f7e52af6a5114829d1ddb820f8"
         },
         {
-          "bytes": 71702,
+          "bytes": 77332,
           "format": "latex",
           "path": "magnetic-double/data/latex/2Cinfh-1p.tex",
-          "sha256": "044f2c035df72bc82470888846b22b26dfd90eba7b2859c7289a39db35a1696d"
+          "sha256": "437d27b6fdb41d90ca07fbed85c76b66c6922c14a5da8e4b1e6b64fd4c201546"
         },
         {
-          "bytes": 333661,
+          "bytes": 339760,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2Cinfh-1p.pdf",
-          "sha256": "9a6839f7ad522c85f9b62f081a8e78ee88df2578f0cc9319cd32dd43b97a8bc5"
+          "sha256": "d206b2ec9b6971ae9aed7715036840211058e2e9b26210fd2a4eb72b1a247763"
+        },
+        {
+          "bytes": 3883,
+          "format": "json.gz",
+          "path": "magnetic-double/data/level_couplings/2Cinfh-1p.json.gz",
+          "sha256": "8b1534d0506415b0660c1aa42983be078d849e093c1da4dae0935484927f71b4"
         }
       ],
       "requires": [
@@ -52938,40 +53034,46 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 40483,
+          "bytes": 70669,
           "format": "json",
           "path": "magnetic-double/data/json/2Cinfh-Cinf.json",
-          "sha256": "166e89ed8ede94cabde937c652397fbeeea74bf0a255db43d4abb67d59231588"
+          "sha256": "a39fe35a2e88e3928a5b321d161cc165da16b4afd97a9f24fac22c6fc1743564"
         },
         {
-          "bytes": 23541,
+          "bytes": 43321,
           "format": "gap",
           "path": "magnetic-double/data/gap/2Cinfh-Cinf.g",
-          "sha256": "b6d2b655a0945f029c2ec70ba1cf14d6bfd7937b4aa9ab17a0cb96ebc9b7d3d7"
+          "sha256": "cee8438537243eeaeb7d09c4ecf6d060a4673e8069dc8aea87d270b405043cf7"
         },
         {
-          "bytes": 21556,
+          "bytes": 38902,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2Cinfh-Cinf.wl",
-          "sha256": "8b01477a8f1a736c46ffc134f01df0903898a7b5ac9664d2eeccd295d6f95e4e"
+          "sha256": "2f882cdbe0ff5a51b83e474ea6cb8b700449b2dfb013b5ebcabe9b2ce3035a22"
         },
         {
-          "bytes": 24435,
+          "bytes": 43999,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2Cinfh-Cinf.py",
-          "sha256": "822e6e34db81be22b933c1e2d8c267edabd47f6f25ab4b7f3fff1ba90d397e67"
+          "sha256": "344c04527ca9b4e1caccb94d0544a273584aaa43b24e7a01aa3652c1b743bc7c"
         },
         {
-          "bytes": 45623,
+          "bytes": 49860,
           "format": "latex",
           "path": "magnetic-double/data/latex/2Cinfh-Cinf.tex",
-          "sha256": "9dcf065647452110ccee9feb259d662b31d40c9f0119aaf282db56bd3c9ca1ad"
+          "sha256": "5b0abda76f786b7719c37ccc511410d564f0369578b324f488d6b06c2f5363e6"
         },
         {
-          "bytes": 331968,
+          "bytes": 337590,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2Cinfh-Cinf.pdf",
-          "sha256": "4b8dc5ffddd2fd50b34e997f6cd06e853236072bc1b1168b16f189471470ee88"
+          "sha256": "ed3ee576c0d09c68004133c2d03efb905590d2539ccf295608218709090a458e"
+        },
+        {
+          "bytes": 3967,
+          "format": "json.gz",
+          "path": "magnetic-double/data/level_couplings/2Cinfh-Cinf.json.gz",
+          "sha256": "6350b06df95dd11f5be6e4988cfd33276b89f7a813f5e4a497639fec09e82ca4"
         }
       ],
       "requires": [
@@ -53035,40 +53137,46 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 43993,
+          "bytes": 71612,
           "format": "json",
           "path": "magnetic-double/data/json/2Cinfv-1p.json",
-          "sha256": "7a7417993e9422433933942d5efa04daf8aa00259c1638fd5f02c509109e44fa"
+          "sha256": "1a7f5b036f635f0e8cc0a4ede8665f4e3d2c7a89f0db29dfae9e28bbd1b41ec7"
         },
         {
-          "bytes": 25967,
+          "bytes": 44140,
           "format": "gap",
           "path": "magnetic-double/data/gap/2Cinfv-1p.g",
-          "sha256": "621d7dc20290febbb9af693268dcbd77e65e4c39cb6877879b0b20e8319521be"
+          "sha256": "f9ccb3d1f7f96db5dd2e122ca6b7ee7d3b5b72d30db99c7ff469bf98c8b641c3"
         },
         {
-          "bytes": 23697,
+          "bytes": 39868,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2Cinfv-1p.wl",
-          "sha256": "067b382367f849385fb215857efec493d654edb53caed4a86abbab0705368c52"
+          "sha256": "aa693d0db29b79dcbc5dc885590468049d8ad6e295390742e15c5147165b47e4"
         },
         {
-          "bytes": 26616,
+          "bytes": 44505,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2Cinfv-1p.py",
-          "sha256": "9edbfb0ae604e072743e11f2791f21cb6dcff81ac6a1df76f4562b29444dcd4c"
+          "sha256": "206890977d07614431c4cab87864a4bf5729fb1bd0c52087a6fd61faaa7d2d1b"
         },
         {
-          "bytes": 40312,
+          "bytes": 43792,
           "format": "latex",
           "path": "magnetic-double/data/latex/2Cinfv-1p.tex",
-          "sha256": "d8f3dc6823860c1c899accbab2f1c247a6a3c562f23558d679bd4e0bf5428a0d"
+          "sha256": "c29341866fa4b6ef28b239b27e1b7113aaad974fe6967673d6e1bd2cd51bff11"
         },
         {
-          "bytes": 327939,
+          "bytes": 340433,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2Cinfv-1p.pdf",
-          "sha256": "79eeac67581fe1ccb8917c373819ee001b658c6a2ba5b67479d5c701dbbbe327"
+          "sha256": "753473866ce53c96196552e804f01bf9052237a06f166da2fa36894b925a0ee9"
+        },
+        {
+          "bytes": 3325,
+          "format": "json.gz",
+          "path": "magnetic-double/data/level_couplings/2Cinfv-1p.json.gz",
+          "sha256": "bc56c38345638f541ae6bff72b76bdb8460fe092d5dfbf44402dc7dadca69f74"
         }
       ],
       "requires": [
@@ -53173,40 +53281,46 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 53035,
+          "bytes": 92069,
           "format": "json",
           "path": "magnetic-double/data/json/2Cinfv-Cinf.json",
-          "sha256": "9fbe65fe97758d8be20944d9ad08fcb9d75d91a21778025ce57e2cf16caeba95"
+          "sha256": "f4cbb50eabc1664781cfde317ffe4a63611b5a83777943be723b47eac9d719eb"
         },
         {
-          "bytes": 31554,
+          "bytes": 58380,
           "format": "gap",
           "path": "magnetic-double/data/gap/2Cinfv-Cinf.g",
-          "sha256": "d96987a16c33a036af00840356ea36aa66419d115e7b01746d982650d2968c74"
+          "sha256": "981c1edf6f021a976939f50e9d208e380aa038cbfc75c9e8e5fc5b7abfc63235"
         },
         {
-          "bytes": 28232,
+          "bytes": 51718,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2Cinfv-Cinf.wl",
-          "sha256": "5a022afe4182f4d59ef22302d06237118410608482f0aed9cfd1a24ba3991280"
+          "sha256": "db4f9faad322846c4d9d150fda6c339415cf99c111c703f4dedb7506c10dd7b4"
         },
         {
-          "bytes": 31883,
+          "bytes": 57923,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2Cinfv-Cinf.py",
-          "sha256": "cff6205e7b3f4465218c80fd0bb05eebeb7339debf1729606a67b1571859a236"
+          "sha256": "9b09f6d64bf40dc9db78749b0ddf11e0af518548c8de3ee15c33e86b36e6f28d"
         },
         {
-          "bytes": 36627,
+          "bytes": 39147,
           "format": "latex",
           "path": "magnetic-double/data/latex/2Cinfv-Cinf.tex",
-          "sha256": "d81772feb46b77ad0bffcd21d98f8b174a94a0ebef1f015bf8a361f8a857ce76"
+          "sha256": "3736556dc25c69cb3273af803c49b483e1d27df1754e150375a483cf49ef8716"
         },
         {
-          "bytes": 320901,
+          "bytes": 334347,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2Cinfv-Cinf.pdf",
-          "sha256": "b1970669d8598f46b4298e743cb3325e51fceaf667e8639a1b2d7bd930d7b842"
+          "sha256": "0c78289bb71a6da3233f99581172b58e772a6ed628947acd4740ade0b7aec25c"
+        },
+        {
+          "bytes": 2349,
+          "format": "json.gz",
+          "path": "magnetic-double/data/level_couplings/2Cinfv-Cinf.json.gz",
+          "sha256": "12a1b359d64f26535910999191428af7bd6c6fd1a4cc1774b2635678b70a6f3c"
         }
       ],
       "requires": [
@@ -53259,40 +53373,46 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 58200,
+          "bytes": 87072,
           "format": "json",
           "path": "magnetic-double/data/json/2Dinf-1p.json",
-          "sha256": "0a58d93f6887e5c3547a6c5fed86387c01b2c207b8701555daac4e5913bad080"
+          "sha256": "ee52f75efc655586bdbf670dc137bc34017045c91a98dfef93dda52633288eca"
         },
         {
-          "bytes": 30997,
+          "bytes": 49799,
           "format": "gap",
           "path": "magnetic-double/data/gap/2Dinf-1p.g",
-          "sha256": "1ad4bbc89bbd29606dc3f48635959c9c9c6eb0a1d2877d064cbdb3b242567d06"
+          "sha256": "75769359ec2571ac02958f185020bc826e191ae7252c6cbea21b1f2712b8c053"
         },
         {
-          "bytes": 28365,
+          "bytes": 45095,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2Dinf-1p.wl",
-          "sha256": "663107bfbd7d2c8da9a12b14c41fa3635268f7dedf8abc35da46fa9937f9a3c9"
+          "sha256": "30fcec43bcfae4b8a4f18e2fc6e2b4e2b8ab4499ac4b1c7b66753c3eb92f9312"
         },
         {
-          "bytes": 34276,
+          "bytes": 52798,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2Dinf-1p.py",
-          "sha256": "41860f4ceaa3e99d5fc8e5dfc2fdc4dfb3dbfac13fd23d0d8c05f9f1335ac4ba"
+          "sha256": "ad675c019a12642a1b5e06625e0eee77b18181150070837afd27e98a12be14e0"
         },
         {
-          "bytes": 42530,
+          "bytes": 46156,
           "format": "latex",
           "path": "magnetic-double/data/latex/2Dinf-1p.tex",
-          "sha256": "b4cad756a9ab19d72c0038c7c40f79cc66e2096df327f2c9a7a0c46b73a6acb9"
+          "sha256": "4751bbc1b82183df9ee948fdf55e6f08b04a8955dfd371bf8c05a0f397005d0e"
         },
         {
-          "bytes": 321177,
+          "bytes": 333498,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2Dinf-1p.pdf",
-          "sha256": "28f6b3e7d68967060a9eeab8b4251d9b198f484d30f73ab0ad1cb6e83ad627d8"
+          "sha256": "b892f4b2a55fbf66c04d3c19aba97b46587fe3ad33395d04226c337fecd2f0d6"
+        },
+        {
+          "bytes": 3357,
+          "format": "json.gz",
+          "path": "magnetic-double/data/level_couplings/2Dinf-1p.json.gz",
+          "sha256": "742a0dd2ce17673b0d96bece1dc5ffd4c0c83b5534b5b728b9ae60391f63e389"
         }
       ],
       "requires": [
@@ -53396,40 +53516,46 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 53011,
+          "bytes": 94100,
           "format": "json",
           "path": "magnetic-double/data/json/2Dinf-Cinf.json",
-          "sha256": "44415947a6a01cb170f733d34192e9d90f5db7082b8aba7f29206ddac7c32025"
+          "sha256": "2580c365c7b5e8533f6a4f3da2dc9af8312ef849587e40a4f4a88b84c431ebc6"
         },
         {
-          "bytes": 31527,
+          "bytes": 59184,
           "format": "gap",
           "path": "magnetic-double/data/gap/2Dinf-Cinf.g",
-          "sha256": "fb833cbe5a2a09fc4093292c876e3bd4f3039e297b0729f402445c67a8c16352"
+          "sha256": "20f2a5188e07217ae65cb775b2acd1551eb4b16b1bc37fd1dbc3a5265617c921"
         },
         {
-          "bytes": 28205,
+          "bytes": 52418,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2Dinf-Cinf.wl",
-          "sha256": "aadf5cc048826b7674622e702a300d461494bd6ebfeabf57ef25e28131575f6a"
+          "sha256": "ed1574871d6a2f0053ea7ae2bb6c981213ef5792eff2fbcbd18299bf53d7d391"
         },
         {
-          "bytes": 31856,
+          "bytes": 58287,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2Dinf-Cinf.py",
-          "sha256": "086cbf2906b08aa64b71321d72a6dae6a01565ed4e9475ad709d93460cbd3a88"
+          "sha256": "9f06d181f57d51620c966b1262b26f7b724ae0e6b4522dbefe99c0672a3f56d0"
         },
         {
-          "bytes": 36477,
+          "bytes": 38992,
           "format": "latex",
           "path": "magnetic-double/data/latex/2Dinf-Cinf.tex",
-          "sha256": "c4245ac648372da66cbe5776115e8fcfca6f080a7f62844c08daab6be47832c8"
+          "sha256": "a8bc8a7aee120fe4fddb7d9b64d1e10f3ef419b744342cac387951259270b0b6"
         },
         {
-          "bytes": 306899,
+          "bytes": 320300,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2Dinf-Cinf.pdf",
-          "sha256": "946fab20cf4c4fc46a02715acdd89d3794283dcf5b5d6198eb64905949265273"
+          "sha256": "ae4d51c55b333d2127bb1ffa164cc9b12128fa4aa49bf9abc6a20e5083ac92bc"
+        },
+        {
+          "bytes": 2342,
+          "format": "json.gz",
+          "path": "magnetic-double/data/level_couplings/2Dinf-Cinf.json.gz",
+          "sha256": "c3099eea77d4d486eadbf4fef8da4907ac582199c52c9fa68885796fbe7b2657"
         }
       ],
       "requires": [
@@ -53482,40 +53608,46 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 127673,
+          "bytes": 173371,
           "format": "json",
           "path": "magnetic-double/data/json/2Dinfh-1p.json",
-          "sha256": "4a532938619ff6c18aac382bc0db2e70a3f8bad79b57211e42c46a86f2c58b9f"
+          "sha256": "57ea673390a18bd697b6f702c0750a4c2c74b095c4378c40d3161287459067f0"
         },
         {
-          "bytes": 75424,
+          "bytes": 105932,
           "format": "gap",
           "path": "magnetic-double/data/gap/2Dinfh-1p.g",
-          "sha256": "23fd1f60465d2e3b3eb5794fff3d645ccb56962fb381146ed92dd89017240e3d"
+          "sha256": "8d8db7513cbacc0c6c0e79528e0982f031c8c015b51edca0dff2d168d46746e6"
         },
         {
-          "bytes": 68575,
+          "bytes": 95723,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2Dinfh-1p.wl",
-          "sha256": "413be47ef9142f0cf3e6af8e789e9eaedd131dde832f6107a20d9372df2646d6"
+          "sha256": "f4408b537d11131f3c539060854e62dc6f926a5283a7cb2d18af973e1a5e584d"
         },
         {
-          "bytes": 80302,
+          "bytes": 110498,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2Dinfh-1p.py",
-          "sha256": "bca3fcc1c3452e5745a238e844709c675b9e51747548811f1e79cd9fe7e52199"
+          "sha256": "d59314f818f8ce936da351851f51eb7fa223b14b85edbb59fc15b4d76040f06d"
         },
         {
-          "bytes": 76830,
+          "bytes": 80781,
           "format": "latex",
           "path": "magnetic-double/data/latex/2Dinfh-1p.tex",
-          "sha256": "395ad17ca3b8d5e20e04d9b30841f1e02b744a32b92ccfc3e8746c4debe7ece5"
+          "sha256": "0d0e9e57012562641dc6b8be4b555358c6330541a59020ab0fc8e4c92f7084e8"
         },
         {
-          "bytes": 352870,
+          "bytes": 365621,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2Dinfh-1p.pdf",
-          "sha256": "6c65317f2a148c099475d5d6de09b644bcf61ef5ff55ea7cba125f32bc1ed999"
+          "sha256": "fe4d66f5b48608d513b3d80cd27d33369fe81f3e66f61e92ffee5cd135c9dba6"
+        },
+        {
+          "bytes": 2318,
+          "format": "json.gz",
+          "path": "magnetic-double/data/level_couplings/2Dinfh-1p.json.gz",
+          "sha256": "c593c5117afc3526ef7e67a78455b31d28041aeca14e29b90c069e5e88690818"
         }
       ],
       "requires": [
@@ -53927,40 +54059,46 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 62387,
+          "bytes": 91706,
           "format": "json",
           "path": "magnetic-double/data/json/2Dinfh-Dinf.json",
-          "sha256": "354a01a68d6fabef668aaf83d9035d673f2665f20eb40ee79948b5c2c76cba13"
+          "sha256": "656aa52dd73cf48d2ca7ab8fc3bda09338aded9479f9f3c51f281bbabdffae19"
         },
         {
-          "bytes": 34306,
+          "bytes": 53161,
           "format": "gap",
           "path": "magnetic-double/data/gap/2Dinfh-Dinf.g",
-          "sha256": "6aea757557fe374071e9ff63d5639c634a9de0772e158c4a5e50f246c457816b"
+          "sha256": "a52a197dc9b544efa5de76157c519bc0d0d105d9413115858ffceff4a3dee8d4"
         },
         {
-          "bytes": 31332,
+          "bytes": 48115,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2Dinfh-Dinf.wl",
-          "sha256": "5ab320817476a98f4f5152eeae563b7070102dd41b778a83d5f57aaf578d5e42"
+          "sha256": "a55ae4032284b4d5049e1725dbab7b04eb3333b63afbfc6ffca02570f95128e2"
         },
         {
-          "bytes": 37767,
+          "bytes": 56582,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2Dinfh-Dinf.py",
-          "sha256": "bb2e681921343a0db584442d8b67fcd76e23f28152b118fd86e356a0953834fd"
+          "sha256": "1eb771b6eaee922730252eef3839e00308c61057bd66a256f07fbf59ed764484"
         },
         {
-          "bytes": 49469,
+          "bytes": 53106,
           "format": "latex",
           "path": "magnetic-double/data/latex/2Dinfh-Dinf.tex",
-          "sha256": "be25f0628378e19dd45d9018ae09df6c9014a8252aaa8c5e55fc38ab016e7026"
+          "sha256": "84f2bd9b00faf15ad5362935eb4b2c53ac8ad3173fb27f5443499fab73482b92"
         },
         {
-          "bytes": 341858,
+          "bytes": 354299,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2Dinfh-Dinf.pdf",
-          "sha256": "5f8fa1781595a05fe3bd777e1d7c5e6a75a32476ebd117ca5c6c988a0ffa18a9"
+          "sha256": "f6a2c64587e824339ae3c44ce99eb0a59e0d54a1c8f8dd980878336ec9a616f4"
+        },
+        {
+          "bytes": 2118,
+          "format": "json.gz",
+          "path": "magnetic-double/data/level_couplings/2Dinfh-Dinf.json.gz",
+          "sha256": "3b863cd1f256206e1a5e388aa7107324f5f1b16c80c1d5363177aa7f6e138a6f"
         }
       ],
       "requires": [
@@ -54081,40 +54219,46 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 124226,
+          "bytes": 193891,
           "format": "json",
           "path": "magnetic-double/data/json/2Dinfh-Cinfh.json",
-          "sha256": "04f5d1790747545951f7686dc319f249c7f01259587844137798de54579c1a61"
+          "sha256": "18e931c29a054e9c95c915ba63ad9263401206cbd6c340cdbc46bb0334303f7a"
         },
         {
-          "bytes": 79909,
+          "bytes": 127752,
           "format": "gap",
           "path": "magnetic-double/data/gap/2Dinfh-Cinfh.g",
-          "sha256": "038b53f95820e2bd532e798924c4ce5dadc4f355a279d48155dda92290789324"
+          "sha256": "b7901eb712d73a736dfe1e3f2cfedef9c99ed669aeb6ae6d69be34520e97daab"
         },
         {
-          "bytes": 69984,
+          "bytes": 112337,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2Dinfh-Cinfh.wl",
-          "sha256": "d2eb001f53e38f7a9153e6401430e3811dd1d1682c00ecdf6e10f286ddcbcd02"
+          "sha256": "38a5ea160b88eb58d50ce5642693582b8f1ffc9f3a21e81b407063f9186d5091"
         },
         {
-          "bytes": 80867,
+          "bytes": 127366,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2Dinfh-Cinfh.py",
-          "sha256": "81fc33c474ff089caeac8dbe3505266784dbc58de0e3ab22dd0225418d9cb81a"
+          "sha256": "8c9d1dd5f83258732d9dcf312d57dcf6567066608bddbcded187a72f47b6c855"
         },
         {
-          "bytes": 58135,
+          "bytes": 60537,
           "format": "latex",
           "path": "magnetic-double/data/latex/2Dinfh-Cinfh.tex",
-          "sha256": "2b5c154057bd4a40296bf4aa8e926ba55c7ba61245d08c35fbba0a5b39ae00af"
+          "sha256": "624dda1ac3f4c6e836adad0b5a0d1ad0787e74a937971b9b6c0b78087fa543c8"
         },
         {
-          "bytes": 324999,
+          "bytes": 337876,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2Dinfh-Cinfh.pdf",
-          "sha256": "188dd5aedfcfbba01f96b1c1375609bdfdaa98e0abe0e2dc5e105d7100caa6b6"
+          "sha256": "cd87fa799998a37f38576950b3f935e9e02569db963271d7df01d1b23b871576"
+        },
+        {
+          "bytes": 1644,
+          "format": "json.gz",
+          "path": "magnetic-double/data/level_couplings/2Dinfh-Cinfh.json.gz",
+          "sha256": "9b22a086bd56f5ecaec025e554a11d439eb59e1d69b7730a071323f2ae38bae1"
         }
       ],
       "requires": [
@@ -54260,40 +54404,46 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 49335,
+          "bytes": 78607,
           "format": "json",
           "path": "magnetic-double/data/json/2Dinfh-Cinfv.json",
-          "sha256": "89936e841726b1580020cfc11b2ded263be18dbccd09466c81176350a8348e63"
+          "sha256": "3d2403e6a91cc69d38afe186ba4f0d29c1136382d6225c72750ba11eba941e72"
         },
         {
-          "bytes": 29267,
+          "bytes": 48137,
           "format": "gap",
           "path": "magnetic-double/data/gap/2Dinfh-Cinfv.g",
-          "sha256": "d3e52fba1fd98de2c0deec3ec96b9c6a9f79cc77366cb07bf85140a5b0c3aa2b"
+          "sha256": "78d7fa6a12749182e8f42238a1149f9cb91410e0b029c60604316cd6360721a5"
         },
         {
-          "bytes": 26763,
+          "bytes": 43561,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2Dinfh-Cinfv.wl",
-          "sha256": "ad6cd96d79716fd04d5a37e25d1b621f079fe2c1ec7b31d5b10cedb953673749"
+          "sha256": "c84e296c11bed765cde4ac088cce665fabf051c54e68d9283d111f4c2cfb776a"
         },
         {
-          "bytes": 30724,
+          "bytes": 49554,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2Dinfh-Cinfv.py",
-          "sha256": "e251fb50f19603403d8184a3bd20d6f63a92e2683a07540cf83deacf684436ef"
+          "sha256": "2d256668c4ba0652599a27bc721103c10dd86b17213f7c21a39a9ac9de27f7a5"
         },
         {
-          "bytes": 46996,
+          "bytes": 50648,
           "format": "latex",
           "path": "magnetic-double/data/latex/2Dinfh-Cinfv.tex",
-          "sha256": "5a6bdb70a59725d2dae23191ba8726a0c35f01ae86d28347d368181a384ef7dc"
+          "sha256": "369975415c469e8d31afda4b697dcc7753e873762ed664539e482c930ea6b0ed"
         },
         {
-          "bytes": 341189,
+          "bytes": 354011,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2Dinfh-Cinfv.pdf",
-          "sha256": "7d95174a11de9d5f5ba3a7c931ca588592f5246b25596dae4d5cb7d8c714d1e5"
+          "sha256": "4713b3346f23271c1e47b214962b8afc0a2ee80700960dcc20f4d737fa3720c4"
+        },
+        {
+          "bytes": 2204,
+          "format": "json.gz",
+          "path": "magnetic-double/data/level_couplings/2Dinfh-Cinfv.json.gz",
+          "sha256": "29a31f35216167f701046519b33d4217eda01556ab6529752451d683200e3422"
         }
       ],
       "requires": [
@@ -54414,40 +54564,46 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 225470,
+          "bytes": 246298,
           "format": "json",
           "path": "magnetic-double/data/json/2SO3-1p.json",
-          "sha256": "54d7200afca673c7ef60957418e33e4b6e1c1fa55bb7b4ed34d3c8c53aa9fc97"
+          "sha256": "012a4b34d243af6c7d79931ef598cc8866e2276382be828dbf9bc06dc731ea4d"
         },
         {
-          "bytes": 173561,
+          "bytes": 187525,
           "format": "gap",
           "path": "magnetic-double/data/gap/2SO3-1p.g",
-          "sha256": "9b3e055e802800874056cc19e606ec1abc125d8e890e4f4fabefa64644927f43"
+          "sha256": "176c8813d28d9e3e804baf37a6af01ea4eaae063d5d4d3abdb1a042de845906b"
         },
         {
-          "bytes": 156176,
+          "bytes": 168666,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2SO3-1p.wl",
-          "sha256": "e0113385c354855c6542d5a65f8571beb9082b99141d62b8f28374e66453fb21"
+          "sha256": "c4a3d83cc5cf9ebb6e52b6077b71cea007ecc144432b87cf0ccebb795094292c"
         },
         {
-          "bytes": 164917,
+          "bytes": 178913,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2SO3-1p.py",
-          "sha256": "4eb3227f1cda8f0d9b719237d0a18b57cc36d1ba3fc957b821e0ac2820b55d1a"
+          "sha256": "83513c2150e31199687eb3b36d0c36bbee60c78ea6989f3d5cf6a24c232f24e0"
         },
         {
-          "bytes": 34776,
+          "bytes": 37731,
           "format": "latex",
           "path": "magnetic-double/data/latex/2SO3-1p.tex",
-          "sha256": "50285b8ef7421de3436c5bfe20cc7f2d2a77ff75726a96e2bffd0ce834a20788"
+          "sha256": "fbc0d4ef6a12089d5a0fc7f1f3ed67eb00a10b53895343eaf7ab11cab11f1fc0"
         },
         {
-          "bytes": 313185,
+          "bytes": 319784,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2SO3-1p.pdf",
-          "sha256": "9d6cd5d155dcf7be4f60335f5c5dd0d2e46cfc544779d52a6fc874ee144c7c97"
+          "sha256": "807d25f5c9e0d8ac3c62a6ce8936949e724fa0f3f331056f3c2cf2752c04ea84"
+        },
+        {
+          "bytes": 4972,
+          "format": "json.gz",
+          "path": "magnetic-double/data/level_couplings/2SO3-1p.json.gz",
+          "sha256": "2406cb6324f6a50e7a9143e8412cf20c3172e61819e49e678d46d8c42fa72480"
         }
       ],
       "requires": [
@@ -54556,40 +54712,46 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 263167,
+          "bytes": 301441,
           "format": "json",
           "path": "magnetic-double/data/json/2O3-1p.json",
-          "sha256": "78e46f42757c78d3f32a9b484a2206350639398f0afcff2b4a7ff7ae9dee38eb"
+          "sha256": "89812d2cabcefb868e01e503858f4dea9377d724f57e81995a39f961d94c2bab"
         },
         {
-          "bytes": 203426,
+          "bytes": 229452,
           "format": "gap",
           "path": "magnetic-double/data/gap/2O3-1p.g",
-          "sha256": "51b9b5f19a4405bc5dacbccfd209fbad5b229b6ec7f81683daec384d3bbbb732"
+          "sha256": "32010f68677498589ebf8498cc61ae07467ff9edf9e924cf4c721cf97550087f"
         },
         {
-          "bytes": 183394,
+          "bytes": 206620,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2O3-1p.wl",
-          "sha256": "c4418d126303f0cf9685be1e6cf58fca0aef7a2eead01d642cb345eddf322d09"
+          "sha256": "6677823adca0d84fcfa33e2a4380f8e75c1fb96d77f0ff95fe5acdaaa670d6e8"
         },
         {
-          "bytes": 193783,
+          "bytes": 219551,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2O3-1p.py",
-          "sha256": "0a304c755d2373520b9d25b62317604b4c7b1ad6dc5f87e5b072948f04adb8c4"
+          "sha256": "c012eb509be3f6cc0c589c2c2bc633bc75a8b775fd238e3068b02c735b873163"
         },
         {
-          "bytes": 60225,
+          "bytes": 63763,
           "format": "latex",
           "path": "magnetic-double/data/latex/2O3-1p.tex",
-          "sha256": "d8c6668b9cb999546b798d180454f1dc02b9b4220c2df4f2e782b26d902a2c0e"
+          "sha256": "57580f735f2ef43fa289864ad047a2aeede7472440fe99b4d20561874ddbffda"
         },
         {
-          "bytes": 334768,
+          "bytes": 340704,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2O3-1p.pdf",
-          "sha256": "a1814059194b1272978291342422953fde4e2099c074524bb76da683b30db7b2"
+          "sha256": "06db325fad48d633c52d5b65e54c4f4263911978ddf0a6bae8dafaa195a735c7"
+        },
+        {
+          "bytes": 5682,
+          "format": "json.gz",
+          "path": "magnetic-double/data/level_couplings/2O3-1p.json.gz",
+          "sha256": "3593e18cb75b07fb20332d174a495df3d121300e78e3734d6e2c058fc6b909b6"
         }
       ],
       "requires": [
@@ -55008,40 +55170,46 @@
       "catalogue": "magnetic-double",
       "files": [
         {
-          "bytes": 229381,
+          "bytes": 248363,
           "format": "json",
           "path": "magnetic-double/data/json/2O3-SO3.json",
-          "sha256": "4844c98a4d5837e428ce1c688d81f1fadfc85686c04c422709bae81af4860157"
+          "sha256": "ffa8f097301564d73a2784107210c3e56961a01b9638fef2e85bcfb39e3bae57"
         },
         {
-          "bytes": 176914,
+          "bytes": 189672,
           "format": "gap",
           "path": "magnetic-double/data/gap/2O3-SO3.g",
-          "sha256": "0db7e5a8221970b99510a275d80a67df633d3ea17674a8aaec222aed49a31683"
+          "sha256": "ffcf74ba0e5aab0924be446320bf020f1b1eeff7c51baabe235cde8326d02e67"
         },
         {
-          "bytes": 159237,
+          "bytes": 170603,
           "format": "wolfram",
           "path": "magnetic-double/data/wolfram/2O3-SO3.wl",
-          "sha256": "8a61f2758755d304d356e163289dac1decffd01f89ecf7621139b35c2daed3f7"
+          "sha256": "e6fbf9fa92fcd9ce77627d9b6e6983deecac5c929c6bc09c1cd533cc346eec89"
         },
         {
-          "bytes": 168418,
+          "bytes": 180878,
           "format": "sympy",
           "path": "magnetic-double/data/sympy/2O3-SO3.py",
-          "sha256": "61bf8f6d5e4d8496aa89e1d30f8074fa65f11b8ab7547637f82c0077efeb5792"
+          "sha256": "41b68660fa736e87b35ed140699ea79079be9f969f1a84b1340831025d0b9f32"
         },
         {
-          "bytes": 41103,
+          "bytes": 43979,
           "format": "latex",
           "path": "magnetic-double/data/latex/2O3-SO3.tex",
-          "sha256": "304a4af3847d22a0b05412a81051bba33d2793819624a667dbff2abdb7ad6a56"
+          "sha256": "38518776069c596166af4fdbca9de7e4b507424a16139e46d212a076b321c5ca"
         },
         {
-          "bytes": 327687,
+          "bytes": 332947,
           "format": "pdf",
           "path": "magnetic-double/data/pdf/2O3-SO3.pdf",
-          "sha256": "c7c6ad3a4f96cb7d391a915ee73d59a9bb08a8dee84f5ee2a2ac830c8eb571be"
+          "sha256": "379cff515027f226e5d46b0b51f269b217770393d661ec5f55f6a9ff26193ccd"
+        },
+        {
+          "bytes": 5070,
+          "format": "json.gz",
+          "path": "magnetic-double/data/level_couplings/2O3-SO3.json.gz",
+          "sha256": "59ba0f2e6cedffd972f00a9ae2533b5ff6ac78ac858521989b3fb2df3f1426df"
         }
       ],
       "requires": [

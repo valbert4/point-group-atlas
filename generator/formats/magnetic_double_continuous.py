@@ -959,6 +959,31 @@ def rule_tex(D):
 
 
 # ---------------------------------------------------------------- assembly
+# ---------------------------------------------------------------- Spinors and tensors: the couplings of a level
+def section_level_couplings(D):
+    """The couplings of the spinor levels of the group (CONVENTIONS.md sections 37.8 and 49.7), in the part Spinors and
+    tensors: the rules of the spinor families, the table of their members up to the cap and of the restrictions of
+    D^(1/2,+) and D^(3/2,+), and a line on the members of dimension 1, which couple through the multipoles of M."""
+    lc = D.stored.get("level_couplings")
+    if not lc:
+        return
+    D.section("Couplings of a level", "sections 37.8 and 49.7")
+    D.half = D.spherical
+    restrictions = [r"\irrJp{\nicefrac{1}{2}}{+1}", r"\irrJp{\nicefrac{3}{2}}{+1}"]
+    parent = r"\grp{Pin^{-}(3)1'}"
+    spins = (None if D.spherical else
+             r"the restrictions of $%s$ and $%s$ of $%s$" % (restrictions[0], restrictions[1], parent))
+    index = "J" if D.spherical else "n"
+    rank = "K" if D.spherical else "J"
+
+    def label(f, n):
+        return D.corep_tex(f, n)
+
+    MC.couplings_section(D, lc, label, spins, restrictions, parent, (index, rank),
+                         r"the multipoles of %s (the section Multipoles of its document)." % magnetic_linked(D.M),
+                         spinor="spinor ")
+
+
 PARTS = (
     ("The group", (("identification", section_identification), ("elements", section_class_space))),
     ("Representations", (("irreps", section_families), ("character_table", section_corep_table),
@@ -967,6 +992,7 @@ PARTS = (
     ("Subgroups", (("subgroups", section_subgroups), ("subduction", section_splitting),
                    ("level_operators", section_level_operators))),
     ("Angular momentum", (("subduction_parent", section_subduction_parent),)),
+    ("Spinors and tensors", (("level_couplings", section_level_couplings),)),
 )
 
 

@@ -1103,4 +1103,7 @@ def record(stem):
     doc["invariants"] = {"rings": {k: rot(s, "/invariants") for k, s in img.items()},
                          "multipoles": poles, "every_rank": rules,
                          "bases": rot(g, "/subduction_basis"), "two_vectors": two_vectors(M)}
+    # the couplings of the levels (section 37.8): level_couplings and vector_series, and the record's file of tensors
+    from . import lc_continuous as LCC
+    LCC.add_to_record("magnetic", stem, doc)
     return doc

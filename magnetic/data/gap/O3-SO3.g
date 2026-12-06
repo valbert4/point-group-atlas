@@ -4242,6 +4242,207 @@ o3m := rec(
       ]
     )
   ),
+  ("level_couplings") := rec(
+    ("condition_grammar") := [ "always", "K even", "K odd", "K <= 2J", "K > 2J" ],
+    ("families") := [
+      rec(
+        ("case") := "a",
+        ("family") := "D",
+        ("from") := "0",
+        ("index") := "J",
+        ("kramers") := false,
+        ("rules") := rec(
+          ("electric") := [
+            rec( ("condition") := "K <= 2J", ("count") := 1 ),
+            rec( ("condition") := "K > 2J", ("count") := 0 )
+          ],
+          ("electric-toroidal") := [ rec( ("condition") := "always", ("count") := 0 ) ],
+          ("magnetic") := [
+            rec( ("condition") := "K <= 2J", ("count") := 1 ),
+            rec( ("condition") := "K > 2J", ("count") := 0 )
+          ],
+          ("magnetic-toroidal") := [ rec( ("condition") := "always", ("count") := 0 ) ]
+        )
+      )
+    ],
+    ("file") := "data/level_couplings/O3-SO3.json.gz",
+    ("levels") := [
+      rec(
+        ("alias") := "S",
+        ("case") := "a",
+        ("dimension") := 1,
+        ("index") := "0",
+        ("kramers") := false,
+        ("level") := "D",
+        ("operators") := rec(
+          ("terms") := [ rec( ("index") := "0", ("irrep") := "Dg", ("multiplicity") := 1 ) ]
+        ),
+        ("properties") := rec(
+          ("first_rank_splitting") := rec( ),
+          ("g_matrix_rank") := 0,
+          ("operator_span") := 0,
+          ("splits_first_order") := rec( )
+        ),
+        ("rows") := rec(
+          ("electric") := rec( ("count") := [ 1, 0, 0, 0, 0 ] ),
+          ("electric-toroidal") := rec( ("count") := [ 0, 0, 0, 0, 0 ] ),
+          ("magnetic") := rec( ("count") := [ 1, 0, 0, 0, 0 ] ),
+          ("magnetic-toroidal") := rec( ("count") := [ 0, 0, 0, 0, 0 ] )
+        ),
+        ("series") := rec(
+          ("electric") := rec( ("denominator") := [], ("numerator") := [ 1 ] ),
+          ("electric-toroidal") := rec( ("denominator") := [], ("numerator") := [] ),
+          ("magnetic") := rec( ("denominator") := [], ("numerator") := [ 1 ] ),
+          ("magnetic-toroidal") := rec( ("denominator") := [], ("numerator") := [] )
+        )
+      ),
+      rec(
+        ("alias") := "P",
+        ("case") := "a",
+        ("dimension") := 3,
+        ("index") := "1",
+        ("kramers") := false,
+        ("level") := "D",
+        ("operators") := rec(
+          ("terms") := [
+            rec( ("index") := "0", ("irrep") := "Dg", ("multiplicity") := 1 ),
+            rec( ("index") := "2", ("irrep") := "Dg", ("multiplicity") := 1 ),
+            rec( ("index") := "1", ("irrep") := "Du", ("multiplicity") := 1 )
+          ]
+        ),
+        ("properties") := rec(
+          ("first_rank_splitting") := rec( ("even") := 1, ("odd") := 1 ),
+          ("g_matrix_rank") := 3,
+          ("operator_span") := 3,
+          ("splits_first_order") := rec( ("electric") := [ 1, 2 ], ("magnetic") := [ 1, 2 ] )
+        ),
+        ("rows") := rec(
+          ("electric") := rec( ("count") := [ 1, 1, 1, 0, 0 ] ),
+          ("electric-toroidal") := rec( ("count") := [ 0, 0, 0, 0, 0 ] ),
+          ("magnetic") := rec( ("count") := [ 1, 1, 1, 0, 0 ] ),
+          ("magnetic-toroidal") := rec( ("count") := [ 0, 0, 0, 0, 0 ] )
+        ),
+        ("series") := rec(
+          ("electric") := rec( ("denominator") := [], ("numerator") := [ 1, 1, 1 ] ),
+          ("electric-toroidal") := rec( ("denominator") := [], ("numerator") := [] ),
+          ("magnetic") := rec( ("denominator") := [], ("numerator") := [ 1, 1, 1 ] ),
+          ("magnetic-toroidal") := rec( ("denominator") := [], ("numerator") := [] )
+        )
+      ),
+      rec(
+        ("alias") := "D",
+        ("case") := "a",
+        ("dimension") := 5,
+        ("index") := "2",
+        ("kramers") := false,
+        ("level") := "D",
+        ("operators") := rec(
+          ("terms") := [
+            rec( ("index") := "0", ("irrep") := "Dg", ("multiplicity") := 1 ),
+            rec( ("index") := "2", ("irrep") := "Dg", ("multiplicity") := 1 ),
+            rec( ("index") := "4", ("irrep") := "Dg", ("multiplicity") := 1 ),
+            rec( ("index") := "1", ("irrep") := "Du", ("multiplicity") := 1 ),
+            rec( ("index") := "3", ("irrep") := "Du", ("multiplicity") := 1 )
+          ]
+        ),
+        ("properties") := rec(
+          ("first_rank_splitting") := rec( ("even") := 1, ("odd") := 1 ),
+          ("g_matrix_rank") := 3,
+          ("operator_span") := 3,
+          ("splits_first_order") := rec( ("electric") := [ 1, 2 ], ("magnetic") := [ 1, 2 ] )
+        ),
+        ("rows") := rec(
+          ("electric") := rec( ("count") := [ 1, 1, 1, 1, 1 ] ),
+          ("electric-toroidal") := rec( ("count") := [ 0, 0, 0, 0, 0 ] ),
+          ("magnetic") := rec( ("count") := [ 1, 1, 1, 1, 1 ] ),
+          ("magnetic-toroidal") := rec( ("count") := [ 0, 0, 0, 0, 0 ] )
+        ),
+        ("series") := rec(
+          ("electric") := rec( ("denominator") := [], ("numerator") := [ 1, 1, 1, 1, 1 ] ),
+          ("electric-toroidal") := rec( ("denominator") := [], ("numerator") := [] ),
+          ("magnetic") := rec( ("denominator") := [], ("numerator") := [ 1, 1, 1, 1, 1 ] ),
+          ("magnetic-toroidal") := rec( ("denominator") := [], ("numerator") := [] )
+        )
+      ),
+      rec(
+        ("alias") := "F",
+        ("case") := "a",
+        ("dimension") := 7,
+        ("index") := "3",
+        ("kramers") := false,
+        ("level") := "D",
+        ("operators") := rec(
+          ("terms") := [
+            rec( ("index") := "0", ("irrep") := "Dg", ("multiplicity") := 1 ),
+            rec( ("index") := "2", ("irrep") := "Dg", ("multiplicity") := 1 ),
+            rec( ("index") := "4", ("irrep") := "Dg", ("multiplicity") := 1 ),
+            rec( ("index") := "6", ("irrep") := "Dg", ("multiplicity") := 1 ),
+            rec( ("index") := "1", ("irrep") := "Du", ("multiplicity") := 1 ),
+            rec( ("index") := "3", ("irrep") := "Du", ("multiplicity") := 1 ),
+            rec( ("index") := "5", ("irrep") := "Du", ("multiplicity") := 1 )
+          ]
+        ),
+        ("properties") := rec(
+          ("first_rank_splitting") := rec( ("even") := 1, ("odd") := 1 ),
+          ("g_matrix_rank") := 3,
+          ("operator_span") := 3,
+          ("splits_first_order") := rec( ("electric") := [ 1, 2 ], ("magnetic") := [ 1, 2 ] )
+        ),
+        ("rows") := rec(
+          ("electric") := rec( ("count") := [ 1, 1, 1, 1, 1 ] ),
+          ("electric-toroidal") := rec( ("count") := [ 0, 0, 0, 0, 0 ] ),
+          ("magnetic") := rec( ("count") := [ 1, 1, 1, 1, 1 ] ),
+          ("magnetic-toroidal") := rec( ("count") := [ 0, 0, 0, 0, 0 ] )
+        ),
+        ("series") := rec(
+          ("electric") := rec( ("denominator") := [], ("numerator") := [ 1, 1, 1, 1, 1, 1, 1 ] ),
+          ("electric-toroidal") := rec( ("denominator") := [], ("numerator") := [] ),
+          ("magnetic") := rec( ("denominator") := [], ("numerator") := [ 1, 1, 1, 1, 1, 1, 1 ] ),
+          ("magnetic-toroidal") := rec( ("denominator") := [], ("numerator") := [] )
+        )
+      ),
+      rec(
+        ("alias") := "G",
+        ("case") := "a",
+        ("dimension") := 9,
+        ("index") := "4",
+        ("kramers") := false,
+        ("level") := "D",
+        ("operators") := rec(
+          ("terms") := [
+            rec( ("index") := "0", ("irrep") := "Dg", ("multiplicity") := 1 ),
+            rec( ("index") := "2", ("irrep") := "Dg", ("multiplicity") := 1 ),
+            rec( ("index") := "4", ("irrep") := "Dg", ("multiplicity") := 1 ),
+            rec( ("index") := "6", ("irrep") := "Dg", ("multiplicity") := 1 ),
+            rec( ("index") := "8", ("irrep") := "Dg", ("multiplicity") := 1 ),
+            rec( ("index") := "1", ("irrep") := "Du", ("multiplicity") := 1 ),
+            rec( ("index") := "3", ("irrep") := "Du", ("multiplicity") := 1 ),
+            rec( ("index") := "5", ("irrep") := "Du", ("multiplicity") := 1 ),
+            rec( ("index") := "7", ("irrep") := "Du", ("multiplicity") := 1 )
+          ]
+        ),
+        ("properties") := rec(
+          ("first_rank_splitting") := rec( ("even") := 1, ("odd") := 1 ),
+          ("g_matrix_rank") := 3,
+          ("operator_span") := 3,
+          ("splits_first_order") := rec( ("electric") := [ 1, 2 ], ("magnetic") := [ 1, 2 ] )
+        ),
+        ("rows") := rec(
+          ("electric") := rec( ("count") := [ 1, 1, 1, 1, 1 ] ),
+          ("electric-toroidal") := rec( ("count") := [ 0, 0, 0, 0, 0 ] ),
+          ("magnetic") := rec( ("count") := [ 1, 1, 1, 1, 1 ] ),
+          ("magnetic-toroidal") := rec( ("count") := [ 0, 0, 0, 0, 0 ] )
+        ),
+        ("series") := rec(
+          ("electric") := rec( ("denominator") := [], ("numerator") := [ 1, 1, 1, 1, 1, 1, 1, 1, 1 ] ),
+          ("electric-toroidal") := rec( ("denominator") := [], ("numerator") := [] ),
+          ("magnetic") := rec( ("denominator") := [], ("numerator") := [ 1, 1, 1, 1, 1, 1, 1, 1, 1 ] ),
+          ("magnetic-toroidal") := rec( ("denominator") := [], ("numerator") := [] )
+        )
+      )
+    ],
+    ("symbols") := rec( ("index") := "J", ("rank") := "K" )
+  ),
   ("level_operators") := [
     rec(
       ("corepresentation") := "D",
@@ -5115,5 +5316,147 @@ o3m := rec(
       ]
     )
   ],
-  ("unitary_irreps") := "rotation/SO3#/character_functions/irrep_families"
+  ("unitary_irreps") := "rotation/SO3#/character_functions/irrep_families",
+  ("vector_series") := [
+    rec(
+      ("bivariate") := [
+        rec(
+          ("counts") := rec( ("1,1") := 1, ("1,2") := 0, ("1,3") := 1, ("2,1") := 0, ("2,2") := 2, ("3,1") := 1 ),
+          ("vectors") := [ "axial_odd", "polar_even" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 1, ("1,2") := 0, ("1,3") := 1, ("2,1") := 0, ("2,2") := 2, ("3,1") := 1 ),
+          ("vectors") := [ "axial_odd", "axial_odd" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 0, ("1,2") := 0, ("1,3") := 0, ("2,1") := 0, ("2,2") := 2, ("3,1") := 0 ),
+          ("vectors") := [ "polar_odd", "axial_odd" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 0, ("1,2") := 0, ("1,3") := 0, ("2,1") := 0, ("2,2") := 2, ("3,1") := 0 ),
+          ("vectors") := [ "polar_even", "polar_odd" ]
+        )
+      ],
+      ("index") := "0",
+      ("level") := "D",
+      ("series") := rec(
+        ("axial_even") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1 ] ),
+        ("axial_odd") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1 ] ),
+        ("polar_even") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1 ] ),
+        ("polar_odd") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1 ] )
+      )
+    ),
+    rec(
+      ("bivariate") := [
+        rec(
+          ("counts") := rec( ("1,1") := 2, ("1,2") := 2, ("1,3") := 3, ("2,1") := 2, ("2,2") := 5, ("3,1") := 3 ),
+          ("vectors") := [ "axial_odd", "polar_even" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 2, ("1,2") := 2, ("1,3") := 3, ("2,1") := 2, ("2,2") := 5, ("3,1") := 3 ),
+          ("vectors") := [ "axial_odd", "axial_odd" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 1, ("1,2") := 1, ("1,3") := 1, ("2,1") := 2, ("2,2") := 5, ("3,1") := 1 ),
+          ("vectors") := [ "polar_odd", "axial_odd" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 1, ("1,2") := 2, ("1,3") := 1, ("2,1") := 1, ("2,2") := 5, ("3,1") := 1 ),
+          ("vectors") := [ "polar_even", "polar_odd" ]
+        )
+      ],
+      ("index") := "1",
+      ("level") := "D",
+      ("series") := rec(
+        ("axial_even") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1, 0, 1 ] ),
+        ("axial_odd") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1, 1, 1 ] ),
+        ("polar_even") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1, 1, 1 ] ),
+        ("polar_odd") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1, 0, 1 ] )
+      )
+    ),
+    rec(
+      ("bivariate") := [
+        rec(
+          ("counts") := rec( ("1,1") := 2, ("1,2") := 3, ("1,3") := 4, ("2,1") := 3, ("2,2") := 6, ("3,1") := 4 ),
+          ("vectors") := [ "axial_odd", "polar_even" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 2, ("1,2") := 3, ("1,3") := 4, ("2,1") := 3, ("2,2") := 6, ("3,1") := 4 ),
+          ("vectors") := [ "axial_odd", "axial_odd" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 1, ("1,2") := 1, ("1,3") := 2, ("2,1") := 3, ("2,2") := 6, ("3,1") := 2 ),
+          ("vectors") := [ "polar_odd", "axial_odd" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 1, ("1,2") := 3, ("1,3") := 2, ("2,1") := 1, ("2,2") := 6, ("3,1") := 2 ),
+          ("vectors") := [ "polar_even", "polar_odd" ]
+        )
+      ],
+      ("index") := "2",
+      ("level") := "D",
+      ("series") := rec(
+        ("axial_even") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1, 0, 1, 0, 1 ] ),
+        ("axial_odd") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1, 1, 1, 1, 1 ] ),
+        ("polar_even") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1, 1, 1, 1, 1 ] ),
+        ("polar_odd") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1, 0, 1, 0, 1 ] )
+      )
+    ),
+    rec(
+      ("bivariate") := [
+        rec(
+          ("counts") := rec( ("1,1") := 2, ("1,2") := 3, ("1,3") := 4, ("2,1") := 3, ("2,2") := 6, ("3,1") := 4 ),
+          ("vectors") := [ "axial_odd", "polar_even" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 2, ("1,2") := 3, ("1,3") := 4, ("2,1") := 3, ("2,2") := 6, ("3,1") := 4 ),
+          ("vectors") := [ "axial_odd", "axial_odd" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 1, ("1,2") := 1, ("1,3") := 2, ("2,1") := 3, ("2,2") := 6, ("3,1") := 2 ),
+          ("vectors") := [ "polar_odd", "axial_odd" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 1, ("1,2") := 3, ("1,3") := 2, ("2,1") := 1, ("2,2") := 6, ("3,1") := 2 ),
+          ("vectors") := [ "polar_even", "polar_odd" ]
+        )
+      ],
+      ("index") := "3",
+      ("level") := "D",
+      ("series") := rec(
+        ("axial_even") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1, 0, 1, 0, 1, 0, 1 ] ),
+        ("axial_odd") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1, 1, 1, 1, 1, 1, 1 ] ),
+        ("polar_even") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1, 1, 1, 1, 1, 1, 1 ] ),
+        ("polar_odd") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1, 0, 1, 0, 1, 0, 1 ] )
+      )
+    ),
+    rec(
+      ("bivariate") := [
+        rec(
+          ("counts") := rec( ("1,1") := 2, ("1,2") := 3, ("1,3") := 4, ("2,1") := 3, ("2,2") := 6, ("3,1") := 4 ),
+          ("vectors") := [ "axial_odd", "polar_even" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 2, ("1,2") := 3, ("1,3") := 4, ("2,1") := 3, ("2,2") := 6, ("3,1") := 4 ),
+          ("vectors") := [ "axial_odd", "axial_odd" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 1, ("1,2") := 1, ("1,3") := 2, ("2,1") := 3, ("2,2") := 6, ("3,1") := 2 ),
+          ("vectors") := [ "polar_odd", "axial_odd" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 1, ("1,2") := 3, ("1,3") := 2, ("2,1") := 1, ("2,2") := 6, ("3,1") := 2 ),
+          ("vectors") := [ "polar_even", "polar_odd" ]
+        )
+      ],
+      ("index") := "4",
+      ("level") := "D",
+      ("series") := rec(
+        ("axial_even") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1, 0, 1, 0, 1, 0, 1, 0, 1 ] ),
+        ("axial_odd") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1, 1, 1, 1, 1, 1, 1, 1, 1 ] ),
+        ("polar_even") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1, 1, 1, 1, 1, 1, 1, 1, 1 ] ),
+        ("polar_odd") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1, 0, 1, 0, 1, 0, 1, 0, 1 ] )
+      )
+    )
+  ]
 );

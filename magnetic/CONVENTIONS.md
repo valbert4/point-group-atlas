@@ -139,7 +139,7 @@ normalizer and the centralizer of $`\mathsf{G}`$. Thus the `symbol` of each ends
 The files of this catalogue are in the folder `magnetic/`, laid out and written as in section 18:
 
 - `data/json/<M>.json`: the records.
-- `data/level_couplings/<M>.json.gz`: the couplings of the levels of the record of a finite group (section 35.2).
+- `data/level_couplings/<M>.json.gz`: the couplings of the levels of a record (sections 35.2 and 37.8).
 - `data/gap/`, `data/wolfram/`, `data/sympy/`, `data/latex/` and `data/pdf/`: the records in the other formats,
   the literal of each GAP, Wolfram and SymPy file bound to `o3m`.
 - `data/magnetic_groups.json`: one entry for each record, with its `id` (the record's name), `magnetic_type`,
@@ -521,7 +521,9 @@ level has these fields:
   parity as corepresentations, the terms of the symmetrized and the antisymmetrized square.
 - `rows`: for each kind, the `count` at each rank from 0 to 4.
 - `series`: for each kind, the generating function of the counts at every rank in the form of section 14, with
-  `numerator` and `denominator`. The counts up to rank 12 reproduce it term by term.
+  `numerator` and `denominator`. Among the forms with a numerator of nonnegative integers, it has the least product
+  of the exponents $`a`$ of its factors $`1 - t^{a}`$, then the ascending list of exponents first in lexicographic
+  order. The counts up to rank 12 reproduce it term by term.
 - `properties`: the properties of the level, with the fields below.
 
 The field `properties` has these fields:
@@ -539,16 +541,17 @@ The field `properties` has these fields:
 
 The field `vector_series` lists for each level, in the same order, the series in one vector of each kind of
 section 31.2 whose coefficient at $`t^{n}`$ counts the couplings to the polynomials of degree $`n`$. Its `series` gives them
-by kind (`polar_even`, `polar_odd`, `axial_even`, `axial_odd`) in the form of section 14 with three factors. Its
-`bivariate` gives the counts in two vectors for the pairs `axial_odd` and `polar_even`, `axial_odd` and `axial_odd`,
-`polar_odd` and `axial_odd`, `polar_even` and `polar_odd`. Each pair has `vectors` and `counts`, keyed by `"a,b"`,
-the degrees in the first and the second vector, at least 1 with a sum at most 4, as in section 35.1.
+by kind (`polar_even`, `polar_odd`, `axial_even`, `axial_odd`) in the form of section 14 with three factors,
+chosen as for `series`. Its `bivariate` gives the counts in two vectors for the pairs `axial_odd` and `polar_even`,
+`axial_odd` and `axial_odd`, `polar_odd` and `axial_odd`, `polar_even` and `polar_odd`. Each pair has `vectors` and
+`counts`, keyed by `"a,b"`, the degrees in the first and the second vector, at least 1 with a sum at most 4, as in
+section 35.1.
 
 A document sets in its section Couplings of a level the counts, `operator_span`, `g_matrix_rank`,
 `splits_first_order` and `first_rank_splitting` of each level of dimension at least 2 and of each restriction. A
 level of dimension 1 couples to a quantity only through the multipoles of the section Multipoles.
 
-Continuous groups. A record of a continuous group has neither field.
+Continuous groups. The fields of a record of a continuous group follow section 37.8.
 
 ## 36. Subgroup lattices
 
@@ -737,6 +740,63 @@ and $`\mathsf{O(3)1'}`$, and 1 for every other coupling.
 A document of an axial group sets the rules of `fusion` and the blocks of `clebsch_gordan`. A document of
 $`\mathsf{SO(3)1'}`$, $`\mathsf{O(3)1'}`$ or $`\mathsf{O(3)}(\mathsf{SO(3)})`$ sets the rules of `fusion`, names
 the tables of section 10.6 that hold its blocks and states the rule of their phases.
+
+### 37.8 Couplings of a level
+
+The couplings of a level of a continuous group are those of section 35.2. A level is a member of a family of
+corepresentations (section 37.2), the corepresentation of the family at one index. In an axial group the restrictions
+of $`D^{(1,+)}`$ and $`D^{(2,+)}`$ are levels too. In $`\mathsf{SO(3)1'}`$, $`\mathsf{O(3)1'}`$ and
+$`\mathsf{O(3)}(\mathsf{SO(3)})`$ these restrictions are members of the family $`D^{(J)}`$. Every count is a Haar
+integral, as in section 37.6.
+
+A rule gives the count of the members of a family for a kind at every index and rank. It lists pieces, each with a
+`condition` and the `count` at the indices and ranks that meet the condition, and every index and rank meets one
+condition. A condition is `"always"` or a conjunction of terms joined by `", "`. A term is the parity of the rank,
+such as `"J even"`, or a bound of the rank by twice the index. The bounds are `"J < 2n"` and `"J >= 2n"` in an axial
+group, and `"K <= 2J"` and `"K > 2J"` in a spherical one. There the index of a family is $`J`$, and the rank of the
+quantity is $`K`$, as in section 37.4. Each rule agrees with the Haar integrals at every rank up to 16 and every
+index up to 12 above the least.
+
+The record holds the fields of a level of section 35.2 for each member of index at most 4, or of $`J \le 4`$ in a
+spherical group, and for each restriction. Its file holds their couplings at the ranks up to 4. The copy rules are
+those of section 35.2. In magnetic type II a copy in the operators of a member of an axial group is a copy of the
+family laws of `clebsch_gordan` at the member's index (section 37.7). A copy in the quantity is a block of
+section 14.1 at the parity of the quantity (rule 6). On a member of $`D^{(J)}`$, as on a restriction, the copy of
+$`D^{(K)}`$ in the operators is the unit tensor operator of rank $`K`$, and the kets form the copy in the quantity. In
+magnetic type III the couplings are the reduced row echelon basis of section 35.2.
+
+The field `level_couplings` of a continuous record has these fields:
+
+- `file`: the name of the file of the couplings, as in section 35.2.
+- `symbols`: the symbol `index` of the index of the families, `n` or `J`, and the symbol `rank` of the rank in the
+  conditions, `J` in an axial group and `K` in a spherical one.
+- `condition_grammar`: `"always"` and the terms of the conditions.
+- `families`: the families of `corepresentations` in their order, each with `family`, `index` (its symbol), `from`
+  (the least index) and `case`. The indices of a family step by 1 from `from`. Its `kramers` is that of a level of
+  section 35.2, the same at every index, and its `rules` give the rule of each kind.
+- `levels`: the members of index at most 4 in the order of `families` and of their indices, then in an axial group
+  the restrictions `"D(1)"` and `"D(2)"`. A member has `level`, the id of its family, and `index`, an exact rational
+  string such as `"3"`. Its other fields are those of a level of section 35.2.
+
+A member also has `alias`, the alias of the instance of its family at its index in the record of the point group,
+where that record gives one (section 16). This alias is a `greek_alias`, such as `"Pi"`, in $`\mathsf{C_{\infty v}}`$
+and $`\mathsf{D_{\infty h}}`$, and a `spectroscopic_alias`, such as `"P_g"`, in $`\mathsf{SO(3)}`$ and
+$`\mathsf{O(3)}`$.
+
+The series of a level have the form of section 14 with at most two factors, or three in `vector_series`. Each factor
+is $`1 - t^{a}`$ with $`a`$ 1, 2 or 4. Among the forms with a numerator of nonnegative integers, a series takes the
+least product of the $`a`$, then the fewest factors, then the ascending list of the $`a`$ that comes first in
+lexicographic order. A finite series has no factor, and the zero series no numerator. The field `vector_series` lists
+the series of section 35.2 for each level, in the order of `levels`, with `level` and `index`.
+
+The file of a continuous record lists the levels in the order of `levels`, each with `level`, `index` and `rows` as in
+section 35.2. The label `via` of a coupling names $`\Gamma`$ by its `corepresentation` and its `index`, an exact
+rational string.
+
+A document sets in its section Couplings of a level the rules of the families with a member of dimension 2 or more,
+one line for each family and kind. It sets the table of section 35.2 for these members of index at most 4 and for
+the restrictions. A family whose members have dimension 1 couples to a quantity only through the multipoles of
+section 37.6.
 
 ## 38. Products and Clebsch–Gordan coefficients
 
@@ -965,6 +1025,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`K`$ | the complex conjugation | 32.2 |
 | $`k`$ | the index of an element (from 0) | 9 |
 | $`\kappa`$ | the copy index of an irrep or of a corepresentation | 0.1 |
+| kind | the kind of a quantity by its letters, E, ET, MT or M, in the rules of a continuous group | 37.8 |
 | $`\Lambda`$ | an irrep of a subgroup | 12 |
 | $`\Lambda^{\mathsfit{a}}`$ | the conjugate irrep of $`\Lambda`$, of matrices $`D^{\Lambda}(\mathsfit{a}\mathsfit{h}\mathsfit{a}^{-1})^{*}`$ | 32.1 |
 | level | a level of the group: a corepresentation of dimension at least 2, or the restriction of $`D^{(J,p)}`$ | 35.2 |
@@ -1007,6 +1068,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathbb{R}`$ | the real numbers | 0.1 |
 | $`\operatorname{Re}`$ | the real part | 0.1 |
 | reality | the reality of an irrep: real, pseudoreal or complex | 0.1 |
+| rule | the number of couplings of each member of a family to a quantity of a kind at every index and rank, by its conditions | 37.8 |
 | $`\mathsfit{R_{\mathbf{v}}}(\omega)`$ | the rotation by $`\omega`$ about the axis $`\mathbf{v}`$, counterclockwise as seen from its tip ($`\mathsfit{R_z}`$ and $`\mathsfit{R_y}`$ for $`\mathbf{v}`$ along $`z`$ and $`y`$), or the element with matrix $`P(\mathsfit{R_{\mathbf{v}}}(\omega))`$ | 4 |
 | $`\mathsf{S_{2\mathnormal{N}}}`$ | the cyclic group generated by the rotoreflection $`\mathsfit{\sigma_h} \mathsfit{R_z}(\pi/N)`$ | 3 |
 | $`\mathsfit{\sigma}`$ | a mirror of $`\mathsf{I_{h}}`$, of the class $`\mathsfit{15\sigma}`$ | 5 |

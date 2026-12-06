@@ -1223,25 +1223,27 @@ def couplings_table(D, rows):
         D.w(r"\bottomrule\end{longtable}}")
 
 
-def couplings_lead(D, levels, restrictions, parent, corep="corepresentation"):
+def couplings_lead(D, levels, restrictions, parent, corep="corepresentation", rows=None, rank="J"):
     """The sentences before the table of the couplings of a level: what a row is, then the columns.  `levels` names
     the corepresentations of dimension 2 or more that the table lists, or is None when every `corep` of the group has
-    dimension 1.  The g of g span, g rank and g-matrix stays with its word: a tie in an \\mbox, a no-break span on the
+    dimension 1; a continuous group gives its sentence on the rows in `rows`, and in a spherical group the rank is K
+    (`rank`).  The g of g span, g rank and g-matrix stays with its word: a tie in an \\mbox, a no-break span on the
     site, since a browser breaks a line after inline math even before a no-break space."""
-    spins = r"the restrictions of $%s$ and $%s$ of $%s$" % (restrictions[0], restrictions[1], parent)
-    if levels:
-        rows = r"A row is a level of dimension $d$ at least 2: %s, then %s. " % (levels, spins)
-    else:
-        rows = r"Every %s of $%s$ has dimension 1, so the rows are %s. " % (corep, D.sym, spins)
+    if rows is None:
+        spins = r"the restrictions of $%s$ and $%s$ of $%s$" % (restrictions[0], restrictions[1], parent)
+        if levels:
+            rows = r"A row is a level of dimension $d$ at least 2: %s, then %s. " % (levels, spins)
+        else:
+            rows = r"Every %s of $%s$ has dimension 1, so the rows are %s. " % (corep, D.sym, spins)
     return (D.define("head.coupling.level") + rows
             + D.define(*("head.coupling." + k.replace("-", ".") for k, _ in COUPLING_KINDS))
             + r"A row gives the numbers of couplings of the level to a quantity of the electric (E), electric toroidal "
-              r"(ET), magnetic toroidal (MT) and magnetic (M) kinds at the ranks $J = 0$ to 4. "
+              r"(ET), magnetic toroidal (MT) and magnetic (M) kinds at the ranks $%s = 0$ to 4. " % rank
             + D.define("index.g.letter", "head.coupling.span", "head.coupling.rank")
             + r"It also gives the operator span (\mbox{$\mathnormal{g}$~span}) and the \mbox{$\mathnormal{g}$-matrix} "
               r"rank (\mbox{$\mathnormal{g}$~rank}) of its couplings of magnetic rank 1. "
             + D.define("head.coupling.splits")
-            + r"The column splits lists the kinds and ranks $J \le 2$ that split it in first order. "
+            + r"The column splits lists the kinds and ranks $%s \le 2$ that split it in first order. " % rank
             + D.define("head.coupling.parity")
             + r"The columns even and odd give the least rank at which a quantity even or odd under time reversal splits "
               r"it (a dash for none up to rank 12). The record and its file of couplings hold every coupling and the "

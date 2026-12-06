@@ -1117,4 +1117,8 @@ def record(stem):
         doc["splitting"] = splitting(M, coreps)
         doc["level_operators"] = level_operators(M, coreps)
     doc["subgroup_classes"] = subgroup_classes(M)
+    # the couplings of the spinor levels (section 49.7): level_couplings and vector_series, and the record's file of
+    # tensors
+    from . import lc_continuous as LCC
+    LCC.add_to_record("magnetic-double", stem, doc)
     return doc
