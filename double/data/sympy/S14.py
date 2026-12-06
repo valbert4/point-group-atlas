@@ -14,7 +14,8 @@ o3d = {
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': '2D_infh'},
         'order': 14,
         'section_of': 'double/2S14#',
-        'symbol': 'S_14'
+        'symbol': 'S_14',
+        'symmetry_number': 'rotation/S14#/group/symmetry_number'
     },
     'orbifold': 'rotation/S14#/orbifold',
     'schema': 'point-group-atlas/double/section/1',

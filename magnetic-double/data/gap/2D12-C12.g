@@ -4516,7 +4516,8 @@ o3md := rec(
     ("magnetic_type") := "III",
     ("node") := "n14",
     ("normalizer") := rec( ("index") := 8, ("symbol") := "2D_24h1'" ),
-    ("symbol") := "2D_12(C_12)"
+    ("symbol") := "2D_12(C_12)",
+    ("symmetry_number") := "rotation/D12#/group/symmetry_number"
   ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2D12-C12.json.gz",

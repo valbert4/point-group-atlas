@@ -2721,7 +2721,8 @@ o3md := rec(
     ("magnetic_type") := "III",
     ("normalizer") := rec( ("index") := 2, ("symbol") := "Pin^-(3)1'" ),
     ("subgroup") := "double/Pinminus3#/subgroup_classes/continuous/5",
-    ("symbol") := "Pin^-(3)(SU(2))"
+    ("symbol") := "Pin^-(3)(SU(2))",
+    ("symmetry_number") := "rotation/O3#/group/symmetry_number"
   ),
   ("level_couplings") := rec(
     ("condition_grammar") := [ "always", "K even", "K odd", "K <= 2j", "K > 2j" ],

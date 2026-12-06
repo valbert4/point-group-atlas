@@ -106,6 +106,7 @@ The `group` block of a record of this catalogue has these fields:
   prime as `'`, such as `"4'/mm'm"`.
 - `magnetic_type`: `"II"` or `"III"`, the magnetic type of section 30.1.
 - `G` and, in magnetic type III, `H`: the pointers to the records of $`\mathsf{G}`$ and $`\mathsf{H}`$.
+- `symmetry_number`: the pointer to the `symmetry_number` of the record of $`\mathsf{G}`$ (section 2.2).
 - `node` (magnetic type III): the id of the node of $`\mathsf{H}`$ in the subgroup lattice of $`\mathsf{G}`$. It is the
   first node of its $`\mathsf{O(3)}`$-conjugacy class whose subgroup the symbol of section 30.2 describes.
 - `antiunitary_character` (magnetic type III): the id of $`\chi`$ among the irreps of $`\mathsf{G}`$.

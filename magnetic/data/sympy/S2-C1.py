@@ -127,7 +127,8 @@ o3m = {
         'node': 'n00',
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "O(3)1'"},
         'preimage': 'magnetic-double/2S2-C1#',
-        'symbol': 'S_2(C_1)'
+        'symbol': 'S_2(C_1)',
+        'symmetry_number': 'rotation/S2#/group/symmetry_number'
     },
     'invariants': {
         'bases': 'rotation/S2#/subduction_basis',

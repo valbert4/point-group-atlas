@@ -972,7 +972,8 @@
       "symbol": "D_8h1'"
     },
     "preimage": "magnetic-double/2C4v-1p#",
-    "symbol": "C_4v1'"
+    "symbol": "C_4v1'",
+    "symmetry_number": "rotation/C4v#/group/symmetry_number"
   },
   "invariants": {
     "bases": "rotation/C4v#/subduction_basis",

@@ -271,7 +271,7 @@ def identification_cell(D, k, v):
 # no conjugate record) has no row.
 IDENTIFICATION_ROWS = (
     ("type", "family", "limit_of", "o3_conjugates"),
-    ("abstract_type", "order"),
+    ("abstract_type", "order", "symmetry_number"),
     ("principal_axis", "contains_inversion", "contains_sigma_h", "polar", "crystallographic"),
     ("crystal_family", "crystal_system", "lattices", "laue_class"),
     ("rotation_subgroup", "center", "commutator_subgroup", "normalizer", "centralizer", "hk",
@@ -282,9 +282,10 @@ IDENTIFICATION_ROWS = (
 # Fields of the group block the table leaves out: the determinant character is boxed in the list
 # of irreps (finite groups) or of irrep families (axial continuous groups), and named in a
 # sentence for SO(3) and O(3); allowed_properties, up to nine lines, is in the records only
-# (CONVENTIONS section 13.2), and so are schur_multiplier and automorphisms (section 2.2).
+# (CONVENTIONS section 13.2), and so are schur_multiplier and automorphisms (section 2.2).  The documents of volumes II
+# to IV leave out symmetry_number, the pointer to the value that volume I's table sets.
 IDENTIFICATION_UNSET = ("schoenflies_unicode", "determinant_character", "allowed_properties",
-                        "schur_multiplier", "automorphisms")
+                        "schur_multiplier", "automorphisms", "symmetry_number")
 
 
 def section_identification(D):
@@ -404,6 +405,13 @@ def product_form_legend(D, hk, lattices, classes):
     fields = [D.define("element.inversion")
               + r"The field \texttt{type} is I when $\grp{G}$ contains only rotations, II when "
                 r"$\grp{G}$ contains the inversion $\elt{i}$ and III otherwise."]
+    # the rotational symmetry number (section 2.2): the number of rotations of a finite group; for C_infv and D_infh
+    # the value for a linear molecule, and none for the other continuous groups (null not-in-source, no row)
+    sigma = D.rec["group"].get("symmetry_number")
+    if isinstance(sigma, int):
+        fields.append(r"The field \texttt{symmetry\symbol{95}number} is the rotational symmetry number, %s."
+                      % (r"the number of rotations in $\grp{G}$" if "elements" in D.rec else
+                         r"that of a linear molecule of symmetry $\grp{G}$"))
     if hk:
         fields.append("The field %s." % hk_gloss("the rotation group", r"\grp{SO(3)}",
                                                   r"\elt{i}"))

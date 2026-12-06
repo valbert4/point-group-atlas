@@ -1587,7 +1587,8 @@ o3md = {
         'magnetic_type': 'III',
         'node': 'n37',
         'normalizer': {'index': 2, 'symbol': "2O_h1'"},
-        'symbol': '2O_h(T_d)'
+        'symbol': '2O_h(T_d)',
+        'symmetry_number': 'rotation/Oh#/group/symmetry_number'
     },
     'level_couplings': {
         'file': 'data/level_couplings/2Oh-Td.json.gz',

@@ -15,7 +15,8 @@ o3md = <|
     "magnetic_type" -> "III",
     "normalizer" -> <|"index" -> 8, "symbol" -> "2D_9d1'"|>,
     "section_of" -> "magnetic-double/2C9v-C9#",
-    "symbol" -> "C_9v(C_9)"
+    "symbol" -> "C_9v(C_9)",
+    "symmetry_number" -> "rotation/C9v#/group/symmetry_number"
   |>,
   "invariants" -> "magnetic/C9v-C9#/invariants",
   "orbifold" -> "magnetic/C9v-C9#/orbifold",

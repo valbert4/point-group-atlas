@@ -21,6 +21,7 @@ from fractions import Fraction as F
 
 from .. import names, serialize
 from ..exact.cyclo import Cyc
+from . import couplings
 from . import double_latex as DL
 from . import latex as L
 from . import levels_continuous as LC
@@ -767,6 +768,7 @@ PARTS = (
                           ("multiplicities", L.section_multiplicities),
                           ("bases", L.section_bases))),
     ("Spinors and tensors", (("spin_orbitals", section_spin_orbitals),
+                             ("level_couplings", couplings.section_couplings_double),
                              ("invariants", section_invariants))),
     ("Electronic levels", (("spin_orbit", section_spin_orbit), ("jj", section_jj))),
 )

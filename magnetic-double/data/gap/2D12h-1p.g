@@ -8303,7 +8303,8 @@ o3md := rec(
     ("hermann_mauguin") := "^d12/mmm1'",
     ("magnetic_type") := "II",
     ("normalizer") := rec( ("index") := 2, ("symbol") := "2D_24h1'" ),
-    ("symbol") := "2D_12h1'"
+    ("symbol") := "2D_12h1'",
+    ("symmetry_number") := "rotation/D12h#/group/symmetry_number"
   ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2D12h-1p.json.gz",

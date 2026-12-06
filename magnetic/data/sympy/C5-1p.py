@@ -259,7 +259,8 @@ o3m = {
         'magnetic_type': 'II',
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "D_infh1'"},
         'preimage': 'magnetic-double/2C5-1p#',
-        'symbol': "C_51'"
+        'symbol': "C_51'",
+        'symmetry_number': 'rotation/C5#/group/symmetry_number'
     },
     'invariants': {
         'bases': 'rotation/C5#/subduction_basis',

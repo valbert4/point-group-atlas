@@ -3510,7 +3510,8 @@
       "index": 1,
       "symbol": "2D_infh1'"
     },
-    "symbol": "2D_infh1'"
+    "symbol": "2D_infh1'",
+    "symmetry_number": "rotation/Dinfh#/group/symmetry_number"
   },
   "level_couplings": {
     "condition_grammar": [

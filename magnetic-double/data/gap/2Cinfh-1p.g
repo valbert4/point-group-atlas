@@ -836,7 +836,8 @@ o3md := rec(
     ("hermann_mauguin") := "^dinf/m1'",
     ("magnetic_type") := "II",
     ("normalizer") := rec( ("index") := 2, ("symbol") := "2D_infh1'" ),
-    ("symbol") := "2C_infh1'"
+    ("symbol") := "2C_infh1'",
+    ("symmetry_number") := "rotation/Cinfh#/group/symmetry_number"
   ),
   ("level_couplings") := rec(
     ("condition_grammar") := [ "always", "J even", "J odd", "J < 2n", "J >= 2n" ],

@@ -1997,7 +1997,8 @@ o3md = {
         'magnetic_type': 'III',
         'node': 'n08',
         'normalizer': {'index': 8, 'symbol': "2D_16h1'"},
-        'symbol': '2C_8v(C_8)'
+        'symbol': '2C_8v(C_8)',
+        'symmetry_number': 'rotation/C8v#/group/symmetry_number'
     },
     'level_couplings': {
         'file': 'data/level_couplings/2C8v-C8.json.gz',

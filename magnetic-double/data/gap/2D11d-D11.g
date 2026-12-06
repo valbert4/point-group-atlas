@@ -2256,7 +2256,8 @@ o3md := rec(
     ("magnetic_type") := "III",
     ("node") := "n12",
     ("normalizer") := rec( ("index") := 4, ("symbol") := "2D_22h1'" ),
-    ("symbol") := "2D_11d(D_11)"
+    ("symbol") := "2D_11d(D_11)",
+    ("symmetry_number") := "rotation/D11d#/group/symmetry_number"
   ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2D11d-D11.json.gz",

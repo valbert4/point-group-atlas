@@ -4410,7 +4410,8 @@ o3md = {
         'magnetic_type': 'III',
         'node': 'n15',
         'normalizer': {'index': 4, 'symbol': "2D_12h1'"},
-        'symbol': '2D_6d(S_12)'
+        'symbol': '2D_6d(S_12)',
+        'symmetry_number': 'rotation/D6d#/group/symmetry_number'
     },
     'level_couplings': {
         'file': 'data/level_couplings/2D6d-S12.json.gz',

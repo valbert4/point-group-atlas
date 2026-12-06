@@ -49,6 +49,7 @@ MAP_PATHS = {
     "$.subduction_unitary.levels[].symmetric.increment",
     "$.subduction_unitary.levels[].symmetric.table[]",
     "$.subduction_unitary.levels[].two_column[].table",
+    "$.vector_series[].bivariate[].counts",
 }
 
 # (path prefix, section of CONVENTIONS.md); the longest prefix of a path wins.
@@ -93,6 +94,14 @@ SECTIONS = [
     ("$.orbifold.presentation", "17.7"),
     ("$.orbit_space", "17.8"),
     ("$.subduction_unitary", "19"),
+    ("$.level_couplings", "13.4"),
+    ("$.level_couplings.symbols", "16.2"),
+    ("$.level_couplings.condition_grammar", "16.2"),
+    ("$.level_couplings.families", "16.2"),
+    ("$.level_couplings.levels[].index", "16.2"),
+    ("$.level_couplings.levels[].alias", "16.2"),
+    ("$.vector_series", "13.4"),
+    ("$.vector_series[].index", "16.2"),
 ]
 NULL_REASONS = ["continuous-group", "depends-on-the-point", "no-mirror", "not-a-named-shape",
                 "not-a-rational-turn", "not-a-regular-compound", "not-defined-for-family",
@@ -257,6 +266,7 @@ DOUBLE_MAP_PATHS = {
     "$.invariants.binary.generators[].poly",
     "$.invariants.binary.semi_invariants[].generators[].poly",
     "$.invariants.higher[].generators[].poly",
+    "$.vector_series[].bivariate[].counts",
 }
 DOUBLE_SECTIONS = [
     ("$", "20"),
@@ -281,6 +291,8 @@ DOUBLE_SECTIONS = [
     ("$.invariants", "26.4"),
     ("$.orbifold", "21.3"),
     ("$.harmonics", "21.3"),
+    ("$.level_couplings", "26.5"),
+    ("$.vector_series", "26.5"),
 ]
 DOUBLE_CONTINUOUS_MAP_PATHS = {
     "$.character_functions.irrep_families[].chi",
@@ -290,6 +302,7 @@ DOUBLE_CONTINUOUS_MAP_PATHS = {
     "$.character_functions.irrep_families[].matrices.entries",
     "$.fusion.family_labels",
     "$.invariants.binary.generators[].poly",
+    "$.vector_series[].bivariate[].counts",
 }
 DOUBLE_CONTINUOUS_SECTIONS = [
     ("$", "29"),
@@ -312,6 +325,8 @@ DOUBLE_CONTINUOUS_SECTIONS = [
     ("$.spin_orbitals", "25.4"),
     ("$.jj_configurations", "25.3"),
     ("$.invariants", "26.4"),
+    ("$.level_couplings", "29.7"),
+    ("$.vector_series", "29.7"),
 ]
 DOUBLE_TITLES = {"group": "Point Group Atlas double point-group record (a preimage)",
                  "section": "Point Group Atlas double point-group record (a section)",
@@ -571,6 +586,10 @@ FILE_FORMATS = {
                                     "the PDFs", "40.6", {"$.documents", "$.documents.*"}),
     "magnetic-double/groups": ("Point Group Atlas list of the magnetic double point groups of the "
                                "records", "40.6", {"$.aliases"}),
+    "level-couplings": ("Point Group Atlas couplings of the levels of a point group", "13.4",
+                        {"$.levels[].rows.%s.couplings[][].c" % k for k in ("polar", "axial")}),
+    "double/level-couplings": ("Point Group Atlas couplings of the spinor levels of a double point group", "26.5",
+                               {"$.levels[].rows.%s.couplings[][].c" % k for k in ("polar", "axial")}),
     "magnetic/level-couplings": ("Point Group Atlas couplings of the levels of a magnetic point group", "35.2",
                                  {"$.levels[].rows.%s.couplings[][].c" % k for k in
                                   ("electric", "electric-toroidal", "magnetic-toroidal", "magnetic")}),

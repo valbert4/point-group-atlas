@@ -1630,7 +1630,8 @@ o3md = <|
     "magnetic_type" -> "III",
     "node" -> "n36",
     "normalizer" -> <|"index" -> 2, "symbol" -> "2D_8h1'"|>,
-    "symbol" -> "2D_8h(D_4h)"
+    "symbol" -> "2D_8h(D_4h)",
+    "symmetry_number" -> "rotation/D8h#/group/symmetry_number"
   |>,
   "level_couplings" -> <|
     "file" -> "data/level_couplings/2D8h-D4h.json.gz",

@@ -20227,7 +20227,8 @@ o3md := rec(
     ("magnetic_type") := "III",
     ("node") := "n29",
     ("normalizer") := rec( ("index") := 2, ("symbol") := "2I_h1'" ),
-    ("symbol") := "2I_h(I)"
+    ("symbol") := "2I_h(I)",
+    ("symmetry_number") := "rotation/Ih#/group/symmetry_number"
   ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2Ih-I.json.gz",

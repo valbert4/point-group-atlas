@@ -1526,7 +1526,8 @@ o3m = {
         'node': 'n13',
         'normalizer': {'index': 4, 'symbol': "D_12h1'"},
         'preimage': 'magnetic-double/2D6d-S12#',
-        'symbol': 'D_6d(S_12)'
+        'symbol': 'D_6d(S_12)',
+        'symmetry_number': 'rotation/D6d#/group/symmetry_number'
     },
     'invariants': {
         'bases': 'rotation/D6d#/subduction_basis',

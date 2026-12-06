@@ -2000,7 +2000,8 @@ o3md = {
         'magnetic_type': 'III',
         'node': 'n06',
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "2D_infh1'"},
-        'symbol': '2S_20(C_10)'
+        'symbol': '2S_20(C_10)',
+        'symmetry_number': 'rotation/S20#/group/symmetry_number'
     },
     'level_couplings': {
         'file': 'data/level_couplings/2S20-C10.json.gz',

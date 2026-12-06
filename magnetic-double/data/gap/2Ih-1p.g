@@ -76565,7 +76565,8 @@ o3md := rec(
     ("hermann_mauguin") := "^d-5-3m1'",
     ("magnetic_type") := "II",
     ("normalizer") := rec( ("index") := 1, ("symbol") := "2I_h1'" ),
-    ("symbol") := "2I_h1'"
+    ("symbol") := "2I_h1'",
+    ("symmetry_number") := "rotation/Ih#/group/symmetry_number"
   ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2Ih-1p.json.gz",

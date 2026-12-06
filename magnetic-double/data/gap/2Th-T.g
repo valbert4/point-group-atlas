@@ -692,7 +692,8 @@ o3md := rec(
     ("magnetic_type") := "III",
     ("node") := "n16",
     ("normalizer") := rec( ("index") := 4, ("symbol") := "2O_h1'" ),
-    ("symbol") := "2T_h(T)"
+    ("symbol") := "2T_h(T)",
+    ("symmetry_number") := "rotation/Th#/group/symmetry_number"
   ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2Th-T.json.gz",

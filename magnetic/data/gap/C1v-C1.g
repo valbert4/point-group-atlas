@@ -193,7 +193,8 @@ o3m := rec(
       ("symbol") := "D_infh1'"
     ),
     ("preimage") := "magnetic-double/2C1v-C1#",
-    ("symbol") := "C_1v(C_1)"
+    ("symbol") := "C_1v(C_1)",
+    ("symmetry_number") := "rotation/C1v#/group/symmetry_number"
   ),
   ("invariants") := rec(
     ("bases") := "rotation/C1v#/subduction_basis",

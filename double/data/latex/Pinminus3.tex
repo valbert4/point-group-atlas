@@ -622,6 +622,31 @@ $\nicefrac{21}{2}$ & $\irrJp{\nicefrac{21}{2}}{+}$ & 1 & 22 & $\jm{\nicefrac{21}
 \section{Spin--orbitals}\label{s:spin_orbitals}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.25.4}{25.4}.
 \leavevmode\label{n:index.orbital.l}The states of an electron of orbital angular momentum $l$ and spin $\nicefrac{1}{2}$ are those of \href{SU2.pdf}{$\grp{SU(2)}$} in its section Spin--orbitals, each with the parity of its orbital. Thus the states of the subshell $J$ carry $\irrJp{J}{(-1)^{l}}$.
+\needspace{183pt}
+\section{Couplings of a level}\label{s:level_couplings}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../CONVENTIONS.pdf\#conv.26.5}{26.5} and \href{../../CONVENTIONS.pdf\#conv.29.7}{29.7}.
+\leavevmode\label{n:head.couplings.family}\label{n:head.couplings.kind}\label{n:head.couplings.rule}\label{n:index.couplings.rank}A row of the first table is a family of spinor irreps with a member of dimension 2 or more (family), and a kind of quantity, polar or axial (kind). It gives the number of couplings of each member to a quantity of that kind at every index $J$ and rank $K$ (rule): the numbers other than 0, each with its condition, and 0 at every other index and rank (\texttt{rules}).
+{\small\begin{longtable}{@{}lll@{}}\toprule
+family & kind & rule\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irrJp{J}{+}$ & polar & 1 for $K$ even and $K \le 2J$\\*
+$\irrJp{J}{+}$ & axial & 1 for $K$ odd and $K \le 2J$\\*
+$\irrJp{J}{-}$ & polar & 1 for $K$ even and $K \le 2J$\\*
+$\irrJp{J}{-}$ & axial & 1 for $K$ odd and $K \le 2J$\\
+\bottomrule\end{longtable}}
+\leavevmode\label{n:head.couplings.level}A row of the second table is a level: a member of dimension $d$ at least 2 and of index $J \le \nicefrac{7}{2}$. \label{n:head.couplings.polar}\label{n:head.couplings.axial}A row gives the numbers of couplings of the level to a polar quantity of rank $K$, of parity $(-1)^{K}$, and to an axial one, of parity $-(-1)^{K}$, at the ranks $K = 0$ to 4. \label{n:index.couplings.g}\label{n:head.couplings.span}\label{n:head.couplings.rank}It also gives the operator span (\mbox{$\mathnormal{g}$~span}) and the \mbox{$\mathnormal{g}$-matrix} rank (\mbox{$\mathnormal{g}$~rank}) of its couplings of axial rank 1. \label{n:head.couplings.splits}\label{n:head.couplings.first}The column splits lists the kinds and ranks $K \le 2$ that split it in first order, and the column first gives the least rank at which a quantity splits it (a dash for none up to rank 12). The record and its file of couplings hold every coupling and the series (\texttt{level\symbol{95}couplings}, \texttt{vector\symbol{95}series}).
+{\small\begin{longtable}{@{}lrllrrlr@{}}\toprule
+level & $d$ & polar & axial & \mbox{$\mathnormal{g}$ span} & \mbox{$\mathnormal{g}$ rank} & splits & first\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irrJp{\nicefrac{1}{2}}{+}$ & 2 & 1~0~0~0~0 & 0~1~0~0~0 & 3 & 3 & axial~1 & 1\\*
+$\irrJp{\nicefrac{3}{2}}{+}$ & 4 & 1~0~1~0~0 & 0~1~0~1~0 & 3 & 3 & polar~2~axial~1 & 1\\*
+$\irrJp{\nicefrac{5}{2}}{+}$ & 6 & 1~0~1~0~1 & 0~1~0~1~0 & 3 & 3 & polar~2~axial~1 & 1\\*
+$\irrJp{\nicefrac{7}{2}}{+}$ & 8 & 1~0~1~0~1 & 0~1~0~1~0 & 3 & 3 & polar~2~axial~1 & 1\\*
+$\irrJp{\nicefrac{1}{2}}{-}$ & 2 & 1~0~0~0~0 & 0~1~0~0~0 & 3 & 3 & axial~1 & 1\\*
+$\irrJp{\nicefrac{3}{2}}{-}$ & 4 & 1~0~1~0~0 & 0~1~0~1~0 & 3 & 3 & polar~2~axial~1 & 1\\*
+$\irrJp{\nicefrac{5}{2}}{-}$ & 6 & 1~0~1~0~1 & 0~1~0~1~0 & 3 & 3 & polar~2~axial~1 & 1\\*
+$\irrJp{\nicefrac{7}{2}}{-}$ & 8 & 1~0~1~0~1 & 0~1~0~1~0 & 3 & 3 & polar~2~axial~1 & 1\\
+\bottomrule\end{longtable}}
 \needspace{103pt}
 \section{Invariant polynomials}\label{s:invariants}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.26.4}{26.4}.

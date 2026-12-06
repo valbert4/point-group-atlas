@@ -18,7 +18,8 @@ o3md = <|
       "symbol" -> "2C_infh1'"
     |>,
     "section_of" -> "magnetic-double/2C11h-C11#",
-    "symbol" -> "C_11h(C_11)"
+    "symbol" -> "C_11h(C_11)",
+    "symmetry_number" -> "rotation/C11h#/group/symmetry_number"
   |>,
   "invariants" -> "magnetic/C11h-C11#/invariants",
   "orbifold" -> "magnetic/C11h-C11#/orbifold",

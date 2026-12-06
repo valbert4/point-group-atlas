@@ -2841,7 +2841,8 @@ o3d := rec(
     ),
     ("schur_multiplier") := rec( ("invariants") := [ 2, 2 ], ("order") := 4 ),
     ("su2_subgroup") := "2D_4",
-    ("symbol") := "2D_4h"
+    ("symbol") := "2D_4h",
+    ("symmetry_number") := "rotation/D4h#/group/symmetry_number"
   ),
   ("harmonics") := "rotation/D4h#/fundamental_domain/harmonics",
   ("invariants") := rec(
@@ -2981,6 +2982,173 @@ o3d := rec(
       )
     ],
     ("rule") := "Lambda^n of the spinor level L, n = 0, ..., dim L: chi = e_n(g), n e_n = sum_{k=1}^{n} (-1)^(k-1) e_(n-k) chi_L(g^k); Lambda^(d-n)(L) = Lambda^n(L) (x) Lambda^d(L)"
+  ),
+  ("level_couplings") := rec(
+    ("file") := "data/level_couplings/2D4h.json.gz",
+    ("levels") := [
+      rec(
+        ("dimension") := 2,
+        ("level") := "E1hg",
+        ("operators") := rec(
+          ("terms") := [
+            rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+            rec( ("irrep") := "A2g", ("multiplicity") := 1 ),
+            rec( ("irrep") := "E1g", ("multiplicity") := 1 )
+          ]
+        ),
+        ("properties") := rec(
+          ("dipolar") := 3,
+          ("first_rank_splitting") := 1,
+          ("g_matrix_rank") := 3,
+          ("octupolar") := 0,
+          ("operator_span") := 3,
+          ("splits_first_order") := rec( ("axial") := [ 1 ], ("polar") := [ 2 ] )
+        ),
+        ("rows") := rec(
+          ("axial") := rec( ("count") := [ 0, 2, 0, 3, 0 ] ),
+          ("polar") := rec( ("count") := [ 1, 0, 2, 0, 5 ] )
+        ),
+        ("series") := rec(
+          ("axial") := rec( ("denominator") := [ 2, 4 ], ("numerator") := [ 0, 2, 0, 1, 0, 1 ] ),
+          ("polar") := rec( ("denominator") := [ 2, 4 ], ("numerator") := [ 1, 0, 1, 0, 2 ] )
+        )
+      ),
+      rec(
+        ("dimension") := 2,
+        ("level") := "E3hg",
+        ("operators") := rec(
+          ("terms") := [
+            rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+            rec( ("irrep") := "A2g", ("multiplicity") := 1 ),
+            rec( ("irrep") := "E1g", ("multiplicity") := 1 )
+          ]
+        ),
+        ("properties") := rec(
+          ("dipolar") := 3,
+          ("first_rank_splitting") := 1,
+          ("g_matrix_rank") := 3,
+          ("octupolar") := 0,
+          ("operator_span") := 3,
+          ("splits_first_order") := rec( ("axial") := [ 1 ], ("polar") := [ 2 ] )
+        ),
+        ("rows") := rec(
+          ("axial") := rec( ("count") := [ 0, 2, 0, 3, 0 ] ),
+          ("polar") := rec( ("count") := [ 1, 0, 2, 0, 5 ] )
+        ),
+        ("series") := rec(
+          ("axial") := rec( ("denominator") := [ 2, 4 ], ("numerator") := [ 0, 2, 0, 1, 0, 1 ] ),
+          ("polar") := rec( ("denominator") := [ 2, 4 ], ("numerator") := [ 1, 0, 1, 0, 2 ] )
+        )
+      ),
+      rec(
+        ("dimension") := 2,
+        ("level") := "E1hu",
+        ("operators") := rec(
+          ("terms") := [
+            rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+            rec( ("irrep") := "A2g", ("multiplicity") := 1 ),
+            rec( ("irrep") := "E1g", ("multiplicity") := 1 )
+          ]
+        ),
+        ("properties") := rec(
+          ("dipolar") := 3,
+          ("first_rank_splitting") := 1,
+          ("g_matrix_rank") := 3,
+          ("octupolar") := 0,
+          ("operator_span") := 3,
+          ("splits_first_order") := rec( ("axial") := [ 1 ], ("polar") := [ 2 ] )
+        ),
+        ("rows") := rec(
+          ("axial") := rec( ("count") := [ 0, 2, 0, 3, 0 ] ),
+          ("polar") := rec( ("count") := [ 1, 0, 2, 0, 5 ] )
+        ),
+        ("series") := rec(
+          ("axial") := rec( ("denominator") := [ 2, 4 ], ("numerator") := [ 0, 2, 0, 1, 0, 1 ] ),
+          ("polar") := rec( ("denominator") := [ 2, 4 ], ("numerator") := [ 1, 0, 1, 0, 2 ] )
+        )
+      ),
+      rec(
+        ("dimension") := 2,
+        ("level") := "E3hu",
+        ("operators") := rec(
+          ("terms") := [
+            rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+            rec( ("irrep") := "A2g", ("multiplicity") := 1 ),
+            rec( ("irrep") := "E1g", ("multiplicity") := 1 )
+          ]
+        ),
+        ("properties") := rec(
+          ("dipolar") := 3,
+          ("first_rank_splitting") := 1,
+          ("g_matrix_rank") := 3,
+          ("octupolar") := 0,
+          ("operator_span") := 3,
+          ("splits_first_order") := rec( ("axial") := [ 1 ], ("polar") := [ 2 ] )
+        ),
+        ("rows") := rec(
+          ("axial") := rec( ("count") := [ 0, 2, 0, 3, 0 ] ),
+          ("polar") := rec( ("count") := [ 1, 0, 2, 0, 5 ] )
+        ),
+        ("series") := rec(
+          ("axial") := rec( ("denominator") := [ 2, 4 ], ("numerator") := [ 0, 2, 0, 1, 0, 1 ] ),
+          ("polar") := rec( ("denominator") := [ 2, 4 ], ("numerator") := [ 1, 0, 1, 0, 2 ] )
+        )
+      ),
+      rec(
+        ("dimension") := 2,
+        ("level") := "D(1/2)",
+        ("operators") := rec(
+          ("terms") := [
+            rec( ("irrep") := "A1g", ("multiplicity") := 1 ),
+            rec( ("irrep") := "A2g", ("multiplicity") := 1 ),
+            rec( ("irrep") := "E1g", ("multiplicity") := 1 )
+          ]
+        ),
+        ("properties") := rec(
+          ("dipolar") := 3,
+          ("first_rank_splitting") := 1,
+          ("g_matrix_rank") := 3,
+          ("octupolar") := 0,
+          ("operator_span") := 3,
+          ("splits_first_order") := rec( ("axial") := [ 1 ], ("polar") := [ 2 ] )
+        ),
+        ("rows") := rec(
+          ("axial") := rec( ("count") := [ 0, 2, 0, 3, 0 ] ),
+          ("polar") := rec( ("count") := [ 1, 0, 2, 0, 5 ] )
+        ),
+        ("series") := rec(
+          ("axial") := rec( ("denominator") := [ 2, 4 ], ("numerator") := [ 0, 2, 0, 1, 0, 1 ] ),
+          ("polar") := rec( ("denominator") := [ 2, 4 ], ("numerator") := [ 1, 0, 1, 0, 2 ] )
+        )
+      ),
+      rec(
+        ("dimension") := 4,
+        ("level") := "D(3/2)",
+        ("operators") := rec(
+          ("terms") := [
+            rec( ("irrep") := "A1g", ("multiplicity") := 2 ),
+            rec( ("irrep") := "A2g", ("multiplicity") := 2 ),
+            rec( ("irrep") := "B1g", ("multiplicity") := 2 ),
+            rec( ("irrep") := "B2g", ("multiplicity") := 2 ),
+            rec( ("irrep") := "E1g", ("multiplicity") := 4 )
+          ]
+        ),
+        ("properties") := rec(
+          ("first_rank_splitting") := 0,
+          ("g_matrix_rank") := 3,
+          ("operator_span") := 10,
+          ("splits_first_order") := rec( ("axial") := [ 1 ], ("polar") := [ 0, 2 ] )
+        ),
+        ("rows") := rec(
+          ("axial") := rec( ("count") := [ 0, 6, 0, 14, 0 ] ),
+          ("polar") := rec( ("count") := [ 2, 0, 10, 0, 18 ] )
+        ),
+        ("series") := rec(
+          ("axial") := rec( ("denominator") := [ 2, 2 ], ("numerator") := [ 0, 6, 0, 2 ] ),
+          ("polar") := rec( ("denominator") := [ 2, 2 ], ("numerator") := [ 2, 0, 6 ] )
+        )
+      )
+    ]
   ),
   ("orbifold") := "rotation/D4h#/orbifold",
   ("schema") := "point-group-atlas/double/group/1",
@@ -13610,5 +13778,140 @@ o3d := rec(
         ("order") := 32
       )
     ]
-  )
+  ),
+  ("vector_series") := [
+    rec(
+      ("bivariate") := [
+        rec(
+          ("counts") := rec( ("1,1") := 5, ("1,2") := 0, ("1,3") := 15, ("2,1") := 0, ("2,2") := 18, ("3,1") := 15 ),
+          ("vectors") := [ "polar", "polar" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 0, ("1,2") := 0, ("1,3") := 0, ("2,1") := 9, ("2,2") := 18, ("3,1") := 0 ),
+          ("vectors") := [ "polar", "axial" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 5, ("1,2") := 9, ("1,3") := 15, ("2,1") := 9, ("2,2") := 18, ("3,1") := 15 ),
+          ("vectors") := [ "axial", "axial" ]
+        )
+      ],
+      ("level") := "E1hg",
+      ("series") := rec(
+        ("axial") := rec( ("denominator") := [ 1, 1, 4 ], ("numerator") := [ 1, 0, 0, 1 ] ),
+        ("polar") := rec( ("denominator") := [ 2, 2, 4 ], ("numerator") := [ 1, 0, 1, 0, 2 ] )
+      )
+    ),
+    rec(
+      ("bivariate") := [
+        rec(
+          ("counts") := rec( ("1,1") := 5, ("1,2") := 0, ("1,3") := 15, ("2,1") := 0, ("2,2") := 18, ("3,1") := 15 ),
+          ("vectors") := [ "polar", "polar" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 0, ("1,2") := 0, ("1,3") := 0, ("2,1") := 9, ("2,2") := 18, ("3,1") := 0 ),
+          ("vectors") := [ "polar", "axial" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 5, ("1,2") := 9, ("1,3") := 15, ("2,1") := 9, ("2,2") := 18, ("3,1") := 15 ),
+          ("vectors") := [ "axial", "axial" ]
+        )
+      ],
+      ("level") := "E3hg",
+      ("series") := rec(
+        ("axial") := rec( ("denominator") := [ 1, 1, 4 ], ("numerator") := [ 1, 0, 0, 1 ] ),
+        ("polar") := rec( ("denominator") := [ 2, 2, 4 ], ("numerator") := [ 1, 0, 1, 0, 2 ] )
+      )
+    ),
+    rec(
+      ("bivariate") := [
+        rec(
+          ("counts") := rec( ("1,1") := 5, ("1,2") := 0, ("1,3") := 15, ("2,1") := 0, ("2,2") := 18, ("3,1") := 15 ),
+          ("vectors") := [ "polar", "polar" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 0, ("1,2") := 0, ("1,3") := 0, ("2,1") := 9, ("2,2") := 18, ("3,1") := 0 ),
+          ("vectors") := [ "polar", "axial" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 5, ("1,2") := 9, ("1,3") := 15, ("2,1") := 9, ("2,2") := 18, ("3,1") := 15 ),
+          ("vectors") := [ "axial", "axial" ]
+        )
+      ],
+      ("level") := "E1hu",
+      ("series") := rec(
+        ("axial") := rec( ("denominator") := [ 1, 1, 4 ], ("numerator") := [ 1, 0, 0, 1 ] ),
+        ("polar") := rec( ("denominator") := [ 2, 2, 4 ], ("numerator") := [ 1, 0, 1, 0, 2 ] )
+      )
+    ),
+    rec(
+      ("bivariate") := [
+        rec(
+          ("counts") := rec( ("1,1") := 5, ("1,2") := 0, ("1,3") := 15, ("2,1") := 0, ("2,2") := 18, ("3,1") := 15 ),
+          ("vectors") := [ "polar", "polar" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 0, ("1,2") := 0, ("1,3") := 0, ("2,1") := 9, ("2,2") := 18, ("3,1") := 0 ),
+          ("vectors") := [ "polar", "axial" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 5, ("1,2") := 9, ("1,3") := 15, ("2,1") := 9, ("2,2") := 18, ("3,1") := 15 ),
+          ("vectors") := [ "axial", "axial" ]
+        )
+      ],
+      ("level") := "E3hu",
+      ("series") := rec(
+        ("axial") := rec( ("denominator") := [ 1, 1, 4 ], ("numerator") := [ 1, 0, 0, 1 ] ),
+        ("polar") := rec( ("denominator") := [ 2, 2, 4 ], ("numerator") := [ 1, 0, 1, 0, 2 ] )
+      )
+    ),
+    rec(
+      ("bivariate") := [
+        rec(
+          ("counts") := rec( ("1,1") := 5, ("1,2") := 0, ("1,3") := 15, ("2,1") := 0, ("2,2") := 18, ("3,1") := 15 ),
+          ("vectors") := [ "polar", "polar" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 0, ("1,2") := 0, ("1,3") := 0, ("2,1") := 9, ("2,2") := 18, ("3,1") := 0 ),
+          ("vectors") := [ "polar", "axial" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 5, ("1,2") := 9, ("1,3") := 15, ("2,1") := 9, ("2,2") := 18, ("3,1") := 15 ),
+          ("vectors") := [ "axial", "axial" ]
+        )
+      ],
+      ("level") := "D(1/2)",
+      ("series") := rec(
+        ("axial") := rec( ("denominator") := [ 1, 1, 4 ], ("numerator") := [ 1, 0, 0, 1 ] ),
+        ("polar") := rec( ("denominator") := [ 2, 2, 4 ], ("numerator") := [ 1, 0, 1, 0, 2 ] )
+      )
+    ),
+    rec(
+      ("bivariate") := [
+        rec(
+          ("counts") := rec( ("1,1") := 18, ("1,2") := 0, ("1,3") := 60, ("2,1") := 0, ("2,2") := 72, ("3,1") := 60 ),
+          ("vectors") := [ "polar", "polar" ]
+        ),
+        rec(
+          ("counts") := rec( ("1,1") := 0, ("1,2") := 0, ("1,3") := 0, ("2,1") := 36, ("2,2") := 72, ("3,1") := 0 ),
+          ("vectors") := [ "polar", "axial" ]
+        ),
+        rec(
+          ("counts") := rec(
+            ("1,1") := 18,
+            ("1,2") := 36,
+            ("1,3") := 60,
+            ("2,1") := 36,
+            ("2,2") := 72,
+            ("3,1") := 60
+          ),
+          ("vectors") := [ "axial", "axial" ]
+        )
+      ],
+      ("level") := "D(3/2)",
+      ("series") := rec(
+        ("axial") := rec( ("denominator") := [ 1, 1, 1 ], ("numerator") := [ 2 ] ),
+        ("polar") := rec( ("denominator") := [ 2, 2, 2 ], ("numerator") := [ 2, 0, 6 ] )
+      )
+    )
+  ]
 );

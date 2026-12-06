@@ -605,7 +605,8 @@ o3d = <|
       |>
     |>,
     "su2_subgroup" -> "2C_inf",
-    "symbol" -> "2C_inf"
+    "symbol" -> "2C_inf",
+    "symmetry_number" -> "rotation/Cinf#/group/symmetry_number"
   |>,
   "invariants" -> <|
     "binary" -> <|
@@ -707,6 +708,213 @@ o3d = <|
       |>
     },
     "rule" -> "Lambda^n of the spinor level L, n = 0, ..., dim L: chi = e_n(g), n e_n = sum_{k=1}^{n} (-1)^(k-1) e_(n-k) chi_L(g^k); Lambda^(d-n)(L) = Lambda^n(L) (x) Lambda^d(L)"
+  |>,
+  "level_couplings" -> <|
+    "condition_grammar" -> {"always", "J even", "J odd", "J < 2n", "J >= 2n"},
+    "families" -> {
+      <|
+        "family" -> "1Eh",
+        "from" -> "1/2",
+        "index" -> "n",
+        "rules" -> <|
+          "axial" -> {<|"condition" -> "always", "count" -> 1|>},
+          "polar" -> {<|"condition" -> "always", "count" -> 1|>}
+        |>
+      |>,
+      <|
+        "family" -> "2Eh",
+        "from" -> "1/2",
+        "index" -> "n",
+        "rules" -> <|
+          "axial" -> {<|"condition" -> "always", "count" -> 1|>},
+          "polar" -> {<|"condition" -> "always", "count" -> 1|>}
+        |>
+      |>
+    },
+    "file" -> "data/level_couplings/2Cinf.json.gz",
+    "levels" -> {
+      <|
+        "alias" -> "Omega = 1/2",
+        "dimension" -> 1,
+        "index" -> "1/2",
+        "level" -> "1Eh",
+        "operators" -> <|"terms" -> {<|"irrep" -> "A", "multiplicity" -> 1|>}|>,
+        "properties" -> <|"g_matrix_rank" -> 1, "operator_span" -> 1, "splits_first_order" -> <||>|>,
+        "rows" -> <|
+          "axial" -> <|"count" -> {1, 1, 1, 1, 1}|>,
+          "polar" -> <|"count" -> {1, 1, 1, 1, 1}|>
+        |>,
+        "series" -> <|
+          "axial" -> <|"denominator" -> {1}, "numerator" -> {1}|>,
+          "polar" -> <|"denominator" -> {1}, "numerator" -> {1}|>
+        |>
+      |>,
+      <|
+        "alias" -> "Omega = 3/2",
+        "dimension" -> 1,
+        "index" -> "3/2",
+        "level" -> "1Eh",
+        "operators" -> <|"terms" -> {<|"irrep" -> "A", "multiplicity" -> 1|>}|>,
+        "properties" -> <|"g_matrix_rank" -> 1, "operator_span" -> 1, "splits_first_order" -> <||>|>,
+        "rows" -> <|
+          "axial" -> <|"count" -> {1, 1, 1, 1, 1}|>,
+          "polar" -> <|"count" -> {1, 1, 1, 1, 1}|>
+        |>,
+        "series" -> <|
+          "axial" -> <|"denominator" -> {1}, "numerator" -> {1}|>,
+          "polar" -> <|"denominator" -> {1}, "numerator" -> {1}|>
+        |>
+      |>,
+      <|
+        "alias" -> "Omega = 5/2",
+        "dimension" -> 1,
+        "index" -> "5/2",
+        "level" -> "1Eh",
+        "operators" -> <|"terms" -> {<|"irrep" -> "A", "multiplicity" -> 1|>}|>,
+        "properties" -> <|"g_matrix_rank" -> 1, "operator_span" -> 1, "splits_first_order" -> <||>|>,
+        "rows" -> <|
+          "axial" -> <|"count" -> {1, 1, 1, 1, 1}|>,
+          "polar" -> <|"count" -> {1, 1, 1, 1, 1}|>
+        |>,
+        "series" -> <|
+          "axial" -> <|"denominator" -> {1}, "numerator" -> {1}|>,
+          "polar" -> <|"denominator" -> {1}, "numerator" -> {1}|>
+        |>
+      |>,
+      <|
+        "alias" -> "Omega = 7/2",
+        "dimension" -> 1,
+        "index" -> "7/2",
+        "level" -> "1Eh",
+        "operators" -> <|"terms" -> {<|"irrep" -> "A", "multiplicity" -> 1|>}|>,
+        "properties" -> <|"g_matrix_rank" -> 1, "operator_span" -> 1, "splits_first_order" -> <||>|>,
+        "rows" -> <|
+          "axial" -> <|"count" -> {1, 1, 1, 1, 1}|>,
+          "polar" -> <|"count" -> {1, 1, 1, 1, 1}|>
+        |>,
+        "series" -> <|
+          "axial" -> <|"denominator" -> {1}, "numerator" -> {1}|>,
+          "polar" -> <|"denominator" -> {1}, "numerator" -> {1}|>
+        |>
+      |>,
+      <|
+        "alias" -> "Omega = -1/2",
+        "dimension" -> 1,
+        "index" -> "1/2",
+        "level" -> "2Eh",
+        "operators" -> <|"terms" -> {<|"irrep" -> "A", "multiplicity" -> 1|>}|>,
+        "properties" -> <|"g_matrix_rank" -> 1, "operator_span" -> 1, "splits_first_order" -> <||>|>,
+        "rows" -> <|
+          "axial" -> <|"count" -> {1, 1, 1, 1, 1}|>,
+          "polar" -> <|"count" -> {1, 1, 1, 1, 1}|>
+        |>,
+        "series" -> <|
+          "axial" -> <|"denominator" -> {1}, "numerator" -> {1}|>,
+          "polar" -> <|"denominator" -> {1}, "numerator" -> {1}|>
+        |>
+      |>,
+      <|
+        "alias" -> "Omega = -3/2",
+        "dimension" -> 1,
+        "index" -> "3/2",
+        "level" -> "2Eh",
+        "operators" -> <|"terms" -> {<|"irrep" -> "A", "multiplicity" -> 1|>}|>,
+        "properties" -> <|"g_matrix_rank" -> 1, "operator_span" -> 1, "splits_first_order" -> <||>|>,
+        "rows" -> <|
+          "axial" -> <|"count" -> {1, 1, 1, 1, 1}|>,
+          "polar" -> <|"count" -> {1, 1, 1, 1, 1}|>
+        |>,
+        "series" -> <|
+          "axial" -> <|"denominator" -> {1}, "numerator" -> {1}|>,
+          "polar" -> <|"denominator" -> {1}, "numerator" -> {1}|>
+        |>
+      |>,
+      <|
+        "alias" -> "Omega = -5/2",
+        "dimension" -> 1,
+        "index" -> "5/2",
+        "level" -> "2Eh",
+        "operators" -> <|"terms" -> {<|"irrep" -> "A", "multiplicity" -> 1|>}|>,
+        "properties" -> <|"g_matrix_rank" -> 1, "operator_span" -> 1, "splits_first_order" -> <||>|>,
+        "rows" -> <|
+          "axial" -> <|"count" -> {1, 1, 1, 1, 1}|>,
+          "polar" -> <|"count" -> {1, 1, 1, 1, 1}|>
+        |>,
+        "series" -> <|
+          "axial" -> <|"denominator" -> {1}, "numerator" -> {1}|>,
+          "polar" -> <|"denominator" -> {1}, "numerator" -> {1}|>
+        |>
+      |>,
+      <|
+        "alias" -> "Omega = -7/2",
+        "dimension" -> 1,
+        "index" -> "7/2",
+        "level" -> "2Eh",
+        "operators" -> <|"terms" -> {<|"irrep" -> "A", "multiplicity" -> 1|>}|>,
+        "properties" -> <|"g_matrix_rank" -> 1, "operator_span" -> 1, "splits_first_order" -> <||>|>,
+        "rows" -> <|
+          "axial" -> <|"count" -> {1, 1, 1, 1, 1}|>,
+          "polar" -> <|"count" -> {1, 1, 1, 1, 1}|>
+        |>,
+        "series" -> <|
+          "axial" -> <|"denominator" -> {1}, "numerator" -> {1}|>,
+          "polar" -> <|"denominator" -> {1}, "numerator" -> {1}|>
+        |>
+      |>,
+      <|
+        "dimension" -> 2,
+        "level" -> "D(1/2)",
+        "operators" -> <|
+          "terms" -> {
+            <|"irrep" -> "A", "multiplicity" -> 2|>,
+            <|"index" -> "1", "irrep" -> "1E", "multiplicity" -> 1|>
+          }
+        |>,
+        "properties" -> <|
+          "dipolar" -> 3,
+          "first_rank_splitting" -> 0,
+          "g_matrix_rank" -> 3,
+          "octupolar" -> 0,
+          "operator_span" -> 4,
+          "splits_first_order" -> <|"axial" -> {0, 1, 2}, "polar" -> {0, 1, 2}|>
+        |>,
+        "rows" -> <|
+          "axial" -> <|"count" -> {2, 4, 4, 4, 4}|>,
+          "polar" -> <|"count" -> {2, 4, 4, 4, 4}|>
+        |>,
+        "series" -> <|
+          "axial" -> <|"denominator" -> {1}, "numerator" -> {2, 2}|>,
+          "polar" -> <|"denominator" -> {1}, "numerator" -> {2, 2}|>
+        |>
+      |>,
+      <|
+        "dimension" -> 4,
+        "level" -> "D(3/2)",
+        "operators" -> <|
+          "terms" -> {
+            <|"irrep" -> "A", "multiplicity" -> 4|>,
+            <|"index" -> "1", "irrep" -> "1E", "multiplicity" -> 3|>,
+            <|"index" -> "2", "irrep" -> "1E", "multiplicity" -> 2|>,
+            <|"index" -> "3", "irrep" -> "1E", "multiplicity" -> 1|>
+          }
+        |>,
+        "properties" -> <|
+          "first_rank_splitting" -> 0,
+          "g_matrix_rank" -> 3,
+          "operator_span" -> 10,
+          "splits_first_order" -> <|"axial" -> {0, 1, 2}, "polar" -> {0, 1, 2}|>
+        |>,
+        "rows" -> <|
+          "axial" -> <|"count" -> {4, 10, 14, 16, 16}|>,
+          "polar" -> <|"count" -> {4, 10, 14, 16, 16}|>
+        |>,
+        "series" -> <|
+          "axial" -> <|"denominator" -> {1}, "numerator" -> {4, 6, 4, 2}|>,
+          "polar" -> <|"denominator" -> {1}, "numerator" -> {4, 6, 4, 2}|>
+        |>
+      |>
+    },
+    "symbols" -> <|"index" -> "n", "rank" -> "J"|>
   |>,
   "orbit_space" -> "rotation/Cinf#/orbit_space",
   "schema" -> "point-group-atlas/double/group-continuous/1",
@@ -8894,5 +9102,225 @@ o3d = <|
       |>
     },
     "vector_rules" -> "rotation/Cinf#/subduction_subgroups/rules"
-  |>
+  |>,
+  "vector_series" -> {
+    <|
+      "bivariate" -> {
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"polar", "polar"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"polar", "axial"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"axial", "axial"}
+        |>
+      },
+      "index" -> "1/2",
+      "level" -> "1Eh",
+      "series" -> <|
+        "axial" -> <|"denominator" -> {1, 2}, "numerator" -> {1}|>,
+        "polar" -> <|"denominator" -> {1, 2}, "numerator" -> {1}|>
+      |>
+    |>,
+    <|
+      "bivariate" -> {
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"polar", "polar"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"polar", "axial"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"axial", "axial"}
+        |>
+      },
+      "index" -> "3/2",
+      "level" -> "1Eh",
+      "series" -> <|
+        "axial" -> <|"denominator" -> {1, 2}, "numerator" -> {1}|>,
+        "polar" -> <|"denominator" -> {1, 2}, "numerator" -> {1}|>
+      |>
+    |>,
+    <|
+      "bivariate" -> {
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"polar", "polar"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"polar", "axial"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"axial", "axial"}
+        |>
+      },
+      "index" -> "5/2",
+      "level" -> "1Eh",
+      "series" -> <|
+        "axial" -> <|"denominator" -> {1, 2}, "numerator" -> {1}|>,
+        "polar" -> <|"denominator" -> {1, 2}, "numerator" -> {1}|>
+      |>
+    |>,
+    <|
+      "bivariate" -> {
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"polar", "polar"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"polar", "axial"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"axial", "axial"}
+        |>
+      },
+      "index" -> "7/2",
+      "level" -> "1Eh",
+      "series" -> <|
+        "axial" -> <|"denominator" -> {1, 2}, "numerator" -> {1}|>,
+        "polar" -> <|"denominator" -> {1, 2}, "numerator" -> {1}|>
+      |>
+    |>,
+    <|
+      "bivariate" -> {
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"polar", "polar"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"polar", "axial"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"axial", "axial"}
+        |>
+      },
+      "index" -> "1/2",
+      "level" -> "2Eh",
+      "series" -> <|
+        "axial" -> <|"denominator" -> {1, 2}, "numerator" -> {1}|>,
+        "polar" -> <|"denominator" -> {1, 2}, "numerator" -> {1}|>
+      |>
+    |>,
+    <|
+      "bivariate" -> {
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"polar", "polar"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"polar", "axial"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"axial", "axial"}
+        |>
+      },
+      "index" -> "3/2",
+      "level" -> "2Eh",
+      "series" -> <|
+        "axial" -> <|"denominator" -> {1, 2}, "numerator" -> {1}|>,
+        "polar" -> <|"denominator" -> {1, 2}, "numerator" -> {1}|>
+      |>
+    |>,
+    <|
+      "bivariate" -> {
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"polar", "polar"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"polar", "axial"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"axial", "axial"}
+        |>
+      },
+      "index" -> "5/2",
+      "level" -> "2Eh",
+      "series" -> <|
+        "axial" -> <|"denominator" -> {1, 2}, "numerator" -> {1}|>,
+        "polar" -> <|"denominator" -> {1, 2}, "numerator" -> {1}|>
+      |>
+    |>,
+    <|
+      "bivariate" -> {
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"polar", "polar"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"polar", "axial"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 3, "1,2" -> 4, "1,3" -> 6, "2,1" -> 4, "2,2" -> 8, "3,1" -> 6|>,
+          "vectors" -> {"axial", "axial"}
+        |>
+      },
+      "index" -> "7/2",
+      "level" -> "2Eh",
+      "series" -> <|
+        "axial" -> <|"denominator" -> {1, 2}, "numerator" -> {1}|>,
+        "polar" -> <|"denominator" -> {1, 2}, "numerator" -> {1}|>
+      |>
+    |>,
+    <|
+      "bivariate" -> {
+        <|
+          "counts" -> <|"1,1" -> 10, "1,2" -> 16, "1,3" -> 22, "2,1" -> 16, "2,2" -> 28, "3,1" -> 22|>,
+          "vectors" -> {"polar", "polar"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 10, "1,2" -> 16, "1,3" -> 22, "2,1" -> 16, "2,2" -> 28, "3,1" -> 22|>,
+          "vectors" -> {"polar", "axial"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 10, "1,2" -> 16, "1,3" -> 22, "2,1" -> 16, "2,2" -> 28, "3,1" -> 22|>,
+          "vectors" -> {"axial", "axial"}
+        |>
+      },
+      "level" -> "D(1/2)",
+      "series" -> <|
+        "axial" -> <|"denominator" -> {1, 1}, "numerator" -> {2}|>,
+        "polar" -> <|"denominator" -> {1, 1}, "numerator" -> {2}|>
+      |>
+    |>,
+    <|
+      "bivariate" -> {
+        <|
+          "counts" -> <|"1,1" -> 28, "1,2" -> 50, "1,3" -> 74, "2,1" -> 50, "2,2" -> 92, "3,1" -> 74|>,
+          "vectors" -> {"polar", "polar"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 28, "1,2" -> 50, "1,3" -> 74, "2,1" -> 50, "2,2" -> 92, "3,1" -> 74|>,
+          "vectors" -> {"polar", "axial"}
+        |>,
+        <|
+          "counts" -> <|"1,1" -> 28, "1,2" -> 50, "1,3" -> 74, "2,1" -> 50, "2,2" -> 92, "3,1" -> 74|>,
+          "vectors" -> {"axial", "axial"}
+        |>
+      },
+      "level" -> "D(3/2)",
+      "series" -> <|
+        "axial" -> <|"denominator" -> {1, 1}, "numerator" -> {4, 2, 2}|>,
+        "polar" -> <|"denominator" -> {1, 1}, "numerator" -> {4, 2, 2}|>
+      |>
+    |>
+  }
 |>;

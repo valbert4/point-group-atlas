@@ -943,7 +943,8 @@ o3md = {
         'magnetic_type': 'III',
         'node': 'n09',
         'normalizer': {'index': 4, 'symbol': "2D_10h1'"},
-        'symbol': '2D_10(D_5)'
+        'symbol': '2D_10(D_5)',
+        'symmetry_number': 'rotation/D10#/group/symmetry_number'
     },
     'level_couplings': {
         'file': 'data/level_couplings/2D10-D5.json.gz',

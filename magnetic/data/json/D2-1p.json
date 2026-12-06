@@ -746,7 +746,8 @@
       "symbol": "O_h1'"
     },
     "preimage": "magnetic-double/2D2-1p#",
-    "symbol": "D_21'"
+    "symbol": "D_21'",
+    "symmetry_number": "rotation/D2#/group/symmetry_number"
   },
   "invariants": {
     "bases": "rotation/D2#/subduction_basis",

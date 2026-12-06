@@ -12,7 +12,8 @@ o3md = <|
     "magnetic_type" -> "III",
     "normalizer" -> <|"index" -> 4, "symbol" -> "2D_3d1'"|>,
     "section_of" -> "magnetic-double/2D3d-S6#",
-    "symbol" -> "D_3d(S_6)b"
+    "symbol" -> "D_3d(S_6)b",
+    "symmetry_number" -> "rotation/D3d#/group/symmetry_number"
   |>,
   "invariants" -> "magnetic/D3d-S6#/invariants",
   "orbifold" -> "magnetic/D3d-S6#/orbifold",

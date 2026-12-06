@@ -181,6 +181,7 @@ def drop_anchors(line, ids):
 
 # ---------------------------------------------------------------- the assembly
 from . import levels  # noqa: E402  (the last part; levels.py uses this module)
+from . import couplings  # noqa: E402
 
 # The parts of a document of Rotation and their sections, in order: (part title, [(section key,
 # function)]).  A section without text is left out, and a part without sections (assemble).
@@ -203,7 +204,7 @@ PARTS = (
                           ("multiplicities", section_multiplicities),
                           ("bases", section_bases))),
     ("Tensors", (("orbitals", section_orbitals), ("tensor_spaces", section_tensor_spaces),
-                 ("isotypic", section_isotypic),
+                 ("isotypic", section_isotypic), ("level_couplings", couplings.section_couplings),
                  ("invariant_polynomials", section_invariant_polynomials))),
     (levels.PART, (("unitary", levels.section_unitary), ("overtones", levels.section_overtones),
                    ("overtone_states", levels.section_overtone_states),

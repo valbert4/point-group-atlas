@@ -521,7 +521,8 @@ o3md = {
         'magnetic_type': 'III',
         'normalizer': {'index': 2, 'symbol': "2D_infh1'"},
         'subgroup': 'double/2Dinfh#/subduction_subgroups/continuous/3',
-        'symbol': '2D_infh(D_inf)'
+        'symbol': '2D_infh(D_inf)',
+        'symmetry_number': 'rotation/Dinfh#/group/symmetry_number'
     },
     'level_couplings': {
         'condition_grammar': ['always', 'J even', 'J odd', 'J < 2n', 'J >= 2n'],

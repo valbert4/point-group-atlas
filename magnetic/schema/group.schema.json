@@ -756,6 +756,10 @@
         "symbol": {
           "description": "See CONVENTIONS.md section 30.4.",
           "type": "string"
+        },
+        "symmetry_number": {
+          "description": "See CONVENTIONS.md section 30.4.",
+          "type": "string"
         }
       },
       "required": [
@@ -768,7 +772,8 @@
         "magnetic_type",
         "normalizer",
         "preimage",
-        "symbol"
+        "symbol",
+        "symmetry_number"
       ],
       "type": "object"
     },

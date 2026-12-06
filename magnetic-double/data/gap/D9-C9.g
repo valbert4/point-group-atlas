@@ -15,7 +15,8 @@ o3md := rec(
     ("magnetic_type") := "III",
     ("normalizer") := rec( ("index") := 8, ("symbol") := "2D_9d1'" ),
     ("section_of") := "magnetic-double/2D9-C9#",
-    ("symbol") := "D_9(C_9)"
+    ("symbol") := "D_9(C_9)",
+    ("symmetry_number") := "rotation/D9#/group/symmetry_number"
   ),
   ("invariants") := "magnetic/D9-C9#/invariants",
   ("orbifold") := "magnetic/D9-C9#/orbifold",

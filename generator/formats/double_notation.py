@@ -57,6 +57,9 @@ DROP = (
 # overtones, the electronic terms, the coset and Euler-angle details of the finite documents, and
 # the words, operators and heads that only Rotation's documents print.
 DROP_UNUSED = (
+    # the symbols of sections 2.2, 6.8 and 13.4 of Rotation's conventions (the couplings of a level, the symmetry
+    # number and the numbering of vibrations)
+    "local.couplings.sum", "local.couplings.partners", "local.symmetry.number", "local.vibration.number",
     "irrep.alias.point",
     "typography.spectroscopic", "group.abstract.dihedral", "head.level",
     "group.abstract.alternating", "accent.conjugate.star", "operator.degree",

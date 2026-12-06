@@ -364,7 +364,8 @@ o3m := rec(
     ("node") := "n08",
     ("normalizer") := rec( ("index") := 4, ("symbol") := "D_10h1'" ),
     ("preimage") := "magnetic-double/2C10v-C5v#",
-    ("symbol") := "C_10v(C_5v)"
+    ("symbol") := "C_10v(C_5v)",
+    ("symmetry_number") := "rotation/C10v#/group/symmetry_number"
   ),
   ("invariants") := rec(
     ("bases") := "rotation/C10v#/subduction_basis",

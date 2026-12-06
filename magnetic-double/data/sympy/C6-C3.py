@@ -14,7 +14,8 @@ o3md = {
         'magnetic_type': 'III',
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "2C_infh1'"},
         'section_of': 'magnetic-double/2C6-C3#',
-        'symbol': 'C_6(C_3)'
+        'symbol': 'C_6(C_3)',
+        'symmetry_number': 'rotation/C6#/group/symmetry_number'
     },
     'invariants': 'magnetic/C6-C3#/invariants',
     'orbifold': 'magnetic/C6-C3#/orbifold',

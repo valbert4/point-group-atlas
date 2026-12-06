@@ -1074,7 +1074,9 @@ def record(stem):
     g3 = M.M3["group"]
     grp = {"symbol": symbol_of(M), "hermann_mauguin": "^d" + g3["hermann_mauguin"],
            "magnetic_type": g3["magnetic_type"], "cover_of": pointer("magnetic", M.m),
-           "G": pointer("double", M.G.stem)}
+           "G": pointer("double", M.G.stem),
+           # the symmetry number of G, by pointer to its value in the record of G (section 40.5)
+           "symmetry_number": g3["symmetry_number"]}
     if grp["symbol"] != "2" + g3["symbol"]:
         # a spherical preimage, named as volume II names SU(2) and Pin^-(3): the prefix 2 and M's symbol is its other
         # name, listed as volume II lists the other names of its records (section 49.1)

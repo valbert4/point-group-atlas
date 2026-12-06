@@ -822,7 +822,8 @@ o3m = {
         'node': 'n07',
         'normalizer': {'index': 8, 'symbol': "D_16h1'"},
         'preimage': 'magnetic-double/2C8v-C8#',
-        'symbol': 'C_8v(C_8)'
+        'symbol': 'C_8v(C_8)',
+        'symmetry_number': 'rotation/C8v#/group/symmetry_number'
     },
     'invariants': {
         'bases': 'rotation/C8v#/subduction_basis',

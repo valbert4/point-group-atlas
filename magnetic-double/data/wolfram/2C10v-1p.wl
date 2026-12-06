@@ -1626,7 +1626,8 @@ o3md = <|
     "hermann_mauguin" -> "^d10mm1'",
     "magnetic_type" -> "II",
     "normalizer" -> <|"index" -> 4, "symbol" -> "2D_20h1'"|>,
-    "symbol" -> "2C_10v1'"
+    "symbol" -> "2C_10v1'",
+    "symmetry_number" -> "rotation/C10v#/group/symmetry_number"
   |>,
   "level_couplings" -> <|
     "file" -> "data/level_couplings/2C10v-1p.json.gz",

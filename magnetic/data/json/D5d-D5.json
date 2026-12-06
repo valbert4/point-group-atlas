@@ -1112,7 +1112,8 @@
       "symbol": "D_10h1'"
     },
     "preimage": "magnetic-double/2D5d-D5#",
-    "symbol": "D_5d(D_5)"
+    "symbol": "D_5d(D_5)",
+    "symmetry_number": "rotation/D5d#/group/symmetry_number"
   },
   "invariants": {
     "bases": "rotation/D5d#/subduction_basis",

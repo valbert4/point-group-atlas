@@ -172,7 +172,8 @@ o3md = {
         'magnetic_type': 'III',
         'node': 'n02',
         'normalizer': {'index': 8, 'symbol': "2D_4h1'"},
-        'symbol': '2D_2(C_2)'
+        'symbol': '2D_2(C_2)',
+        'symmetry_number': 'rotation/D2#/group/symmetry_number'
     },
     'level_couplings': {
         'file': 'data/level_couplings/2D2-C2.json.gz',

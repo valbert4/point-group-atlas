@@ -979,7 +979,8 @@ o3md = {
         'magnetic_type': 'III',
         'node': 'n04',
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "2D_infh1'"},
-        'symbol': '2C_7h(C_7)'
+        'symbol': '2C_7h(C_7)',
+        'symmetry_number': 'rotation/C7h#/group/symmetry_number'
     },
     'level_couplings': {
         'file': 'data/level_couplings/2C7h-C7.json.gz',

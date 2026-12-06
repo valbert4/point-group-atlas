@@ -4076,7 +4076,8 @@ o3m = {
         'magnetic_type': 'II',
         'normalizer': {'index': 2, 'symbol': "O(3)1'"},
         'preimage': 'magnetic-double/2SO3-1p#',
-        'symbol': "SO(3)1'"
+        'symbol': "SO(3)1'",
+        'symmetry_number': 'rotation/SO3#/group/symmetry_number'
     },
     'invariants': {
         'bases': 'rotation/SO3#/subduction_basis',

@@ -229,6 +229,10 @@
         "symbol": {
           "description": "See CONVENTIONS.md section 20.4.",
           "type": "string"
+        },
+        "symmetry_number": {
+          "description": "See CONVENTIONS.md section 20.4.",
+          "type": "string"
         }
       },
       "required": [
@@ -241,7 +245,8 @@
         "normalizer",
         "order",
         "section_of",
-        "symbol"
+        "symbol",
+        "symmetry_number"
       ],
       "type": "object"
     },

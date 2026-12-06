@@ -15,7 +15,8 @@ o3d := rec(
     ),
     ("order") := 11,
     ("section_of") := "double/2C11#",
-    ("symbol") := "C_11"
+    ("symbol") := "C_11",
+    ("symmetry_number") := "rotation/C11#/group/symmetry_number"
   ),
   ("orbifold") := "rotation/C11#/orbifold",
   ("schema") := "point-group-atlas/double/section/1",

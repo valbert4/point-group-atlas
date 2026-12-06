@@ -15,7 +15,8 @@ o3d = <|
     |>,
     "order" -> 7,
     "section_of" -> "double/2C7#",
-    "symbol" -> "C_7"
+    "symbol" -> "C_7",
+    "symmetry_number" -> "rotation/C7#/group/symmetry_number"
   |>,
   "orbifold" -> "rotation/C7#/orbifold",
   "schema" -> "point-group-atlas/double/section/1",

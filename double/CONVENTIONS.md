@@ -81,6 +81,7 @@ A record has these fields:
   `1C_N`. As unit quaternions, the elements of $`\mathsf{2T}`$, $`\mathsf{2O}`$ and $`\mathsf{2I}`$ are the
   vertices of the 24-cell, of the 24-cell with its dual and of the 600-cell [Du64, sections 26 and 27].
 - `order`: the number of elements.
+- `symmetry_number`: the pointer to the `symmetry_number` of the record of $`\mathsf{G}`$ (section 2.2).
 - `section_of` (a section): its preimage.
 - `normalizer`, `centralizer`: taken in $`\mathsf{Pin^{-}(3)}`$. The normalizer of $`\mathsf{2G}`$ is the
   preimage of that of $`\mathsf{G}`$, and its centralizer is the preimage of the elements of the centralizer of
@@ -109,6 +110,7 @@ spin–orbitals (section 25.4) and the invariants of the spinor kets (section 26
 The files of this catalogue are in the folder `double/`, laid out and written as in section 18:
 
 - `data/json/<K>.json`: the 116 records.
+- `data/level_couplings/<2G>.json.gz`: the couplings of the spinor levels of each preimage (sections 26.5 and 29.7).
 - `data/gap/`, `data/wolfram/`, `data/sympy/`, `data/latex/` and `data/pdf/`: the records in the other formats.
   The literal of the GAP, Wolfram and SymPy files is bound to `o3d`.
 - `CONVENTIONS.pdf`.
@@ -119,7 +121,7 @@ The files of this catalogue are in the folder `double/`, laid out and written as
 - `schema/<format>.schema.json`: the JSON Schema of each format, derived from all its files.
 
 Their `schema` is `"point-group-atlas/double/<format>/1"`, where `<format>` is one of `group`, `section`,
-`group-continuous`, `lattice`, `clebsch-gordan`, `symmetry-adapted-basis` and `pdf-numbers`.
+`group-continuous`, `lattice`, `clebsch-gordan`, `symmetry-adapted-basis`, `level-couplings` and `pdf-numbers`.
 
 ## 21. Elements
 
@@ -554,6 +556,23 @@ The invariant polynomials of the group are in `invariants`, which has these fiel
   - `complete`: whether these generators generate the ring.
   - `primary`: the `degrees` of a homogeneous system of parameters and the generators that form it.
 
+### 26.5 Couplings of a level
+
+The couplings of a spinor level are those of section 13.4, with the spinor irreps of section 23 and the restrictions of
+$`D^{(J,p)}`$ of the parent with $`p = +1`$ and $`J = 1/2`$ or $`3/2`$. The element $`\bar{\mathsfit{E}}`$ acts as $`+1`$
+on the operators on a spinor level, so these operators carry irreps of $`\mathsf{G}`$. Their copies of section 13.4 are
+copies in the record's products of two spinor irreps (section 24), and the copies in the quantity are the blocks of
+the record of $`\mathsf{G}`$.
+
+The field `level_couplings` of a preimage lists the spinor irreps in irrep order, then the restrictions `"D(1/2)"` and
+`"D(3/2)"`, and names the file `data/level_couplings/<2G>.json.gz`, whose `schema` is
+`"point-group-atlas/double/level-couplings/1"`. Its other fields, the field `vector_series` and the
+file are those of section 13.4. A section record has neither field. Its irreps are those of $`\mathsf{G}`$, whose record
+holds their couplings, and its spins couple as those of its preimage, since $`\bar{\mathsfit{E}}`$ acts on their operators
+as the identity. The document of a preimage sets the table of section 13.4 in its part Spinors and tensors. A spinor
+level of dimension 1 couples to a quantity only through the identity, as the trivial irrep in the section Subduction
+from $`\mathsf{O(3)}`$ of the document of $`\mathsf{G}`$.
+
 ## 27. Sections
 
 A section over $`\mathsf{G}`$ is a subgroup $`\mathsf{H} = \{(\mathsfit{g}, b(\mathsfit{g}))\}`$ of
@@ -772,6 +791,15 @@ records' generating functions (`generating_function`). A section is restricted a
 and at integer $`J`$ the rules are those of `O3` (`integer_J`). The rules give the restrictions of the members
 $`N \le 12`$ for $`2J \le 41`$ at both parities and the irreps of the blocks of their bases.
 
+### 29.7 Couplings of a level
+
+The couplings of a spinor level of a continuous preimage are those of section 16.2, with the spinor families of
+section 29.2 and, in an axial group, the restrictions `"D(1/2)"` and `"D(3/2)"` of section 26.5. In `SU2` and `Pinminus3`
+these restrictions are members of the family, and the record holds the members of $`J \le 7/2`$. In these records the
+index of the family has the symbol `j`, so the bounds of section 37.8 read `"K <= 2j"` and `"K > 2j"`. A spinor member
+has the `alias` of section 49.7, such as `"Omega = 3/2"` in an axial group and `"J = 3/2"` in a spherical one. A
+document sets the rules and the table of section 16.2 in its part Spinors and tensors.
+
 ## Index of notation
 
 This index lists the common notation of the documents and selected symbols of their sections, each with its meaning and the section of the conventions that defines it (0.1 for the common notation). The symbols that are not letters come first, then the others by letter, a Greek letter under its Latin name.
@@ -836,6 +864,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`a_1, a_2`$ | the exponents of the denominator $`(1 - t^{a_1})(1 - t^{a_2})`$ of a generating function, $`a_1 \le a_2`$ | 14 |
 | $`a, b`$ | the Cayley–Klein parameters of a rotation | 9 |
 | $`\alpha`$ | the first Euler angle | 4 |
+| axial | the couplings of a level to an axial quantity at the ranks 0 to 4, by their number | 13.4 |
 | $`\mathrm{\scriptsize B}`$ | a one-dimensional irrep of an axial group with $`\chi(\mathsfit{g}_p) = -1`$, except for the small-$`N`$ renames | 6 |
 | $`b`$ | the bar of an element $`(\mathsfit{g}, b)`$ of a preimage: 0 for the canonical lift, 1 for its barred partner | 21 |
 | $`\mathsf{S_{6}}\mathrm{b}`$ | the second class of sections over $`\mathsf{S_{2N}}`$, $`N`$ odd, after its symbol, such as $`\mathsf{S_{6}}\mathrm{b}`$ | 20.2 |
@@ -909,13 +938,16 @@ This index lists the common notation of the documents and selected symbols of th
 | exch. sym., exch. anti. | symmetric and antisymmetric under the exchange of the two factors: the rule that distinguishes two copies of an irrep in a square | 0.1 |
 | $`\mathcal{F}`$ | a fundamental domain of $`\mathsf{G}\backslash\mathsf{Pin^{-}(3)}`$, one element of every coset (more only on its boundary): $`\mathcal{D}`$ or $`\mathcal{D} \cup \mathsfit{\tilde{i}}\,\mathcal{D}`$ | 21.3 |
 | $`f_1`$ | the rotation-diagonal basis $`\lvert f_1\rangle`$, $`\lvert f_2\rangle`$ of the second factor of a product | 10 |
+| family | a family of irreps with a member of dimension at least 2, in the rules of a continuous group | 16.2 |
 | family | a family of irreps | 0.1 |
 | $`\texttt{field}`$ | a field name in a formula, standing for the value of the field | 0.1 |
+| first | the least rank at which a quantity splits a level | 13.4 |
 | $`F_m`$ | the weight $`(J + m)!\,(J - m)!`$ of the ket $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$ | 14 |
 | form | a binary form | 26.4 |
 | $`\mathsf{G}`$ | a point group or a section: the image in $`\mathsf{O(3)}`$ in the conventions, where $`\mathsf{2G}`$ is its preimage, and the section in the document of a section (a preimage's document names its own group) | 20.2 |
 | $`\mathrm{\scriptsize G}`$ | a four-dimensional irrep | 6 |
 | $`\mathsfit{g}`$ | an element of the group | 0.1 |
+| $`\mathnormal{g}`$ | the letter of the $`\mathnormal{g}`$ span and the $`\mathnormal{g}`$ rank of a level, as in its $`\mathnormal{g}`$-matrix | 13.4 |
 | $`\mathsfit{g}^{k}`$ | the $`k`$-th power of $`\mathsfit{g}`$ | 0.1 |
 | $`\mathsfit{g}^{-1}`$ | the inverse of $`\mathsfit{g}`$ | 0.1 |
 | $`\mathrm{\scriptsize G}_{3/2}`$ | a four-dimensional spinor irrep, with $`{}^1\mathrm{\scriptsize G}_{J}`$ and $`{}^2\mathrm{\scriptsize G}_{J}`$ the two-dimensional spinor irreps of a complex-conjugate pair | 23 |
@@ -923,6 +955,8 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\gamma`$ | the third Euler angle | 4 |
 | $`\Gamma_1, \Gamma_2`$ | the two factors of a product of irreps | 10 |
 | generators | the generators of the semi-invariants of a one-dimensional irrep, or the degrees of the generators of the invariants of a spinor irrep | 26.4 |
+| $`\mathnormal{g}`$ rank | the $`\mathnormal{g}`$-matrix rank of a level, the rank of a generic combination of its couplings of axial rank 1 | 13.4 |
+| $`\mathnormal{g}`$ span | the operator span of a level, the dimension of the real span of the operators of its couplings of axial rank 1 | 13.4 |
 | $`\mathrm{g}, \mathrm{u}`$ | the parity tags of an irrep label: gerade (even under the inversion $`\mathsfit{i}`$) and ungerade (odd) | 6 |
 | $`\mathsf{H}`$ | a subgroup of $`\mathsf{G}`$: its own record, or the representative of its class | 12 |
 | $`\mathrm{\scriptsize H}`$ | a five-dimensional irrep | 6 |
@@ -949,12 +983,14 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\kappa`$ | the copy index of an irrep | 0.1 |
 | $`\ker`$ | the kernel of a representation, the elements that it maps to the identity | 0.1 |
 | kernel | the kernel $`\ker\Gamma`$ of an irrep (the normal subgroup of the elements that it maps to the identity), or of a permutation representation (the normal subgroup of the elements that fix every point) | 0.1 |
+| kind | the kind of a quantity, polar or axial, in the rules of a continuous group | 16.2 |
 | $`L`$ | the period in the family index $`n`$ of the restrictions to a finite subgroup | 16 |
 | $`\mathsf{L}(2N, 1)`$ | the lens space $`\mathsf{L}(2N, 1)`$, the space $`\mathsf{C_{\mathnormal{N}}}\backslash\mathsf{SO(3)}`$, or $`\mathsf{L}(N, 1)`$ for a cyclic subgroup of $`\mathsf{SU(2)}`$ of order $`N`$ | 21.3 |
 | $`\Lambda`$ | an irrep of a subgroup | 12 |
 | $`\lambda`$ | a one-dimensional irrep | 9 |
 | $`\Lambda_m`$ | the irrep, or sum of two, of a subgroup on the ket $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$ or the pair $`\bigl\lvert{}^{J}_{\,\pm m}\bigr\rangle`$ | 16 |
 | $`\Lambda^{n}`$ | the exterior power of a representation: $`n`$ fermions in one level, $`\mathbb{S}_{[1^{n}]}`$ | 19 |
+| level | a level of the group: an irrep of dimension at least 2, or the restriction of $`D^{(J,p)}`$ | 13.4 |
 | $`M`$ | the $`z`$ component of a coupled ket | 10 |
 | $`m`$ | a mirror plane in a `hermann_mauguin` symbol, as in $`2/m`$ (with $`\mathsf{C_{2h}}`$) | 2 |
 | $`m`$ | the $`z`$ component of the angular momentum | 4 |
@@ -991,6 +1027,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\varphi`$ | the golden ratio $`\tfrac{1}{2}\bigl(1 + \sqrt{5}\bigr)`$ | 0.1 |
 | $`\pi`$ | the ratio of a circle's circumference to its diameter | 0.1 |
 | $`\mathsf{Pin^{-}(3)}`$ | the parent, $`\mathsf{SU(2)} \times \{+1, -1\}`$: the double cover of $`\mathsf{O(3)}`$ in which the lift of the inversion is central of order 2 | 20 |
+| polar | the couplings of a level to a polar quantity at the ranks 0 to 4, by their number | 13.4 |
 | primary | the degrees of the primary invariants, a homogeneous system of parameters | 26.4 |
 | $`\psi`$ | the azimuth of an element of an atom of the class space, $`\mathsfit{\sigma_v}(\psi)`$ or $`\mathsfit{C_2'}(\psi)`$ | 0.2 |
 | $`\mathsfit{Q}`$ | an element of $`\mathsf{O(3)}`$, the placement of an object, with $`\mathsf{G}\mathsfit{Q}`$ its coset and with its lifts placing the object in $`\mathsf{Pin^{-}(3)}`$ | 21.3 |
@@ -1004,6 +1041,7 @@ This index lists the common notation of the documents and selected symbols of th
 | reality | the reality of an irrep: real, pseudoreal or complex | 0.1 |
 | $`\mathbb{R}\mathsf{P}^{2}`$ | the real projective plane, the lines through the origin | 17 |
 | $`\mathsfit{R}(U)`$ | the rotation that $`U \in \mathsf{SU(2)}`$ covers, a column-vector matrix | 20 |
+| rule | the number of couplings of each member of a family to a quantity of a kind at every index and rank, by its conditions | 16.2 |
 | $`\mathsfit{R_{\mathbf{v}}}(\omega)`$ | the rotation by $`\omega`$ about the axis $`\mathbf{v}`$, counterclockwise as seen from its tip ($`\mathsfit{R_z}`$ and $`\mathsfit{R_y}`$ for $`\mathbf{v}`$ along $`z`$ and $`y`$), or the element with matrix $`P(\mathsfit{R_{\mathbf{v}}}(\omega))`$ | 4 |
 | $`S`$ | the intertwiner from a parent block to an irrep of a derived record, $`w_\mu = \sum_\nu S_{\nu,\mu} v_\nu`$ | 14 |
 | $`s`$ | the sign of the second ket of a pair $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle + s\,\bigl\lvert{}^{J}_{\,-m}\bigr\rangle`$ | 14 |
@@ -1021,6 +1059,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsfit{S_{\mathnormal{n}}^{\mathnormal{k}}}`$ | the rotoreflection: $`\mathsfit{C_{\mathnormal{n}}^{\mathnormal{k}}}`$ and the reflection in the plane normal to its axis ($`k`$ odd) | 5 |
 | $`\mathsf{SO(3)}`$ | the group of all rotations, with $`\mathsf{SO(2)}`$ the rotations about one axis and $`\mathsf{SO(\mathnormal{N})}`$ the rotations of $`N`$ dimensions | 3 |
 | $`\mathsf{Spin(3)}`$ | the spin group in three dimensions, another name of $`\mathsf{SU(2)}`$ | 29 |
+| splits | the kinds and the ranks up to 2 that split a level in first order, each kind by its name and its ranks | 13.4 |
 | state | a state, up to a positive factor | 25.4 |
 | $`\mathsf{SU(2)}`$ | the unitary $`2\times2`$ matrices of determinant 1, the double cover of $`\mathsf{SO(3)}`$ | 20 |
 | subgrp | a subgroup, the representative of its class | 0.1 |

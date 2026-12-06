@@ -1357,7 +1357,8 @@ o3m = {
         'node': 'n02',
         'normalizer': {'index': 8, 'symbol': "D_22h1'"},
         'preimage': 'magnetic-double/2D11-C11#',
-        'symbol': 'D_11(C_11)'
+        'symbol': 'D_11(C_11)',
+        'symmetry_number': 'rotation/D11#/group/symmetry_number'
     },
     'invariants': {
         'bases': 'rotation/D11#/subduction_basis',

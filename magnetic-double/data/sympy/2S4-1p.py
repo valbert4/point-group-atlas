@@ -379,7 +379,8 @@ o3md = {
         'hermann_mauguin': "^d-41'",
         'magnetic_type': 'II',
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "2D_infh1'"},
-        'symbol': "2S_41'"
+        'symbol': "2S_41'",
+        'symmetry_number': 'rotation/S4#/group/symmetry_number'
     },
     'level_couplings': {
         'file': 'data/level_couplings/2S4-1p.json.gz',

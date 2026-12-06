@@ -451,7 +451,8 @@ o3md := rec(
     ("magnetic_type") := "III",
     ("normalizer") := rec( ("index") := 4, ("symbol") := "2D_infh1'" ),
     ("subgroup") := "double/2Cinfv#/subduction_subgroups/continuous/0",
-    ("symbol") := "2C_infv(C_inf)"
+    ("symbol") := "2C_infv(C_inf)",
+    ("symmetry_number") := "rotation/Cinfv#/group/symmetry_number"
   ),
   ("level_couplings") := rec(
     ("condition_grammar") := [ "always", "J even", "J odd", "J < 2n", "J >= 2n" ],

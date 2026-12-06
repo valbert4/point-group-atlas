@@ -1390,7 +1390,8 @@ o3md = {
         'hermann_mauguin': "^d4/mmm1'",
         'magnetic_type': 'II',
         'normalizer': {'index': 2, 'symbol': "2D_8h1'"},
-        'symbol': "2D_4h1'"
+        'symbol': "2D_4h1'",
+        'symmetry_number': 'rotation/D4h#/group/symmetry_number'
     },
     'level_couplings': {
         'file': 'data/level_couplings/2D4h-1p.json.gz',

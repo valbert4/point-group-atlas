@@ -1580,7 +1580,8 @@ o3m = {
         'node': 'n20',
         'normalizer': {'index': 4, 'symbol': "D_24h1'"},
         'preimage': 'magnetic-double/2D12d-C12v#',
-        'symbol': 'D_12d(C_12v)'
+        'symbol': 'D_12d(C_12v)',
+        'symmetry_number': 'rotation/D12d#/group/symmetry_number'
     },
     'invariants': {
         'bases': 'rotation/D12d#/subduction_basis',

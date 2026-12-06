@@ -539,7 +539,8 @@ o3m = {
         'normalizer': {'index': 2, 'symbol': "D_infh1'"},
         'preimage': 'magnetic-double/2Dinfh-Cinfv#',
         'subgroup': 'rotation/Dinfh#/subduction_subgroups/continuous/2',
-        'symbol': 'D_infh(C_infv)'
+        'symbol': 'D_infh(C_infv)',
+        'symmetry_number': 'rotation/Dinfh#/group/symmetry_number'
     },
     'invariants': {
         'bases': 'rotation/Dinfh#/subduction_basis',

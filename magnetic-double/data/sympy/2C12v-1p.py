@@ -2130,7 +2130,8 @@ o3md = {
         'hermann_mauguin': "^d12mm1'",
         'magnetic_type': 'II',
         'normalizer': {'index': 4, 'symbol': "2D_24h1'"},
-        'symbol': "2C_12v1'"
+        'symbol': "2C_12v1'",
+        'symmetry_number': 'rotation/C12v#/group/symmetry_number'
     },
     'level_couplings': {
         'file': 'data/level_couplings/2C12v-1p.json.gz',

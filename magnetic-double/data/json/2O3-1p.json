@@ -9407,7 +9407,8 @@
       "index": 1,
       "symbol": "Pin^-(3)1'"
     },
-    "symbol": "Pin^-(3)1'"
+    "symbol": "Pin^-(3)1'",
+    "symmetry_number": "rotation/O3#/group/symmetry_number"
   },
   "level_couplings": {
     "condition_grammar": [

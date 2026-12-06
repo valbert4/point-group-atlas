@@ -706,7 +706,8 @@
       "index": 8,
       "symbol": "2D_6h1'"
     },
-    "symbol": "2D_3(C_3)"
+    "symbol": "2D_3(C_3)",
+    "symmetry_number": "rotation/D3#/group/symmetry_number"
   },
   "level_couplings": {
     "file": "data/level_couplings/2D3-C3.json.gz",

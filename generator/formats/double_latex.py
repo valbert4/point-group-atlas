@@ -27,7 +27,7 @@ from math import lcm
 from .. import names, serialize
 from ..exact.cyclo import Cyc
 from ..tables import kernels as KER
-from . import hasse, lint
+from . import couplings, hasse, lint
 from . import latex as L
 from .latex import (CONSTANTS, ROTATION_PDF, SU2, TABLE_MAX_WIDTH, chunks, code, fill_width, irrep,
                     multiple, rotation_linked, tx, visible)
@@ -1473,6 +1473,7 @@ PARTS = (
                           ("multiplicities", L.section_multiplicities),
                           ("bases", L.section_bases))),
     ("Spinors and tensors", (("spin_orbitals", section_spin_orbitals),
+                             ("level_couplings", couplings.section_couplings_double),
                              ("invariants", section_invariants))),
     ("Electronic levels", (("spin_orbit", section_spin_orbit), ("jj", section_jj))),
 )

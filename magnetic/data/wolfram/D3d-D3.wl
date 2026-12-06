@@ -214,7 +214,8 @@ o3m = <|
     "node" -> "n06",
     "normalizer" -> <|"index" -> 4, "symbol" -> "D_6h1'"|>,
     "preimage" -> "magnetic-double/2D3d-D3#",
-    "symbol" -> "D_3d(D_3)"
+    "symbol" -> "D_3d(D_3)",
+    "symmetry_number" -> "rotation/D3d#/group/symmetry_number"
   |>,
   "invariants" -> <|
     "bases" -> "rotation/D3d#/subduction_basis",

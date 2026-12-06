@@ -331,7 +331,8 @@ o3m = {
         'node': 'n04',
         'normalizer': {'index': 4, 'symbol': "D_4h1'"},
         'preimage': 'magnetic-double/2D2d-D2#',
-        'symbol': 'D_2d(D_2)'
+        'symbol': 'D_2d(D_2)',
+        'symmetry_number': 'rotation/D2d#/group/symmetry_number'
     },
     'invariants': {
         'bases': 'rotation/D2d#/subduction_basis',

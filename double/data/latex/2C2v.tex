@@ -599,6 +599,17 @@ $\irr{b}_{2}$ & $\irr{e}_{1/2}$ & 1 & 1 & $\iunit{}\,\orbital{p}_{y}u$ &  & $\ir
  &  &  &  &  &  & $\irr{e}_{1/2}$ & 1 & 2 & $\iunit{}\,\orbital{d}_{yz}v$\\
 \bottomrule\end{longtable}}
 \needspace{103pt}
+\section{Couplings of a level}\label{s:level_couplings}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.26.5}{26.5}.
+\leavevmode\label{n:head.couplings.level}A row is a level of dimension $d$ at least 2: the spinor irreps of section~\ref{s:irreps}, then the restrictions of $\irrJp{\nicefrac{1}{2}}{+1}$ and $\irrJp{\nicefrac{3}{2}}{+1}$ of $\grp{Pin^{-}(3)}$. \label{n:head.couplings.polar}\label{n:head.couplings.axial}A row gives the numbers of couplings of the level to a polar quantity of rank $J$, of parity $(-1)^{J}$, and to an axial one, of parity $-(-1)^{J}$, at the ranks $J = 0$ to 4. \label{n:index.couplings.g}\label{n:head.couplings.span}\label{n:head.couplings.rank}It also gives the operator span (\mbox{$\mathnormal{g}$~span}) and the \mbox{$\mathnormal{g}$-matrix} rank (\mbox{$\mathnormal{g}$~rank}) of its couplings of axial rank 1. \label{n:head.couplings.splits}\label{n:head.couplings.first}The column splits lists the kinds and ranks $J \le 2$ that split it in first order, and the column first gives the least rank at which a quantity splits it (a dash for none up to rank 12). The record and its file of couplings hold every coupling and the series (\texttt{level\symbol{95}couplings}, \texttt{vector\symbol{95}series}).
+{\small\begin{longtable}{@{}lrllrrlr@{}}\toprule
+level & $d$ & polar & axial & \mbox{$\mathnormal{g}$ span} & \mbox{$\mathnormal{g}$ rank} & splits & first\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irr{e}_{1/2}$ & 2 & 1~3~5~7~9 & 1~3~5~7~9 & 3 & 3 & polar~1,2~axial~0,1,2 & 0\\*
+$\irrJp{\nicefrac{1}{2}}{+1}$ & 2 & 1~3~5~7~9 & 1~3~5~7~9 & 3 & 3 & polar~1,2~axial~0,1,2 & 0\\*
+$\irrJp{\nicefrac{3}{2}}{+1}$ & 4 & 4~12~20~28~36 & 4~12~20~28~36 & 12 & 3 & polar~0,1,2~axial~0,1,2 & 0\\
+\bottomrule\end{longtable}}
+\needspace{103pt}
 \section{Invariant polynomials}\label{s:invariants}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.26.4}{26.4}.
 \leavevmode\label{n:local.binary.form}A binary form $f = \sum_i c_i\, u^i v^{n-i}$ of degree $n$ in the spin kets $u = \jm{1/2}{1/2}$ and $v = \jm{1/2}{-1/2}$ is invariant when $k f = f$ for every element $k$, the elements acting at the parity $+1$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.26.4}{26.4}). At the parity $-1$ the invariants of even degree are the same, and those of odd degree are the semi-invariants of $\det_{\grp{2C_{2v}}}$.

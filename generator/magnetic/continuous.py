@@ -1054,7 +1054,9 @@ def record(stem):
     M = Magnetic(g, h)
     symbol, hm = symbols_of(M)
     grp = {"magnetic_type": "II" if M.grey else "III", "G": rot(g), "symbol": symbol,
-           "hermann_mauguin": hm}
+           "hermann_mauguin": hm,
+           # the symmetry number of G, by pointer (section 30.4)
+           "symmetry_number": rot(g, "/group/symmetry_number")}
     if not M.grey:
         grp.update({"H": rot(h), "subgroup": entry_of_h(M),
                     "antiunitary_character": reference(M.G, *M.chi)})

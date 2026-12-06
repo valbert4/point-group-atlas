@@ -744,7 +744,8 @@ o3m := rec(
     ("magnetic_type") := "II",
     ("normalizer") := rec( ("index") := 6, ("symbol") := "O_h1'" ),
     ("preimage") := "magnetic-double/2D2h-1p#",
-    ("symbol") := "D_2h1'"
+    ("symbol") := "D_2h1'",
+    ("symmetry_number") := "rotation/D2h#/group/symmetry_number"
   ),
   ("invariants") := rec(
     ("bases") := "rotation/D2h#/subduction_basis",

@@ -2506,7 +2506,8 @@ o3md := rec(
       ("index") := rec( ("reason") := "continuous-group", ("value") := fail ),
       ("symbol") := "2D_infh1'"
     ),
-    ("symbol") := "2S_24(C_12)"
+    ("symbol") := "2S_24(C_12)",
+    ("symmetry_number") := "rotation/S24#/group/symmetry_number"
   ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2S24-C12.json.gz",

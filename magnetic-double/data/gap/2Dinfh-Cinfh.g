@@ -1564,7 +1564,8 @@ o3md := rec(
     ("magnetic_type") := "III",
     ("normalizer") := rec( ("index") := 2, ("symbol") := "2D_infh1'" ),
     ("subgroup") := "double/2Dinfh#/subduction_subgroups/continuous/1",
-    ("symbol") := "2D_infh(C_infh)"
+    ("symbol") := "2D_infh(C_infh)",
+    ("symmetry_number") := "rotation/Dinfh#/group/symmetry_number"
   ),
   ("level_couplings") := rec(
     ("condition_grammar") := [ "always", "J even", "J odd", "J < 2n", "J >= 2n" ],

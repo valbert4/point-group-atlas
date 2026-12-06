@@ -2539,7 +2539,8 @@ o3md = <|
       "index" -> <|"reason" -> "continuous-group", "value" -> Null|>,
       "symbol" -> "2D_infh1'"
     |>,
-    "symbol" -> "2C_6h1'"
+    "symbol" -> "2C_6h1'",
+    "symmetry_number" -> "rotation/C6h#/group/symmetry_number"
   |>,
   "level_couplings" -> <|
     "file" -> "data/level_couplings/2C6h-1p.json.gz",

@@ -83,7 +83,8 @@ o3md = {
         'magnetic_type': 'III',
         'node': 'n01',
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "2D_infh1'"},
-        'symbol': '2C_1v(C_1)'
+        'symbol': '2C_1v(C_1)',
+        'symmetry_number': 'rotation/C1v#/group/symmetry_number'
     },
     'level_couplings': {
         'file': 'data/level_couplings/2C1v-C1.json.gz',

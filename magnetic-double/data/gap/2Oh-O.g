@@ -718,7 +718,8 @@ o3md := rec(
     ("magnetic_type") := "III",
     ("node") := "n35",
     ("normalizer") := rec( ("index") := 2, ("symbol") := "2O_h1'" ),
-    ("symbol") := "2O_h(O)"
+    ("symbol") := "2O_h(O)",
+    ("symmetry_number") := "rotation/Oh#/group/symmetry_number"
   ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2Oh-O.json.gz",

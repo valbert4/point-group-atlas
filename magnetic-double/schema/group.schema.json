@@ -556,6 +556,10 @@
         "symbol": {
           "description": "See CONVENTIONS.md section 40.5.",
           "type": "string"
+        },
+        "symmetry_number": {
+          "description": "See CONVENTIONS.md section 40.5.",
+          "type": "string"
         }
       },
       "required": [
@@ -567,7 +571,8 @@
         "hermann_mauguin",
         "magnetic_type",
         "normalizer",
-        "symbol"
+        "symbol",
+        "symmetry_number"
       ],
       "type": "object"
     },

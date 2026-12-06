@@ -680,7 +680,8 @@ o3md = <|
     "magnetic_type" -> "III",
     "node" -> "n16",
     "normalizer" -> <|"index" -> 4, "symbol" -> "2O_h1'"|>,
-    "symbol" -> "2T_h(T)"
+    "symbol" -> "2T_h(T)",
+    "symmetry_number" -> "rotation/Th#/group/symmetry_number"
   |>,
   "level_couplings" -> <|
     "file" -> "data/level_couplings/2Th-T.json.gz",

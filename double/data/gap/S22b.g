@@ -18,7 +18,8 @@ o3d := rec(
     ),
     ("order") := 22,
     ("section_of") := "double/2S22#",
-    ("symbol") := "S_22b"
+    ("symbol") := "S_22b",
+    ("symmetry_number") := "rotation/S22#/group/symmetry_number"
   ),
   ("orbifold") := "rotation/S22#/orbifold",
   ("schema") := "point-group-atlas/double/section/1",

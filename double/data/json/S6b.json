@@ -37,7 +37,8 @@
     },
     "order": 6,
     "section_of": "double/2S6#",
-    "symbol": "S_6b"
+    "symbol": "S_6b",
+    "symmetry_number": "rotation/S6#/group/symmetry_number"
   },
   "orbifold": "rotation/S6#/orbifold",
   "schema": "point-group-atlas/double/section/1",

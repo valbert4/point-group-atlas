@@ -738,6 +738,17 @@ $\jahn{V[V^{3}]}$ & $\conjpair{2}\irr{e}_{3}$ & 2 & 2 & cyclotomic & $\chi^{(3)}
 $\jahn{V[V^{3}]}$ & $\conjpair{1}\irr{e}_{4}$ & 1 & 1 & cyclotomic & $\chi^{(3)}_{1111} +\signbreak \iunit{}\,\chi^{(3)}_{1112} -\signbreak \chi^{(3)}_{1122} -\signbreak \iunit{}\,\chi^{(3)}_{1222} +\signbreak \iunit{}\,\chi^{(3)}_{2111} -\signbreak \chi^{(3)}_{2112} -\signbreak \iunit{}\,\chi^{(3)}_{2122} +\signbreak \chi^{(3)}_{2222}$\\*
 $\jahn{V[V^{3}]}$ & $\conjpair{2}\irr{e}_{4}$ & 1 & 1 & cyclotomic & $\chi^{(3)}_{1111} -\signbreak \iunit{}\,\chi^{(3)}_{1112} -\signbreak \chi^{(3)}_{1122} +\signbreak \iunit{}\,\chi^{(3)}_{1222} -\signbreak \iunit{}\,\chi^{(3)}_{2111} -\signbreak \chi^{(3)}_{2112} +\signbreak \iunit{}\,\chi^{(3)}_{2122} +\signbreak \chi^{(3)}_{2222}$\\
 \bottomrule\end{longtable}}
+\needspace{103pt}
+\section{Couplings of a level}\label{s:level_couplings}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../CONVENTIONS.pdf\#conv.13.4}{13.4} and \href{../../CONVENTIONS.pdf\#conv.16.2}{16.2}.
+\leavevmode\label{n:head.couplings.level}Every irrep of $\grp{C_{\infty}}$ has dimension 1, so the rows are the restrictions of $\irrJp{1}{+1}$ and $\irrJp{2}{+1}$ of \href{O3.pdf}{$\grp{O(3)}$}. \label{n:head.couplings.polar}\label{n:head.couplings.axial}A row gives the numbers of couplings of the level to a polar quantity of rank $J$, of parity $(-1)^{J}$, and to an axial one, of parity $-(-1)^{J}$, at the ranks $J = 0$ to 4. \label{n:index.couplings.g}\label{n:head.couplings.span}\label{n:head.couplings.rank}It also gives the operator span (\mbox{$\mathnormal{g}$~span}) and the \mbox{$\mathnormal{g}$-matrix} rank (\mbox{$\mathnormal{g}$~rank}) of its couplings of axial rank 1. \label{n:head.couplings.splits}\label{n:head.couplings.first}The column splits lists the kinds and ranks $J \le 2$ that split it in first order, and the column first gives the least rank at which a quantity splits it (a dash for none up to rank 12). The record and its file of couplings hold every coupling and the series (\texttt{level\symbol{95}couplings}, \texttt{vector\symbol{95}series}).
+{\small\begin{longtable}{@{}lrllrrlr@{}}\toprule
+level & $d$ & polar & axial & \mbox{$\mathnormal{g}$ span} & \mbox{$\mathnormal{g}$ rank} & splits & first\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irrJp{1}{+1}$ & 3 & 3~7~9~9~9 & 3~7~9~9~9 & 7 & 3 & polar~0,1,2~axial~0,1,2 & 0\\*
+$\irrJp{2}{+1}$ & 5 & 5~13~19~23~25 & 5~13~19~23~25 & 13 & 3 & polar~0,1,2~axial~0,1,2 & 0\\
+\bottomrule\end{longtable}}
+The level $\irr{a}$ and the members of $\conjpair{1}\irr{e}_{n}$ and $\conjpair{2}\irr{e}_{n}$ have dimension 1 and couple to a quantity only through the identity. Their numbers of couplings at rank $J$ are the multiplicities $b_\Gamma(J, p)$ of the trivial irrep $\Gamma$ in section~\ref{s:subduction_o3}, with $p = (-1)^{J}$ for a polar and $p = -(-1)^{J}$ for an axial quantity.
 \needspace{188pt}
 \needspace{103pt}
 \section{Invariant polynomials}\label{s:invariant_polynomials}

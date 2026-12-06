@@ -119,6 +119,8 @@ The `group` block of a record of a preimage has these fields:
   as `"2O(3)1'"`, and the `source` null (section 20.4).
 - `magnetic_type`: `"II"` or `"III"`, that of $`\mathsf{M}`$.
 - `cover_of`, `G` and, in magnetic type III, `H` and `node`: the pointers and the node of section 40.4.
+- `symmetry_number`: the pointer to the `symmetry_number` of the record of $`\mathsf{G}`$ among the point groups
+  (section 2.2).
 - `abstract_type` and `gap_smallgroup_id`: the isomorphism class of the group and its identifier, as in section 2.2,
   the identifier computed in the group with the law of section 40.2. A value equal to that of the record of
   $`\mathsf{2G}`$ is the pointer to it. The group $`\mathsf{2C_{2}}(\mathsf{C_{1}})`$ is
@@ -368,7 +370,8 @@ $`\mathsf{D_{1d}}`$ are those of $`\mathsf{C_{1v}}`$, $`\mathsf{C_{2}}`$ and $`\
 A section record holds these fields:
 
 - `group`: the `symbol` and `hermann_mauguin` of $`\mathsf{M}`$, with b appended in the second class, the
-  `magnetic_type` `"III"`, `image`, the record of $`\mathsf{M}`$, and `section_of`, its preimage.
+  `magnetic_type` `"III"`, `image`, the record of $`\mathsf{M}`$, `section_of`, its preimage, and `symmetry_number`,
+  that of section 40.5.
 - `normalizer`, `centralizer` (in `group`): the normalizer and the centralizer of the section in the parent, each with
   its `symbol`, and with `index` and `normalizer_index` as in section 2.2.
 - `elements`: the `count` of the elements and `lift_bits`, the bits $`b(\mathsfit{g})`$ in the order of the elements

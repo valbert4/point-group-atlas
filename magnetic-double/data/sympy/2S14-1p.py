@@ -3653,7 +3653,8 @@ o3md = {
         'hermann_mauguin': "^d-71'",
         'magnetic_type': 'II',
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "2D_infh1'"},
-        'symbol': "2S_141'"
+        'symbol': "2S_141'",
+        'symmetry_number': 'rotation/S14#/group/symmetry_number'
     },
     'level_couplings': {
         'file': 'data/level_couplings/2S14-1p.json.gz',

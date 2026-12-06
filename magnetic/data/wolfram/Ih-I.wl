@@ -6934,7 +6934,8 @@ o3m = <|
     "node" -> "n20",
     "normalizer" -> <|"index" -> 2, "symbol" -> "I_h1'"|>,
     "preimage" -> "magnetic-double/2Ih-I#",
-    "symbol" -> "I_h(I)"
+    "symbol" -> "I_h(I)",
+    "symmetry_number" -> "rotation/Ih#/group/symmetry_number"
   |>,
   "invariants" -> <|
     "bases" -> "rotation/Ih#/subduction_basis",

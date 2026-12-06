@@ -126,7 +126,9 @@ def record(stem):
     g3 = M.M3["group"]
     grp = {"symbol": names.magnetic_double_symbol(g3["symbol"]), "hermann_mauguin": "^d" + g3["hermann_mauguin"],
            "magnetic_type": g3["magnetic_type"], "cover_of": pointer("magnetic", m),
-           "G": pointer("double", M.G.stem)}
+           "G": pointer("double", M.G.stem),
+           # the symmetry number of G, by pointer to its value in the record of G (section 40.5)
+           "symmetry_number": g3["symmetry_number"]}
     if not M.grey:
         grp.update({"H": pointer("double", M.H.stem), "node": M.node})
     grp.update(identification(stem, M))
@@ -349,6 +351,7 @@ def section_record(sname):
     rec = {"schema": names.MAGNETIC_DOUBLE_SECTION_TAG,
            "group": {"symbol": g3["symbol"] + suffix, "hermann_mauguin": g3["hermann_mauguin"] + suffix,
                      "magnetic_type": "III", "image": pointer("magnetic", m),
+                     "symmetry_number": g3["symmetry_number"],
                      "section_of": pointer(names.CATALOGUE if names.CATALOGUE == "magnetic-double" else
                                            "magnetic-double", "2" + m),
                      "normalizer": normalizer, "centralizer": centralizer},

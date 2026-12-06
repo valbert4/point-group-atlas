@@ -2382,6 +2382,10 @@
           ],
           "type": "object"
         },
+        "symmetry_number": {
+          "description": "See CONVENTIONS.md section 2.",
+          "type": "integer"
+        },
         "type": {
           "description": "See CONVENTIONS.md section 2.",
           "type": "string"
@@ -2421,6 +2425,7 @@
         "rotation_subgroup",
         "schoenflies",
         "schur_multiplier",
+        "symmetry_number",
         "type"
       ],
       "type": "object"
@@ -2514,6 +2519,249 @@
         "hilbert_series",
         "polynomial_ring",
         "polynomials"
+      ],
+      "type": "object"
+    },
+    "level_couplings": {
+      "additionalProperties": false,
+      "description": "See CONVENTIONS.md section 13.4.",
+      "properties": {
+        "file": {
+          "description": "See CONVENTIONS.md section 13.4.",
+          "type": "string"
+        },
+        "levels": {
+          "description": "See CONVENTIONS.md section 13.4.",
+          "items": {
+            "additionalProperties": false,
+            "description": "See CONVENTIONS.md section 13.4.",
+            "properties": {
+              "dimension": {
+                "description": "See CONVENTIONS.md section 13.4.",
+                "type": "integer"
+              },
+              "level": {
+                "description": "See CONVENTIONS.md section 13.4.",
+                "type": "string"
+              },
+              "operators": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 13.4.",
+                "properties": {
+                  "terms": {
+                    "description": "See CONVENTIONS.md section 13.4.",
+                    "items": {
+                      "additionalProperties": false,
+                      "description": "See CONVENTIONS.md section 13.4.",
+                      "properties": {
+                        "irrep": {
+                          "description": "See CONVENTIONS.md section 13.4.",
+                          "type": "string"
+                        },
+                        "multiplicity": {
+                          "description": "See CONVENTIONS.md section 13.4.",
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "irrep",
+                        "multiplicity"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "terms"
+                ],
+                "type": "object"
+              },
+              "properties": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 13.4.",
+                "properties": {
+                  "dipolar": {
+                    "description": "See CONVENTIONS.md section 13.4.",
+                    "type": "integer"
+                  },
+                  "first_rank_splitting": {
+                    "description": "See CONVENTIONS.md section 13.4.",
+                    "type": "integer"
+                  },
+                  "g_matrix_rank": {
+                    "description": "See CONVENTIONS.md section 13.4.",
+                    "type": "integer"
+                  },
+                  "octupolar": {
+                    "description": "See CONVENTIONS.md section 13.4.",
+                    "type": "integer"
+                  },
+                  "operator_span": {
+                    "description": "See CONVENTIONS.md section 13.4.",
+                    "type": "integer"
+                  },
+                  "splits_first_order": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 13.4.",
+                    "properties": {
+                      "axial": {
+                        "description": "See CONVENTIONS.md section 13.4.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 13.4.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      },
+                      "polar": {
+                        "description": "See CONVENTIONS.md section 13.4.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 13.4.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "required": [],
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "g_matrix_rank",
+                  "operator_span",
+                  "splits_first_order"
+                ],
+                "type": "object"
+              },
+              "rows": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 13.4.",
+                "properties": {
+                  "axial": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 13.4.",
+                    "properties": {
+                      "count": {
+                        "description": "See CONVENTIONS.md section 13.4.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 13.4.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "required": [
+                      "count"
+                    ],
+                    "type": "object"
+                  },
+                  "polar": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 13.4.",
+                    "properties": {
+                      "count": {
+                        "description": "See CONVENTIONS.md section 13.4.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 13.4.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "required": [
+                      "count"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "axial",
+                  "polar"
+                ],
+                "type": "object"
+              },
+              "series": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 13.4.",
+                "properties": {
+                  "axial": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 13.4.",
+                    "properties": {
+                      "denominator": {
+                        "description": "See CONVENTIONS.md section 13.4.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 13.4.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      },
+                      "numerator": {
+                        "description": "See CONVENTIONS.md section 13.4.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 13.4.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "required": [
+                      "denominator",
+                      "numerator"
+                    ],
+                    "type": "object"
+                  },
+                  "polar": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 13.4.",
+                    "properties": {
+                      "denominator": {
+                        "description": "See CONVENTIONS.md section 13.4.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 13.4.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      },
+                      "numerator": {
+                        "description": "See CONVENTIONS.md section 13.4.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 13.4.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "required": [
+                      "denominator",
+                      "numerator"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "axial",
+                  "polar"
+                ],
+                "type": "object"
+              }
+            },
+            "required": [
+              "dimension",
+              "level",
+              "operators",
+              "properties",
+              "rows",
+              "series"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "file",
+        "levels"
       ],
       "type": "object"
     },
@@ -5400,6 +5648,122 @@
         "nodes"
       ],
       "type": "object"
+    },
+    "vector_series": {
+      "description": "See CONVENTIONS.md section 13.4.",
+      "items": {
+        "additionalProperties": false,
+        "description": "See CONVENTIONS.md section 13.4.",
+        "properties": {
+          "bivariate": {
+            "description": "See CONVENTIONS.md section 13.4.",
+            "items": {
+              "additionalProperties": false,
+              "description": "See CONVENTIONS.md section 13.4.",
+              "properties": {
+                "counts": {
+                  "additionalProperties": {
+                    "description": "See CONVENTIONS.md section 13.4.",
+                    "type": "integer"
+                  },
+                  "description": "See CONVENTIONS.md section 13.4.",
+                  "type": "object"
+                },
+                "vectors": {
+                  "description": "See CONVENTIONS.md section 13.4.",
+                  "items": {
+                    "description": "See CONVENTIONS.md section 13.4.",
+                    "type": "string"
+                  },
+                  "type": "array"
+                }
+              },
+              "required": [
+                "counts",
+                "vectors"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "level": {
+            "description": "See CONVENTIONS.md section 13.4.",
+            "type": "string"
+          },
+          "series": {
+            "additionalProperties": false,
+            "description": "See CONVENTIONS.md section 13.4.",
+            "properties": {
+              "axial": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 13.4.",
+                "properties": {
+                  "denominator": {
+                    "description": "See CONVENTIONS.md section 13.4.",
+                    "items": {
+                      "description": "See CONVENTIONS.md section 13.4.",
+                      "type": "integer"
+                    },
+                    "type": "array"
+                  },
+                  "numerator": {
+                    "description": "See CONVENTIONS.md section 13.4.",
+                    "items": {
+                      "description": "See CONVENTIONS.md section 13.4.",
+                      "type": "integer"
+                    },
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "denominator",
+                  "numerator"
+                ],
+                "type": "object"
+              },
+              "polar": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 13.4.",
+                "properties": {
+                  "denominator": {
+                    "description": "See CONVENTIONS.md section 13.4.",
+                    "items": {
+                      "description": "See CONVENTIONS.md section 13.4.",
+                      "type": "integer"
+                    },
+                    "type": "array"
+                  },
+                  "numerator": {
+                    "description": "See CONVENTIONS.md section 13.4.",
+                    "items": {
+                      "description": "See CONVENTIONS.md section 13.4.",
+                      "type": "integer"
+                    },
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "denominator",
+                  "numerator"
+                ],
+                "type": "object"
+              }
+            },
+            "required": [
+              "axial",
+              "polar"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "bivariate",
+          "level",
+          "series"
+        ],
+        "type": "object"
+      },
+      "type": "array"
     }
   },
   "required": [
@@ -5411,13 +5775,15 @@
     "fusion",
     "group",
     "invariants",
+    "level_couplings",
     "orbifold",
     "permutation_representations",
     "schema",
     "subduction_basis",
     "subduction_embeddings",
     "subduction_o3",
-    "subgroup_lattice"
+    "subgroup_lattice",
+    "vector_series"
   ],
   "title": "Point Group Atlas finite point-group record",
   "type": "object"

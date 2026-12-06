@@ -1184,7 +1184,8 @@ o3m = <|
     "node" -> "n48",
     "normalizer" -> <|"index" -> 4, "symbol" -> "D_24h1'"|>,
     "preimage" -> "magnetic-double/2D12h-C12v#",
-    "symbol" -> "D_12h(C_12v)"
+    "symbol" -> "D_12h(C_12v)",
+    "symmetry_number" -> "rotation/D12h#/group/symmetry_number"
   |>,
   "invariants" -> <|
     "bases" -> "rotation/D12h#/subduction_basis",

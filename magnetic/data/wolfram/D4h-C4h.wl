@@ -827,7 +827,8 @@ o3m = <|
     "node" -> "n20",
     "normalizer" -> <|"index" -> 4, "symbol" -> "D_8h1'"|>,
     "preimage" -> "magnetic-double/2D4h-C4h#",
-    "symbol" -> "D_4h(C_4h)"
+    "symbol" -> "D_4h(C_4h)",
+    "symmetry_number" -> "rotation/D4h#/group/symmetry_number"
   |>,
   "invariants" -> <|
     "bases" -> "rotation/D4h#/subduction_basis",

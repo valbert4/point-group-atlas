@@ -812,7 +812,8 @@ o3m = <|
     "magnetic_type" -> "II",
     "normalizer" -> <|"index" -> 4, "symbol" -> "D_22h1'"|>,
     "preimage" -> "magnetic-double/2D11-1p#",
-    "symbol" -> "D_111'"
+    "symbol" -> "D_111'",
+    "symmetry_number" -> "rotation/D11#/group/symmetry_number"
   |>,
   "invariants" -> <|
     "bases" -> "rotation/D11#/subduction_basis",

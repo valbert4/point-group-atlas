@@ -590,7 +590,8 @@ o3md := rec(
       ("index") := rec( ("reason") := "continuous-group", ("value") := fail ),
       ("symbol") := "2D_infh1'"
     ),
-    ("symbol") := "2C_5h(C_5)"
+    ("symbol") := "2C_5h(C_5)",
+    ("symmetry_number") := "rotation/C5h#/group/symmetry_number"
   ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2C5h-C5.json.gz",

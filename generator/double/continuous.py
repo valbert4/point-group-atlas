@@ -691,6 +691,8 @@ def group_block(base):
     return {
         "symbol": symbol(stem),
         "cover_of": rot(base),
+        # the symmetry number of the image, by pointer (section 20.4)
+        "symmetry_number": rot(base, "/group/symmetry_number"),
         "abstract_type": g["abstract"],
         "order": _null("continuous-group"),
         "gap_smallgroup_id": _null("continuous-group"),

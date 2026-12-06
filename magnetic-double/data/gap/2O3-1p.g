@@ -2826,7 +2826,8 @@ o3md := rec(
     ("hermann_mauguin") := "^dinfinfm1'",
     ("magnetic_type") := "II",
     ("normalizer") := rec( ("index") := 1, ("symbol") := "Pin^-(3)1'" ),
-    ("symbol") := "Pin^-(3)1'"
+    ("symbol") := "Pin^-(3)1'",
+    ("symmetry_number") := "rotation/O3#/group/symmetry_number"
   ),
   ("level_couplings") := rec(
     ("condition_grammar") := [ "always", "K even", "K odd", "K <= 2j", "K > 2j" ],

@@ -18,8 +18,8 @@ number). The irreps are irreducible over ℂ. Over ℝ, the two irreps of a comp
 
 The record of each finite group and the files that it names hold these contents, by part of its document:
 
-- The group: elements, conjugacy classes, the center and the commutator subgroup, and a fundamental domain of the
-  orientations G\O(3) with the volumes of G and of the domain.
+- The group: elements, conjugacy classes, the center and the commutator subgroup, the rotational symmetry number,
+  and a fundamental domain of the orientations G\O(3) with the volumes of G and of the domain.
 - Representations: characters, irrep matrices, fusion rules and Clebsch–Gordan coefficients.
 - Subgroups: the subgroup lattice with the normalizer and the centralizer of each subgroup, subduction to
   subgroups with the branching intertwiners, and the coset representatives for induction.
@@ -34,7 +34,8 @@ The record of each finite group and the files that it names hold these contents,
   - the table of marks.
 - Angular momentum: subduction from O(3) and symmetry-adapted bases.
 - Tensors: Cartesian tensors (among them the elastic stiffness, piezoelectric and photoelastic tensors, the
-  third-harmonic susceptibilities and the gyration tensors) and the invariant polynomials.
+  third-harmonic susceptibilities and the gyration tensors), the couplings of each level and of the spins 1 and 2 to
+  polar and axial quantities up to rank 4, and the invariant polynomials.
 - Vibrational and electronic levels: for each degenerate level, the subduction from U(N), the vibrational
   overtones and the electronic terms.
 
@@ -49,7 +50,8 @@ The record of each continuous group and the files that it names hold these conte
   and centralizers. The record of O(3) holds every other point group in the same way, and both hold the rules of
   the subduction to their subgroups, with the generating functions of the multiplicities for every N.
 - Angular momentum: subduction from O(3) and symmetry-adapted bases.
-- Tensors: Cartesian tensors and the invariant polynomials.
+- Tensors: Cartesian tensors, the couplings of the levels of its families, with rules for every index, and the
+  invariant polynomials.
 - Vibrational and electronic levels: the degenerate levels, as for a finite group.
 
 One more lattice holds the O(3)-conjugacy classes of the point groups.
@@ -70,6 +72,7 @@ it.
 | `rotation/data/point_groups.json` | the lattice of the O(3)-conjugacy classes of the point groups |
 | `rotation/data/symmetry_adapted_bases/<G>/J000.json.gz` … `J010.json.gz` | symmetry-adapted bases, J = 0, 1, …, 10, of T, Th, Td, O, Oh, I, Ih |
 | `rotation/data/subduction_unitary/<G>/<irrep id>.json.gz`, `rotation/data/subduction_unitary/SO3/f.json.gz` | the states of the levels of dimension 4 and 5 of I and Ih, and of the terms of the f shell of SO(3) and O(3), that their records name (`subduction_unitary`) |
+| `rotation/data/level_couplings/<G>.json.gz` | the coupling tensors of the levels of each group, whose counts, series and properties its record holds (`level_couplings`) |
 | `rotation/schema/` | JSON Schemas of the finite and the continuous records, of the other files of the folder and of `index.json` |
 | `index.json` | the size and SHA-256 digest of each file of the records, of each volume's conventions, lattice and record schemas, and of the README, the references and the license, and the records that each record names |
 
@@ -110,7 +113,8 @@ The record of each preimage and the files that it names hold these contents, by 
 - Spinors and tensors: the spin–orbitals of the s, p, d and f shells, and its invariant polynomials (the binary
   forms in the spin kets with their relation and semi-invariants). The record also holds the Molien series of its
   spinor irreps and levels. The invariant polynomials of 2O and 2I also include the generators for the spinor
-  irreps of dimension 4 and 6, and those of 2Td, 2Oh and 2Ih name them.
+  irreps of dimension 4 and 6, and those of 2Td, 2Oh and 2Ih name them. The record also holds the couplings of
+  each spinor level and of the spins 1/2 and 3/2 to polar and axial quantities up to rank 4.
 - Electronic levels: the spin–orbit levels of its terms and the jj configurations of its spinor levels.
 
 The record of a section holds its lift bits, its identification and its lattice.
@@ -128,8 +132,9 @@ its document:
   SU2 and Pinminus3 hold their closed subgroups with their normalizers and centralizers, and the rules of the
   restriction to them.
 - Angular momentum: the subduction from Pin⁻(3) and the symmetry-adapted bases at half-integer J.
-- Spinors and tensors: its spin–orbitals and its invariant binary forms in the spin kets. The spin–orbitals of
-  SU2 are those of the s, p, d and f shells in the jj form, the states |l j m⟩ (the spinor spherical harmonics).
+- Spinors and tensors: its spin–orbitals, its invariant binary forms in the spin kets and the couplings of the
+  levels of its spinor families, with rules for every index. The spin–orbitals of SU2 are those of the s, p, d and
+  f shells in the jj form, the states |l j m⟩ (the spinor spherical harmonics).
 - Electronic levels: the spin–orbit levels of its terms and the jj configurations of its spinor levels.
 
 ### Files of volume II
@@ -143,6 +148,7 @@ The files of the double point groups are in the folder `double/`.
 | `double/data/double_groups.json` | the lattice of the 112 Pin⁻(3)-conjugacy classes of the double point groups |
 | `double/data/clebsch_gordan/SU2/<NN>.json` | the Clebsch–Gordan coefficients of SU(2) with a half-integer factor, one file for each NN = 2J_1 in two digits (00 to 19) |
 | `double/data/symmetry_adapted_bases/<2G>/2J001.json.gz` … `2J021.json.gz` | symmetry-adapted bases, 2J = 1, 3, …, 21, of 2T, 2Th, 2Td, 2O, 2Oh, 2I, 2Ih |
+| `double/data/level_couplings/<2G>.json.gz` | the coupling tensors of the spinor levels of each preimage, whose counts, series and properties its record holds (`level_couplings`) |
 | `double/schema/` | JSON Schemas of the preimages, the sections and the continuous preimages, and of the other files of the folder |
 
 The bases for 2J = 23, 25, …, 121 are not in the repository. They are attached to the release `double-bases` as
@@ -428,6 +434,9 @@ With `--catalogue double` the stages write in `double/`:
 - `records`: all 116 records and `double/data/double_groups.json` (about an hour, most of it 2Ih and 2I).
 - `store [--jobs N] [--twoJ 1-121]`: the bases of the exceptional preimages (2J ≤ 21 in about 6 min).
 - `formats`, `pdf` and `schema`: as above.
+
+The couplings of a level of volume I read the records of volume II, so on a clean tree the stage `records` stops at
+them: run `records --catalogue double` after it, then `records` again.
 
 The stage `volume --catalogue double` writes `point-group-atlas-double.pdf`, with the conventions of the point
 groups before those of the double point groups and a contents without figures. Its groups come as on the site:

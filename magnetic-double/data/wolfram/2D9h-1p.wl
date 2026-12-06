@@ -4510,7 +4510,8 @@ o3md = <|
     "hermann_mauguin" -> "^d-18m21'",
     "magnetic_type" -> "II",
     "normalizer" -> <|"index" -> 2, "symbol" -> "2D_18h1'"|>,
-    "symbol" -> "2D_9h1'"
+    "symbol" -> "2D_9h1'",
+    "symmetry_number" -> "rotation/D9h#/group/symmetry_number"
   |>,
   "level_couplings" -> <|
     "file" -> "data/level_couplings/2D9h-1p.json.gz",

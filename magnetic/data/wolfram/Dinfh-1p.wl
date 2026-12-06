@@ -1022,7 +1022,8 @@ o3m = <|
     "magnetic_type" -> "II",
     "normalizer" -> <|"index" -> 1, "symbol" -> "D_infh1'"|>,
     "preimage" -> "magnetic-double/2Dinfh-1p#",
-    "symbol" -> "D_infh1'"
+    "symbol" -> "D_infh1'",
+    "symmetry_number" -> "rotation/Dinfh#/group/symmetry_number"
   |>,
   "invariants" -> <|
     "bases" -> "rotation/Dinfh#/subduction_basis",

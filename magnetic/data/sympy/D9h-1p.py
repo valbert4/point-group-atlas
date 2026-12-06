@@ -2102,7 +2102,8 @@ o3m = {
         'magnetic_type': 'II',
         'normalizer': {'index': 2, 'symbol': "D_18h1'"},
         'preimage': 'magnetic-double/2D9h-1p#',
-        'symbol': "D_9h1'"
+        'symbol': "D_9h1'",
+        'symmetry_number': 'rotation/D9h#/group/symmetry_number'
     },
     'invariants': {
         'bases': 'rotation/D9h#/subduction_basis',

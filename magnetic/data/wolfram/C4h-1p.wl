@@ -607,7 +607,8 @@ o3m = <|
       "symbol" -> "D_infh1'"
     |>,
     "preimage" -> "magnetic-double/2C4h-1p#",
-    "symbol" -> "C_4h1'"
+    "symbol" -> "C_4h1'",
+    "symmetry_number" -> "rotation/C4h#/group/symmetry_number"
   |>,
   "invariants" -> <|
     "bases" -> "rotation/C4h#/subduction_basis",

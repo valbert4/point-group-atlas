@@ -4115,7 +4115,8 @@ o3m := rec(
     ("normalizer") := rec( ("index") := 2, ("symbol") := "O(3)1'" ),
     ("preimage") := "magnetic-double/2O3-SO3#",
     ("subgroup") := "rotation/O3#/subgroup_classes/continuous/5",
-    ("symbol") := "O(3)(SO(3))"
+    ("symbol") := "O(3)(SO(3))",
+    ("symmetry_number") := "rotation/O3#/group/symmetry_number"
   ),
   ("invariants") := rec(
     ("bases") := "rotation/O3#/subduction_basis",

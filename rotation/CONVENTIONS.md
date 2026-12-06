@@ -349,6 +349,10 @@ are entries of REFERENCES.pdf. Every other field follows from the record by the 
   ```
 - `type`: `"I"` if $`\mathsf{G} \subset \mathsf{SO(3)}`$, `"II"` if $`\mathsfit{i} \in \mathsf{G}`$ and `"III"` otherwise.
 - `order`: $`\lvert \mathsf{G}\rvert`$, or null `continuous-group` for a continuous group.
+- `symmetry_number`: the rotational symmetry number $`\sigma`$, the number of indistinguishable positions into which
+  rigid rotations turn a molecule of symmetry $`\mathsf{G}`$ [Her45, chapter V, section 1]. For a finite group it is the
+  order of $`\mathsf{G} \cap \mathsf{SO(3)}`$. It is 1 for $`\mathsf{C_{\infty v}}`$ and 2 for $`\mathsf{D_{\infty h}}`$ [Her45, Table 140],
+  and the null `not-in-source` for the other continuous groups, for which the cited work gives no value.
 - `family`: `{"name": F, "N": N}` for an axial group, or null `not-defined-for-family` for the exceptional and
   continuous groups. The name gives $`F`$ (one of `Cn`, `Cnh`, `Cnv`, `Dn`, `Dnh`, `Dnd`, `S2n`) and $`N`$. For
   $`\mathsf{S_{2\mathnormal{N}}}`$, $`N`$ is half the subscript (`S4` is `{"name": "S2n", "N": 2}`).
@@ -965,6 +969,54 @@ and names the irreps of $`\mathsf{K}`$ as here, except `U` for $`\mathrm{\script
 [Gri61, Table A 7]. Its $`\mathsf{K}`$ and $`\mathsf{K_{h}}`$ differ from those of `alternative_names` (section 2.2), the
 symbols of $`\mathsf{SO(3)}`$ and $`\mathsf{O(3)}`$.
 
+### 6.7 Planar molecules
+
+The labels $`\mathrm{\scriptsize B}_1`$ and $`\mathrm{\scriptsize B}_2`$ of $`\mathsf{C_{2v}}`$, and $`\mathrm{\scriptsize B}_1`$, $`\mathrm{\scriptsize B}_2`$ and $`\mathrm{\scriptsize B}_3`$ of $`\mathsf{D_{2}}`$ and
+$`\mathsf{D_{2h}}`$, follow from a convention on the directions of the axes [WDC55, section X-8]. In the frame of section 3 the
+binary axis of $`\mathsf{C_{2v}}`$ is the $`z`$ axis, and $`\mathrm{\scriptsize B}_1`$ is symmetric under $`\mathsfit{\sigma_{v}}(0)`$, the mirror in the $`xz`$ plane
+(section 6.1). A planar molecule of symmetry $`\mathsf{C_{2v}}`$ thus gives these labels to its species antisymmetric
+under the binary rotation:
+
+- In the $`yz`$ plane, with $`x`$ perpendicular to it as in [Her66, chapter I, section 3]: $`\mathrm{\scriptsize B}_2`$ in the plane and $`\mathrm{\scriptsize B}_1`$ out of
+  it. This placement follows the international recommendations of 1955 [Her66, chapter I, section 2].
+- In the $`xz`$ plane, as in [Her45, chapter II, section 3]: $`\mathrm{\scriptsize B}_1`$ in the plane and $`\mathrm{\scriptsize B}_2`$ out of it.
+
+The two placements exchange $`\mathrm{\scriptsize B}_1`$ and $`\mathrm{\scriptsize B}_2`$. The labels $`\mathrm{\scriptsize B}_1`$, $`\mathrm{\scriptsize B}_2`$ and $`\mathrm{\scriptsize B}_3`$ of $`\mathsf{D_{2}}`$ and
+$`\mathsf{D_{2h}}`$ have $`\chi = +1`$ on the binary rotations about $`z`$, $`y`$ and $`x`$ (section 6.3). A planar molecule of
+symmetry $`\mathsf{D_{2h}}`$ with $`x`$ perpendicular to its plane, the axes of 1955 in [Her66, chapter V, section 8], thus
+has its translation perpendicular to the plane in $`\mathrm{\scriptsize B}_{3\mathrm{u}}`$. With $`z`$ perpendicular to the plane, as in
+[Her45, chapter II, section 3], that translation is in $`\mathrm{\scriptsize B}_{1\mathrm{u}}`$. A change of placement that exchanges $`x`$ and $`z`$ exchanges
+$`\mathrm{\scriptsize B}_1`$ and $`\mathrm{\scriptsize B}_3`$ in the labels of both parities.
+
+### 6.8 The numbering of vibrations
+
+The work [Her45, chapter III, section 3] numbers the normal vibrations of a molecule $`\nu_1`$, $`\nu_2`$, $`\dots`$ by
+species, in the order of the species in its Tables 12 to 30. Within a species the numbers run from the highest frequency down, and the
+perpendicular vibration of a linear molecule of three atoms is $`\nu_2`$ in every case. These tables write F for $`\mathrm{\scriptsize T}`$,
+and $`\mathrm{\scriptsize E}`$ for the irrep over $`\mathbb{R}`$ of a complex pair (section 6.4). Their order of the species is the
+record's irrep order (section 6.2), except in the groups of this table, which gives both orders in the labels of the
+records:
+
+| group | order of [Her45] | record's order |
+|---|---|---|
+| $`\mathsf{C_{2h}}`$ | $`\mathrm{\scriptsize A}_{\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{\mathrm{u}}`$ | $`\mathrm{\scriptsize A}_{\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{\mathrm{u}}`$ |
+| $`\mathsf{C_{3h}}`$ | $`\mathrm{\scriptsize A}'`$, $`\mathrm{\scriptsize A}''`$, $`\mathrm{\scriptsize E}'`$, $`\mathrm{\scriptsize E}''`$ | $`\mathrm{\scriptsize A}'`$, $`\mathrm{\scriptsize E}'`$, $`\mathrm{\scriptsize A}''`$, $`\mathrm{\scriptsize E}''`$ |
+| $`\mathsf{C_{4h}}`$ | $`\mathrm{\scriptsize A}_{\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{\mathrm{g}}`$, $`\mathrm{\scriptsize E}_{\mathrm{u}}`$ | $`\mathrm{\scriptsize A}_{\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{\mathrm{g}}`$, $`\mathrm{\scriptsize E}_{\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{\mathrm{u}}`$ |
+| $`\mathsf{C_{6h}}`$ | $`\mathrm{\scriptsize A}_{\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize E}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize E}_{2\mathrm{u}}`$ | $`\mathrm{\scriptsize A}_{\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{\mathrm{g}}`$, $`\mathrm{\scriptsize E}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize E}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{2\mathrm{u}}`$ |
+| $`\mathsf{S_{6}}`$ | $`\mathrm{\scriptsize A}_{\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{\mathrm{g}}`$ | $`\mathrm{\scriptsize A}_{\mathrm{g}}`$, $`\mathrm{\scriptsize E}_{\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{\mathrm{u}}`$ |
+| $`\mathsf{D_{2h}}`$ | $`\mathrm{\scriptsize A}_{\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{2\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{3\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{3\mathrm{u}}`$ | $`\mathrm{\scriptsize A}_{\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{3\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{2\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{3\mathrm{u}}`$ |
+| $`\mathsf{D_{3d}}`$ | $`\mathrm{\scriptsize A}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize A}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{2\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{\mathrm{g}}`$, $`\mathrm{\scriptsize E}_{\mathrm{u}}`$ | $`\mathrm{\scriptsize A}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize E}_{\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize A}_{2\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{\mathrm{u}}`$ |
+| $`\mathsf{D_{3h}}`$ | $`\mathrm{\scriptsize A}_1'`$, $`\mathrm{\scriptsize A}_1''`$, $`\mathrm{\scriptsize A}_2'`$, $`\mathrm{\scriptsize A}_2''`$, $`\mathrm{\scriptsize E}'`$, $`\mathrm{\scriptsize E}''`$ | $`\mathrm{\scriptsize A}_1'`$, $`\mathrm{\scriptsize A}_2'`$, $`\mathrm{\scriptsize E}'`$, $`\mathrm{\scriptsize A}_1''`$, $`\mathrm{\scriptsize A}_2''`$, $`\mathrm{\scriptsize E}''`$ |
+| $`\mathsf{D_{4h}}`$ | $`\mathrm{\scriptsize A}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize A}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{2\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{2\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{\mathrm{g}}`$, $`\mathrm{\scriptsize E}_{\mathrm{u}}`$ | $`\mathrm{\scriptsize A}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize E}_{\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize A}_{2\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{2\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{\mathrm{u}}`$ |
+| $`\mathsf{D_{5h}}`$ | $`\mathrm{\scriptsize A}_1'`$, $`\mathrm{\scriptsize A}_1''`$, $`\mathrm{\scriptsize A}_2'`$, $`\mathrm{\scriptsize A}_2''`$, $`\mathrm{\scriptsize E}_1'`$, $`\mathrm{\scriptsize E}_1''`$, $`\mathrm{\scriptsize E}_2'`$, $`\mathrm{\scriptsize E}_2''`$ | $`\mathrm{\scriptsize A}_1'`$, $`\mathrm{\scriptsize A}_2'`$, $`\mathrm{\scriptsize E}_1'`$, $`\mathrm{\scriptsize E}_2'`$, $`\mathrm{\scriptsize A}_1''`$, $`\mathrm{\scriptsize A}_2''`$, $`\mathrm{\scriptsize E}_1''`$, $`\mathrm{\scriptsize E}_2''`$ |
+| $`\mathsf{D_{6h}}`$ | $`\mathrm{\scriptsize A}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize A}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{2\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{2\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize E}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize E}_{2\mathrm{u}}`$ | $`\mathrm{\scriptsize A}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize B}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize E}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize E}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize A}_{2\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize B}_{2\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{2\mathrm{u}}`$ |
+| $`\mathsf{O_{h}}`$ | $`\mathrm{\scriptsize A}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize A}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{2\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{\mathrm{g}}`$, $`\mathrm{\scriptsize E}_{\mathrm{u}}`$, $`\mathrm{\scriptsize T}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize T}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize T}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize T}_{2\mathrm{u}}`$ | $`\mathrm{\scriptsize A}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize E}_{\mathrm{g}}`$, $`\mathrm{\scriptsize T}_{1\mathrm{g}}`$, $`\mathrm{\scriptsize T}_{2\mathrm{g}}`$, $`\mathrm{\scriptsize A}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize A}_{2\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{\mathrm{u}}`$, $`\mathrm{\scriptsize T}_{1\mathrm{u}}`$, $`\mathrm{\scriptsize T}_{2\mathrm{u}}`$ |
+| $`\mathsf{D_{\infty h}}`$ | $`\Sigma_{\mathrm{g}}^{+}`$, $`\Sigma_{\mathrm{u}}^{+}`$, $`\Sigma_{\mathrm{g}}^{-}`$, $`\Sigma_{\mathrm{u}}^{-}`$, $`\Pi_{\mathrm{g}}`$, $`\Pi_{\mathrm{u}}`$, $`\dots`$ (section 16) | $`\Sigma_{\mathrm{g}}^{+}`$, $`\Sigma_{\mathrm{g}}^{-}`$, $`\Pi_{\mathrm{g}}`$, $`\dots`$, $`\Sigma_{\mathrm{u}}^{-}`$, $`\Sigma_{\mathrm{u}}^{+}`$, $`\Pi_{\mathrm{u}}`$, $`\dots`$ |
+
+In $`\mathsf{S_{6}}`$ the tables write $`\mathrm{\scriptsize B}_{\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{1\mathrm{u}}`$ and $`\mathrm{\scriptsize E}_{2\mathrm{g}}`$ for $`\mathrm{\scriptsize A}_{\mathrm{u}}`$, $`\mathrm{\scriptsize E}_{\mathrm{u}}`$ and
+$`\mathrm{\scriptsize E}_{\mathrm{g}}`$. In $`\mathsf{D_{\infty h}}`$ the families of the record carry these Greek aliases, and the
+members of $`\mathrm{\scriptsize E}_{n,\mathrm{g}}`$ and $`\mathrm{\scriptsize E}_{n,\mathrm{u}}`$ follow the order of their index.
+
 ## 7. Reality of irreps
 
 The field `frobenius_schur` is the Frobenius–Schur indicator $`\nu_{\mathrm{FS}} = \lvert \mathsf{G}\rvert^{-1} \sum_{\mathsfit{g}} \chi(\mathsfit{g}^2)`$, computed with `power_map` and the
@@ -1064,8 +1116,8 @@ An absent datum is the structured null `{"reason": R, "value": null}`, with `rea
   - `closed_form.abelian_part`, `abelian_index` and `self_conjugacy_condition` of $`\mathsf{SO(3)}`$ and $`\mathsf{O(3)}`$.
   - `crystal_family`, `crystal_system` and `lattices` of a group that is not crystallographic.
   - the `theta` of an orbit space that is a point (section 17.8).
-- `not-in-source`: `altmann_T`, `conway_smith` and `orbifold` of a group, and `bethe` and `bilbao` of an irrep of a group,
-  when not tabulated in the cited work.
+- `not-in-source`: `altmann_T`, `conway_smith`, `orbifold` and `symmetry_number` of a group, and `bethe` and `bilbao` of an
+  irrep of a group, when not tabulated in the cited work.
 - `one-class-under-the-rotations`: the `hands` of a figure whose copies the rotations of the group keep in one
   class (section 12.6).
 - `outside-the-catalogue`: the record of a group that no catalogue holds, such as an image of axial order above 12
@@ -1963,6 +2015,62 @@ Each changes $`J`$ by 0 or $`\pm 1`$, never from 0 to 0, and the electric dipole
 electric dipole moment thus changes the $`J`$ of one electron, whose parity is $`(-1)^J`$, by $`\pm 1`$. In $`\mathsf{C_{\infty v}}`$ it carries
 $`\Sigma^+`$ along $`z`$ and $`\Pi`$ across it (section 16), $`\Sigma_{\mathrm{u}}^+`$ and $`\Pi_{\mathrm{u}}`$ in $`\mathsf{D_{\infty h}}`$, so it never joins $`\Sigma^+`$ to $`\Sigma^-`$.
 
+### 13.4 Couplings of a level
+
+A level of $`\mathsf{G}`$ is an irrep of $`\mathsf{G}`$ of any dimension, or the restriction to $`\mathsf{G}`$ of $`D^{(J,p)}`$
+(section 11) with $`p = +1`$ and $`J = 1`$ or 2. A coupling of a level to a quantity of rank $`J`$ is the invariant
+Hermitian operator of section 35.2, in a group without antiunitary elements. The four kinds of quantity of
+section 35.1 then merge in pairs. A quantity of rank $`J`$ is polar, of parity $`(-1)^{J}`$ like the electric and the
+magnetic toroidal kinds, or axial, of parity $`-(-1)^{J}`$ like the electric toroidal and the magnetic kinds. The count
+of a kind and a rank is the number of linearly independent couplings, a sum of characters over the elements of
+$`\mathsf{G}`$. Let the corepresentation of the level in the group of magnetic type II over $`\mathsf{G}`$ (section 30.1)
+have the case (a) (section 32.1). Each count is then the sum of the counts of the two merged kinds in the record of
+that group.
+
+The couplings inherit the copies of the record, as in magnetic type II without time reversal. They run over the
+irreps $`\Gamma`$ of $`\mathsf{G}`$ over $`\mathbb{R}`$ (section 6.4) in irrep order, then over the copies of $`\Gamma`$ in the
+operators, then over its copies in the quantity. The labels `via` (the id of $`\Gamma`$, or of the first irrep of a
+complex pair), `kappa_op` and `kappa_q` name them. A copy of $`\Gamma`$ in the operators on a level is a copy of
+$`\Gamma`$ in the product of the level and its conjugate irrep (section 10.3), the level itself when it is not complex.
+Each column of the copy is read as a matrix, the partners of the level down its rows. It is then multiplied on the
+right by the conjugate transpose of the block of the product into the trivial irrep, times $`\sqrt{d}`$. A copy of
+$`\Gamma`$ in the quantity is a block of section 14 at $`J`$, at the parity $`-(-1)^{J}`$ the block of section 35.2.
+
+Two copies give the sum $`X = \sum_\mu A_\mu \otimes B_\mu^\dagger`$ over the partners of $`\Gamma`$, or of the first
+irrep of a complex pair, where $`A_\mu`$ and $`B_\mu`$ are the partners of the two copies. The couplings are
+$`X + X^\dagger`$ (`xi` 1) and then $`\mathrm{i}(X - X^\dagger)`$ (`xi` i), each kept when it is independent of the
+couplings before it. For a real $`\Gamma`$ the two are proportional, so the first one other than 0 is kept, the sum
+times the phase that makes it Hermitian. On a restriction the copies in the operators are the blocks at the ranks
+0 to $`2J`$ applied to the unit tensor operators of section 35.2. Their `kappa_op` follows the order of the rank, then
+that of the blocks.
+
+The record and its file `data/level_couplings/<G>.json.gz` hold the fields of section 35.2 without those of time
+reversal, with the kinds `polar` and `axial` in place of the four. The file's `schema` is
+`"point-group-atlas/level-couplings/1"`. A level has `level`, the id of an irrep or
+`"D(1)"` and `"D(2)"`, and `dimension`, `operators`, `rows`, `series` and `properties`. Its `operators` gives in
+`terms` the irreps of $`\mathsf{G}`$ over $`\mathbb{R}`$ in the Hermitian operators on the level. A coupling has `copy`,
+`via`, `kappa_op`, `kappa_q`, `xi` and `c`. The field `properties` has these fields:
+
+- `operator_span`, `g_matrix_rank`: the numbers of section 35.2 for the couplings of axial rank 1.
+- `dipolar`, `octupolar` (a level of dimension 2): the numbers of section 35.2 for the couplings of axial ranks 1 and
+  3.
+- `splits_first_order`: for each kind that splits the level, its ranks up to 2 with more couplings than the
+  multiplicity of the trivial irrep in the quantity.
+- `first_rank_splitting`: the least rank at which a quantity of either kind splits the level, absent for none up to
+  rank 12.
+
+The field `vector_series` lists for each level the series in a polar and in an axial vector (`polar`, `axial`). It
+also lists the counts in two vectors for the pairs `polar` and `polar`, `polar` and `axial`, `axial` and `axial`, as
+in section 35.2.
+
+A document sets in its section Couplings of a level the counts, `operator_span`, `g_matrix_rank`, `splits_first_order`
+and `first_rank_splitting` of each level of dimension at least 2 and of each restriction. A level of dimension 1
+couples to a quantity only through the identity. Its count at rank $`J`$ is thus the multiplicity $`b_\Gamma(J, p)`$
+(section 11) of the trivial irrep $`\Gamma`$, with $`p = (-1)^{J}`$ for a polar and $`p = -(-1)^{J}`$ for an axial
+quantity.
+
+Continuous groups. The fields of a record of a continuous group follow section 16.2.
+
 ## 14. Symmetry-adapted bases
 
 The kets $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$ are the spherical harmonics, with the action of section 4: the inversion acts as $`(-1)^J`$, and an
@@ -2623,6 +2731,35 @@ of $`\Lambda`$ is that of the product of $`\Lambda`$ and the determinant charact
 restrictions of the members $`N \le 12`$ for $`J \le 40`$ at both parities and the irreps of the blocks of
 their bases.
 
+### 16.2 Couplings of a level
+
+The couplings of a level of a continuous group are those of section 13.4, with the rules and the members of
+section 37.8. A level is a member of a family, the irrep of the family at one index, and in an axial group the
+restrictions of $`D^{(1,+)}`$ and $`D^{(2,+)}`$ are levels too. In $`\mathsf{SO(3)}`$ and $`\mathsf{O(3)}`$ these restrictions are members of
+the family $`D^{(J)}`$. Every count is a Haar integral over the class space.
+
+A rule gives the count of the members of a family for each of the two kinds at every index and rank, in the grammar of
+section 37.8. Each rule agrees with the Haar integrals at every rank up to 16 and every index up to 12 above the least.
+The record holds the fields of a level of section 13.4 for each member of index at most 4, or of $`J \le 4`$ in
+$`\mathsf{SO(3)}`$ and $`\mathsf{O(3)}`$, and for each restriction. Its file holds their couplings at the ranks up to 4.
+
+The copy rules are those of section 13.4. On a member $`\mathrm{\scriptsize E}_n`$ of dimension 2, the copies in the operators
+are the copies of $`\mathrm{\scriptsize A}_1`$, $`\mathrm{\scriptsize A}_2`$ and $`\mathrm{\scriptsize E}_{2n}`$ in the family law of
+$`\mathrm{\scriptsize E}_n \otimes \mathrm{\scriptsize E}_n`$ (section 10.5) at the index of the member. A member of dimension 1 has the identity
+alone. On a member of $`D^{(J)}`$, the copy in the operators of the irrep of a rank is the unit tensor operator of that
+rank, and the kets form its copy in the quantity. A copy in the quantity on a member of an axial group is a block of
+section 14.1 at the parity of the quantity (rule 6).
+
+The field `level_couplings` of a continuous record has the fields `file`, `symbols`, `condition_grammar`, `families` and
+`levels` of section 37.8, with the kinds of section 13.4. A family has `family`, `index`, `from` and `rules`, and a
+member has `level`, `index` and `alias` as in section 37.8 and the other fields of a level of section 13.4. The series
+have the form of section 37.8, and `vector_series` lists those of section 13.4 for each level, with `level` and
+`index`. In the file the label `via` of a coupling names $`\Gamma`$ by its `irrep` and its `index`, an exact rational
+string, in place of the `corepresentation` of section 37.8.
+
+A document sets in its section Couplings of a level the rules of the families with a member of dimension 2 or more,
+one line for each family and kind. It sets the table of section 13.4 for these members and for the restrictions.
+
 ## 17. Fundamental domains
 
 The field `fundamental_domain` gives a fundamental domain of the orientations of a molecule with symmetry
@@ -3019,6 +3156,7 @@ license. For each record it also lists the records that the record names.
 | path | content |
 |---|---|
 | `data/json/<G>.json` | the record of each of the 98 groups |
+| `data/level_couplings/<G>.json.gz` | the couplings of the levels of each group (sections 13.4 and 16.2) |
 | `data/gap/<G>.g`, `data/wolfram/<G>.wl`, `data/sympy/<G>.py` | the record as a GAP record, a Wolfram Language association, a Python dict of SymPy values |
 | `data/latex/<G>.tex`, `data/pdf/<G>.pdf` | the record typeset |
 | `data/pdf/numbers.json` | `documents`: for each document, the number that its PDF prints for each label `s:<key>` (a section) and `e:<key>` (a numbered display) |
@@ -3027,12 +3165,12 @@ license. For each record it also lists the records that the record names.
 | `data/symmetry_adapted_bases/<G>/J000.json.gz` … `J060.json.gz` | the bases of $`\mathsf{T}`$, $`\mathsf{T_{h}}`$, $`\mathsf{T_{d}}`$, $`\mathsf{O}`$, $`\mathsf{O_{h}}`$, $`\mathsf{I}`$, $`\mathsf{I_{h}}`$ (sections 14.2, 14.3); $`J \le 10`$ in the repository |
 | `data/subduction_unitary/<G>/<irrep id>.json.gz` | the states of the levels of dimension 4 and 5, the $`\mathrm{\scriptsize G}`$ and $`\mathrm{\scriptsize H}`$ of $`\mathsf{I}`$ and $`\mathsf{I_{h}}`$ (section 19) |
 | `data/subduction_unitary/SO3/f.json.gz` | the states of the terms of the f shell, of $`\mathsf{SO(3)}`$ and $`\mathsf{O(3)}`$ (section 19) |
-| `schema/<format>.schema.json` | JSON Schemas, each derived from all the files of its format: `group` and `group-continuous` (the records), `point-group-lattice`, `symmetry-adapted-basis`, `level-states`, `shell-states`, `pdf-numbers`, and `index` (the repository's `index.json`) |
+| `schema/<format>.schema.json` | JSON Schemas, each derived from all the files of its format: `group` and `group-continuous` (the records), `level-couplings`, `point-group-lattice`, `symmetry-adapted-basis`, `level-states`, `shell-states`, `pdf-numbers`, and `index` (the repository's `index.json`) |
 
 Every JSON document under `data/` holds its format in `schema`: `"point-group-atlas/group/1"`,
-`"point-group-atlas/group-continuous/1"`, `"point-group-atlas/point-group-lattice/1"`,
-`"point-group-atlas/symmetry-adapted-basis/1"`, `"point-group-atlas/level-states/1"`,
-`"point-group-atlas/shell-states/1"`, `"point-group-atlas/pdf-numbers/1"`.
+`"point-group-atlas/group-continuous/1"`, `"point-group-atlas/level-couplings/1"`,
+`"point-group-atlas/point-group-lattice/1"`, `"point-group-atlas/symmetry-adapted-basis/1"`,
+`"point-group-atlas/level-states/1"`, `"point-group-atlas/shell-states/1"`, `"point-group-atlas/pdf-numbers/1"`.
 
 JSON is written as `json.dumps(obj, indent=2, sort_keys=True, ensure_ascii=True)` plus one newline: keys
 sorted, two-space indent, ASCII (the `∞` of `schoenflies_unicode` is the escape `\u221e`), LF line endings. A
@@ -3569,6 +3707,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\alpha`$ | the first Euler angle | 4 |
 | $`\mathsf{Alt_{\mathnormal{n}}}`$ | the alternating group of degree $`n`$ | 2 |
 | angle | the interior angle of the region at a vertex | 0.1 |
+| axial | the couplings of a level to an axial quantity at the ranks 0 to 4, by their number | 13.4 |
 | $`\mathrm{\scriptsize B}`$ | a one-dimensional irrep of an axial group with $`\chi(\mathsfit{g}_p) = -1`$, except for the small-$`N`$ renames | 6 |
 | basis | a basis of an isotypic component | 0.1 |
 | $`\beta`$ | the second Euler angle | 4 |
@@ -3671,10 +3810,12 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathcal{F}`$ | a fundamental domain of $`\mathsf{G}\backslash\mathsf{O(3)}`$, one element of every coset $`\mathsf{G}\mathsfit{Q}`$ (more only on its boundary): $`\mathcal{D}`$ or $`\mathcal{D} \cup \mathsfit{i}\,\mathcal{D}`$ | 17 |
 | $`f`$ | a function on space | 4 |
 | $`f_1`$ | the rotation-diagonal basis $`\lvert f_1\rangle`$, $`\lvert f_2\rangle`$ of the second factor of a product | 10 |
+| family | a family of irreps with a member of dimension at least 2, in the rules of a continuous group | 16.2 |
 | family | an axial family of groups | 0.1 |
 | family | a family of irreps | 0.1 |
 | $`\texttt{field}`$ | a field name in a formula, standing for the value of the field | 0.1 |
 | figure | the figure of a class of subgroups: a point, a line, a spin, a spinning arrow, a helix, a segment, a polygon or a polyhedron | 0.1 |
+| first | the least rank at which a quantity splits a level | 13.4 |
 | $`f_{\kappa,m}`$ | a harmonic on $`\mathsf{G}\backslash\mathsf{O(3)}`$: the function of column $`m`$ of the vector of the copy $`\kappa`$ at $`J`$ of the trivial irrep or of the determinant character, or of the partner $`\mu`$ of a block of another irrep | 17.5 |
 | $`F_m`$ | the weight $`(J + m)!\,(J - m)!`$ of the ket $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$ | 14 |
 | function | a real solid harmonic of degree 0 to 3, or a component $`\mathrm{R}_x`$, $`\mathrm{R}_y`$, $`\mathrm{R}_z`$ of an axial vector | 0.1 |
@@ -3682,6 +3823,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathrm{\scriptsize G}`$ | a four-dimensional irrep | 6 |
 | $`\mathsf{G}'`$ | the commutator subgroup $`[\mathsf{G}, \mathsf{G}]`$, generated by the commutators | 2 |
 | $`\mathsfit{g}`$ | an element of the group | 0.1 |
+| $`\mathnormal{g}`$ | the letter of the $`\mathnormal{g}`$ span and the $`\mathnormal{g}`$ rank of a level, as in its $`\mathnormal{g}`$-matrix | 13.4 |
 | $`\mathsfit{g}'`$ | a second element | 0.1 |
 | $`\mathsfit{g}^{k}`$ | the $`k`$-th power of $`\mathsfit{g}`$ | 0.1 |
 | $`\mathsfit{g}^{-1}`$ | the inverse of $`\mathsfit{g}`$ | 0.1 |
@@ -3690,6 +3832,8 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\Gamma_1, \Gamma_2`$ | the two factors of a product of irreps | 10 |
 | $`\mathsfit{g}_j`$ | the representative of the left coset $`\mathsfit{g}_j\mathsf{H}'`$, its element of least index | 12 |
 | $`\mathsfit{g}_p`$ | the principal generator, the operation about $`z`$ with the least positive turn $`1/N_p`$ | 6 |
+| $`\mathnormal{g}`$ rank | the $`\mathnormal{g}`$-matrix rank of a level, the rank of a generic combination of its couplings of axial rank 1 | 13.4 |
+| $`\mathnormal{g}`$ span | the operator span of a level, the dimension of the real span of the operators of its couplings of axial rank 1 | 13.4 |
 | $`\mathrm{g}, \mathrm{u}`$ | the parity tags of an irrep label: gerade (even under the inversion $`\mathsfit{i}`$) and ungerade (odd) | 6 |
 | $`\mathsf{H}`$ | a subgroup of $`\mathsf{G}`$: its own record, or the representative of its class | 12 |
 | $`\mathrm{\scriptsize H}`$ | a five-dimensional irrep | 6 |
@@ -3729,6 +3873,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\ker`$ | the kernel of a representation, the elements that it maps to the identity | 0.1 |
 | kernel | the kernel $`\ker\Gamma`$ of an irrep (the normal subgroup of the elements that it maps to the identity), or of a permutation representation (the normal subgroup of the elements that fix every point) | 0.1 |
 | $`\mathsf{K_{h}}`$ | the orthogonal group (with $`\mathsf{O(3)}`$) | 2 |
+| kind | the kind of a quantity, polar or axial, in the rules of a continuous group | 16.2 |
 | $`L`$ | the period in the family index $`n`$ of the restrictions to a finite subgroup | 16 |
 | $`\mathsf{L}(2N, 1)`$ | the lens space $`\mathsf{L}(2N, 1)`$, the space $`\mathsf{C_{\mathnormal{N}}}\backslash\mathsf{SO(3)}`$ | 17 |
 | $`\ell`$ | the first parameter of a two-dimensional irrep of an axial group, the power of $`x \mp \mathrm{i}y`$ | 9 |
@@ -3737,6 +3882,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\Lambda_m`$ | the irrep, or sum of two, of a subgroup on the ket $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$ or the pair $`\bigl\lvert{}^{J}_{\,\pm m}\bigr\rangle`$ | 16 |
 | $`\Lambda^{n}`$ | the exterior power of a representation: $`n`$ fermions in one level, $`\mathbb{S}_{[1^{n}]}`$ | 19 |
 | $`\operatorname{lcm}`$ | the least common multiple | 0.1 |
+| level | a level of the group: an irrep of dimension at least 2, or the restriction of $`D^{(J,p)}`$ | 13.4 |
 | level | a level of the group: a real irrep of dimension $`N \ge 2`$ | 0.1 |
 | lowest parent, complement | the copy of an irrep that the rule of $`\mathsf{SO(3)}`$ parentage selects, and its orthogonal complement | 0.1 |
 | $`M`$ | the $`z`$ component of a coupled ket | 10 |
@@ -3786,6 +3932,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\Pi_{\mathrm{g}}`$ | a Greek alias of an irrep of $`\mathsf{D_{\infty h}}`$ (with $`\mathrm{\scriptsize E}_{1\mathrm{g}}`$) | 16 |
 | $`P_{ij}`$ | the entry in row $`i`$ and column $`j`$ of $`P(\mathsfit{g})`$ | 9 |
 | $`\Pi_{\mathrm{u}}`$ | a Greek alias of an irrep of $`\mathsf{D_{\infty h}}`$ (with $`\mathrm{\scriptsize E}_{1\mathrm{u}}`$) | 16 |
+| polar | the couplings of a level to a polar quantity at the ranks 0 to 4, by their number | 13.4 |
 | polynomial | the polynomial in $`x`$, $`y`$, $`z`$ of a function or of an invariant | 0.1 |
 | $`\psi`$ | the azimuth of an element of an atom of the class space, $`\mathsfit{\sigma_v}(\psi)`$ or $`\mathsfit{C_2'}(\psi)`$ | 0.2 |
 | $`\mathsfit{Q}`$ | an element of $`\mathsf{O(3)}`$, the placement of a molecule, with $`\mathsf{G}\mathsfit{Q}`$ its coset | 17 |
@@ -3807,6 +3954,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`r_m`$ | the stored value $`F_m/\mathrm{tot}`$ in the amplitude $`e_m\sqrt{r_m}`$ of a ket | 14 |
 | role | whether an invariant polynomial is a primary or a secondary invariant | 0.1 |
 | $`\mathbb{R}\mathsf{P}^{2}`$ | the real projective plane, the lines through the origin | 17 |
+| rule | the number of couplings of each member of a family to a quantity of a kind at every index and rank, by its conditions | 16.2 |
 | $`\mathsfit{R_{\mathbf{v}}}(\omega)`$ | the rotation by $`\omega`$ about the axis $`\mathbf{v}`$, counterclockwise as seen from its tip ($`\mathsfit{R_z}`$ and $`\mathsfit{R_y}`$ for $`\mathbf{v}`$ along $`z`$ and $`y`$), or the element with matrix $`P(\mathsfit{R_{\mathbf{v}}}(\omega))`$ | 4 |
 | $`S`$ | the intertwiner from a parent block to an irrep of a derived record, $`w_\mu = \sum_\nu S_{\nu,\mu} v_\nu`$ | 14 |
 | $`\mathrm{S}`$ | a spectroscopic letter of an irrep of $`\mathsf{SO(3)}`$ or $`\mathsf{O(3)}`$: S, P, D, F, $`\dots`$ for $`J = 0, 1, 2, 3, \dots`$ | 16 |
@@ -3838,6 +3986,7 @@ This index lists the common notation of the documents and selected symbols of th
 | size | the number of the directions of the orbit of a stratum | 0.1 |
 | $`\mathsfit{S_{\mathnormal{n}}^{\mathnormal{k}}}`$ | the rotoreflection: $`\mathsfit{C_{\mathnormal{n}}^{\mathnormal{k}}}`$ and the reflection in the plane normal to its axis ($`k`$ odd) | 5 |
 | $`\mathsf{SO(3)}`$ | the group of all rotations, with $`\mathsf{SO(2)}`$ the rotations about one axis and $`\mathsf{SO(\mathnormal{N})}`$ the rotations of $`N`$ dimensions | 3 |
+| splits | the kinds and the ranks up to 2 that split a level in first order, each kind by its name and its ranks | 13.4 |
 | stabilizer | the stabilizer of the directions of a stratum | 0.1 |
 | stratum | a stratum of the orbifold: the cone points, the corners and the arcs of the mirror edge, and the generic points | 0.1 |
 | $`\mathsf{SU(2)}`$ | the unitary $`2\times2`$ matrices of determinant 1, the double cover of $`\mathsf{SO(3)}`$ | 19 |

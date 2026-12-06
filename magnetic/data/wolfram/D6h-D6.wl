@@ -545,7 +545,8 @@ o3m = <|
     "node" -> "n24",
     "normalizer" -> <|"index" -> 4, "symbol" -> "D_12h1'"|>,
     "preimage" -> "magnetic-double/2D6h-D6#",
-    "symbol" -> "D_6h(D_6)"
+    "symbol" -> "D_6h(D_6)",
+    "symmetry_number" -> "rotation/D6h#/group/symmetry_number"
   |>,
   "invariants" -> <|
     "bases" -> "rotation/D6h#/subduction_basis",

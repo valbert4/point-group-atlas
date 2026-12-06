@@ -153,7 +153,9 @@ def record(stem):
         # the node of H whose primes give the symbol of the class (section 30.2)
         node, hm_symbol = class_node(G, h)
         M = CR.Magnetic(g, h, node)
-    grp = {"magnetic_type": "II" if M.grey else "III", "G": rot(g)}
+    grp = {"magnetic_type": "II" if M.grey else "III", "G": rot(g),
+           # the symmetry number of G, by pointer (section 30.4)
+           "symmetry_number": rot(g, "/group/symmetry_number")}
     if M.grey:
         grp["symbol"] = G.group["schoenflies"] + "1'"
         grp["hermann_mauguin"] = G.group["hermann_mauguin"] + "1'"

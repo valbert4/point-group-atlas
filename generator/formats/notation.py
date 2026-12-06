@@ -2048,9 +2048,62 @@ def _widened(rec):
 
 LEVELS = tuple(_widened(r) for r in LEVELS)
 
+# ---------------------------------------------------------------- the couplings of a level
+# The heads of the table of the section Couplings of a level of volumes I and II (sections 13.4 and 16.2, 26.5 and
+# 29.7) and the letter of its g numbers.
+COUPLINGS = (
+    H("head.couplings.level", "head", "level",
+      r"a level of the group: an irrep of dimension at least 2, or the restriction of $\irrJp{J}{p}$", "level",
+      defined=("part:level_couplings", "conv:13.4")),
+    H("head.couplings.polar", "head", "polar",
+      "the couplings of a level to a polar quantity at the ranks 0 to 4, by their number", "polar",
+      defined=("part:level_couplings", "conv:13.4")),
+    H("head.couplings.axial", "head", "axial",
+      "the couplings of a level to an axial quantity at the ranks 0 to 4, by their number", "axial",
+      defined=("part:level_couplings", "conv:13.4")),
+    H("head.couplings.span", "head", r"$\mathnormal{g}$ span",
+      "the operator span of a level, the dimension of the real span of the operators of its couplings of axial "
+      "rank 1", "span", defined=("part:level_couplings", "conv:13.4")),
+    H("head.couplings.rank", "head", r"$\mathnormal{g}$ rank",
+      r"the $\mathnormal{g}$-matrix rank of a level, the rank of a generic combination of its couplings of axial "
+      r"rank 1", "rank", defined=("part:level_couplings", "conv:13.4")),
+    S("index.couplings.g", "index", r"\mathnormal{g}",
+      r"the letter of the $\mathnormal{g}$ span and the $\mathnormal{g}$ rank of a level, as in its "
+      r"$\mathnormal{g}$-matrix", r"\mathnormal{g}", scope=("*|level_couplings|",),
+      defined=("part:level_couplings", "conv:13.4"), index=True),
+    H("head.couplings.splits", "head", "splits",
+      "the kinds and the ranks up to 2 that split a level in first order, each kind by its name and its ranks",
+      "splits", defined=("part:level_couplings", "conv:13.4")),
+    H("head.couplings.first", "head", "first", "the least rank at which a quantity splits a level", "first",
+      defined=("part:level_couplings", "conv:13.4")),
+    H("head.couplings.family", "head", "family",
+      "a family of irreps with a member of dimension at least 2, in the rules of a continuous group", "family",
+      defined=("part:level_couplings", "conv:16.2")),
+    H("head.couplings.kind", "head", "kind",
+      "the kind of a quantity, polar or axial, in the rules of a continuous group", "kind",
+      defined=("part:level_couplings", "conv:16.2")),
+    S("local.couplings.sum", "local", "X",
+      "the sum of the products of the partners of two copies of an irrep, in the couplings of a level", "X",
+      r"X^{\dagger}", scope="conventions|conv:13|", defined="conv:13.4"),
+    S("local.couplings.partners", "local", r"A_\mu, B_\mu",
+      "the partners of the copies of an irrep in the operators on a level and in a quantity", r"A_{*}", r"B_{*}",
+      r"B_{*}^{\dagger}", scope="conventions|conv:13|", defined="conv:13.4"),
+    S("local.symmetry.number", "local", r"\sigma", "the rotational symmetry number of a group", r"\sigma",
+      scope="conventions|conv:2|", defined="conv:2"),
+    S("local.vibration.number", "local", r"\nu_1", "a normal vibration of a molecule, by its number", r"\nu_{#}",
+      scope="conventions|conv:6|", defined="conv:6"),
+    S("index.couplings.rank", "index", "K",
+      "the rank of a quantity in the rules of the couplings of a level of a spherical group, whose families have "
+      "the index $J$", "K", scope=("SO3,O3,SU2,Pinminus3|level_couplings|",),
+      defined=("part:level_couplings", "conv:16.2")),
+    H("head.couplings.rule", "head", "rule",
+      "the number of couplings of each member of a family to a quantity of a kind at every index and rank, by its "
+      "conditions", "rule", defined=("part:level_couplings", "conv:16.2")),
+)
+
 RECORDS = (COMMAND_RECORDS + COMMON + GROUPS + ELEMENTS + IRREPS + PRODUCTS + ANGULAR + TENSORS
            + WRAPPED + CONVENTIONS_LETTERS + MEANINGS + DUMMIES + CONVENTIONS_MORE + HEADS
-           + DOMAINS + LEVELS)
+           + DOMAINS + LEVELS + COUPLINGS)
 
 
 # ---------------------------------------------------------------- the derived fields

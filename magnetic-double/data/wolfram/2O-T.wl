@@ -802,7 +802,8 @@ o3md = <|
     "magnetic_type" -> "III",
     "node" -> "n11",
     "normalizer" -> <|"index" -> 4, "symbol" -> "2O_h1'"|>,
-    "symbol" -> "2O(T)"
+    "symbol" -> "2O(T)",
+    "symmetry_number" -> "rotation/O#/group/symmetry_number"
   |>,
   "level_couplings" -> <|
     "file" -> "data/level_couplings/2O-T.json.gz",

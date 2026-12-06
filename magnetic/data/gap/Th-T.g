@@ -315,7 +315,8 @@ o3m := rec(
     ("node") := "n10",
     ("normalizer") := rec( ("index") := 4, ("symbol") := "O_h1'" ),
     ("preimage") := "magnetic-double/2Th-T#",
-    ("symbol") := "T_h(T)"
+    ("symbol") := "T_h(T)",
+    ("symmetry_number") := "rotation/Th#/group/symmetry_number"
   ),
   ("invariants") := rec(
     ("bases") := "rotation/Th#/subduction_basis",

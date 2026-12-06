@@ -782,7 +782,8 @@ o3m = <|
       "symbol" -> "D_infh1'"
     |>,
     "preimage" -> "magnetic-double/2C11-1p#",
-    "symbol" -> "C_111'"
+    "symbol" -> "C_111'",
+    "symmetry_number" -> "rotation/C11#/group/symmetry_number"
   |>,
   "invariants" -> <|
     "bases" -> "rotation/C11#/subduction_basis",

@@ -1195,7 +1195,8 @@ o3md = <|
       "index" -> <|"reason" -> "continuous-group", "value" -> Null|>,
       "symbol" -> "2D_infh1'"
     |>,
-    "symbol" -> "2S_16(C_8)"
+    "symbol" -> "2S_16(C_8)",
+    "symmetry_number" -> "rotation/S16#/group/symmetry_number"
   |>,
   "level_couplings" -> <|
     "file" -> "data/level_couplings/2S16-C8.json.gz",

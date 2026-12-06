@@ -504,7 +504,8 @@ o3m = {
         'magnetic_type': 'II',
         'normalizer': {'index': 4, 'symbol': "D_12h1'"},
         'preimage': 'magnetic-double/2C6v-1p#',
-        'symbol': "C_6v1'"
+        'symbol': "C_6v1'",
+        'symmetry_number': 'rotation/C6v#/group/symmetry_number'
     },
     'invariants': {
         'bases': 'rotation/C6v#/subduction_basis',

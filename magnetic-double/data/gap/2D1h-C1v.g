@@ -185,7 +185,8 @@ o3md := rec(
     ("magnetic_type") := "III",
     ("node") := "n03",
     ("normalizer") := rec( ("index") := 4, ("symbol") := "2D_2h1'" ),
-    ("symbol") := "2D_1h(C_1v)"
+    ("symbol") := "2D_1h(C_1v)",
+    ("symmetry_number") := "rotation/D1h#/group/symmetry_number"
   ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2D1h-C1v.json.gz",

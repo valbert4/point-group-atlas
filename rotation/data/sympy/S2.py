@@ -945,6 +945,7 @@ o3t = {
         'rotation_subgroup': 'C_1',
         'schoenflies': 'S_2',
         'schur_multiplier': {'invariants': [], 'order': 1, 'other_classes': 0, 'spinor_class': 'trivial'},
+        'symmetry_number': 1,
         'type': 'II'
     },
     'invariants': {
@@ -972,6 +973,68 @@ o3t = {
                 'primary': False
             },
             {'degree': 2, 'generator': True, 'poly': {'0,1,1': Rational(1,1)}, 'primary': False}
+        ]
+    },
+    'level_couplings': {
+        'file': 'data/level_couplings/S2.json.gz',
+        'levels': [
+            {
+                'dimension': 1,
+                'level': 'Ag',
+                'operators': {'terms': [{'irrep': 'Ag', 'multiplicity': 1}]},
+                'properties': {'g_matrix_rank': 1, 'operator_span': 1, 'splits_first_order': {}},
+                'rows': {'axial': {'count': [0, 3, 0, 7, 0]}, 'polar': {'count': [1, 0, 5, 0, 9]}},
+                'series': {
+                    'axial': {'denominator': [2, 2], 'numerator': [0, 3, 0, 1]},
+                    'polar': {'denominator': [2, 2], 'numerator': [1, 0, 3]}
+                }
+            },
+            {
+                'dimension': 1,
+                'level': 'Au',
+                'operators': {'terms': [{'irrep': 'Ag', 'multiplicity': 1}]},
+                'properties': {'g_matrix_rank': 1, 'operator_span': 1, 'splits_first_order': {}},
+                'rows': {'axial': {'count': [0, 3, 0, 7, 0]}, 'polar': {'count': [1, 0, 5, 0, 9]}},
+                'series': {
+                    'axial': {'denominator': [2, 2], 'numerator': [0, 3, 0, 1]},
+                    'polar': {'denominator': [2, 2], 'numerator': [1, 0, 3]}
+                }
+            },
+            {
+                'dimension': 3,
+                'level': 'D(1)',
+                'operators': {'terms': [{'irrep': 'Ag', 'multiplicity': 9}]},
+                'properties': {
+                    'first_rank_splitting': 0,
+                    'g_matrix_rank': 3,
+                    'operator_span': 9,
+                    'splits_first_order': {'axial': [1], 'polar': [0, 2]}
+                },
+                'rows': {'axial': {'count': [0, 27, 0, 63, 0]}, 'polar': {'count': [9, 0, 45, 0, 81]}},
+                'series': {
+                    'axial': {'denominator': [2, 2], 'numerator': [0, 27, 0, 9]},
+                    'polar': {'denominator': [2, 2], 'numerator': [9, 0, 27]}
+                }
+            },
+            {
+                'dimension': 5,
+                'level': 'D(2)',
+                'operators': {'terms': [{'irrep': 'Ag', 'multiplicity': 25}]},
+                'properties': {
+                    'first_rank_splitting': 0,
+                    'g_matrix_rank': 3,
+                    'operator_span': 25,
+                    'splits_first_order': {'axial': [1], 'polar': [0, 2]}
+                },
+                'rows': {
+                    'axial': {'count': [0, 75, 0, 175, 0]},
+                    'polar': {'count': [25, 0, 125, 0, 225]}
+                },
+                'series': {
+                    'axial': {'denominator': [2, 2], 'numerator': [0, 75, 0, 25]},
+                    'polar': {'denominator': [2, 2], 'numerator': [25, 0, 75]}
+                }
+            }
         ]
     },
     'orbifold': {
@@ -3424,5 +3487,91 @@ o3t = {
                 'order': 2
             }
         ]
-    }
+    },
+    'vector_series': [
+        {
+            'bivariate': [
+                {
+                    'counts': {'1,1': 9, '1,2': 0, '1,3': 30, '2,1': 0, '2,2': 36, '3,1': 30},
+                    'vectors': ['polar', 'polar']
+                },
+                {
+                    'counts': {'1,1': 0, '1,2': 0, '1,3': 0, '2,1': 18, '2,2': 36, '3,1': 0},
+                    'vectors': ['polar', 'axial']
+                },
+                {
+                    'counts': {'1,1': 9, '1,2': 18, '1,3': 30, '2,1': 18, '2,2': 36, '3,1': 30},
+                    'vectors': ['axial', 'axial']
+                }
+            ],
+            'level': 'Ag',
+            'series': {
+                'axial': {'denominator': [1, 1, 1], 'numerator': [1]},
+                'polar': {'denominator': [2, 2, 2], 'numerator': [1, 0, 3]}
+            }
+        },
+        {
+            'bivariate': [
+                {
+                    'counts': {'1,1': 9, '1,2': 0, '1,3': 30, '2,1': 0, '2,2': 36, '3,1': 30},
+                    'vectors': ['polar', 'polar']
+                },
+                {
+                    'counts': {'1,1': 0, '1,2': 0, '1,3': 0, '2,1': 18, '2,2': 36, '3,1': 0},
+                    'vectors': ['polar', 'axial']
+                },
+                {
+                    'counts': {'1,1': 9, '1,2': 18, '1,3': 30, '2,1': 18, '2,2': 36, '3,1': 30},
+                    'vectors': ['axial', 'axial']
+                }
+            ],
+            'level': 'Au',
+            'series': {
+                'axial': {'denominator': [1, 1, 1], 'numerator': [1]},
+                'polar': {'denominator': [2, 2, 2], 'numerator': [1, 0, 3]}
+            }
+        },
+        {
+            'bivariate': [
+                {
+                    'counts': {'1,1': 81, '1,2': 0, '1,3': 270, '2,1': 0, '2,2': 324, '3,1': 270},
+                    'vectors': ['polar', 'polar']
+                },
+                {
+                    'counts': {'1,1': 0, '1,2': 0, '1,3': 0, '2,1': 162, '2,2': 324, '3,1': 0},
+                    'vectors': ['polar', 'axial']
+                },
+                {
+                    'counts': {'1,1': 81, '1,2': 162, '1,3': 270, '2,1': 162, '2,2': 324, '3,1': 270},
+                    'vectors': ['axial', 'axial']
+                }
+            ],
+            'level': 'D(1)',
+            'series': {
+                'axial': {'denominator': [1, 1, 1], 'numerator': [9]},
+                'polar': {'denominator': [2, 2, 2], 'numerator': [9, 0, 27]}
+            }
+        },
+        {
+            'bivariate': [
+                {
+                    'counts': {'1,1': 225, '1,2': 0, '1,3': 750, '2,1': 0, '2,2': 900, '3,1': 750},
+                    'vectors': ['polar', 'polar']
+                },
+                {
+                    'counts': {'1,1': 0, '1,2': 0, '1,3': 0, '2,1': 450, '2,2': 900, '3,1': 0},
+                    'vectors': ['polar', 'axial']
+                },
+                {
+                    'counts': {'1,1': 225, '1,2': 450, '1,3': 750, '2,1': 450, '2,2': 900, '3,1': 750},
+                    'vectors': ['axial', 'axial']
+                }
+            ],
+            'level': 'D(2)',
+            'series': {
+                'axial': {'denominator': [1, 1, 1], 'numerator': [25]},
+                'polar': {'denominator': [2, 2, 2], 'numerator': [25, 0, 75]}
+            }
+        }
+    ]
 }

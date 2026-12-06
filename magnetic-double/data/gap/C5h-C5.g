@@ -15,7 +15,8 @@ o3md := rec(
       ("symbol") := "2C_infh1'"
     ),
     ("section_of") := "magnetic-double/2C5h-C5#",
-    ("symbol") := "C_5h(C_5)"
+    ("symbol") := "C_5h(C_5)",
+    ("symmetry_number") := "rotation/C5h#/group/symmetry_number"
   ),
   ("invariants") := "magnetic/C5h-C5#/invariants",
   ("orbifold") := "magnetic/C5h-C5#/orbifold",

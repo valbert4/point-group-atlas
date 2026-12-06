@@ -2225,7 +2225,8 @@ o3md = <|
     "magnetic_type" -> "III",
     "node" -> "n52",
     "normalizer" -> <|"index" -> 4, "symbol" -> "2D_24h1'"|>,
-    "symbol" -> "2D_12h(D_12)"
+    "symbol" -> "2D_12h(D_12)",
+    "symmetry_number" -> "rotation/D12h#/group/symmetry_number"
   |>,
   "level_couplings" -> <|
     "file" -> "data/level_couplings/2D12h-D12.json.gz",

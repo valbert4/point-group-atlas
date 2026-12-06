@@ -415,7 +415,8 @@ o3md = <|
     "magnetic_type" -> "III",
     "node" -> "n14",
     "normalizer" -> <|"index" -> 4, "symbol" -> "2D_6h1'"|>,
-    "symbol" -> "2D_3d(C_3v)"
+    "symbol" -> "2D_3d(C_3v)",
+    "symmetry_number" -> "rotation/D3d#/group/symmetry_number"
   |>,
   "level_couplings" -> <|
     "file" -> "data/level_couplings/2D3d-C3v.json.gz",

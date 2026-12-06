@@ -172,7 +172,8 @@ o3md = {
         'hermann_mauguin': "^d2221'",
         'magnetic_type': 'II',
         'normalizer': {'index': 12, 'symbol': "2O_h1'"},
-        'symbol': "2D_21'"
+        'symbol': "2D_21'",
+        'symmetry_number': 'rotation/D2#/group/symmetry_number'
     },
     'level_couplings': {
         'file': 'data/level_couplings/2D2-1p.json.gz',

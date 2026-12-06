@@ -765,7 +765,8 @@
       "symbol": "D_4h1'"
     },
     "preimage": "magnetic-double/2D2-C2#",
-    "symbol": "D_2(C_2)"
+    "symbol": "D_2(C_2)",
+    "symmetry_number": "rotation/D2#/group/symmetry_number"
   },
   "invariants": {
     "bases": "rotation/D2#/subduction_basis",

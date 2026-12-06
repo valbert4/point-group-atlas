@@ -2808,7 +2808,8 @@ o3md = {
         'hermann_mauguin': "^dinfinfm1'",
         'magnetic_type': 'II',
         'normalizer': {'index': 1, 'symbol': "Pin^-(3)1'"},
-        'symbol': "Pin^-(3)1'"
+        'symbol': "Pin^-(3)1'",
+        'symmetry_number': 'rotation/O3#/group/symmetry_number'
     },
     'level_couplings': {
         'condition_grammar': ['always', 'K even', 'K odd', 'K <= 2j', 'K > 2j'],

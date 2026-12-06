@@ -2018,7 +2018,8 @@ o3md := rec(
     ("magnetic_type") := "III",
     ("node") := "n14",
     ("normalizer") := rec( ("index") := 4, ("symbol") := "2D_20h1'" ),
-    ("symbol") := "2D_10d(D_10)"
+    ("symbol") := "2D_10d(D_10)",
+    ("symmetry_number") := "rotation/D10d#/group/symmetry_number"
   ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2D10d-D10.json.gz",

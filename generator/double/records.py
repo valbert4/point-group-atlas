@@ -367,7 +367,9 @@ def group_block(C, lat, emb):
     v = PL._view(C)
     # a preimage covers the Rotation group; a section is carried onto it one to one, its image
     out = {"symbol": CORE.schoenflies(C.base, C.kind, C.second),
-           "cover_of" if C.kind == "preimage" else "image": rot(C.base), "order": C.G.order}
+           "cover_of" if C.kind == "preimage" else "image": rot(C.base), "order": C.G.order,
+           # the symmetry number of the image, by pointer (section 20.4)
+           "symmetry_number": rot(C.base, "/group/symmetry_number")}
     if C.kind == "preimage":
         pf = PL.product_form(C, emb)
         ident = identification(C.name)
@@ -504,3 +506,17 @@ def run(args):
         from . import groups_file
         groups_file.write()
         print("wrote", names.relative(names.path("data/double_groups.json")))
+    for stem, base, kind, second in stems_to_build(stems):
+        if kind != "section":
+            attach_level_couplings(stem)
+            print("wrote the couplings of", stem)
+
+
+def attach_level_couplings(stem):
+    """Add level_couplings and vector_series (sections 26.5 and 29.7) to the record of the preimage `stem` as the stage
+    wrote it, and write its gzipped file of couplings; a section has neither."""
+    from ..magnetic import lc_unitary, lc_unitary_continuous
+    rec = serialize.read_json(names.record_path(stem))
+    mod = lc_unitary_continuous if rec["schema"] == names.DOUBLE_CONTINUOUS_TAG else lc_unitary
+    mod.add_to_record("double", stem, rec)
+    serialize.write_json(names.record_path(stem), rec)

@@ -1170,7 +1170,8 @@ o3m := rec(
     ("node") := "n46",
     ("normalizer") := rec( ("index") := 4, ("symbol") := "D_24h1'" ),
     ("preimage") := "magnetic-double/2D12h-D12#",
-    ("symbol") := "D_12h(D_12)"
+    ("symbol") := "D_12h(D_12)",
+    ("symmetry_number") := "rotation/D12h#/group/symmetry_number"
   ),
   ("invariants") := rec(
     ("bases") := "rotation/D12h#/subduction_basis",

@@ -1147,7 +1147,8 @@ o3md = {
         'hermann_mauguin': "^d81'",
         'magnetic_type': 'II',
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "2D_infh1'"},
-        'symbol': "2C_81'"
+        'symbol': "2C_81'",
+        'symmetry_number': 'rotation/C8#/group/symmetry_number'
     },
     'level_couplings': {
         'file': 'data/level_couplings/2C8-1p.json.gz',

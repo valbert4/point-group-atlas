@@ -985,7 +985,8 @@ o3m = {
         'magnetic_type': 'II',
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "D_infh1'"},
         'preimage': 'magnetic-double/2S12-1p#',
-        'symbol': "S_121'"
+        'symbol': "S_121'",
+        'symmetry_number': 'rotation/S12#/group/symmetry_number'
     },
     'invariants': {
         'bases': 'rotation/S12#/subduction_basis',

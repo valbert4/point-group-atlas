@@ -1033,6 +1033,17 @@ def _hk(table, classes, contains_inversion):
 
 
 # ---------------------------------------------------------------- finite records
+def symmetry_number(classes):
+    """The rotational symmetry number sigma of a finite group: the order of G cap SO(3), the number of its proper
+    elements (section 2.2)."""
+    return sum(c["size"] for c in classes if c["det"] == 1)
+
+
+# The symmetry numbers of the continuous groups (section 2.2): 1 and 2 for the linear groups C_infv and D_infh
+# [Her45]; the null not-in-source for the others, which the cited works give none.
+CONTINUOUS_SYMMETRY_NUMBER = {"Cinfv": 1, "Dinfh": 2}
+
+
 def _group_block(name, table, classes, irreps, elements):
     dets = [c["det"] for c in classes]
     contains_inversion = any(c["axis_type"] == "inversion" for c in table["classes"])
@@ -1052,6 +1063,7 @@ def _group_block(name, table, classes, irreps, elements):
                             else HERMANN_MAUGUIN[name]),
         "family": fam if fam else _null("not-defined-for-family"),
         "order": table["order"],
+        "symmetry_number": symmetry_number(classes),
         "type": ("I" if all(d == 1 for d in dets) else "II" if contains_inversion else "III"),
         "hk": _hk(table, classes, contains_inversion) or _null("not-defined-for-family"),
         "abstract_type": abstract_types.abstract_type(ident["gap_smallgroup_id"]),
@@ -1494,6 +1506,7 @@ def continuous_record(name):
         "schoenflies_unicode": schoenflies.replace("inf", "∞"),
         "hermann_mauguin": HERMANN_MAUGUIN[name],
         "order": _null("continuous-group"),
+        "symmetry_number": CONTINUOUS_SYMMETRY_NUMBER.get(name, _null("not-in-source")),
         "type": g.type,
         "rotation_subgroup": g.rotation_part,
         "abstract_type": g.abstract_type,
@@ -1609,4 +1622,17 @@ def run(args):
     if missing:
         print("missing bases files: " + " ".join(missing), file=sys.stderr)
         return 3
+    for name in names.NAMES:
+        attach_level_couplings(name)
     return 0
+
+
+def attach_level_couplings(name):
+    """Add level_couplings and vector_series (sections 13.4 and 16.2) to the record of `name` as the stage wrote it,
+    and write its gzipped file of couplings.  The couplings read the record and, for the SU(2) part of each element,
+    the record of its preimage in the catalogue double, as those of volume III do."""
+    from .magnetic import lc_unitary, lc_unitary_continuous
+    rec = serialize.read_json(names.record_path(name))
+    mod = lc_unitary_continuous if names.kind_of(name) == "continuous" else lc_unitary
+    mod.add_to_record("rotation", name, rec)
+    serialize.write_json(names.record_path(name), rec)

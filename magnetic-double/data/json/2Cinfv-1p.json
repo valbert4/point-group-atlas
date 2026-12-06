@@ -1031,7 +1031,8 @@
       "index": 2,
       "symbol": "2D_infh1'"
     },
-    "symbol": "2C_infv1'"
+    "symbol": "2C_infv1'",
+    "symmetry_number": "rotation/Cinfv#/group/symmetry_number"
   },
   "level_couplings": {
     "condition_grammar": [

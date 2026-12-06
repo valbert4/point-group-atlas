@@ -1009,7 +1009,8 @@ o3md := rec(
       ("index") := rec( ("reason") := "continuous-group", ("value") := fail ),
       ("symbol") := "2D_infh1'"
     ),
-    ("symbol") := "2C_7h(C_7)"
+    ("symbol") := "2C_7h(C_7)",
+    ("symmetry_number") := "rotation/C7h#/group/symmetry_number"
   ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2C7h-C7.json.gz",

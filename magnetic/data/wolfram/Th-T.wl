@@ -297,7 +297,8 @@ o3m = <|
     "node" -> "n10",
     "normalizer" -> <|"index" -> 4, "symbol" -> "O_h1'"|>,
     "preimage" -> "magnetic-double/2Th-T#",
-    "symbol" -> "T_h(T)"
+    "symbol" -> "T_h(T)",
+    "symmetry_number" -> "rotation/Th#/group/symmetry_number"
   |>,
   "invariants" -> <|
     "bases" -> "rotation/Th#/subduction_basis",

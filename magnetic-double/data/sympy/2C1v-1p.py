@@ -166,7 +166,8 @@ o3md = {
         'hermann_mauguin': "^dm1'",
         'magnetic_type': 'II',
         'normalizer': {'index': {'reason': 'continuous-group', 'value': None}, 'symbol': "2D_infh1'"},
-        'symbol': "2C_1v1'"
+        'symbol': "2C_1v1'",
+        'symmetry_number': 'rotation/C1v#/group/symmetry_number'
     },
     'level_couplings': {
         'file': 'data/level_couplings/2C1v-1p.json.gz',

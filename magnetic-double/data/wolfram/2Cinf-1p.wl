@@ -268,7 +268,8 @@ o3md = <|
     "hermann_mauguin" -> "^dinf1'",
     "magnetic_type" -> "II",
     "normalizer" -> <|"index" -> 4, "symbol" -> "2D_infh1'"|>,
-    "symbol" -> "2C_inf1'"
+    "symbol" -> "2C_inf1'",
+    "symmetry_number" -> "rotation/Cinf#/group/symmetry_number"
   |>,
   "level_couplings" -> <|
     "condition_grammar" -> {"always", "J even", "J odd", "J < 2n", "J >= 2n"},

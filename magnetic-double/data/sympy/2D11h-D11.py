@@ -2130,7 +2130,8 @@ o3md = {
         'magnetic_type': 'III',
         'node': 'n08',
         'normalizer': {'index': 4, 'symbol': "2D_22h1'"},
-        'symbol': '2D_11h(D_11)'
+        'symbol': '2D_11h(D_11)',
+        'symmetry_number': 'rotation/D11h#/group/symmetry_number'
     },
     'level_couplings': {
         'file': 'data/level_couplings/2D11h-D11.json.gz',

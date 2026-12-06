@@ -3070,7 +3070,8 @@ o3md = {
         'magnetic_type': 'III',
         'node': 'n08',
         'normalizer': {'index': 8, 'symbol': "2D_20h1'"},
-        'symbol': '2D_10(C_10)'
+        'symbol': '2D_10(C_10)',
+        'symmetry_number': 'rotation/D10#/group/symmetry_number'
     },
     'level_couplings': {
         'file': 'data/level_couplings/2D10-C10.json.gz',

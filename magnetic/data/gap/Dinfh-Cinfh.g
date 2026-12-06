@@ -1236,7 +1236,8 @@ o3m := rec(
     ("normalizer") := rec( ("index") := 2, ("symbol") := "D_infh1'" ),
     ("preimage") := "magnetic-double/2Dinfh-Cinfh#",
     ("subgroup") := "rotation/Dinfh#/subduction_subgroups/continuous/1",
-    ("symbol") := "D_infh(C_infh)"
+    ("symbol") := "D_infh(C_infh)",
+    ("symmetry_number") := "rotation/Dinfh#/group/symmetry_number"
   ),
   ("invariants") := rec(
     ("bases") := "rotation/Dinfh#/subduction_basis",
