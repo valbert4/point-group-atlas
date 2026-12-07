@@ -182,7 +182,10 @@ DROP_UNUSED = (
     'vector.moment', 'operator.coupling', 'operator.quantity.component', 'index.coupling.coefficient',
     'index.coupling.value', 'local.coupling.operator', 'local.coupling.partners', 'local.coupling.rank',
     'operator.real', 'operator.imaginary', 'index.partner.summed', 'matrix.operator', 'matrix.rotation',
-    'index.ketweight',)
+    'index.ketweight',
+    # the polynomials in two vectors and the parity of J of the residues of m, which the sections' documents name by
+    # one line since round 14
+    'head.polynomial', 'local.component.polar', 'local.component.axial', 'head.parity',)
 
 
 def records():

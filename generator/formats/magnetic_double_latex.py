@@ -32,7 +32,6 @@ from ..tables import irrep_symbols
 from . import group as GR
 from . import hasse
 from . import latex as L
-from . import vector_pairs as VP
 from . import magnetic_latex as ML
 from . import representations as R
 from .double_latex import follow, half_frac, record_of, target
@@ -494,133 +493,33 @@ def section_classes(D):
 
 
 def section_corep_irreps(D):
-    """The irreps of H with the corepresentations of M that they form (M's corepresentations, the irreps of H that M
-    names), as volume III's document of M sets them (representations.corepresentation_irreps)."""
+    """The corepresentations of the section, M's (the pointer corepresentations): a line that points to the section
+    Irreducible representations of volume III's document of M, which sets the irreps of H with the corepresentations
+    that they form (representations.corepresentation_irreps), since a table set before prints as a pointer."""
     if not D.section_record:
         return
     D.section("Irreducible representations", "sections 6, 7, 32.1, 32.3, 42.1 and 47")
-    coreps = D.of("corepresentations")
-    irreps = follow(D.M3["unitary_irreps"])
-    symbols = irrep_symbols.entry("rotation", D.Hstem) is not None
-    out = [r"The corepresentations of $%s$ are those of %s (\texttt{corepresentations}, CONVENTIONS.pdf, section 47). "
-           % (D.sym, magnetic_linked(D.M))
-           + r"The covering map carries the unitary elements of $%s$ one to one onto %s, so their irreps are those of $%s$."
-           % (D.sym, L.rotation_linked(D.Hstem), D.Hsym),
-           D.define("irrep.Delta")
-           + r"A row is an irrep $\Lambda$ of $%s$, in the order of %s." % (
-               D.Hsym, ML.rotation_section(D.Hstem, "Irreducible representations")),
-           D.define("index.dimension", "index.frobenius", "head.irrep", "head.reality", "head.conjugate")
-           + r"A row gives its dimension $d$, its Frobenius--Schur indicator $\fsind$, its reality and its complex "
-             r"conjugate (conjugate, a dash for the others), as in that section."]
-    if symbols:
-        out.append(D.define("head.bilbao", "irrep.alias.gamma") + R.symbols_clause("section 6.5"))
-    out.append(D.define("head.case.corep", "head.corep")
-               + r"A row also gives the indicator $\iota$ of $\Lambda$ under the representative $\elt{a}$ "
-                 r"(section~\ref{s:elements}), its case and the corepresentation that contains it (corep), named by its "
-                 r"irreps.")
-    out.append(r"In case (a), $\iota = +1$ and $\Lambda$ alone forms the corepresentation. In case (b), $\iota = -1$ and "
-               r"two copies of $\Lambda$ form it. In case (c), $\iota = 0$ and $\Lambda$ forms it with its partner, "
-               r"another irrep.")
-    D.w(" ".join(out))
-    D.w(R.LOOSE_PAR)
-    rows = [["irrep"] + (list(R.SYMBOL_HEAD_WORDS) if symbols else [])
-            + [r"$d$", r"$\fsind$", "reality", "conjugate", r"$\iota$", "case", "corep"]]
-    of = {}
-    for c in coreps:
-        of[c["irrep"]] = c
-        if c.get("partner"):
-            of[c["partner"]] = c
-    for ir in irreps:
-        nu = ir["frobenius_schur"]
-        c = of[ir["id"]]
-        iota = c["indicator"]
-        rows.append(["$%s$" % L.irrep(ir["display"])]
-                    + (R.symbol_cells(ir) if symbols else [])
-                    + ["%d" % ir["dim"], "$%s$" % (("%+d" % nu) if nu else "0"), REALITY[nu],
-                       "$%s$" % D.irrep_id(ir["conjugate_of"]) if ir["conjugate_of"] is not None else "---",
-                       "$%s$" % (("%+d" % iota) if iota else "0"), R.CASES[c["case"]], "$%s$" % D.corep_label(c)])
-    sep = R.IRREPS_PAIRS_TABCOLSEP
-    D.w(r"{\small\renewcommand{\arraystretch}{%g}\setlength{\tabcolsep}{%gpt}%s"
-        r"\begin{longtable}{@{}l%srrllrll@{}}\toprule"
-        % (R.DETBOX_STRETCH, sep, snake_mark(sep, labels_width(rows, sep)),
-           "l" * len(R.SYMBOL_HEAD_WORDS) if symbols else ""))
-    D.w(" & ".join(rows[0]) + r"\\\midrule\endhead")
-    for row in rows[1:]:
-        D.w(" & ".join(row) + r"\\")
-    D.w(r"\bottomrule\end{longtable}}")
+    # the pointer read, so that the web stage notes the field in the section's Data line
+    D.of("corepresentations")
+    D.w(r"The corepresentations of $%s$ are those of %s, in the section Irreducible representations of its document "
+        r"(\texttt{corepresentations}, CONVENTIONS.pdf, section 47). " % (D.sym, magnetic_linked(D.M))
+        + r"The covering map carries the unitary elements of $%s$ one to one onto %s, so their irreps are those of $%s$."
+        % (D.sym, L.rotation_linked(D.Hstem), D.Hsym))
 
 
 def section_corep_characters(D):
-    """The corepresentation table of the section: M's (the pointer corepresentation_table), its rows the corepresentations
-    of M, its columns the merged classes of H read on the unitary elements of the section over them, with the residues of
-    m of the rows of non-real character as volume III's document of M sets them (representations.corepresentation_table)."""
+    """The corepresentation table of the section, M's (the pointer corepresentation_table): a line that points to the
+    section Corepresentation table of volume III's document of M (representations.corepresentation_table), which sets
+    its rows, the corepresentations of M, on the merged classes of H, read on the unitary elements of the section over
+    them, since a table set before prints as a pointer.  The second class of sections over M marks its own symbol, b,
+    in the corner of the table, which the line leaves out."""
     if not D.section_record:
         return
-    table = D.of("corepresentation_table")
-    coreps = D.of("corepresentations")
+    # the pointer read, so that the web stage notes the field in the section's Data line
+    D.of("corepresentation_table")
     D.section("Corepresentation table", "sections 5, 32.3, 33 and 47")
-    of = {}
-    for c in coreps:
-        of[c["irrep"]] = c
-    D.w(r"The table is that of %s (\texttt{corepresentation\symbol{95}\allowbreak table}). A row is a corepresentation of "
-        r"$%s$, named "
-        r"by its irreps (section~\ref{s:irreps}). A column is a merged class of $%s$, the union of a class and of its image "
-        r"under $h \mapsto \elt{a} h^{-1} \elt{a}^{-1}$, read on the unitary elements of $%s$ over it. The entry of a row "
-        r"is the character of its corepresentation on the class, the sum of the characters of its irreps." % (
-            magnetic_linked(D.M), D.sym, D.Hsym, D.sym))
-    residues, modulus, apart = section_corep_residues(D, table)
-    if residues:
-        D.w(D.define("head.parity")
-            + r"The listed residues are the $m \bmod %d$ of the kets of the irreps of a row whose character is not real (a "
-              r"dash for the other rows). These residues follow %s. " % (
-                  modulus, ML.rotation_section(D.Hstem, r"Multiplicities and allowed $m$"))
-            + R.exchange_sentence("two rows with complex-conjugate characters",
-                                  ", and these residues distinguish them" if apart else ""))
-    D.w(CONSTANTS)
-    columns = table["classes"]
-    rows = [of[row[0]] for row in table["rows"]]
-    heads = [r" \cup ".join(r"\cls{%s}" % D.hclass[i] for i in col) for col in columns]
-    cells = [[D.val(x) for x in chars] for chars in table["characters"]]
-    widths = [max(max(L.visible(r[j]) for r in cells), L.visible(heads[j]) + R.MERGED_EXTRA * (len(columns[j]) - 1))
-              + 3 for j in range(len(columns))]
-    m_heads = [r"$m \bmod %d$, $J$ even" % modulus, r"$J$ odd"] if residues else []
-    m_cells = [[R.residues_text(residues[c["irrep"]][0]), R.residues_text(residues[c["irrep"]][1])]
-               if c["irrep"] in residues else ["---", "---"] for c in rows] if residues else []
-    extra = sum(max([L.visible(h)] + [L.visible(r[k]) for r in m_cells]) + 3 for k, h in enumerate(m_heads))
-    for n in range(1, len(columns) + 1):
-        parts = L.chunks(list(range(len(columns))), -(-len(columns) // n))
-        if all(sum(widths[j] for j in part) + 8 + (extra if k == len(parts) - 1 else 0) <= R.CHARACTER_GRID_MAX_WIDTH
-               for k, part in enumerate(parts)):
-            break
-    for k, part in enumerate(parts):
-        last = m_heads if k == len(parts) - 1 else []
-        D.w(r"{\small\setlength{\tabcolsep}{4pt}%s\begin{longtable}{@{}l%s%s@{}}\toprule"
-            % (SNAKE_OFF, "c" * len(part), "l" * len(last)))
-        D.w(r"$%s$ & %s\\\midrule\endhead" % (D.sym, " & ".join(["$%s$" % heads[j] for j in part] + last)))
-        for c, row, m in zip(rows, cells, m_cells or [[]] * len(rows)):
-            D.w(r"$%s$ & %s\\" % (D.corep_label(c), " & ".join(["$%s$" % row[j] for j in part] + (m if last else []))))
-        D.w(r"\bottomrule\end{longtable}}")
-
-
-def section_corep_residues(D, table):
-    """The rows of the corepresentation table whose character is not real, with the residues of m of the kets of their
-    irreps as the record of H lists them (magnetic_latex.Doc.corep_residues, read on the table of M)."""
-    from ..exact.value import to_float
-    am = D.Hrot["subduction_basis"]["allowed_m"]
-    res = {e["irrep_id"]: e for e in am["residues"]}
-    values = [[complex(to_float(x)) for x in chars] for chars in table["characters"]]
-    out, partner = {}, {}
-    for row, chars in zip(table["rows"], values):
-        if all(abs(z.imag) < 1e-9 for z in chars):
-            continue
-        out[row[0]] = (sorted({q for i in row for q in res[i]["even"]}), sorted({q for i in row for q in res[i]["odd"]}))
-        mate = [table["rows"][j][0] for j, other in enumerate(values)
-                if all(abs(a.conjugate() - b) < 1e-9 for a, b in zip(chars, other))]
-        if len(mate) != 1:
-            raise ValueError("%s: the row of %s has %d rows of the conjugate character" % (D.name, row[0], len(mate)))
-        partner[row[0]] = mate[0]
-    apart = all(out[a] != out[b] for a, b in partner.items())
-    return out, am["modulus"], apart
+    D.w(r"The table is that of %s, in the section Corepresentation table of its document "
+        r"(\texttt{corepresentation\symbol{95}\allowbreak table})." % magnetic_linked(D.M))
 
 
 def section_lattice_view(D):
@@ -693,11 +592,13 @@ def section_lattice(D):
 
 def section_tensor_invariants(D):
     """The invariants of the section: M's (the pointer invariants), as volume III's document of M sets them
-    (magnetic_latex.section_invariants): the rings of the four images by pointer, and the counts and bases of the
-    invariants in a polar vector even under time reversal and an axial vector odd under it."""
+    (magnetic_latex.section_invariants): the rings of the four images by pointer, and a line that points to the
+    invariants in two vectors of M, which its document sets or points to in turn (a table set before prints as a
+    pointer, vector_pairs)."""
     if not D.section_record:
         return
-    inv = D.of("invariants")
+    # the pointer read, so that the web stage notes the field in the section's Data line
+    D.of("invariants")
     D.section("Invariants", "sections 31.2, 35.1, 40.5 and 47")
     outside = any(not isinstance(v["record"], str) for v in D.M3["group"]["images"].values())
     names_them = r"the section Names and structure of the document of %s" % magnetic_linked(D.M)
@@ -713,45 +614,6 @@ def section_tensor_invariants(D):
         r"%s (the sections Couplings of a level of their documents, CONVENTIONS.pdf, section 45.2)." % (
             magnetic_linked(D.M), own_linked(D.P2, D.P2rec["group"]["symbol"])))
     D.w(vector_pairs_line(D, "Its invariants"))
-    # M's pair, its pointers into volume I followed (magnetic/CONVENTIONS.md section 35.1)
-    tv = VP.resolved(inv["two_vectors"])
-    counts = {(c["a"], c["b"]): c["count"] for c in tv["counts"]}
-    top = max(a for a, _ in counts)
-    D.w(D.define("index.degree.polar", "index.degree.axial")
-        + r"A row is a degree $a$ in a polar vector even under time reversal. A row gives the number of linearly "
-          r"independent invariants of degree $a$ in it and $b$ in an axial vector odd under time reversal, for "
-          r"$a + b \le %d$." % (top + 1))
-    head = ["$a$"] + ["$b = %d$" % b for b in range(1, top + 1)]
-    rows = [["%d" % a] + ["%d" % counts[(a, b)] if (a, b) in counts else "" for b in range(1, top + 1)]
-            for a in range(1, top + 1)]
-    D.w(r"{\small\begin{longtable}{@{}r%s@{}}\toprule" % ("r" * top))
-    D.w(" & ".join(head) + r"\\\midrule\endhead")
-    for r in rows:
-        D.w(" & ".join(r) + r"\\")
-    D.w(r"\bottomrule\end{longtable}}")
-    polynomials = tv["polynomials"]
-    if not polynomials:
-        return
-    if any(len(p["basis"]) != counts[(p["a"], p["b"])] for p in polynomials):
-        raise ValueError("%s: a basis of the invariants in two vectors is not of its count" % D.name)
-    D.w(D.define("local.component.polar", "local.component.axial")
-        + r"The record of %s holds their bases for $a + b \le %d$ (\texttt{polynomials}), in the components $u_{x}$, "
-          r"$u_{y}$, $u_{z}$ of the polar vector and $v_{x}$, $v_{y}$, $v_{z}$ of the axial vector. " % (
-              magnetic_linked(D.M), max(p["a"] + p["b"] for p in polynomials))
-        + D.define("head.polynomial")
-        + r"A row is an invariant of the reduced row echelon basis of its degrees (CONVENTIONS.pdf, section 35.1). A row "
-          r"gives its degrees $a$ and $b$ and the invariant (polynomial).")
-    cells = [["$a$", "$b$", "polynomial"]]
-    for p in polynomials:
-        for basis in p["basis"]:
-            cells.append(["%d" % p["a"], "%d" % p["b"], "$%s$" % D.polynomial(
-                basis, symbol=ML.two_vector_monomial, order=sorted(basis, key=ML.monomial_key, reverse=True))])
-    D.w(r"{\small\renewcommand{\arraystretch}{%g}%s\begin{longtable}{@{}rrl@{}}\toprule"
-        % (ML.POLYNOMIAL_STRETCH, snake_mark(6.0, labels_width(cells, 6.0))))
-    D.w(" & ".join(cells[0]) + r"\\\midrule\endhead")
-    for r in cells[1:]:
-        D.w(" & ".join(r) + r"\\")
-    D.w(r"\bottomrule\end{longtable}}")
 
 
 # ---------------------------------------------------------------- The group: Symmetry operations

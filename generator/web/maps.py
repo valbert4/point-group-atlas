@@ -3,8 +3,9 @@ r"""The maps of the site, for readers and programs: <catalogue>/sitemap.json, th
 its groups, each with its sections and its data files), then at the root
 sitemap.json, the maps of the volumes in DIR with the files of the atlas itself (the references of
 the whole atlas among them), and llms.txt, the same as a list of links in Markdown.  Every path is a site path, relative to the root; a data file
-is a URL on GitHub at the commit the site is built from (data.Files.url), a PDF its copy in the
-site (data.Files.address)."""
+is a URL on GitHub at the commit the site is built from (data.Files.url), a group's PDF its URL on
+jsDelivr at that commit (data.Files.cdn), and a PDF of the conventions or the references its copy
+in the site (data.Files.address)."""
 import os
 import re
 

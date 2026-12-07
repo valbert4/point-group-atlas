@@ -396,6 +396,8 @@ order is the `count` of its elements. The record of $`\mathsf{2G}`$ that its pre
 element of the section (section 21.2), and `signs` gives the sign of the element over each element of
 $`\mathsf{G}`$. Its classes, corepresentations, images, orbifold and invariants are those of $`\mathsf{M}`$, and its
 subgroups are the sections over those of $`\mathsf{M}`$, one class over each node of the lattice of $`\mathsf{M}`$.
+In its document, the table of the corepresentations of $`\mathsf{M}`$, its corepresentation table and the tables of its
+invariants in two vectors are one line each, which names the document of $`\mathsf{M}`$.
 
 ## 48. Subgroup lattices
 
@@ -650,7 +652,6 @@ This index lists the common notation of the documents and selected symbols of th
 | element | the element of a component at its angle | 0.1 |
 | ET | the couplings of a level to an electric toroidal quantity at the ranks 0 to 4, by their number | 45.2 |
 | even, odd | the least rank at which a quantity even or odd under time reversal splits a level | 45.2 |
-| even, odd | the columns for even and for odd angular momentum $`J`$ | 0.1 |
 | exch. sym., exch. anti. | symmetric and antisymmetric under the exchange of the two factors: the rule that distinguishes two copies of an irrep or of a corepresentation in a square | 0.1 |
 | $`F`$ | the exact rotation of the field `frame`, which carries the elements of the record of $`\mathsf{H}`$ to their images in $`\mathsf{G}`$ | 40.4 |
 | family | a family of irreps | 0.1 |
@@ -721,7 +722,6 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\pi`$ | the ratio of a circle's circumference to its diameter | 0.1 |
 | $`\mathsf{Pin^{-}(3)}`$ | $`\mathsf{SU(2)} \times \{+1, -1\}`$: the double cover of $`\mathsf{O(3)}`$ in which the lift of the inversion is central of order 2 | 40.1 |
 | $`\mathsf{Pin^{-}(3)1'}`$ | the parent: the elements of $`\mathsf{Pin^{-}(3)}`$ and their products with time reversal $`\varTheta`$, of square $`\mathsfit{\bar{E}}`$ | 40.1 |
-| polynomial | the polynomial in $`x`$, $`y`$, $`z`$ of a function or of an invariant, or in the components of two vectors | 0.1 |
 | $`\psi`$ | the azimuth of an element of an atom of the class space, $`\mathsfit{\sigma_v}(\psi)`$ or $`\mathsfit{C_2'}(\psi)`$ | 0.2 |
 | $`\psi`$ | the variable of the characters on an arc of the class space, half the angle $`\omega`$ of the lift | 49.2 |
 | $`\mathsf{Q_{\mathnormal{n}}}`$ | the generalized quaternion group of order $`n`$ | 2 |

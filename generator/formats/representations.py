@@ -251,9 +251,25 @@ def character_width(tex):
     return visible(tex) + TRIG_EXTRA * len(re.findall(r"\\(?:cos|sin)(?![A-Za-z])", tex))
 
 
+def as_in_volume_one(D, table):
+    """Whether the document of a section of Double, over G, names in one line the table `table`
+    ("irreps" or "character_table") of the document of G in volume I, as a table identical to one
+    set earlier is a pointer to it: the character table of every section, the second class's
+    differing only by its own symbol, b, in the corner; the table of the irreps where it is G's,
+    in a section of the first class (the second class marks b in the kernels) whose G has no
+    column of outside symbols (irrep_symbols), which a section's table leaves out."""
+    if D.catalogue != "double" or not D.cover or D.preimage:
+        return False
+    if table == "character_table":
+        return True
+    return not D.name.endswith("b") and irrep_symbols.entry("rotation", D.cover) is None
+
+
 def section_character_table(D):
     """The characters of the irreps on the classes, in a finite document of every catalogue: a
-    table in the fewest parts that fit the line, the spinor irreps of a preimage below a rule."""
+    table in the fewest parts that fit the line, the spinor irreps of a preimage below a rule; in
+    a section of Double whose table is that of G in volume I (as_in_volume_one), a line that names
+    it."""
     ct = D.rec.get("character_table")
     # a record of Double that has a character table is finite; testing for its elements would
     # note the key for the web stage
@@ -264,6 +280,10 @@ def section_character_table(D):
         return corepresentation_table(D, ct)
     D.section("Character table", {"rotation": "sections 6 and 7",
                                   "double": "sections 6, 7 and 23"})
+    if as_in_volume_one(D, "character_table"):
+        D.w(r"The table is that of %s, in the section Character table of its document."
+            % rotation_linked(D.cover))
+        return
     classes, irreps = ct["classes"], ct["irreps"]
     D.w(character_sentence(irreps, spinor=any(ir.get("spinor") for ir in irreps)))
     # the sentence on the pairs of the table; a section of Double, whose document has no section
@@ -479,8 +499,9 @@ SYMBOL_SECTIONS = {"rotation": "section 6.5", "double": "sections 6.5 and 23.4"}
 def section_irreps(D):
     """The irreps, the first section of Representations in a finite document of every catalogue:
     their character, what they are where the record holds more than a group of Rotation
-    (irreps_lead), the legend, then their table, the spinor irreps below a rule.  A record that
-    holds corepresentations (Magnetic) gives the irreps of its unitary half with the
+    (irreps_lead), the legend, then their table, the spinor irreps below a rule; in a section of
+    Double whose table is that of G in volume I (as_in_volume_one), a line that names it.  A record
+    that holds corepresentations (Magnetic) gives the irreps of its unitary half with the
     corepresentations they form (corepresentation_irreps)."""
     ct = D.rec.get("character_table")
     if not ct or "elements" not in D.rec:
@@ -490,6 +511,11 @@ def section_irreps(D):
         return corepresentation_irreps(D, irreps)
     D.section("Irreducible representations",
               {"rotation": "sections 6 and 7", "double": "sections 6, 7 and 23"})
+    if as_in_volume_one(D, "irreps"):
+        D.w(character_pointer(D) + r" The irreps of $\grp{G}$ are those of %s on the lifts "
+            r"$(g, b(g))$, in the section Irreducible representations of its document."
+            % rotation_linked(D.cover))
+        return
     D.w(character_pointer(D) + irreps_lead(D, irreps))
     pairs = any(ir["conjugate_of"] is not None for ir in irreps)
     column = pairs or any(ir["frobenius_schur"] == -1 for ir in irreps)

@@ -312,46 +312,15 @@ As $\grp{G}$ does not contain $\elt{\barred{E}}$, a coset $\grp{G}\lift{Q}$ cont
 \begin{equation}\label{e:volume}\vol\fdomain = 2\cdot \tfrac{8}{5}\pi^2 = \tfrac{16}{5}\pi^2,\qquad \vol\grp{G}\cdot\vol\fdomain = 10\cdot \tfrac{16}{5}\pi^2 = 32\pi^2 = \vol\grp{Pin^{-}(3)}.\end{equation}
 
 The group $\grp{G}$ acts on the directions through the covering map, so its orbifold is that of the document of \href{../../../rotation/data/pdf/S10.pdf}{$\grp{S_{10}}$} (\texttt{orbifold}).
-\needspace{171pt}
+\needspace{145pt}
 \partbox{Representations}
 \section{Irreducible representations}\label{s:irreps}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.6}{6}, \href{../../../rotation/CONVENTIONS.pdf\#conv.7}{7} and \href{../../CONVENTIONS.pdf\#conv.23}{23}.
-\leavevmode\label{n:function.character}\label{n:irrep.Gamma}The character $\irchar{\Gamma}(g)$ of the irrep $\Gamma$ on the class of $g$ is given in section~\ref{s:character_table}. The irreps of $\grp{G}$ are those of \href{../../../rotation/data/pdf/S10.pdf}{$\grp{S_{10}}$}, on the lifts $(g, b(g))$.
-\leavevmode\label{n:index.dimension}\label{n:index.frobenius}\label{n:head.irrep}\label{n:head.reality}A row is an irrep of dimension $d$, with its Frobenius--Schur indicator $\fsind = |\grp{G}|^{-1}\allowbreak\sum_{g\in\grp{G}}\irchar{\Gamma}(g^2)$, which gives its reality: real ($\fsind = +1$), pseudoreal ($\fsind = -1$) or complex ($\fsind = 0$, paired with its conjugate). \label{n:head.conjugate}The column conjugate gives that conjugate (a dash for the others). \label{n:head.over.real}Each irrep lies in the irrep over $\mathbb{R}$ of its row. \label{n:head.kernel}The kernel $\ker\Gamma$ is the subgroup of the elements mapped to the identity, named as in section~\ref{s:subgroups}. \label{n:head.image}The image is the group formed by the irrep's matrices, isomorphic to $\grp{G}/\ker\Gamma$, and it is that of the irrep of \href{../../../rotation/data/pdf/S10.pdf}{$\grp{S_{10}}$}. The irreps are irreducible over $\mathbb{C}$. Over $\mathbb{R}$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.6.4}{6.4} and \href{../../../rotation/CONVENTIONS.pdf\#conv.7}{7}), a real irrep is also an irrep in a basis with real matrices. The two irreps $\conjpair{1}\irr{e}$, $\conjpair{2}\irr{e}$ of a complex-conjugate pair together form one irrep over $\mathbb{R}$ of dimension $2d$ and character $2\operatorname{Re}\irchar{\conjpair{1}\irr{e}}$, labeled without the prefix. \label{n:mark.determinant}The boxed irrep is the determinant character of \href{../../../rotation/data/pdf/S10.pdf}{$\grp{S_{10}}$}, of value $\det g$ on the element $(g, b(g))$.
-\setlength{\emergencystretch}{2em}\par\setlength{\emergencystretch}{0pt}
-{\small\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{4pt}\begin{longtable}{@{}lrrlllll@{}}\toprule
-irrep & $d$ & $\fsind$ & reality & conjugate & over $\mathbb{R}$ & kernel & image\\\midrule\endhead
-\bottomrule\endfoot\endlastfoot
-$\irr{a}_{\ptag{g}}$ & 1 & $+1$ & real & --- & $\irr{a}_{\ptag{g}}$ & \href{S10.pdf}{$\grp{S_{10}}$} & \href{../../../rotation/data/pdf/C1.pdf}{$\grp{C_{1}}$}\\*
-$\conjpair{1}\irr{e}_{1\ptag{g}}$ & 1 & $0$ & complex & $\conjpair{2}\irr{e}_{1\ptag{g}}$ & $\irr{e}_{1\ptag{g}}$ & \href{S2.pdf}{$\grp{C_{i}}$} & \href{../../../rotation/data/pdf/C5.pdf}{$\grp{C_{5}}$}\\*
-$\conjpair{2}\irr{e}_{1\ptag{g}}$ & 1 & $0$ & complex & $\conjpair{1}\irr{e}_{1\ptag{g}}$ & $\irr{e}_{1\ptag{g}}$ & \href{S2.pdf}{$\grp{C_{i}}$} & \href{../../../rotation/data/pdf/C5.pdf}{$\grp{C_{5}}$}\\*
-$\conjpair{1}\irr{e}_{2\ptag{g}}$ & 1 & $0$ & complex & $\conjpair{2}\irr{e}_{2\ptag{g}}$ & $\irr{e}_{2\ptag{g}}$ & \href{S2.pdf}{$\grp{C_{i}}$} & \href{../../../rotation/data/pdf/C5.pdf}{$\grp{C_{5}}$}\\*
-$\conjpair{2}\irr{e}_{2\ptag{g}}$ & 1 & $0$ & complex & $\conjpair{1}\irr{e}_{2\ptag{g}}$ & $\irr{e}_{2\ptag{g}}$ & \href{S2.pdf}{$\grp{C_{i}}$} & \href{../../../rotation/data/pdf/C5.pdf}{$\grp{C_{5}}$}\\*
-\detbox{$\irr{a}_{\ptag{u}}$} & 1 & $+1$ & real & --- & $\irr{a}_{\ptag{u}}$ & \href{C5.pdf}{$\grp{C_{5}}$} & \href{../../../rotation/data/pdf/C2.pdf}{$\grp{C_{2}}$}\\*
-$\conjpair{1}\irr{e}_{1\ptag{u}}$ & 1 & $0$ & complex & $\conjpair{2}\irr{e}_{1\ptag{u}}$ & $\irr{e}_{1\ptag{u}}$ & \href{C1.pdf}{$\grp{C_{1}}$} & \href{../../../rotation/data/pdf/C10.pdf}{$\grp{C_{10}}$}\\*
-$\conjpair{2}\irr{e}_{1\ptag{u}}$ & 1 & $0$ & complex & $\conjpair{1}\irr{e}_{1\ptag{u}}$ & $\irr{e}_{1\ptag{u}}$ & \href{C1.pdf}{$\grp{C_{1}}$} & \href{../../../rotation/data/pdf/C10.pdf}{$\grp{C_{10}}$}\\*
-$\conjpair{1}\irr{e}_{2\ptag{u}}$ & 1 & $0$ & complex & $\conjpair{2}\irr{e}_{2\ptag{u}}$ & $\irr{e}_{2\ptag{u}}$ & \href{C1.pdf}{$\grp{C_{1}}$} & \href{../../../rotation/data/pdf/C10.pdf}{$\grp{C_{10}}$}\\*
-$\conjpair{2}\irr{e}_{2\ptag{u}}$ & 1 & $0$ & complex & $\conjpair{1}\irr{e}_{2\ptag{u}}$ & $\irr{e}_{2\ptag{u}}$ & \href{C1.pdf}{$\grp{C_{1}}$} & \href{../../../rotation/data/pdf/C10.pdf}{$\grp{C_{10}}$}\\
-\bottomrule\end{longtable}}
-\needspace{256pt}
+\leavevmode\label{n:function.character}\label{n:irrep.Gamma}The character $\irchar{\Gamma}(g)$ of the irrep $\Gamma$ on the class of $g$ is given in section~\ref{s:character_table}. The irreps of $\grp{G}$ are those of \href{../../../rotation/data/pdf/S10.pdf}{$\grp{S_{10}}$} on the lifts $(g, b(g))$, in the section Irreducible representations of its document.
+\needspace{66pt}
 \section{Character table}\label{s:character_table}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.6}{6}, \href{../../../rotation/CONVENTIONS.pdf\#conv.7}{7} and \href{../../CONVENTIONS.pdf\#conv.23}{23}.
-The table gives the character $\irchar{\Gamma}(g)$ of each irrep $\Gamma$ (section~\ref{s:irreps}) on the class of $g$, and a complex-conjugate pair $\conjpair{1}\irr{e}$, $\conjpair{2}\irr{e}$ has two rows.
-Where a function moves with the points (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../../rotation/CONVENTIONS.pdf\#conv.4.3}{4.3}), the two rows of a pair exchange.
-{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{@{}lcccccccccc@{}}\toprule
-$\grp{S_{10}}$ & $\cls{E}$ & $\cls{C_{5}}$ & $\cls{C_{5}^{2}}$ & $\cls{C_{5}^{3}}$ & $\cls{C_{5}^{4}}$ & $\cls{i}$ & $\cls{S_{10}}$ & $\cls{S_{10}^{3}}$ & $\cls{S_{10}^{7}}$ & $\cls{S_{10}^{9}}$\\\midrule\endhead
-\bottomrule\endfoot\endlastfoot
-$\irr{a}_{\ptag{g}}$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$\\*
-$\conjpair{1}\irr{e}_{1\ptag{g}}$ & $1$ & $\rootunity{5}$ & $\rootunity{5}^{2}$ & $\rootunity{5}^{3}$ & $\rootunity{5}^{4}$ & $1$ & $\rootunity{5}^{3}$ & $\rootunity{5}^{4}$ & $\rootunity{5}$ & $\rootunity{5}^{2}$\\*
-$\conjpair{2}\irr{e}_{1\ptag{g}}$ & $1$ & $\rootunity{5}^{4}$ & $\rootunity{5}^{3}$ & $\rootunity{5}^{2}$ & $\rootunity{5}$ & $1$ & $\rootunity{5}^{2}$ & $\rootunity{5}$ & $\rootunity{5}^{4}$ & $\rootunity{5}^{3}$\\*
-$\conjpair{1}\irr{e}_{2\ptag{g}}$ & $1$ & $\rootunity{5}^{2}$ & $\rootunity{5}^{4}$ & $\rootunity{5}$ & $\rootunity{5}^{3}$ & $1$ & $\rootunity{5}$ & $\rootunity{5}^{3}$ & $\rootunity{5}^{2}$ & $\rootunity{5}^{4}$\\*
-$\conjpair{2}\irr{e}_{2\ptag{g}}$ & $1$ & $\rootunity{5}^{3}$ & $\rootunity{5}$ & $\rootunity{5}^{4}$ & $\rootunity{5}^{2}$ & $1$ & $\rootunity{5}^{4}$ & $\rootunity{5}^{2}$ & $\rootunity{5}^{3}$ & $\rootunity{5}$\\*
-$\irr{a}_{\ptag{u}}$ & $1$ & $1$ & $1$ & $1$ & $1$ & $-1$ & $-1$ & $-1$ & $-1$ & $-1$\\*
-$\conjpair{1}\irr{e}_{1\ptag{u}}$ & $1$ & $\rootunity{5}$ & $\rootunity{5}^{2}$ & $\rootunity{5}^{3}$ & $\rootunity{5}^{4}$ & $-1$ & $-\rootunity{5}^{3}$ & $-\rootunity{5}^{4}$ & $-\rootunity{5}$ & $-\rootunity{5}^{2}$\\*
-$\conjpair{2}\irr{e}_{1\ptag{u}}$ & $1$ & $\rootunity{5}^{4}$ & $\rootunity{5}^{3}$ & $\rootunity{5}^{2}$ & $\rootunity{5}$ & $-1$ & $-\rootunity{5}^{2}$ & $-\rootunity{5}$ & $-\rootunity{5}^{4}$ & $-\rootunity{5}^{3}$\\*
-$\conjpair{1}\irr{e}_{2\ptag{u}}$ & $1$ & $\rootunity{5}^{2}$ & $\rootunity{5}^{4}$ & $\rootunity{5}$ & $\rootunity{5}^{3}$ & $-1$ & $-\rootunity{5}$ & $-\rootunity{5}^{3}$ & $-\rootunity{5}^{2}$ & $-\rootunity{5}^{4}$\\*
-$\conjpair{2}\irr{e}_{2\ptag{u}}$ & $1$ & $\rootunity{5}^{3}$ & $\rootunity{5}$ & $\rootunity{5}^{4}$ & $\rootunity{5}^{2}$ & $-1$ & $-\rootunity{5}^{4}$ & $-\rootunity{5}^{2}$ & $-\rootunity{5}^{3}$ & $-\rootunity{5}$\\
-\bottomrule\end{longtable}}
+The table is that of \href{../../../rotation/data/pdf/S10.pdf}{$\grp{S_{10}}$}, in the section Character table of its document.
 \needspace{171pt}
 \partbox{Subgroups}
 \section{Subgroup lattice}\label{s:subgroups}

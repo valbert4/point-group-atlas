@@ -463,7 +463,9 @@ in the first block of each pair and in the blocks of the first irreps of the com
 At integer $`J`$ the bases of `subduction_basis` are those of $`\mathsf{G}`$ (`integer_J`). At half-integer
 $`J`$ the field `subduction_basis` gives the bases as in section 14, with $`2J`$ and $`2m`$ in place of $`J`$
 and $`m`$ (`twoJ`, `twoM`, `seed_twoM`). It gives the closed form of an axial preimage, its blocks for
-$`2J \le 21`$, the multiplicities, the generating function in $`t^{2J}`$ and the allowed $`2m`$.
+$`2J \le 21`$, the multiplicities, the generating function in $`t^{2J}`$ and the allowed $`2m`$. A document's table
+of bases stops at $`2J = 11`$. A line after the table names the larger $`J`$ of the record and of the files of
+section 26.3.
 
 The closed forms adapt their blocks to time reversal (section 26.1) by these rules, written in `cases`:
 
@@ -585,7 +587,9 @@ $`\mathsfit{i}`$, which is central, distinguishes these two classes.
 
 A section's record holds the bits $`b(\mathsfit{g})`$ (`lift_bits`, the least bit vector of its class), its
 identification, its lattice and the pointers `orbifold` (section 21.3) and `vector_pairs` (section 26.4). Its representations are those of
-$`\mathsf{G}`$. As $`\mathsf{2G} = \mathsf{H} \times \{\mathsfit{E}, \bar{\mathsfit{E}}\}`$, each spinor irrep $`\Delta`$ of
+$`\mathsf{G}`$. In its document, the character table is one line that names the document of $`\mathsf{G}`$. The table
+of the irreps is one such line too, where it equals the table of that document. As
+$`\mathsf{2G} = \mathsf{H} \times \{\mathsfit{E}, \bar{\mathsfit{E}}\}`$, each spinor irrep $`\Delta`$ of
 $`\mathsf{2G}`$ restricts to an irrep of $`\mathsf{H}`$. The multiplicities and bases of $`\mathsf{H}`$ at
 half-integer $`J`$, and the rows that restrict an irrep of a larger group to $`\mathsf{H}`$, are those of
 $`\mathsf{2G}`$ with each $`\Delta`$ so renamed. No record stores them.

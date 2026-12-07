@@ -13,7 +13,8 @@ mathml(raw, md) the post-pass: KaTeX's MathML in the letters that MathML Core sh
                 elements sans-serif italic, \mathbf bold, \mathbb double-struck, \mathcal
                 script), the irreps in the class irr (small capitals in the stylesheet), the
                 vertical arrows at their own height, a sign that TeX sets as unary (UNARY)
-                without the spaces of an operator, and the annotation the md form.
+                without the spaces of an operator, the annotation the md form, and the <math>
+                element without its xmlns, which an HTML parser does not need (NAMESPACE).
 """
 import hashlib
 import html
@@ -266,6 +267,9 @@ def unary_signs(mml):
 # An operator that KaTeX writes as letters in an <mrow> (\bmod), which a token element of MathML
 # Core cannot hold: its letters as the operator's text.
 SPELLED = re.compile(r'<mo([^>]*)><mrow>((?:<mi[^>]*>[^<]*</mi>)+)</mrow></mo>')
+# The namespace that KaTeX writes on <math>: the HTML parser puts a <math> element in the MathML
+# namespace by its name, so the attribute only repeats it.
+NAMESPACE = re.compile(r'^<math xmlns="http://www\.w3\.org/1998/Math/MathML"(?=[ >])')
 
 
 def mathml(raw, md):
@@ -273,8 +277,12 @@ def mathml(raw, md):
     m = MATH.search(raw)
     if m is None:
         raise Unknown("KaTeX wrote no <math> for %r" % md[:80])
+    out = NAMESPACE.sub("<math", m.group(0), count=1)
+    if not out.startswith(("<math>", "<math ")) or "xmlns" in out[:out.index(">")]:
+        raise Unknown("KaTeX wrote a <math> tag that the post-pass does not know: %r"
+                      % out[:out.index(">") + 1])
     out = SPELLED.sub(lambda s: "<mo%s>%s</mo>" % (s.group(1), "".join(
-        re.findall(r">([^<]*)</mi>", s.group(2)))), m.group(0))
+        re.findall(r">([^<]*)</mi>", s.group(2)))), out)
     out = TOKEN.sub(token, out)
     out = unary_signs(out)
     return ANNOTATION.sub(lambda a: a.group(1) + html.escape(md, quote=False) + a.group(3), out)

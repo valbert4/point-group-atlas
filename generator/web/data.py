@@ -6,11 +6,12 @@ latex.sections writes it.
 A link names a file by its path in the repository (rotation/data/json/C3v.json) at the commit
 (Files.ref: POINT_GROUP_ATLAS_COMMIT, as the volumes' builds set it, else the checkout's HEAD),
 so that a file and its size and digest in index.json are those of the same commit; a build stops
-on a file that index.json lists and the repository lacks.  A PDF is a file of the site, copied
-under files/ at its repository path (PDF_FOLDER), so that its own links to the conventions, the
-references and the other documents hold; it opens in a tab of its own.  Any other file downloads
-in the background (site.js fetches it from GitHub's raw host, RAW), its link followed when that
-fails."""
+on a file that index.json lists and the repository lacks.  A group's PDF (GROUP_PDF) opens in a
+tab of its own from jsDelivr (CDN), which serves the repository's files at the commit as PDFs;
+any other file of a group downloads in the background (site.js fetches it from GitHub's raw host,
+RAW), its link followed when that fails.  The other PDFs, the conventions and the references, are
+files of the site, copied under files/ at their repository paths (PDF_FOLDER), so that their links
+to one another hold; each opens in a tab of its own."""
 import copy
 import hashlib
 import os
@@ -30,11 +31,19 @@ BOX = (("pdf", "PDF"),) + DATA + (("latex", "LaTeX"),)
 # The file of the subgroups of O(3) that a continuous group's document reads in place of a
 # lattice of its own.
 POINT_GROUPS = "point_groups"
-# The folder of the site that holds the PDFs, each at its repository path
-# (files/rotation/data/pdf/C3v.pdf, files/REFERENCES.pdf)
+# The folder of the site that holds the PDFs other than a group's, each at its repository path
+# (files/rotation/CONVENTIONS.pdf, files/REFERENCES.pdf)
 PDF_FOLDER = "files"
+# A group's PDF (rotation/data/pdf/C3v.pdf), which the site links on jsDelivr at the commit (CDN),
+# and does not copy.
+GROUP_PDF = re.compile(r"(?:%s)/%s/[^/]+\.pdf" % ("|".join(re.escape(c) for c in names.CATALOGUES),
+                                                  re.escape(names.PDF_DIR)))
 # GitHub's host of the files themselves, which the site's script may fetch (site.js)
 RAW = volume.REPOSITORY.replace("https://github.com/", "https://raw.githubusercontent.com/")
+# jsDelivr's copy of the repository, which serves a file at a commit, <CDN>@<commit>/<path>, with
+# the media type of its name: a group's PDF opens in the browser, which GitHub's raw host sends as
+# a download
+CDN = volume.REPOSITORY.replace("https://github.com/", "https://cdn.jsdelivr.net/gh/")
 LEVELS_APART = "subduction_unitary"
 BASES = "symmetry_adapted_bases"
 CLEBSCH_GORDAN = "clebsch_gordan"
@@ -169,29 +178,44 @@ class Files:
         """The sentence of the Data sections that says so in a preview, a build with changes that
         the commit lacks, with its leading space; "" otherwise."""
         return (" In this preview, the files have changes not yet committed, so a file from GitHub "
-                "may differ from the version on this site." if self.changed else "")
+                "or jsDelivr may differ from the version on this site." if self.changed else "")
+
+    @staticmethod
+    def copied(path):
+        """Whether the site holds a copy of the file at `path`: a PDF that is not a group's."""
+        return path.endswith(".pdf") and not GROUP_PDF.fullmatch(path)
+
+    def cdn(self, path):
+        """A group's PDF on jsDelivr at the commit."""
+        return "%s@%s/%s" % (CDN, self.ref, path)
 
     def link(self, path, label, here=None):
-        """The link to the file at `path`: a PDF, its copy in the site, from the site path
-        `here`, in a tab of its own; any other file to download in the background, from the
-        raw host."""
-        if path.endswith(".pdf"):
+        """The link to the file at `path`: a PDF that the site copies, its copy, from the site
+        path `here`, and a group's PDF, on jsDelivr, each in a tab of its own; any other file to
+        download in the background, from the raw host."""
+        if self.copied(path):
             if here is None:
                 raise ValueError("web: a link to %s with no site path to start from" % path)
             href = posixpath.relpath("/" + self.address(path), "/" + here)
             return '<a href="%s" target="_blank" rel="noopener">%s</a>' % (attr(href), label)
+        if GROUP_PDF.fullmatch(path):
+            return '<a href="%s" target="_blank" rel="noopener">%s</a>' % (attr(self.cdn(path)),
+                                                                            label)
         return '<a class="dl" href="%s" data-raw="%s/%s/%s" download="%s">%s</a>' % (
             self.url(path), RAW, self.ref, path, esc(path.rsplit("/", 1)[-1]), label)
 
     def address(self, path):
-        """A file as the site names it: a PDF by its site path, any other file by its URL on
-        GitHub."""
-        return "%s/%s" % (PDF_FOLDER, path) if path.endswith(".pdf") else self.url(path)
+        """A file as the site names it: a PDF that the site copies by its site path, a group's PDF
+        by its URL on jsDelivr, any other file by its URL on GitHub."""
+        if self.copied(path):
+            return "%s/%s" % (PDF_FOLDER, path)
+        return self.cdn(path) if GROUP_PDF.fullmatch(path) else self.url(path)
 
     def pdfs(self):
         """The repository paths of the PDFs that the build copies into the site: every PDF of
-        index.json, the closure of the links between PDFs, whatever groups the build holds."""
-        return self.all_pdfs
+        index.json but the groups' (the conventions and the references, whose links reach one
+        another), whatever groups the build holds."""
+        return [p for p in self.all_pdfs if self.copied(p)]
 
     def stale(self):
         """The linked files whose size or SHA-256 digest is not that of index.json: data
@@ -269,11 +293,11 @@ def data_box(files, stem, rec, group_link, here):
             label, files.link(f["path"], esc(f["path"].rsplit("/", 1)[1]), here),
             size(f["bytes"])))
     out = ['<h2 id="data">Data</h2>',
-           "<p>The files are those of the repository %s: the PDF is a copy on this site and opens "
-           "in a tab of its own, and any other file downloads from GitHub.%s The GAP, Wolfram "
-           "Language and SymPy files hold the record as one literal bound to <code>%s</code>, "
-           "under the same keys as the JSON file. Under the title of each section, a line names "
-           "the fields that the section reads and the files that hold them.</p>" % (
+           "<p>The files are those of the repository %s: the PDF opens from jsDelivr in a tab of "
+           "its own, and any other file downloads from GitHub.%s The GAP, Wolfram Language and "
+           "SymPy files hold the record as one literal bound to <code>%s</code>, under the same "
+           "keys as the JSON file. Under the title of each section, a line names the fields that "
+           "the section reads and the files that hold them.</p>" % (
                files.at(), files.preview(), names.LITERAL[files.cat]),
            '<div class="scroll"><table class="files"><thead><tr><th>Format</th><th>File</th>'
            '<th class="c-r">Size</th></tr></thead><tbody>%s</tbody></table></div>' % "".join(rows)]

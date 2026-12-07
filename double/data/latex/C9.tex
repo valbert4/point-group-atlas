@@ -310,44 +310,15 @@ As $\grp{G}$ does not contain $\elt{\barred{E}}$, a coset $\grp{G}\lift{Q}$ cont
 \begin{equation}\label{e:volume}\vol\fdomain = 2\cdot \tfrac{16}{9}\pi^2 = \tfrac{32}{9}\pi^2,\qquad \vol\grp{G}\cdot\vol\fdomain = 9\cdot \tfrac{32}{9}\pi^2 = 32\pi^2 = \vol\grp{Pin^{-}(3)}.\end{equation}
 
 The group $\grp{G}$ acts on the directions through the covering map, so its orbifold is that of the document of \href{../../../rotation/data/pdf/C9.pdf}{$\grp{C_{9}}$} (\texttt{orbifold}).
-\needspace{171pt}
+\needspace{145pt}
 \partbox{Representations}
 \section{Irreducible representations}\label{s:irreps}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.6}{6}, \href{../../../rotation/CONVENTIONS.pdf\#conv.7}{7} and \href{../../CONVENTIONS.pdf\#conv.23}{23}.
-\leavevmode\label{n:function.character}\label{n:irrep.Gamma}The character $\irchar{\Gamma}(g)$ of the irrep $\Gamma$ on the class of $g$ is given in section~\ref{s:character_table}. The irreps of $\grp{G}$ are those of \href{../../../rotation/data/pdf/C9.pdf}{$\grp{C_{9}}$}, on the lifts $(g, b(g))$.
-\leavevmode\label{n:index.dimension}\label{n:index.frobenius}\label{n:head.irrep}\label{n:head.reality}A row is an irrep of dimension $d$, with its Frobenius--Schur indicator $\fsind = |\grp{G}|^{-1}\allowbreak\sum_{g\in\grp{G}}\irchar{\Gamma}(g^2)$, which gives its reality: real ($\fsind = +1$), pseudoreal ($\fsind = -1$) or complex ($\fsind = 0$, paired with its conjugate). \label{n:head.conjugate}The column conjugate gives that conjugate (a dash for the others). \label{n:head.over.real}Each irrep lies in the irrep over $\mathbb{R}$ of its row. \label{n:head.kernel}The kernel $\ker\Gamma$ is the subgroup of the elements mapped to the identity, named as in section~\ref{s:subgroups}. \label{n:head.image}The image is the group formed by the irrep's matrices, isomorphic to $\grp{G}/\ker\Gamma$, and it is that of the irrep of \href{../../../rotation/data/pdf/C9.pdf}{$\grp{C_{9}}$}. The irreps are irreducible over $\mathbb{C}$. Over $\mathbb{R}$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.6.4}{6.4} and \href{../../../rotation/CONVENTIONS.pdf\#conv.7}{7}), a real irrep is also an irrep in a basis with real matrices. The two irreps $\conjpair{1}\irr{e}$, $\conjpair{2}\irr{e}$ of a complex-conjugate pair together form one irrep over $\mathbb{R}$ of dimension $2d$ and character $2\operatorname{Re}\irchar{\conjpair{1}\irr{e}}$, labeled without the prefix. \label{n:mark.determinant}The boxed irrep is the determinant character of \href{../../../rotation/data/pdf/C9.pdf}{$\grp{C_{9}}$}, of value $\det g$ on the element $(g, b(g))$, and is trivial in a group of type I.
-\setlength{\emergencystretch}{2em}\par\setlength{\emergencystretch}{0pt}
-{\small\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{4pt}\begin{longtable}{@{}lrrlllll@{}}\toprule
-irrep & $d$ & $\fsind$ & reality & conjugate & over $\mathbb{R}$ & kernel & image\\\midrule\endhead
-\bottomrule\endfoot\endlastfoot
-\detbox{$\irr{a}$} & 1 & $+1$ & real & --- & $\irr{a}$ & \href{C9.pdf}{$\grp{C_{9}}$} & \href{../../../rotation/data/pdf/C1.pdf}{$\grp{C_{1}}$}\\*
-$\conjpair{1}\irr{e}_{1}$ & 1 & $0$ & complex & $\conjpair{2}\irr{e}_{1}$ & $\irr{e}_{1}$ & \href{C1.pdf}{$\grp{C_{1}}$} & \href{../../../rotation/data/pdf/C9.pdf}{$\grp{C_{9}}$}\\*
-$\conjpair{2}\irr{e}_{1}$ & 1 & $0$ & complex & $\conjpair{1}\irr{e}_{1}$ & $\irr{e}_{1}$ & \href{C1.pdf}{$\grp{C_{1}}$} & \href{../../../rotation/data/pdf/C9.pdf}{$\grp{C_{9}}$}\\*
-$\conjpair{1}\irr{e}_{2}$ & 1 & $0$ & complex & $\conjpair{2}\irr{e}_{2}$ & $\irr{e}_{2}$ & \href{C1.pdf}{$\grp{C_{1}}$} & \href{../../../rotation/data/pdf/C9.pdf}{$\grp{C_{9}}$}\\*
-$\conjpair{2}\irr{e}_{2}$ & 1 & $0$ & complex & $\conjpair{1}\irr{e}_{2}$ & $\irr{e}_{2}$ & \href{C1.pdf}{$\grp{C_{1}}$} & \href{../../../rotation/data/pdf/C9.pdf}{$\grp{C_{9}}$}\\*
-$\conjpair{1}\irr{e}_{3}$ & 1 & $0$ & complex & $\conjpair{2}\irr{e}_{3}$ & $\irr{e}_{3}$ & \href{C3.pdf}{$\grp{C_{3}}$} & \href{../../../rotation/data/pdf/C3.pdf}{$\grp{C_{3}}$}\\*
-$\conjpair{2}\irr{e}_{3}$ & 1 & $0$ & complex & $\conjpair{1}\irr{e}_{3}$ & $\irr{e}_{3}$ & \href{C3.pdf}{$\grp{C_{3}}$} & \href{../../../rotation/data/pdf/C3.pdf}{$\grp{C_{3}}$}\\*
-$\conjpair{1}\irr{e}_{4}$ & 1 & $0$ & complex & $\conjpair{2}\irr{e}_{4}$ & $\irr{e}_{4}$ & \href{C1.pdf}{$\grp{C_{1}}$} & \href{../../../rotation/data/pdf/C9.pdf}{$\grp{C_{9}}$}\\*
-$\conjpair{2}\irr{e}_{4}$ & 1 & $0$ & complex & $\conjpair{1}\irr{e}_{4}$ & $\irr{e}_{4}$ & \href{C1.pdf}{$\grp{C_{1}}$} & \href{../../../rotation/data/pdf/C9.pdf}{$\grp{C_{9}}$}\\
-\bottomrule\end{longtable}}
-\needspace{244pt}
+\leavevmode\label{n:function.character}\label{n:irrep.Gamma}The character $\irchar{\Gamma}(g)$ of the irrep $\Gamma$ on the class of $g$ is given in section~\ref{s:character_table}. The irreps of $\grp{G}$ are those of \href{../../../rotation/data/pdf/C9.pdf}{$\grp{C_{9}}$} on the lifts $(g, b(g))$, in the section Irreducible representations of its document.
+\needspace{66pt}
 \section{Character table}\label{s:character_table}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.6}{6}, \href{../../../rotation/CONVENTIONS.pdf\#conv.7}{7} and \href{../../CONVENTIONS.pdf\#conv.23}{23}.
-The table gives the character $\irchar{\Gamma}(g)$ of each irrep $\Gamma$ (section~\ref{s:irreps}) on the class of $g$, and a complex-conjugate pair $\conjpair{1}\irr{e}$, $\conjpair{2}\irr{e}$ has two rows.
-Where a function moves with the points (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../../rotation/CONVENTIONS.pdf\#conv.4.3}{4.3}), the two rows of a pair exchange.
-{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{@{}lccccccccc@{}}\toprule
-$\grp{C_{9}}$ & $\cls{E}$ & $\cls{C_{9}}$ & $\cls{C_{9}^{2}}$ & $\cls{C_{3}}$ & $\cls{C_{9}^{4}}$ & $\cls{C_{9}^{5}}$ & $\cls{C_{3}^{2}}$ & $\cls{C_{9}^{7}}$ & $\cls{C_{9}^{8}}$\\\midrule\endhead
-\bottomrule\endfoot\endlastfoot
-$\irr{a}$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$\\*
-$\conjpair{1}\irr{e}_{1}$ & $1$ & $\rootunity{9}$ & $\rootunity{9}^{2}$ & $\rootunity{3}$ & $\rootunity{9}^{4}$ & $\rootunity{9}^{5}$ & $\rootunity{3}^{2}$ & $\rootunity{9}^{7}$ & $\rootunity{9}^{8}$\\*
-$\conjpair{2}\irr{e}_{1}$ & $1$ & $\rootunity{9}^{8}$ & $\rootunity{9}^{7}$ & $\rootunity{3}^{2}$ & $\rootunity{9}^{5}$ & $\rootunity{9}^{4}$ & $\rootunity{3}$ & $\rootunity{9}^{2}$ & $\rootunity{9}$\\*
-$\conjpair{1}\irr{e}_{2}$ & $1$ & $\rootunity{9}^{2}$ & $\rootunity{9}^{4}$ & $\rootunity{3}^{2}$ & $\rootunity{9}^{8}$ & $\rootunity{9}$ & $\rootunity{3}$ & $\rootunity{9}^{5}$ & $\rootunity{9}^{7}$\\*
-$\conjpair{2}\irr{e}_{2}$ & $1$ & $\rootunity{9}^{7}$ & $\rootunity{9}^{5}$ & $\rootunity{3}$ & $\rootunity{9}$ & $\rootunity{9}^{8}$ & $\rootunity{3}^{2}$ & $\rootunity{9}^{4}$ & $\rootunity{9}^{2}$\\*
-$\conjpair{1}\irr{e}_{3}$ & $1$ & $\rootunity{3}$ & $\rootunity{3}^{2}$ & $1$ & $\rootunity{3}$ & $\rootunity{3}^{2}$ & $1$ & $\rootunity{3}$ & $\rootunity{3}^{2}$\\*
-$\conjpair{2}\irr{e}_{3}$ & $1$ & $\rootunity{3}^{2}$ & $\rootunity{3}$ & $1$ & $\rootunity{3}^{2}$ & $\rootunity{3}$ & $1$ & $\rootunity{3}^{2}$ & $\rootunity{3}$\\*
-$\conjpair{1}\irr{e}_{4}$ & $1$ & $\rootunity{9}^{4}$ & $\rootunity{9}^{8}$ & $\rootunity{3}$ & $\rootunity{9}^{7}$ & $\rootunity{9}^{2}$ & $\rootunity{3}^{2}$ & $\rootunity{9}$ & $\rootunity{9}^{5}$\\*
-$\conjpair{2}\irr{e}_{4}$ & $1$ & $\rootunity{9}^{5}$ & $\rootunity{9}$ & $\rootunity{3}^{2}$ & $\rootunity{9}^{2}$ & $\rootunity{9}^{7}$ & $\rootunity{3}$ & $\rootunity{9}^{8}$ & $\rootunity{9}^{4}$\\
-\bottomrule\end{longtable}}
+The table is that of \href{../../../rotation/data/pdf/C9.pdf}{$\grp{C_{9}}$}, in the section Character table of its document.
 \needspace{171pt}
 \partbox{Subgroups}
 \section{Subgroup lattice}\label{s:subgroups}

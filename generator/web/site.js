@@ -33,10 +33,11 @@
   });
 })();
 
-/* A data file (a.dl) downloads in the background: fetched from GitHub's raw host (data-raw),
-   which allows the request, and saved under its name.  On any failure (a private repository, no
-   network) the link is followed as it is; a click with a modifier key keeps the browser's own
-   meaning.  The PDFs are plain links that open a tab of their own. */
+/* A data file of a group (a.dl) downloads in the background: fetched from GitHub's raw host
+   (data-raw), which allows the request, and saved under its name.  On any failure (a private
+   repository, no network) the link is followed as it is; a click with a modifier key keeps the
+   browser's own meaning.  The PDFs are plain links that open a tab of their own: a group's on
+   jsDelivr, the conventions and the references on this site. */
 (function () {
   document.addEventListener("click", function (event) {
     var target = event.target;

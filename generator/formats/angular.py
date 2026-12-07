@@ -1155,10 +1155,42 @@ def full_set_sentences(whole, blocks, vectors, location, stored, rest, release, 
             r"(README.md)." % (whole, blocks, vectors, location, stored, release, rest, folder))
 
 
+# The largest J that a document's table of bases prints, as the record holds it: J in Rotation's
+# records, 2J at half-integer J in Double's (rotation CONVENTIONS.md section 14.4, double section
+# 26.2).  The record and the files hold the larger J, which a line after the table names
+# (rest_line).
+PRINTED_J = 4
+PRINTED_TWOJ = 11
+
+
+def momenta(D, half, lo, hi):
+    r"""The J from lo to hi as the record holds them (J, or 2J at half-integer J) as a list:
+    5, 6, \dots, 10; \nicefrac{13}{2}, \nicefrac{15}{2}, \dots, \nicefrac{21}{2}."""
+    if not half:
+        return integers(lo, hi)
+    values = list(range(lo, hi + 1, 2))
+    if len(values) <= 3:
+        return ", ".join(D.momentum(v) for v in values)
+    return r"%s, %s, \dots, %s" % (D.momentum(values[0]), D.momentum(values[1]), D.momentum(hi))
+
+
+def rest_line(D, half, stop, top, fs):
+    """The line after a table of bases that stops at `stop` below the record's `top`: the J that
+    the record also holds and, for the bases with files (full_set), those that the files hold."""
+    after = stop + (2 if half else 1)
+    files = ""
+    if fs and momentum_of(fs, "J_max") > top:
+        files = r", and the files $J = %s$" % momenta(D, half, after, momentum_of(fs, "J_max"))
+    return (r"The record (\texttt{subduction\symbol{95}basis.\allowbreak enumerated}) also holds "
+            r"$J = %s$%s." % (momenta(D, half, after, top), files))
+
+
 def bases_blocks(D, sb, construction):
     """The blocks: how they are built (construction()), their counts and the table; the J as the
     record holds them (momentum_of), 2J in Double's records at half-integer J, whose integer J are
-    the covered group's."""
+    the covered group's.  The table stops at PRINTED_J (PRINTED_TWOJ), or before where a vector
+    fills more than VECTOR_LINES lines (set_up_to), and the line after it names the rest
+    (rest_line)."""
     en = sb["enumerated"]
     if not en["blocks"]:
         construction()
@@ -1173,6 +1205,8 @@ def bases_blocks(D, sb, construction):
             J = momentum_of(b, "J")
             longest[J] = max(longest.get(J, 0), vector_lines(enumerated_terms(D, b, vec)))
     shown_max = set_up_to(longest) if longest else top
+    cap = PRINTED_TWOJ if half else PRINTED_J
+    stop = min(shown_max, cap, top)
     construction()
     text = bases_counts(en["block_count"], en["vector_count"],
                         r"\nicefrac{1}{2}, \nicefrac{3}{2}, \dots, %s" % D.momentum(top) if half
@@ -1192,21 +1226,25 @@ def bases_blocks(D, sb, construction):
             else integers(11, fs["J_max"]), code(fs["release"]), code(names.CATALOGUE + "/"))
     elif fs:
         text += r" The files are in %s." % code(fs["location"])
-    if shown_max < top:
+    if shown_max < min(cap, top):
         shown = [b for b in en["blocks"] if momentum_of(b, "J") <= shown_max]
         vectors = sum(len(b["vectors"]) for b in shown)
-        # Rotation's sentence counts the blocks too and names the J past the table
+        # the rule of VECTOR_LINES stops the table before PRINTED_J (Rotation's sentence
+        # counts the blocks too); rest_line names the J past the table
         text += (r" A vector at $J = %s$ fills more than %s lines, so the table stops at $J = %s$ "
-                 r"(%s vectors). The record (\texttt{subduction\symbol{95}basis.%senumerated}) and "
-                 r"the files also hold %s." % (
+                 r"(%s vectors)." % (
                      D.momentum(shown_max + (2 if half else 1)), VECTOR_LINES_TEXT,
                      D.momentum(shown_max), "%d" % vectors if half
-                     else "%d blocks, %d" % (len(shown), vectors), "" if half else r"\allowbreak ",
-                     "the larger $J$" if half else "$J = %s$" % integers(shown_max + 1, top)))
-        en = dict(en, blocks=shown)
+                     else "%d blocks, %d" % (len(shown), vectors)))
+    rest = rest_line(D, half, stop, top, fs) if stop < top else None
+    if stop < top:
+        en = dict(en, blocks=[b for b in en["blocks"] if momentum_of(b, "J") <= stop])
     D.w(text)
     if kets:
-        return ket_blocks(D, en["blocks"])
+        ket_blocks(D, en["blocks"])
+        if rest:
+            D.w(rest)
+        return
     # the paragraph of the full set, which the start of the table ends, may stretch as LOOSE_PAR
     # lets a paragraph stretch, since its code spans cannot break
     stretch = (r"\setlength{\emergencystretch}{2em}" if fs and momentum_of(fs, "J_max") > top
@@ -1241,6 +1279,8 @@ def bases_blocks(D, sb, construction):
         D.w(r"%s & $%s$ & %s & %s & %s\\%s" % (D.momentum_cell(J), label, kappa, mu,
                                              " ".join(terms), "*" if joined else ""))
     D.w(r"\bottomrule\end{longtable}}")
+    if rest:
+        D.w(rest)
 
 
 def ket_blocks(D, blocks):

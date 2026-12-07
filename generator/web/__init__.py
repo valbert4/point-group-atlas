@@ -242,8 +242,9 @@ def build(args, out, conditions=True):
                          "(Debian's python3-fonttools, or fonttools from pip)" % sys.executable)
     renderer = wmath.Renderer(args.katex or KATEX, node=args.node, cache=args.cache)
     diagrams = figures.Figures(args.cache)
-    # files/<catalogue>/ holds this catalogue's PDFs (data.PDF_FOLDER); the other catalogue's
-    # stay, and REFERENCES.pdf, which both copy
+    # files/<catalogue>/ holds this catalogue's conventions as a PDF (data.PDF_FOLDER; a group's PDF
+    # is linked on jsDelivr, data.GROUP_PDF); the other catalogues' stay, and REFERENCES.pdf, which
+    # every build copies
     for sub in (names.CATALOGUE, "references", "static",
                 os.path.join(data.PDF_FOLDER, names.CATALOGUE)):
         shutil.rmtree(os.path.join(out, sub), ignore_errors=True)
@@ -335,9 +336,9 @@ def html_files(out):
 
 
 def copy_pdfs(out, files):
-    """Copy the PDFs of the repository (data.Files.pdfs) into the site, each at its repository
-    path under data.PDF_FOLDER, so that the links of one PDF to another hold there, in a build
-    of some groups too.  Gives their number."""
+    """Copy the PDFs of the repository other than the groups' (data.Files.pdfs: the conventions and
+    the references) into the site, each at its repository path under data.PDF_FOLDER, so that the
+    links of one PDF to another hold there, in a build of some groups too.  Gives their number."""
     paths = files.pdfs()
     for path in paths:
         target = os.path.join(out, data.PDF_FOLDER, *path.split("/"))

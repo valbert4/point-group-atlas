@@ -2319,6 +2319,9 @@ are coprime integers. The amplitudes are unchanged ($`\mathrm{tot}`$ is computed
 value that is not rational, that value is the vector's `factor`. The vector's components are then `{m, q}` with
 $`e_m = \texttt{factor} \cdot q_m`$ ($`q_m = [n, d]`$, here always an integer).
 
+A document's table of bases stops at $`J = 4`$, or earlier by the rule of section 18. A line after the table names
+the larger $`J`$ of the record and of the files of section 14.2.
+
 ### 14.5 The crystal field
 
 The crystal field of a site of symmetry $`\mathsf{G}`$ [Bet29] is the operator $`\sum_{k,q} B^k_q\, C^{(k)}_q`$, summed over the electrons.
@@ -3284,11 +3287,10 @@ The copies' points and their images under the elements are in the record only (s
 In the part Angular momentum, for a group of type I, whose subduction from $`\mathsf{O(3)}`$ is the same at
 both parities, one table gives both. In a group that contains $`\mathsfit{i}`$, a table has only the irreps of
 its parity, the others having multiplicity 0 for every $`J`$. A table of multiplicities too wide for the line
-is split into blocks of columns of about equal size. A table of bases stops before the first $`J`$ at which a
-vector fills more than four lines. Thus the bases of $`\mathsf{I}`$ and $`\mathsf{I_{h}}`$ are set for
-$`J \le 3`$, and those of every other group for all the $`J \le 10`$ of its record. The records of
-$`\mathsf{I}`$ and $`\mathsf{I_{h}}`$ hold theirs for $`J \le 10`$, and the files of section 14.2 up to
-$`J = 60`$.
+is split into blocks of columns of about equal size. A table of bases stops at $`J = 4`$ (section 14.4), or
+before the first $`J`$ at which a vector fills more than four lines. Thus the bases of $`\mathsf{I}`$ and
+$`\mathsf{I_{h}}`$ are set for $`J \le 3`$, and those of every other group for $`J \le 4`$. The records hold
+their blocks for $`J \le 10`$, and the files of section 14.2 up to $`J = 60`$.
 
 Continuous groups. A continuous group's document sets its class space (section 16) with its Haar measure. Its
 part Representations sets the irrep families and the matrices of their irreps on each component, as functions
