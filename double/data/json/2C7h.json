@@ -50096,7 +50096,8 @@
           ]
         }
       ]
-    }
+    },
+    "vector_pairs": "rotation/C7h#/invariants/vector_pairs"
   },
   "jj_configurations": {
     "levels": [

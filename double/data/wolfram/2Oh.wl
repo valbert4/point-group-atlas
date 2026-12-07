@@ -23514,7 +23514,8 @@ o3d = <|
         |>
       },
       "levels" -> {}
-    |>
+    |>,
+    "vector_pairs" -> "rotation/Oh#/invariants/vector_pairs"
   |>,
   "jj_configurations" -> <|
     "levels" -> {

@@ -3444,6 +3444,10 @@ o3md = {
         'symbol': '2D_12h(D_6d)',
         'symmetry_number': 'rotation/D12h#/group/symmetry_number'
     },
+    'invariants': {
+        'two_vectors': 'magnetic/D12h-D6d#/invariants/two_vectors',
+        'vector_pairs': 'magnetic/D12h-D6d#/invariants/vector_pairs'
+    },
     'level_couplings': {
         'file': 'data/level_couplings/2D12h-D6d.json.gz',
         'levels': [

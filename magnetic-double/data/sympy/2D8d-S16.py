@@ -7781,6 +7781,10 @@ o3md = {
         'symbol': '2D_8d(S_16)',
         'symmetry_number': 'rotation/D8d#/group/symmetry_number'
     },
+    'invariants': {
+        'two_vectors': 'magnetic/D8d-S16#/invariants/two_vectors',
+        'vector_pairs': 'magnetic/D8d-S16#/invariants/vector_pairs'
+    },
     'level_couplings': {
         'file': 'data/level_couplings/2D8d-S16.json.gz',
         'levels': [

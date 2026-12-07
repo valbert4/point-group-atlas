@@ -1149,7 +1149,8 @@ o3d = {
                     'members': ['1E3h', '2E3h']
                 }
             ]
-        }
+        },
+        'vector_pairs': 'rotation/S4#/invariants/vector_pairs'
     },
     'jj_configurations': {
         'levels': [

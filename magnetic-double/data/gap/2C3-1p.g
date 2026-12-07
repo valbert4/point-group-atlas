@@ -335,6 +335,10 @@ o3md := rec(
     ("symbol") := "2C_31'",
     ("symmetry_number") := "rotation/C3#/group/symmetry_number"
   ),
+  ("invariants") := rec(
+    ("two_vectors") := "magnetic/C3-1p#/invariants/two_vectors",
+    ("vector_pairs") := "magnetic/C3-1p#/invariants/vector_pairs"
+  ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2C3-1p.json.gz",
     ("levels") := [

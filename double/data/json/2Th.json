@@ -39199,7 +39199,8 @@
           ]
         }
       ]
-    }
+    },
+    "vector_pairs": "rotation/Th#/invariants/vector_pairs"
   },
   "jj_configurations": {
     "levels": [

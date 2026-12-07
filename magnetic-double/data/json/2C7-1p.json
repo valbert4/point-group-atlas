@@ -3262,6 +3262,10 @@
     "symbol": "2C_71'",
     "symmetry_number": "rotation/C7#/group/symmetry_number"
   },
+  "invariants": {
+    "two_vectors": "magnetic/C7-1p#/invariants/two_vectors",
+    "vector_pairs": "magnetic/C7-1p#/invariants/vector_pairs"
+  },
   "level_couplings": {
     "file": "data/level_couplings/2C7-1p.json.gz",
     "levels": [

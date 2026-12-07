@@ -2290,6 +2290,10 @@ o3md = <|
     "symbol" -> "2T_h1'",
     "symmetry_number" -> "rotation/Th#/group/symmetry_number"
   |>,
+  "invariants" -> <|
+    "two_vectors" -> "magnetic/Th-1p#/invariants/two_vectors",
+    "vector_pairs" -> "magnetic/Th-1p#/invariants/vector_pairs"
+  |>,
   "level_couplings" -> <|
     "file" -> "data/level_couplings/2Th-1p.json.gz",
     "levels" -> {

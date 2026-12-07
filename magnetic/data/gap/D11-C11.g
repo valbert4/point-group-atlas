@@ -1769,18 +1769,7 @@ o3m := rec(
             rec( ("0,0,2;0,0,1") := 1 )
           ]
         ),
-        rec(
-          ("a") := 2,
-          ("b") := 2,
-          ("basis") := [
-            rec( ("0,2,0;0,2,0") := 1, ("1,1,0;1,1,0") := 2, ("2,0,0;2,0,0") := 1 ),
-            rec( ("0,2,0;2,0,0") := 1, ("1,1,0;1,1,0") := -2, ("2,0,0;0,2,0") := 1 ),
-            rec( ("0,2,0;0,0,2") := 1, ("2,0,0;0,0,2") := 1 ),
-            rec( ("0,1,1;0,1,1") := 1, ("1,0,1;1,0,1") := 1 ),
-            rec( ("0,0,2;0,2,0") := 1, ("0,0,2;2,0,0") := 1 ),
-            rec( ("0,0,2;0,0,2") := 1 )
-          ]
-        ),
+        "rotation/D11#/invariants/vector_pairs/1/polynomials/4",
         rec(
           ("a") := 3,
           ("b") := 1,
@@ -1795,7 +1784,180 @@ o3m := rec(
           ]
         )
       ]
-    )
+    ),
+    ("vector_pairs") := [
+      rec(
+        ("counts") := "rotation/D11#/invariants/vector_pairs/0/counts",
+        ("kinds") := [ "polar_even", "polar_even" ],
+        ("polynomials") := "rotation/D11#/invariants/vector_pairs/0/polynomials"
+      ),
+      rec(
+        ("counts") := [
+          rec( ("a") := 1, ("b") := 1, ("count") := 1 ),
+          rec( ("a") := 1, ("b") := 2, ("count") := 1 ),
+          rec( ("a") := 1, ("b") := 3, ("count") := 2 ),
+          rec( ("a") := 1, ("b") := 4, ("count") := 2 ),
+          rec( ("a") := 1, ("b") := 5, ("count") := 3 ),
+          rec( ("a") := 2, ("b") := 1, ("count") := 3 ),
+          rec( ("a") := 2, ("b") := 2, ("count") := 6 ),
+          rec( ("a") := 2, ("b") := 3, ("count") := 7 ),
+          rec( ("a") := 2, ("b") := 4, ("count") := 10 ),
+          rec( ("a") := 3, ("b") := 1, ("count") := 2 ),
+          rec( ("a") := 3, ("b") := 2, ("count") := 3 ),
+          rec( ("a") := 3, ("b") := 3, ("count") := 6 ),
+          rec( ("a") := 4, ("b") := 1, ("count") := 5 ),
+          rec( ("a") := 4, ("b") := 2, ("count") := 10 ),
+          rec( ("a") := 5, ("b") := 1, ("count") := 3 )
+        ],
+        ("kinds") := [ "polar_even", "polar_odd" ],
+        ("polynomials") := [
+          rec(
+            ("a") := 1,
+            ("b") := 1,
+            ("basis") := [ rec( ("0,1,0;1,0,0") := -1, ("1,0,0;0,1,0") := 1 ) ]
+          ),
+          rec(
+            ("a") := 1,
+            ("b") := 2,
+            ("basis") := [ rec( ("0,1,0;1,0,1") := -1, ("1,0,0;0,1,1") := 1 ) ]
+          ),
+          rec(
+            ("a") := 1,
+            ("b") := 3,
+            ("basis") := [
+              rec(
+                ("0,1,0;1,2,0") := -1,
+                ("0,1,0;3,0,0") := -1,
+                ("1,0,0;0,3,0") := 1,
+                ("1,0,0;2,1,0") := 1
+              ),
+              rec( ("0,1,0;1,0,2") := -1, ("1,0,0;0,1,2") := 1 )
+            ]
+          ),
+          rec(
+            ("a") := 2,
+            ("b") := 1,
+            ("basis") := [
+              rec( ("0,2,0;0,0,1") := 1, ("2,0,0;0,0,1") := 1 ),
+              rec( ("0,1,1;0,1,0") := 1, ("1,0,1;1,0,0") := 1 ),
+              rec( ("0,0,2;0,0,1") := 1 )
+            ]
+          ),
+          "rotation/D11#/invariants/vector_pairs/0/polynomials/4",
+          rec(
+            ("a") := 3,
+            ("b") := 1,
+            ("basis") := [
+              rec(
+                ("0,3,0;1,0,0") := -1,
+                ("1,2,0;0,1,0") := 1,
+                ("2,1,0;1,0,0") := -1,
+                ("3,0,0;0,1,0") := 1
+              ),
+              rec( ("0,1,2;1,0,0") := -1, ("1,0,2;0,1,0") := 1 )
+            ]
+          )
+        ]
+      ),
+      rec(
+        ("counts") := "rotation/D11#/invariants/vector_pairs/1/counts",
+        ("kinds") := [ "polar_even", "axial_even" ],
+        ("polynomials") := "rotation/D11#/invariants/vector_pairs/1/polynomials"
+      ),
+      rec(
+        ("counts") := "rotation/C11v#/invariants/vector_pairs/0/counts",
+        ("kinds") := [ "polar_odd", "polar_odd" ],
+        ("polynomials") := "rotation/C11v#/invariants/vector_pairs/0/polynomials"
+      ),
+      rec(
+        ("counts") := "rotation/C11v#/invariants/vector_pairs/1/counts",
+        ("kinds") := [ "polar_odd", "axial_even" ],
+        ("polynomials") := "rotation/C11v#/invariants/vector_pairs/1/polynomials"
+      ),
+      rec(
+        ("counts") := "rotation/C11v#/invariants/vector_pairs/0/counts",
+        ("kinds") := [ "polar_odd", "axial_odd" ],
+        ("polynomials") := "rotation/C11v#/invariants/vector_pairs/0/polynomials"
+      ),
+      rec(
+        ("counts") := "rotation/D11#/invariants/vector_pairs/2/counts",
+        ("kinds") := [ "axial_even", "axial_even" ],
+        ("polynomials") := "rotation/D11#/invariants/vector_pairs/2/polynomials"
+      ),
+      rec(
+        ("counts") := [
+          rec( ("a") := 1, ("b") := 1, ("count") := 1 ),
+          rec( ("a") := 1, ("b") := 2, ("count") := 1 ),
+          rec( ("a") := 1, ("b") := 3, ("count") := 2 ),
+          rec( ("a") := 1, ("b") := 4, ("count") := 2 ),
+          rec( ("a") := 1, ("b") := 5, ("count") := 3 ),
+          rec( ("a") := 2, ("b") := 1, ("count") := 3 ),
+          rec( ("a") := 2, ("b") := 2, ("count") := 6 ),
+          rec( ("a") := 2, ("b") := 3, ("count") := 7 ),
+          rec( ("a") := 2, ("b") := 4, ("count") := 10 ),
+          rec( ("a") := 3, ("b") := 1, ("count") := 2 ),
+          rec( ("a") := 3, ("b") := 2, ("count") := 3 ),
+          rec( ("a") := 3, ("b") := 3, ("count") := 6 ),
+          rec( ("a") := 4, ("b") := 1, ("count") := 5 ),
+          rec( ("a") := 4, ("b") := 2, ("count") := 10 ),
+          rec( ("a") := 5, ("b") := 1, ("count") := 3 )
+        ],
+        ("kinds") := [ "axial_even", "axial_odd" ],
+        ("polynomials") := [
+          rec(
+            ("a") := 1,
+            ("b") := 1,
+            ("basis") := [ rec( ("0,1,0;1,0,0") := -1, ("1,0,0;0,1,0") := 1 ) ]
+          ),
+          rec(
+            ("a") := 1,
+            ("b") := 2,
+            ("basis") := [ rec( ("0,1,0;1,0,1") := -1, ("1,0,0;0,1,1") := 1 ) ]
+          ),
+          rec(
+            ("a") := 1,
+            ("b") := 3,
+            ("basis") := [
+              rec(
+                ("0,1,0;1,2,0") := -1,
+                ("0,1,0;3,0,0") := -1,
+                ("1,0,0;0,3,0") := 1,
+                ("1,0,0;2,1,0") := 1
+              ),
+              rec( ("0,1,0;1,0,2") := -1, ("1,0,0;0,1,2") := 1 )
+            ]
+          ),
+          rec(
+            ("a") := 2,
+            ("b") := 1,
+            ("basis") := [
+              rec( ("0,2,0;0,0,1") := 1, ("2,0,0;0,0,1") := 1 ),
+              rec( ("0,1,1;0,1,0") := 1, ("1,0,1;1,0,0") := 1 ),
+              rec( ("0,0,2;0,0,1") := 1 )
+            ]
+          ),
+          "rotation/D11#/invariants/vector_pairs/2/polynomials/4",
+          rec(
+            ("a") := 3,
+            ("b") := 1,
+            ("basis") := [
+              rec(
+                ("0,3,0;1,0,0") := -1,
+                ("1,2,0;0,1,0") := 1,
+                ("2,1,0;1,0,0") := -1,
+                ("3,0,0;0,1,0") := 1
+              ),
+              rec( ("0,1,2;1,0,0") := -1, ("1,0,2;0,1,0") := 1 )
+            ]
+          )
+        ]
+      ),
+      rec(
+        ("counts") := "rotation/C11v#/invariants/vector_pairs/0/counts",
+        ("kinds") := [ "axial_odd", "axial_odd" ],
+        ("polynomials") := "rotation/C11v#/invariants/vector_pairs/0/polynomials"
+      )
+    ]
   ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/D11-C11.json.gz",

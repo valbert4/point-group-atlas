@@ -4056,7 +4056,8 @@
           ]
         }
       ]
-    }
+    },
+    "vector_pairs": "rotation/S4#/invariants/vector_pairs"
   },
   "jj_configurations": {
     "levels": [

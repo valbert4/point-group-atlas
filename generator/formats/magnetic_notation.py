@@ -194,20 +194,21 @@ MAGNETIC = (
       r"$D^{\Lambda}(\elt{h})^{\top} N = N\, D^{\Lambda^{\elt{a}}}(\elt{h})^{\top}$",
       "N", "N^{*}", "N_{*}", "N^{-#}", scope=SECTIONS + ("*|corep_matrices|",),
       defined="conv:32.2", index=True),
-    # the invariants in two vectors (section 35.1, which writes the degrees as field names)
+    # the invariants in two vectors (section 35.1, which writes the degrees as field names): the first and the second
+    # vector of a pair, the polar vector even under time reversal and the axial vector odd under it in two_vectors
     S("index.degree.polar", "index", "a",
-      r"the degree of an invariant in the polar vector even under time reversal", "a",
+      r"the degree of an invariant in the first vector of a pair", "a",
       scope="*|invariants|", defined="part:invariants"),
     S("index.degree.axial", "index", "b",
-      r"the degree of an invariant in the axial vector odd under time reversal", "b",
+      r"the degree of an invariant in the second vector of a pair", "b",
       scope="*|invariants|", defined="part:invariants"),
     S("local.component.polar", "local", r"u_x",
-      r"a component $u_x$, $u_y$ or $u_z$ of the polar vector even under time reversal of the "
-      r"invariants in two vectors", "u_{x}", "u_{y}", "u_{z}", "u_{x}^{#}", "u_{y}^{#}",
+      r"a component $u_x$, $u_y$ or $u_z$ of the first vector of a pair, in the invariants in two vectors",
+      "u_{x}", "u_{y}", "u_{z}", "u_{x}^{#}", "u_{y}^{#}",
       "u_{z}^{#}", scope=("*|invariants|",), defined=("part:invariants",)),
     S("local.component.axial", "local", r"v_x",
-      r"a component $v_x$, $v_y$ or $v_z$ of the axial vector odd under time reversal of the "
-      r"invariants in two vectors", "v_{x}", "v_{y}", "v_{z}", "v_{x}^{#}", "v_{y}^{#}",
+      r"a component $v_x$, $v_y$ or $v_z$ of the second vector of a pair, in the invariants in two vectors",
+      "v_{x}", "v_{y}", "v_{z}", "v_{x}^{#}", "v_{y}^{#}",
       "v_{z}^{#}", scope=("*|invariants|",), defined=("part:invariants",)),
     # the subgroup lattices (section 36)
     S("group.subgroup.point", "group", r"\grp{K}",

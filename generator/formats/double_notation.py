@@ -60,6 +60,9 @@ DROP_UNUSED = (
     # the symbols of sections 2.2, 6.8 and 13.4 of Rotation's conventions (the couplings of a level, the symmetry
     # number and the numbering of vibrations)
     "local.couplings.sum", "local.couplings.partners", "local.symmetry.number", "local.vibration.number",
+    # the degrees and the components of the section Invariants in two vectors (section 13.5), which the documents of
+    # this catalogue name by a pointer to those of volume I
+    "index.degree.first", "index.degree.second", "local.component.first", "local.component.second",
     "irrep.alias.point",
     "typography.spectroscopic", "group.abstract.dihedral", "head.level",
     "group.abstract.alternating", "accent.conjugate.star", "operator.degree",

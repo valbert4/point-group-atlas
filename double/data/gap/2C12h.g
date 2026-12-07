@@ -27125,7 +27125,8 @@ o3d := rec(
           ("members") := [ "1E11hu", "2E11hu" ]
         )
       ]
-    )
+    ),
+    ("vector_pairs") := "rotation/C12h#/invariants/vector_pairs"
   ),
   ("jj_configurations") := rec(
     ("levels") := [

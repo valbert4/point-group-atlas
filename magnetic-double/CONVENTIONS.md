@@ -94,6 +94,7 @@ groups, of the double point groups or of the magnetic point groups by a pointer,
   (sections 32.1 and 38).
 - `N` (magnetic type II): a block of the table of $`\mathsf{2G}`$ (section 42.2).
 - `frame` (magnetic type III): the frame $`F`$ of the record of $`\mathsf{M}`$ (section 30.3).
+- `two_vectors` and `vector_pairs` (in `invariants`): the invariants of $`\mathsf{M}`$ in two vectors (section 35.1).
 - `pointer` (in `clebsch_gordan`): a coupling of the table of $`\mathsf{2H}`$ (section 46).
 - `lattice` and `record` (in `subgroup_lattice`): the values of section 48.
 - `image`, `section_of` and the other pointers of a section record: the values of section 47.

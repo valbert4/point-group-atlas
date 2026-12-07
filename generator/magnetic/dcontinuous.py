@@ -1070,6 +1070,7 @@ def subgroup_classes(M):
 def record(stem):
     """The record of a continuous group of magnetic-double."""
     from . import dcontinuous_clebsch_gordan as DCC
+    from .drecords import two_vector_pointers
     M = DMagnetic(stem)
     g3 = M.M3["group"]
     grp = {"symbol": symbol_of(M), "hermann_mauguin": "^d" + g3["hermann_mauguin"],
@@ -1093,7 +1094,9 @@ def record(stem):
            "unitary_irreps": pointer("double", M.H.stem, "/character_functions/irrep_families"),
            "class_space": pointer("double", M.H.stem, "/character_functions/class_space"),
            "vector_corepresentations": pointer("magnetic", M.m, "/corepresentations"),
-           "vector_products": pointer("magnetic", M.m, "/fusion")}
+           "vector_products": pointer("magnetic", M.m, "/fusion"),
+           # the invariants in two vectors, those of M (section 40.5)
+           "invariants": two_vector_pointers(M.m)}
     coreps = M.corepresentations()
     vector = M.vector_corepresentations()
     entries = []

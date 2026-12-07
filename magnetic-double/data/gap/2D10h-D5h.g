@@ -1953,6 +1953,10 @@ o3md := rec(
     ("symbol") := "2D_10h(D_5h)",
     ("symmetry_number") := "rotation/D10h#/group/symmetry_number"
   ),
+  ("invariants") := rec(
+    ("two_vectors") := "magnetic/D10h-D5h#/invariants/two_vectors",
+    ("vector_pairs") := "magnetic/D10h-D5h#/invariants/vector_pairs"
+  ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2D10h-D5h.json.gz",
     ("levels") := [

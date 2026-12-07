@@ -120,9 +120,9 @@ class Continuous:
     """A continuous record of the point groups: its components (their Haar masses, their squares),
     its families of irreps and their characters."""
 
-    def __init__(self, stem):
+    def __init__(self, stem, rec=None):
         self.stem = stem
-        self.rec = serialize.read_json(names.rotation_record_path(stem))
+        self.rec = rec if rec is not None else serialize.read_json(names.rotation_record_path(stem))
         self.group = self.rec["group"]
         cs = self.rec["character_functions"]["class_space"]
         self.components = [c["id"] for c in cs["components"]]
@@ -949,8 +949,8 @@ def symmetric_traces(c, s, top):
     return out
 
 
-def two_vector_counts(M):
-    """c(a, b) by the Molien series of the pair INV.PAIR, with the Haar integral of G."""
+def two_vector_counts(M, pair=INV.PAIR):
+    """c(a, b) by the Molien series of the pair of kinds `pair`, with the Haar integral of G."""
     G = M.G
     els = elements_of(M)
     weight = F(1, 2) if M.grey else F(1)
@@ -959,8 +959,8 @@ def two_vector_counts(M):
         for b in range(1, INV.COUNT_DEGREE - a + 1):
             total = Cyc.zero()
             for c, t in els:
-                u = symmetric_traces(c, kind_sign(INV.PAIR[0], c, t), a)[a]
-                v = symmetric_traces(c, kind_sign(INV.PAIR[1], c, t), b)[b]
+                u = symmetric_traces(c, kind_sign(pair[0], c, t), a)[a]
+                v = symmetric_traces(c, kind_sign(pair[1], c, t), b)[b]
                 x = times(u, v)
                 total = total + Cyc.rational(G.mass[c] * weight) * (
                     G.average(x) if G.arc(c) else at_zero(x))
@@ -977,11 +977,11 @@ AT_ZERO = {"Cphi": (1, 1, 1), "iCphi": (-1, -1, -1), "sv": (1, -1, 1), "c2p": (1
 ROTATIONS = {"z": (0, 1), "x": (1, 2)}
 
 
-def two_vector_basis(M, a, b):
+def two_vector_basis(M, a, b, pair=INV.PAIR):
     """The reduced row echelon basis of the invariant polynomials of degree (a, b) in the two
-    vectors, scaled (section 35.1): the polynomials that the rotations' generators send to 0 and
-    that the elements at angle 0 of the components of G leave as they are, time reversal too in type
-    II."""
+    vectors of the kinds `pair`, scaled (section 35.1): the polynomials that the rotations'
+    generators send to 0 and that the elements at angle 0 of the components of G leave as they are,
+    time reversal too in type II."""
     monos = INV.monomials(a, b)
     col = {m: i for i, m in enumerate(monos)}
     rows = []
@@ -1005,7 +1005,7 @@ def two_vector_basis(M, a, b):
                 rows.append([Cyc.rational(x) for x in row])
     for c, t in elements_of(M):
         d = AT_ZERO[c]
-        s1, s2 = (kind_sign(k, c, t) for k in INV.PAIR)
+        s1, s2 = (kind_sign(k, c, t) for k in pair)
         for m in monos:
             sign = s1 ** a * s2 ** b
             for k in range(3):
@@ -1032,16 +1032,42 @@ def two_vector_basis(M, a, b):
     return out
 
 
-def two_vectors(M):
-    cs = two_vector_counts(M)
+def two_vectors(M, pair=INV.PAIR, kinds=None):
+    """The invariants in the two vectors of the kinds `pair` (the field two_vectors for INV.PAIR), under the names
+    `kinds` (by default the pair's)."""
+    cs = two_vector_counts(M, pair)
     polys = []
     for a in range(1, INV.DEGREE):
         for b in range(1, INV.DEGREE - a + 1):
-            basis = two_vector_basis(M, a, b)
+            basis = two_vector_basis(M, a, b, pair)
             if len(basis) != next(c["count"] for c in cs if (c["a"], c["b"]) == (a, b)):
                 raise AssertionError("%s: the invariants of degree (%d, %d)" % (M.G.stem, a, b))
             polys.append({"a": a, "b": b, "basis": basis})
-    return {"kinds": list(INV.PAIR), "counts": cs, "polynomials": polys}
+    return {"kinds": list(kinds or pair), "counts": cs, "polynomials": polys}
+
+
+def vector_pairs(M):
+    """The field vector_pairs (sections 35.1 and 37.6): the pairs INV.OTHER_PAIRS, as two_vectors is."""
+    return [two_vectors(M, pair) for pair in INV.OTHER_PAIRS]
+
+
+class PointAsMagnetic:
+    """A continuous point group as a magnetic group without antiunitary elements (volume I, rotation/CONVENTIONS.md
+    section 13.5): the sign of every component is +1."""
+    grey = False
+
+    def __init__(self, G):
+        self.G = G
+
+    def sign(self, c):
+        return 1
+
+
+def point_pairs(stem, rec):
+    """The field vector_pairs of the continuous record `rec` of volume I, of the group `stem`: the pairs
+    INV.POINT_PAIRS, each with the kinds polar and axial, read from its class space."""
+    M = PointAsMagnetic(Continuous(stem, rec))
+    return [two_vectors(M, tuple(INV.POINT_KINDS[k] for k in pair), pair) for pair in INV.POINT_PAIRS]
 
 
 # ---------------------------------------------------------------- the record
@@ -1104,8 +1130,11 @@ def record(stem):
     poles, rules = multipoles(M)
     doc["invariants"] = {"rings": {k: rot(s, "/invariants") for k, s in img.items()},
                          "multipoles": poles, "every_rank": rules,
-                         "bases": rot(g, "/subduction_basis"), "two_vectors": two_vectors(M)}
+                         "bases": rot(g, "/subduction_basis"), "two_vectors": two_vectors(M),
+                         "vector_pairs": vector_pairs(M)}
     # the couplings of the levels (section 37.8): level_couplings and vector_series, and the record's file of tensors
     from . import lc_continuous as LCC
     LCC.add_to_record("magnetic", stem, doc)
+    # the values of the invariants in two vectors that a record of volume I it names holds, by pointer (section 37.6)
+    INV.point_to_volume_one(doc, INV.point_group_pairs)
     return doc

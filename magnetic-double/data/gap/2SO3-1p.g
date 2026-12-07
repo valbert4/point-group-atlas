@@ -2692,6 +2692,10 @@ o3md := rec(
     ("symbol") := "SU(2)1'",
     ("symmetry_number") := "rotation/SO3#/group/symmetry_number"
   ),
+  ("invariants") := rec(
+    ("two_vectors") := "magnetic/SO3-1p#/invariants/two_vectors",
+    ("vector_pairs") := "magnetic/SO3-1p#/invariants/vector_pairs"
+  ),
   ("level_couplings") := rec(
     ("condition_grammar") := [ "always", "K even", "K odd", "K <= 2j", "K > 2j" ],
     ("families") := [

@@ -7645,7 +7645,8 @@ o3d := rec(
           ("members") := [ "1G3hu", "2G3hu" ]
         )
       ]
-    )
+    ),
+    ("vector_pairs") := "rotation/Th#/invariants/vector_pairs"
   ),
   ("jj_configurations") := rec(
     ("levels") := [

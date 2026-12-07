@@ -1538,6 +1538,10 @@ o3md = <|
     "symbol" -> "2S_18(C_9)",
     "symmetry_number" -> "rotation/S18#/group/symmetry_number"
   |>,
+  "invariants" -> <|
+    "two_vectors" -> "magnetic/S18-C9#/invariants/two_vectors",
+    "vector_pairs" -> "magnetic/S18-C9#/invariants/vector_pairs"
+  |>,
   "level_couplings" -> <|
     "file" -> "data/level_couplings/2S18-C9.json.gz",
     "levels" -> {

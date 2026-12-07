@@ -805,6 +805,10 @@ o3md = <|
     "symbol" -> "2O(T)",
     "symmetry_number" -> "rotation/O#/group/symmetry_number"
   |>,
+  "invariants" -> <|
+    "two_vectors" -> "magnetic/O-T#/invariants/two_vectors",
+    "vector_pairs" -> "magnetic/O-T#/invariants/vector_pairs"
+  |>,
   "level_couplings" -> <|
     "file" -> "data/level_couplings/2O-T.json.gz",
     "levels" -> {

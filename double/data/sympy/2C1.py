@@ -246,7 +246,8 @@ o3d = {
                     'members': ['A1h', 'A1h']
                 }
             ]
-        }
+        },
+        'vector_pairs': 'rotation/C1#/invariants/vector_pairs'
     },
     'jj_configurations': {
         'levels': [

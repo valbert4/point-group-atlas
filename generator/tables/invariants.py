@@ -1,4 +1,5 @@
-"""The invariant polynomials of a record (CONVENTIONS.md section 13.1).
+"""The invariant polynomials of a record (CONVENTIONS.md section 13.1), and those in two vectors (vector_pairs, section
+13.5), computed by the magnetic catalogue's code (magnetic/invariants.py, magnetic/continuous.py).
 
 The polynomials f in x, y, z with T(g) f = f for every element g (cartesian.py's action) form a
 ring.  Every polynomial is uniquely a sum of r^(2k) times harmonic polynomials, r^2 = x^2 + y^2 +
@@ -659,8 +660,14 @@ def continuous_block(doc, name):
 
 
 def attach(doc, name):
-    """Set the invariants block of a record."""
+    """Set the invariants block of a record, with the invariants in two vectors of its three pairs, polar and axial
+    (vector_pairs, section 13.5), which the magnetic catalogue's code computes for a group without antiunitary
+    elements."""
     if names.kind_of(name) == "continuous":
+        from ..magnetic import continuous as MC
         doc["invariants"] = continuous_block(doc, name)
+        doc["invariants"]["vector_pairs"] = MC.point_pairs(name, doc)
     else:
+        from ..magnetic import invariants as MI
         doc["invariants"] = finite_block(doc, name)
+        doc["invariants"]["vector_pairs"] = MI.point_pairs(doc["elements"])

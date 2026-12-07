@@ -933,4 +933,58 @@ degree & polynomial & role\\\midrule\endhead
 4 & $x^{4} - 6x^{2}y^{2} + y^{4}$ & primary\\*
 4 & $x^{3}y - xy^{3}$ & secondary\\
 \bottomrule\end{longtable}}
+\needspace{103pt}
+\section{Invariants in two vectors}\label{s:vector_pairs}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.13.5}{13.5}.
+The invariants of $\grp{C_{4h}}$ in two vectors follow for each of the three pairs of kinds, polar or axial, two vectors of one kind included. A pair is headed by the Jahn symbols of its kinds, that of the first vector first. \label{n:index.degree.first}\label{n:index.degree.second}A row of its first table is a degree $a$ in the first vector. A row gives the number of linearly independent invariants of degree $a$ in it and $b$ in the second vector, for $a + b \le 6$. \label{n:local.component.first}\label{n:local.component.second}The record holds their bases for $a + b \le 4$ (\texttt{vector\symbol{95}pairs}), in the components $u_{x}$, $u_{y}$, $u_{z}$ of the first vector and $v_{x}$, $v_{y}$, $v_{z}$ of the second. A row of the second table is an invariant of the reduced row echelon basis of its degrees. A row gives its degrees $a$ and $b$ and the invariant (polynomial). A pair with the tables of a pair set earlier for another group names that pair in their place.
+\needspace{138pt}
+\paragraph{$\jahn{V}$ and $\jahn{V}$.}
+The vectors are two polar vectors, such as two electric fields.
+{\small\begin{longtable}{@{}rrrrrr@{}}\toprule
+$a$ & $b = 1$ & $b = 2$ & $b = 3$ & $b = 4$ & $b = 5$\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+1 & 3 & 0 & 8 & 0 & 17\\*
+2 & 0 & 10 & 0 & 24 & \\*
+3 & 8 & 0 & 26 &  & \\*
+4 & 0 & 24 &  &  & \\*
+5 & 17 &  &  &  & \\
+\bottomrule\end{longtable}}
+{\small\renewcommand{\arraystretch}{1.2}\begin{longtable}{@{}rrl@{\hspace{18pt}}rrl@{\hspace{18pt}}rrl@{}}\toprule
+$a$ & $b$ & polynomial & $a$ & $b$ & polynomial & $a$ & $b$ & polynomial\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+1 & 1 & $u_{x}v_{x} + u_{y}v_{y}$ & 1 & 3 & $u_{z}v_{z}^{3}$ & 2 & 2 & $u_{z}^{2}v_{z}^{2}$\\*
+1 & 1 & $u_{x}v_{y} - u_{y}v_{x}$ & 2 & 2 & $u_{x}^{2}v_{x}^{2} + u_{y}^{2}v_{y}^{2}$ & 3 & 1 & $u_{x}^{3}v_{x} + u_{y}^{3}v_{y}$\\*
+1 & 1 & $u_{z}v_{z}$ & 2 & 2 & $u_{x}^{2}v_{x}v_{y} - u_{y}^{2}v_{x}v_{y}$ & 3 & 1 & $u_{x}^{3}v_{y} - u_{y}^{3}v_{x}$\\*
+1 & 3 & $u_{x}v_{x}^{3} + u_{y}v_{y}^{3}$ & 2 & 2 & $u_{x}^{2}v_{y}^{2} + u_{y}^{2}v_{x}^{2}$ & 3 & 1 & $u_{x}^{2}u_{y}v_{x} - u_{x}u_{y}^{2}v_{y}$\\*
+1 & 3 & $u_{x}v_{x}^{2}v_{y} - u_{y}v_{x}v_{y}^{2}$ & 2 & 2 & $u_{x}^{2}v_{z}^{2} + u_{y}^{2}v_{z}^{2}$ & 3 & 1 & $u_{x}^{2}u_{y}v_{y} + u_{x}u_{y}^{2}v_{x}$\\*
+1 & 3 & $u_{x}v_{x}v_{y}^{2} + u_{y}v_{x}^{2}v_{y}$ & 2 & 2 & $u_{x}u_{y}v_{x}^{2} - u_{x}u_{y}v_{y}^{2}$ & 3 & 1 & $u_{x}^{2}u_{z}v_{z} + u_{y}^{2}u_{z}v_{z}$\\*
+1 & 3 & $u_{x}v_{x}v_{z}^{2} + u_{y}v_{y}v_{z}^{2}$ & 2 & 2 & $u_{x}u_{y}v_{x}v_{y}$ & 3 & 1 & $u_{x}u_{z}^{2}v_{x} + u_{y}u_{z}^{2}v_{y}$\\*
+1 & 3 & $u_{x}v_{y}^{3} - u_{y}v_{x}^{3}$ & 2 & 2 & $u_{x}u_{z}v_{x}v_{z} + u_{y}u_{z}v_{y}v_{z}$ & 3 & 1 & $u_{x}u_{z}^{2}v_{y} - u_{y}u_{z}^{2}v_{x}$\\*
+1 & 3 & $u_{x}v_{y}v_{z}^{2} - u_{y}v_{x}v_{z}^{2}$ & 2 & 2 & $u_{x}u_{z}v_{y}v_{z} - u_{y}u_{z}v_{x}v_{z}$ & 3 & 1 & $u_{z}^{3}v_{z}$\\*
+1 & 3 & $u_{z}v_{x}^{2}v_{z} + u_{z}v_{y}^{2}v_{z}$ & 2 & 2 & $u_{z}^{2}v_{x}^{2} + u_{z}^{2}v_{y}^{2}$ &  &  & \\
+\bottomrule\end{longtable}}
+\needspace{138pt}
+\paragraph{$\jahn{V}$ and $\jahn{eV}$.}
+The vectors are a polar vector, such as an electric field, and an axial vector, such as a magnetic field.
+{\small\begin{longtable}{@{}rrrrrr@{}}\toprule
+$a$ & $b = 1$ & $b = 2$ & $b = 3$ & $b = 4$ & $b = 5$\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+1 & 0 & 0 & 0 & 0 & 0\\*
+2 & 4 & 10 & 14 & 24 & \\*
+3 & 0 & 0 & 0 &  & \\*
+4 & 11 & 24 &  &  & \\*
+5 & 0 &  &  &  & \\
+\bottomrule\end{longtable}}
+{\small\renewcommand{\arraystretch}{1.2}\begin{longtable}{@{}rrl@{\hspace{18pt}}rrl@{\hspace{18pt}}rrl@{}}\toprule
+$a$ & $b$ & polynomial & $a$ & $b$ & polynomial & $a$ & $b$ & polynomial\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+2 & 1 & $u_{x}^{2}v_{z} + u_{y}^{2}v_{z}$ & 2 & 2 & $u_{x}^{2}v_{x}v_{y} - u_{y}^{2}v_{x}v_{y}$ & 2 & 2 & $u_{x}u_{z}v_{x}v_{z} + u_{y}u_{z}v_{y}v_{z}$\\*
+2 & 1 & $u_{x}u_{z}v_{x} + u_{y}u_{z}v_{y}$ & 2 & 2 & $u_{x}^{2}v_{y}^{2} + u_{y}^{2}v_{x}^{2}$ & 2 & 2 & $u_{x}u_{z}v_{y}v_{z} - u_{y}u_{z}v_{x}v_{z}$\\*
+2 & 1 & $u_{x}u_{z}v_{y} - u_{y}u_{z}v_{x}$ & 2 & 2 & $u_{x}^{2}v_{z}^{2} + u_{y}^{2}v_{z}^{2}$ & 2 & 2 & $u_{z}^{2}v_{x}^{2} + u_{z}^{2}v_{y}^{2}$\\*
+2 & 1 & $u_{z}^{2}v_{z}$ & 2 & 2 & $u_{x}u_{y}v_{x}^{2} - u_{x}u_{y}v_{y}^{2}$ & 2 & 2 & $u_{z}^{2}v_{z}^{2}$\\*
+2 & 2 & $u_{x}^{2}v_{x}^{2} + u_{y}^{2}v_{y}^{2}$ & 2 & 2 & $u_{x}u_{y}v_{x}v_{y}$ &  &  & \\
+\bottomrule\end{longtable}}
+\needspace{46pt}
+\paragraph{$\jahn{eV}$ and $\jahn{eV}$.}
+The vectors are two axial vectors, such as two magnetic fields. The tables of the pair are those of the pair $\jahn{V}$ and $\jahn{V}$ of \href{C4.pdf}{$\grp{C_{4}}$}, in the section Invariants in two vectors of its document.
 \end{document}

@@ -18,6 +18,7 @@ o3d := rec(
     ("symbol") := "C_9",
     ("symmetry_number") := "rotation/C9#/group/symmetry_number"
   ),
+  ("invariants") := rec( ("vector_pairs") := "rotation/C9#/invariants/vector_pairs" ),
   ("orbifold") := "rotation/C9#/orbifold",
   ("schema") := "point-group-atlas/double/section/1",
   ("subgroup_lattice") := rec(

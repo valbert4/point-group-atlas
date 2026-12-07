@@ -12048,7 +12048,8 @@
           ]
         }
       ]
-    }
+    },
+    "vector_pairs": "rotation/C7#/invariants/vector_pairs"
   },
   "jj_configurations": {
     "levels": [

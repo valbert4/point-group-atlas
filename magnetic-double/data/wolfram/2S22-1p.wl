@@ -7828,6 +7828,10 @@ o3md = <|
     "symbol" -> "2S_221'",
     "symmetry_number" -> "rotation/S22#/group/symmetry_number"
   |>,
+  "invariants" -> <|
+    "two_vectors" -> "magnetic/S22-1p#/invariants/two_vectors",
+    "vector_pairs" -> "magnetic/S22-1p#/invariants/vector_pairs"
+  |>,
   "level_couplings" -> <|
     "file" -> "data/level_couplings/2S22-1p.json.gz",
     "levels" -> {

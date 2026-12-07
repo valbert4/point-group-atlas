@@ -163827,7 +163827,8 @@
           ]
         }
       ]
-    }
+    },
+    "vector_pairs": "rotation/C11h#/invariants/vector_pairs"
   },
   "jj_configurations": {
     "levels": [

@@ -1243,6 +1243,10 @@ o3md := rec(
     ("symbol") := "2S_16(C_8)",
     ("symmetry_number") := "rotation/S16#/group/symmetry_number"
   ),
+  ("invariants") := rec(
+    ("two_vectors") := "magnetic/S16-C8#/invariants/two_vectors",
+    ("vector_pairs") := "magnetic/S16-C8#/invariants/vector_pairs"
+  ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2S16-C8.json.gz",
     ("levels") := [

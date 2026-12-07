@@ -1171,6 +1171,25 @@
       ],
       "type": "object"
     },
+    "invariants": {
+      "additionalProperties": false,
+      "description": "See CONVENTIONS.md section 40.4.",
+      "properties": {
+        "two_vectors": {
+          "description": "See CONVENTIONS.md section 40.4.",
+          "type": "string"
+        },
+        "vector_pairs": {
+          "description": "See CONVENTIONS.md section 40.4.",
+          "type": "string"
+        }
+      },
+      "required": [
+        "two_vectors",
+        "vector_pairs"
+      ],
+      "type": "object"
+    },
     "level_couplings": {
       "additionalProperties": false,
       "description": "See CONVENTIONS.md section 49.7.",
@@ -2568,6 +2587,7 @@
     "domain",
     "fusion",
     "group",
+    "invariants",
     "level_couplings",
     "schema",
     "subduction_corepresentations",

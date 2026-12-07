@@ -8392,7 +8392,8 @@ o3d = {
                 }
             ],
             'levels': []
-        }
+        },
+        'vector_pairs': 'rotation/D6h#/invariants/vector_pairs'
     },
     'jj_configurations': {
         'levels': [

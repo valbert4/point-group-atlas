@@ -1136,6 +1136,10 @@ o3md = {
         'symbol': '2D_6(C_6)',
         'symmetry_number': 'rotation/D6#/group/symmetry_number'
     },
+    'invariants': {
+        'two_vectors': 'magnetic/D6-C6#/invariants/two_vectors',
+        'vector_pairs': 'magnetic/D6-C6#/invariants/vector_pairs'
+    },
     'level_couplings': {
         'file': 'data/level_couplings/2D6-C6.json.gz',
         'levels': [

@@ -1557,6 +1557,10 @@ o3md = {
         'symbol': "2D_91'",
         'symmetry_number': 'rotation/D9#/group/symmetry_number'
     },
+    'invariants': {
+        'two_vectors': 'magnetic/D9-1p#/invariants/two_vectors',
+        'vector_pairs': 'magnetic/D9-1p#/invariants/vector_pairs'
+    },
     'level_couplings': {
         'file': 'data/level_couplings/2D9-1p.json.gz',
         'levels': [

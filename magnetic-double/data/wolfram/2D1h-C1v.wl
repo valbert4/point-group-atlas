@@ -191,6 +191,10 @@ o3md = <|
     "symbol" -> "2D_1h(C_1v)",
     "symmetry_number" -> "rotation/D1h#/group/symmetry_number"
   |>,
+  "invariants" -> <|
+    "two_vectors" -> "magnetic/D1h-C1v#/invariants/two_vectors",
+    "vector_pairs" -> "magnetic/D1h-C1v#/invariants/vector_pairs"
+  |>,
   "level_couplings" -> <|
     "file" -> "data/level_couplings/2D1h-C1v.json.gz",
     "levels" -> {

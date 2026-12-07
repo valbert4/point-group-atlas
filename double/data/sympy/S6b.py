@@ -17,6 +17,7 @@ o3d = {
         'symbol': 'S_6b',
         'symmetry_number': 'rotation/S6#/group/symmetry_number'
     },
+    'invariants': {'vector_pairs': 'rotation/S6#/invariants/vector_pairs'},
     'orbifold': 'rotation/S6#/orbifold',
     'schema': 'point-group-atlas/double/section/1',
     'subgroup_lattice': {

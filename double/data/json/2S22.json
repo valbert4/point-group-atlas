@@ -127159,7 +127159,8 @@
           ]
         }
       ]
-    }
+    },
+    "vector_pairs": "rotation/S22#/invariants/vector_pairs"
   },
   "jj_configurations": {
     "levels": [

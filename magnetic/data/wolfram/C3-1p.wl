@@ -215,41 +215,106 @@ o3m = <|
       "kinds" -> {"polar_even", "axial_odd"},
       "polynomials" -> {
         <|"a" -> 1, "b" -> 1, "basis" -> {}|>,
-        <|
-          "a" -> 1,
-          "b" -> 2,
-          "basis" -> {
-            <|"0,1,0;1,1,0" -> -2, "1,0,0;0,2,0" -> -1, "1,0,0;2,0,0" -> 1|>,
-            <|"0,1,0;0,2,0" -> -1, "0,1,0;2,0,0" -> 1, "1,0,0;1,1,0" -> 2|>,
-            <|"0,1,0;0,1,1" -> 1, "1,0,0;1,0,1" -> 1|>,
-            <|"0,1,0;1,0,1" -> -1, "1,0,0;0,1,1" -> 1|>,
-            <|"0,0,1;0,2,0" -> 1, "0,0,1;2,0,0" -> 1|>,
-            <|"0,0,1;0,0,2" -> 1|>
-          }
-        |>,
+        "rotation/C3#/invariants/vector_pairs/1/polynomials/1",
         <|"a" -> 1, "b" -> 3, "basis" -> {}|>,
         <|"a" -> 2, "b" -> 1, "basis" -> {}|>,
-        <|
-          "a" -> 2,
-          "b" -> 2,
-          "basis" -> {
-            <|"0,2,0;0,2,0" -> 1, "1,1,0;1,1,0" -> 2, "2,0,0;2,0,0" -> 1|>,
-            <|"0,2,0;1,1,0" -> -1, "1,1,0;0,2,0" -> 1, "1,1,0;2,0,0" -> -1, "2,0,0;1,1,0" -> 1|>,
-            <|"0,2,0;1,0,1" -> -1, "1,1,0;0,1,1" -> -2, "2,0,0;1,0,1" -> 1|>,
-            <|"0,2,0;2,0,0" -> 1, "1,1,0;1,1,0" -> -2, "2,0,0;0,2,0" -> 1|>,
-            <|"0,2,0;0,1,1" -> -1, "1,1,0;1,0,1" -> 2, "2,0,0;0,1,1" -> 1|>,
-            <|"0,2,0;0,0,2" -> 1, "2,0,0;0,0,2" -> 1|>,
-            <|"0,1,1;1,1,0" -> -2, "1,0,1;0,2,0" -> -1, "1,0,1;2,0,0" -> 1|>,
-            <|"0,1,1;0,2,0" -> -1, "0,1,1;2,0,0" -> 1, "1,0,1;1,1,0" -> 2|>,
-            <|"0,1,1;0,1,1" -> 1, "1,0,1;1,0,1" -> 1|>,
-            <|"0,1,1;1,0,1" -> -1, "1,0,1;0,1,1" -> 1|>,
-            <|"0,0,2;0,2,0" -> 1, "0,0,2;2,0,0" -> 1|>,
-            <|"0,0,2;0,0,2" -> 1|>
-          }
-        |>,
+        "rotation/C3#/invariants/vector_pairs/1/polynomials/4",
         <|"a" -> 3, "b" -> 1, "basis" -> {}|>
       }
-    |>
+    |>,
+    "vector_pairs" -> {
+      <|
+        "counts" -> "rotation/C3#/invariants/vector_pairs/0/counts",
+        "kinds" -> {"polar_even", "polar_even"},
+        "polynomials" -> "rotation/C3#/invariants/vector_pairs/0/polynomials"
+      |>,
+      <|
+        "counts" -> {
+          <|"a" -> 1, "b" -> 1, "count" -> 0|>,
+          <|"a" -> 1, "b" -> 2, "count" -> 6|>,
+          <|"a" -> 1, "b" -> 3, "count" -> 0|>,
+          <|"a" -> 1, "b" -> 4, "count" -> 15|>,
+          <|"a" -> 1, "b" -> 5, "count" -> 0|>,
+          <|"a" -> 2, "b" -> 1, "count" -> 0|>,
+          <|"a" -> 2, "b" -> 2, "count" -> 12|>,
+          <|"a" -> 2, "b" -> 3, "count" -> 0|>,
+          <|"a" -> 2, "b" -> 4, "count" -> 30|>,
+          <|"a" -> 3, "b" -> 1, "count" -> 0|>,
+          <|"a" -> 3, "b" -> 2, "count" -> 20|>,
+          <|"a" -> 3, "b" -> 3, "count" -> 0|>,
+          <|"a" -> 4, "b" -> 1, "count" -> 0|>,
+          <|"a" -> 4, "b" -> 2, "count" -> 30|>,
+          <|"a" -> 5, "b" -> 1, "count" -> 0|>
+        },
+        "kinds" -> {"polar_even", "polar_odd"},
+        "polynomials" -> {
+          <|"a" -> 1, "b" -> 1, "basis" -> {}|>,
+          "rotation/C3#/invariants/vector_pairs/0/polynomials/1",
+          <|"a" -> 1, "b" -> 3, "basis" -> {}|>,
+          <|"a" -> 2, "b" -> 1, "basis" -> {}|>,
+          "rotation/C3#/invariants/vector_pairs/0/polynomials/4",
+          <|"a" -> 3, "b" -> 1, "basis" -> {}|>
+        }
+      |>,
+      <|
+        "counts" -> "rotation/C3#/invariants/vector_pairs/1/counts",
+        "kinds" -> {"polar_even", "axial_even"},
+        "polynomials" -> "rotation/C3#/invariants/vector_pairs/1/polynomials"
+      |>,
+      <|
+        "counts" -> "rotation/S6#/invariants/vector_pairs/0/counts",
+        "kinds" -> {"polar_odd", "polar_odd"},
+        "polynomials" -> "rotation/S6#/invariants/vector_pairs/0/polynomials"
+      |>,
+      <|
+        "counts" -> "rotation/S6#/invariants/vector_pairs/1/counts",
+        "kinds" -> {"polar_odd", "axial_even"},
+        "polynomials" -> "rotation/S6#/invariants/vector_pairs/1/polynomials"
+      |>,
+      <|
+        "counts" -> "rotation/S6#/invariants/vector_pairs/0/counts",
+        "kinds" -> {"polar_odd", "axial_odd"},
+        "polynomials" -> "rotation/S6#/invariants/vector_pairs/0/polynomials"
+      |>,
+      <|
+        "counts" -> "rotation/C3#/invariants/vector_pairs/2/counts",
+        "kinds" -> {"axial_even", "axial_even"},
+        "polynomials" -> "rotation/C3#/invariants/vector_pairs/2/polynomials"
+      |>,
+      <|
+        "counts" -> {
+          <|"a" -> 1, "b" -> 1, "count" -> 0|>,
+          <|"a" -> 1, "b" -> 2, "count" -> 6|>,
+          <|"a" -> 1, "b" -> 3, "count" -> 0|>,
+          <|"a" -> 1, "b" -> 4, "count" -> 15|>,
+          <|"a" -> 1, "b" -> 5, "count" -> 0|>,
+          <|"a" -> 2, "b" -> 1, "count" -> 0|>,
+          <|"a" -> 2, "b" -> 2, "count" -> 12|>,
+          <|"a" -> 2, "b" -> 3, "count" -> 0|>,
+          <|"a" -> 2, "b" -> 4, "count" -> 30|>,
+          <|"a" -> 3, "b" -> 1, "count" -> 0|>,
+          <|"a" -> 3, "b" -> 2, "count" -> 20|>,
+          <|"a" -> 3, "b" -> 3, "count" -> 0|>,
+          <|"a" -> 4, "b" -> 1, "count" -> 0|>,
+          <|"a" -> 4, "b" -> 2, "count" -> 30|>,
+          <|"a" -> 5, "b" -> 1, "count" -> 0|>
+        },
+        "kinds" -> {"axial_even", "axial_odd"},
+        "polynomials" -> {
+          <|"a" -> 1, "b" -> 1, "basis" -> {}|>,
+          "rotation/C3#/invariants/vector_pairs/2/polynomials/1",
+          <|"a" -> 1, "b" -> 3, "basis" -> {}|>,
+          <|"a" -> 2, "b" -> 1, "basis" -> {}|>,
+          "rotation/C3#/invariants/vector_pairs/2/polynomials/4",
+          <|"a" -> 3, "b" -> 1, "basis" -> {}|>
+        }
+      |>,
+      <|
+        "counts" -> "rotation/S6#/invariants/vector_pairs/0/counts",
+        "kinds" -> {"axial_odd", "axial_odd"},
+        "polynomials" -> "rotation/S6#/invariants/vector_pairs/0/polynomials"
+      |>
+    }
   |>,
   "level_couplings" -> <|
     "file" -> "data/level_couplings/C3-1p.json.gz",

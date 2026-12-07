@@ -2136,6 +2136,10 @@ o3md = {
         'symbol': '2S_22(C_11)',
         'symmetry_number': 'rotation/S22#/group/symmetry_number'
     },
+    'invariants': {
+        'two_vectors': 'magnetic/S22-C11#/invariants/two_vectors',
+        'vector_pairs': 'magnetic/S22-C11#/invariants/vector_pairs'
+    },
     'level_couplings': {
         'file': 'data/level_couplings/2S22-C11.json.gz',
         'levels': [

@@ -1602,6 +1602,10 @@ o3md = <|
     "symbol" -> "2D_9d(D_9)",
     "symmetry_number" -> "rotation/D9d#/group/symmetry_number"
   |>,
+  "invariants" -> <|
+    "two_vectors" -> "magnetic/D9d-D9#/invariants/two_vectors",
+    "vector_pairs" -> "magnetic/D9d-D9#/invariants/vector_pairs"
+  |>,
   "level_couplings" -> <|
     "file" -> "data/level_couplings/2D9d-D9.json.gz",
     "levels" -> {

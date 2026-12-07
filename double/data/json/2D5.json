@@ -9107,7 +9107,8 @@
           ]
         }
       ]
-    }
+    },
+    "vector_pairs": "rotation/D5#/invariants/vector_pairs"
   },
   "jj_configurations": {
     "levels": [

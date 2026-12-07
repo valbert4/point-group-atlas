@@ -543,7 +543,8 @@ o3d = <|
         |>
       },
       "levels" -> {}
-    |>
+    |>,
+    "vector_pairs" -> "rotation/C2v#/invariants/vector_pairs"
   |>,
   "jj_configurations" -> <|
     "levels" -> {

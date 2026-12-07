@@ -104965,7 +104965,8 @@ o3d := rec(
         )
       ],
       ("levels") := []
-    )
+    ),
+    ("vector_pairs") := "rotation/I#/invariants/vector_pairs"
   ),
   ("jj_configurations") := rec(
     ("levels") := [

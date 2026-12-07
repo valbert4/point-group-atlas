@@ -32,6 +32,7 @@ from ..tables import irrep_symbols
 from . import group as GR
 from . import hasse
 from . import latex as L
+from . import vector_pairs as VP
 from . import magnetic_latex as ML
 from . import representations as R
 from .double_latex import follow, half_frac, record_of, target
@@ -711,7 +712,9 @@ def section_tensor_invariants(D):
     D.w(r"The couplings of its levels to a quantity are those of %s, and those of its spins are those of its preimage "
         r"%s (the sections Couplings of a level of their documents, CONVENTIONS.pdf, section 45.2)." % (
             magnetic_linked(D.M), own_linked(D.P2, D.P2rec["group"]["symbol"])))
-    tv = inv["two_vectors"]
+    D.w(vector_pairs_line(D, "Its invariants"))
+    # M's pair, its pointers into volume I followed (magnetic/CONVENTIONS.md section 35.1)
+    tv = VP.resolved(inv["two_vectors"])
     counts = {(c["a"], c["b"]): c["count"] for c in tv["counts"]}
     top = max(a for a, _ in counts)
     D.w(D.define("index.degree.polar", "index.degree.axial")
@@ -1423,6 +1426,14 @@ def section_subduction_parent(D):
 
 
 # ---------------------------------------------------------------- Spinors and tensors: the couplings of a level
+def vector_pairs_line(D, who=None):
+    """The line on the invariants in two vectors, those of M (the field invariants of a preimage, or of a section by its
+    pointer, section 40.4): `who` names them, by default as the invariants of the document's group."""
+    return (r"%s in two vectors of each pair of kinds are those of %s, in the section Invariants of its document "
+            r"(\texttt{two\symbol{95}vectors}, \texttt{vector\symbol{95}pairs})." % (
+                who or "The invariants of $%s$" % D.sym, magnetic_linked(D.M)))
+
+
 def section_level_couplings(D):
     """The couplings of the spinor levels of the group (CONVENTIONS.md sections 35.2 and 45.2): a row for each spinor
     corepresentation of dimension 2 or more, then for the restrictions of D^(1/2,+) and D^(3/2,+), and a line on the
@@ -1455,6 +1466,7 @@ def section_level_couplings(D):
     else:
         D.w(r"Every spinor level of $%s$ has dimension at least 2, and the couplings of a level through the identity "
             r"are the multipoles of %s (the section Multipoles of its document)." % (D.sym, magnetic_linked(D.M)))
+    D.w(vector_pairs_line(D))
 
 
 # ---------------------------------------------------------------- assembly

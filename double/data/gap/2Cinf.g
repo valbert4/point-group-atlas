@@ -650,7 +650,8 @@ o3d := rec(
           ("members") := [ "1Eh", "2Eh" ]
         )
       ]
-    )
+    ),
+    ("vector_pairs") := "rotation/Cinf#/invariants/vector_pairs"
   ),
   ("jj_configurations") := rec(
     ("levels") := [

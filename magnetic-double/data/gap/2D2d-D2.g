@@ -206,6 +206,10 @@ o3md := rec(
     ("symbol") := "2D_2d(D_2)",
     ("symmetry_number") := "rotation/D2d#/group/symmetry_number"
   ),
+  ("invariants") := rec(
+    ("two_vectors") := "magnetic/D2d-D2#/invariants/two_vectors",
+    ("vector_pairs") := "magnetic/D2d-D2#/invariants/vector_pairs"
+  ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2D2d-D2.json.gz",
     ("levels") := [

@@ -1970,7 +1970,8 @@ o3d = {
                     'members': ['1Ehu', '2Ehu']
                 }
             ]
-        }
+        },
+        'vector_pairs': 'rotation/Cinfh#/invariants/vector_pairs'
     },
     'jj_configurations': {
         'levels': [

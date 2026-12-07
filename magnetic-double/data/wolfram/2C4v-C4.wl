@@ -583,6 +583,10 @@ o3md = <|
     "symbol" -> "2C_4v(C_4)",
     "symmetry_number" -> "rotation/C4v#/group/symmetry_number"
   |>,
+  "invariants" -> <|
+    "two_vectors" -> "magnetic/C4v-C4#/invariants/two_vectors",
+    "vector_pairs" -> "magnetic/C4v-C4#/invariants/vector_pairs"
+  |>,
   "level_couplings" -> <|
     "file" -> "data/level_couplings/2C4v-C4.json.gz",
     "levels" -> {

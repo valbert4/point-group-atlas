@@ -982,6 +982,10 @@ o3md = {
         'symbol': '2C_7h(C_7)',
         'symmetry_number': 'rotation/C7h#/group/symmetry_number'
     },
+    'invariants': {
+        'two_vectors': 'magnetic/C7h-C7#/invariants/two_vectors',
+        'vector_pairs': 'magnetic/C7h-C7#/invariants/vector_pairs'
+    },
     'level_couplings': {
         'file': 'data/level_couplings/2C7h-C7.json.gz',
         'levels': [

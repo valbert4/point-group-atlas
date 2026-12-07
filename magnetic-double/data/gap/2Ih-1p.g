@@ -76568,6 +76568,10 @@ o3md := rec(
     ("symbol") := "2I_h1'",
     ("symmetry_number") := "rotation/Ih#/group/symmetry_number"
   ),
+  ("invariants") := rec(
+    ("two_vectors") := "magnetic/Ih-1p#/invariants/two_vectors",
+    ("vector_pairs") := "magnetic/Ih-1p#/invariants/vector_pairs"
+  ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2Ih-1p.json.gz",
     ("levels") := [

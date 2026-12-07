@@ -52880,7 +52880,8 @@
           ]
         }
       ]
-    }
+    },
+    "vector_pairs": "rotation/D11#/invariants/vector_pairs"
   },
   "jj_configurations": {
     "levels": [

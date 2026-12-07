@@ -78666,7 +78666,8 @@
           ]
         }
       ]
-    }
+    },
+    "vector_pairs": "rotation/C10h#/invariants/vector_pairs"
   },
   "jj_configurations": {
     "levels": [

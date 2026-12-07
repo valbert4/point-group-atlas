@@ -1654,8 +1654,8 @@ HEADS = (
       r"$\mathrm{R}_z$ of an axial vector",
       "function", defined=("part:orbitals", "conv:0.1")),
     H("head.polynomial", "head", "polynomial",
-      "the polynomial in $x$, $y$, $z$ of a function or of an invariant", "polynomial",
-      defined=("part:orbitals", "conv:0.1")),
+      "the polynomial in $x$, $y$, $z$ of a function or of an invariant, or in the components of two vectors",
+      "polynomial", defined=("part:orbitals", "part:vector_pairs", "conv:0.1")),
     H("head.irreps", "head", "irreps",
       "the irreps of the nonzero isotypic components of a function", "irreps",
       defined=("part:orbitals", "conv:0.1")),
@@ -2101,9 +2101,27 @@ COUPLINGS = (
       "conditions", "rule", defined=("part:level_couplings", "conv:16.2")),
 )
 
+# ---------------------------------------------------------------- the invariants in two vectors
+# The degrees and the components of the section Invariants in two vectors of volume I (section 13.5); volume III writes
+# its own records of these glyphs in its section Invariants (magnetic_notation.py).
+VECTOR_PAIRS = (
+    S("index.degree.first", "index", "a", "the degree of an invariant in the first vector of a pair", "a",
+      scope=("*|vector_pairs|",), defined=("part:vector_pairs",)),
+    S("index.degree.second", "index", "b", "the degree of an invariant in the second vector of a pair", "b",
+      scope=("*|vector_pairs|",), defined=("part:vector_pairs",)),
+    S("local.component.first", "local", r"u_x",
+      r"a component $u_x$, $u_y$ or $u_z$ of the first vector of a pair, in the invariants in two vectors",
+      "u_{x}", "u_{y}", "u_{z}", "u_{x}^{#}", "u_{y}^{#}", "u_{z}^{#}", scope=("*|vector_pairs|",),
+      defined=("part:vector_pairs",)),
+    S("local.component.second", "local", r"v_x",
+      r"a component $v_x$, $v_y$ or $v_z$ of the second vector of a pair, in the invariants in two vectors",
+      "v_{x}", "v_{y}", "v_{z}", "v_{x}^{#}", "v_{y}^{#}", "v_{z}^{#}", scope=("*|vector_pairs|",),
+      defined=("part:vector_pairs",)),
+)
+
 RECORDS = (COMMAND_RECORDS + COMMON + GROUPS + ELEMENTS + IRREPS + PRODUCTS + ANGULAR + TENSORS
            + WRAPPED + CONVENTIONS_LETTERS + MEANINGS + DUMMIES + CONVENTIONS_MORE + HEADS
-           + DOMAINS + LEVELS + COUPLINGS)
+           + DOMAINS + LEVELS + COUPLINGS + VECTOR_PAIRS)
 
 
 # ---------------------------------------------------------------- the derived fields

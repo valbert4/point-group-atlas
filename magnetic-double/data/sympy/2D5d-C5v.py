@@ -889,6 +889,10 @@ o3md = {
         'symbol': '2D_5d(C_5v)',
         'symmetry_number': 'rotation/D5d#/group/symmetry_number'
     },
+    'invariants': {
+        'two_vectors': 'magnetic/D5d-C5v#/invariants/two_vectors',
+        'vector_pairs': 'magnetic/D5d-C5v#/invariants/vector_pairs'
+    },
     'level_couplings': {
         'file': 'data/level_couplings/2D5d-C5v.json.gz',
         'levels': [

@@ -2130,6 +2130,10 @@ o3md = {
         'symbol': "2S_101'",
         'symmetry_number': 'rotation/S10#/group/symmetry_number'
     },
+    'invariants': {
+        'two_vectors': 'magnetic/S10-1p#/invariants/two_vectors',
+        'vector_pairs': 'magnetic/S10-1p#/invariants/vector_pairs'
+    },
     'level_couplings': {
         'file': 'data/level_couplings/2S10-1p.json.gz',
         'levels': [

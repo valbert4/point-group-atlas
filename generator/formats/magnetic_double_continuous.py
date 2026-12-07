@@ -19,6 +19,7 @@ from . import double_continuous as DCN
 from . import hasse
 from . import latex as L
 from . import magnetic_continuous as MC
+from . import magnetic_double_latex as MDL
 from . import magnetic_latex as ML
 from . import representations as R
 from .double_latex import follow, half_frac, record_of, target
@@ -982,6 +983,7 @@ def section_level_couplings(D):
     MC.couplings_section(D, lc, label, spins, restrictions, parent, (index, rank),
                          r"the multipoles of %s (the section Multipoles of its document)." % magnetic_linked(D.M),
                          spinor="spinor ")
+    D.w(MDL.vector_pairs_line(D))
 
 
 PARTS = (

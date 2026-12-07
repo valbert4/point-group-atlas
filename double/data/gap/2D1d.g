@@ -1221,7 +1221,8 @@ o3d := rec(
           ("members") := [ "1E1hu", "2E1hu" ]
         )
       ]
-    )
+    ),
+    ("vector_pairs") := "rotation/D1d#/invariants/vector_pairs"
   ),
   ("jj_configurations") := rec(
     ("levels") := [

@@ -2297,7 +2297,8 @@ o3d = {
                     'members': ['1G3h', '2G3h']
                 }
             ]
-        }
+        },
+        'vector_pairs': 'rotation/T#/invariants/vector_pairs'
     },
     'jj_configurations': {
         'levels': [

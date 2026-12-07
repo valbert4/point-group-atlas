@@ -1073,6 +1073,10 @@ o3md = {
         'symbol': "2D_81'",
         'symmetry_number': 'rotation/D8#/group/symmetry_number'
     },
+    'invariants': {
+        'two_vectors': 'magnetic/D8-1p#/invariants/two_vectors',
+        'vector_pairs': 'magnetic/D8-1p#/invariants/vector_pairs'
+    },
     'level_couplings': {
         'file': 'data/level_couplings/2D8-1p.json.gz',
         'levels': [

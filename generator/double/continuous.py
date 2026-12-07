@@ -1339,6 +1339,8 @@ def record(base):
     from . import invariants, jj, spin_orbit_levels, spin_orbitals
     doc["jj_configurations"] = jj.continuous_block(base)
     doc["invariants"] = invariants.continuous_block(base)
+    # the invariants in two vectors, those of the image G (section 26.4)
+    doc["invariants"]["vector_pairs"] = rot(base, "/invariants/vector_pairs")
     if base == "SO3":
         doc["spin_orbitals"] = spin_orbitals.jj_block()
     elif base == "O3":

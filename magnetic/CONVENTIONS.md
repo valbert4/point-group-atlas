@@ -412,7 +412,7 @@ under time reversal is allowed by $`\mathsf{M}`$ exactly when $`\mathsf{G}`$ all
 ### 35.1 Invariants
 
 The field `invariants` holds the invariants of $`\mathsf{M}`$ in the vectors of the four kinds of section 31.2,
-alone and in one pair. It has these fields:
+alone and in pairs. It has these fields:
 
 - `rings`: for each kind, the pointer to the field `invariants` (section 13.1) of the record of its image, or the
   null `outside-the-catalogue`. The frame of the image carries these invariants into the frame of the record of
@@ -424,6 +424,7 @@ alone and in one pair. It has these fields:
   takes the forms of the block of the product of $`\Gamma`$ and the determinant character (section 14.1, rule 6).
 - `two_vectors`: the invariants in a polar vector even under time reversal and an axial vector odd under time
   reversal, such as an electric polarization and a magnetization, with `kinds`, `counts` and `polynomials`.
+- `vector_pairs`: the invariants in the other nine pairs of kinds, each entry as `two_vectors`.
 
 A multipole of rank $`J`$ is a copy of an irrep of $`\mathsf{G}`$ in $`D^{(J,p)}`$ (section 11). Its kind fixes the
 irrep and the parity $`p`$:
@@ -436,14 +437,23 @@ irrep and the parity $`p`$:
 A group of magnetic type II has the first two kinds only. The operators on a spin that $`\mathsf{M}`$ allows are
 the electric multipoles of even rank and the magnetic multipoles of odd rank.
 
-The field `kinds` of `two_vectors` is `["polar_even", "axial_odd"]`, and $`\mathsf{M}`$ moves the two vectors as in
-section 31.2. A monomial key lists the exponents of the components $`x`$, $`y`$, $`z`$ of the polar vector, then
-of the axial vector, such as `"1,0,0;0,0,1"` for the product of the polar $`x`$ and the axial $`z`$. Each
-entry of `counts` gives `count`, the number of independent invariants of degree `a` in the polar vector and `b`
-in the axial vector. The degrees `a` and `b` are at least 1 and their sum is at most 6. The field `polynomials`
-gives the `basis` of these invariants for a sum of degrees at most 4. It is the reduced row echelon basis in the
-monomials ordered by their keys descending, each vector scaled to coprime integer coordinates with a positive
-pivot, as in section 13.
+The field `kinds` of a pair names the kinds of its two vectors, and $`\mathsf{M}`$ moves each as in section 31.2. Two
+vectors of one kind are two vectors moved alike, such as two spins. The `kinds` of `two_vectors` are
+`["polar_even", "axial_odd"]`. The entries of `vector_pairs` are ordered by their first kind, then by their second, in
+the order `polar_even`, `polar_odd`, `axial_even`, `axial_odd`, and no second kind comes before its first. A monomial
+key lists the exponents of the components $`x`$, $`y`$, $`z`$ of the first vector, then of the second. Thus
+`"1,0,0;0,0,1"` is the product of the $`x`$ of the first and the $`z`$ of the second. Each entry of `counts` gives
+`count`, the number of independent invariants of degree `a` in the first vector and `b` in the second. The degrees `a`
+and `b` are at least 1 and their sum is at most 6. The field `polynomials` gives the `basis` of these invariants for a
+sum of degrees at most 4. It is the reduced row echelon basis in the monomials ordered by their keys descending, each
+vector scaled to coprime integer coordinates with a positive pivot, as in section 13.
+
+A value of a pair can equal a value of a record of volume I that the record names, such as the record of
+$`\mathsf{G}`$ or of an image. The pair then holds the pointer to that value (section 18.1). If its `counts` and its
+`polynomials` are those of one pair of `vector_pairs` (section 13.5) of such a record, both are pointers. Otherwise its
+`counts`, its `polynomials` or an entry of them is a pointer when its JSON has at least 400 characters. In a document, a
+pair with the tables of a pair set earlier for another group, in volume I or before in this volume, is one line that
+names that pair.
 
 ### 35.2 Couplings of a level
 
@@ -713,8 +723,8 @@ Each entry has these fields:
 ### 37.6 Multipoles and invariants
 
 An entry of `multipoles` (section 35.1) holds its `multiplicity` as a number. The field `every_rank` gives it for every
-rank, for each kind, as `"0"`, `"1"`, `"1 for J even"`, `"1 for J odd"` or `"1 for J = 0"`. The field `two_vectors` is as
-in section 35.1, its counts by Haar integrals.
+rank, for each kind, as `"0"`, `"1"`, `"1 for J even"`, `"1 for J odd"` or `"1 for J = 0"`. The fields `two_vectors`
+and `vector_pairs` are as in section 35.1, their counts by Haar integrals.
 
 ### 37.7 Products and Clebsch–Gordan coefficients
 

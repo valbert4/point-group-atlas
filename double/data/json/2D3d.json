@@ -12004,7 +12004,8 @@
           ]
         }
       ]
-    }
+    },
+    "vector_pairs": "rotation/D3d#/invariants/vector_pairs"
   },
   "jj_configurations": {
     "levels": [

@@ -18,6 +18,7 @@ o3d = <|
     "symbol" -> "S_14",
     "symmetry_number" -> "rotation/S14#/group/symmetry_number"
   |>,
+  "invariants" -> <|"vector_pairs" -> "rotation/S14#/invariants/vector_pairs"|>,
   "orbifold" -> "rotation/S14#/orbifold",
   "schema" -> "point-group-atlas/double/section/1",
   "subgroup_lattice" -> <|

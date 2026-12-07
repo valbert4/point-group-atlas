@@ -8804,6 +8804,10 @@ o3md := rec(
     ("symbol") := "2C_12h1'",
     ("symmetry_number") := "rotation/C12h#/group/symmetry_number"
   ),
+  ("invariants") := rec(
+    ("two_vectors") := "magnetic/C12h-1p#/invariants/two_vectors",
+    ("vector_pairs") := "magnetic/C12h-1p#/invariants/vector_pairs"
+  ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2C12h-1p.json.gz",
     ("levels") := [

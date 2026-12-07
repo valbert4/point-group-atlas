@@ -2380,11 +2380,16 @@
             "levels"
           ],
           "type": "object"
+        },
+        "vector_pairs": {
+          "description": "See CONVENTIONS.md section 26.4.",
+          "type": "string"
         }
       },
       "required": [
         "binary",
-        "molien"
+        "molien",
+        "vector_pairs"
       ],
       "type": "object"
     },

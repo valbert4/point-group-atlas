@@ -430,6 +430,10 @@ o3md := rec(
     ("symbol") := "2D_inf1'",
     ("symmetry_number") := "rotation/Dinf#/group/symmetry_number"
   ),
+  ("invariants") := rec(
+    ("two_vectors") := "magnetic/Dinf-1p#/invariants/two_vectors",
+    ("vector_pairs") := "magnetic/Dinf-1p#/invariants/vector_pairs"
+  ),
   ("level_couplings") := rec(
     ("condition_grammar") := [ "always", "J even", "J odd", "J < 2n", "J >= 2n" ],
     ("families") := [

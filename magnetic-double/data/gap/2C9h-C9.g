@@ -1515,6 +1515,10 @@ o3md := rec(
     ("symbol") := "2C_9h(C_9)",
     ("symmetry_number") := "rotation/C9h#/group/symmetry_number"
   ),
+  ("invariants") := rec(
+    ("two_vectors") := "magnetic/C9h-C9#/invariants/two_vectors",
+    ("vector_pairs") := "magnetic/C9h-C9#/invariants/vector_pairs"
+  ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2C9h-C9.json.gz",
     ("levels") := [

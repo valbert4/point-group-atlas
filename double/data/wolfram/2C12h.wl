@@ -25363,7 +25363,8 @@ o3d = <|
           "members" -> {"1E11hu", "2E11hu"}
         |>
       }
-    |>
+    |>,
+    "vector_pairs" -> "rotation/C12h#/invariants/vector_pairs"
   |>,
   "jj_configurations" -> <|
     "levels" -> {

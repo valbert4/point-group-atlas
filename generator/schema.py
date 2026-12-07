@@ -29,6 +29,7 @@ MAP_PATHS = {
     "$.cartesian_tensors.functions[].poly", "$.cartesian_tensors.spaces[].blocks[].basis[]",
     "$.cartesian_tensors.spaces[].multiplicities", "$.character_functions.irrep_families[].chi",
     "$.invariants.polynomials[].factors[]", "$.invariants.polynomials[].poly",
+    "$.invariants.vector_pairs[].polynomials[].basis[]",
     "$.character_functions.irrep_families[].greek_alias",
     "$.character_functions.irrep_families[].instances[].chi",
     "$.character_functions.irrep_families[].instances[].chi_at_atoms",
@@ -78,6 +79,7 @@ SECTIONS = [
     ("$.subgroup_lattice", "15.1"),
     ("$.cartesian_tensors", "13"),
     ("$.invariants", "13.1"),
+    ("$.invariants.vector_pairs", "13.5"),
     ("$.subduction_basis", "14"),
     ("$.subduction_basis.closed_form", "14.1"),
     ("$.subduction_basis.field", "14.1"),
@@ -373,6 +375,7 @@ MAGNETIC_MAP_PATHS = {
     "$.subduction_corepresentations.g[]",
     "$.subduction_corepresentations.u[]",
     "$.invariants.two_vectors.polynomials[].basis[]",
+    "$.invariants.vector_pairs[].polynomials[].basis[]",
     "$.vector_series[].bivariate[].counts",
 }
 MAGNETIC_SECTIONS = [
@@ -406,6 +409,7 @@ MAGNETIC_CONTINUOUS_MAP_PATHS = {
     "$.corepresentation_table.characters[]",
     "$.invariants.every_rank",
     "$.invariants.two_vectors.polynomials[].basis[]",
+    "$.invariants.vector_pairs[].polynomials[].basis[]",
     "$.vector_series[].bivariate[].counts",
 }
 MAGNETIC_CONTINUOUS_SECTIONS = [
@@ -452,6 +456,7 @@ MAGNETIC_DOUBLE_SECTIONS = [
     ("$.group", "40.5"),
     ("$.representative", "42.1"),
     ("$.frame", "40.4"),
+    ("$.invariants", "40.4"),
     ("$.monomorphism", "40.4"),
     ("$.unitary_irreps", "42.1"),
     ("$.vector_corepresentations", "42.1"),
@@ -491,6 +496,7 @@ MAGNETIC_DOUBLE_CONTINUOUS_SECTIONS = [
     ("$.vector_products", "46"),
     ("$.representative", "49.2"),
     ("$.frame", "40.4"),
+    ("$.invariants", "40.4"),
     ("$.signs", "49.1"),
     ("$.antiunitary_components", "49.1"),
     ("$.corepresentations", "49.2"),

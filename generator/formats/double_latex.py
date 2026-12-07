@@ -1077,7 +1077,21 @@ def invariance_lead(D, condition, parity=None):
 def section_invariants(D):
     """The invariant polynomials (section 26.4): what is known of those of the preimage's spinor
     irreps, the binary forms, with the semi-invariants, and the Molien series of the spinor irreps
-    and levels (with a cyclic image, the rule in their place)."""
+    and levels (with a cyclic image, the rule in their place); then the line that points to the
+    invariants in two vectors of the image (vector_pairs_line)."""
+    _section_invariants(D)
+    D.w(vector_pairs_line(D))
+
+
+def vector_pairs_line(D):
+    """The line on the invariants in two vectors, those of the image G in volume I (field vector_pairs, section 26.4),
+    in a document of a preimage or a section, finite or continuous."""
+    return (r"The invariants of $%s$ in two vectors, each polar or axial, are those of %s, in the section Invariants "
+            r"in two vectors of its document in volume I (\texttt{vector\symbol{95}pairs})."
+            % (D.sym, rotation_linked(D.cover)))
+
+
+def _section_invariants(D):
     D.section(r"Invariant polynomials", "section 26.4")
     condition = r"$k f = f$ for every element $k$"
     # at the parity -1, "the same" first, so that it reads as the same as at the parity +1

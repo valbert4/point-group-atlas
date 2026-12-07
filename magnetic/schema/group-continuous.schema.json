@@ -1376,32 +1376,39 @@
           "description": "See CONVENTIONS.md section 37.6.",
           "properties": {
             "counts": {
-              "description": "See CONVENTIONS.md section 37.6.",
-              "items": {
-                "additionalProperties": false,
-                "description": "See CONVENTIONS.md section 37.6.",
-                "properties": {
-                  "a": {
-                    "description": "See CONVENTIONS.md section 37.6.",
-                    "type": "integer"
-                  },
-                  "b": {
-                    "description": "See CONVENTIONS.md section 37.6.",
-                    "type": "integer"
-                  },
-                  "count": {
-                    "description": "See CONVENTIONS.md section 37.6.",
-                    "type": "integer"
-                  }
+              "anyOf": [
+                {
+                  "type": "string"
                 },
-                "required": [
-                  "a",
-                  "b",
-                  "count"
-                ],
-                "type": "object"
-              },
-              "type": "array"
+                {
+                  "items": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 37.6.",
+                    "properties": {
+                      "a": {
+                        "description": "See CONVENTIONS.md section 37.6.",
+                        "type": "integer"
+                      },
+                      "b": {
+                        "description": "See CONVENTIONS.md section 37.6.",
+                        "type": "integer"
+                      },
+                      "count": {
+                        "description": "See CONVENTIONS.md section 37.6.",
+                        "type": "integer"
+                      }
+                    },
+                    "required": [
+                      "a",
+                      "b",
+                      "count"
+                    ],
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "See CONVENTIONS.md section 37.6."
             },
             "kinds": {
               "description": "See CONVENTIONS.md section 37.6.",
@@ -1412,40 +1419,54 @@
               "type": "array"
             },
             "polynomials": {
-              "description": "See CONVENTIONS.md section 37.6.",
-              "items": {
-                "additionalProperties": false,
-                "description": "See CONVENTIONS.md section 37.6.",
-                "properties": {
-                  "a": {
-                    "description": "See CONVENTIONS.md section 37.6.",
-                    "type": "integer"
-                  },
-                  "b": {
-                    "description": "See CONVENTIONS.md section 37.6.",
-                    "type": "integer"
-                  },
-                  "basis": {
-                    "description": "See CONVENTIONS.md section 37.6.",
-                    "items": {
-                      "additionalProperties": {
-                        "$ref": "#/$defs/exact",
-                        "description": "See CONVENTIONS.md section 37.6."
-                      },
-                      "description": "See CONVENTIONS.md section 37.6.",
-                      "type": "object"
-                    },
-                    "type": "array"
-                  }
+              "anyOf": [
+                {
+                  "type": "string"
                 },
-                "required": [
-                  "a",
-                  "b",
-                  "basis"
-                ],
-                "type": "object"
-              },
-              "type": "array"
+                {
+                  "items": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "additionalProperties": false,
+                        "properties": {
+                          "a": {
+                            "description": "See CONVENTIONS.md section 37.6.",
+                            "type": "integer"
+                          },
+                          "b": {
+                            "description": "See CONVENTIONS.md section 37.6.",
+                            "type": "integer"
+                          },
+                          "basis": {
+                            "description": "See CONVENTIONS.md section 37.6.",
+                            "items": {
+                              "additionalProperties": {
+                                "$ref": "#/$defs/exact",
+                                "description": "See CONVENTIONS.md section 37.6."
+                              },
+                              "description": "See CONVENTIONS.md section 37.6.",
+                              "type": "object"
+                            },
+                            "type": "array"
+                          }
+                        },
+                        "required": [
+                          "a",
+                          "b",
+                          "basis"
+                        ],
+                        "type": "object"
+                      }
+                    ],
+                    "description": "See CONVENTIONS.md section 37.6."
+                  },
+                  "type": "array"
+                }
+              ],
+              "description": "See CONVENTIONS.md section 37.6."
             }
           },
           "required": [
@@ -1454,6 +1475,115 @@
             "polynomials"
           ],
           "type": "object"
+        },
+        "vector_pairs": {
+          "description": "See CONVENTIONS.md section 37.6.",
+          "items": {
+            "additionalProperties": false,
+            "description": "See CONVENTIONS.md section 37.6.",
+            "properties": {
+              "counts": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "items": {
+                      "additionalProperties": false,
+                      "description": "See CONVENTIONS.md section 37.6.",
+                      "properties": {
+                        "a": {
+                          "description": "See CONVENTIONS.md section 37.6.",
+                          "type": "integer"
+                        },
+                        "b": {
+                          "description": "See CONVENTIONS.md section 37.6.",
+                          "type": "integer"
+                        },
+                        "count": {
+                          "description": "See CONVENTIONS.md section 37.6.",
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "a",
+                        "b",
+                        "count"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  }
+                ],
+                "description": "See CONVENTIONS.md section 37.6."
+              },
+              "kinds": {
+                "description": "See CONVENTIONS.md section 37.6.",
+                "items": {
+                  "description": "See CONVENTIONS.md section 37.6.",
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "polynomials": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "items": {
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "additionalProperties": false,
+                          "properties": {
+                            "a": {
+                              "description": "See CONVENTIONS.md section 37.6.",
+                              "type": "integer"
+                            },
+                            "b": {
+                              "description": "See CONVENTIONS.md section 37.6.",
+                              "type": "integer"
+                            },
+                            "basis": {
+                              "description": "See CONVENTIONS.md section 37.6.",
+                              "items": {
+                                "additionalProperties": {
+                                  "$ref": "#/$defs/exact",
+                                  "description": "See CONVENTIONS.md section 37.6."
+                                },
+                                "description": "See CONVENTIONS.md section 37.6.",
+                                "type": "object"
+                              },
+                              "type": "array"
+                            }
+                          },
+                          "required": [
+                            "a",
+                            "b",
+                            "basis"
+                          ],
+                          "type": "object"
+                        }
+                      ],
+                      "description": "See CONVENTIONS.md section 37.6."
+                    },
+                    "type": "array"
+                  }
+                ],
+                "description": "See CONVENTIONS.md section 37.6."
+              }
+            },
+            "required": [
+              "counts",
+              "kinds",
+              "polynomials"
+            ],
+            "type": "object"
+          },
+          "type": "array"
         }
       },
       "required": [
@@ -1461,7 +1591,8 @@
         "every_rank",
         "multipoles",
         "rings",
-        "two_vectors"
+        "two_vectors",
+        "vector_pairs"
       ],
       "type": "object"
     },

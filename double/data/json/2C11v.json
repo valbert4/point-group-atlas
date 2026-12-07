@@ -43353,7 +43353,8 @@
           ]
         }
       ]
-    }
+    },
+    "vector_pairs": "rotation/C11v#/invariants/vector_pairs"
   },
   "jj_configurations": {
     "levels": [

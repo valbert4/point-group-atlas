@@ -439,6 +439,8 @@ def preimage_record(base):
     doc["jj_configurations"] = JJ.finite_block(C)
     doc["spin_orbitals"] = SO.ls_block(base, doc)
     doc["invariants"] = INV.finite_block(C, doc["jj_configurations"]["levels"])
+    # the invariants in two vectors, those of the image G (section 26.4)
+    doc["invariants"]["vector_pairs"] = rot(C.base, "/invariants/vector_pairs")
     doc["subgroup_lattice"] = lat
     doc["subduction_embeddings"] = emb
     for ir in doc["character_table"]["irreps"]:
@@ -462,6 +464,8 @@ def section_record(base, second=False):
     doc["group"] = group_block(C, lat, emb)
     orbifold_pointers(C, doc, harmonics=False)
     doc["elements"] = section_elements_block(C)
+    # the invariants in two vectors, those of the image G (section 26.4)
+    doc["invariants"] = {"vector_pairs": rot(C.base, "/invariants/vector_pairs")}
     doc["subgroup_lattice"] = lat
     return doc
 

@@ -9150,7 +9150,8 @@ o3d = <|
         |>
       },
       "levels" -> {}
-    |>
+    |>,
+    "vector_pairs" -> "rotation/D7h#/invariants/vector_pairs"
   |>,
   "jj_configurations" -> <|
     "levels" -> {

@@ -1584,6 +1584,10 @@ o3md = <|
     "symbol" -> "2O_h(T_d)",
     "symmetry_number" -> "rotation/Oh#/group/symmetry_number"
   |>,
+  "invariants" -> <|
+    "two_vectors" -> "magnetic/Oh-Td#/invariants/two_vectors",
+    "vector_pairs" -> "magnetic/Oh-Td#/invariants/vector_pairs"
+  |>,
   "level_couplings" -> <|
     "file" -> "data/level_couplings/2Oh-Td.json.gz",
     "levels" -> {

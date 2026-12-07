@@ -12135,6 +12135,10 @@ o3md := rec(
     ("symbol") := "2D_10d(S_20)",
     ("symmetry_number") := "rotation/D10d#/group/symmetry_number"
   ),
+  ("invariants") := rec(
+    ("two_vectors") := "magnetic/D10d-S20#/invariants/two_vectors",
+    ("vector_pairs") := "magnetic/D10d-S20#/invariants/vector_pairs"
+  ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2D10d-S20.json.gz",
     ("levels") := [

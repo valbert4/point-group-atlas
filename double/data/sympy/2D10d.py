@@ -18989,7 +18989,8 @@ o3d = {
                 }
             ],
             'levels': []
-        }
+        },
+        'vector_pairs': 'rotation/D10d#/invariants/vector_pairs'
     },
     'jj_configurations': {
         'levels': [

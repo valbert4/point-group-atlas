@@ -729,6 +729,10 @@ o3md = {
         'symbol': '2O_h(O)',
         'symmetry_number': 'rotation/Oh#/group/symmetry_number'
     },
+    'invariants': {
+        'two_vectors': 'magnetic/Oh-O#/invariants/two_vectors',
+        'vector_pairs': 'magnetic/Oh-O#/invariants/vector_pairs'
+    },
     'level_couplings': {
         'file': 'data/level_couplings/2Oh-O.json.gz',
         'levels': [

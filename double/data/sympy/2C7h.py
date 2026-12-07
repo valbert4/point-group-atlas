@@ -9014,7 +9014,8 @@ o3d = {
                     'members': ['E13hp', 'E13hpp']
                 }
             ]
-        }
+        },
+        'vector_pairs': 'rotation/C7h#/invariants/vector_pairs'
     },
     'jj_configurations': {
         'levels': [

@@ -619,6 +619,14 @@ CONTINUOUS_IMAGES = {
 
 
 def section_invariants(D):
+    """The section Invariant polynomials of a continuous preimage (_section_invariants), then the line that points to
+    the invariants in two vectors of the image (double_latex.vector_pairs_line)."""
+    _section_invariants(D)
+    if D.rec.get("invariants"):
+        D.w(DL.vector_pairs_line(D))
+
+
+def _section_invariants(D):
     """The invariant binary forms of a continuous preimage (section 26.4): none of positive degree
     for SU(2) and Pin-(3), whose forms of each degree carry one irrep of SU(2) (Vilenkin); the
     polynomials in uv, or in (uv)^2, for the axial ones, (uv)^J being J! times the ket |J, 0>,

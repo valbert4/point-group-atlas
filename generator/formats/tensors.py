@@ -1,9 +1,10 @@
 """The part Tensors of a document of Rotation: the s, p, d, f orbitals, Tensor spaces, Isotypic
-components and Invariant polynomials.
+components, Invariant polynomials and Invariants in two vectors.
 """
 import re
 
 from ..tables import cartesian
+from . import vector_pairs as VP
 from .typeset import (CONSTANTS, HEADING_ROOM, KEEP_MAX, TABLE_HEAD, TABLE_ROW, TEXT_LINE,
                       fill_columns, fill_width, function_name, multiple, polynomial_in_t,
                       snake_mark, visible)
@@ -293,3 +294,15 @@ def section_invariant_polynomials(D):
     for r in rows:
         D.w(r"%s & $%s$ & %s\\" % r)
     D.w(r"\bottomrule\end{longtable}}")
+
+
+def section_vector_pairs(D):
+    """The invariants in two vectors, each polar or axial: the three pairs of the field vector_pairs (CONVENTIONS.md
+    section 13.5), each with the table of its counts and the table of its bases (vector_pairs.py)."""
+    inv = D.rec.get("invariants")
+    if not inv or "vector_pairs" not in inv:
+        return
+    D.section("Invariants in two vectors", "section 13.5")
+    entries = VP.point_entries(inv)
+    D.w(VP.lead(D, "the three pairs of kinds, polar or axial", r"\texttt{vector\symbol{95}pairs}", entries))
+    VP.pairs(D, entries)

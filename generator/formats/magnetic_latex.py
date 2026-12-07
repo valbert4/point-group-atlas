@@ -38,6 +38,7 @@ from collections import Counter
 from .. import names
 from . import latex as L
 from . import representations as R
+from . import vector_pairs as VP
 from .double_latex import follow, record_of, target
 from .subgroups import type_rank
 from .typeset import (CONSTANTS, ROTATION_PDF, SNAKE_MIN_ROWS, SNAKE_OFF, TEXT_WIDTH, abstract_type, fill_width,
@@ -1278,9 +1279,8 @@ def section_level_couplings(D):
 
 
 def section_invariants(D):
-    """The invariants of M: the rings of the four images by pointer, and the counts c(a, b) of the
-    invariants of degree a in a polar vector even under time reversal and b in an axial vector odd
-    under it (CONVENTIONS.md section 35.1)."""
+    """The invariants of M: the rings of the four images by pointer, and the invariants in two vectors of each pair of
+    the four kinds, with their counts c(a, b) and their bases (CONVENTIONS.md section 35.1, vector_pairs.py)."""
     inv = D.stored["invariants"]
     D.section("Invariants", "sections 31.2 and 35.1")
     if D.outside_images():
@@ -1292,69 +1292,16 @@ def section_invariants(D):
         D.w(r"The invariant polynomials of $%s$ in one vector of a kind are those of its image of "
             r"that kind (section~\ref{s:identification}), in the section Invariant polynomials of the "
             r"image's document (\texttt{rings})." % D.sym)
-    tv = inv["two_vectors"]
-    counts = {(c["a"], c["b"]): c["count"] for c in tv["counts"]}
-    top = max(a for a, _ in counts)
-    D.w(D.define("index.degree.polar", "index.degree.axial")
-        + r"A row is a degree $a$ in a polar vector even under time reversal. A row gives the "
-          r"number of linearly independent invariants of degree $a$ in it and $b$ in an axial "
-          r"vector odd under time reversal, for $a + b \le %d$." % (top + 1))
-    head = ["$a$"] + ["$b = %d$" % b for b in range(1, top + 1)]
-    rows = [["%d" % a] + ["%d" % counts[(a, b)] if (a, b) in counts else "" for b in
-                          range(1, top + 1)] for a in range(1, top + 1)]
-    D.w(r"{\small\begin{longtable}{@{}r%s@{}}\toprule" % ("r" * top))
-    D.w(" & ".join(head) + r"\\\midrule\endhead")
-    for r in rows:
-        D.w(" & ".join(r) + r"\\")
-    D.w(r"\bottomrule\end{longtable}}")
-    polynomials = tv["polynomials"]
-    if not polynomials:
-        return
-    if any(len(p["basis"]) != counts[(p["a"], p["b"])] for p in polynomials):
-        raise ValueError("%s: a basis of the invariants in two vectors is not of its count"
-                         % D.name)
-    D.w(D.define("local.component.polar", "local.component.axial")
-        + r"The record holds their bases for $a + b \le %d$ (\texttt{polynomials}), in the "
-          r"components $u_{x}$, $u_{y}$, $u_{z}$ of the polar vector and $v_{x}$, $v_{y}$, $v_{z}$ "
-          r"of the axial vector. " % max(p["a"] + p["b"] for p in polynomials)
-        + D.define("head.polynomial")
-        + r"A row is an invariant of the reduced row echelon basis of its degrees "
-          r"(CONVENTIONS.pdf, section 35.1). A row gives its degrees $a$ and $b$ and the invariant "
-          r"(polynomial).")
-    cells = [["$a$", "$b$", "polynomial"]]
-    for p in polynomials:
-        for basis in p["basis"]:
-            cells.append(["%d" % p["a"], "%d" % p["b"], "$%s$" % D.polynomial(
-                basis, symbol=two_vector_monomial, order=sorted(basis, key=monomial_key,
-                                                                reverse=True))])
-    # rows of monomials with exponents and subscripts, as tall as the rows of the table of irreps
-    D.w(r"{\small\renewcommand{\arraystretch}{%g}%s\begin{longtable}{@{}rrl@{}}\toprule"
-        % (POLYNOMIAL_STRETCH, snake_mark(6.0, labels_width(cells, 6.0))))
-    D.w(" & ".join(cells[0]) + r"\\\midrule\endhead")
-    for r in cells[1:]:
-        D.w(" & ".join(r) + r"\\")
-    D.w(r"\bottomrule\end{longtable}}")
+    entries = VP.magnetic_entries(inv)
+    D.w(VP.lead(D, "the ten pairs of the four kinds of vectors", r"%s, %s" % (L.code("two_vectors"),
+                                                                             L.code("vector_pairs")), entries))
+    VP.pairs(D, entries)
 
 
-POLYNOMIAL_STRETCH = 1.2
-
-
-def monomial_key(key):
-    """The exponents of a monomial key of two vectors, "1,0,0;0,1,0" -> (1, 0, 0, 0, 1, 0)
-    (CONVENTIONS.md section 35.1)."""
-    return tuple(int(x) for part in key.split(";") for x in part.split(","))
-
-
-def two_vector_monomial(key):
-    r"""The monomial of a key in the components u of the polar vector and v of the axial vector:
-    "2,0,0;0,1,0" -> u_{x}^{2}v_{y}."""
-    out = ""
-    for letter, part in zip("uv", key.split(";")):
-        for axis, e in zip("xyz", part.split(",")):
-            e = int(e)
-            if e:
-                out += "%s_{%s}%s" % (letter, axis, "^{%d}" % e if e > 1 else "")
-    return out
+# the typesetting of the polynomials in two vectors, which volume IV's sections share (vector_pairs.py)
+POLYNOMIAL_STRETCH = VP.POLYNOMIAL_STRETCH
+monomial_key = VP.monomial_key
+two_vector_monomial = VP.two_vector_monomial
 
 
 # ---------------------------------------------------------------- assembly

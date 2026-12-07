@@ -2411,6 +2411,10 @@ o3md = {
         'symbol': '2D_10d(D_10)',
         'symmetry_number': 'rotation/D10d#/group/symmetry_number'
     },
+    'invariants': {
+        'two_vectors': 'magnetic/D10d-D10#/invariants/two_vectors',
+        'vector_pairs': 'magnetic/D10d-D10#/invariants/vector_pairs'
+    },
     'level_couplings': {
         'file': 'data/level_couplings/2D10d-D10.json.gz',
         'levels': [

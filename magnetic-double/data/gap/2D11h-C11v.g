@@ -2126,6 +2126,10 @@ o3md := rec(
     ("symbol") := "2D_11h(C_11v)",
     ("symmetry_number") := "rotation/D11h#/group/symmetry_number"
   ),
+  ("invariants") := rec(
+    ("two_vectors") := "magnetic/D11h-C11v#/invariants/two_vectors",
+    ("vector_pairs") := "magnetic/D11h-C11v#/invariants/vector_pairs"
+  ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2D11h-C11v.json.gz",
     ("levels") := [

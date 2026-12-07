@@ -2047,7 +2047,8 @@
           ]
         }
       ]
-    }
+    },
+    "vector_pairs": "rotation/Cinf#/invariants/vector_pairs"
   },
   "jj_configurations": {
     "levels": [

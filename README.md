@@ -35,7 +35,8 @@ The record of each finite group and the files that it names hold these contents,
 - Angular momentum: subduction from O(3) and symmetry-adapted bases.
 - Tensors: Cartesian tensors (among them the elastic stiffness, piezoelectric and photoelastic tensors, the
   third-harmonic susceptibilities and the gyration tensors), the couplings of each level and of the spins 1 and 2 to
-  polar and axial quantities up to rank 4, and the invariant polynomials.
+  polar and axial quantities up to rank 4, the invariant polynomials, and the invariants in two vectors, each polar
+  or axial.
 - Vibrational and electronic levels: for each degenerate level, the subduction from U(N), the vibrational
   overtones and the electronic terms.
 
@@ -50,8 +51,8 @@ The record of each continuous group and the files that it names hold these conte
   and centralizers. The record of O(3) holds every other point group in the same way, and both hold the rules of
   the subduction to their subgroups, with the generating functions of the multiplicities for every N.
 - Angular momentum: subduction from O(3) and symmetry-adapted bases.
-- Tensors: Cartesian tensors, the couplings of the levels of its families, with rules for every index, and the
-  invariant polynomials.
+- Tensors: Cartesian tensors, the couplings of the levels of its families, with rules for every index, the
+  invariant polynomials and the invariants in two vectors.
 - Vibrational and electronic levels: the degenerate levels, as for a finite group.
 
 One more lattice holds the O(3)-conjugacy classes of the point groups.
@@ -186,7 +187,7 @@ The record of each finite group and the files that it names hold these contents,
 - Angular momentum: the restriction of each irrep of O(3)1′ to the group, for J ≤ 6.
 - Tensors: the tensor properties odd under time reversal that the group allows, its multipoles, the couplings of
   each level and of the spins 1 and 2 to the quantities of the four kinds up to rank 4, and the invariant polynomials
-  of a polar vector even and an axial vector odd under time reversal.
+  in two vectors of every pair of the four kinds, two of one kind included.
 
 The record of each continuous group holds the same contents for its families of corepresentations, with their
 indicators as Haar integrals, and its closed subgroups in place of a subgroup lattice. Each record names its

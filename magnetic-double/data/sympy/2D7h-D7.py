@@ -1040,6 +1040,10 @@ o3md = {
         'symbol': '2D_7h(D_7)',
         'symmetry_number': 'rotation/D7h#/group/symmetry_number'
     },
+    'invariants': {
+        'two_vectors': 'magnetic/D7h-D7#/invariants/two_vectors',
+        'vector_pairs': 'magnetic/D7h-D7#/invariants/vector_pairs'
+    },
     'level_couplings': {
         'file': 'data/level_couplings/2D7h-D7.json.gz',
         'levels': [

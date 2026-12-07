@@ -822,6 +822,10 @@ o3md = <|
     "symbol" -> "2C_infh1'",
     "symmetry_number" -> "rotation/Cinfh#/group/symmetry_number"
   |>,
+  "invariants" -> <|
+    "two_vectors" -> "magnetic/Cinfh-1p#/invariants/two_vectors",
+    "vector_pairs" -> "magnetic/Cinfh-1p#/invariants/vector_pairs"
+  |>,
   "level_couplings" -> <|
     "condition_grammar" -> {"always", "J even", "J odd", "J < 2n", "J >= 2n"},
     "families" -> {

@@ -2711,6 +2711,10 @@ o3md = {
         'symbol': '2C_12h(S_12)',
         'symmetry_number': 'rotation/C12h#/group/symmetry_number'
     },
+    'invariants': {
+        'two_vectors': 'magnetic/C12h-S12#/invariants/two_vectors',
+        'vector_pairs': 'magnetic/C12h-S12#/invariants/vector_pairs'
+    },
     'level_couplings': {
         'file': 'data/level_couplings/2C12h-S12.json.gz',
         'levels': [

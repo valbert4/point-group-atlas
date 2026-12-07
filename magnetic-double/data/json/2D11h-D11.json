@@ -5512,6 +5512,10 @@
     "symbol": "2D_11h(D_11)",
     "symmetry_number": "rotation/D11h#/group/symmetry_number"
   },
+  "invariants": {
+    "two_vectors": "magnetic/D11h-D11#/invariants/two_vectors",
+    "vector_pairs": "magnetic/D11h-D11#/invariants/vector_pairs"
+  },
   "level_couplings": {
     "file": "data/level_couplings/2D11h-D11.json.gz",
     "levels": [

@@ -46,7 +46,7 @@ from .representations import (section_character_table, section_clebsch_gordan,
 from .subgroups import section_subduction, section_subgroups
 from .permutation import section_cycle_types, section_decompositions, section_permutation
 from .angular import section_bases, section_multiplicities, section_subduction_o3
-from .tensors import (section_invariant_polynomials, section_isotypic, section_orbitals,
+from .tensors import (section_invariant_polynomials, section_isotypic, section_orbitals, section_vector_pairs,
                       section_tensor_spaces)
 from .profiles import Document
 
@@ -205,7 +205,8 @@ PARTS = (
                           ("bases", section_bases))),
     ("Tensors", (("orbitals", section_orbitals), ("tensor_spaces", section_tensor_spaces),
                  ("isotypic", section_isotypic), ("level_couplings", couplings.section_couplings),
-                 ("invariant_polynomials", section_invariant_polynomials))),
+                 ("invariant_polynomials", section_invariant_polynomials),
+                 ("vector_pairs", section_vector_pairs))),
     (levels.PART, (("unitary", levels.section_unitary), ("overtones", levels.section_overtones),
                    ("overtone_states", levels.section_overtone_states),
                    ("terms", levels.section_terms), ("term_states", levels.section_term_states))),

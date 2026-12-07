@@ -1,12 +1,16 @@
-"""The invariants of a magnetic group in two vectors (magnetic/CONVENTIONS.md section 35.1): a polar
-vector even under time reversal and an axial vector odd under time reversal, such as a polarization
-and a magnetization.
+"""The invariants of a magnetic group in two vectors (magnetic/CONVENTIONS.md section 35.1): the field
+two_vectors holds the pair of a polar vector even under time reversal and an axial vector odd under
+time reversal, such as a polarization and a magnetization, and the field vector_pairs the other
+nine pairs of the four kinds, two vectors of one kind included.  The point groups of volume I hold
+the three pairs of a polar and an axial vector without time reversal (rotation/CONVENTIONS.md
+section 13.5), computed here as a magnetic group without antiunitary elements (point_pairs).
 
 An element of M over g, of sign theta, moves a vector of each of the four kinds of section 31.2 by
 s P(g) with s = 1, det g, theta and theta det g (polar or axial, even or odd under time reversal).
-For the pair, a polar even vector u and an axial odd vector v, M acts on the polynomials in
+For a pair, a vector u of the first kind and a vector v of the second, M acts on the polynomials in
 u = (u_x, u_y, u_z) and v as on the polynomials in x, y, z (rotation/CONVENTIONS.md section 13):
-the element sends u_j to sum_i u_i s_1 P(g)_ij and v_j to sum_i v_i s_2 P(g)_ij.
+the element sends u_j to sum_i u_i s_1 P(g)_ij and v_j to sum_i v_i s_2 P(g)_ij.  Two vectors of
+one kind are two vectors, with the same s.
 
 - `counts`: c(a, b), the number of independent invariants of degree a in u and b in v, for
   a, b >= 1 and a + b <= 6, from the Molien series (1/|M|) sum over M of
@@ -15,7 +19,9 @@ the element sends u_j to sum_i u_i s_1 P(g)_ij and v_j to sum_i v_i s_2 P(g)_ij.
   the invariant polynomials of degree (a, b), in the monomials ordered by their exponents
   descending (u first), each scaled to coprime integer coordinates with a positive pivot.
 """
+import json
 import math
+import re
 from fractions import Fraction as F
 
 from ..exact.cyclo import Cyc, csum
@@ -23,8 +29,16 @@ from ..bases.exact_fields import cyc_inverse
 from . import point as PT
 
 KINDS = ("polar_even", "axial_even", "polar_odd", "axial_odd")
-# the one pair of kinds that the records hold
+# the pair of kinds of the field two_vectors
 PAIR = ("polar_even", "axial_odd")
+# The ten pairs of the four kinds, two vectors of one kind included, in the order of the kinds polar_even, polar_odd,
+# axial_even, axial_odd (that of vector_series, section 35.2); the field vector_pairs holds those other than PAIR.
+PAIR_ORDER = ("polar_even", "polar_odd", "axial_even", "axial_odd")
+PAIRS = tuple((PAIR_ORDER[i], PAIR_ORDER[j]) for i in range(4) for j in range(i, 4))
+OTHER_PAIRS = tuple(p for p in PAIRS if p != PAIR)
+# The kinds of volume I, without time reversal, act as the two kinds even under it; its three pairs.
+POINT_KINDS = {"polar": "polar_even", "axial": "axial_even"}
+POINT_PAIRS = (("polar", "polar"), ("polar", "axial"), ("axial", "axial"))
 COUNT_DEGREE = 6
 DEGREE = 4
 
@@ -219,9 +233,9 @@ def key(mono):
     return "%d,%d,%d;%d,%d,%d" % mono
 
 
-def block(M):
-    """The field two_vectors: the pair PAIR, with its counts and its polynomials."""
-    pair = PAIR
+def pair_block(M, pair, kinds=None):
+    """The invariants in the two vectors of the kinds `pair`, with their counts and their polynomials, under the
+    names `kinds` (by default the pair's)."""
     cs = counts(M, pair)
     polys = []
     for a in range(1, DEGREE):
@@ -232,4 +246,151 @@ def block(M):
                 raise AssertionError("%s: %d invariants of degree (%d, %d), Molien %d"
                                      % (pair, len(basis), a, b, want))
             polys.append({"a": a, "b": b, "basis": basis})
-    return {"kinds": list(pair), "counts": cs, "polynomials": polys}
+    return {"kinds": list(kinds or pair), "counts": cs, "polynomials": polys}
+
+
+def block(M):
+    """The field two_vectors: the pair PAIR, with its counts and its polynomials."""
+    return pair_block(M, PAIR)
+
+
+def vector_pairs(M):
+    """The field vector_pairs: the pairs OTHER_PAIRS, in their order, each as two_vectors is."""
+    return [pair_block(M, pair) for pair in OTHER_PAIRS]
+
+
+# ---------------------------------------------------------------- the point groups (volume I)
+class Elements:
+    """The elements of a finite record of the point groups (its field elements) with their exact matrices, as a
+    magnetic group reads its G here."""
+
+    def __init__(self, elements):
+        items = elements["items"]
+        self.n = elements["count"]
+        self.e = elements["identity_index"]
+        self.mt = elements["multiplication_table"]
+        self.det = [it["det"] for it in items]
+        self.P = [PT.matrix(it["matrix"]) for it in items]
+
+
+class PointAsMagnetic:
+    """A point group as a magnetic group without antiunitary elements: every element is unitary, so it moves a vector
+    of a kind even under time reversal by s P(g), s = 1 for a polar and det g for an axial vector."""
+    grey = False
+
+    def __init__(self, G):
+        self.G = G
+        self.inside = range(G.n)
+
+
+def point_pairs(elements):
+    """The field vector_pairs of a finite record of volume I (rotation/CONVENTIONS.md section 13.5): the pairs
+    POINT_PAIRS of its field `elements`, each with the kinds polar and axial."""
+    M = PointAsMagnetic(Elements(elements))
+    return [pair_block(M, tuple(POINT_KINDS[k] for k in pair), pair) for pair in POINT_PAIRS]
+
+
+# ---------------------------------------------------------------- pointers into volume I (P2)
+# A value of the two-vector fields of a record of volume III equal to the value of a record of volume I that the record
+# names is the pointer to it (magnetic/CONVENTIONS.md section 35.1; nothing stored twice, P2): the counts and the
+# polynomials of a pair equal to those of a pair of such a record, both; otherwise its counts, its polynomials or an
+# entry of them whose JSON has POINTER_LIMIT characters or more (the size from which P2 asks for a pointer).
+POINTER_LIMIT = 400
+NAMED = re.compile(r"^rotation/([A-Za-z0-9]+)#")
+
+
+def _size(v):
+    return len(json.dumps(v, sort_keys=True))
+
+
+def named_point_groups(rec):
+    """The records of volume I that a record of volume III names, in the order in which its two-vector fields choose
+    one to point to: G, H, the images (in the order of group.images), then the others by name."""
+    found = set()
+
+    def walk(v):
+        if isinstance(v, dict):
+            for x in v.values():
+                walk(x)
+        elif isinstance(v, list):
+            for x in v:
+                walk(x)
+        elif isinstance(v, str):
+            m = NAMED.match(v)
+            if m:
+                found.add(m.group(1))
+    walk(rec)
+    grp = rec["group"]
+    first = [grp["G"], grp.get("H")] + [x.get("record") for x in grp.get("images", {}).values()]
+    first = [NAMED.match(x).group(1) for x in first if isinstance(x, str) and NAMED.match(x)]
+    first = list(dict.fromkeys(s for s in first if s in found))
+    return first + sorted(found - set(first))
+
+
+def point_to_volume_one(rec, read):
+    """Point the fields two_vectors and vector_pairs of the record `rec` of volume III, in place, at the equal values of
+    the records of volume I that it names (named_point_groups; `read(stem)` gives such a record).  A pair whose counts
+    and polynomials are those of one pair of such a record points both to it; otherwise its counts, its polynomials,
+    or else each entry of its polynomials, of POINTER_LIMIT characters or more points to the first equal value.  The
+    pairs of a record are searched from the one of the even kinds of the same names (POINT_KINDS).  A value that is a
+    pointer already stays as it is."""
+    from . import pointer
+    named = named_point_groups(rec)
+    targets = [(stem, i, X) for stem in named
+               for i, X in enumerate(read(stem).get("invariants", {}).get("vector_pairs") or [])]
+
+    def candidates(kinds):
+        even = tuple("polar" if k.startswith("polar") else "axial" for k in kinds)
+        return sorted(targets, key=lambda t: (named.index(t[0]), tuple(t[2]["kinds"]) != even, t[1]))
+
+    def at(stem, i, path):
+        return pointer("rotation", stem, "/invariants/vector_pairs/%d%s" % (i, path))
+    inv = rec["invariants"]
+    for block in [inv["two_vectors"]] + list(inv["vector_pairs"]):
+        cands = candidates(block["kinds"])
+        counts, polys = block["counts"], block["polynomials"]
+        if isinstance(counts, list) and isinstance(polys, list):
+            whole = next(((s, i) for s, i, X in cands if X["counts"] == counts and X["polynomials"] == polys), None)
+            if whole:
+                block["counts"], block["polynomials"] = at(*whole, "/counts"), at(*whole, "/polynomials")
+                continue
+        if isinstance(counts, list) and _size(counts) >= POINTER_LIMIT:
+            hit = next(((s, i) for s, i, X in cands if X["counts"] == counts), None)
+            if hit:
+                block["counts"] = at(*hit, "/counts")
+        if not isinstance(polys, list):
+            continue
+        if _size(polys) >= POINTER_LIMIT:
+            hit = next(((s, i) for s, i, X in cands if X["polynomials"] == polys), None)
+            if hit:
+                block["polynomials"] = at(*hit, "/polynomials")
+                continue
+        for j, entry in enumerate(polys):
+            if isinstance(entry, dict) and _size(entry) >= POINTER_LIMIT:
+                hit = next(((s, i) for s, i, X in cands if X["polynomials"][j] == entry), None)
+                if hit:
+                    polys[j] = at(*hit, "/polynomials/%d" % j)
+    return rec
+
+
+_VECTOR_PAIRS = {}
+
+
+def point_group_pairs(stem):
+    """The record of volume I named `stem` as point_to_volume_one reads it: its field invariants.vector_pairs alone,
+    kept for the next record."""
+    if stem not in _VECTOR_PAIRS:
+        from .. import names, serialize
+        rec = serialize.read_json(names.rotation_record_path(stem))
+        _VECTOR_PAIRS[stem] = {"invariants": {"vector_pairs": rec["invariants"]["vector_pairs"]}}
+    return _VECTOR_PAIRS[stem]
+
+
+def resolved(block, follow):
+    """A pair of the two-vector fields with its pointers followed (`follow(pointer)` gives the value one names): the
+    pair's kinds, counts and polynomials as values."""
+    def value(v):
+        return follow(v) if isinstance(v, str) else v
+    polys = value(block["polynomials"])
+    return {"kinds": block["kinds"], "counts": value(block["counts"]),
+            "polynomials": [value(e) for e in polys]}

@@ -1885,6 +1885,10 @@ o3md := rec(
     ("symbol") := "2D_9d(C_9v)",
     ("symmetry_number") := "rotation/D9d#/group/symmetry_number"
   ),
+  ("invariants") := rec(
+    ("two_vectors") := "magnetic/D9d-C9v#/invariants/two_vectors",
+    ("vector_pairs") := "magnetic/D9d-C9v#/invariants/vector_pairs"
+  ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2D9d-C9v.json.gz",
     ("levels") := [

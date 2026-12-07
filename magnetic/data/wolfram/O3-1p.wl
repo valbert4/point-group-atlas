@@ -4166,57 +4166,57 @@ o3m = <|
       "polar_odd" -> "rotation/O3#/invariants"
     |>,
     "two_vectors" -> <|
-      "counts" -> {
-        <|"a" -> 1, "b" -> 1, "count" -> 0|>,
-        <|"a" -> 1, "b" -> 2, "count" -> 0|>,
-        <|"a" -> 1, "b" -> 3, "count" -> 0|>,
-        <|"a" -> 1, "b" -> 4, "count" -> 0|>,
-        <|"a" -> 1, "b" -> 5, "count" -> 0|>,
-        <|"a" -> 2, "b" -> 1, "count" -> 0|>,
-        <|"a" -> 2, "b" -> 2, "count" -> 2|>,
-        <|"a" -> 2, "b" -> 3, "count" -> 0|>,
-        <|"a" -> 2, "b" -> 4, "count" -> 2|>,
-        <|"a" -> 3, "b" -> 1, "count" -> 0|>,
-        <|"a" -> 3, "b" -> 2, "count" -> 0|>,
-        <|"a" -> 3, "b" -> 3, "count" -> 0|>,
-        <|"a" -> 4, "b" -> 1, "count" -> 0|>,
-        <|"a" -> 4, "b" -> 2, "count" -> 2|>,
-        <|"a" -> 5, "b" -> 1, "count" -> 0|>
-      },
+      "counts" -> "rotation/O3#/invariants/vector_pairs/1/counts",
       "kinds" -> {"polar_even", "axial_odd"},
-      "polynomials" -> {
-        <|"a" -> 1, "b" -> 1, "basis" -> {}|>,
-        <|"a" -> 1, "b" -> 2, "basis" -> {}|>,
-        <|"a" -> 1, "b" -> 3, "basis" -> {}|>,
-        <|"a" -> 2, "b" -> 1, "basis" -> {}|>,
-        <|
-          "a" -> 2,
-          "b" -> 2,
-          "basis" -> {
-            <|
-              "0,0,2;0,0,2" -> 1,
-              "0,1,1;0,1,1" -> 2,
-              "0,2,0;0,2,0" -> 1,
-              "1,0,1;1,0,1" -> 2,
-              "1,1,0;1,1,0" -> 2,
-              "2,0,0;2,0,0" -> 1
-            |>,
-            <|
-              "0,0,2;0,2,0" -> 1,
-              "0,0,2;2,0,0" -> 1,
-              "0,1,1;0,1,1" -> -2,
-              "0,2,0;0,0,2" -> 1,
-              "0,2,0;2,0,0" -> 1,
-              "1,0,1;1,0,1" -> -2,
-              "1,1,0;1,1,0" -> -2,
-              "2,0,0;0,0,2" -> 1,
-              "2,0,0;0,2,0" -> 1
-            |>
-          }
-        |>,
-        <|"a" -> 3, "b" -> 1, "basis" -> {}|>
-      }
-    |>
+      "polynomials" -> "rotation/O3#/invariants/vector_pairs/1/polynomials"
+    |>,
+    "vector_pairs" -> {
+      <|
+        "counts" -> "rotation/O3#/invariants/vector_pairs/0/counts",
+        "kinds" -> {"polar_even", "polar_even"},
+        "polynomials" -> "rotation/O3#/invariants/vector_pairs/0/polynomials"
+      |>,
+      <|
+        "counts" -> "rotation/O3#/invariants/vector_pairs/1/counts",
+        "kinds" -> {"polar_even", "polar_odd"},
+        "polynomials" -> "rotation/O3#/invariants/vector_pairs/1/polynomials"
+      |>,
+      <|
+        "counts" -> "rotation/O3#/invariants/vector_pairs/1/counts",
+        "kinds" -> {"polar_even", "axial_even"},
+        "polynomials" -> "rotation/O3#/invariants/vector_pairs/1/polynomials"
+      |>,
+      <|
+        "counts" -> "rotation/O3#/invariants/vector_pairs/0/counts",
+        "kinds" -> {"polar_odd", "polar_odd"},
+        "polynomials" -> "rotation/O3#/invariants/vector_pairs/0/polynomials"
+      |>,
+      <|
+        "counts" -> "rotation/O3#/invariants/vector_pairs/1/counts",
+        "kinds" -> {"polar_odd", "axial_even"},
+        "polynomials" -> "rotation/O3#/invariants/vector_pairs/1/polynomials"
+      |>,
+      <|
+        "counts" -> "rotation/O3#/invariants/vector_pairs/1/counts",
+        "kinds" -> {"polar_odd", "axial_odd"},
+        "polynomials" -> "rotation/O3#/invariants/vector_pairs/1/polynomials"
+      |>,
+      <|
+        "counts" -> "rotation/O3#/invariants/vector_pairs/2/counts",
+        "kinds" -> {"axial_even", "axial_even"},
+        "polynomials" -> "rotation/O3#/invariants/vector_pairs/2/polynomials"
+      |>,
+      <|
+        "counts" -> "rotation/O3#/invariants/vector_pairs/1/counts",
+        "kinds" -> {"axial_even", "axial_odd"},
+        "polynomials" -> "rotation/O3#/invariants/vector_pairs/1/polynomials"
+      |>,
+      <|
+        "counts" -> "rotation/O3#/invariants/vector_pairs/2/counts",
+        "kinds" -> {"axial_odd", "axial_odd"},
+        "polynomials" -> "rotation/O3#/invariants/vector_pairs/2/polynomials"
+      |>
+    }
   |>,
   "level_couplings" -> <|
     "condition_grammar" -> {"always", "K even", "K odd", "K <= 2J", "K > 2J"},

@@ -365,35 +365,310 @@ o3m = {
                         {'0,0,2;0,0,1': Rational(1,1)}
                     ]
                 },
-                {
-                    'a': 2,
-                    'b': 2,
-                    'basis': [
-                        {'2,0,0;2,0,0': Rational(1,1)},
-                        {'2,0,0;0,2,0': Rational(1,1)},
-                        {'2,0,0;0,1,1': Rational(1,1)},
-                        {'2,0,0;0,0,2': Rational(1,1)},
-                        {'1,1,0;1,1,0': Rational(1,1)},
-                        {'1,1,0;1,0,1': Rational(1,1)},
-                        {'1,0,1;1,1,0': Rational(1,1)},
-                        {'1,0,1;1,0,1': Rational(1,1)},
-                        {'0,2,0;2,0,0': Rational(1,1)},
-                        {'0,2,0;0,2,0': Rational(1,1)},
-                        {'0,2,0;0,1,1': Rational(1,1)},
-                        {'0,2,0;0,0,2': Rational(1,1)},
-                        {'0,1,1;2,0,0': Rational(1,1)},
-                        {'0,1,1;0,2,0': Rational(1,1)},
-                        {'0,1,1;0,1,1': Rational(1,1)},
-                        {'0,1,1;0,0,2': Rational(1,1)},
-                        {'0,0,2;2,0,0': Rational(1,1)},
-                        {'0,0,2;0,2,0': Rational(1,1)},
-                        {'0,0,2;0,1,1': Rational(1,1)},
-                        {'0,0,2;0,0,2': Rational(1,1)}
-                    ]
-                },
+                'rotation/D1d#/invariants/vector_pairs/1/polynomials/4',
                 {'a': 3, 'b': 1, 'basis': []}
             ]
-        }
+        },
+        'vector_pairs': [
+            {
+                'counts': 'rotation/D1d#/invariants/vector_pairs/0/counts',
+                'kinds': ['polar_even', 'polar_even'],
+                'polynomials': 'rotation/D1d#/invariants/vector_pairs/0/polynomials'
+            },
+            {
+                'counts': [
+                    {'a': 1, 'b': 1, 'count': 4},
+                    {'a': 1, 'b': 2, 'count': 0},
+                    {'a': 1, 'b': 3, 'count': 14},
+                    {'a': 1, 'b': 4, 'count': 0},
+                    {'a': 1, 'b': 5, 'count': 30},
+                    {'a': 2, 'b': 1, 'count': 0},
+                    {'a': 2, 'b': 2, 'count': 20},
+                    {'a': 2, 'b': 3, 'count': 0},
+                    {'a': 2, 'b': 4, 'count': 48},
+                    {'a': 3, 'b': 1, 'count': 14},
+                    {'a': 3, 'b': 2, 'count': 0},
+                    {'a': 3, 'b': 3, 'count': 48},
+                    {'a': 4, 'b': 1, 'count': 0},
+                    {'a': 4, 'b': 2, 'count': 48},
+                    {'a': 5, 'b': 1, 'count': 30}
+                ],
+                'kinds': ['polar_even', 'polar_odd'],
+                'polynomials': [
+                    {
+                        'a': 1,
+                        'b': 1,
+                        'basis': [
+                            {'1,0,0;0,1,0': Rational(1,1)},
+                            {'1,0,0;0,0,1': Rational(1,1)},
+                            {'0,1,0;1,0,0': Rational(1,1)},
+                            {'0,0,1;1,0,0': Rational(1,1)}
+                        ]
+                    },
+                    {'a': 1, 'b': 2, 'basis': []},
+                    {
+                        'a': 1,
+                        'b': 3,
+                        'basis': [
+                            {'1,0,0;2,1,0': Rational(1,1)},
+                            {'1,0,0;2,0,1': Rational(1,1)},
+                            {'1,0,0;0,3,0': Rational(1,1)},
+                            {'1,0,0;0,2,1': Rational(1,1)},
+                            {'1,0,0;0,1,2': Rational(1,1)},
+                            {'1,0,0;0,0,3': Rational(1,1)},
+                            {'0,1,0;3,0,0': Rational(1,1)},
+                            {'0,1,0;1,2,0': Rational(1,1)},
+                            {'0,1,0;1,1,1': Rational(1,1)},
+                            {'0,1,0;1,0,2': Rational(1,1)},
+                            {'0,0,1;3,0,0': Rational(1,1)},
+                            {'0,0,1;1,2,0': Rational(1,1)},
+                            {'0,0,1;1,1,1': Rational(1,1)},
+                            {'0,0,1;1,0,2': Rational(1,1)}
+                        ]
+                    },
+                    {'a': 2, 'b': 1, 'basis': []},
+                    'rotation/D1d#/invariants/vector_pairs/0/polynomials/4',
+                    {
+                        'a': 3,
+                        'b': 1,
+                        'basis': [
+                            {'3,0,0;0,1,0': Rational(1,1)},
+                            {'3,0,0;0,0,1': Rational(1,1)},
+                            {'2,1,0;1,0,0': Rational(1,1)},
+                            {'2,0,1;1,0,0': Rational(1,1)},
+                            {'1,2,0;0,1,0': Rational(1,1)},
+                            {'1,2,0;0,0,1': Rational(1,1)},
+                            {'1,1,1;0,1,0': Rational(1,1)},
+                            {'1,1,1;0,0,1': Rational(1,1)},
+                            {'1,0,2;0,1,0': Rational(1,1)},
+                            {'1,0,2;0,0,1': Rational(1,1)},
+                            {'0,3,0;1,0,0': Rational(1,1)},
+                            {'0,2,1;1,0,0': Rational(1,1)},
+                            {'0,1,2;1,0,0': Rational(1,1)},
+                            {'0,0,3;1,0,0': Rational(1,1)}
+                        ]
+                    }
+                ]
+            },
+            {
+                'counts': 'rotation/D1d#/invariants/vector_pairs/1/counts',
+                'kinds': ['polar_even', 'axial_even'],
+                'polynomials': 'rotation/D1d#/invariants/vector_pairs/1/polynomials'
+            },
+            {
+                'counts': 'rotation/D1d#/invariants/vector_pairs/0/counts',
+                'kinds': ['polar_odd', 'polar_odd'],
+                'polynomials': 'rotation/D1d#/invariants/vector_pairs/0/polynomials'
+            },
+            {
+                'counts': 'rotation/D1d#/invariants/vector_pairs/1/counts',
+                'kinds': ['polar_odd', 'axial_even'],
+                'polynomials': 'rotation/D1d#/invariants/vector_pairs/1/polynomials'
+            },
+            {
+                'counts': [
+                    {'a': 1, 'b': 1, 'count': 0},
+                    {'a': 1, 'b': 2, 'count': 0},
+                    {'a': 1, 'b': 3, 'count': 0},
+                    {'a': 1, 'b': 4, 'count': 0},
+                    {'a': 1, 'b': 5, 'count': 0},
+                    {'a': 2, 'b': 1, 'count': 10},
+                    {'a': 2, 'b': 2, 'count': 20},
+                    {'a': 2, 'b': 3, 'count': 32},
+                    {'a': 2, 'b': 4, 'count': 48},
+                    {'a': 3, 'b': 1, 'count': 0},
+                    {'a': 3, 'b': 2, 'count': 0},
+                    {'a': 3, 'b': 3, 'count': 0},
+                    {'a': 4, 'b': 1, 'count': 24},
+                    {'a': 4, 'b': 2, 'count': 48},
+                    {'a': 5, 'b': 1, 'count': 0}
+                ],
+                'kinds': ['polar_odd', 'axial_odd'],
+                'polynomials': [
+                    {'a': 1, 'b': 1, 'basis': []},
+                    {'a': 1, 'b': 2, 'basis': []},
+                    {'a': 1, 'b': 3, 'basis': []},
+                    {
+                        'a': 2,
+                        'b': 1,
+                        'basis': [
+                            {'2,0,0;0,1,0': Rational(1,1)},
+                            {'2,0,0;0,0,1': Rational(1,1)},
+                            {'1,1,0;1,0,0': Rational(1,1)},
+                            {'1,0,1;1,0,0': Rational(1,1)},
+                            {'0,2,0;0,1,0': Rational(1,1)},
+                            {'0,2,0;0,0,1': Rational(1,1)},
+                            {'0,1,1;0,1,0': Rational(1,1)},
+                            {'0,1,1;0,0,1': Rational(1,1)},
+                            {'0,0,2;0,1,0': Rational(1,1)},
+                            {'0,0,2;0,0,1': Rational(1,1)}
+                        ]
+                    },
+                    'rotation/D1d#/invariants/vector_pairs/1/polynomials/4',
+                    {'a': 3, 'b': 1, 'basis': []}
+                ]
+            },
+            {
+                'counts': 'rotation/D1d#/invariants/vector_pairs/2/counts',
+                'kinds': ['axial_even', 'axial_even'],
+                'polynomials': 'rotation/D1d#/invariants/vector_pairs/2/polynomials'
+            },
+            {
+                'counts': [
+                    {'a': 1, 'b': 1, 'count': 4},
+                    {'a': 1, 'b': 2, 'count': 8},
+                    {'a': 1, 'b': 3, 'count': 14},
+                    {'a': 1, 'b': 4, 'count': 21},
+                    {'a': 1, 'b': 5, 'count': 30},
+                    {'a': 2, 'b': 1, 'count': 10},
+                    {'a': 2, 'b': 2, 'count': 20},
+                    {'a': 2, 'b': 3, 'count': 32},
+                    {'a': 2, 'b': 4, 'count': 48},
+                    {'a': 3, 'b': 1, 'count': 14},
+                    {'a': 3, 'b': 2, 'count': 28},
+                    {'a': 3, 'b': 3, 'count': 48},
+                    {'a': 4, 'b': 1, 'count': 24},
+                    {'a': 4, 'b': 2, 'count': 48},
+                    {'a': 5, 'b': 1, 'count': 30}
+                ],
+                'kinds': ['axial_even', 'axial_odd'],
+                'polynomials': [
+                    {
+                        'a': 1,
+                        'b': 1,
+                        'basis': [
+                            {'1,0,0;0,1,0': Rational(1,1)},
+                            {'1,0,0;0,0,1': Rational(1,1)},
+                            {'0,1,0;1,0,0': Rational(1,1)},
+                            {'0,0,1;1,0,0': Rational(1,1)}
+                        ]
+                    },
+                    {
+                        'a': 1,
+                        'b': 2,
+                        'basis': [
+                            {'1,0,0;2,0,0': Rational(1,1)},
+                            {'1,0,0;0,2,0': Rational(1,1)},
+                            {'1,0,0;0,1,1': Rational(1,1)},
+                            {'1,0,0;0,0,2': Rational(1,1)},
+                            {'0,1,0;1,1,0': Rational(1,1)},
+                            {'0,1,0;1,0,1': Rational(1,1)},
+                            {'0,0,1;1,1,0': Rational(1,1)},
+                            {'0,0,1;1,0,1': Rational(1,1)}
+                        ]
+                    },
+                    {
+                        'a': 1,
+                        'b': 3,
+                        'basis': [
+                            {'1,0,0;2,1,0': Rational(1,1)},
+                            {'1,0,0;2,0,1': Rational(1,1)},
+                            {'1,0,0;0,3,0': Rational(1,1)},
+                            {'1,0,0;0,2,1': Rational(1,1)},
+                            {'1,0,0;0,1,2': Rational(1,1)},
+                            {'1,0,0;0,0,3': Rational(1,1)},
+                            {'0,1,0;3,0,0': Rational(1,1)},
+                            {'0,1,0;1,2,0': Rational(1,1)},
+                            {'0,1,0;1,1,1': Rational(1,1)},
+                            {'0,1,0;1,0,2': Rational(1,1)},
+                            {'0,0,1;3,0,0': Rational(1,1)},
+                            {'0,0,1;1,2,0': Rational(1,1)},
+                            {'0,0,1;1,1,1': Rational(1,1)},
+                            {'0,0,1;1,0,2': Rational(1,1)}
+                        ]
+                    },
+                    {
+                        'a': 2,
+                        'b': 1,
+                        'basis': [
+                            {'2,0,0;0,1,0': Rational(1,1)},
+                            {'2,0,0;0,0,1': Rational(1,1)},
+                            {'1,1,0;1,0,0': Rational(1,1)},
+                            {'1,0,1;1,0,0': Rational(1,1)},
+                            {'0,2,0;0,1,0': Rational(1,1)},
+                            {'0,2,0;0,0,1': Rational(1,1)},
+                            {'0,1,1;0,1,0': Rational(1,1)},
+                            {'0,1,1;0,0,1': Rational(1,1)},
+                            {'0,0,2;0,1,0': Rational(1,1)},
+                            {'0,0,2;0,0,1': Rational(1,1)}
+                        ]
+                    },
+                    'rotation/D1d#/invariants/vector_pairs/2/polynomials/4',
+                    {
+                        'a': 3,
+                        'b': 1,
+                        'basis': [
+                            {'3,0,0;0,1,0': Rational(1,1)},
+                            {'3,0,0;0,0,1': Rational(1,1)},
+                            {'2,1,0;1,0,0': Rational(1,1)},
+                            {'2,0,1;1,0,0': Rational(1,1)},
+                            {'1,2,0;0,1,0': Rational(1,1)},
+                            {'1,2,0;0,0,1': Rational(1,1)},
+                            {'1,1,1;0,1,0': Rational(1,1)},
+                            {'1,1,1;0,0,1': Rational(1,1)},
+                            {'1,0,2;0,1,0': Rational(1,1)},
+                            {'1,0,2;0,0,1': Rational(1,1)},
+                            {'0,3,0;1,0,0': Rational(1,1)},
+                            {'0,2,1;1,0,0': Rational(1,1)},
+                            {'0,1,2;1,0,0': Rational(1,1)},
+                            {'0,0,3;1,0,0': Rational(1,1)}
+                        ]
+                    }
+                ]
+            },
+            {
+                'counts': 'rotation/C1v#/invariants/vector_pairs/0/counts',
+                'kinds': ['axial_odd', 'axial_odd'],
+                'polynomials': [
+                    {
+                        'a': 1,
+                        'b': 1,
+                        'basis': [
+                            {'1,0,0;1,0,0': Rational(1,1)},
+                            {'0,1,0;0,1,0': Rational(1,1)},
+                            {'0,1,0;0,0,1': Rational(1,1)},
+                            {'0,0,1;0,1,0': Rational(1,1)},
+                            {'0,0,1;0,0,1': Rational(1,1)}
+                        ]
+                    },
+                    {
+                        'a': 1,
+                        'b': 2,
+                        'basis': [
+                            {'1,0,0;1,1,0': Rational(1,1)},
+                            {'1,0,0;1,0,1': Rational(1,1)},
+                            {'0,1,0;2,0,0': Rational(1,1)},
+                            {'0,1,0;0,2,0': Rational(1,1)},
+                            {'0,1,0;0,1,1': Rational(1,1)},
+                            {'0,1,0;0,0,2': Rational(1,1)},
+                            {'0,0,1;2,0,0': Rational(1,1)},
+                            {'0,0,1;0,2,0': Rational(1,1)},
+                            {'0,0,1;0,1,1': Rational(1,1)},
+                            {'0,0,1;0,0,2': Rational(1,1)}
+                        ]
+                    },
+                    'rotation/D1d#/invariants/vector_pairs/2/polynomials/2',
+                    {
+                        'a': 2,
+                        'b': 1,
+                        'basis': [
+                            {'2,0,0;0,1,0': Rational(1,1)},
+                            {'2,0,0;0,0,1': Rational(1,1)},
+                            {'1,1,0;1,0,0': Rational(1,1)},
+                            {'1,0,1;1,0,0': Rational(1,1)},
+                            {'0,2,0;0,1,0': Rational(1,1)},
+                            {'0,2,0;0,0,1': Rational(1,1)},
+                            {'0,1,1;0,1,0': Rational(1,1)},
+                            {'0,1,1;0,0,1': Rational(1,1)},
+                            {'0,0,2;0,1,0': Rational(1,1)},
+                            {'0,0,2;0,0,1': Rational(1,1)}
+                        ]
+                    },
+                    'rotation/D1d#/invariants/vector_pairs/2/polynomials/4',
+                    'rotation/D1d#/invariants/vector_pairs/2/polynomials/5'
+                ]
+            }
+        ]
     },
     'level_couplings': {
         'file': 'data/level_couplings/D1d-S2.json.gz',

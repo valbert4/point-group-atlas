@@ -1371,7 +1371,8 @@
           ]
         }
       ]
-    }
+    },
+    "vector_pairs": "rotation/C2#/invariants/vector_pairs"
   },
   "jj_configurations": {
     "levels": [

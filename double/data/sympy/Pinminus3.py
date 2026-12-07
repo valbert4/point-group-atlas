@@ -2289,7 +2289,8 @@ o3d = {
             ],
             'levels': [],
             'twoJ_max': 7
-        }
+        },
+        'vector_pairs': 'rotation/O3#/invariants/vector_pairs'
     },
     'jj_configurations': {
         'levels': [

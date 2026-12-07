@@ -17730,7 +17730,8 @@ o3d := rec(
           ("members") := [ "1E19h", "2E19h" ]
         )
       ]
-    )
+    ),
+    ("vector_pairs") := "rotation/S20#/invariants/vector_pairs"
   ),
   ("jj_configurations") := rec(
     ("levels") := [

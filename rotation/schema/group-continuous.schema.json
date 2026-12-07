@@ -3177,12 +3177,101 @@
             "type": "object"
           },
           "type": "array"
+        },
+        "vector_pairs": {
+          "description": "See CONVENTIONS.md section 13.5.",
+          "items": {
+            "additionalProperties": false,
+            "description": "See CONVENTIONS.md section 13.5.",
+            "properties": {
+              "counts": {
+                "description": "See CONVENTIONS.md section 13.5.",
+                "items": {
+                  "additionalProperties": false,
+                  "description": "See CONVENTIONS.md section 13.5.",
+                  "properties": {
+                    "a": {
+                      "description": "See CONVENTIONS.md section 13.5.",
+                      "type": "integer"
+                    },
+                    "b": {
+                      "description": "See CONVENTIONS.md section 13.5.",
+                      "type": "integer"
+                    },
+                    "count": {
+                      "description": "See CONVENTIONS.md section 13.5.",
+                      "type": "integer"
+                    }
+                  },
+                  "required": [
+                    "a",
+                    "b",
+                    "count"
+                  ],
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "kinds": {
+                "description": "See CONVENTIONS.md section 13.5.",
+                "items": {
+                  "description": "See CONVENTIONS.md section 13.5.",
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "polynomials": {
+                "description": "See CONVENTIONS.md section 13.5.",
+                "items": {
+                  "additionalProperties": false,
+                  "description": "See CONVENTIONS.md section 13.5.",
+                  "properties": {
+                    "a": {
+                      "description": "See CONVENTIONS.md section 13.5.",
+                      "type": "integer"
+                    },
+                    "b": {
+                      "description": "See CONVENTIONS.md section 13.5.",
+                      "type": "integer"
+                    },
+                    "basis": {
+                      "description": "See CONVENTIONS.md section 13.5.",
+                      "items": {
+                        "additionalProperties": {
+                          "$ref": "#/$defs/exact",
+                          "description": "See CONVENTIONS.md section 13.5."
+                        },
+                        "description": "See CONVENTIONS.md section 13.5.",
+                        "type": "object"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "required": [
+                    "a",
+                    "b",
+                    "basis"
+                  ],
+                  "type": "object"
+                },
+                "type": "array"
+              }
+            },
+            "required": [
+              "counts",
+              "kinds",
+              "polynomials"
+            ],
+            "type": "object"
+          },
+          "type": "array"
         }
       },
       "required": [
         "hilbert_series",
         "polynomial_ring",
-        "polynomials"
+        "polynomials",
+        "vector_pairs"
       ],
       "type": "object"
     },

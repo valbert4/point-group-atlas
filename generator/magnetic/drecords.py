@@ -116,6 +116,12 @@ def subduction_corepresentations(M, coreps):
     return out
 
 
+def two_vector_pointers(m):
+    """The field invariants of a preimage, finite or continuous (section 40.5): the pointers to the invariants of M in
+    two vectors, two_vectors and vector_pairs."""
+    return {key: pointer("magnetic", m, "/invariants/" + key) for key in ("two_vectors", "vector_pairs")}
+
+
 def record(stem):
     if stem in names.MAGNETIC_DOUBLE_CONTINUOUS:
         # a continuous preimage (section 49)
@@ -136,7 +142,9 @@ def record(stem):
     doc = {"schema": names.MAGNETIC_DOUBLE_RECORD_TAG, "group": grp,
            "unitary_irreps": pointer("double", M.H.stem, "/character_table/irreps"),
            "vector_corepresentations": pointer("magnetic", m, "/corepresentations"),
-           "vector_products": pointer("magnetic", m, "/fusion")}
+           "vector_products": pointer("magnetic", m, "/fusion"),
+           # the invariants in two vectors, those of M (section 40.5)
+           "invariants": two_vector_pointers(m)}
     if not M.grey:
         doc["representative"] = M.a
         doc["frame"] = pointer("magnetic", m, "/frame")

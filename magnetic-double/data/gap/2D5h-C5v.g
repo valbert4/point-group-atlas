@@ -677,6 +677,10 @@ o3md := rec(
     ("symbol") := "2D_5h(C_5v)",
     ("symmetry_number") := "rotation/D5h#/group/symmetry_number"
   ),
+  ("invariants") := rec(
+    ("two_vectors") := "magnetic/D5h-C5v#/invariants/two_vectors",
+    ("vector_pairs") := "magnetic/D5h-C5v#/invariants/vector_pairs"
+  ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2D5h-C5v.json.gz",
     ("levels") := [

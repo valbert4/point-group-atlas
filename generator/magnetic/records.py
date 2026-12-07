@@ -225,6 +225,8 @@ def record(stem):
     doc["invariants"] = invariants(M, img)
     # the couplings of the levels (section 35.2): level_couplings and vector_series, and the record's file of tensors
     LC.add_to_record(CATALOGUE, stem, doc)
+    # the values of the invariants in two vectors that a record of volume I it names holds, by pointer (section 35.1)
+    INV.point_to_volume_one(doc, INV.point_group_pairs)
     return doc
 
 
@@ -289,7 +291,7 @@ def signs(M):
 
 def invariants(M, img):
     """The rings of the four images, the multipoles of rank J <= 4 and the invariants in two
-    vectors (section 35.1)."""
+    vectors of each pair of kinds (section 35.1)."""
     G = M.G
     rings = {k: (rot(s, "/invariants") if s else _null(OUTSIDE)) for k, s in img.items()}
     poles = []
@@ -302,7 +304,7 @@ def invariants(M, img):
             poles.append({"kind": kind, "J": l, "multiplicity": rot(
                 G.stem, "/subduction_o3/parities/%s/table/%d/%s" % (parity, l, irrep))})
     return {"rings": rings, "multipoles": poles, "bases": rot(G.stem, "/subduction_basis"),
-            "two_vectors": INV.block(M)}
+            "two_vectors": INV.block(M), "vector_pairs": INV.vector_pairs(M)}
 
 
 def run(args):

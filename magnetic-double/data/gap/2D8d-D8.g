@@ -1403,6 +1403,10 @@ o3md := rec(
     ("symbol") := "2D_8d(D_8)",
     ("symmetry_number") := "rotation/D8d#/group/symmetry_number"
   ),
+  ("invariants") := rec(
+    ("two_vectors") := "magnetic/D8d-D8#/invariants/two_vectors",
+    ("vector_pairs") := "magnetic/D8d-D8#/invariants/vector_pairs"
+  ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2D8d-D8.json.gz",
     ("levels") := [

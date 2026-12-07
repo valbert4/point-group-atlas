@@ -555,6 +555,8 @@ The invariant polynomials of the group are in `invariants`, which has these fiel
     monomials in descending lexicographic order of their exponents (`poly`, keyed by the exponents).
   - `complete`: whether these generators generate the ring.
   - `primary`: the `degrees` of a homogeneous system of parameters and the generators that form it.
+- `vector_pairs` (every record): the pointer to the invariants in two vectors of the record of $`\mathsf{G}`$
+  (section 13.5), which are those of the group, as $`\bar{\mathsfit{E}}`$ acts on vectors as the identity.
 
 ### 26.5 Couplings of a level
 
@@ -582,7 +584,7 @@ over $`\mathsf{C_{\mathnormal{N}}}`$ and two over $`\mathsf{S_{2\mathnormal{N}}}
 $`\mathsfit{i}`$, which is central, distinguishes these two classes.
 
 A section's record holds the bits $`b(\mathsfit{g})`$ (`lift_bits`, the least bit vector of its class), its
-identification, its lattice and the pointer `orbifold` (section 21.3). Its representations are those of
+identification, its lattice and the pointers `orbifold` (section 21.3) and `vector_pairs` (section 26.4). Its representations are those of
 $`\mathsf{G}`$. As $`\mathsf{2G} = \mathsf{H} \times \{\mathsfit{E}, \bar{\mathsfit{E}}\}`$, each spinor irrep $`\Delta`$ of
 $`\mathsf{2G}`$ restricts to an irrep of $`\mathsf{H}`$. The multiplicities and bases of $`\mathsf{H}`$ at
 half-integer $`J`$, and the rows that restrict an irrep of a larger group to $`\mathsf{H}`$, are those of

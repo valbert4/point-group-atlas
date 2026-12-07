@@ -406,6 +406,10 @@ o3md = {
         'symbol': '2C_4h(S_4)',
         'symmetry_number': 'rotation/C4h#/group/symmetry_number'
     },
+    'invariants': {
+        'two_vectors': 'magnetic/C4h-S4#/invariants/two_vectors',
+        'vector_pairs': 'magnetic/C4h-S4#/invariants/vector_pairs'
+    },
     'level_couplings': {
         'file': 'data/level_couplings/2C4h-S4.json.gz',
         'levels': [

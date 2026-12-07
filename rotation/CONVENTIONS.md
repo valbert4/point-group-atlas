@@ -172,7 +172,7 @@ The symbols of this section have one meaning in every document of this catalogue
 | over $`\mathbb{R}`$ | the irrep over $`\mathbb{R}`$ in which an irrep lies: itself when real or pseudoreal and the irrep over $`\mathbb{R}`$ of its complex-conjugate pair when complex, or for a family the family of these irreps |
 | partner | the side onto which the element of a side of the region carries it, the side itself on a mirror |
 | partners | the partners of a block |
-| polynomial | the polynomial in $`x`$, $`y`$, $`z`$ of a function or of an invariant |
+| polynomial | the polynomial in $`x`$, $`y`$, $`z`$ of a function or of an invariant, or in the components of two vectors |
 | rank | the number of classes of pairs of copies of a figure, a copy with itself one of them |
 | reality | the reality of an irrep: real, pseudoreal or complex |
 | real, rotation-diagonal | the matrices in the real and the rotation-diagonal bases |
@@ -2071,6 +2071,21 @@ quantity.
 
 Continuous groups. The fields of a record of a continuous group follow section 16.2.
 
+### 13.5 Invariants in two vectors
+
+The field `vector_pairs` of `invariants` holds the invariants in two vectors, each polar or axial. Its entries have the
+`kinds` `["polar", "polar"]`, `["polar", "axial"]` and `["axial", "axial"]`, in this order. An element moves a polar
+vector as a point (section 4.1) and an axial vector as a point times $`\det \mathsfit{g}`$. Two vectors of one kind
+are two vectors moved alike. A monomial key lists the exponents of the components $`x`$, $`y`$, $`z`$ of the first
+vector, then of the second. Thus `"1,0,0;0,0,1"` is the product of the $`x`$ of the first and the $`z`$ of the second.
+Each entry of `counts` gives `count`, the number of independent invariants of degree `a` in the first vector
+and `b` in the second. The degrees are at least 1 and their sum is at most 6. The field `polynomials` gives the `basis`
+of these invariants for a sum of degrees at most 4. It is the reduced row echelon basis in the monomials ordered by
+their keys descending, each vector scaled to coprime integer coordinates with a positive pivot. In a continuous group
+the counts are Haar integrals. Every magnetic group over $`\mathsf{G}`$ has these invariants in two vectors even under
+time reversal (section 35.1). In a document, a pair with the tables of a pair set earlier for another group is one line
+that names that pair.
+
 ## 14. Symmetry-adapted bases
 
 The kets $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$ are the spherical harmonics, with the action of section 4: the inversion acts as $`(-1)^J`$, and an
@@ -3933,7 +3948,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`P_{ij}`$ | the entry in row $`i`$ and column $`j`$ of $`P(\mathsfit{g})`$ | 9 |
 | $`\Pi_{\mathrm{u}}`$ | a Greek alias of an irrep of $`\mathsf{D_{\infty h}}`$ (with $`\mathrm{\scriptsize E}_{1\mathrm{u}}`$) | 16 |
 | polar | the couplings of a level to a polar quantity at the ranks 0 to 4, by their number | 13.4 |
-| polynomial | the polynomial in $`x`$, $`y`$, $`z`$ of a function or of an invariant | 0.1 |
+| polynomial | the polynomial in $`x`$, $`y`$, $`z`$ of a function or of an invariant, or in the components of two vectors | 0.1 |
 | $`\psi`$ | the azimuth of an element of an atom of the class space, $`\mathsfit{\sigma_v}(\psi)`$ or $`\mathsfit{C_2'}(\psi)`$ | 0.2 |
 | $`\mathsfit{Q}`$ | an element of $`\mathsf{O(3)}`$, the placement of a molecule, with $`\mathsf{G}\mathsfit{Q}`$ its coset | 17 |
 | $`q`$ | the exponent in $`\chi(\mathsfit{g}_p) = \zeta_{N_p}^q`$ (a least residue modulo $`N_p`$), or the residue modulo $`K`$ in $`n_K(J, q)`$ | 6 |

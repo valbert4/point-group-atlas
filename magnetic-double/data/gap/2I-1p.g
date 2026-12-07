@@ -20210,6 +20210,10 @@ o3md := rec(
     ("symbol") := "2I1'",
     ("symmetry_number") := "rotation/I#/group/symmetry_number"
   ),
+  ("invariants") := rec(
+    ("two_vectors") := "magnetic/I-1p#/invariants/two_vectors",
+    ("vector_pairs") := "magnetic/I-1p#/invariants/vector_pairs"
+  ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2I-1p.json.gz",
     ("levels") := [

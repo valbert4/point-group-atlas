@@ -464,6 +464,10 @@ o3md := rec(
     ("symbol") := "2D_4h(D_2d)",
     ("symmetry_number") := "rotation/D4h#/group/symmetry_number"
   ),
+  ("invariants") := rec(
+    ("two_vectors") := "magnetic/D4h-D2d#/invariants/two_vectors",
+    ("vector_pairs") := "magnetic/D4h-D2d#/invariants/vector_pairs"
+  ),
   ("level_couplings") := rec(
     ("file") := "data/level_couplings/2D4h-D2d.json.gz",
     ("levels") := [

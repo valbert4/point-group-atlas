@@ -21,6 +21,7 @@ o3d := rec(
     ("symbol") := "S_22",
     ("symmetry_number") := "rotation/S22#/group/symmetry_number"
   ),
+  ("invariants") := rec( ("vector_pairs") := "rotation/S22#/invariants/vector_pairs" ),
   ("orbifold") := "rotation/S22#/orbifold",
   ("schema") := "point-group-atlas/double/section/1",
   ("subgroup_lattice") := rec(

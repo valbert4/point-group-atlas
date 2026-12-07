@@ -8926,7 +8926,8 @@ o3d = <|
           "members" -> {"1E5hu", "2E5hu"}
         |>
       }
-    |>
+    |>,
+    "vector_pairs" -> "rotation/S14#/invariants/vector_pairs"
   |>,
   "jj_configurations" -> <|
     "levels" -> {
