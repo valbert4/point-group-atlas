@@ -21261,38 +21261,2531 @@ o3md = <|
   },
   "splitting" -> {
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "E1h",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 2|>}|>
+          }
+        |>
+      },
       "irrep" -> "E1hg",
       "terms" -> {<|"corepresentation" -> "E1h", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "E7h",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 2|>}|>
+          }
+        |>
+      },
       "irrep" -> "E7hg",
       "terms" -> {<|"corepresentation" -> "E7h", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "G3h",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 2|>}|>,
+            <|"mu" -> 3, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 3|>}|>,
+            <|"mu" -> 4, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 4|>}|>
+          }
+        |>
+      },
       "irrep" -> "G3hg",
       "terms" -> {<|"corepresentation" -> "G3h", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "I5h",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 2|>}|>,
+            <|"mu" -> 3, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 3|>}|>,
+            <|"mu" -> 4, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 4|>}|>,
+            <|"mu" -> 5, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 5|>}|>,
+            <|"mu" -> 6, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 6|>}|>
+          }
+        |>
+      },
       "irrep" -> "I5hg",
       "terms" -> {<|"corepresentation" -> "I5h", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "E1h",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> 1, "i" -> 2|>}|>
+          }
+        |>
+      },
       "irrep" -> "E1hu",
       "terms" -> {<|"corepresentation" -> "E1h", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "E7h",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> 1, "i" -> 2|>}|>
+          }
+        |>
+      },
       "irrep" -> "E7hu",
       "terms" -> {<|"corepresentation" -> "E7h", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "G3h",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> 1, "i" -> 2|>}|>,
+            <|"mu" -> 3, "terms" -> {<|"e" -> 1, "i" -> 3|>}|>,
+            <|"mu" -> 4, "terms" -> {<|"e" -> 1, "i" -> 4|>}|>
+          }
+        |>
+      },
       "irrep" -> "G3hu",
       "terms" -> {<|"corepresentation" -> "G3h", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "I5h",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> 1, "i" -> 2|>}|>,
+            <|"mu" -> 3, "terms" -> {<|"e" -> 1, "i" -> 3|>}|>,
+            <|"mu" -> 4, "terms" -> {<|"e" -> 1, "i" -> 4|>}|>,
+            <|"mu" -> 5, "terms" -> {<|"e" -> 1, "i" -> 5|>}|>,
+            <|"mu" -> 6, "terms" -> {<|"e" -> 1, "i" -> 6|>}|>
+          }
+        |>
+      },
       "irrep" -> "I5hu",
       "terms" -> {<|"corepresentation" -> "I5h", "multiplicity" -> 1|>}
     |>
   },
+  "subduction_basis" -> <|
+    "enumerated" -> <|
+      "block_count" -> 31,
+      "blocks" -> {
+        <|
+          "corepresentation" -> "E1h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E1hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "twoM" -> 1|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> -1|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 3,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "twoM" -> 3|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> 1|>}, "mu" -> 2|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> -1|>}, "mu" -> 3|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> -3|>}, "mu" -> 4|>
+          }
+        |>,
+        <|
+          "corepresentation" -> "I5h",
+          "dim" -> 6,
+          "from" -> <|"irrep" -> "I5hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 5,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "twoM" -> 5|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> 3|>}, "mu" -> 2|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> 1|>}, "mu" -> 3|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> -1|>}, "mu" -> 4|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> -3|>}, "mu" -> 5|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> -5|>}, "mu" -> 6|>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E7h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E7hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 7,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> (-1 + -2 Exp[2 Pi I 2/5] + -2 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> -7, "twoM" -> -3|>,
+                <|"e" -> (-7 + -14 Exp[2 Pi I 2/5] + -14 Exp[2 Pi I 3/5]), "twoM" -> 1|>,
+                <|"e" -> 7, "twoM" -> 5|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -7, "twoM" -> -5|>,
+                <|"e" -> (7 + 14 Exp[2 Pi I 2/5] + 14 Exp[2 Pi I 3/5]), "twoM" -> -1|>,
+                <|"e" -> 7, "twoM" -> 3|>,
+                <|"e" -> (1 + 2 Exp[2 Pi I 2/5] + 2 Exp[2 Pi I 3/5]), "twoM" -> 7|>
+              },
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "I5h",
+          "dim" -> 6,
+          "from" -> <|"irrep" -> "I5hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 7,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> (-3 + -6 Exp[2 Pi I 2/5] + -6 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> 21, "twoM" -> -3|>,
+                <|"e" -> (7 + 14 Exp[2 Pi I 2/5] + 14 Exp[2 Pi I 3/5]), "twoM" -> 1|>,
+                <|"e" -> -1, "twoM" -> 5|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (7 + 14 Exp[2 Pi I 2/5] + 14 Exp[2 Pi I 3/5]), "twoM" -> -5|>,
+                <|"e" -> 35, "twoM" -> -1|>,
+                <|"e" -> (-3 + -6 Exp[2 Pi I 2/5] + -6 Exp[2 Pi I 3/5]), "twoM" -> 3|>,
+                <|"e" -> 1, "twoM" -> 7|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (5 Exp[2 Pi I/8] + -5 Exp[2 Pi I 3/8]), "twoM" -> -7|>,
+                <|
+                  "e" -> (-42 Exp[2 Pi I/40] + -42 Exp[2 Pi I 3/40] + 21 Exp[2 Pi I 5/40] + 42 Exp[2 Pi I 7/40] + -42 Exp[2 Pi I 9/40] + 21 Exp[2 Pi I 15/40]),
+                  "twoM" -> -3
+                |>,
+                <|"e" -> (-25 Exp[2 Pi I/8] + 25 Exp[2 Pi I 3/8]), "twoM" -> 1|>,
+                <|
+                  "e" -> (-14 Exp[2 Pi I/40] + -14 Exp[2 Pi I 3/40] + 7 Exp[2 Pi I 5/40] + 14 Exp[2 Pi I 7/40] + -14 Exp[2 Pi I 9/40] + 7 Exp[2 Pi I 15/40]),
+                  "twoM" -> 5
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (14 Exp[2 Pi I/40] + 14 Exp[2 Pi I 3/40] + -7 Exp[2 Pi I 5/40] + -14 Exp[2 Pi I 7/40] + 14 Exp[2 Pi I 9/40] + -7 Exp[2 Pi I 15/40]),
+                  "twoM" -> -5
+                |>,
+                <|"e" -> (25 Exp[2 Pi I/8] + -25 Exp[2 Pi I 3/8]), "twoM" -> -1|>,
+                <|
+                  "e" -> (42 Exp[2 Pi I/40] + 42 Exp[2 Pi I 3/40] + -21 Exp[2 Pi I 5/40] + -42 Exp[2 Pi I 7/40] + 42 Exp[2 Pi I 9/40] + -21 Exp[2 Pi I 15/40]),
+                  "twoM" -> 3
+                |>,
+                <|"e" -> (-5 Exp[2 Pi I/8] + 5 Exp[2 Pi I 3/8]), "twoM" -> 7|>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -1, "twoM" -> -7|>,
+                <|"e" -> (3 + 6 Exp[2 Pi I 2/5] + 6 Exp[2 Pi I 3/5]), "twoM" -> -3|>,
+                <|"e" -> -35, "twoM" -> 1|>,
+                <|"e" -> (-7 + -14 Exp[2 Pi I 2/5] + -14 Exp[2 Pi I 3/5]), "twoM" -> 5|>
+              },
+              "mu" -> 5
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 1, "twoM" -> -5|>,
+                <|"e" -> (-7 + -14 Exp[2 Pi I 2/5] + -14 Exp[2 Pi I 3/5]), "twoM" -> -1|>,
+                <|"e" -> -21, "twoM" -> 3|>,
+                <|"e" -> (3 + 6 Exp[2 Pi I 2/5] + 6 Exp[2 Pi I 3/5]), "twoM" -> 7|>
+              },
+              "mu" -> 6
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 9,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 5, "twoM" -> -9|>,
+                <|"e" -> (-12 + -24 Exp[2 Pi I 2/5] + -24 Exp[2 Pi I 3/5]), "twoM" -> -5|>,
+                <|"e" -> -42, "twoM" -> -1|>,
+                <|"e" -> (4 + 8 Exp[2 Pi I 2/5] + 8 Exp[2 Pi I 3/5]), "twoM" -> 3|>,
+                <|"e" -> -3, "twoM" -> 7|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (18 Exp[2 Pi I/60] + -18 Exp[2 Pi I 5/60] + -36 Exp[2 Pi I 7/60] + -18 Exp[2 Pi I 9/60] + -18 Exp[2 Pi I 11/60] + 36 Exp[2 Pi I 13/60] + 27 Exp[2 Pi I 15/60]),
+                  "twoM" -> -7
+                |>,
+                <|"e" -> (168 Exp[2 Pi I/12] + -84 Exp[2 Pi I 3/12]), "twoM" -> -3|>,
+                <|
+                  "e" -> (-36 Exp[2 Pi I/60] + 36 Exp[2 Pi I 5/60] + 72 Exp[2 Pi I 7/60] + 36 Exp[2 Pi I 9/60] + 36 Exp[2 Pi I 11/60] + -72 Exp[2 Pi I 13/60] + -54 Exp[2 Pi I 15/60]),
+                  "twoM" -> 1
+                |>,
+                <|"e" -> (72 Exp[2 Pi I/12] + -36 Exp[2 Pi I 3/12]), "twoM" -> 5|>,
+                <|
+                  "e" -> (2 Exp[2 Pi I/60] + -2 Exp[2 Pi I 5/60] + -4 Exp[2 Pi I 7/60] + -2 Exp[2 Pi I 9/60] + -2 Exp[2 Pi I 11/60] + 4 Exp[2 Pi I 13/60] + 3 Exp[2 Pi I 15/60]),
+                  "twoM" -> 9
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-2 Exp[2 Pi I/60] + 2 Exp[2 Pi I 5/60] + 4 Exp[2 Pi I 7/60] + 2 Exp[2 Pi I 9/60] + 2 Exp[2 Pi I 11/60] + -4 Exp[2 Pi I 13/60] + -3 Exp[2 Pi I 15/60]),
+                  "twoM" -> -9
+                |>,
+                <|"e" -> (-72 Exp[2 Pi I/12] + 36 Exp[2 Pi I 3/12]), "twoM" -> -5|>,
+                <|
+                  "e" -> (36 Exp[2 Pi I/60] + -36 Exp[2 Pi I 5/60] + -72 Exp[2 Pi I 7/60] + -36 Exp[2 Pi I 9/60] + -36 Exp[2 Pi I 11/60] + 72 Exp[2 Pi I 13/60] + 54 Exp[2 Pi I 15/60]),
+                  "twoM" -> -1
+                |>,
+                <|"e" -> (-168 Exp[2 Pi I/12] + 84 Exp[2 Pi I 3/12]), "twoM" -> 3|>,
+                <|
+                  "e" -> (-18 Exp[2 Pi I/60] + 18 Exp[2 Pi I 5/60] + 36 Exp[2 Pi I 7/60] + 18 Exp[2 Pi I 9/60] + 18 Exp[2 Pi I 11/60] + -36 Exp[2 Pi I 13/60] + -27 Exp[2 Pi I 15/60]),
+                  "twoM" -> 7
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 3, "twoM" -> -7|>,
+                <|"e" -> (-4 + -8 Exp[2 Pi I 2/5] + -8 Exp[2 Pi I 3/5]), "twoM" -> -3|>,
+                <|"e" -> 42, "twoM" -> 1|>,
+                <|"e" -> (12 + 24 Exp[2 Pi I 2/5] + 24 Exp[2 Pi I 3/5]), "twoM" -> 5|>,
+                <|"e" -> -5, "twoM" -> 9|>
+              },
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "I5h",
+          "dim" -> 6,
+          "from" -> <|"irrep" -> "I5hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 9,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 15, "twoM" -> -7|>,
+                <|"e" -> (-28 + -56 Exp[2 Pi I 2/5] + -56 Exp[2 Pi I 3/5]), "twoM" -> -3|>,
+                <|"e" -> -70, "twoM" -> 1|>,
+                <|"e" -> (4 + 8 Exp[2 Pi I 2/5] + 8 Exp[2 Pi I 3/5]), "twoM" -> 5|>,
+                <|"e" -> -1, "twoM" -> 9|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 15, "twoM" -> -9|>,
+                <|"e" -> (4 + 8 Exp[2 Pi I 2/5] + 8 Exp[2 Pi I 3/5]), "twoM" -> -5|>,
+                <|"e" -> 154, "twoM" -> -1|>,
+                <|"e" -> (-28 + -56 Exp[2 Pi I 2/5] + -56 Exp[2 Pi I 3/5]), "twoM" -> 3|>,
+                <|"e" -> 31, "twoM" -> 7|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-65 Exp[2 Pi I/8] + 65 Exp[2 Pi I 3/8]), "twoM" -> -7|>,
+                <|
+                  "e" -> (56 Exp[2 Pi I/40] + 56 Exp[2 Pi I 3/40] + -28 Exp[2 Pi I 5/40] + -56 Exp[2 Pi I 7/40] + 56 Exp[2 Pi I 9/40] + -28 Exp[2 Pi I 15/40]),
+                  "twoM" -> -3
+                |>,
+                <|"e" -> (-70 Exp[2 Pi I/8] + 70 Exp[2 Pi I 3/8]), "twoM" -> 1|>,
+                <|
+                  "e" -> (-136 Exp[2 Pi I/40] + -136 Exp[2 Pi I 3/40] + 68 Exp[2 Pi I 5/40] + 136 Exp[2 Pi I 7/40] + -136 Exp[2 Pi I 9/40] + 68 Exp[2 Pi I 15/40]),
+                  "twoM" -> 5
+                |>,
+                <|"e" -> (15 Exp[2 Pi I/8] + -15 Exp[2 Pi I 3/8]), "twoM" -> 9|>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (15 Exp[2 Pi I/8] + -15 Exp[2 Pi I 3/8]), "twoM" -> -9|>,
+                <|
+                  "e" -> (-136 Exp[2 Pi I/40] + -136 Exp[2 Pi I 3/40] + 68 Exp[2 Pi I 5/40] + 136 Exp[2 Pi I 7/40] + -136 Exp[2 Pi I 9/40] + 68 Exp[2 Pi I 15/40]),
+                  "twoM" -> -5
+                |>,
+                <|"e" -> (-70 Exp[2 Pi I/8] + 70 Exp[2 Pi I 3/8]), "twoM" -> -1|>,
+                <|
+                  "e" -> (56 Exp[2 Pi I/40] + 56 Exp[2 Pi I 3/40] + -28 Exp[2 Pi I 5/40] + -56 Exp[2 Pi I 7/40] + 56 Exp[2 Pi I 9/40] + -28 Exp[2 Pi I 15/40]),
+                  "twoM" -> 3
+                |>,
+                <|"e" -> (-65 Exp[2 Pi I/8] + 65 Exp[2 Pi I 3/8]), "twoM" -> 7|>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 31, "twoM" -> -7|>,
+                <|"e" -> (-28 + -56 Exp[2 Pi I 2/5] + -56 Exp[2 Pi I 3/5]), "twoM" -> -3|>,
+                <|"e" -> 154, "twoM" -> 1|>,
+                <|"e" -> (4 + 8 Exp[2 Pi I 2/5] + 8 Exp[2 Pi I 3/5]), "twoM" -> 5|>,
+                <|"e" -> 15, "twoM" -> 9|>
+              },
+              "mu" -> 5
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -1, "twoM" -> -9|>,
+                <|"e" -> (4 + 8 Exp[2 Pi I 2/5] + 8 Exp[2 Pi I 3/5]), "twoM" -> -5|>,
+                <|"e" -> -70, "twoM" -> -1|>,
+                <|"e" -> (-28 + -56 Exp[2 Pi I 2/5] + -56 Exp[2 Pi I 3/5]), "twoM" -> 3|>,
+                <|"e" -> 15, "twoM" -> 7|>
+              },
+              "mu" -> 6
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E1h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E1hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 11,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> (-3 + -6 Exp[2 Pi I 2/5] + -6 Exp[2 Pi I 3/5]), "twoM" -> -11|>,
+                <|"e" -> 55, "twoM" -> -7|>,
+                <|"e" -> (66 + 132 Exp[2 Pi I 2/5] + 132 Exp[2 Pi I 3/5]), "twoM" -> -3|>,
+                <|"e" -> -66, "twoM" -> 1|>,
+                <|"e" -> (33 + 66 Exp[2 Pi I 2/5] + 66 Exp[2 Pi I 3/5]), "twoM" -> 5|>,
+                <|"e" -> 11, "twoM" -> 9|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -11, "twoM" -> -9|>,
+                <|"e" -> (-33 + -66 Exp[2 Pi I 2/5] + -66 Exp[2 Pi I 3/5]), "twoM" -> -5|>,
+                <|"e" -> 66, "twoM" -> -1|>,
+                <|"e" -> (-66 + -132 Exp[2 Pi I 2/5] + -132 Exp[2 Pi I 3/5]), "twoM" -> 3|>,
+                <|"e" -> -55, "twoM" -> 7|>,
+                <|"e" -> (3 + 6 Exp[2 Pi I 2/5] + 6 Exp[2 Pi I 3/5]), "twoM" -> 11|>
+              },
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 11,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> (-3 + -6 Exp[2 Pi I 2/5] + -6 Exp[2 Pi I 3/5]), "twoM" -> -9|>,
+                <|"e" -> 45, "twoM" -> -5|>,
+                <|"e" -> (42 + 84 Exp[2 Pi I 2/5] + 84 Exp[2 Pi I 3/5]), "twoM" -> -1|>,
+                <|"e" -> -30, "twoM" -> 3|>,
+                <|"e" -> (9 + 18 Exp[2 Pi I 2/5] + 18 Exp[2 Pi I 3/5]), "twoM" -> 7|>,
+                <|"e" -> 1, "twoM" -> 11|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-3 + -6 Exp[2 Pi I 2/5] + -6 Exp[2 Pi I 3/5]), "twoM" -> -11|>,
+                <|"e" -> 25, "twoM" -> -7|>,
+                <|"e" -> (-6 + -12 Exp[2 Pi I 2/5] + -12 Exp[2 Pi I 3/5]), "twoM" -> -3|>,
+                <|"e" -> 42, "twoM" -> 1|>,
+                <|"e" -> (-39 + -78 Exp[2 Pi I 2/5] + -78 Exp[2 Pi I 3/5]), "twoM" -> 5|>,
+                <|"e" -> -19, "twoM" -> 9|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -19, "twoM" -> -9|>,
+                <|"e" -> (-39 + -78 Exp[2 Pi I 2/5] + -78 Exp[2 Pi I 3/5]), "twoM" -> -5|>,
+                <|"e" -> 42, "twoM" -> -1|>,
+                <|"e" -> (-6 + -12 Exp[2 Pi I 2/5] + -12 Exp[2 Pi I 3/5]), "twoM" -> 3|>,
+                <|"e" -> 25, "twoM" -> 7|>,
+                <|"e" -> (-3 + -6 Exp[2 Pi I 2/5] + -6 Exp[2 Pi I 3/5]), "twoM" -> 11|>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 1, "twoM" -> -11|>,
+                <|"e" -> (9 + 18 Exp[2 Pi I 2/5] + 18 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> -30, "twoM" -> -3|>,
+                <|"e" -> (42 + 84 Exp[2 Pi I 2/5] + 84 Exp[2 Pi I 3/5]), "twoM" -> 1|>,
+                <|"e" -> 45, "twoM" -> 5|>,
+                <|"e" -> (-3 + -6 Exp[2 Pi I 2/5] + -6 Exp[2 Pi I 3/5]), "twoM" -> 9|>
+              },
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "I5h",
+          "dim" -> 6,
+          "from" -> <|"irrep" -> "I5hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 11,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 5, "twoM" -> -7|>,
+                <|"e" -> (-12 + -24 Exp[2 Pi I 2/5] + -24 Exp[2 Pi I 3/5]), "twoM" -> -3|>,
+                <|"e" -> -42, "twoM" -> 1|>,
+                <|"e" -> (4 + 8 Exp[2 Pi I 2/5] + 8 Exp[2 Pi I 3/5]), "twoM" -> 5|>,
+                <|"e" -> -3, "twoM" -> 9|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-2 + -4 Exp[2 Pi I 2/5] + -4 Exp[2 Pi I 3/5]), "twoM" -> -9|>,
+                <|"e" -> 15, "twoM" -> -5|>,
+                <|"e" -> 10, "twoM" -> 3|>,
+                <|"e" -> (-6 + -12 Exp[2 Pi I 2/5] + -12 Exp[2 Pi I 3/5]), "twoM" -> 7|>,
+                <|"e" -> -1, "twoM" -> 11|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (2 Exp[2 Pi I/40] + 2 Exp[2 Pi I 3/40] + -1 Exp[2 Pi I 5/40] + -2 Exp[2 Pi I 7/40] + 2 Exp[2 Pi I 9/40] + -1 Exp[2 Pi I 15/40]),
+                  "twoM" -> -11
+                |>,
+                <|"e" -> (-5 Exp[2 Pi I/8] + 5 Exp[2 Pi I 3/8]), "twoM" -> -7|>,
+                <|
+                  "e" -> (36 Exp[2 Pi I/40] + 36 Exp[2 Pi I 3/40] + -18 Exp[2 Pi I 5/40] + -36 Exp[2 Pi I 7/40] + 36 Exp[2 Pi I 9/40] + -18 Exp[2 Pi I 15/40]),
+                  "twoM" -> -3
+                |>,
+                <|"e" -> (14 Exp[2 Pi I/8] + -14 Exp[2 Pi I 3/8]), "twoM" -> 1|>,
+                <|
+                  "e" -> (-6 Exp[2 Pi I/40] + -6 Exp[2 Pi I 3/40] + 3 Exp[2 Pi I 5/40] + 6 Exp[2 Pi I 7/40] + -6 Exp[2 Pi I 9/40] + 3 Exp[2 Pi I 15/40]),
+                  "twoM" -> 5
+                |>,
+                <|"e" -> (7 Exp[2 Pi I/8] + -7 Exp[2 Pi I 3/8]), "twoM" -> 9|>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-7 Exp[2 Pi I/8] + 7 Exp[2 Pi I 3/8]), "twoM" -> -9|>,
+                <|
+                  "e" -> (6 Exp[2 Pi I/40] + 6 Exp[2 Pi I 3/40] + -3 Exp[2 Pi I 5/40] + -6 Exp[2 Pi I 7/40] + 6 Exp[2 Pi I 9/40] + -3 Exp[2 Pi I 15/40]),
+                  "twoM" -> -5
+                |>,
+                <|"e" -> (-14 Exp[2 Pi I/8] + 14 Exp[2 Pi I 3/8]), "twoM" -> -1|>,
+                <|
+                  "e" -> (-36 Exp[2 Pi I/40] + -36 Exp[2 Pi I 3/40] + 18 Exp[2 Pi I 5/40] + 36 Exp[2 Pi I 7/40] + -36 Exp[2 Pi I 9/40] + 18 Exp[2 Pi I 15/40]),
+                  "twoM" -> 3
+                |>,
+                <|"e" -> (5 Exp[2 Pi I/8] + -5 Exp[2 Pi I 3/8]), "twoM" -> 7|>,
+                <|
+                  "e" -> (-2 Exp[2 Pi I/40] + -2 Exp[2 Pi I 3/40] + Exp[2 Pi I 5/40] + 2 Exp[2 Pi I 7/40] + -2 Exp[2 Pi I 9/40] + Exp[2 Pi I 15/40]),
+                  "twoM" -> 11
+                |>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 1, "twoM" -> -11|>,
+                <|"e" -> (6 + 12 Exp[2 Pi I 2/5] + 12 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> -10, "twoM" -> -3|>,
+                <|"e" -> -15, "twoM" -> 5|>,
+                <|"e" -> (2 + 4 Exp[2 Pi I 2/5] + 4 Exp[2 Pi I 3/5]), "twoM" -> 9|>
+              },
+              "mu" -> 5
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 3, "twoM" -> -9|>,
+                <|"e" -> (-4 + -8 Exp[2 Pi I 2/5] + -8 Exp[2 Pi I 3/5]), "twoM" -> -5|>,
+                <|"e" -> 42, "twoM" -> -1|>,
+                <|"e" -> (12 + 24 Exp[2 Pi I 2/5] + 24 Exp[2 Pi I 3/5]), "twoM" -> 3|>,
+                <|"e" -> -5, "twoM" -> 7|>
+              },
+              "mu" -> 6
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E1h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E1hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 13,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 5, "twoM" -> -11|>,
+                <|"e" -> (-22 + -44 Exp[2 Pi I 2/5] + -44 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> -165, "twoM" -> -3|>,
+                <|"e" -> (44 + 88 Exp[2 Pi I 2/5] + 88 Exp[2 Pi I 3/5]), "twoM" -> 1|>,
+                <|"e" -> -165, "twoM" -> 5|>,
+                <|"e" -> (-22 + -44 Exp[2 Pi I 2/5] + -44 Exp[2 Pi I 3/5]), "twoM" -> 9|>,
+                <|"e" -> 5, "twoM" -> 13|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 5, "twoM" -> -13|>,
+                <|"e" -> (-22 + -44 Exp[2 Pi I 2/5] + -44 Exp[2 Pi I 3/5]), "twoM" -> -9|>,
+                <|"e" -> -165, "twoM" -> -5|>,
+                <|"e" -> (44 + 88 Exp[2 Pi I 2/5] + 88 Exp[2 Pi I 3/5]), "twoM" -> -1|>,
+                <|"e" -> -165, "twoM" -> 3|>,
+                <|"e" -> (-22 + -44 Exp[2 Pi I 2/5] + -44 Exp[2 Pi I 3/5]), "twoM" -> 7|>,
+                <|"e" -> 5, "twoM" -> 11|>
+              },
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E7h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E7hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 13,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 65, "twoM" -> -11|>,
+                <|"e" -> (-78 + -156 Exp[2 Pi I 2/5] + -156 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> 975, "twoM" -> -3|>,
+                <|"e" -> (156 + 312 Exp[2 Pi I 2/5] + 312 Exp[2 Pi I 3/5]), "twoM" -> 1|>,
+                <|"e" -> -65, "twoM" -> 5|>,
+                <|"e" -> (-78 + -156 Exp[2 Pi I 2/5] + -156 Exp[2 Pi I 3/5]), "twoM" -> 9|>,
+                <|"e" -> -15, "twoM" -> 13|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -15, "twoM" -> -13|>,
+                <|"e" -> (-78 + -156 Exp[2 Pi I 2/5] + -156 Exp[2 Pi I 3/5]), "twoM" -> -9|>,
+                <|"e" -> -65, "twoM" -> -5|>,
+                <|"e" -> (156 + 312 Exp[2 Pi I 2/5] + 312 Exp[2 Pi I 3/5]), "twoM" -> -1|>,
+                <|"e" -> 975, "twoM" -> 3|>,
+                <|"e" -> (-78 + -156 Exp[2 Pi I 2/5] + -156 Exp[2 Pi I 3/5]), "twoM" -> 7|>,
+                <|"e" -> 65, "twoM" -> 11|>
+              },
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 13,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> (-3 + -6 Exp[2 Pi I 2/5] + -6 Exp[2 Pi I 3/5]), "twoM" -> -9|>,
+                <|"e" -> 55, "twoM" -> -5|>,
+                <|"e" -> (66 + 132 Exp[2 Pi I 2/5] + 132 Exp[2 Pi I 3/5]), "twoM" -> -1|>,
+                <|"e" -> -66, "twoM" -> 3|>,
+                <|"e" -> (33 + 66 Exp[2 Pi I 2/5] + 66 Exp[2 Pi I 3/5]), "twoM" -> 7|>,
+                <|"e" -> 11, "twoM" -> 11|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-2 + -4 Exp[2 Pi I 2/5] + -4 Exp[2 Pi I 3/5]), "twoM" -> -11|>,
+                <|"e" -> 33, "twoM" -> -7|>,
+                <|"e" -> (33 + 66 Exp[2 Pi I 2/5] + 66 Exp[2 Pi I 3/5]), "twoM" -> -3|>,
+                <|"e" -> -22, "twoM" -> 1|>,
+                <|"e" -> -11, "twoM" -> 9|>,
+                <|"e" -> (1 + 2 Exp[2 Pi I 2/5] + 2 Exp[2 Pi I 3/5]), "twoM" -> 13|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-1 + -2 Exp[2 Pi I 2/5] + -2 Exp[2 Pi I 3/5]), "twoM" -> -13|>,
+                <|"e" -> 11, "twoM" -> -9|>,
+                <|"e" -> 22, "twoM" -> -1|>,
+                <|"e" -> (-33 + -66 Exp[2 Pi I 2/5] + -66 Exp[2 Pi I 3/5]), "twoM" -> 3|>,
+                <|"e" -> -33, "twoM" -> 7|>,
+                <|"e" -> (2 + 4 Exp[2 Pi I 2/5] + 4 Exp[2 Pi I 3/5]), "twoM" -> 11|>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -11, "twoM" -> -11|>,
+                <|"e" -> (-33 + -66 Exp[2 Pi I 2/5] + -66 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> 66, "twoM" -> -3|>,
+                <|"e" -> (-66 + -132 Exp[2 Pi I 2/5] + -132 Exp[2 Pi I 3/5]), "twoM" -> 1|>,
+                <|"e" -> -55, "twoM" -> 5|>,
+                <|"e" -> (3 + 6 Exp[2 Pi I 2/5] + 6 Exp[2 Pi I 3/5]), "twoM" -> 9|>
+              },
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "I5h",
+          "dim" -> 6,
+          "from" -> <|"irrep" -> "I5hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 13,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> (-3 + -6 Exp[2 Pi I 2/5] + -6 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> 45, "twoM" -> -3|>,
+                <|"e" -> (42 + 84 Exp[2 Pi I 2/5] + 84 Exp[2 Pi I 3/5]), "twoM" -> 1|>,
+                <|"e" -> -30, "twoM" -> 5|>,
+                <|"e" -> (9 + 18 Exp[2 Pi I 2/5] + 18 Exp[2 Pi I 3/5]), "twoM" -> 9|>,
+                <|"e" -> 1, "twoM" -> 13|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-9 + -18 Exp[2 Pi I 2/5] + -18 Exp[2 Pi I 3/5]), "twoM" -> -9|>,
+                <|"e" -> 115, "twoM" -> -5|>,
+                <|"e" -> (78 + 156 Exp[2 Pi I 2/5] + 156 Exp[2 Pi I 3/5]), "twoM" -> -1|>,
+                <|"e" -> -18, "twoM" -> 3|>,
+                <|"e" -> (-21 + -42 Exp[2 Pi I 2/5] + -42 Exp[2 Pi I 3/5]), "twoM" -> 7|>,
+                <|"e" -> -17, "twoM" -> 11|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (18 Exp[2 Pi I/40] + 18 Exp[2 Pi I 3/40] + -9 Exp[2 Pi I 5/40] + -18 Exp[2 Pi I 7/40] + 18 Exp[2 Pi I 9/40] + -9 Exp[2 Pi I 15/40]),
+                  "twoM" -> -11
+                |>,
+                <|"e" -> (76 Exp[2 Pi I/8] + -76 Exp[2 Pi I 3/8]), "twoM" -> -7|>,
+                <|
+                  "e" -> (18 Exp[2 Pi I/40] + 18 Exp[2 Pi I 3/40] + -9 Exp[2 Pi I 5/40] + -18 Exp[2 Pi I 7/40] + 18 Exp[2 Pi I 9/40] + -9 Exp[2 Pi I 15/40]),
+                  "twoM" -> -3
+                |>,
+                <|"e" -> (96 Exp[2 Pi I/8] + -96 Exp[2 Pi I 3/8]), "twoM" -> 1|>,
+                <|
+                  "e" -> (150 Exp[2 Pi I/40] + 150 Exp[2 Pi I 3/40] + -75 Exp[2 Pi I 5/40] + -150 Exp[2 Pi I 7/40] + 150 Exp[2 Pi I 9/40] + -75 Exp[2 Pi I 15/40]),
+                  "twoM" -> 5
+                |>,
+                <|"e" -> (-12 Exp[2 Pi I/8] + 12 Exp[2 Pi I 3/8]), "twoM" -> 9|>,
+                <|
+                  "e" -> (6 Exp[2 Pi I/40] + 6 Exp[2 Pi I 3/40] + -3 Exp[2 Pi I 5/40] + -6 Exp[2 Pi I 7/40] + 6 Exp[2 Pi I 9/40] + -3 Exp[2 Pi I 15/40]),
+                  "twoM" -> 13
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (6 Exp[2 Pi I/40] + 6 Exp[2 Pi I 3/40] + -3 Exp[2 Pi I 5/40] + -6 Exp[2 Pi I 7/40] + 6 Exp[2 Pi I 9/40] + -3 Exp[2 Pi I 15/40]),
+                  "twoM" -> -13
+                |>,
+                <|"e" -> (-12 Exp[2 Pi I/8] + 12 Exp[2 Pi I 3/8]), "twoM" -> -9|>,
+                <|
+                  "e" -> (150 Exp[2 Pi I/40] + 150 Exp[2 Pi I 3/40] + -75 Exp[2 Pi I 5/40] + -150 Exp[2 Pi I 7/40] + 150 Exp[2 Pi I 9/40] + -75 Exp[2 Pi I 15/40]),
+                  "twoM" -> -5
+                |>,
+                <|"e" -> (96 Exp[2 Pi I/8] + -96 Exp[2 Pi I 3/8]), "twoM" -> -1|>,
+                <|
+                  "e" -> (18 Exp[2 Pi I/40] + 18 Exp[2 Pi I 3/40] + -9 Exp[2 Pi I 5/40] + -18 Exp[2 Pi I 7/40] + 18 Exp[2 Pi I 9/40] + -9 Exp[2 Pi I 15/40]),
+                  "twoM" -> 3
+                |>,
+                <|"e" -> (76 Exp[2 Pi I/8] + -76 Exp[2 Pi I 3/8]), "twoM" -> 7|>,
+                <|
+                  "e" -> (18 Exp[2 Pi I/40] + 18 Exp[2 Pi I 3/40] + -9 Exp[2 Pi I 5/40] + -18 Exp[2 Pi I 7/40] + 18 Exp[2 Pi I 9/40] + -9 Exp[2 Pi I 15/40]),
+                  "twoM" -> 11
+                |>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -17, "twoM" -> -11|>,
+                <|"e" -> (-21 + -42 Exp[2 Pi I 2/5] + -42 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> -18, "twoM" -> -3|>,
+                <|"e" -> (78 + 156 Exp[2 Pi I 2/5] + 156 Exp[2 Pi I 3/5]), "twoM" -> 1|>,
+                <|"e" -> 115, "twoM" -> 5|>,
+                <|"e" -> (-9 + -18 Exp[2 Pi I 2/5] + -18 Exp[2 Pi I 3/5]), "twoM" -> 9|>
+              },
+              "mu" -> 5
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 1, "twoM" -> -13|>,
+                <|"e" -> (9 + 18 Exp[2 Pi I 2/5] + 18 Exp[2 Pi I 3/5]), "twoM" -> -9|>,
+                <|"e" -> -30, "twoM" -> -5|>,
+                <|"e" -> (42 + 84 Exp[2 Pi I 2/5] + 84 Exp[2 Pi I 3/5]), "twoM" -> -1|>,
+                <|"e" -> 45, "twoM" -> 3|>,
+                <|"e" -> (-3 + -6 Exp[2 Pi I 2/5] + -6 Exp[2 Pi I 3/5]), "twoM" -> 7|>
+              },
+              "mu" -> 6
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 15,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 5, "twoM" -> -9|>,
+                <|"e" -> (-22 + -44 Exp[2 Pi I 2/5] + -44 Exp[2 Pi I 3/5]), "twoM" -> -5|>,
+                <|"e" -> -165, "twoM" -> -1|>,
+                <|"e" -> (44 + 88 Exp[2 Pi I 2/5] + 88 Exp[2 Pi I 3/5]), "twoM" -> 3|>,
+                <|"e" -> -165, "twoM" -> 7|>,
+                <|"e" -> (-22 + -44 Exp[2 Pi I 2/5] + -44 Exp[2 Pi I 3/5]), "twoM" -> 11|>,
+                <|"e" -> 5, "twoM" -> 15|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (10 Exp[2 Pi I/12] + -5 Exp[2 Pi I 3/12]), "twoM" -> -11|>,
+                <|
+                  "e" -> (-44 Exp[2 Pi I/60] + 44 Exp[2 Pi I 5/60] + 88 Exp[2 Pi I 7/60] + 44 Exp[2 Pi I 9/60] + 44 Exp[2 Pi I 11/60] + -88 Exp[2 Pi I 13/60] + -66 Exp[2 Pi I 15/60]),
+                  "twoM" -> -7
+                |>,
+                <|"e" -> (-330 Exp[2 Pi I/12] + 165 Exp[2 Pi I 3/12]), "twoM" -> -3|>,
+                <|
+                  "e" -> (88 Exp[2 Pi I/60] + -88 Exp[2 Pi I 5/60] + -176 Exp[2 Pi I 7/60] + -88 Exp[2 Pi I 9/60] + -88 Exp[2 Pi I 11/60] + 176 Exp[2 Pi I 13/60] + 132 Exp[2 Pi I 15/60]),
+                  "twoM" -> 1
+                |>,
+                <|"e" -> (-330 Exp[2 Pi I/12] + 165 Exp[2 Pi I 3/12]), "twoM" -> 5|>,
+                <|
+                  "e" -> (-44 Exp[2 Pi I/60] + 44 Exp[2 Pi I 5/60] + 88 Exp[2 Pi I 7/60] + 44 Exp[2 Pi I 9/60] + 44 Exp[2 Pi I 11/60] + -88 Exp[2 Pi I 13/60] + -66 Exp[2 Pi I 15/60]),
+                  "twoM" -> 9
+                |>,
+                <|"e" -> (10 Exp[2 Pi I/12] + -5 Exp[2 Pi I 3/12]), "twoM" -> 13|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (10 Exp[2 Pi I/12] + -5 Exp[2 Pi I 3/12]), "twoM" -> -13|>,
+                <|
+                  "e" -> (-44 Exp[2 Pi I/60] + 44 Exp[2 Pi I 5/60] + 88 Exp[2 Pi I 7/60] + 44 Exp[2 Pi I 9/60] + 44 Exp[2 Pi I 11/60] + -88 Exp[2 Pi I 13/60] + -66 Exp[2 Pi I 15/60]),
+                  "twoM" -> -9
+                |>,
+                <|"e" -> (-330 Exp[2 Pi I/12] + 165 Exp[2 Pi I 3/12]), "twoM" -> -5|>,
+                <|
+                  "e" -> (88 Exp[2 Pi I/60] + -88 Exp[2 Pi I 5/60] + -176 Exp[2 Pi I 7/60] + -88 Exp[2 Pi I 9/60] + -88 Exp[2 Pi I 11/60] + 176 Exp[2 Pi I 13/60] + 132 Exp[2 Pi I 15/60]),
+                  "twoM" -> -1
+                |>,
+                <|"e" -> (-330 Exp[2 Pi I/12] + 165 Exp[2 Pi I 3/12]), "twoM" -> 3|>,
+                <|
+                  "e" -> (-44 Exp[2 Pi I/60] + 44 Exp[2 Pi I 5/60] + 88 Exp[2 Pi I 7/60] + 44 Exp[2 Pi I 9/60] + 44 Exp[2 Pi I 11/60] + -88 Exp[2 Pi I 13/60] + -66 Exp[2 Pi I 15/60]),
+                  "twoM" -> 7
+                |>,
+                <|"e" -> (10 Exp[2 Pi I/12] + -5 Exp[2 Pi I 3/12]), "twoM" -> 11|>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 5, "twoM" -> -15|>,
+                <|"e" -> (-22 + -44 Exp[2 Pi I 2/5] + -44 Exp[2 Pi I 3/5]), "twoM" -> -11|>,
+                <|"e" -> -165, "twoM" -> -7|>,
+                <|"e" -> (44 + 88 Exp[2 Pi I 2/5] + 88 Exp[2 Pi I 3/5]), "twoM" -> -3|>,
+                <|"e" -> -165, "twoM" -> 1|>,
+                <|"e" -> (-22 + -44 Exp[2 Pi I 2/5] + -44 Exp[2 Pi I 3/5]), "twoM" -> 5|>,
+                <|"e" -> 5, "twoM" -> 9|>
+              },
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "I5h",
+          "dim" -> 6,
+          "from" -> <|"irrep" -> "I5hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 15,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> (-3 + -6 Exp[2 Pi I 2/5] + -6 Exp[2 Pi I 3/5]), "twoM" -> -15|>,
+                <|"e" -> -105, "twoM" -> -11|>,
+                <|"e" -> (429 + 858 Exp[2 Pi I 2/5] + 858 Exp[2 Pi I 3/5]), "twoM" -> 1|>,
+                <|"e" -> -273, "twoM" -> 5|>,
+                <|"e" -> (182 + 364 Exp[2 Pi I 2/5] + 364 Exp[2 Pi I 3/5]), "twoM" -> 9|>,
+                <|"e" -> 58, "twoM" -> 13|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 75, "twoM" -> -13|>,
+                <|"e" -> (-91 + -182 Exp[2 Pi I 2/5] + -182 Exp[2 Pi I 3/5]), "twoM" -> -9|>,
+                <|"e" -> 2002, "twoM" -> -5|>,
+                <|"e" -> (858 + 1716 Exp[2 Pi I 2/5] + 1716 Exp[2 Pi I 3/5]), "twoM" -> -1|>,
+                <|"e" -> -1729, "twoM" -> 3|>,
+                <|"e" -> (273 + 546 Exp[2 Pi I 2/5] + 546 Exp[2 Pi I 3/5]), "twoM" -> 7|>,
+                <|"e" -> -28, "twoM" -> 11|>,
+                <|"e" -> (16 + 32 Exp[2 Pi I 2/5] + 32 Exp[2 Pi I 3/5]), "twoM" -> 15|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-5 Exp[2 Pi I/8] + 5 Exp[2 Pi I 3/8]), "twoM" -> -15|>,
+                <|
+                  "e" -> (84 Exp[2 Pi I/40] + 84 Exp[2 Pi I 3/40] + -42 Exp[2 Pi I 5/40] + -84 Exp[2 Pi I 7/40] + 84 Exp[2 Pi I 9/40] + -42 Exp[2 Pi I 15/40]),
+                  "twoM" -> -11
+                |>,
+                <|"e" -> (364 Exp[2 Pi I/8] + -364 Exp[2 Pi I 3/8]), "twoM" -> -7|>,
+                <|
+                  "e" -> (-2002 Exp[2 Pi I/40] + -2002 Exp[2 Pi I 3/40] + 1001 Exp[2 Pi I 5/40] + 2002 Exp[2 Pi I 7/40] + -2002 Exp[2 Pi I 9/40] + 1001 Exp[2 Pi I 15/40]),
+                  "twoM" -> -3
+                |>,
+                <|"e" -> (507 Exp[2 Pi I/8] + -507 Exp[2 Pi I 3/8]), "twoM" -> 1|>,
+                <|"e" -> (-546 Exp[2 Pi I/8] + 546 Exp[2 Pi I 3/8]), "twoM" -> 9|>,
+                <|
+                  "e" -> (-66 Exp[2 Pi I/40] + -66 Exp[2 Pi I 3/40] + 33 Exp[2 Pi I 5/40] + 66 Exp[2 Pi I 7/40] + -66 Exp[2 Pi I 9/40] + 33 Exp[2 Pi I 15/40]),
+                  "twoM" -> 13
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (66 Exp[2 Pi I/40] + 66 Exp[2 Pi I 3/40] + -33 Exp[2 Pi I 5/40] + -66 Exp[2 Pi I 7/40] + 66 Exp[2 Pi I 9/40] + -33 Exp[2 Pi I 15/40]),
+                  "twoM" -> -13
+                |>,
+                <|"e" -> (546 Exp[2 Pi I/8] + -546 Exp[2 Pi I 3/8]), "twoM" -> -9|>,
+                <|"e" -> (-507 Exp[2 Pi I/8] + 507 Exp[2 Pi I 3/8]), "twoM" -> -1|>,
+                <|
+                  "e" -> (2002 Exp[2 Pi I/40] + 2002 Exp[2 Pi I 3/40] + -1001 Exp[2 Pi I 5/40] + -2002 Exp[2 Pi I 7/40] + 2002 Exp[2 Pi I 9/40] + -1001 Exp[2 Pi I 15/40]),
+                  "twoM" -> 3
+                |>,
+                <|"e" -> (-364 Exp[2 Pi I/8] + 364 Exp[2 Pi I 3/8]), "twoM" -> 7|>,
+                <|
+                  "e" -> (-84 Exp[2 Pi I/40] + -84 Exp[2 Pi I 3/40] + 42 Exp[2 Pi I 5/40] + 84 Exp[2 Pi I 7/40] + -84 Exp[2 Pi I 9/40] + 42 Exp[2 Pi I 15/40]),
+                  "twoM" -> 11
+                |>,
+                <|"e" -> (5 Exp[2 Pi I/8] + -5 Exp[2 Pi I 3/8]), "twoM" -> 15|>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-16 + -32 Exp[2 Pi I 2/5] + -32 Exp[2 Pi I 3/5]), "twoM" -> -15|>,
+                <|"e" -> 28, "twoM" -> -11|>,
+                <|"e" -> (-273 + -546 Exp[2 Pi I 2/5] + -546 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> 1729, "twoM" -> -3|>,
+                <|"e" -> (-858 + -1716 Exp[2 Pi I 2/5] + -1716 Exp[2 Pi I 3/5]), "twoM" -> 1|>,
+                <|"e" -> -2002, "twoM" -> 5|>,
+                <|"e" -> (91 + 182 Exp[2 Pi I 2/5] + 182 Exp[2 Pi I 3/5]), "twoM" -> 9|>,
+                <|"e" -> -75, "twoM" -> 13|>
+              },
+              "mu" -> 5
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -58, "twoM" -> -13|>,
+                <|"e" -> (-182 + -364 Exp[2 Pi I 2/5] + -364 Exp[2 Pi I 3/5]), "twoM" -> -9|>,
+                <|"e" -> 273, "twoM" -> -5|>,
+                <|"e" -> (-429 + -858 Exp[2 Pi I 2/5] + -858 Exp[2 Pi I 3/5]), "twoM" -> -1|>,
+                <|"e" -> 105, "twoM" -> 11|>,
+                <|"e" -> (3 + 6 Exp[2 Pi I 2/5] + 6 Exp[2 Pi I 3/5]), "twoM" -> 15|>
+              },
+              "mu" -> 6
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "I5h",
+          "dim" -> 6,
+          "from" -> <|"irrep" -> "I5hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "twoJ" -> 15,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 33, "twoM" -> -15|>,
+                <|"e" -> (231 + 462 Exp[2 Pi I 2/5] + 462 Exp[2 Pi I 3/5]), "twoM" -> -11|>,
+                <|"e" -> -219, "twoM" -> -7|>,
+                <|"e" -> (803 + 1606 Exp[2 Pi I 2/5] + 1606 Exp[2 Pi I 3/5]), "twoM" -> -3|>,
+                <|"e" -> 99, "twoM" -> 1|>,
+                <|"e" -> (-363 + -726 Exp[2 Pi I 2/5] + -726 Exp[2 Pi I 3/5]), "twoM" -> 5|>,
+                <|"e" -> 407, "twoM" -> 9|>,
+                <|"e" -> (33 + 66 Exp[2 Pi I 2/5] + 66 Exp[2 Pi I 3/5]), "twoM" -> 13|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-165 + -330 Exp[2 Pi I 2/5] + -330 Exp[2 Pi I 3/5]), "twoM" -> -13|>,
+                <|"e" -> 125, "twoM" -> -9|>,
+                <|"e" -> (-1353 + -2706 Exp[2 Pi I 2/5] + -2706 Exp[2 Pi I 3/5]), "twoM" -> -5|>,
+                <|"e" -> 7425, "twoM" -> -1|>,
+                <|"e" -> (913 + 1826 Exp[2 Pi I 2/5] + 1826 Exp[2 Pi I 3/5]), "twoM" -> 3|>,
+                <|"e" -> 1815, "twoM" -> 7|>,
+                <|"e" -> (-99 + -198 Exp[2 Pi I 2/5] + -198 Exp[2 Pi I 3/5]), "twoM" -> 11|>,
+                <|"e" -> 43, "twoM" -> 15|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-55 Exp[2 Pi I/8] + 55 Exp[2 Pi I 3/8]), "twoM" -> -15|>,
+                <|
+                  "e" -> (-390 Exp[2 Pi I/40] + -390 Exp[2 Pi I 3/40] + 195 Exp[2 Pi I 5/40] + 390 Exp[2 Pi I 7/40] + -390 Exp[2 Pi I 9/40] + 195 Exp[2 Pi I 15/40]),
+                  "twoM" -> -11
+                |>,
+                <|"e" -> (-6435 Exp[2 Pi I/8] + 6435 Exp[2 Pi I 3/8]), "twoM" -> -7|>,
+                <|
+                  "e" -> (-2750 Exp[2 Pi I/40] + -2750 Exp[2 Pi I 3/40] + 1375 Exp[2 Pi I 5/40] + 2750 Exp[2 Pi I 7/40] + -2750 Exp[2 Pi I 9/40] + 1375 Exp[2 Pi I 15/40]),
+                  "twoM" -> -3
+                |>,
+                <|"e" -> (10395 Exp[2 Pi I/8] + -10395 Exp[2 Pi I 3/8]), "twoM" -> 1|>,
+                <|
+                  "e" -> (-4818 Exp[2 Pi I/40] + -4818 Exp[2 Pi I 3/40] + 2409 Exp[2 Pi I 5/40] + 4818 Exp[2 Pi I 7/40] + -4818 Exp[2 Pi I 9/40] + 2409 Exp[2 Pi I 15/40]),
+                  "twoM" -> 5
+                |>,
+                <|"e" -> (-385 Exp[2 Pi I/8] + 385 Exp[2 Pi I 3/8]), "twoM" -> 9|>,
+                <|
+                  "e" -> (150 Exp[2 Pi I/40] + 150 Exp[2 Pi I 3/40] + -75 Exp[2 Pi I 5/40] + -150 Exp[2 Pi I 7/40] + 150 Exp[2 Pi I 9/40] + -75 Exp[2 Pi I 15/40]),
+                  "twoM" -> 13
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-150 Exp[2 Pi I/40] + -150 Exp[2 Pi I 3/40] + 75 Exp[2 Pi I 5/40] + 150 Exp[2 Pi I 7/40] + -150 Exp[2 Pi I 9/40] + 75 Exp[2 Pi I 15/40]),
+                  "twoM" -> -13
+                |>,
+                <|"e" -> (385 Exp[2 Pi I/8] + -385 Exp[2 Pi I 3/8]), "twoM" -> -9|>,
+                <|
+                  "e" -> (4818 Exp[2 Pi I/40] + 4818 Exp[2 Pi I 3/40] + -2409 Exp[2 Pi I 5/40] + -4818 Exp[2 Pi I 7/40] + 4818 Exp[2 Pi I 9/40] + -2409 Exp[2 Pi I 15/40]),
+                  "twoM" -> -5
+                |>,
+                <|"e" -> (-10395 Exp[2 Pi I/8] + 10395 Exp[2 Pi I 3/8]), "twoM" -> -1|>,
+                <|
+                  "e" -> (2750 Exp[2 Pi I/40] + 2750 Exp[2 Pi I 3/40] + -1375 Exp[2 Pi I 5/40] + -2750 Exp[2 Pi I 7/40] + 2750 Exp[2 Pi I 9/40] + -1375 Exp[2 Pi I 15/40]),
+                  "twoM" -> 3
+                |>,
+                <|"e" -> (6435 Exp[2 Pi I/8] + -6435 Exp[2 Pi I 3/8]), "twoM" -> 7|>,
+                <|
+                  "e" -> (390 Exp[2 Pi I/40] + 390 Exp[2 Pi I 3/40] + -195 Exp[2 Pi I 5/40] + -390 Exp[2 Pi I 7/40] + 390 Exp[2 Pi I 9/40] + -195 Exp[2 Pi I 15/40]),
+                  "twoM" -> 11
+                |>,
+                <|"e" -> (55 Exp[2 Pi I/8] + -55 Exp[2 Pi I 3/8]), "twoM" -> 15|>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -43, "twoM" -> -15|>,
+                <|"e" -> (99 + 198 Exp[2 Pi I 2/5] + 198 Exp[2 Pi I 3/5]), "twoM" -> -11|>,
+                <|"e" -> -1815, "twoM" -> -7|>,
+                <|"e" -> (-913 + -1826 Exp[2 Pi I 2/5] + -1826 Exp[2 Pi I 3/5]), "twoM" -> -3|>,
+                <|"e" -> -7425, "twoM" -> 1|>,
+                <|"e" -> (1353 + 2706 Exp[2 Pi I 2/5] + 2706 Exp[2 Pi I 3/5]), "twoM" -> 5|>,
+                <|"e" -> -125, "twoM" -> 9|>,
+                <|"e" -> (165 + 330 Exp[2 Pi I 2/5] + 330 Exp[2 Pi I 3/5]), "twoM" -> 13|>
+              },
+              "mu" -> 5
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-33 + -66 Exp[2 Pi I 2/5] + -66 Exp[2 Pi I 3/5]), "twoM" -> -13|>,
+                <|"e" -> -407, "twoM" -> -9|>,
+                <|"e" -> (363 + 726 Exp[2 Pi I 2/5] + 726 Exp[2 Pi I 3/5]), "twoM" -> -5|>,
+                <|"e" -> -99, "twoM" -> -1|>,
+                <|"e" -> (-803 + -1606 Exp[2 Pi I 2/5] + -1606 Exp[2 Pi I 3/5]), "twoM" -> 3|>,
+                <|"e" -> 219, "twoM" -> 7|>,
+                <|"e" -> (-231 + -462 Exp[2 Pi I 2/5] + -462 Exp[2 Pi I 3/5]), "twoM" -> 11|>,
+                <|"e" -> -33, "twoM" -> 15|>
+              },
+              "mu" -> 6
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E7h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E7hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 17,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 85, "twoM" -> -15|>,
+                <|"e" -> (170 + 340 Exp[2 Pi I 2/5] + 340 Exp[2 Pi I 3/5]), "twoM" -> -11|>,
+                <|"e" -> -1190, "twoM" -> -7|>,
+                <|"e" -> (-374 + -748 Exp[2 Pi I 2/5] + -748 Exp[2 Pi I 3/5]), "twoM" -> -3|>,
+                <|"e" -> 3740, "twoM" -> 1|>,
+                <|"e" -> (238 + 476 Exp[2 Pi I 2/5] + 476 Exp[2 Pi I 3/5]), "twoM" -> 5|>,
+                <|"e" -> 1190, "twoM" -> 9|>,
+                <|"e" -> (-34 + -68 Exp[2 Pi I 2/5] + -68 Exp[2 Pi I 3/5]), "twoM" -> 13|>,
+                <|"e" -> 15, "twoM" -> 17|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 15, "twoM" -> -17|>,
+                <|"e" -> (-34 + -68 Exp[2 Pi I 2/5] + -68 Exp[2 Pi I 3/5]), "twoM" -> -13|>,
+                <|"e" -> 1190, "twoM" -> -9|>,
+                <|"e" -> (238 + 476 Exp[2 Pi I 2/5] + 476 Exp[2 Pi I 3/5]), "twoM" -> -5|>,
+                <|"e" -> 3740, "twoM" -> -1|>,
+                <|"e" -> (-374 + -748 Exp[2 Pi I 2/5] + -748 Exp[2 Pi I 3/5]), "twoM" -> 3|>,
+                <|"e" -> -1190, "twoM" -> 7|>,
+                <|"e" -> (170 + 340 Exp[2 Pi I 2/5] + 340 Exp[2 Pi I 3/5]), "twoM" -> 11|>,
+                <|"e" -> 85, "twoM" -> 15|>
+              },
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 17,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 15, "twoM" -> -17|>,
+                <|"e" -> (136 + 272 Exp[2 Pi I 2/5] + 272 Exp[2 Pi I 3/5]), "twoM" -> -13|>,
+                <|"e" -> -140, "twoM" -> -9|>,
+                <|"e" -> (728 + 1456 Exp[2 Pi I 2/5] + 1456 Exp[2 Pi I 3/5]), "twoM" -> -5|>,
+                <|"e" -> -1430, "twoM" -> -1|>,
+                <|"e" -> (-520 + -1040 Exp[2 Pi I 2/5] + -1040 Exp[2 Pi I 3/5]), "twoM" -> 3|>,
+                <|"e" -> -364, "twoM" -> 7|>,
+                <|"e" -> (40 + 80 Exp[2 Pi I 2/5] + 80 Exp[2 Pi I 3/5]), "twoM" -> 11|>,
+                <|"e" -> -1, "twoM" -> 15|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-34 Exp[2 Pi I/60] + 34 Exp[2 Pi I 5/60] + 68 Exp[2 Pi I 7/60] + 34 Exp[2 Pi I 9/60] + 34 Exp[2 Pi I 11/60] + -68 Exp[2 Pi I 13/60] + -51 Exp[2 Pi I 15/60]),
+                  "twoM" -> -15
+                |>,
+                <|"e" -> (80 Exp[2 Pi I/12] + -40 Exp[2 Pi I 3/12]), "twoM" -> -11|>,
+                <|
+                  "e" -> (-728 Exp[2 Pi I/60] + 728 Exp[2 Pi I 5/60] + 1456 Exp[2 Pi I 7/60] + 728 Exp[2 Pi I 9/60] + 728 Exp[2 Pi I 11/60] + -1456 Exp[2 Pi I 13/60] + -1092 Exp[2 Pi I 15/60]),
+                  "twoM" -> -7
+                |>,
+                <|"e" -> (2288 Exp[2 Pi I/12] + -1144 Exp[2 Pi I 3/12]), "twoM" -> -3|>,
+                <|
+                  "e" -> (1300 Exp[2 Pi I/60] + -1300 Exp[2 Pi I 5/60] + -2600 Exp[2 Pi I 7/60] + -1300 Exp[2 Pi I 9/60] + -1300 Exp[2 Pi I 11/60] + 2600 Exp[2 Pi I 13/60] + 1950 Exp[2 Pi I 15/60]),
+                  "twoM" -> 1
+                |>,
+                <|"e" -> (1456 Exp[2 Pi I/12] + -728 Exp[2 Pi I 3/12]), "twoM" -> 5|>,
+                <|
+                  "e" -> (-280 Exp[2 Pi I/60] + 280 Exp[2 Pi I 5/60] + 560 Exp[2 Pi I 7/60] + 280 Exp[2 Pi I 9/60] + 280 Exp[2 Pi I 11/60] + -560 Exp[2 Pi I 13/60] + -420 Exp[2 Pi I 15/60]),
+                  "twoM" -> 9
+                |>,
+                <|"e" -> (16 Exp[2 Pi I/12] + -8 Exp[2 Pi I 3/12]), "twoM" -> 13|>,
+                <|
+                  "e" -> (-2 Exp[2 Pi I/60] + 2 Exp[2 Pi I 5/60] + 4 Exp[2 Pi I 7/60] + 2 Exp[2 Pi I 9/60] + 2 Exp[2 Pi I 11/60] + -4 Exp[2 Pi I 13/60] + -3 Exp[2 Pi I 15/60]),
+                  "twoM" -> 17
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (2 Exp[2 Pi I/60] + -2 Exp[2 Pi I 5/60] + -4 Exp[2 Pi I 7/60] + -2 Exp[2 Pi I 9/60] + -2 Exp[2 Pi I 11/60] + 4 Exp[2 Pi I 13/60] + 3 Exp[2 Pi I 15/60]),
+                  "twoM" -> -17
+                |>,
+                <|"e" -> (-16 Exp[2 Pi I/12] + 8 Exp[2 Pi I 3/12]), "twoM" -> -13|>,
+                <|
+                  "e" -> (280 Exp[2 Pi I/60] + -280 Exp[2 Pi I 5/60] + -560 Exp[2 Pi I 7/60] + -280 Exp[2 Pi I 9/60] + -280 Exp[2 Pi I 11/60] + 560 Exp[2 Pi I 13/60] + 420 Exp[2 Pi I 15/60]),
+                  "twoM" -> -9
+                |>,
+                <|"e" -> (-1456 Exp[2 Pi I/12] + 728 Exp[2 Pi I 3/12]), "twoM" -> -5|>,
+                <|
+                  "e" -> (-1300 Exp[2 Pi I/60] + 1300 Exp[2 Pi I 5/60] + 2600 Exp[2 Pi I 7/60] + 1300 Exp[2 Pi I 9/60] + 1300 Exp[2 Pi I 11/60] + -2600 Exp[2 Pi I 13/60] + -1950 Exp[2 Pi I 15/60]),
+                  "twoM" -> -1
+                |>,
+                <|"e" -> (-2288 Exp[2 Pi I/12] + 1144 Exp[2 Pi I 3/12]), "twoM" -> 3|>,
+                <|
+                  "e" -> (728 Exp[2 Pi I/60] + -728 Exp[2 Pi I 5/60] + -1456 Exp[2 Pi I 7/60] + -728 Exp[2 Pi I 9/60] + -728 Exp[2 Pi I 11/60] + 1456 Exp[2 Pi I 13/60] + 1092 Exp[2 Pi I 15/60]),
+                  "twoM" -> 7
+                |>,
+                <|"e" -> (-80 Exp[2 Pi I/12] + 40 Exp[2 Pi I 3/12]), "twoM" -> 11|>,
+                <|
+                  "e" -> (34 Exp[2 Pi I/60] + -34 Exp[2 Pi I 5/60] + -68 Exp[2 Pi I 7/60] + -34 Exp[2 Pi I 9/60] + -34 Exp[2 Pi I 11/60] + 68 Exp[2 Pi I 13/60] + 51 Exp[2 Pi I 15/60]),
+                  "twoM" -> 15
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 1, "twoM" -> -15|>,
+                <|"e" -> (-40 + -80 Exp[2 Pi I 2/5] + -80 Exp[2 Pi I 3/5]), "twoM" -> -11|>,
+                <|"e" -> 364, "twoM" -> -7|>,
+                <|"e" -> (520 + 1040 Exp[2 Pi I 2/5] + 1040 Exp[2 Pi I 3/5]), "twoM" -> -3|>,
+                <|"e" -> 1430, "twoM" -> 1|>,
+                <|"e" -> (-728 + -1456 Exp[2 Pi I 2/5] + -1456 Exp[2 Pi I 3/5]), "twoM" -> 5|>,
+                <|"e" -> 140, "twoM" -> 9|>,
+                <|"e" -> (-136 + -272 Exp[2 Pi I 2/5] + -272 Exp[2 Pi I 3/5]), "twoM" -> 13|>,
+                <|"e" -> -15, "twoM" -> 17|>
+              },
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "I5h",
+          "dim" -> 6,
+          "from" -> <|"irrep" -> "I5hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 17,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 15, "twoM" -> -15|>,
+                <|"e" -> (120 + 240 Exp[2 Pi I 2/5] + 240 Exp[2 Pi I 3/5]), "twoM" -> -11|>,
+                <|"e" -> -4290, "twoM" -> 1|>,
+                <|"e" -> (728 + 1456 Exp[2 Pi I 2/5] + 1456 Exp[2 Pi I 3/5]), "twoM" -> 5|>,
+                <|"e" -> -3640, "twoM" -> 9|>,
+                <|"e" -> (-464 + -928 Exp[2 Pi I 2/5] + -928 Exp[2 Pi I 3/5]), "twoM" -> 13|>,
+                <|"e" -> 107, "twoM" -> 17|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 15, "twoM" -> -17|>,
+                <|"e" -> (56 + 112 Exp[2 Pi I 2/5] + 112 Exp[2 Pi I 3/5]), "twoM" -> -13|>,
+                <|"e" -> 560, "twoM" -> -9|>,
+                <|"e" -> (-2912 + -5824 Exp[2 Pi I 2/5] + -5824 Exp[2 Pi I 3/5]), "twoM" -> -5|>,
+                <|"e" -> -15730, "twoM" -> -1|>,
+                <|"e" -> (5720 + 11440 Exp[2 Pi I 2/5] + 11440 Exp[2 Pi I 3/5]), "twoM" -> 3|>,
+                <|"e" -> -16744, "twoM" -> 7|>,
+                <|"e" -> (-2480 + -4960 Exp[2 Pi I 2/5] + -4960 Exp[2 Pi I 3/5]), "twoM" -> 11|>,
+                <|"e" -> 539, "twoM" -> 15|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (145 Exp[2 Pi I/8] + -145 Exp[2 Pi I 3/8]), "twoM" -> -15|>,
+                <|
+                  "e" -> (1160 Exp[2 Pi I/40] + 1160 Exp[2 Pi I 3/40] + -580 Exp[2 Pi I 5/40] + -1160 Exp[2 Pi I 7/40] + 1160 Exp[2 Pi I 9/40] + -580 Exp[2 Pi I 15/40]),
+                  "twoM" -> -11
+                |>,
+                <|"e" -> (12740 Exp[2 Pi I/8] + -12740 Exp[2 Pi I 3/8]), "twoM" -> -7|>,
+                <|
+                  "e" -> (-35464 Exp[2 Pi I/40] + -35464 Exp[2 Pi I 3/40] + 17732 Exp[2 Pi I 5/40] + 35464 Exp[2 Pi I 7/40] + -35464 Exp[2 Pi I 9/40] + 17732 Exp[2 Pi I 15/40]),
+                  "twoM" -> -3
+                |>,
+                <|"e" -> (-21450 Exp[2 Pi I/8] + 21450 Exp[2 Pi I 3/8]), "twoM" -> 1|>,
+                <|
+                  "e" -> (-37128 Exp[2 Pi I/40] + -37128 Exp[2 Pi I 3/40] + 18564 Exp[2 Pi I 5/40] + 37128 Exp[2 Pi I 7/40] + -37128 Exp[2 Pi I 9/40] + 18564 Exp[2 Pi I 15/40]),
+                  "twoM" -> 5
+                |>,
+                <|"e" -> (10500 Exp[2 Pi I/8] + -10500 Exp[2 Pi I 3/8]), "twoM" -> 9|>,
+                <|
+                  "e" -> (1032 Exp[2 Pi I/40] + 1032 Exp[2 Pi I 3/40] + -516 Exp[2 Pi I 5/40] + -1032 Exp[2 Pi I 7/40] + 1032 Exp[2 Pi I 9/40] + -516 Exp[2 Pi I 15/40]),
+                  "twoM" -> 13
+                |>,
+                <|"e" -> (-15 Exp[2 Pi I/8] + 15 Exp[2 Pi I 3/8]), "twoM" -> 17|>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-15 Exp[2 Pi I/8] + 15 Exp[2 Pi I 3/8]), "twoM" -> -17|>,
+                <|
+                  "e" -> (1032 Exp[2 Pi I/40] + 1032 Exp[2 Pi I 3/40] + -516 Exp[2 Pi I 5/40] + -1032 Exp[2 Pi I 7/40] + 1032 Exp[2 Pi I 9/40] + -516 Exp[2 Pi I 15/40]),
+                  "twoM" -> -13
+                |>,
+                <|"e" -> (10500 Exp[2 Pi I/8] + -10500 Exp[2 Pi I 3/8]), "twoM" -> -9|>,
+                <|
+                  "e" -> (-37128 Exp[2 Pi I/40] + -37128 Exp[2 Pi I 3/40] + 18564 Exp[2 Pi I 5/40] + 37128 Exp[2 Pi I 7/40] + -37128 Exp[2 Pi I 9/40] + 18564 Exp[2 Pi I 15/40]),
+                  "twoM" -> -5
+                |>,
+                <|"e" -> (-21450 Exp[2 Pi I/8] + 21450 Exp[2 Pi I 3/8]), "twoM" -> -1|>,
+                <|
+                  "e" -> (-35464 Exp[2 Pi I/40] + -35464 Exp[2 Pi I 3/40] + 17732 Exp[2 Pi I 5/40] + 35464 Exp[2 Pi I 7/40] + -35464 Exp[2 Pi I 9/40] + 17732 Exp[2 Pi I 15/40]),
+                  "twoM" -> 3
+                |>,
+                <|"e" -> (12740 Exp[2 Pi I/8] + -12740 Exp[2 Pi I 3/8]), "twoM" -> 7|>,
+                <|
+                  "e" -> (1160 Exp[2 Pi I/40] + 1160 Exp[2 Pi I 3/40] + -580 Exp[2 Pi I 5/40] + -1160 Exp[2 Pi I 7/40] + 1160 Exp[2 Pi I 9/40] + -580 Exp[2 Pi I 15/40]),
+                  "twoM" -> 11
+                |>,
+                <|"e" -> (145 Exp[2 Pi I/8] + -145 Exp[2 Pi I 3/8]), "twoM" -> 15|>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 539, "twoM" -> -15|>,
+                <|"e" -> (-2480 + -4960 Exp[2 Pi I 2/5] + -4960 Exp[2 Pi I 3/5]), "twoM" -> -11|>,
+                <|"e" -> -16744, "twoM" -> -7|>,
+                <|"e" -> (5720 + 11440 Exp[2 Pi I 2/5] + 11440 Exp[2 Pi I 3/5]), "twoM" -> -3|>,
+                <|"e" -> -15730, "twoM" -> 1|>,
+                <|"e" -> (-2912 + -5824 Exp[2 Pi I 2/5] + -5824 Exp[2 Pi I 3/5]), "twoM" -> 5|>,
+                <|"e" -> 560, "twoM" -> 9|>,
+                <|"e" -> (56 + 112 Exp[2 Pi I 2/5] + 112 Exp[2 Pi I 3/5]), "twoM" -> 13|>,
+                <|"e" -> 15, "twoM" -> 17|>
+              },
+              "mu" -> 5
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 107, "twoM" -> -17|>,
+                <|"e" -> (-464 + -928 Exp[2 Pi I 2/5] + -928 Exp[2 Pi I 3/5]), "twoM" -> -13|>,
+                <|"e" -> -3640, "twoM" -> -9|>,
+                <|"e" -> (728 + 1456 Exp[2 Pi I 2/5] + 1456 Exp[2 Pi I 3/5]), "twoM" -> -5|>,
+                <|"e" -> -4290, "twoM" -> -1|>,
+                <|"e" -> (120 + 240 Exp[2 Pi I 2/5] + 240 Exp[2 Pi I 3/5]), "twoM" -> 11|>,
+                <|"e" -> 15, "twoM" -> 15|>
+              },
+              "mu" -> 6
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "I5h",
+          "dim" -> 6,
+          "from" -> <|"irrep" -> "I5hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "twoJ" -> 17,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 75, "twoM" -> -15|>,
+                <|"e" -> (600 + 1200 Exp[2 Pi I 2/5] + 1200 Exp[2 Pi I 3/5]), "twoM" -> -11|>,
+                <|"e" -> -540, "twoM" -> -7|>,
+                <|"e" -> (2376 + 4752 Exp[2 Pi I 2/5] + 4752 Exp[2 Pi I 3/5]), "twoM" -> -3|>,
+                <|"e" -> -3630, "twoM" -> 1|>,
+                <|"e" -> (-1112 + -2224 Exp[2 Pi I 2/5] + -2224 Exp[2 Pi I 3/5]), "twoM" -> 5|>,
+                <|"e" -> -380, "twoM" -> 9|>,
+                <|"e" -> (56 + 112 Exp[2 Pi I 2/5] + 112 Exp[2 Pi I 3/5]), "twoM" -> 13|>,
+                <|"e" -> -5, "twoM" -> 17|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 15, "twoM" -> -17|>,
+                <|"e" -> (56 + 112 Exp[2 Pi I 2/5] + 112 Exp[2 Pi I 3/5]), "twoM" -> -13|>,
+                <|"e" -> 20, "twoM" -> -9|>,
+                <|"e" -> (-536 + -1072 Exp[2 Pi I 2/5] + -1072 Exp[2 Pi I 3/5]), "twoM" -> -5|>,
+                <|"e" -> 2090, "twoM" -> -1|>,
+                <|"e" -> (968 + 1936 Exp[2 Pi I 2/5] + 1936 Exp[2 Pi I 3/5]), "twoM" -> 3|>,
+                <|"e" -> 1076, "twoM" -> 7|>,
+                <|"e" -> (-104 + -208 Exp[2 Pi I 2/5] + -208 Exp[2 Pi I 3/5]), "twoM" -> 11|>,
+                <|"e" -> -1, "twoM" -> 15|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (145 Exp[2 Pi I/8] + -145 Exp[2 Pi I 3/8]), "twoM" -> -15|>,
+                <|
+                  "e" -> (80 Exp[2 Pi I/40] + 80 Exp[2 Pi I 3/40] + -40 Exp[2 Pi I 5/40] + -80 Exp[2 Pi I 7/40] + 80 Exp[2 Pi I 9/40] + -40 Exp[2 Pi I 15/40]),
+                  "twoM" -> -11
+                |>,
+                <|"e" -> (860 Exp[2 Pi I/8] + -860 Exp[2 Pi I 3/8]), "twoM" -> -7|>,
+                <|
+                  "e" -> (176 Exp[2 Pi I/40] + 176 Exp[2 Pi I 3/40] + -88 Exp[2 Pi I 5/40] + -176 Exp[2 Pi I 7/40] + 176 Exp[2 Pi I 9/40] + -88 Exp[2 Pi I 15/40]),
+                  "twoM" -> -3
+                |>,
+                <|"e" -> (2310 Exp[2 Pi I/8] + -2310 Exp[2 Pi I 3/8]), "twoM" -> 1|>,
+                <|
+                  "e" -> (-1488 Exp[2 Pi I/40] + -1488 Exp[2 Pi I 3/40] + 744 Exp[2 Pi I 5/40] + 1488 Exp[2 Pi I 7/40] + -1488 Exp[2 Pi I 9/40] + 744 Exp[2 Pi I 15/40]),
+                  "twoM" -> 5
+                |>,
+                <|"e" -> (-1380 Exp[2 Pi I/8] + 1380 Exp[2 Pi I 3/8]), "twoM" -> 9|>,
+                <|
+                  "e" -> (-48 Exp[2 Pi I/40] + -48 Exp[2 Pi I 3/40] + 24 Exp[2 Pi I 5/40] + 48 Exp[2 Pi I 7/40] + -48 Exp[2 Pi I 9/40] + 24 Exp[2 Pi I 15/40]),
+                  "twoM" -> 13
+                |>,
+                <|"e" -> (-15 Exp[2 Pi I/8] + 15 Exp[2 Pi I 3/8]), "twoM" -> 17|>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-15 Exp[2 Pi I/8] + 15 Exp[2 Pi I 3/8]), "twoM" -> -17|>,
+                <|
+                  "e" -> (-48 Exp[2 Pi I/40] + -48 Exp[2 Pi I 3/40] + 24 Exp[2 Pi I 5/40] + 48 Exp[2 Pi I 7/40] + -48 Exp[2 Pi I 9/40] + 24 Exp[2 Pi I 15/40]),
+                  "twoM" -> -13
+                |>,
+                <|"e" -> (-1380 Exp[2 Pi I/8] + 1380 Exp[2 Pi I 3/8]), "twoM" -> -9|>,
+                <|
+                  "e" -> (-1488 Exp[2 Pi I/40] + -1488 Exp[2 Pi I 3/40] + 744 Exp[2 Pi I 5/40] + 1488 Exp[2 Pi I 7/40] + -1488 Exp[2 Pi I 9/40] + 744 Exp[2 Pi I 15/40]),
+                  "twoM" -> -5
+                |>,
+                <|"e" -> (2310 Exp[2 Pi I/8] + -2310 Exp[2 Pi I 3/8]), "twoM" -> -1|>,
+                <|
+                  "e" -> (176 Exp[2 Pi I/40] + 176 Exp[2 Pi I 3/40] + -88 Exp[2 Pi I 5/40] + -176 Exp[2 Pi I 7/40] + 176 Exp[2 Pi I 9/40] + -88 Exp[2 Pi I 15/40]),
+                  "twoM" -> 3
+                |>,
+                <|"e" -> (860 Exp[2 Pi I/8] + -860 Exp[2 Pi I 3/8]), "twoM" -> 7|>,
+                <|
+                  "e" -> (80 Exp[2 Pi I/40] + 80 Exp[2 Pi I 3/40] + -40 Exp[2 Pi I 5/40] + -80 Exp[2 Pi I 7/40] + 80 Exp[2 Pi I 9/40] + -40 Exp[2 Pi I 15/40]),
+                  "twoM" -> 11
+                |>,
+                <|"e" -> (145 Exp[2 Pi I/8] + -145 Exp[2 Pi I 3/8]), "twoM" -> 15|>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -1, "twoM" -> -15|>,
+                <|"e" -> (-104 + -208 Exp[2 Pi I 2/5] + -208 Exp[2 Pi I 3/5]), "twoM" -> -11|>,
+                <|"e" -> 1076, "twoM" -> -7|>,
+                <|"e" -> (968 + 1936 Exp[2 Pi I 2/5] + 1936 Exp[2 Pi I 3/5]), "twoM" -> -3|>,
+                <|"e" -> 2090, "twoM" -> 1|>,
+                <|"e" -> (-536 + -1072 Exp[2 Pi I 2/5] + -1072 Exp[2 Pi I 3/5]), "twoM" -> 5|>,
+                <|"e" -> 20, "twoM" -> 9|>,
+                <|"e" -> (56 + 112 Exp[2 Pi I 2/5] + 112 Exp[2 Pi I 3/5]), "twoM" -> 13|>,
+                <|"e" -> 15, "twoM" -> 17|>
+              },
+              "mu" -> 5
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (1 + 2 Exp[2 Pi I 2/5] + 2 Exp[2 Pi I 3/5]), "twoM" -> -17|>,
+                <|"e" -> -56, "twoM" -> -13|>,
+                <|"e" -> (76 + 152 Exp[2 Pi I 2/5] + 152 Exp[2 Pi I 3/5]), "twoM" -> -9|>,
+                <|"e" -> 1112, "twoM" -> -5|>,
+                <|"e" -> (726 + 1452 Exp[2 Pi I 2/5] + 1452 Exp[2 Pi I 3/5]), "twoM" -> -1|>,
+                <|"e" -> -2376, "twoM" -> 3|>,
+                <|"e" -> (108 + 216 Exp[2 Pi I 2/5] + 216 Exp[2 Pi I 3/5]), "twoM" -> 7|>,
+                <|"e" -> -600, "twoM" -> 11|>,
+                <|"e" -> (-15 + -30 Exp[2 Pi I 2/5] + -30 Exp[2 Pi I 3/5]), "twoM" -> 15|>
+              },
+              "mu" -> 6
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E1h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E1hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 19,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 15, "twoM" -> -19|>,
+                <|"e" -> (171 + 342 Exp[2 Pi I 2/5] + 342 Exp[2 Pi I 3/5]), "twoM" -> -15|>,
+                <|"e" -> -228, "twoM" -> -11|>,
+                <|"e" -> (1596 + 3192 Exp[2 Pi I 2/5] + 3192 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> -4446, "twoM" -> -3|>,
+                <|"e" -> (-2470 + -4940 Exp[2 Pi I 2/5] + -4940 Exp[2 Pi I 3/5]), "twoM" -> 1|>,
+                <|"e" -> -2964, "twoM" -> 5|>,
+                <|"e" -> (684 + 1368 Exp[2 Pi I 2/5] + 1368 Exp[2 Pi I 3/5]), "twoM" -> 9|>,
+                <|"e" -> -57, "twoM" -> 13|>,
+                <|"e" -> (19 + 38 Exp[2 Pi I 2/5] + 38 Exp[2 Pi I 3/5]), "twoM" -> 17|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-19 + -38 Exp[2 Pi I 2/5] + -38 Exp[2 Pi I 3/5]), "twoM" -> -17|>,
+                <|"e" -> 57, "twoM" -> -13|>,
+                <|"e" -> (-684 + -1368 Exp[2 Pi I 2/5] + -1368 Exp[2 Pi I 3/5]), "twoM" -> -9|>,
+                <|"e" -> 2964, "twoM" -> -5|>,
+                <|"e" -> (2470 + 4940 Exp[2 Pi I 2/5] + 4940 Exp[2 Pi I 3/5]), "twoM" -> -1|>,
+                <|"e" -> 4446, "twoM" -> 3|>,
+                <|"e" -> (-1596 + -3192 Exp[2 Pi I 2/5] + -3192 Exp[2 Pi I 3/5]), "twoM" -> 7|>,
+                <|"e" -> 228, "twoM" -> 11|>,
+                <|"e" -> (-171 + -342 Exp[2 Pi I 2/5] + -342 Exp[2 Pi I 3/5]), "twoM" -> 15|>,
+                <|"e" -> -15, "twoM" -> 19|>
+              },
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E7h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E7hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 19,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 5, "twoM" -> -19|>,
+                <|"e" -> (-15 + -30 Exp[2 Pi I 2/5] + -30 Exp[2 Pi I 3/5]), "twoM" -> -15|>,
+                <|"e" -> -284, "twoM" -> -11|>,
+                <|"e" -> (-348 + -696 Exp[2 Pi I 2/5] + -696 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> -858, "twoM" -> -3|>,
+                <|"e" -> (286 + 572 Exp[2 Pi I 2/5] + 572 Exp[2 Pi I 3/5]), "twoM" -> 1|>,
+                <|"e" -> -1612, "twoM" -> 5|>,
+                <|"e" -> (84 + 168 Exp[2 Pi I 2/5] + 168 Exp[2 Pi I 3/5]), "twoM" -> 9|>,
+                <|"e" -> 189, "twoM" -> 13|>,
+                <|"e" -> (-7 + -14 Exp[2 Pi I 2/5] + -14 Exp[2 Pi I 3/5]), "twoM" -> 17|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (7 + 14 Exp[2 Pi I 2/5] + 14 Exp[2 Pi I 3/5]), "twoM" -> -17|>,
+                <|"e" -> -189, "twoM" -> -13|>,
+                <|"e" -> (-84 + -168 Exp[2 Pi I 2/5] + -168 Exp[2 Pi I 3/5]), "twoM" -> -9|>,
+                <|"e" -> 1612, "twoM" -> -5|>,
+                <|"e" -> (-286 + -572 Exp[2 Pi I 2/5] + -572 Exp[2 Pi I 3/5]), "twoM" -> -1|>,
+                <|"e" -> 858, "twoM" -> 3|>,
+                <|"e" -> (348 + 696 Exp[2 Pi I 2/5] + 696 Exp[2 Pi I 3/5]), "twoM" -> 7|>,
+                <|"e" -> 284, "twoM" -> 11|>,
+                <|"e" -> (15 + 30 Exp[2 Pi I 2/5] + 30 Exp[2 Pi I 3/5]), "twoM" -> 15|>,
+                <|"e" -> -5, "twoM" -> 19|>
+              },
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 19,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 15, "twoM" -> -17|>,
+                <|"e" -> (153 + 306 Exp[2 Pi I 2/5] + 306 Exp[2 Pi I 3/5]), "twoM" -> -13|>,
+                <|"e" -> -180, "twoM" -> -9|>,
+                <|"e" -> (1092 + 2184 Exp[2 Pi I 2/5] + 2184 Exp[2 Pi I 3/5]), "twoM" -> -5|>,
+                <|"e" -> -2574, "twoM" -> -1|>,
+                <|"e" -> (-1170 + -2340 Exp[2 Pi I 2/5] + -2340 Exp[2 Pi I 3/5]), "twoM" -> 3|>,
+                <|"e" -> -1092, "twoM" -> 7|>,
+                <|"e" -> (180 + 360 Exp[2 Pi I 2/5] + 360 Exp[2 Pi I 3/5]), "twoM" -> 11|>,
+                <|"e" -> -9, "twoM" -> 15|>,
+                <|"e" -> (1 + 2 Exp[2 Pi I 2/5] + 2 Exp[2 Pi I 3/5]), "twoM" -> 19|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (30 Exp[2 Pi I/12] + -15 Exp[2 Pi I 3/12]), "twoM" -> -19|>,
+                <|
+                  "e" -> (234 Exp[2 Pi I/60] + -234 Exp[2 Pi I 5/60] + -468 Exp[2 Pi I 7/60] + -234 Exp[2 Pi I 9/60] + -234 Exp[2 Pi I 11/60] + 468 Exp[2 Pi I 13/60] + 351 Exp[2 Pi I 15/60]),
+                  "twoM" -> -15
+                |>,
+                <|"e" -> (-168 Exp[2 Pi I/12] + 84 Exp[2 Pi I 3/12]), "twoM" -> -11|>,
+                <|
+                  "e" -> (168 Exp[2 Pi I/60] + -168 Exp[2 Pi I 5/60] + -336 Exp[2 Pi I 7/60] + -168 Exp[2 Pi I 9/60] + -168 Exp[2 Pi I 11/60] + 336 Exp[2 Pi I 13/60] + 252 Exp[2 Pi I 15/60]),
+                  "twoM" -> -7
+                |>,
+                <|"e" -> (2340 Exp[2 Pi I/12] + -1170 Exp[2 Pi I 3/12]), "twoM" -> -3|>,
+                <|
+                  "e" -> (2860 Exp[2 Pi I/60] + -2860 Exp[2 Pi I 5/60] + -5720 Exp[2 Pi I 7/60] + -2860 Exp[2 Pi I 9/60] + -2860 Exp[2 Pi I 11/60] + 5720 Exp[2 Pi I 13/60] + 4290 Exp[2 Pi I 15/60]),
+                  "twoM" -> 1
+                |>,
+                <|"e" -> (5304 Exp[2 Pi I/12] + -2652 Exp[2 Pi I 3/12]), "twoM" -> 5|>,
+                <|
+                  "e" -> (-1656 Exp[2 Pi I/60] + 1656 Exp[2 Pi I 5/60] + 3312 Exp[2 Pi I 7/60] + 1656 Exp[2 Pi I 9/60] + 1656 Exp[2 Pi I 11/60] + -3312 Exp[2 Pi I 13/60] + -2484 Exp[2 Pi I 15/60]),
+                  "twoM" -> 9
+                |>,
+                <|"e" -> (174 Exp[2 Pi I/12] + -87 Exp[2 Pi I 3/12]), "twoM" -> 13|>,
+                <|
+                  "e" -> (-70 Exp[2 Pi I/60] + 70 Exp[2 Pi I 5/60] + 140 Exp[2 Pi I 7/60] + 70 Exp[2 Pi I 9/60] + 70 Exp[2 Pi I 11/60] + -140 Exp[2 Pi I 13/60] + -105 Exp[2 Pi I 15/60]),
+                  "twoM" -> 17
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-70 Exp[2 Pi I/60] + 70 Exp[2 Pi I 5/60] + 140 Exp[2 Pi I 7/60] + 70 Exp[2 Pi I 9/60] + 70 Exp[2 Pi I 11/60] + -140 Exp[2 Pi I 13/60] + -105 Exp[2 Pi I 15/60]),
+                  "twoM" -> -17
+                |>,
+                <|"e" -> (174 Exp[2 Pi I/12] + -87 Exp[2 Pi I 3/12]), "twoM" -> -13|>,
+                <|
+                  "e" -> (-1656 Exp[2 Pi I/60] + 1656 Exp[2 Pi I 5/60] + 3312 Exp[2 Pi I 7/60] + 1656 Exp[2 Pi I 9/60] + 1656 Exp[2 Pi I 11/60] + -3312 Exp[2 Pi I 13/60] + -2484 Exp[2 Pi I 15/60]),
+                  "twoM" -> -9
+                |>,
+                <|"e" -> (5304 Exp[2 Pi I/12] + -2652 Exp[2 Pi I 3/12]), "twoM" -> -5|>,
+                <|
+                  "e" -> (2860 Exp[2 Pi I/60] + -2860 Exp[2 Pi I 5/60] + -5720 Exp[2 Pi I 7/60] + -2860 Exp[2 Pi I 9/60] + -2860 Exp[2 Pi I 11/60] + 5720 Exp[2 Pi I 13/60] + 4290 Exp[2 Pi I 15/60]),
+                  "twoM" -> -1
+                |>,
+                <|"e" -> (2340 Exp[2 Pi I/12] + -1170 Exp[2 Pi I 3/12]), "twoM" -> 3|>,
+                <|
+                  "e" -> (168 Exp[2 Pi I/60] + -168 Exp[2 Pi I 5/60] + -336 Exp[2 Pi I 7/60] + -168 Exp[2 Pi I 9/60] + -168 Exp[2 Pi I 11/60] + 336 Exp[2 Pi I 13/60] + 252 Exp[2 Pi I 15/60]),
+                  "twoM" -> 7
+                |>,
+                <|"e" -> (-168 Exp[2 Pi I/12] + 84 Exp[2 Pi I 3/12]), "twoM" -> 11|>,
+                <|
+                  "e" -> (234 Exp[2 Pi I/60] + -234 Exp[2 Pi I 5/60] + -468 Exp[2 Pi I 7/60] + -234 Exp[2 Pi I 9/60] + -234 Exp[2 Pi I 11/60] + 468 Exp[2 Pi I 13/60] + 351 Exp[2 Pi I 15/60]),
+                  "twoM" -> 15
+                |>,
+                <|"e" -> (30 Exp[2 Pi I/12] + -15 Exp[2 Pi I 3/12]), "twoM" -> 19|>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (1 + 2 Exp[2 Pi I 2/5] + 2 Exp[2 Pi I 3/5]), "twoM" -> -19|>,
+                <|"e" -> -9, "twoM" -> -15|>,
+                <|"e" -> (180 + 360 Exp[2 Pi I 2/5] + 360 Exp[2 Pi I 3/5]), "twoM" -> -11|>,
+                <|"e" -> -1092, "twoM" -> -7|>,
+                <|"e" -> (-1170 + -2340 Exp[2 Pi I 2/5] + -2340 Exp[2 Pi I 3/5]), "twoM" -> -3|>,
+                <|"e" -> -2574, "twoM" -> 1|>,
+                <|"e" -> (1092 + 2184 Exp[2 Pi I 2/5] + 2184 Exp[2 Pi I 3/5]), "twoM" -> 5|>,
+                <|"e" -> -180, "twoM" -> 9|>,
+                <|"e" -> (153 + 306 Exp[2 Pi I 2/5] + 306 Exp[2 Pi I 3/5]), "twoM" -> 13|>,
+                <|"e" -> 15, "twoM" -> 17|>
+              },
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "I5h",
+          "dim" -> 6,
+          "from" -> <|"irrep" -> "I5hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 19,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 75, "twoM" -> -19|>,
+                <|"e" -> 19380, "twoM" -> -11|>,
+                <|"e" -> (840 + 1680 Exp[2 Pi I 2/5] + 1680 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> 104130, "twoM" -> -3|>,
+                <|"e" -> (-40040 + -80080 Exp[2 Pi I 2/5] + -80080 Exp[2 Pi I 3/5]), "twoM" -> 1|>,
+                <|"e" -> -67020, "twoM" -> 5|>,
+                <|"e" -> (-10056 + -20112 Exp[2 Pi I 2/5] + -20112 Exp[2 Pi I 3/5]), "twoM" -> 9|>,
+                <|"e" -> 5515, "twoM" -> 13|>,
+                <|"e" -> (-24 + -48 Exp[2 Pi I 2/5] + -48 Exp[2 Pi I 3/5]), "twoM" -> 17|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -1045, "twoM" -> -17|>,
+                <|"e" -> (-5814 + -11628 Exp[2 Pi I 2/5] + -11628 Exp[2 Pi I 3/5]), "twoM" -> -13|>,
+                <|"e" -> 14340, "twoM" -> -9|>,
+                <|"e" -> (-6656 + -13312 Exp[2 Pi I 2/5] + -13312 Exp[2 Pi I 3/5]), "twoM" -> -5|>,
+                <|"e" -> -20878, "twoM" -> -1|>,
+                <|"e" -> (-19020 + -38040 Exp[2 Pi I 2/5] + -38040 Exp[2 Pi I 3/5]), "twoM" -> 3|>,
+                <|"e" -> -41244, "twoM" -> 7|>,
+                <|"e" -> (9520 + 19040 Exp[2 Pi I 2/5] + 19040 Exp[2 Pi I 3/5]), "twoM" -> 11|>,
+                <|"e" -> -453, "twoM" -> 15|>,
+                <|"e" -> (82 + 164 Exp[2 Pi I 2/5] + 164 Exp[2 Pi I 3/5]), "twoM" -> 19|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-385 Exp[2 Pi I/8] + 385 Exp[2 Pi I 3/8]), "twoM" -> -19|>,
+                <|
+                  "e" -> (2166 Exp[2 Pi I/40] + 2166 Exp[2 Pi I 3/40] + -1083 Exp[2 Pi I 5/40] + -2166 Exp[2 Pi I 7/40] + 2166 Exp[2 Pi I 9/40] + -1083 Exp[2 Pi I 15/40]),
+                  "twoM" -> -15
+                |>,
+                <|"e" -> (-8724 Exp[2 Pi I/8] + 8724 Exp[2 Pi I 3/8]), "twoM" -> -11|>,
+                <|
+                  "e" -> (-49448 Exp[2 Pi I/40] + -49448 Exp[2 Pi I 3/40] + 24724 Exp[2 Pi I 5/40] + 49448 Exp[2 Pi I 7/40] + -49448 Exp[2 Pi I 9/40] + 24724 Exp[2 Pi I 15/40]),
+                  "twoM" -> -7
+                |>,
+                <|"e" -> (-79950 Exp[2 Pi I/8] + 79950 Exp[2 Pi I 3/8]), "twoM" -> -3|>,
+                <|
+                  "e" -> (106260 Exp[2 Pi I/40] + 106260 Exp[2 Pi I 3/40] + -53130 Exp[2 Pi I 5/40] + -106260 Exp[2 Pi I 7/40] + 106260 Exp[2 Pi I 9/40] + -53130 Exp[2 Pi I 15/40]),
+                  "twoM" -> 1
+                |>,
+                <|"e" -> (-9828 Exp[2 Pi I/8] + 9828 Exp[2 Pi I 3/8]), "twoM" -> 5|>,
+                <|
+                  "e" -> (18936 Exp[2 Pi I/40] + 18936 Exp[2 Pi I 3/40] + -9468 Exp[2 Pi I 5/40] + -18936 Exp[2 Pi I 7/40] + 18936 Exp[2 Pi I 9/40] + -9468 Exp[2 Pi I 15/40]),
+                  "twoM" -> 9
+                |>,
+                <|"e" -> (327 Exp[2 Pi I/8] + -327 Exp[2 Pi I 3/8]), "twoM" -> 13|>,
+                <|
+                  "e" -> (2470 Exp[2 Pi I/40] + 2470 Exp[2 Pi I 3/40] + -1235 Exp[2 Pi I 5/40] + -2470 Exp[2 Pi I 7/40] + 2470 Exp[2 Pi I 9/40] + -1235 Exp[2 Pi I 15/40]),
+                  "twoM" -> 17
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-2470 Exp[2 Pi I/40] + -2470 Exp[2 Pi I 3/40] + 1235 Exp[2 Pi I 5/40] + 2470 Exp[2 Pi I 7/40] + -2470 Exp[2 Pi I 9/40] + 1235 Exp[2 Pi I 15/40]),
+                  "twoM" -> -17
+                |>,
+                <|"e" -> (-327 Exp[2 Pi I/8] + 327 Exp[2 Pi I 3/8]), "twoM" -> -13|>,
+                <|
+                  "e" -> (-18936 Exp[2 Pi I/40] + -18936 Exp[2 Pi I 3/40] + 9468 Exp[2 Pi I 5/40] + 18936 Exp[2 Pi I 7/40] + -18936 Exp[2 Pi I 9/40] + 9468 Exp[2 Pi I 15/40]),
+                  "twoM" -> -9
+                |>,
+                <|"e" -> (9828 Exp[2 Pi I/8] + -9828 Exp[2 Pi I 3/8]), "twoM" -> -5|>,
+                <|
+                  "e" -> (-106260 Exp[2 Pi I/40] + -106260 Exp[2 Pi I 3/40] + 53130 Exp[2 Pi I 5/40] + 106260 Exp[2 Pi I 7/40] + -106260 Exp[2 Pi I 9/40] + 53130 Exp[2 Pi I 15/40]),
+                  "twoM" -> -1
+                |>,
+                <|"e" -> (79950 Exp[2 Pi I/8] + -79950 Exp[2 Pi I 3/8]), "twoM" -> 3|>,
+                <|
+                  "e" -> (49448 Exp[2 Pi I/40] + 49448 Exp[2 Pi I 3/40] + -24724 Exp[2 Pi I 5/40] + -49448 Exp[2 Pi I 7/40] + 49448 Exp[2 Pi I 9/40] + -24724 Exp[2 Pi I 15/40]),
+                  "twoM" -> 7
+                |>,
+                <|"e" -> (8724 Exp[2 Pi I/8] + -8724 Exp[2 Pi I 3/8]), "twoM" -> 11|>,
+                <|
+                  "e" -> (-2166 Exp[2 Pi I/40] + -2166 Exp[2 Pi I 3/40] + 1083 Exp[2 Pi I 5/40] + 2166 Exp[2 Pi I 7/40] + -2166 Exp[2 Pi I 9/40] + 1083 Exp[2 Pi I 15/40]),
+                  "twoM" -> 15
+                |>,
+                <|"e" -> (385 Exp[2 Pi I/8] + -385 Exp[2 Pi I 3/8]), "twoM" -> 19|>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-82 + -164 Exp[2 Pi I 2/5] + -164 Exp[2 Pi I 3/5]), "twoM" -> -19|>,
+                <|"e" -> 453, "twoM" -> -15|>,
+                <|"e" -> (-9520 + -19040 Exp[2 Pi I 2/5] + -19040 Exp[2 Pi I 3/5]), "twoM" -> -11|>,
+                <|"e" -> 41244, "twoM" -> -7|>,
+                <|"e" -> (19020 + 38040 Exp[2 Pi I 2/5] + 38040 Exp[2 Pi I 3/5]), "twoM" -> -3|>,
+                <|"e" -> 20878, "twoM" -> 1|>,
+                <|"e" -> (6656 + 13312 Exp[2 Pi I 2/5] + 13312 Exp[2 Pi I 3/5]), "twoM" -> 5|>,
+                <|"e" -> -14340, "twoM" -> 9|>,
+                <|"e" -> (5814 + 11628 Exp[2 Pi I 2/5] + 11628 Exp[2 Pi I 3/5]), "twoM" -> 13|>,
+                <|"e" -> 1045, "twoM" -> 17|>
+              },
+              "mu" -> 5
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (24 + 48 Exp[2 Pi I 2/5] + 48 Exp[2 Pi I 3/5]), "twoM" -> -17|>,
+                <|"e" -> -5515, "twoM" -> -13|>,
+                <|"e" -> (10056 + 20112 Exp[2 Pi I 2/5] + 20112 Exp[2 Pi I 3/5]), "twoM" -> -9|>,
+                <|"e" -> 67020, "twoM" -> -5|>,
+                <|"e" -> (40040 + 80080 Exp[2 Pi I 2/5] + 80080 Exp[2 Pi I 3/5]), "twoM" -> -1|>,
+                <|"e" -> -104130, "twoM" -> 3|>,
+                <|"e" -> (-840 + -1680 Exp[2 Pi I 2/5] + -1680 Exp[2 Pi I 3/5]), "twoM" -> 7|>,
+                <|"e" -> -19380, "twoM" -> 11|>,
+                <|"e" -> -75, "twoM" -> 19|>
+              },
+              "mu" -> 6
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "I5h",
+          "dim" -> 6,
+          "from" -> <|"irrep" -> "I5hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "twoJ" -> 19,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 40755, "twoM" -> -19|>,
+                <|
+                  "e" -> (-229299 + -458598 Exp[2 Pi I 2/5] + -458598 Exp[2 Pi I 3/5]),
+                  "twoM" -> -15
+                |>,
+                <|"e" -> 136204, "twoM" -> -11|>,
+                <|
+                  "e" -> (2596580 + 5193160 Exp[2 Pi I 2/5] + 5193160 Exp[2 Pi I 3/5]),
+                  "twoM" -> -7
+                |>,
+                <|"e" -> 941018, "twoM" -> -3|>,
+                <|"e" -> (102102 + 204204 Exp[2 Pi I 2/5] + 204204 Exp[2 Pi I 3/5]), "twoM" -> 1|>,
+                <|"e" -> 3326492, "twoM" -> 5|>,
+                <|"e" -> (99892 + 199784 Exp[2 Pi I 2/5] + 199784 Exp[2 Pi I 3/5]), "twoM" -> 9|>,
+                <|"e" -> -60469, "twoM" -> 13|>,
+                <|"e" -> (2245 + 4490 Exp[2 Pi I 2/5] + 4490 Exp[2 Pi I 3/5]), "twoM" -> 17|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (21851 + 43702 Exp[2 Pi I 2/5] + 43702 Exp[2 Pi I 3/5]), "twoM" -> -17|>,
+                <|"e" -> -219011, "twoM" -> -13|>,
+                <|
+                  "e" -> (-1069300 + -2138600 Exp[2 Pi I 2/5] + -2138600 Exp[2 Pi I 3/5]),
+                  "twoM" -> -9
+                |>,
+                <|"e" -> -1947452, "twoM" -> -5|>,
+                <|
+                  "e" -> (520234 + 1040468 Exp[2 Pi I 2/5] + 1040468 Exp[2 Pi I 3/5]),
+                  "twoM" -> -1
+                |>,
+                <|"e" -> -3575338, "twoM" -> 3|>,
+                <|"e" -> (30940 + 61880 Exp[2 Pi I 2/5] + 61880 Exp[2 Pi I 3/5]), "twoM" -> 7|>,
+                <|"e" -> 24276, "twoM" -> 11|>,
+                <|"e" -> (-18029 + -36058 Exp[2 Pi I 2/5] + -36058 Exp[2 Pi I 3/5]), "twoM" -> 15|>,
+                <|"e" -> 1301, "twoM" -> 19|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (4018 Exp[2 Pi I/40] + 4018 Exp[2 Pi I 3/40] + -2009 Exp[2 Pi I 5/40] + -4018 Exp[2 Pi I 7/40] + 4018 Exp[2 Pi I 9/40] + -2009 Exp[2 Pi I 15/40]),
+                  "twoM" -> -19
+                |>,
+                <|"e" -> (11449 Exp[2 Pi I/8] + -11449 Exp[2 Pi I 3/8]), "twoM" -> -15|>,
+                <|
+                  "e" -> (-715768 Exp[2 Pi I/40] + -715768 Exp[2 Pi I 3/40] + 357884 Exp[2 Pi I 5/40] + 715768 Exp[2 Pi I 7/40] + -715768 Exp[2 Pi I 9/40] + 357884 Exp[2 Pi I 15/40]),
+                  "twoM" -> -11
+                |>,
+                <|"e" -> (1200948 Exp[2 Pi I/8] + -1200948 Exp[2 Pi I 3/8]), "twoM" -> -7|>,
+                <|
+                  "e" -> (1247324 Exp[2 Pi I/40] + 1247324 Exp[2 Pi I 3/40] + -623662 Exp[2 Pi I 5/40] + -1247324 Exp[2 Pi I 7/40] + 1247324 Exp[2 Pi I 9/40] + -623662 Exp[2 Pi I 15/40]),
+                  "twoM" -> -3
+                |>,
+                <|"e" -> (3505502 Exp[2 Pi I/8] + -3505502 Exp[2 Pi I 3/8]), "twoM" -> 1|>,
+                <|
+                  "e" -> (680680 Exp[2 Pi I/40] + 680680 Exp[2 Pi I 3/40] + -340340 Exp[2 Pi I 5/40] + -680680 Exp[2 Pi I 7/40] + 680680 Exp[2 Pi I 9/40] + -340340 Exp[2 Pi I 15/40]),
+                  "twoM" -> 5
+                |>,
+                <|"e" -> (340612 Exp[2 Pi I/8] + -340612 Exp[2 Pi I 3/8]), "twoM" -> 9|>,
+                <|
+                  "e" -> (-187646 Exp[2 Pi I/40] + -187646 Exp[2 Pi I 3/40] + 93823 Exp[2 Pi I 5/40] + 187646 Exp[2 Pi I 7/40] + -187646 Exp[2 Pi I 9/40] + 93823 Exp[2 Pi I 15/40]),
+                  "twoM" -> 13
+                |>,
+                <|"e" -> (-8399 Exp[2 Pi I/8] + 8399 Exp[2 Pi I 3/8]), "twoM" -> 17|>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (8399 Exp[2 Pi I/8] + -8399 Exp[2 Pi I 3/8]), "twoM" -> -17|>,
+                <|
+                  "e" -> (187646 Exp[2 Pi I/40] + 187646 Exp[2 Pi I 3/40] + -93823 Exp[2 Pi I 5/40] + -187646 Exp[2 Pi I 7/40] + 187646 Exp[2 Pi I 9/40] + -93823 Exp[2 Pi I 15/40]),
+                  "twoM" -> -13
+                |>,
+                <|"e" -> (-340612 Exp[2 Pi I/8] + 340612 Exp[2 Pi I 3/8]), "twoM" -> -9|>,
+                <|
+                  "e" -> (-680680 Exp[2 Pi I/40] + -680680 Exp[2 Pi I 3/40] + 340340 Exp[2 Pi I 5/40] + 680680 Exp[2 Pi I 7/40] + -680680 Exp[2 Pi I 9/40] + 340340 Exp[2 Pi I 15/40]),
+                  "twoM" -> -5
+                |>,
+                <|"e" -> (-3505502 Exp[2 Pi I/8] + 3505502 Exp[2 Pi I 3/8]), "twoM" -> -1|>,
+                <|
+                  "e" -> (-1247324 Exp[2 Pi I/40] + -1247324 Exp[2 Pi I 3/40] + 623662 Exp[2 Pi I 5/40] + 1247324 Exp[2 Pi I 7/40] + -1247324 Exp[2 Pi I 9/40] + 623662 Exp[2 Pi I 15/40]),
+                  "twoM" -> 3
+                |>,
+                <|"e" -> (-1200948 Exp[2 Pi I/8] + 1200948 Exp[2 Pi I 3/8]), "twoM" -> 7|>,
+                <|
+                  "e" -> (715768 Exp[2 Pi I/40] + 715768 Exp[2 Pi I 3/40] + -357884 Exp[2 Pi I 5/40] + -715768 Exp[2 Pi I 7/40] + 715768 Exp[2 Pi I 9/40] + -357884 Exp[2 Pi I 15/40]),
+                  "twoM" -> 11
+                |>,
+                <|"e" -> (-11449 Exp[2 Pi I/8] + 11449 Exp[2 Pi I 3/8]), "twoM" -> 15|>,
+                <|
+                  "e" -> (-4018 Exp[2 Pi I/40] + -4018 Exp[2 Pi I 3/40] + 2009 Exp[2 Pi I 5/40] + 4018 Exp[2 Pi I 7/40] + -4018 Exp[2 Pi I 9/40] + 2009 Exp[2 Pi I 15/40]),
+                  "twoM" -> 19
+                |>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -1301, "twoM" -> -19|>,
+                <|"e" -> (18029 + 36058 Exp[2 Pi I 2/5] + 36058 Exp[2 Pi I 3/5]), "twoM" -> -15|>,
+                <|"e" -> -24276, "twoM" -> -11|>,
+                <|"e" -> (-30940 + -61880 Exp[2 Pi I 2/5] + -61880 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> 3575338, "twoM" -> -3|>,
+                <|
+                  "e" -> (-520234 + -1040468 Exp[2 Pi I 2/5] + -1040468 Exp[2 Pi I 3/5]),
+                  "twoM" -> 1
+                |>,
+                <|"e" -> 1947452, "twoM" -> 5|>,
+                <|
+                  "e" -> (1069300 + 2138600 Exp[2 Pi I 2/5] + 2138600 Exp[2 Pi I 3/5]),
+                  "twoM" -> 9
+                |>,
+                <|"e" -> 219011, "twoM" -> 13|>,
+                <|"e" -> (-21851 + -43702 Exp[2 Pi I 2/5] + -43702 Exp[2 Pi I 3/5]), "twoM" -> 17|>
+              },
+              "mu" -> 5
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-2245 + -4490 Exp[2 Pi I 2/5] + -4490 Exp[2 Pi I 3/5]), "twoM" -> -17|>,
+                <|"e" -> 60469, "twoM" -> -13|>,
+                <|
+                  "e" -> (-99892 + -199784 Exp[2 Pi I 2/5] + -199784 Exp[2 Pi I 3/5]),
+                  "twoM" -> -9
+                |>,
+                <|"e" -> -3326492, "twoM" -> -5|>,
+                <|
+                  "e" -> (-102102 + -204204 Exp[2 Pi I 2/5] + -204204 Exp[2 Pi I 3/5]),
+                  "twoM" -> -1
+                |>,
+                <|"e" -> -941018, "twoM" -> 3|>,
+                <|
+                  "e" -> (-2596580 + -5193160 Exp[2 Pi I 2/5] + -5193160 Exp[2 Pi I 3/5]),
+                  "twoM" -> 7
+                |>,
+                <|"e" -> -136204, "twoM" -> 11|>,
+                <|"e" -> (229299 + 458598 Exp[2 Pi I 2/5] + 458598 Exp[2 Pi I 3/5]), "twoM" -> 15|>,
+                <|"e" -> -40755, "twoM" -> 19|>
+              },
+              "mu" -> 6
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E1h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E1hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 21,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 3, "twoM" -> -19|>,
+                <|"e" -> (38 + 76 Exp[2 Pi I 2/5] + 76 Exp[2 Pi I 3/5]), "twoM" -> -15|>,
+                <|"e" -> -57, "twoM" -> -11|>,
+                <|"e" -> (456 + 912 Exp[2 Pi I 2/5] + 912 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> -1482, "twoM" -> -3|>,
+                <|"e" -> (-988 + -1976 Exp[2 Pi I 2/5] + -1976 Exp[2 Pi I 3/5]), "twoM" -> 1|>,
+                <|"e" -> -1482, "twoM" -> 5|>,
+                <|"e" -> (456 + 912 Exp[2 Pi I 2/5] + 912 Exp[2 Pi I 3/5]), "twoM" -> 9|>,
+                <|"e" -> -57, "twoM" -> 13|>,
+                <|"e" -> (38 + 76 Exp[2 Pi I 2/5] + 76 Exp[2 Pi I 3/5]), "twoM" -> 17|>,
+                <|"e" -> 3, "twoM" -> 21|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 3, "twoM" -> -21|>,
+                <|"e" -> (38 + 76 Exp[2 Pi I 2/5] + 76 Exp[2 Pi I 3/5]), "twoM" -> -17|>,
+                <|"e" -> -57, "twoM" -> -13|>,
+                <|"e" -> (456 + 912 Exp[2 Pi I 2/5] + 912 Exp[2 Pi I 3/5]), "twoM" -> -9|>,
+                <|"e" -> -1482, "twoM" -> -5|>,
+                <|"e" -> (-988 + -1976 Exp[2 Pi I 2/5] + -1976 Exp[2 Pi I 3/5]), "twoM" -> -1|>,
+                <|"e" -> -1482, "twoM" -> 3|>,
+                <|"e" -> (456 + 912 Exp[2 Pi I 2/5] + 912 Exp[2 Pi I 3/5]), "twoM" -> 7|>,
+                <|"e" -> -57, "twoM" -> 11|>,
+                <|"e" -> (38 + 76 Exp[2 Pi I 2/5] + 76 Exp[2 Pi I 3/5]), "twoM" -> 15|>,
+                <|"e" -> 3, "twoM" -> 19|>
+              },
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 21,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 15, "twoM" -> -21|>,
+                <|"e" -> 5985, "twoM" -> -13|>,
+                <|"e" -> (336 + 672 Exp[2 Pi I 2/5] + 672 Exp[2 Pi I 3/5]), "twoM" -> -9|>,
+                <|"e" -> 56070, "twoM" -> -5|>,
+                <|"e" -> (-30576 + -61152 Exp[2 Pi I 2/5] + -61152 Exp[2 Pi I 3/5]), "twoM" -> -1|>,
+                <|"e" -> -78190, "twoM" -> 3|>,
+                <|"e" -> (-20112 + -40224 Exp[2 Pi I 2/5] + -40224 Exp[2 Pi I 3/5]), "twoM" -> 7|>,
+                <|"e" -> 23163, "twoM" -> 11|>,
+                <|"e" -> (-336 + -672 Exp[2 Pi I 2/5] + -672 Exp[2 Pi I 3/5]), "twoM" -> 15|>,
+                <|"e" -> 637, "twoM" -> 19|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (462 Exp[2 Pi I/60] + -462 Exp[2 Pi I 5/60] + -924 Exp[2 Pi I 7/60] + -462 Exp[2 Pi I 9/60] + -462 Exp[2 Pi I 11/60] + 924 Exp[2 Pi I 13/60] + 693 Exp[2 Pi I 15/60]),
+                  "twoM" -> -19
+                |>,
+                <|"e" -> (21280 Exp[2 Pi I/12] + -10640 Exp[2 Pi I 3/12]), "twoM" -> -15|>,
+                <|
+                  "e" -> (-9534 Exp[2 Pi I/60] + 9534 Exp[2 Pi I 5/60] + 19068 Exp[2 Pi I 7/60] + 9534 Exp[2 Pi I 9/60] + 9534 Exp[2 Pi I 11/60] + -19068 Exp[2 Pi I 13/60] + -14301 Exp[2 Pi I 15/60]),
+                  "twoM" -> -11
+                |>,
+                <|"e" -> (158880 Exp[2 Pi I/12] + -79440 Exp[2 Pi I 3/12]), "twoM" -> -7|>,
+                <|
+                  "e" -> (-75348 Exp[2 Pi I/60] + 75348 Exp[2 Pi I 5/60] + 150696 Exp[2 Pi I 7/60] + 75348 Exp[2 Pi I 9/60] + 75348 Exp[2 Pi I 11/60] + -150696 Exp[2 Pi I 13/60] + -113022 Exp[2 Pi I 15/60]),
+                  "twoM" -> -3
+                |>,
+                <|"e" -> (-197792 Exp[2 Pi I/12] + 98896 Exp[2 Pi I 3/12]), "twoM" -> 1|>,
+                <|
+                  "e" -> (-17052 Exp[2 Pi I/60] + 17052 Exp[2 Pi I 5/60] + 34104 Exp[2 Pi I 7/60] + 17052 Exp[2 Pi I 9/60] + 17052 Exp[2 Pi I 11/60] + -34104 Exp[2 Pi I 13/60] + -25578 Exp[2 Pi I 15/60]),
+                  "twoM" -> 5
+                |>,
+                <|"e" -> (-19488 Exp[2 Pi I/12] + 9744 Exp[2 Pi I 3/12]), "twoM" -> 9|>,
+                <|
+                  "e" -> (294 Exp[2 Pi I/60] + -294 Exp[2 Pi I 5/60] + -588 Exp[2 Pi I 7/60] + -294 Exp[2 Pi I 9/60] + -294 Exp[2 Pi I 11/60] + 588 Exp[2 Pi I 13/60] + 441 Exp[2 Pi I 15/60]),
+                  "twoM" -> 13
+                |>,
+                <|"e" -> (-8960 Exp[2 Pi I/12] + 4480 Exp[2 Pi I 3/12]), "twoM" -> 17|>,
+                <|
+                  "e" -> (-198 Exp[2 Pi I/60] + 198 Exp[2 Pi I 5/60] + 396 Exp[2 Pi I 7/60] + 198 Exp[2 Pi I 9/60] + 198 Exp[2 Pi I 11/60] + -396 Exp[2 Pi I 13/60] + -297 Exp[2 Pi I 15/60]),
+                  "twoM" -> 21
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (198 Exp[2 Pi I/60] + -198 Exp[2 Pi I 5/60] + -396 Exp[2 Pi I 7/60] + -198 Exp[2 Pi I 9/60] + -198 Exp[2 Pi I 11/60] + 396 Exp[2 Pi I 13/60] + 297 Exp[2 Pi I 15/60]),
+                  "twoM" -> -21
+                |>,
+                <|"e" -> (8960 Exp[2 Pi I/12] + -4480 Exp[2 Pi I 3/12]), "twoM" -> -17|>,
+                <|
+                  "e" -> (-294 Exp[2 Pi I/60] + 294 Exp[2 Pi I 5/60] + 588 Exp[2 Pi I 7/60] + 294 Exp[2 Pi I 9/60] + 294 Exp[2 Pi I 11/60] + -588 Exp[2 Pi I 13/60] + -441 Exp[2 Pi I 15/60]),
+                  "twoM" -> -13
+                |>,
+                <|"e" -> (19488 Exp[2 Pi I/12] + -9744 Exp[2 Pi I 3/12]), "twoM" -> -9|>,
+                <|
+                  "e" -> (17052 Exp[2 Pi I/60] + -17052 Exp[2 Pi I 5/60] + -34104 Exp[2 Pi I 7/60] + -17052 Exp[2 Pi I 9/60] + -17052 Exp[2 Pi I 11/60] + 34104 Exp[2 Pi I 13/60] + 25578 Exp[2 Pi I 15/60]),
+                  "twoM" -> -5
+                |>,
+                <|"e" -> (197792 Exp[2 Pi I/12] + -98896 Exp[2 Pi I 3/12]), "twoM" -> -1|>,
+                <|
+                  "e" -> (75348 Exp[2 Pi I/60] + -75348 Exp[2 Pi I 5/60] + -150696 Exp[2 Pi I 7/60] + -75348 Exp[2 Pi I 9/60] + -75348 Exp[2 Pi I 11/60] + 150696 Exp[2 Pi I 13/60] + 113022 Exp[2 Pi I 15/60]),
+                  "twoM" -> 3
+                |>,
+                <|"e" -> (-158880 Exp[2 Pi I/12] + 79440 Exp[2 Pi I 3/12]), "twoM" -> 7|>,
+                <|
+                  "e" -> (9534 Exp[2 Pi I/60] + -9534 Exp[2 Pi I 5/60] + -19068 Exp[2 Pi I 7/60] + -9534 Exp[2 Pi I 9/60] + -9534 Exp[2 Pi I 11/60] + 19068 Exp[2 Pi I 13/60] + 14301 Exp[2 Pi I 15/60]),
+                  "twoM" -> 11
+                |>,
+                <|"e" -> (-21280 Exp[2 Pi I/12] + 10640 Exp[2 Pi I 3/12]), "twoM" -> 15|>,
+                <|
+                  "e" -> (-462 Exp[2 Pi I/60] + 462 Exp[2 Pi I 5/60] + 924 Exp[2 Pi I 7/60] + 462 Exp[2 Pi I 9/60] + 462 Exp[2 Pi I 11/60] + -924 Exp[2 Pi I 13/60] + -693 Exp[2 Pi I 15/60]),
+                  "twoM" -> 19
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -637, "twoM" -> -19|>,
+                <|"e" -> (336 + 672 Exp[2 Pi I 2/5] + 672 Exp[2 Pi I 3/5]), "twoM" -> -15|>,
+                <|"e" -> -23163, "twoM" -> -11|>,
+                <|"e" -> (20112 + 40224 Exp[2 Pi I 2/5] + 40224 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> 78190, "twoM" -> -3|>,
+                <|"e" -> (30576 + 61152 Exp[2 Pi I 2/5] + 61152 Exp[2 Pi I 3/5]), "twoM" -> 1|>,
+                <|"e" -> -56070, "twoM" -> 5|>,
+                <|"e" -> (-336 + -672 Exp[2 Pi I 2/5] + -672 Exp[2 Pi I 3/5]), "twoM" -> 9|>,
+                <|"e" -> -5985, "twoM" -> 13|>,
+                <|"e" -> -15, "twoM" -> 21|>
+              },
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "twoJ" -> 21,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 13585, "twoM" -> -21|>,
+                <|
+                  "e" -> (-91670 + -183340 Exp[2 Pi I 2/5] + -183340 Exp[2 Pi I 3/5]),
+                  "twoM" -> -17
+                |>,
+                <|"e" -> 195225, "twoM" -> -13|>,
+                <|
+                  "e" -> (1697688 + 3395376 Exp[2 Pi I 2/5] + 3395376 Exp[2 Pi I 3/5]),
+                  "twoM" -> -9
+                |>,
+                <|"e" -> 2012290, "twoM" -> -5|>,
+                <|
+                  "e" -> (-520676 + -1041352 Exp[2 Pi I 2/5] + -1041352 Exp[2 Pi I 3/5]),
+                  "twoM" -> -1
+                |>,
+                <|"e" -> 4660890, "twoM" -> 3|>,
+                <|
+                  "e" -> (-100776 + -201552 Exp[2 Pi I 2/5] + -201552 Exp[2 Pi I 3/5]),
+                  "twoM" -> 7
+                |>,
+                <|"e" -> 77197, "twoM" -> 11|>,
+                <|"e" -> (44042 + 88084 Exp[2 Pi I 2/5] + 88084 Exp[2 Pi I 3/5]), "twoM" -> 15|>,
+                <|"e" -> -3667, "twoM" -> 19|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-258690 Exp[2 Pi I/12] + 129345 Exp[2 Pi I 3/12]), "twoM" -> -19|>,
+                <|
+                  "e" -> (467020 Exp[2 Pi I/60] + -467020 Exp[2 Pi I 5/60] + -934040 Exp[2 Pi I 7/60] + -467020 Exp[2 Pi I 9/60] + -467020 Exp[2 Pi I 11/60] + 934040 Exp[2 Pi I 13/60] + 700530 Exp[2 Pi I 15/60]),
+                  "twoM" -> -15
+                |>,
+                <|"e" -> (18788910 Exp[2 Pi I/12] + -9394455 Exp[2 Pi I 3/12]), "twoM" -> -11|>,
+                <|
+                  "e" -> (9379920 Exp[2 Pi I/60] + -9379920 Exp[2 Pi I 5/60] + -18759840 Exp[2 Pi I 7/60] + -9379920 Exp[2 Pi I 9/60] + -9379920 Exp[2 Pi I 11/60] + 18759840 Exp[2 Pi I 13/60] + 14069880 Exp[2 Pi I 15/60]),
+                  "twoM" -> -7
+                |>,
+                <|"e" -> (-21078980 Exp[2 Pi I/12] + 10539490 Exp[2 Pi I 3/12]), "twoM" -> -3|>,
+                <|
+                  "e" -> (28183688 Exp[2 Pi I/60] + -28183688 Exp[2 Pi I 5/60] + -56367376 Exp[2 Pi I 7/60] + -28183688 Exp[2 Pi I 9/60] + -28183688 Exp[2 Pi I 11/60] + 56367376 Exp[2 Pi I 13/60] + 42275532 Exp[2 Pi I 15/60]),
+                  "twoM" -> 1
+                |>,
+                <|"e" -> (-13352820 Exp[2 Pi I/12] + 6676410 Exp[2 Pi I 3/12]), "twoM" -> 5|>,
+                <|
+                  "e" -> (3715792 Exp[2 Pi I/60] + -3715792 Exp[2 Pi I 5/60] + -7431584 Exp[2 Pi I 7/60] + -3715792 Exp[2 Pi I 9/60] + -3715792 Exp[2 Pi I 11/60] + 7431584 Exp[2 Pi I 13/60] + 5573688 Exp[2 Pi I 15/60]),
+                  "twoM" -> 9
+                |>,
+                <|"e" -> (5635590 Exp[2 Pi I/12] + -2817795 Exp[2 Pi I 3/12]), "twoM" -> 13|>,
+                <|
+                  "e" -> (-13300 Exp[2 Pi I/60] + 13300 Exp[2 Pi I 5/60] + 26600 Exp[2 Pi I 7/60] + 13300 Exp[2 Pi I 9/60] + 13300 Exp[2 Pi I 11/60] + -26600 Exp[2 Pi I 13/60] + -19950 Exp[2 Pi I 15/60]),
+                  "twoM" -> 17
+                |>,
+                <|"e" -> (-20090 Exp[2 Pi I/12] + 10045 Exp[2 Pi I 3/12]), "twoM" -> 21|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (20090 Exp[2 Pi I/12] + -10045 Exp[2 Pi I 3/12]), "twoM" -> -21|>,
+                <|
+                  "e" -> (13300 Exp[2 Pi I/60] + -13300 Exp[2 Pi I 5/60] + -26600 Exp[2 Pi I 7/60] + -13300 Exp[2 Pi I 9/60] + -13300 Exp[2 Pi I 11/60] + 26600 Exp[2 Pi I 13/60] + 19950 Exp[2 Pi I 15/60]),
+                  "twoM" -> -17
+                |>,
+                <|"e" -> (-5635590 Exp[2 Pi I/12] + 2817795 Exp[2 Pi I 3/12]), "twoM" -> -13|>,
+                <|
+                  "e" -> (-3715792 Exp[2 Pi I/60] + 3715792 Exp[2 Pi I 5/60] + 7431584 Exp[2 Pi I 7/60] + 3715792 Exp[2 Pi I 9/60] + 3715792 Exp[2 Pi I 11/60] + -7431584 Exp[2 Pi I 13/60] + -5573688 Exp[2 Pi I 15/60]),
+                  "twoM" -> -9
+                |>,
+                <|"e" -> (13352820 Exp[2 Pi I/12] + -6676410 Exp[2 Pi I 3/12]), "twoM" -> -5|>,
+                <|
+                  "e" -> (-28183688 Exp[2 Pi I/60] + 28183688 Exp[2 Pi I 5/60] + 56367376 Exp[2 Pi I 7/60] + 28183688 Exp[2 Pi I 9/60] + 28183688 Exp[2 Pi I 11/60] + -56367376 Exp[2 Pi I 13/60] + -42275532 Exp[2 Pi I 15/60]),
+                  "twoM" -> -1
+                |>,
+                <|"e" -> (21078980 Exp[2 Pi I/12] + -10539490 Exp[2 Pi I 3/12]), "twoM" -> 3|>,
+                <|
+                  "e" -> (-9379920 Exp[2 Pi I/60] + 9379920 Exp[2 Pi I 5/60] + 18759840 Exp[2 Pi I 7/60] + 9379920 Exp[2 Pi I 9/60] + 9379920 Exp[2 Pi I 11/60] + -18759840 Exp[2 Pi I 13/60] + -14069880 Exp[2 Pi I 15/60]),
+                  "twoM" -> 7
+                |>,
+                <|"e" -> (-18788910 Exp[2 Pi I/12] + 9394455 Exp[2 Pi I 3/12]), "twoM" -> 11|>,
+                <|
+                  "e" -> (-467020 Exp[2 Pi I/60] + 467020 Exp[2 Pi I 5/60] + 934040 Exp[2 Pi I 7/60] + 467020 Exp[2 Pi I 9/60] + 467020 Exp[2 Pi I 11/60] + -934040 Exp[2 Pi I 13/60] + -700530 Exp[2 Pi I 15/60]),
+                  "twoM" -> 15
+                |>,
+                <|"e" -> (258690 Exp[2 Pi I/12] + -129345 Exp[2 Pi I 3/12]), "twoM" -> 19|>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 3667, "twoM" -> -19|>,
+                <|
+                  "e" -> (-44042 + -88084 Exp[2 Pi I 2/5] + -88084 Exp[2 Pi I 3/5]),
+                  "twoM" -> -15
+                |>,
+                <|"e" -> -77197, "twoM" -> -11|>,
+                <|"e" -> (100776 + 201552 Exp[2 Pi I 2/5] + 201552 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> -4660890, "twoM" -> -3|>,
+                <|
+                  "e" -> (520676 + 1041352 Exp[2 Pi I 2/5] + 1041352 Exp[2 Pi I 3/5]),
+                  "twoM" -> 1
+                |>,
+                <|"e" -> -2012290, "twoM" -> 5|>,
+                <|
+                  "e" -> (-1697688 + -3395376 Exp[2 Pi I 2/5] + -3395376 Exp[2 Pi I 3/5]),
+                  "twoM" -> 9
+                |>,
+                <|"e" -> -195225, "twoM" -> 13|>,
+                <|"e" -> (91670 + 183340 Exp[2 Pi I 2/5] + 183340 Exp[2 Pi I 3/5]), "twoM" -> 17|>,
+                <|"e" -> -13585, "twoM" -> 21|>
+              },
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "I5h",
+          "dim" -> 6,
+          "from" -> <|"irrep" -> "I5hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 21,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 45, "twoM" -> -19|>,
+                <|"e" -> 14535, "twoM" -> -11|>,
+                <|"e" -> (720 + 1440 Exp[2 Pi I 2/5] + 1440 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> 104130, "twoM" -> -3|>,
+                <|"e" -> (-48048 + -96096 Exp[2 Pi I 2/5] + -96096 Exp[2 Pi I 3/5]), "twoM" -> 1|>,
+                <|"e" -> -100530, "twoM" -> 5|>,
+                <|"e" -> (-20112 + -40224 Exp[2 Pi I 2/5] + -40224 Exp[2 Pi I 3/5]), "twoM" -> 9|>,
+                <|"e" -> 16545, "twoM" -> 13|>,
+                <|"e" -> (-144 + -288 Exp[2 Pi I 2/5] + -288 Exp[2 Pi I 3/5]), "twoM" -> 17|>,
+                <|"e" -> 91, "twoM" -> 21|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 45, "twoM" -> -21|>,
+                <|"e" -> (660 + 1320 Exp[2 Pi I 2/5] + 1320 Exp[2 Pi I 3/5]), "twoM" -> -17|>,
+                <|"e" -> 38475, "twoM" -> -13|>,
+                <|"e" -> (-10464 + -20928 Exp[2 Pi I 2/5] + -20928 Exp[2 Pi I 3/5]), "twoM" -> -9|>,
+                <|"e" -> 198930, "twoM" -> -5|>,
+                <|
+                  "e" -> (-68952 + -137904 Exp[2 Pi I 2/5] + -137904 Exp[2 Pi I 3/5]),
+                  "twoM" -> -1
+                |>,
+                <|"e" -> -107770, "twoM" -> 3|>,
+                <|"e" -> (10368 + 20736 Exp[2 Pi I 2/5] + 20736 Exp[2 Pi I 3/5]), "twoM" -> 7|>,
+                <|"e" -> -44751, "twoM" -> 11|>,
+                <|"e" -> (804 + 1608 Exp[2 Pi I 2/5] + 1608 Exp[2 Pi I 3/5]), "twoM" -> 15|>,
+                <|"e" -> -3009, "twoM" -> 19|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-1155 Exp[2 Pi I/8] + 1155 Exp[2 Pi I 3/8]), "twoM" -> -19|>,
+                <|
+                  "e" -> (15770 Exp[2 Pi I/40] + 15770 Exp[2 Pi I 3/40] + -7885 Exp[2 Pi I 5/40] + -15770 Exp[2 Pi I 7/40] + 15770 Exp[2 Pi I 9/40] + -7885 Exp[2 Pi I 15/40]),
+                  "twoM" -> -15
+                |>,
+                <|"e" -> (10170 Exp[2 Pi I/8] + -10170 Exp[2 Pi I 3/8]), "twoM" -> -11|>,
+                <|
+                  "e" -> (18120 Exp[2 Pi I/40] + 18120 Exp[2 Pi I 3/40] + -9060 Exp[2 Pi I 5/40] + -18120 Exp[2 Pi I 7/40] + 18120 Exp[2 Pi I 9/40] + -9060 Exp[2 Pi I 15/40]),
+                  "twoM" -> -7
+                |>,
+                <|"e" -> (-54210 Exp[2 Pi I/8] + 54210 Exp[2 Pi I 3/8]), "twoM" -> -3|>,
+                <|
+                  "e" -> (151788 Exp[2 Pi I/40] + 151788 Exp[2 Pi I 3/40] + -75894 Exp[2 Pi I 5/40] + -151788 Exp[2 Pi I 7/40] + 151788 Exp[2 Pi I 9/40] + -75894 Exp[2 Pi I 15/40]),
+                  "twoM" -> 1
+                |>,
+                <|"e" -> (-118440 Exp[2 Pi I/8] + 118440 Exp[2 Pi I 3/8]), "twoM" -> 5|>,
+                <|
+                  "e" -> (-59928 Exp[2 Pi I/40] + -59928 Exp[2 Pi I 3/40] + 29964 Exp[2 Pi I 5/40] + 59928 Exp[2 Pi I 7/40] + -59928 Exp[2 Pi I 9/40] + 29964 Exp[2 Pi I 15/40]),
+                  "twoM" -> 9
+                |>,
+                <|"e" -> (-4995 Exp[2 Pi I/8] + 4995 Exp[2 Pi I 3/8]), "twoM" -> 13|>,
+                <|
+                  "e" -> (2250 Exp[2 Pi I/40] + 2250 Exp[2 Pi I 3/40] + -1125 Exp[2 Pi I 5/40] + -2250 Exp[2 Pi I 7/40] + 2250 Exp[2 Pi I 9/40] + -1125 Exp[2 Pi I 15/40]),
+                  "twoM" -> 17
+                |>,
+                <|"e" -> (-330 Exp[2 Pi I/8] + 330 Exp[2 Pi I 3/8]), "twoM" -> 21|>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-330 Exp[2 Pi I/8] + 330 Exp[2 Pi I 3/8]), "twoM" -> -21|>,
+                <|
+                  "e" -> (2250 Exp[2 Pi I/40] + 2250 Exp[2 Pi I 3/40] + -1125 Exp[2 Pi I 5/40] + -2250 Exp[2 Pi I 7/40] + 2250 Exp[2 Pi I 9/40] + -1125 Exp[2 Pi I 15/40]),
+                  "twoM" -> -17
+                |>,
+                <|"e" -> (-4995 Exp[2 Pi I/8] + 4995 Exp[2 Pi I 3/8]), "twoM" -> -13|>,
+                <|
+                  "e" -> (-59928 Exp[2 Pi I/40] + -59928 Exp[2 Pi I 3/40] + 29964 Exp[2 Pi I 5/40] + 59928 Exp[2 Pi I 7/40] + -59928 Exp[2 Pi I 9/40] + 29964 Exp[2 Pi I 15/40]),
+                  "twoM" -> -9
+                |>,
+                <|"e" -> (-118440 Exp[2 Pi I/8] + 118440 Exp[2 Pi I 3/8]), "twoM" -> -5|>,
+                <|
+                  "e" -> (151788 Exp[2 Pi I/40] + 151788 Exp[2 Pi I 3/40] + -75894 Exp[2 Pi I 5/40] + -151788 Exp[2 Pi I 7/40] + 151788 Exp[2 Pi I 9/40] + -75894 Exp[2 Pi I 15/40]),
+                  "twoM" -> -1
+                |>,
+                <|"e" -> (-54210 Exp[2 Pi I/8] + 54210 Exp[2 Pi I 3/8]), "twoM" -> 3|>,
+                <|
+                  "e" -> (18120 Exp[2 Pi I/40] + 18120 Exp[2 Pi I 3/40] + -9060 Exp[2 Pi I 5/40] + -18120 Exp[2 Pi I 7/40] + 18120 Exp[2 Pi I 9/40] + -9060 Exp[2 Pi I 15/40]),
+                  "twoM" -> 7
+                |>,
+                <|"e" -> (10170 Exp[2 Pi I/8] + -10170 Exp[2 Pi I 3/8]), "twoM" -> 11|>,
+                <|
+                  "e" -> (15770 Exp[2 Pi I/40] + 15770 Exp[2 Pi I 3/40] + -7885 Exp[2 Pi I 5/40] + -15770 Exp[2 Pi I 7/40] + 15770 Exp[2 Pi I 9/40] + -7885 Exp[2 Pi I 15/40]),
+                  "twoM" -> 15
+                |>,
+                <|"e" -> (-1155 Exp[2 Pi I/8] + 1155 Exp[2 Pi I 3/8]), "twoM" -> 19|>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -3009, "twoM" -> -19|>,
+                <|"e" -> (804 + 1608 Exp[2 Pi I 2/5] + 1608 Exp[2 Pi I 3/5]), "twoM" -> -15|>,
+                <|"e" -> -44751, "twoM" -> -11|>,
+                <|"e" -> (10368 + 20736 Exp[2 Pi I 2/5] + 20736 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> -107770, "twoM" -> -3|>,
+                <|
+                  "e" -> (-68952 + -137904 Exp[2 Pi I 2/5] + -137904 Exp[2 Pi I 3/5]),
+                  "twoM" -> 1
+                |>,
+                <|"e" -> 198930, "twoM" -> 5|>,
+                <|"e" -> (-10464 + -20928 Exp[2 Pi I 2/5] + -20928 Exp[2 Pi I 3/5]), "twoM" -> 9|>,
+                <|"e" -> 38475, "twoM" -> 13|>,
+                <|"e" -> (660 + 1320 Exp[2 Pi I 2/5] + 1320 Exp[2 Pi I 3/5]), "twoM" -> 17|>,
+                <|"e" -> 45, "twoM" -> 21|>
+              },
+              "mu" -> 5
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 91, "twoM" -> -21|>,
+                <|"e" -> (-144 + -288 Exp[2 Pi I 2/5] + -288 Exp[2 Pi I 3/5]), "twoM" -> -17|>,
+                <|"e" -> 16545, "twoM" -> -13|>,
+                <|"e" -> (-20112 + -40224 Exp[2 Pi I 2/5] + -40224 Exp[2 Pi I 3/5]), "twoM" -> -9|>,
+                <|"e" -> -100530, "twoM" -> -5|>,
+                <|"e" -> (-48048 + -96096 Exp[2 Pi I 2/5] + -96096 Exp[2 Pi I 3/5]), "twoM" -> -1|>,
+                <|"e" -> 104130, "twoM" -> 3|>,
+                <|"e" -> (720 + 1440 Exp[2 Pi I 2/5] + 1440 Exp[2 Pi I 3/5]), "twoM" -> 7|>,
+                <|"e" -> 14535, "twoM" -> 11|>,
+                <|"e" -> 45, "twoM" -> 19|>
+              },
+              "mu" -> 6
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "I5h",
+          "dim" -> 6,
+          "from" -> <|"irrep" -> "I5hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "twoJ" -> 21,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 9405, "twoM" -> -19|>,
+                <|
+                  "e" -> (-57330 + -114660 Exp[2 Pi I 2/5] + -114660 Exp[2 Pi I 3/5]),
+                  "twoM" -> -15
+                |>,
+                <|"e" -> 113985, "twoM" -> -11|>,
+                <|
+                  "e" -> (838440 + 1676880 Exp[2 Pi I 2/5] + 1676880 Exp[2 Pi I 3/5]),
+                  "twoM" -> -7
+                |>,
+                <|"e" -> 895050, "twoM" -> -3|>,
+                <|
+                  "e" -> (-204204 + -408408 Exp[2 Pi I 2/5] + -408408 Exp[2 Pi I 3/5]),
+                  "twoM" -> 1
+                |>,
+                <|"e" -> 1347930, "twoM" -> 5|>,
+                <|"e" -> (-29784 + -59568 Exp[2 Pi I 2/5] + -59568 Exp[2 Pi I 3/5]), "twoM" -> 9|>,
+                <|"e" -> 18105, "twoM" -> 13|>,
+                <|"e" -> (4302 + 8604 Exp[2 Pi I 2/5] + 8604 Exp[2 Pi I 3/5]), "twoM" -> 17|>,
+                <|"e" -> -91, "twoM" -> 21|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 9405, "twoM" -> -21|>,
+                <|
+                  "e" -> (-34050 + -68100 Exp[2 Pi I 2/5] + -68100 Exp[2 Pi I 3/5]),
+                  "twoM" -> -17
+                |>,
+                <|"e" -> -42255, "twoM" -> -13|>,
+                <|
+                  "e" -> (-490008 + -980016 Exp[2 Pi I 2/5] + -980016 Exp[2 Pi I 3/5]),
+                  "twoM" -> -9
+                |>,
+                <|"e" -> -1765110, "twoM" -> -5|>,
+                <|
+                  "e" -> (792948 + 1585896 Exp[2 Pi I 2/5] + 1585896 Exp[2 Pi I 3/5]),
+                  "twoM" -> -1
+                |>,
+                <|"e" -> -5133830, "twoM" -> 3|>,
+                <|"e" -> (378216 + 756432 Exp[2 Pi I 2/5] + 756432 Exp[2 Pi I 3/5]), "twoM" -> 7|>,
+                <|"e" -> -409479, "twoM" -> 11|>,
+                <|
+                  "e" -> (-95682 + -191364 Exp[2 Pi I 2/5] + -191364 Exp[2 Pi I 3/5]),
+                  "twoM" -> 15
+                |>,
+                <|"e" -> 1749, "twoM" -> 19|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-21126 Exp[2 Pi I/40] + -21126 Exp[2 Pi I 3/40] + 10563 Exp[2 Pi I 5/40] + 21126 Exp[2 Pi I 7/40] + -21126 Exp[2 Pi I 9/40] + 10563 Exp[2 Pi I 15/40]),
+                  "twoM" -> -19
+                |>,
+                <|"e" -> (-67430 Exp[2 Pi I/8] + 67430 Exp[2 Pi I 3/8]), "twoM" -> -15|>,
+                <|
+                  "e" -> (702882 Exp[2 Pi I/40] + 702882 Exp[2 Pi I 3/40] + -351441 Exp[2 Pi I 5/40] + -702882 Exp[2 Pi I 7/40] + 702882 Exp[2 Pi I 9/40] + -351441 Exp[2 Pi I 15/40]),
+                  "twoM" -> -11
+                |>,
+                <|"e" -> (-340680 Exp[2 Pi I/8] + 340680 Exp[2 Pi I 3/8]), "twoM" -> -7|>,
+                <|
+                  "e" -> (177684 Exp[2 Pi I/40] + 177684 Exp[2 Pi I 3/40] + -88842 Exp[2 Pi I 5/40] + -177684 Exp[2 Pi I 7/40] + 177684 Exp[2 Pi I 9/40] + -88842 Exp[2 Pi I 15/40]),
+                  "twoM" -> -3
+                |>,
+                <|"e" -> (1912092 Exp[2 Pi I/8] + -1912092 Exp[2 Pi I 3/8]), "twoM" -> 1|>,
+                <|
+                  "e" -> (766836 Exp[2 Pi I/40] + 766836 Exp[2 Pi I 3/40] + -383418 Exp[2 Pi I 5/40] + -766836 Exp[2 Pi I 7/40] + 766836 Exp[2 Pi I 9/40] + -383418 Exp[2 Pi I 15/40]),
+                  "twoM" -> 5
+                |>,
+                <|"e" -> (775608 Exp[2 Pi I/8] + -775608 Exp[2 Pi I 3/8]), "twoM" -> 9|>,
+                <|
+                  "e" -> (-525582 Exp[2 Pi I/40] + -525582 Exp[2 Pi I 3/40] + 262791 Exp[2 Pi I 5/40] + 525582 Exp[2 Pi I 7/40] + -525582 Exp[2 Pi I 9/40] + 262791 Exp[2 Pi I 15/40]),
+                  "twoM" -> 13
+                |>,
+                <|"e" -> (11610 Exp[2 Pi I/8] + -11610 Exp[2 Pi I 3/8]), "twoM" -> 17|>,
+                <|
+                  "e" -> (2154 Exp[2 Pi I/40] + 2154 Exp[2 Pi I 3/40] + -1077 Exp[2 Pi I 5/40] + -2154 Exp[2 Pi I 7/40] + 2154 Exp[2 Pi I 9/40] + -1077 Exp[2 Pi I 15/40]),
+                  "twoM" -> 21
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (2154 Exp[2 Pi I/40] + 2154 Exp[2 Pi I 3/40] + -1077 Exp[2 Pi I 5/40] + -2154 Exp[2 Pi I 7/40] + 2154 Exp[2 Pi I 9/40] + -1077 Exp[2 Pi I 15/40]),
+                  "twoM" -> -21
+                |>,
+                <|"e" -> (11610 Exp[2 Pi I/8] + -11610 Exp[2 Pi I 3/8]), "twoM" -> -17|>,
+                <|
+                  "e" -> (-525582 Exp[2 Pi I/40] + -525582 Exp[2 Pi I 3/40] + 262791 Exp[2 Pi I 5/40] + 525582 Exp[2 Pi I 7/40] + -525582 Exp[2 Pi I 9/40] + 262791 Exp[2 Pi I 15/40]),
+                  "twoM" -> -13
+                |>,
+                <|"e" -> (775608 Exp[2 Pi I/8] + -775608 Exp[2 Pi I 3/8]), "twoM" -> -9|>,
+                <|
+                  "e" -> (766836 Exp[2 Pi I/40] + 766836 Exp[2 Pi I 3/40] + -383418 Exp[2 Pi I 5/40] + -766836 Exp[2 Pi I 7/40] + 766836 Exp[2 Pi I 9/40] + -383418 Exp[2 Pi I 15/40]),
+                  "twoM" -> -5
+                |>,
+                <|"e" -> (1912092 Exp[2 Pi I/8] + -1912092 Exp[2 Pi I 3/8]), "twoM" -> -1|>,
+                <|
+                  "e" -> (177684 Exp[2 Pi I/40] + 177684 Exp[2 Pi I 3/40] + -88842 Exp[2 Pi I 5/40] + -177684 Exp[2 Pi I 7/40] + 177684 Exp[2 Pi I 9/40] + -88842 Exp[2 Pi I 15/40]),
+                  "twoM" -> 3
+                |>,
+                <|"e" -> (-340680 Exp[2 Pi I/8] + 340680 Exp[2 Pi I 3/8]), "twoM" -> 7|>,
+                <|
+                  "e" -> (702882 Exp[2 Pi I/40] + 702882 Exp[2 Pi I 3/40] + -351441 Exp[2 Pi I 5/40] + -702882 Exp[2 Pi I 7/40] + 702882 Exp[2 Pi I 9/40] + -351441 Exp[2 Pi I 15/40]),
+                  "twoM" -> 11
+                |>,
+                <|"e" -> (-67430 Exp[2 Pi I/8] + 67430 Exp[2 Pi I 3/8]), "twoM" -> 15|>,
+                <|
+                  "e" -> (-21126 Exp[2 Pi I/40] + -21126 Exp[2 Pi I 3/40] + 10563 Exp[2 Pi I 5/40] + 21126 Exp[2 Pi I 7/40] + -21126 Exp[2 Pi I 9/40] + 10563 Exp[2 Pi I 15/40]),
+                  "twoM" -> 19
+                |>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 1749, "twoM" -> -19|>,
+                <|
+                  "e" -> (-95682 + -191364 Exp[2 Pi I 2/5] + -191364 Exp[2 Pi I 3/5]),
+                  "twoM" -> -15
+                |>,
+                <|"e" -> -409479, "twoM" -> -11|>,
+                <|"e" -> (378216 + 756432 Exp[2 Pi I 2/5] + 756432 Exp[2 Pi I 3/5]), "twoM" -> -7|>,
+                <|"e" -> -5133830, "twoM" -> -3|>,
+                <|
+                  "e" -> (792948 + 1585896 Exp[2 Pi I 2/5] + 1585896 Exp[2 Pi I 3/5]),
+                  "twoM" -> 1
+                |>,
+                <|"e" -> -1765110, "twoM" -> 5|>,
+                <|
+                  "e" -> (-490008 + -980016 Exp[2 Pi I 2/5] + -980016 Exp[2 Pi I 3/5]),
+                  "twoM" -> 9
+                |>,
+                <|"e" -> -42255, "twoM" -> 13|>,
+                <|"e" -> (-34050 + -68100 Exp[2 Pi I 2/5] + -68100 Exp[2 Pi I 3/5]), "twoM" -> 17|>,
+                <|"e" -> 9405, "twoM" -> 21|>
+              },
+              "mu" -> 5
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -91, "twoM" -> -21|>,
+                <|"e" -> (4302 + 8604 Exp[2 Pi I 2/5] + 8604 Exp[2 Pi I 3/5]), "twoM" -> -17|>,
+                <|"e" -> 18105, "twoM" -> -13|>,
+                <|"e" -> (-29784 + -59568 Exp[2 Pi I 2/5] + -59568 Exp[2 Pi I 3/5]), "twoM" -> -9|>,
+                <|"e" -> 1347930, "twoM" -> -5|>,
+                <|
+                  "e" -> (-204204 + -408408 Exp[2 Pi I 2/5] + -408408 Exp[2 Pi I 3/5]),
+                  "twoM" -> -1
+                |>,
+                <|"e" -> 895050, "twoM" -> 3|>,
+                <|
+                  "e" -> (838440 + 1676880 Exp[2 Pi I 2/5] + 1676880 Exp[2 Pi I 3/5]),
+                  "twoM" -> 7
+                |>,
+                <|"e" -> 113985, "twoM" -> 11|>,
+                <|
+                  "e" -> (-57330 + -114660 Exp[2 Pi I 2/5] + -114660 Exp[2 Pi I 3/5]),
+                  "twoM" -> 15
+                |>,
+                <|"e" -> 9405, "twoM" -> 19|>
+              },
+              "mu" -> 6
+            |>
+          }
+        |>
+      },
+      "twoJ_max" -> 21,
+      "twoJ_min" -> 1,
+      "vector_count" -> 132
+    |>,
+    "from" -> "double/2Ih#/subduction_basis",
+    "full_set" -> "double/2Ih#/subduction_basis/full_set",
+    "status" -> "split"
+  |>,
   "subduction_corepresentations" -> <|
     "g" -> {
       <|"E1h" -> 1, "E7h" -> 0, "G3h" -> 0, "I5h" -> 0|>,

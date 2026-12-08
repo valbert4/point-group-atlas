@@ -17,8 +17,8 @@ Counts are character sums, and each series reproduces them term by term.  The co
 section 35.2: in a group of magnetic type II they are inherited from the record's Clebsch-Gordan copies of D x D and
 from volume I's time-reversal-adapted bases (route 'copies'), on D(j) from the adapted blocks applied to the unit
 tensor operators (route 'multipoles'), a complex pair Gamma by X + X^dagger and i (X - X^dagger); in magnetic type III
-they are the reduced row echelon basis of the invariants over the real coordinates in key order (route 'solve', the
-invariants found as projections of unit tensors by the average over the group).  Every set of couplings is tested
+they are inherited from the record's Clebsch-Gordan copies of D x D'' and from the bases adapted to the
+representative a (route 'inherited', lc_type3.py, on the bases of bw_bases.py).  Every set of couplings is tested
 exactly: invariant under the generators, Hermitian, independent and as many as the count."""
 import functools
 import os
@@ -1220,9 +1220,10 @@ def param_tensors(F, d, l):
 
 
 def route_solve(G, lv, kind, l, count):
-    """Route 'solve' (magnetic type III): the reduced row echelon basis of the invariant Hermitian tensors over the
-    real coordinates in key order.  The invariants are spanned by the averages over the group of the unit tensors,
-    projected one by one in key order until their span has the dimension that the count gives."""
+    """The reduced row echelon basis of the invariant Hermitian tensors over the real coordinates in key order (the
+    copy rule of magnetic type III before the bases adapted to a; a test of the spans of route 'inherited').  The
+    invariants are spanned by the averages over the group of the unit tensors, projected one by one in key order until
+    their span has the dimension that the count gives."""
     F = G.F
     d = lv.dim
     if count == 0:
@@ -1401,8 +1402,9 @@ def herm_decomposition(G, lv):
             "odd": [{"corepresentation": i, "multiplicity": m} for i, m in odd]}
 
 
-def level_result(G, lv, ident):
-    """The record's entry and vector series of a level and its couplings for the file."""
+def level_result(G, lv, ident, route=None, corep_levels=None):
+    """The record's entry and vector series of a level and its couplings for the file; `route` the inherited copy rule
+    of a group of magnetic type III (lc_type3.Route), with the record's corepresentation levels."""
     F = G.F
     ct = class_table(lv)
     P = G.period()
@@ -1426,7 +1428,7 @@ def level_result(G, lv, ident):
         for l in range(LMAX + 1):
             cnt = counts[kind][l]
             if G.mtype == "III":
-                cps = route_solve(G, lv, kind, l, cnt)
+                cps = route.couplings(lv, kind, l, corep_levels)
             elif lv.info["kind"] == "corep":
                 cps = route_copies(G, lv, kind, l)
             else:
@@ -1436,7 +1438,7 @@ def level_result(G, lv, ident):
             out = []
             for c, cp in enumerate(cps, start=1):
                 item = {"copy": c}
-                for key in ("via", "kappa_op", "kappa_q", "xi", "time_parity"):
+                for key in ("via", "kappa_op", "kappa_q", "unit", "xi", "time_parity"):
                     if key in cp:
                         item[key] = cp[key]
                 item["c"] = tensor_json(lv, l, cp["e"])
@@ -1475,12 +1477,22 @@ def level_result(G, lv, ident):
 def compute(catalogue, stem, rec):
     """(level_couplings for the record, vector_series, the file's content) of a finite record of magnetic or
     magnetic-double."""
-    G = Group(catalogue, stem, rec)
+    route = None
+    if rec["group"]["magnetic_type"] == "III":
+        # the inherited copy rule on the bases adapted to the representative, in the field of those bases
+        from . import bw_bases, lc_type3
+        bw = bw_bases.BW(catalogue, stem, rec)
+        G = bw.G
+        route = lc_type3.Route(bw)
+    else:
+        G = Group(catalogue, stem, rec)
     ident = {k: ident_seq(G, k, FIRST_MAX) for k in KINDS}
     entries, series, files = [], [], []
-    for lv in levels(G):
+    lvs = levels(G)
+    corep_levels = {lv.info["irrep"]: lv for lv in lvs if lv.info["kind"] == "corep"}
+    for lv in lvs:
         lv.law()
-        e, v, f = level_result(G, lv, ident)
+        e, v, f = level_result(G, lv, ident, route, corep_levels)
         entries.append(e)
         series.append(v)
         files.append(f)

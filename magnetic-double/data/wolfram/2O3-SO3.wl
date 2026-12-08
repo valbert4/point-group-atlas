@@ -2904,16 +2904,104 @@ o3md = <|
   },
   "splitting" -> {
     <|
+      "blocks" -> {
+        <|
+          "cases" -> {<|"N" -> 1, "condition" -> "always", "diagonal" -> 1|>},
+          "copy" -> 1,
+          "corepresentation" -> "Dhalf",
+          "index" -> "j"
+        |>
+      },
       "index" -> "j",
       "irrep" -> "Dhalfg",
       "terms" -> {<|"corepresentation" -> "Dhalf", "index" -> "j", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "cases" -> {<|"N" -> 1, "condition" -> "always", "diagonal" -> Exp[2 Pi I/4]|>},
+          "copy" -> 1,
+          "corepresentation" -> "Dhalf",
+          "index" -> "j"
+        |>
+      },
       "index" -> "j",
       "irrep" -> "Dhalfu",
       "terms" -> {<|"corepresentation" -> "Dhalf", "index" -> "j", "multiplicity" -> 1|>}
     |>
   },
+  "subduction_basis" -> <|
+    "enumerated" -> <|
+      "block_count" -> 4,
+      "blocks" -> {
+        <|
+          "corepresentation" -> "Dhalf",
+          "dim" -> 2,
+          "from" -> <|"index" -> "1/2", "irrep" -> "Dhalfg", "kappa" -> 1|>,
+          "index" -> "1/2",
+          "kappa" -> 1,
+          "twoJ" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "twoM" -> 1|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> -1|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "corepresentation" -> "Dhalf",
+          "dim" -> 4,
+          "from" -> <|"index" -> "3/2", "irrep" -> "Dhalfg", "kappa" -> 1|>,
+          "index" -> "3/2",
+          "kappa" -> 1,
+          "twoJ" -> 3,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "twoM" -> 3|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> 1|>}, "mu" -> 2|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> -1|>}, "mu" -> 3|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> -3|>}, "mu" -> 4|>
+          }
+        |>,
+        <|
+          "corepresentation" -> "Dhalf",
+          "dim" -> 6,
+          "from" -> <|"index" -> "5/2", "irrep" -> "Dhalfg", "kappa" -> 1|>,
+          "index" -> "5/2",
+          "kappa" -> 1,
+          "twoJ" -> 5,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "twoM" -> 5|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> 3|>}, "mu" -> 2|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> 1|>}, "mu" -> 3|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> -1|>}, "mu" -> 4|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> -3|>}, "mu" -> 5|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> -5|>}, "mu" -> 6|>
+          }
+        |>,
+        <|
+          "corepresentation" -> "Dhalf",
+          "dim" -> 8,
+          "from" -> <|"index" -> "7/2", "irrep" -> "Dhalfg", "kappa" -> 1|>,
+          "index" -> "7/2",
+          "kappa" -> 1,
+          "twoJ" -> 7,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "twoM" -> 7|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> 5|>}, "mu" -> 2|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> 3|>}, "mu" -> 3|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> 1|>}, "mu" -> 4|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> -1|>}, "mu" -> 5|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> -3|>}, "mu" -> 6|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> -5|>}, "mu" -> 7|>,
+            <|"components" -> {<|"e" -> 1, "twoM" -> -7|>}, "mu" -> 8|>
+          }
+        |>
+      },
+      "twoJ_max" -> 7,
+      "twoJ_min" -> 1,
+      "vector_count" -> 20
+    |>,
+    "from" -> "double/Pinminus3#/subduction_basis",
+    "status" -> "split"
+  |>,
   "subduction_corepresentations" -> <|
     "g" -> {
       {<|"corepresentation" -> "Dhalf", "index" -> (1/2), "multiplicity" -> 1|>},

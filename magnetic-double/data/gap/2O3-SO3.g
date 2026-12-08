@@ -2924,6 +2924,14 @@ o3md := rec(
   ],
   ("splitting") := [
     rec(
+      ("blocks") := [
+        rec(
+          ("cases") := [ rec( ("N") := 1, ("condition") := "always", ("diagonal") := 1 ) ],
+          ("copy") := 1,
+          ("corepresentation") := "Dhalf",
+          ("index") := "j"
+        )
+      ],
       ("index") := "j",
       ("irrep") := "Dhalfg",
       ("terms") := [
@@ -2931,6 +2939,14 @@ o3md := rec(
       ]
     ),
     rec(
+      ("blocks") := [
+        rec(
+          ("cases") := [ rec( ("N") := 1, ("condition") := "always", ("diagonal") := E(4) ) ],
+          ("copy") := 1,
+          ("corepresentation") := "Dhalf",
+          ("index") := "j"
+        )
+      ],
       ("index") := "j",
       ("irrep") := "Dhalfu",
       ("terms") := [
@@ -2938,6 +2954,78 @@ o3md := rec(
       ]
     )
   ],
+  ("subduction_basis") := rec(
+    ("enumerated") := rec(
+      ("block_count") := 4,
+      ("blocks") := [
+        rec(
+          ("corepresentation") := "Dhalf",
+          ("dim") := 2,
+          ("from") := rec( ("index") := "1/2", ("irrep") := "Dhalfg", ("kappa") := 1 ),
+          ("index") := "1/2",
+          ("kappa") := 1,
+          ("twoJ") := 1,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := 1 ) ], ("mu") := 1 ),
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := -1 ) ], ("mu") := 2 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "Dhalf",
+          ("dim") := 4,
+          ("from") := rec( ("index") := "3/2", ("irrep") := "Dhalfg", ("kappa") := 1 ),
+          ("index") := "3/2",
+          ("kappa") := 1,
+          ("twoJ") := 3,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := 3 ) ], ("mu") := 1 ),
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := 1 ) ], ("mu") := 2 ),
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := -1 ) ], ("mu") := 3 ),
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := -3 ) ], ("mu") := 4 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "Dhalf",
+          ("dim") := 6,
+          ("from") := rec( ("index") := "5/2", ("irrep") := "Dhalfg", ("kappa") := 1 ),
+          ("index") := "5/2",
+          ("kappa") := 1,
+          ("twoJ") := 5,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := 5 ) ], ("mu") := 1 ),
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := 3 ) ], ("mu") := 2 ),
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := 1 ) ], ("mu") := 3 ),
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := -1 ) ], ("mu") := 4 ),
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := -3 ) ], ("mu") := 5 ),
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := -5 ) ], ("mu") := 6 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "Dhalf",
+          ("dim") := 8,
+          ("from") := rec( ("index") := "7/2", ("irrep") := "Dhalfg", ("kappa") := 1 ),
+          ("index") := "7/2",
+          ("kappa") := 1,
+          ("twoJ") := 7,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := 7 ) ], ("mu") := 1 ),
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := 5 ) ], ("mu") := 2 ),
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := 3 ) ], ("mu") := 3 ),
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := 1 ) ], ("mu") := 4 ),
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := -1 ) ], ("mu") := 5 ),
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := -3 ) ], ("mu") := 6 ),
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := -5 ) ], ("mu") := 7 ),
+            rec( ("components") := [ rec( ("e") := 1, ("twoM") := -7 ) ], ("mu") := 8 )
+          ]
+        )
+      ],
+      ("twoJ_max") := 7,
+      ("twoJ_min") := 1,
+      ("vector_count") := 20
+    ),
+    ("from") := "double/Pinminus3#/subduction_basis",
+    ("status") := "split"
+  ),
   ("subduction_corepresentations") := rec(
     ("g") := [
       [

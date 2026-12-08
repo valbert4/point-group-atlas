@@ -18,6 +18,7 @@ from .. import names
 from . import double_continuous as DCN
 from . import hasse
 from . import latex as L
+from . import bw_bases as BB
 from . import magnetic_continuous as MC
 from . import magnetic_double_latex as MDL
 from . import magnetic_latex as ML
@@ -993,7 +994,7 @@ PARTS = (
                          ("fusion", section_fusion), ("clebsch_gordan", section_clebsch_gordan))),
     ("Subgroups", (("subgroups", section_subgroups), ("subduction", section_splitting),
                    ("level_operators", section_level_operators))),
-    ("Angular momentum", (("subduction_parent", section_subduction_parent),)),
+    ("Angular momentum", (("subduction_parent", section_subduction_parent), ("bases", BB.section_bases))),
     ("Spinors and tensors", (("level_couplings", section_level_couplings),)),
 )
 

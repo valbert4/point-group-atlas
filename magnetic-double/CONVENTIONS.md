@@ -264,6 +264,29 @@ section 23.2. Its name is $`\Lambda`$ in case (a), $`\Lambda\Lambda`$ in case (b
 by its partner, such as $`{}^1\mathrm{\scriptsize G}_{3/2}\,{}^2\mathrm{\scriptsize G}_{3/2}`$. The dimension of a corepresentation is the sum of
 those of its irreps.
 
+### 42.4 Bases
+
+The bases of a preimage of magnetic type III at half-integer $`J`$ are blocks of kets of $`D^{(J,+)}`$
+(section 26.2), each a copy of a spinor corepresentation $`\mathcal{D}`$ as in section 32.4. In the partner law the
+first $`d_{\Lambda}`$ kets obey the matrices of $`\mathsf{2H}`$. The antiunitary element of label
+$`\mathsfit{x}^{-1}`$ (section 40.2), with $`\mathsfit{x}`$ the label of the representative, acts by $`U^{*}`$, where
+$`\mathcal{D}(\mathsfit{a}) = U K`$ (section 46). This element is $`\bar{\mathsfit{E}}\mathsfit{a}^{-1}`$, so
+$`\mathsfit{a}^{-1}`$ acts by $`-U^{*}`$. In magnetic type II the rule is that of section 26.1.
+
+The copies are those of the bases of $`\mathsf{2G}`$ (section 26), split by the matrices of section 44.1. A copy of a
+spinor corepresentation of $`\mathsf{2G1'}`$ is a block of a pseudoreal irrep or the pair of blocks $`\kappa`$ and
+$`\kappa + 1`$ of a real irrep. For a complex pair it is the two blocks at the same $`J`$ and $`\kappa`$. A
+corepresentation can occur twice in one splitting (39 entries). Its two copies are then the reduced row echelon basis
+over $`\mathbb{R}`$ of the allowed columns 1, by rows in their real and imaginary parts, made orthogonal and each in the
+phase form. The signs, the scale of the vectors, the order of the copies and the field `subduction_basis` are those
+of section 32.4, with `twoJ` and `twoM` for `J` and `m`. The two copies of one block keep their order. Its
+`enumerated` holds the copies for $`2J \le 21`$ (`twoJ_min` and `twoJ_max`), and its `full_set` points to the files of
+$`\mathsf{2G}`$ for $`2J \le 121`$. A document's table of these bases stops at $`2J = 11`$.
+
+Continuous groups. The blocks of a continuous preimage are those of section 29.4 of $`\mathsf{2G}`$, each split by the
+matrix of `splitting` at the index of its family (section 49.4). Its `enumerated` holds the copies for $`2J \le 7`$,
+the cap of section 49.7.
+
 ## 43. The corepresentation table
 
 The character of a spinor corepresentation is the trace of its matrices on $`\mathsf{2H}`$, as in section 33. Its columns
@@ -284,6 +307,9 @@ $`\mathsf{2G1'}`$ are those of section 42.1: a pseudoreal spinor irrep of $`\mat
 complex pair. The field `splitting` has one entry for each of them, a pair under its first irrep, with `irrep` and
 `terms` as in section 33.1. A spinor corepresentation of $`\mathsf{2G1'}`$ splits in the group exactly when the
 multiplicities of its terms sum to more than 1.
+
+Each entry of `splitting` also has `blocks`, the splitting matrices of the spinor corepresentation of
+$`\mathsf{2G1'}`$ on its copy (section 42.4), stored and scaled as in section 33.1.
 
 ### 44.2 Subduction from the parent
 
@@ -318,7 +344,9 @@ restrictions of $`D^{(J,p)}`$ of the parent with $`p = +1`$ and $`J = 1/2`$ or $
 of these restrictions as in section 41.1. The element $`\bar{\mathsfit{E}}`$ acts as $`+1`$ on the operators on a
 spinor level, so they form a representation of $`\mathsf{M}`$ (section 45.1). In magnetic type II time reversal
 squares to $`-1`$ on a spinor level. A copy in the operators of section 35.2 thus has the time parity opposite to its
-sign under the exchange of the two factors, and the even operators are those of the antisymmetrized square.
+sign under the exchange of the two factors, and the even operators are those of the antisymmetrized square. In magnetic
+type III the couplings of a spinor level follow section 35.2, with the spinor products of section 46 and the vector
+bases of section 32.4.
 
 The field `level_couplings` of a preimage lists the spinor corepresentations in the order of `corepresentations`,
 then the restrictions `"D(1/2)"` and `"D(3/2)"`, and names the file `data/level_couplings/<2M>.json.gz`. Its other
@@ -503,7 +531,8 @@ number. The field `symmetrized_powers` gives the squares in the corepresentation
 the spinor corepresentations. In $`\mathsf{SU(2)1'}`$, $`\mathsf{Pin^{-}(3)1'}`$ and
 $`\mathsf{Pin^{-}(3)}(\mathsf{SU(2)})`$ the terms have `index_range`, and `cubes` lists the cubes for $`J \le 7/2`$. The
 field `splitting` (magnetic type III) gives the restriction of the families of spinor corepresentations of
-$`\mathsf{2G1'}`$, as in section 44.1. The field `level_operators` (magnetic type III) gives the operators of section 45.1
+$`\mathsf{2G1'}`$, as in section 44.1. Its `blocks` hold the splitting matrices by cases, as in section 37.4, with the
+conditions on $`n - \tfrac{1}{2}`$ at a half-integer index, such as `"n - 1/2 even"`. The field `level_operators` (magnetic type III) gives the operators of section 45.1
 for the families of spinor corepresentations, as in section 37.4. The field `subduction_corepresentations` lists in `g`
 and `u` the terms for each half-integer $`J`$ up to `twoJ_max` over 2. Its `rule` states them for every half-integer $`J`$, with the pairs of
 case (c) of the rule of $`\mathsf{2H}`$ joined.
@@ -552,7 +581,8 @@ section 49.2 and, in an axial group, the restrictions `"D(1/2)"` and `"D(3/2)"` 
 their kets as in section 41.1. In $`\mathsf{SU(2)1'}`$, $`\mathsf{Pin^{-}(3)1'}`$ and $`\mathsf{Pin^{-}(3)}(\mathsf{SU(2)})`$
 these restrictions are members of the family, and the record holds the members of $`J \le 7/2`$. In these records the
 index of the family has the symbol `j`, so the bounds of section 37.8 read `"K <= 2j"` and `"K > 2j"`. The index of
-a spinor member is a half-integer, such as `"7/2"`.
+a spinor member is a half-integer, such as `"7/2"`. In magnetic type III a copy in the operators of a member of an axial group
+comes from the spinor family laws of section 49.5.
 
 The records of the double point groups give a spinor family no alias. The `alias` of a spinor member is thus
 `"Omega = 3/2"` in an axial group and `"J = 3/2"` in a spherical one, with its index. A member of dimension 1 takes
@@ -591,6 +621,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`(0, 0, 1)`$ | a direction (an axis or the normal of a mirror) as a triple of numbers, such as $`(0, 0, 1)`$ for $`z`$ | 4 |
 | $`\left(\begin{smallmatrix} 0 & -1 \\ 1 & 0 \end{smallmatrix}\right)`$ | a matrix, in parentheses: in script size in tables and in the prose, in text size in displays | 0.1 |
 | $`[\mathcal{D}^{2}]`$ | the symmetrized square of a corepresentation $`\mathcal{D}`$, with $`[\mathcal{D}^{3}]`$ its symmetrized cube | 45 |
+| $`\lvert x\rvert`$ | the absolute value of $`x`$, or the order $`\lvert \mathsf{G}\rvert`$ of a group $`\mathsf{G}`$ | 0.1 |
 | $`\{ \}`$ | braces: a set, or the antisymmetric part of a square $`\Gamma \otimes \Gamma`$ | 0.1 |
 | $`\{\mathcal{D}^{2}\}`$ | the antisymmetrized square of a corepresentation $`\mathcal{D}`$ | 45 |
 | $`\lvert {\mu_1}\,{\mu_2}\rangle`$ | the product $`\bigl\lvert{}^{\Gamma_1}_{\,\mu_1}\bigr\rangle\bigl\lvert{}^{\Gamma_2}_{\,\mu_2}\bigr\rangle`$ of two partners, or $`\bigl\lvert{}^{J_1}_{\,m_1}\bigr\rangle\bigl\lvert{}^{J_2}_{\,m_2}\bigr\rangle`$ of two kets | 0.1 |
@@ -610,6 +641,7 @@ This index lists the common notation of the documents and selected symbols of th
 | Bilbao | the symbol of an irrep in the double point group tables of [EBW+17] (`bilbao`) | 0.1 |
 | $`C`$ | the block of Clebsch–Gordan coefficients of a coupling, $`C = \mathcal{E}/\sqrt{\mathcal{N}}`$ | 10 |
 | $`\mathsfit{C_2'}`$ | a binary rotation about a horizontal axis: $`\mathsfit{C_2'}`$ in the class of $`\mathsfit{C_{2x}}`$, $`\mathsfit{C_2''}`$ in the other | 5 |
+| case | a kind of block of the symmetry-adapted bases, by the condition that gives it | 0.1 |
 | case | the case (a), (b) or (c) of an irrep or of a corepresentation | 42.1 |
 | centralizer | the centralizer of a subgroup in the group, by its class | 48 |
 | $`\chi_{\Gamma}(\mathsfit{g})`$ | the character of the irrep $`\Gamma`$ at the element $`\mathsfit{g}`$ | 6 |
@@ -629,7 +661,7 @@ This index lists the common notation of the documents and selected symbols of th
 | corep | a corepresentation, named by its irreps, or the one that contains an irrep | 42.3 |
 | cross. sym., cross. anti. | symmetric and antisymmetric under the crossing: the rule that distinguishes two copies of an irrep or of a corepresentation in a product | 0.1 |
 | $`\mathsf{C_{s}}`$ | the group of one mirror | 2 |
-| $`\mathcal{D}`$ | a corepresentation, in the order of operators | 42.2 |
+| $`\mathcal{D}`$ | a corepresentation, in the order of operators, with $`\mathcal{D}'`$ its conjugate | 42.2 |
 | $`D^{(J)}`$ | the irrep of $`\mathsf{SU(2)}`$ of angular momentum $`J`$, integer or half-integer | 25.1 |
 | $`D^{\Gamma}(\mathsfit{g})`$ | the matrix of the irrep $`\Gamma`$ at the element $`\mathsfit{g}`$ | 9 |
 | $`D^{(J,p)}`$ | the irrep of $`\mathsf{Pin^{-}(3)}`$ of angular momentum $`J`$ and parity $`p`$, pulled back from $`\mathsf{O(3)}`$ at integer $`J`$ | 25.1 |
@@ -650,11 +682,14 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathrm{e}`$ | the base of the natural logarithm | 0.1 |
 | $`\mathrm{\scriptsize E}_{1/2}`$ | a two-dimensional spinor irrep, with $`{}^1\mathrm{\scriptsize E}_{J}`$ and $`{}^2\mathrm{\scriptsize E}_{J}`$ the one-dimensional spinor irreps of a complex-conjugate pair | 42.3 |
 | element | the element of a component at its angle | 0.1 |
+| $`e_m`$ | the coefficient of the ket $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$ in a basis vector, its amplitude being $`e_m\sqrt{F_m/\mathrm{tot}}`$ | 14 |
 | ET | the couplings of a level to an electric toroidal quantity at the ranks 0 to 4, by their number | 45.2 |
 | even, odd | the least rank at which a quantity even or odd under time reversal splits a level | 45.2 |
 | exch. sym., exch. anti. | symmetric and antisymmetric under the exchange of the two factors: the rule that distinguishes two copies of an irrep or of a corepresentation in a square | 0.1 |
 | $`F`$ | the exact rotation of the field `frame`, which carries the elements of the record of $`\mathsf{H}`$ to their images in $`\mathsf{G}`$ | 40.4 |
 | family | a family of irreps | 0.1 |
+| $`F_m`$ | the weight $`(J + m)!\,(J - m)!`$ of the ket $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$ | 14 |
+| from | the block of $`\mathsf{G}`$ that a copy of a corepresentation comes from, by its irrep and its copy index | 42.4 |
 | $`\mathsf{G}`$ | a group of this catalogue (a document names its own group) | 0.1 |
 | $`\mathrm{\scriptsize G}`$ | a four-dimensional irrep | 6 |
 | $`\mathsfit{g}`$ | an element of the group | 0.1 |
@@ -726,9 +761,11 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\psi`$ | the variable of the characters on an arc of the class space, half the angle $`\omega`$ of the lift | 49.2 |
 | $`\mathsf{Q_{\mathnormal{n}}}`$ | the generalized quaternion group of order $`n`$ | 2 |
 | $`\mathsf{QD_{\mathnormal{n}}}`$ | the quasidihedral group of order $`n`$ | 2 |
+| $`q_m`$ | the integer coefficients of a vector stored with a common factor | 14 |
 | $`\mathbb{R}`$ | the real numbers | 0.1 |
 | reality | the reality of an irrep: real, pseudoreal or complex | 0.1 |
 | rule | the number of couplings of each member of a family to a quantity of a kind at every index and rank, by its conditions | 49.7 |
+| $`S`$ | an intertwiner: from a parent block to an irrep of a derived record, or the splitting matrix of a corepresentation of $`\mathsf{G1'}`$ into the copies of the terms of its restriction | 14 |
 | $`\mathsf{S_{2\mathnormal{N}}}`$ | the cyclic group generated by the rotoreflection $`\mathsfit{\sigma_h} \mathsfit{R_z}(\pi/N)`$ | 3 |
 | $`\mathsfit{\sigma}`$ | a mirror of $`\mathsf{I_{h}}`$, of the class $`\mathsfit{15\sigma}`$ | 5 |
 | $`\sigma_{x}`$ | the Pauli matrices $`\sigma_x`$, $`\sigma_y`$, $`\sigma_z`$ | 40.1 |
@@ -753,9 +790,12 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsf{T_{h}}`$ | $`\mathsf{T}`$ with the inversion | 3 |
 | $`\theta`$ | the sign of an element of the parent: $`+1`$ when it is unitary, $`-1`$ when it is antiunitary | 40.1 |
 | $`\varTheta`$ | time reversal | 40.1 |
+| $`\mathrm{tot}`$ | the normalization $`\sum_m \lvert e_m\rvert^2 F_m`$ of a basis vector | 14 |
 | type | the magnetic type of a subgroup, I, II or III | 48 |
+| $`U`$ | the unitary part of the matrix of the representative in a corepresentation, $`\mathcal{D}(\mathsfit{a}) = UK`$, with $`U_1`$ and $`U_2`$ those of two factors | 46 |
 | $`U(\mathsfit{g})`$ | the canonical lift of the element $`\mathsfit{g}`$ of a point group to $`\mathsf{SU(2)}`$, the lift of its rotation part of nonnegative scalar part, with $`U`$, $`V`$ elements of $`\mathsf{SU(2)}`$ | 21.1 |
 | $`\mathbf{v}`$ | the axis of an element, or the normal of its mirror | 4 |
+| vector | a symmetry-adapted vector | 0.1 |
 | $`x, y, z`$ | the coordinates of a point and the coordinate axes, or the variables of the polynomials | 4 |
 | $`\mathsf{Z_{\mathnormal{n}}}`$ | the cyclic group of order $`n`$ | 2 |
 | $`\zeta_{n}`$ | the root of unity $`\mathrm{e}^{2\pi\mathrm{i}/n}`$ | 0.1 |

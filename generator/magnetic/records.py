@@ -7,7 +7,8 @@ A record of magnetic type III, <G>-<H>, stores what no record of the point group
 magnetic symbols, magnetic type, character, normalizer and centralizer, its four images with their
 frames, the representative a, the frame of the copy of H in G, the case, indicator, partner and N
 of each corepresentation, the merged classes and the constituents of its corepresentation table,
-the splitting table from G1', the operators inside each level of dimension 2 or more, the magnetic
+the splitting table from G1' with its splitting matrices, the symmetry-adapted bases adapted to a
+(bw_bases.py), the operators inside each level of dimension 2 or more, the magnetic
 type, symbol, record and unitary half of each node of its subgroup lattice, the tensor properties odd under time reversal and the invariants in two
 vectors.  It names every other value by a pointer into the records of G, of H and of its images.
 A record of magnetic type II, <G>-1p, stores its symbols, normalizer, centralizer, images, the
@@ -26,6 +27,7 @@ import os
 from .. import names, serialize
 from . import CATALOGUE, pointer
 from . import abstract as AB
+from . import bw_bases as BWB
 from . import clebsch_gordan as CGM
 from . import continuous as CO
 from . import coreps as CR
@@ -223,6 +225,9 @@ def record(stem):
                                       for k, s in img.items()}}
     doc["subgroup_lattice"] = LA.subgroup_lattice(M)
     doc["invariants"] = invariants(M, img)
+    if not M.grey:
+        # the bases adapted to the representative (section 32.4): splitting[].blocks and subduction_basis
+        BWB.add_to_record(CATALOGUE, stem, doc)
     # the couplings of the levels (section 35.2): level_couplings and vector_series, and the record's file of tensors
     LC.add_to_record(CATALOGUE, stem, doc)
     # the values of the invariants in two vectors that a record of volume I it names holds, by pointer (section 35.1)

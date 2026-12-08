@@ -1128,6 +1128,77 @@
         "additionalProperties": false,
         "description": "See CONVENTIONS.md section 44.1.",
         "properties": {
+          "blocks": {
+            "description": "See CONVENTIONS.md section 44.1.",
+            "items": {
+              "additionalProperties": false,
+              "description": "See CONVENTIONS.md section 44.1.",
+              "properties": {
+                "N": {
+                  "$ref": "#/$defs/exact",
+                  "description": "See CONVENTIONS.md section 44.1."
+                },
+                "copy": {
+                  "description": "See CONVENTIONS.md section 44.1.",
+                  "type": "integer"
+                },
+                "corepresentation": {
+                  "description": "See CONVENTIONS.md section 44.1.",
+                  "type": "string"
+                },
+                "partners": {
+                  "description": "See CONVENTIONS.md section 44.1.",
+                  "items": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 44.1.",
+                    "properties": {
+                      "mu": {
+                        "description": "See CONVENTIONS.md section 44.1.",
+                        "type": "integer"
+                      },
+                      "terms": {
+                        "description": "See CONVENTIONS.md section 44.1.",
+                        "items": {
+                          "additionalProperties": false,
+                          "description": "See CONVENTIONS.md section 44.1.",
+                          "properties": {
+                            "e": {
+                              "$ref": "#/$defs/exact",
+                              "description": "See CONVENTIONS.md section 44.1."
+                            },
+                            "i": {
+                              "description": "See CONVENTIONS.md section 44.1.",
+                              "type": "integer"
+                            }
+                          },
+                          "required": [
+                            "e",
+                            "i"
+                          ],
+                          "type": "object"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "required": [
+                      "mu",
+                      "terms"
+                    ],
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              },
+              "required": [
+                "N",
+                "copy",
+                "corepresentation",
+                "partners"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          },
           "irrep": {
             "description": "See CONVENTIONS.md section 44.1.",
             "type": "string"
@@ -1157,12 +1228,174 @@
           }
         },
         "required": [
+          "blocks",
           "irrep",
           "terms"
         ],
         "type": "object"
       },
       "type": "array"
+    },
+    "subduction_basis": {
+      "additionalProperties": false,
+      "description": "See CONVENTIONS.md section 42.4.",
+      "properties": {
+        "enumerated": {
+          "additionalProperties": false,
+          "description": "See CONVENTIONS.md section 42.4.",
+          "properties": {
+            "block_count": {
+              "description": "See CONVENTIONS.md section 42.4.",
+              "type": "integer"
+            },
+            "blocks": {
+              "description": "See CONVENTIONS.md section 42.4.",
+              "items": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 42.4.",
+                "properties": {
+                  "corepresentation": {
+                    "description": "See CONVENTIONS.md section 42.4.",
+                    "type": "string"
+                  },
+                  "dim": {
+                    "description": "See CONVENTIONS.md section 42.4.",
+                    "type": "integer"
+                  },
+                  "from": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 42.4.",
+                    "properties": {
+                      "irrep": {
+                        "description": "See CONVENTIONS.md section 42.4.",
+                        "type": "string"
+                      },
+                      "kappa": {
+                        "description": "See CONVENTIONS.md section 42.4.",
+                        "type": "integer"
+                      }
+                    },
+                    "required": [
+                      "irrep",
+                      "kappa"
+                    ],
+                    "type": "object"
+                  },
+                  "kappa": {
+                    "description": "See CONVENTIONS.md section 42.4.",
+                    "type": "integer"
+                  },
+                  "twoJ": {
+                    "description": "See CONVENTIONS.md section 42.4.",
+                    "type": "integer"
+                  },
+                  "vectors": {
+                    "description": "See CONVENTIONS.md section 42.4.",
+                    "items": {
+                      "additionalProperties": false,
+                      "description": "See CONVENTIONS.md section 42.4.",
+                      "properties": {
+                        "components": {
+                          "description": "See CONVENTIONS.md section 42.4.",
+                          "items": {
+                            "additionalProperties": false,
+                            "description": "See CONVENTIONS.md section 42.4.",
+                            "properties": {
+                              "e": {
+                                "$ref": "#/$defs/exact",
+                                "description": "See CONVENTIONS.md section 42.4."
+                              },
+                              "q": {
+                                "description": "See CONVENTIONS.md section 42.4.",
+                                "items": {
+                                  "description": "See CONVENTIONS.md section 42.4.",
+                                  "type": "integer"
+                                },
+                                "type": "array"
+                              },
+                              "twoM": {
+                                "description": "See CONVENTIONS.md section 42.4.",
+                                "type": "integer"
+                              }
+                            },
+                            "required": [
+                              "twoM"
+                            ],
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "factor": {
+                          "$ref": "#/$defs/exact",
+                          "description": "See CONVENTIONS.md section 42.4."
+                        },
+                        "mu": {
+                          "description": "See CONVENTIONS.md section 42.4.",
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "components",
+                        "mu"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "corepresentation",
+                  "dim",
+                  "from",
+                  "kappa",
+                  "twoJ",
+                  "vectors"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "twoJ_max": {
+              "description": "See CONVENTIONS.md section 42.4.",
+              "type": "integer"
+            },
+            "twoJ_min": {
+              "description": "See CONVENTIONS.md section 42.4.",
+              "type": "integer"
+            },
+            "vector_count": {
+              "description": "See CONVENTIONS.md section 42.4.",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "block_count",
+            "blocks",
+            "twoJ_max",
+            "twoJ_min",
+            "vector_count"
+          ],
+          "type": "object"
+        },
+        "from": {
+          "description": "See CONVENTIONS.md section 42.4.",
+          "type": "string"
+        },
+        "full_set": {
+          "description": "See CONVENTIONS.md section 42.4.",
+          "type": "string"
+        },
+        "status": {
+          "description": "See CONVENTIONS.md section 42.4.",
+          "type": "string"
+        }
+      },
+      "required": [
+        "enumerated",
+        "from",
+        "status"
+      ],
+      "type": "object"
     },
     "subduction_corepresentations": {
       "additionalProperties": false,

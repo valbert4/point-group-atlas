@@ -226,7 +226,7 @@ The field \texttt{magnetic\symbol{95}type} is III, so $\grp{2C_{10v}}(\grp{C_{5v
 \section{Symmetry operations}\label{s:elements}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.21}{21}, \href{../../../double/CONVENTIONS.pdf\#conv.22}{22}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.30.1}{30.1} and \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2}.
 \leavevmode\label{n:constant.golden}\label{n:constant.root}\label{n:index.root.order}Exact values are rationals, square roots, cosines and sines of rational multiples of $\pi$, and the constants
-\begin{equation}\label{e:constants}\goldenratio = \tfrac{1}{2}\bigl(1+\sqrt{5}\bigr),\qquad \rootunity{n} = \expe^{2\pi\iunit/n}\quad(n = 5, 20),\end{equation}
+\begin{equation}\label{e:constants}\goldenratio = \tfrac{1}{2}\bigl(1+\sqrt{5}\bigr),\qquad \rootunity{n} = \expe^{2\pi\iunit/n}\quad(n = 5, 8, 20),\end{equation}
 where $\iunit$ is the imaginary unit and $\expe$ is the base of the natural logarithm.
 \leavevmode\label{n:element.label}\label{n:index.label.t}An element of $\grp{2C_{10v}}(\grp{C_{5v}})$ is a pair $(x, t)$ of an element $x$ of $\grp{2C_{10v}}$, its label, and $t = 1$ for an antiunitary element, the product of time reversal and $x$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2}). Two elements multiply as their labels do in the section Symmetry operations of the document of \href{../../../double/data/pdf/2C10v.pdf}{$\grp{2C_{10v}}$}, with the factor $\elt{\barred{E}}$ when both are antiunitary. \label{n:head.order.element}\label{n:head.inverse.class}\label{n:head.square.class}\label{n:head.ambivalent} A row is a class of $\grp{2C_{10v}}$. A row gives the indices $k$ of its elements and the sign $\theta$ of the elements of $\grp{2C_{10v}}(\grp{C_{5v}})$ over them, $-1$ for the antiunitary ones. For an antiunitary class it also gives the order of its elements (ord), the classes of the labels of their inverses and of their squares, and whether each of them is conjugate to its inverse (ambivalent). The unitary elements are those of $\grp{2C_{5v}}$. The antiunitary representative $\elt{a}$ of the corepresentations (\texttt{representative}) has the label of index 2 (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.42.1}{42.1}). \label{n:matrix.frame}The frame of \href{../../../magnetic/data/pdf/C10v-C5v.pdf}{$\grp{C_{10v}}(\grp{C_{5v}})$} (\texttt{frame}) is the rotation $F = \begin{pmatrix}\sin\tfrac{2\pi}{5} & \tfrac{1}{2}(1 - \goldenratio) & 0\\\tfrac{1}{2}(\goldenratio - 1) & \sin\tfrac{2\pi}{5} & 0\\0 & 0 & 1\end{pmatrix}$, which with its lift to $\grp{SU(2)}$ carries the elements of the record of $\grp{2C_{5v}}$ to their images in $\grp{2C_{10v}}$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.4}{40.4}).
 {\small\begin{longtable}{@{}llrrlll@{}}\toprule
@@ -479,6 +479,65 @@ $\tfrac{9}{2}$ & 2 & 2 & 1 & 1\\*
 $\tfrac{11}{2}$ & 3 & 2 & 1 & 1\\*
 $\tfrac{13}{2}$ & 3 & 3 & 1 & 1\\
 \bottomrule\end{longtable}}}
+\needspace{103pt}
+\section{Symmetry-adapted bases}\label{s:bases}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.14}{14}, \href{../../../double/CONVENTIONS.pdf\#conv.26}{26}, \href{../../CONVENTIONS.pdf\#conv.42.4}{42.4} and \href{../../CONVENTIONS.pdf\#conv.44.1}{44.1}.
+\leavevmode\label{n:index.m}At half-integer $J$ the kets $\jm{J}{m}$, $m = J, J-1, \dots, -J$, carry $\irrJp{J}{+1}$, and a vector is listed by its coefficients $e_m$ as in the bases of \href{../../../double/data/pdf/2C10v.pdf}{$\grp{2C_{10v}}$} (the section Symmetry-adapted bases of its document). The bases at integer $J$ are those of \href{../../../magnetic/data/pdf/C10v-C5v.pdf}{$\grp{C_{10v}}(\grp{C_{5v}})$}.
+\leavevmode\label{n:index.factor.c}\label{n:index.multiplicity.copies}The amplitude of $\jm{J}{m}$ is $e_m\sqrt{F_m/\mathrm{tot}}$, with $F_m = (J+m)!\,(J-m)!$ and $\mathrm{tot} = \sum_m |e_m|^2F_m$, and a vector written $c\sum_m q_m\jm{J}{m}$ has $e_m = c\,q_m$.
+A block is a copy of a corepresentation of $\grp{2C_{10v}}(\grp{C_{5v}})$: its partners obey the partner law of the corepresentation on the elements of $\grp{2C_{5v}}$, and the antiunitary element whose label is the inverse of the representative's label acts on them by the complex conjugate of the unitary part of the matrix of the representative (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.42.4}{42.4}). The copies are the blocks of $\grp{2C_{10v}}$, adapted to time reversal, times the splitting matrices of the field \texttt{splitting}, each multiplied by the sign that puts the first nonzero coefficient of its partner 1 in the phase form, in the order of its components. \label{n:head.from}The index $\mult$ numbers the copies of a corepresentation at one $J$ in the irrep order of $\grp{2C_{10v}}$, then by the copy index of the block of $\grp{2C_{10v}}$ that they come from (from).
+The bases have 79 blocks and 132 vectors at $J = \nicefrac{1}{2}, \nicefrac{3}{2}, \dots, \nicefrac{21}{2}$. \label{n:head.vector}A row gives a vector of a block at $J$: its corepresentation and copy index $\mult$, the irrep and the copy index of the block of $\grp{2C_{10v}}$ it comes from, the partner index $\intx$ and the vector.
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}rlrlr@{\hspace{4pt}}l@{}}\toprule
+$J$ & corep & $\mult$ & from & $\intx$ & vector\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\nicefrac{1}{2}$ & $\irr{e}_{1/2}$ & 1 & $\irr{e}_{1/2}, 1$ & 1 & $\iunit{}\,\jm{\nicefrac{1}{2}}{-\nicefrac{1}{2}}$\\*
+$\nicefrac{1}{2}$ & $\irr{e}_{1/2}$ & 1 & $\irr{e}_{1/2}, 1$ & 2 & $\rootunity{5}\,\jm{\nicefrac{1}{2}}{\nicefrac{1}{2}}$\\
+\grouprule{0pt}{\lightrulewidth}
+$\nicefrac{3}{2}$ & $\irr{e}_{1/2}$ & 1 & $\irr{e}_{1/2}, 1$ & 1 & $\iunit{}\,\jm{\nicefrac{3}{2}}{-\nicefrac{1}{2}}$\\*
+$\nicefrac{3}{2}$ & $\irr{e}_{1/2}$ & 1 & $\irr{e}_{1/2}, 1$ & 2 & $-\rootunity{5}\,\jm{\nicefrac{3}{2}}{\nicefrac{1}{2}}$\\
+$\nicefrac{3}{2}$ & $\irr{e}_{3/2}$ & 1 & $\irr{e}_{3/2}, 1$ & 1 & $\iunit{}\,\jm{\nicefrac{3}{2}}{-\nicefrac{3}{2}}$\\*
+$\nicefrac{3}{2}$ & $\irr{e}_{3/2}$ & 1 & $\irr{e}_{3/2}, 1$ & 2 & $-\rootunity{5}^{3}\,\jm{\nicefrac{3}{2}}{\nicefrac{3}{2}}$\\
+\grouprule{0pt}{\lightrulewidth}
+$\nicefrac{5}{2}$ & $\irr{e}_{1/2}$ & 1 & $\irr{e}_{1/2}, 1$ & 1 & $\iunit{}\,\jm{\nicefrac{5}{2}}{-\nicefrac{1}{2}}$\\*
+$\nicefrac{5}{2}$ & $\irr{e}_{1/2}$ & 1 & $\irr{e}_{1/2}, 1$ & 2 & $\rootunity{5}\,\jm{\nicefrac{5}{2}}{\nicefrac{1}{2}}$\\
+$\nicefrac{5}{2}$ & $\irr{e}_{3/2}$ & 1 & $\irr{e}_{3/2}, 1$ & 1 & $\iunit{}\,\jm{\nicefrac{5}{2}}{-\nicefrac{3}{2}}$\\*
+$\nicefrac{5}{2}$ & $\irr{e}_{3/2}$ & 1 & $\irr{e}_{3/2}, 1$ & 2 & $\rootunity{5}^{3}\,\jm{\nicefrac{5}{2}}{\nicefrac{3}{2}}$\\
+$\nicefrac{5}{2}$ & $\conjpair{1}\irr{e}_{5/2}$ & 1 & $\irr{e}_{5/2}, 1$ & 1 & $-\rootunity{8}^{3}\,(\jm{\nicefrac{5}{2}}{\nicefrac{5}{2}}$ $-$ $\jm{\nicefrac{5}{2}}{-\nicefrac{5}{2}})$\\
+$\nicefrac{5}{2}$ & $\conjpair{2}\irr{e}_{5/2}$ & 1 & $\irr{e}_{5/2}, 1$ & 1 & $\rootunity{8}\,(\jm{\nicefrac{5}{2}}{\nicefrac{5}{2}}$ $+$ $\jm{\nicefrac{5}{2}}{-\nicefrac{5}{2}})$\\
+\grouprule{0pt}{\lightrulewidth}
+$\nicefrac{7}{2}$ & $\irr{e}_{1/2}$ & 1 & $\irr{e}_{1/2}, 1$ & 1 & $\iunit{}\,\jm{\nicefrac{7}{2}}{-\nicefrac{1}{2}}$\\*
+$\nicefrac{7}{2}$ & $\irr{e}_{1/2}$ & 1 & $\irr{e}_{1/2}, 1$ & 2 & $-\rootunity{5}\,\jm{\nicefrac{7}{2}}{\nicefrac{1}{2}}$\\
+$\nicefrac{7}{2}$ & $\irr{e}_{3/2}$ & 1 & $\irr{e}_{3/2}, 1$ & 1 & $\iunit{}\,\jm{\nicefrac{7}{2}}{-\nicefrac{3}{2}}$\\*
+$\nicefrac{7}{2}$ & $\irr{e}_{3/2}$ & 1 & $\irr{e}_{3/2}, 1$ & 2 & $-\rootunity{5}^{3}\,\jm{\nicefrac{7}{2}}{\nicefrac{3}{2}}$\\
+$\nicefrac{7}{2}$ & $\irr{e}_{3/2}$ & 2 & $\irr{e}_{7/2}, 1$ & 1 & $\iunit{}\,\jm{\nicefrac{7}{2}}{\nicefrac{7}{2}}$\\*
+$\nicefrac{7}{2}$ & $\irr{e}_{3/2}$ & 2 & $\irr{e}_{7/2}, 1$ & 2 & $-\rootunity{5}^{3}\,\jm{\nicefrac{7}{2}}{-\nicefrac{7}{2}}$\\
+$\nicefrac{7}{2}$ & $\conjpair{1}\irr{e}_{5/2}$ & 1 & $\irr{e}_{5/2}, 1$ & 1 & $-\rootunity{8}^{3}\,(\jm{\nicefrac{7}{2}}{\nicefrac{5}{2}}$ $+$ $\jm{\nicefrac{7}{2}}{-\nicefrac{5}{2}})$\\
+$\nicefrac{7}{2}$ & $\conjpair{2}\irr{e}_{5/2}$ & 1 & $\irr{e}_{5/2}, 1$ & 1 & $\rootunity{8}\,(\jm{\nicefrac{7}{2}}{\nicefrac{5}{2}}$ $-$ $\jm{\nicefrac{7}{2}}{-\nicefrac{5}{2}})$\\
+\grouprule{0pt}{\lightrulewidth}
+$\nicefrac{9}{2}$ & $\irr{e}_{1/2}$ & 1 & $\irr{e}_{1/2}, 1$ & 1 & $\iunit{}\,\jm{\nicefrac{9}{2}}{-\nicefrac{1}{2}}$\\*
+$\nicefrac{9}{2}$ & $\irr{e}_{1/2}$ & 1 & $\irr{e}_{1/2}, 1$ & 2 & $\rootunity{5}\,\jm{\nicefrac{9}{2}}{\nicefrac{1}{2}}$\\
+$\nicefrac{9}{2}$ & $\irr{e}_{1/2}$ & 2 & $\irr{e}_{9/2}, 1$ & 1 & $\iunit{}\,\jm{\nicefrac{9}{2}}{\nicefrac{9}{2}}$\\*
+$\nicefrac{9}{2}$ & $\irr{e}_{1/2}$ & 2 & $\irr{e}_{9/2}, 1$ & 2 & $\rootunity{5}\,\jm{\nicefrac{9}{2}}{-\nicefrac{9}{2}}$\\
+$\nicefrac{9}{2}$ & $\irr{e}_{3/2}$ & 1 & $\irr{e}_{3/2}, 1$ & 1 & $\iunit{}\,\jm{\nicefrac{9}{2}}{-\nicefrac{3}{2}}$\\*
+$\nicefrac{9}{2}$ & $\irr{e}_{3/2}$ & 1 & $\irr{e}_{3/2}, 1$ & 2 & $\rootunity{5}^{3}\,\jm{\nicefrac{9}{2}}{\nicefrac{3}{2}}$\\
+$\nicefrac{9}{2}$ & $\irr{e}_{3/2}$ & 2 & $\irr{e}_{7/2}, 1$ & 1 & $\iunit{}\,\jm{\nicefrac{9}{2}}{\nicefrac{7}{2}}$\\*
+$\nicefrac{9}{2}$ & $\irr{e}_{3/2}$ & 2 & $\irr{e}_{7/2}, 1$ & 2 & $\rootunity{5}^{3}\,\jm{\nicefrac{9}{2}}{-\nicefrac{7}{2}}$\\
+$\nicefrac{9}{2}$ & $\conjpair{1}\irr{e}_{5/2}$ & 1 & $\irr{e}_{5/2}, 1$ & 1 & $-\rootunity{8}^{3}\,(\jm{\nicefrac{9}{2}}{\nicefrac{5}{2}}$ $-$ $\jm{\nicefrac{9}{2}}{-\nicefrac{5}{2}})$\\
+$\nicefrac{9}{2}$ & $\conjpair{2}\irr{e}_{5/2}$ & 1 & $\irr{e}_{5/2}, 1$ & 1 & $\rootunity{8}\,(\jm{\nicefrac{9}{2}}{\nicefrac{5}{2}}$ $+$ $\jm{\nicefrac{9}{2}}{-\nicefrac{5}{2}})$\\
+\grouprule{0pt}{\lightrulewidth}
+$\nicefrac{11}{2}$ & $\irr{e}_{1/2}$ & 1 & $\irr{e}_{1/2}, 1$ & 1 & $\iunit{}\,\jm{\nicefrac{11}{2}}{-\nicefrac{1}{2}}$\\*
+$\nicefrac{11}{2}$ & $\irr{e}_{1/2}$ & 1 & $\irr{e}_{1/2}, 1$ & 2 & $-\rootunity{5}\,\jm{\nicefrac{11}{2}}{\nicefrac{1}{2}}$\\
+$\nicefrac{11}{2}$ & $\irr{e}_{1/2}$ & 2 & $\irr{e}_{9/2}, 1$ & 1 & $\iunit{}\,\jm{\nicefrac{11}{2}}{\nicefrac{9}{2}}$\\*
+$\nicefrac{11}{2}$ & $\irr{e}_{1/2}$ & 2 & $\irr{e}_{9/2}, 1$ & 2 & $-\rootunity{5}\,\jm{\nicefrac{11}{2}}{-\nicefrac{9}{2}}$\\
+$\nicefrac{11}{2}$ & $\irr{e}_{1/2}$ & 3 & $\irr{e}_{9/2}, 2$ & 1 & $\iunit{}\,\jm{\nicefrac{11}{2}}{-\nicefrac{11}{2}}$\\*
+$\nicefrac{11}{2}$ & $\irr{e}_{1/2}$ & 3 & $\irr{e}_{9/2}, 2$ & 2 & $-\rootunity{5}\,\jm{\nicefrac{11}{2}}{\nicefrac{11}{2}}$\\
+$\nicefrac{11}{2}$ & $\irr{e}_{3/2}$ & 1 & $\irr{e}_{3/2}, 1$ & 1 & $\iunit{}\,\jm{\nicefrac{11}{2}}{-\nicefrac{3}{2}}$\\*
+$\nicefrac{11}{2}$ & $\irr{e}_{3/2}$ & 1 & $\irr{e}_{3/2}, 1$ & 2 & $-\rootunity{5}^{3}\,\jm{\nicefrac{11}{2}}{\nicefrac{3}{2}}$\\
+$\nicefrac{11}{2}$ & $\irr{e}_{3/2}$ & 2 & $\irr{e}_{7/2}, 1$ & 1 & $\iunit{}\,\jm{\nicefrac{11}{2}}{\nicefrac{7}{2}}$\\*
+$\nicefrac{11}{2}$ & $\irr{e}_{3/2}$ & 2 & $\irr{e}_{7/2}, 1$ & 2 & $-\rootunity{5}^{3}\,\jm{\nicefrac{11}{2}}{-\nicefrac{7}{2}}$\\
+$\nicefrac{11}{2}$ & $\conjpair{1}\irr{e}_{5/2}$ & 1 & $\irr{e}_{5/2}, 1$ & 1 & $-\rootunity{8}^{3}\,(\jm{\nicefrac{11}{2}}{\nicefrac{5}{2}}$ $+$ $\jm{\nicefrac{11}{2}}{-\nicefrac{5}{2}})$\\*
+$\nicefrac{11}{2}$ & $\conjpair{2}\irr{e}_{5/2}$ & 1 & $\irr{e}_{5/2}, 1$ & 1 & $\rootunity{8}\,(\jm{\nicefrac{11}{2}}{\nicefrac{5}{2}}$ $-$ $\jm{\nicefrac{11}{2}}{-\nicefrac{5}{2}})$\\
+\bottomrule\end{longtable}}
+The record (\texttt{subduction\symbol{95}basis.\allowbreak enumerated}) also holds $J = \nicefrac{13}{2}, \nicefrac{15}{2}, \dots, \nicefrac{21}{2}$. The closed form of the bases of $\grp{2C_{10v}}$ times the splitting matrices gives every larger $J$.
 \needspace{171pt}
 \partbox{Spinors and tensors}
 \section{Couplings of a level}\label{s:level_couplings}

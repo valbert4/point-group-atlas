@@ -391,6 +391,27 @@ $J$ & $\irr{a}$ & $\conjpair{1}\irr{e}_{1}$ & $\conjpair{2}\irr{e}_{1}$ & $\conj
 5 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 2 & 2\\*
 6 & 1 & 1 & 1 & 1 & 1 & 2 & 2 & 2 & 2\\
 \bottomrule\end{longtable}}
+\needspace{103pt}
+\section{Symmetry-adapted bases}\label{s:bases}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.14}{14}, \href{../../CONVENTIONS.pdf\#conv.32.4}{32.4} and \href{../../CONVENTIONS.pdf\#conv.33.1}{33.1}.
+\leavevmode\label{n:index.m}The kets $\jm{J}{m}$ are the spherical harmonics, and a vector is listed by its coefficients $e_m$ as in the bases of \href{../../../rotation/data/pdf/C9v.pdf}{$\grp{C_{9v}}$} (the section Symmetry-adapted bases of its document).
+The amplitude of $\jm{J}{m}$ is $e_m\sqrt{F_m/\mathrm{tot}}$, with $F_m = (J+m)!\,(J-m)!$ and $\mathrm{tot} = \sum_m |e_m|^2F_m$.
+A block is a copy of a corepresentation of $\grp{C_{9v}}(\grp{C_{9}})$: its partners obey the partner law of the corepresentation on the elements of $\grp{C_{9}}$, and the inverse of the representative acts on them by the complex conjugate of the unitary part of the matrix of the representative (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.32.4}{32.4}). The copies are the blocks of $\grp{C_{9v}}$, adapted to time reversal, times the splitting matrices of the field \texttt{splitting}, each multiplied by the sign that puts the first nonzero coefficient of its partner 1 in the phase form, in the order of its components. \label{n:head.from}The index $\mult$ numbers the copies of a corepresentation at one $J$ in the irrep order of $\grp{C_{9v}}$, then by the copy index of the block of $\grp{C_{9v}}$ that they come from (from).
+The bases have 121 blocks and 121 vectors at $J = 0, 1, \dots, 10$. \label{n:head.vector}A row gives a vector of a block at $J$: its corepresentation and copy index $\mult$, the irrep and the copy index of the block of $\grp{C_{9v}}$ it comes from, the partner index $\intx$ and the vector.
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}rlrlr@{\hspace{4pt}}l@{\hspace{18pt}}rlrlr@{\hspace{4pt}}l@{\hspace{18pt}}rlrlr@{\hspace{4pt}}l@{}}\toprule
+$J$ & corep & $\mult$ & from & $\intx$ & vector & $J$ & corep & $\mult$ & from & $\intx$ & vector & $J$ & corep & $\mult$ & from & $\intx$ & vector\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+0 & $\irr{a}$ & 1 & $\irr{a}_{1}, 1$ & 1 & $\jm{0}{0}$ & 3 & $\irr{a}$ & 1 & $\irr{a}_{1}, 1$ & 1 & $\jm{3}{0}$ & 4 & $\conjpair{2}\irr{e}_{1}$ & 1 & $\irr{e}_{1}, 1$ & 1 & $\jm{4}{-1}$\\*\noalign{\vskip 1.5pt}\multispan{6}\leaders\hrule height\cmidrulewidth\hfill\kern0pt\hskip18pt & \multispan{6} & \multispan{6}\\*\noalign{\vskip 1.5pt}
+1 & $\irr{a}$ & 1 & $\irr{a}_{1}, 1$ & 1 & $\jm{1}{0}$ & 3 & $\conjpair{1}\irr{e}_{1}$ & 1 & $\irr{e}_{1}, 1$ & 1 & $\jm{3}{1}$ & 4 & $\conjpair{1}\irr{e}_{2}$ & 1 & $\irr{e}_{2}, 1$ & 1 & $\jm{4}{2}$\\*
+1 & $\conjpair{1}\irr{e}_{1}$ & 1 & $\irr{e}_{1}, 1$ & 1 & $\jm{1}{1}$ & 3 & $\conjpair{2}\irr{e}_{1}$ & 1 & $\irr{e}_{1}, 1$ & 1 & $\jm{3}{-1}$ & 4 & $\conjpair{2}\irr{e}_{2}$ & 1 & $\irr{e}_{2}, 1$ & 1 & $\jm{4}{-2}$\\*
+1 & $\conjpair{2}\irr{e}_{1}$ & 1 & $\irr{e}_{1}, 1$ & 1 & $\jm{1}{-1}$ & 3 & $\conjpair{1}\irr{e}_{2}$ & 1 & $\irr{e}_{2}, 1$ & 1 & $\jm{3}{2}$ & 4 & $\conjpair{1}\irr{e}_{3}$ & 1 & $\irr{e}_{3}, 1$ & 1 & $\jm{4}{3}$\\*\noalign{\vskip 1.5pt}\multispan{6}\leaders\hrule height\cmidrulewidth\hfill\kern0pt\hskip18pt & \multispan{6} & \multispan{6}\\*\noalign{\vskip 1.5pt}
+2 & $\irr{a}$ & 1 & $\irr{a}_{1}, 1$ & 1 & $\jm{2}{0}$ & 3 & $\conjpair{2}\irr{e}_{2}$ & 1 & $\irr{e}_{2}, 1$ & 1 & $\jm{3}{-2}$ & 4 & $\conjpair{2}\irr{e}_{3}$ & 1 & $\irr{e}_{3}, 1$ & 1 & $\jm{4}{-3}$\\*
+2 & $\conjpair{1}\irr{e}_{1}$ & 1 & $\irr{e}_{1}, 1$ & 1 & $\jm{2}{1}$ & 3 & $\conjpair{1}\irr{e}_{3}$ & 1 & $\irr{e}_{3}, 1$ & 1 & $\jm{3}{3}$ & 4 & $\conjpair{1}\irr{e}_{4}$ & 1 & $\irr{e}_{4}, 1$ & 1 & $\jm{4}{4}$\\*
+2 & $\conjpair{2}\irr{e}_{1}$ & 1 & $\irr{e}_{1}, 1$ & 1 & $\jm{2}{-1}$ & 3 & $\conjpair{2}\irr{e}_{3}$ & 1 & $\irr{e}_{3}, 1$ & 1 & $\jm{3}{-3}$ & 4 & $\conjpair{2}\irr{e}_{4}$ & 1 & $\irr{e}_{4}, 1$ & 1 & $\jm{4}{-4}$\\*\noalign{\vskip 1.5pt}\multispan{6} & \multispan{6}\leaders\hrule height\cmidrulewidth\hfill\kern0pt\hskip18pt & \multispan{6}\\*\noalign{\vskip 1.5pt}
+2 & $\conjpair{1}\irr{e}_{2}$ & 1 & $\irr{e}_{2}, 1$ & 1 & $\jm{2}{2}$ & 4 & $\irr{a}$ & 1 & $\irr{a}_{1}, 1$ & 1 & $\jm{4}{0}$ &  &  &  &  &  & \\*
+2 & $\conjpair{2}\irr{e}_{2}$ & 1 & $\irr{e}_{2}, 1$ & 1 & $\jm{2}{-2}$ & 4 & $\conjpair{1}\irr{e}_{1}$ & 1 & $\irr{e}_{1}, 1$ & 1 & $\jm{4}{1}$ &  &  &  &  &  & \\
+\bottomrule\end{longtable}}
+The record (\texttt{subduction\symbol{95}basis.\allowbreak enumerated}) also holds $J = 5, 6, \dots, 10$. The closed form of the bases of $\grp{C_{9v}}$ times the splitting matrices gives every larger $J$.
 \needspace{171pt}
 \partbox{Tensors}
 \section{Tensors odd under time reversal}\label{s:time_odd}

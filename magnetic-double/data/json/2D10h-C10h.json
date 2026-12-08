@@ -36268,6 +36268,94 @@
   ],
   "splitting": [
     {
+      "blocks": [
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "1E1hg",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "2E1hg",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "irrep": "E1hg",
       "terms": [
         {
@@ -36281,6 +36369,94 @@
       ]
     },
     {
+      "blocks": [
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "1E3hg",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "2E3hg",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "irrep": "E3hg",
       "terms": [
         {
@@ -36294,6 +36470,94 @@
       ]
     },
     {
+      "blocks": [
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "1E5hg",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "2E5hg",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "irrep": "E5hg",
       "terms": [
         {
@@ -36307,6 +36571,94 @@
       ]
     },
     {
+      "blocks": [
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "1E7hg",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "2E7hg",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "irrep": "E7hg",
       "terms": [
         {
@@ -36320,6 +36672,94 @@
       ]
     },
     {
+      "blocks": [
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "1E9hg",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "2E9hg",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "irrep": "E9hg",
       "terms": [
         {
@@ -36333,6 +36773,94 @@
       ]
     },
     {
+      "blocks": [
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "1E1hu",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "2E1hu",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "irrep": "E1hu",
       "terms": [
         {
@@ -36346,6 +36874,94 @@
       ]
     },
     {
+      "blocks": [
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "1E3hu",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "2E3hu",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "irrep": "E3hu",
       "terms": [
         {
@@ -36359,6 +36975,94 @@
       ]
     },
     {
+      "blocks": [
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "1E5hu",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "2E5hu",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "irrep": "E5hu",
       "terms": [
         {
@@ -36372,6 +37076,94 @@
       ]
     },
     {
+      "blocks": [
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "1E7hu",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "2E7hu",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "irrep": "E7hu",
       "terms": [
         {
@@ -36385,6 +37177,94 @@
       ]
     },
     {
+      "blocks": [
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "1E9hu",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "N": {
+            "f": "q",
+            "v": [
+              1,
+              1
+            ]
+          },
+          "copy": 1,
+          "corepresentation": "2E9hu",
+          "partners": [
+            {
+              "mu": 1,
+              "terms": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "i": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "irrep": "E9hu",
       "terms": [
         {
@@ -36398,6 +37278,5562 @@
       ]
     }
   ],
+  "subduction_basis": {
+    "enumerated": {
+      "block_count": 132,
+      "blocks": [
+        {
+          "corepresentation": "1E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 1,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 1,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 3,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 3,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 3,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 3,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 5,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 5,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 5,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 5,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 5,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 5
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 5,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -5
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 7,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 7,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 7,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 7,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 7,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 5
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 7,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -5
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 7,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 7
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 7,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -7
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 9,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 9,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 9,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 9,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 9,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 5
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 9,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -5
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 9,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 7
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 9,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -7
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 9,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 9
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 9,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -9
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 11,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 11,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 11,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 11,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 11,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 5
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 11,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -5
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 11,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 7
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 11,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -7
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 11,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 9
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 11,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -11
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 11,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -9
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 11,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 11
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 13,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 13,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 13,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 13,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 13,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 5
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 13,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -5
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 13,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 7
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 13,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -13
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 13,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -7
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 13,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 13
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 13,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 9
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 13,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -11
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 13,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -9
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 13,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 11
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 15,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 15,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 15,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 15,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 15,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 5
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 15,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -15
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 15,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -5
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 15,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 15
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 15,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 7
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 15,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -13
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 15,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -7
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 15,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 13
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 15,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 9
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 15,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -11
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 15,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -9
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 15,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 11
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 17,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 17,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 17,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 17,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -17
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 17,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 17,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 17
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 17,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 5
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 17,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -15
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 17,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -5
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 17,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 15
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 17,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 7
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 17,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -13
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 17,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -7
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 17,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 13
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 17,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 9
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 17,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -11
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 17,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -9
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 17,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 11
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -19
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 19
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -17
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 17
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 5
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -15
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -5
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 15
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 7
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -13
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -7
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 13
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 9
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -11
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -9
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 19,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 11
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -19
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 3
+          },
+          "kappa": 3,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 21
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -1
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 19
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E1hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E1hg",
+            "kappa": 3
+          },
+          "kappa": 3,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -21
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -17
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -3
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E3hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E3hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 17
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 5
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -15
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -5
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E5hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E5hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 15
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 7
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -13
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -7
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E7hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E7hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 13
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 9
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "1E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        -1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -11
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 1
+          },
+          "kappa": 1,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": -9
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        },
+        {
+          "corepresentation": "2E9hg",
+          "dim": 1,
+          "from": {
+            "irrep": "E9hg",
+            "kappa": 2
+          },
+          "kappa": 2,
+          "twoJ": 21,
+          "vectors": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 8,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "twoM": 11
+                }
+              ],
+              "mu": 1
+            }
+          ]
+        }
+      ],
+      "twoJ_max": 21,
+      "twoJ_min": 1,
+      "vector_count": 132
+    },
+    "from": "double/2D10h#/subduction_basis",
+    "status": "split"
+  },
   "subduction_corepresentations": {
     "g": [
       {

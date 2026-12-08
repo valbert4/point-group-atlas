@@ -18,7 +18,7 @@ tensors at ranks up to 4 are in the record's file.
 The tensors follow the copy rules of section 35.2, by the same code (level_couplings.py) on a model of the record: in
 magnetic type II the copies of the record's Clebsch-Gordan family laws carried into the operators by Theta and the
 blocks of volume I at J = l (section 14.1, both parities), or on a restriction or a member of D^(J) the unit tensor
-operators; in magnetic type III the reduced row echelon basis of the invariants over the real coordinates in key order.
+operators; in magnetic type III the inherited rule on the bases adapted to the representative (bw_continuous.py).
 A coupling is invariant under the circle of rotations about z when its keys have total weight 0, and under the rest of
 the group when the elements at angle 0 of its components fix it (with a rotation about y in a spherical group); every
 set of couplings is tested exactly against these, Hermitian, independent and as many as the count."""
@@ -1156,7 +1156,7 @@ def couplings_of(model, E, lv, kind, l, count):
     """The couplings of a level to a quantity of the kind and rank l, by the copy rule of the record (section 35.2)."""
     R = model.routes
     if not model.grey:
-        cps = route_echelon(model, E, lv, kind, l, count)
+        cps = model.route3.couplings(lv, kind, l)
     elif model.spherical:
         cps = route_spherical(model, lv, kind, l, count)
     elif lv.info["kind"] == "corep":
@@ -1319,7 +1319,7 @@ def level_fields(model, E, lv, ident):
             out = []
             for c, cp in enumerate(cps, start=1):
                 item = {"copy": c}
-                for key in ("via", "kappa_op", "kappa_q", "xi", "time_parity"):
+                for key in ("via", "kappa_op", "kappa_q", "unit", "xi", "time_parity"):
                     if key in cp:
                         item[key] = via_json(cp[key]) if key == "via" else cp[key]
                 item["c"] = LC.tensor_json(lv, l, cp["e"])
@@ -1378,6 +1378,10 @@ def compute(catalogue, stem, rec):
     model = Model(catalogue, stem, rec)
     model.routes = Routes(model) if model.grey else None
     E = Elements(model)
+    if not model.grey:
+        # magnetic type III: the inherited copy rule on the bases adapted to the representative (bw_continuous.py)
+        from . import bw_continuous as BC
+        model.route3 = BC.CRoute(BC.CBW(catalogue, stem, rec, model, E))
     ident = {k: model.counts(model.identity(), k, FIRST_MAX) for k in KINDS}
     isym, rsym = symbols(model)
     fams = []

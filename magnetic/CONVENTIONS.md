@@ -164,7 +164,9 @@ phases, it is therefore
 $`\varTheta \bigl\lvert{}^{J}_{\,m}\bigr\rangle = (-1)^m \bigl\lvert{}^{J}_{\,-m}\bigr\rangle`$, and a real
 function such as $`z`$ is even under time reversal. Every block of the symmetry-adapted bases of section 14 carries
 the corepresentation of its irrep in $`\mathsf{G1'}`$. Time reversal acts on a block of a real irrep by the matrix $`N`$
-(sections 32.2 and 37.2). It takes a block of the first irrep of a complex pair to the block of its partner.
+(sections 32.2 and 37.2). It takes a block of the first irrep of a complex pair to the block of its partner. The
+blocks of section 32.4 carry the corepresentations of a group of magnetic type III, and time reversal takes each of
+them onto itself or onto a block of the conjugate corepresentation.
 
 ### 31.2 The four images
 
@@ -283,6 +285,75 @@ A corepresentation is named by its irreps of $`\mathsf{H}`$, with its case besid
 $`{}^1\mathrm{\scriptsize E}\,{}^2\mathrm{\scriptsize E}`$. In case (c) the first irrep in the order of the
 record of $`\mathsf{H}`$ comes first. The dimension of a corepresentation is the sum of those of its irreps.
 
+### 32.4 Bases
+
+A copy of a corepresentation $`\mathcal{D}`$ of a group $`\mathsf{M} = \mathsf{G}(\mathsf{H})`$ of magnetic type III in
+$`D^{(J,p)}`$ is a block of $`d`$ kets $`v_1, \dots, v_d`$ of section 14, where $`d`$ is the dimension of
+$`\mathcal{D}`$. Where a function moves with the points (sections 4.3 and 35.2), an element of $`\mathsf{M}`$ acts on
+the block by the complex conjugate of its matrix in $`\mathcal{D}`$, as on a level. In the partner law of section 14
+the first $`d_{\Lambda}`$ kets obey the matrices $`D^{\Lambda}`$ of $`\mathsf{H}`$. The representative
+$`\mathsfit{a} = \varTheta\mathsfit{g}`$ (section 32.1), with $`\mathcal{D}(\mathsfit{a}) = U K`$ (section 38),
+gives this rule:
+
+```math
+\varTheta\mathsfit{g}^{-1}\, v_\mu = \sum_\nu v_\nu\, U^{*}_{\nu,\mu}.
+```
+
+Here $`\varTheta\mathsfit{g}^{-1}`$ is the element $`\mathsfit{a}^{-1}`$ of $`\mathsf{M}`$. In magnetic type II the
+representative is $`\varTheta`$ and $`U = N`$ is real, so the rule is that of section 14. The three cases of
+section 32.1 read as follows:
+
+- Case (a): $`\varTheta\mathsfit{g}^{-1} v_\mu = \sum_\nu v_\nu N^{*}_{\nu,\mu}`$.
+- Case (b): the block is a pair of copies $`v^{(1)}`$ and $`v^{(2)}`$ of $`\Lambda`$, with
+  $`\varTheta\mathsfit{g}^{-1} v^{(1)} = -v^{(2)} N^{*}`$ and $`\varTheta\mathsfit{g}^{-1} v^{(2)} = v^{(1)} N^{*}`$.
+- Case (c): the block of $`\Lambda^{\mathsfit{a}}`$ is $`\varTheta\mathsfit{g}^{-1}`$ applied to the block of
+  $`\Lambda`$, partner by partner. Its kets obey the matrices $`D^{\Lambda}(\mathsfit{a}\mathsfit{h}\mathsfit{a}^{-1})^{*}`$
+  of section 32.1.
+
+The copies are those of the bases of $`\mathsf{G}`$ (section 14), split. A copy of a corepresentation of
+$`\mathsf{G1'}`$ is a block of section 14 of a real irrep. For a complex pair it is a block of the first irrep beside
+the block of its partner at the same $`J`$ and $`\kappa`$. Its kets times the splitting matrix of its irrep
+(section 33.1) are the copies of the terms of its restriction to $`\mathsf{M}`$, in the order of these terms. Each
+copy is then multiplied by $`\pm 1`$, the sign that gives the first nonzero coefficient of partner 1, in the order of
+its components, the phase form of section 14. In case (b) the sign is that of $`v^{(1)}`$, and in case (c) that of the
+block of $`\Lambda`$. The splitting matrices are the same at every $`J`$ and both parities. At the parity
+$`-(-1)^J`$ a block of $`\mathsf{G}`$ is that of $`\Gamma \otimes \det`$ with the intertwiner and the factor of
+section 14.3, the factor 1 for a complex pair, as in section 35.2.
+
+The index $`\kappa`$ numbers the copies of one corepresentation at one $`J`$ in the irrep order of $`\mathsf{G}`$,
+then by the index $`\kappa`$ of the block of $`\mathsf{G}`$. The copies are orthonormal, as in section 14.
+
+A positive real factor of the $`e_m`$ of a vector leaves its amplitudes unchanged. A vector of one ket thus has $`e`$
+of modulus 1, a root of unity. A vector of two or more kets is divided by the modulus of one of its coefficients, the
+one that writes it shortest among those whose phase is a root of unity. It is then divided by its positive rational
+content (section 14.4). Where no such modulus shortens it, only its positive rational content is divided out. A
+document writes the phase of the first coefficient once in front of a vector when it is a root of unity other than
+$`\pm 1`$ and $`\pm\mathrm{i}`$ and the vector is then no longer.
+
+The conjugate of $`\mathcal{D}`$ is the corepresentation of $`\mathsf{M}`$ whose character on $`\mathsf{H}`$ is the
+complex conjugate of the character of $`\mathcal{D}`$ (section 33). Time reversal maps every copy into the span of its
+block of $`\mathsf{G}`$. It takes a copy of a self-conjugate corepresentation onto itself times a matrix, and a copy of
+any other corepresentation onto the copy of its conjugate.
+
+The field `subduction_basis` of a finite record of magnetic type III has these fields:
+
+- `status`: `"split"`.
+- `from`: the pointer to the field `subduction_basis` of the record of $`\mathsf{G}`$.
+- `enumerated`: the copies for $`J \le 10`$ at the parity $`(-1)^J`$, with `J_min`, `J_max`, `block_count` and
+  `vector_count` as in section 14.4. A block has `J`, `corepresentation` (the id of its first irrep), `kappa`, `dim`,
+  `from` and `vectors` as in section 14.4. Its `from` holds the `irrep` and the `kappa` of the block of
+  $`\mathsf{G}`$.
+- `full_set` (an exceptional $`\mathsf{G}`$): the pointer to the field `full_set` of the record of $`\mathsf{G}`$.
+  The copies at $`J \le 60`$ are the blocks of its files split as above.
+
+A document's table of these bases stops at $`J = 4`$, or earlier by the rule of section 18. A line after the table
+names the larger $`J`$ of the record and of the bases of $`\mathsf{G}`$.
+
+Continuous groups. The blocks of a continuous record at every $`J`$ are those of section 14.1 of $`\mathsf{G}`$, each
+split by the matrix of `splitting` at the index of its family (section 37.4). Its `enumerated` holds the copies for
+$`J \le 4`$, the cap of section 37.8. A block also has the `index` of its family where the family has one, and its
+`from` the `index` of the family of $`\mathsf{G}`$.
+
 ## 33. The corepresentation table
 
 The character of a corepresentation is the trace of its matrices on $`\mathsf{H}`$: $`\chi_{\Lambda}`$,
@@ -309,6 +380,30 @@ from a corepresentation, by the id of its first irrep, to its multiplicity.
 In magnetic type III the record also has the field `splitting`, one entry for each irrep of $`\mathsf{G}`$ over
 $`\mathbb{R}`$, a complex pair under its first irrep. Each entry has `irrep` and `terms`, each term a
 `corepresentation` (the id of its first irrep) and its `multiplicity`.
+
+Each entry of `splitting` also has `blocks`, the splitting matrices of section 32.4. A block is the
+$`d_{\Gamma} \times d`$ matrix $`S`$ of one copy of one term, where $`d_{\Gamma}`$ is the dimension of the
+corepresentation $`\Gamma`$ of $`\mathsf{G1'}`$ and $`d`$ that of the term. Its rows are the kets of a copy of
+$`\Gamma`$. Side by side, the blocks of an entry form a unitary matrix whose columns are the copies of the terms in
+their order. A block has `corepresentation`, `copy`, `N` and `partners`, as a block of section 12.2 has `irrep`,
+`kappa`, `N` and `partners`. It holds $`S = \mathcal{E}/\sqrt{\mathcal{N}}`$. The matrix $`\mathcal{E}`$ is $`S`$
+divided by the modulus of one of its entries, the one that writes $`S`$ shortest among those whose phase is a root of
+unity. It is then put in the scale of section 10.3. Where no such modulus shortens $`S`$, $`\mathcal{E}`$ is a
+positive rational multiple of $`S`$ in that scale. Where a function moves with the points, $`S`$ carries the matrices of
+$`\mathsf{G1'}`$ on the copy into those of the term:
+
+```math
+D^{\Gamma}(\mathsfit{h})^{\dagger} S = S\, \mathcal{D}(\mathsfit{h})^{*} \quad \text{for every } \mathsfit{h} \in \mathsf{H}, \qquad W D^{\Gamma}(\mathsfit{g})^{\top} S^{*} = S\, U^{*}.
+```
+
+Here $`D^{\Gamma}`$ is the irrep of $`\mathsf{G}`$ on the copy, block-diagonal for a complex pair, and $`W`$ is the
+matrix of time reversal on the copy (section 14). The element $`\mathsfit{g}`$ is that of the representative
+$`\mathsfit{a} = \varTheta\mathsfit{g}`$, and $`\mathcal{D}(\mathsfit{a}) = U K`$. The matrix $`S`$ is unique up to
+the commutant of the term, and it takes the forms of section 38.1 on its column 1:
+
+- Case (a): the first nonzero entry has a positive real part, or is $`\mathrm{i}`$ times a positive number.
+- Case (b): column 1 is real and positive in its first nonzero row, and column $`d_{\Lambda} + 1`$ is 0 in that row.
+- Case (c): the first nonzero entry is real and positive.
 
 In an external magnetic field, the corepresentations of the group $`\mathsf{M}`$ that preserves it classify the
 orbital states of an ion or a molecule, with the spin a spectator, a rule stated in no reference. The field acts on
@@ -513,10 +608,33 @@ On a restriction, the copies in the operators are the blocks at the ranks $`k = 
 tensor operators of $`D^{(J,p)}`$, of time parity $`(-1)^{k}`$. They are numbered by `kappa_op` in the order of
 $`k`$, then of the blocks.
 
-In magnetic type III a coupling has `copy` and `c` only. The couplings of a kind and a rank are the reduced row
-echelon basis of the invariant Hermitian tensors in their real coordinates. These coordinates are, in the order of
-the keys, $`\operatorname{Re} e`$ and $`\operatorname{Im} e`$ of each key whose conjugate key $`(\nu, \mu, -m)`$ comes
-later, and $`e`$ of each key equal to its conjugate.
+In magnetic type III the couplings follow the copies of section 32.4. A corepresentation $`\Gamma`$ of
+$`\mathsf{M}`$ runs in the order of `corepresentations`, except that the conjugate of an earlier corepresentation does
+not run. Then come its copies in the operators (`kappa_op`), its copies in the quantity (`kappa_q`) and the units of its
+commutant (`unit`). A copy of $`\Gamma`$ in the operators of a corepresentation level $`\mathcal{D}`$ is a copy of
+$`\Gamma`$ in $`\mathcal{D} \otimes \mathcal{D}'`$ (section 38.1), where $`\mathcal{D}'`$ is the conjugate of
+$`\mathcal{D}`$ (section 32.4). Each of its columns is read as a matrix and multiplied on the right by
+$`(Z^{-1})^{\top}`$. The matrix $`Z`$ carries the complex conjugate of the matrices of $`\mathcal{D}`$ onto those of
+$`\mathcal{D}'`$, adapted to the representative, with the forms of section 33.1 on its row 1. On a restriction, the
+copies in the operators are the blocks of section 32.4 at the ranks $`k = 0, \dots, 2J`$ applied to the unit tensor
+operators, as in magnetic type II. A copy of $`\Gamma`$ in the quantity is a block of section 32.4 at the rank and the
+parity of the kind, times a unit of the commutant of $`\Gamma`$. The units are 1 in case (a), 1 and the first matrix
+below in case (c) (`unit` `"1"` and `"i"`), and 1 and the three matrices below in case (b) (`"1"`, `"i"`, `"j"`,
+`"k"`). Each is written in blocks by the two irreps of $`\Gamma`$, an entry standing for that multiple of the
+identity:
+
+```math
+\begin{pmatrix} \mathrm{i} & 0 \\ 0 & -\mathrm{i} \end{pmatrix}, \qquad
+\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}, \qquad
+\begin{pmatrix} 0 & \mathrm{i} \\ \mathrm{i} & 0 \end{pmatrix}.
+```
+
+Two such copies give the sum $`X = \sum_{\mu} A_{\mu} \otimes B_{\mu}^{\dagger}`$, invariant under $`\mathsf{H}`$,
+which the representative multiplies by a sign. This sign is the time parity of the kind, times $`(-1)^{k}`$ for the
+unit tensor operators of rank $`k`$. The coupling is $`X + X^{\dagger}`$ for the sign $`+1`$ (`xi` 1) and
+$`\mathrm{i}(X - X^{\dagger})`$ for $`-1`$ (`xi` i), normalized. A coupling is kept when it is nonzero and independent
+of the couplings kept before it. Thus the couplings of a kind and a rank are as many as the count, and they span the
+invariant Hermitian tensors. A coupling of magnetic type III has no `time_parity`.
 
 The field `level_couplings` of a finite record has `file`, the name of the file, and `levels`. These are the
 corepresentations in the order of `corepresentations`, then the restrictions of $`D^{(1,+)}`$ and $`D^{(2,+)}`$. Each
@@ -686,6 +804,12 @@ families of corepresentations with a member of dimension 2 or more, and their te
 $`\mathsf{G}`$ over $`\mathbb{R}`$, with `irrep` and `index`. The field `subduction_corepresentations` lists in `g` and
 `u` the terms for each $`J`$ up to `J_max`, and its `rule` states them for every $`J`$, as in section 11.
 
+In magnetic type III an entry of `splitting` also has `blocks`, the splitting matrices of section 33.1 at every index of
+its family. A block has `corepresentation`, `index` where the family has one, `copy` and `cases`. A case holds the
+matrix at the indices that meet its `condition`: `"always"`, or an even and an odd index, such as `"n even"` and
+`"n odd"`. It has `N` and `partners` as in section 33.1. In $`\mathsf{O(3)}(\mathsf{SO(3)})`$ the matrix is a multiple
+of the identity, and a case has `N` and `diagonal`, the entry of its diagonal, in place of `partners`.
+
 In $`\mathsf{SO(3)1'}`$, $`\mathsf{O(3)1'}`$ and $`\mathsf{O(3)}(\mathsf{SO(3)})`$, a term of a symmetrized power or of
 `level_operators` has `index_range` (`symbol`, `from`, `to` and `step`) in place of `index`. The multiplicity $`c_{K}`$ of $`D^{(K)}`$ in the
 symmetrized cube of $`D^{(J)}`$ is the coefficient of $`t^{3J-K}`$ in
@@ -774,7 +898,10 @@ those of section 35.2. In magnetic type II a copy in the operators of a member o
 family laws of `clebsch_gordan` at the member's index (section 37.7). A copy in the quantity is a block of
 section 14.1 at the parity of the quantity (rule 6). On a member of $`D^{(J)}`$, as on a restriction, the copy of
 $`D^{(K)}`$ in the operators is the unit tensor operator of rank $`K`$, and the kets form the copy in the quantity. In
-magnetic type III the couplings are the reduced row echelon basis of section 35.2.
+magnetic type III the copy rule is that of section 35.2. A copy in the operators of a member of an axial group is
+then a copy of the family laws of `clebsch_gordan` in the product of the member and its conjugate. A copy in the
+quantity is a block of section 32.4. On a member of $`D^{(J)}`$ the copies are those of magnetic type II times the
+splitting matrices of section 37.4.
 
 The field `level_couplings` of a continuous record has these fields:
 
@@ -934,6 +1061,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\left(\begin{smallmatrix} 0 & -1 \\ 1 & 0 \end{smallmatrix}\right)`$ | a matrix, in parentheses: in script size in tables and in the prose, in text size in displays | 0.1 |
 | $`[ ]`$ | brackets: an interval, or a stored array or an entry of one, such as $`C[(\mu_1,\mu_2),\mu]`$ | 0.1 |
 | $`[\mathcal{D}^{2}]`$ | the symmetrized square of a corepresentation $`\mathcal{D}`$, with $`[\mathcal{D}^{3}]`$ its symmetrized cube | 34 |
+| $`\lvert x\rvert`$ | the absolute value of $`x`$, or the order $`\lvert \mathsf{G}\rvert`$ of a group $`\mathsf{G}`$ | 0.1 |
 | $`\{ \}`$ | braces: a set, or the antisymmetric part of a square $`\Gamma \otimes \Gamma`$ | 0.1 |
 | $`\{\mathcal{D}^{2}\}`$ | the antisymmetrized square of a corepresentation $`\mathcal{D}`$ | 34 |
 | $`\lvert {\mu_1}\,{\mu_2}\rangle`$ | the product $`\bigl\lvert{}^{\Gamma_1}_{\,\mu_1}\bigr\rangle\bigl\lvert{}^{\Gamma_2}_{\,\mu_2}\bigr\rangle`$ of two partners, or $`\bigl\lvert{}^{J_1}_{\,m_1}\bigr\rangle\bigl\lvert{}^{J_2}_{\,m_2}\bigr\rangle`$ of two kets | 0.1 |
@@ -948,6 +1076,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathbb{C}`$ | the complex numbers | 0.1 |
 | $`\mathsfit{C_2'}`$ | a binary rotation about a horizontal axis: $`\mathsfit{C_2'}`$ in the class of $`\mathsfit{C_{2x}}`$, $`\mathsfit{C_2''}`$ in the other | 5 |
 | $`\mathsfit{C_2'}(\psi)`$ | the binary rotation about the horizontal axis at the azimuth $`\psi`$ (the $`x`$ axis for $`\psi = 0`$) | 16 |
+| case | a kind of block of the symmetry-adapted bases, by the condition that gives it | 0.1 |
 | case | the case (a), (b) or (c) of an irrep or of a corepresentation | 32.1 |
 | centralizer | the centralizer of a subgroup in the group, by its class | 36 |
 | $`\chi`$ | the one-dimensional real irrep of $`\mathsf{G}`$ with kernel $`\mathsf{H}`$, of value $`\theta`$ | 30.1 |
@@ -971,7 +1100,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsfit{C}(\phi)`$ | the rotation by $`\phi`$ about $`z`$, or its class in $`\mathsf{SO(3)}`$ and $`\mathsf{O(3)}`$, the rotations by $`\phi`$ about any axis | 16 |
 | cross. sym., cross. anti. | symmetric and antisymmetric under the crossing: the rule that distinguishes two copies of an irrep or of a corepresentation in a product | 0.1 |
 | $`\mathsf{C_{s}}`$ | the group of one mirror | 2 |
-| $`\mathcal{D}`$ | a corepresentation, in the order of operators | 32.2 |
+| $`\mathcal{D}`$ | a corepresentation, in the order of operators, with $`\mathcal{D}'`$ its conjugate | 32.2 |
 | $`\mathcal{D}`$ | the cell: the part of the fundamental domain $`\mathcal{F}`$ in $`\mathsf{SO(3)}`$, one element of every coset of $`\mathsf{G} \cap \mathsf{SO(3)}`$ | 17 |
 | $`D^{(J)}`$ | the irrep of $`\mathsf{SO(3)}`$ of angular momentum $`J`$ | 11 |
 | $`D^{\Gamma}(\mathsfit{g})`$ | the matrix of the irrep $`\Gamma`$ at the element $`\mathsfit{g}`$ | 9 |
@@ -994,6 +1123,7 @@ This index lists the common notation of the documents and selected symbols of th
 | electric | the electric multipoles of a rank, by their number | 35.1 |
 | electric toroidal | the electric toroidal multipoles of a rank, by their number | 35.1 |
 | element | the element of a component at its angle | 0.1 |
+| $`e_m`$ | the coefficient of the ket $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$ in a basis vector, its amplitude being $`e_m\sqrt{F_m/\mathrm{tot}}`$ | 14 |
 | $`e\sqrt{r}`$ | the stored value of a coefficient of a coupling, $`e`$ an exact value and $`r = w/\mathcal{N}`$, with $`w`$ its weight | 35.2 |
 | ET | the couplings of a level to an electric toroidal quantity at the ranks 0 to 4, by their number | 35.2 |
 | $`\mathrm{e[V^{2}]}`$ | the Jahn symbol of a space of Cartesian tensors: V a polar vector, e an axial factor, a power the number of factors, brackets their symmetrized product, braces their antisymmetrized one | 13 |
@@ -1003,6 +1133,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`F`$ | the exact rotation of the field `frame`, which carries the elements of the record of $`\mathsf{H}`$ to their images in $`\mathsf{G}`$ | 30.3 |
 | family | a family of irreps | 0.1 |
 | $`F_m`$ | the weight $`(J + m)!\,(J - m)!`$ of the ket $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$ | 14 |
+| from | the block of $`\mathsf{G}`$ that a copy of a corepresentation comes from, by its irrep and its copy index | 32.4 |
 | $`\mathsf{G}`$ | a group of this catalogue (a document names its own group) | 0.1 |
 | $`\mathrm{\scriptsize G}`$ | a four-dimensional irrep | 6 |
 | $`\mathsfit{g}`$ | an element of the group | 0.1 |
@@ -1026,7 +1157,6 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathrm{i}`$ | the imaginary unit | 0.1 |
 | $`\mathsfit{i}`$ | the inversion | 0.1 |
 | $`\mathsf{I_{h}}`$ | $`\mathsf{I}`$ with the inversion | 3 |
-| $`\operatorname{Im}`$ | the imaginary part | 0.1 |
 | index | the range of the index of the irreps of a family, such as $`n \ge 1`$ | 0.1 |
 | $`\mathsfit{\infty\sigma_v}`$ | an atom of the class space: the class of all the $`\mathsfit{\sigma_v}(\psi)`$, or of all the $`\mathsfit{C_2'}(\psi)`$ | 0.1 |
 | $`\iota`$ | the indicator of an irrep of $`\mathsf{H}`$: $`+1`$, $`-1`$ or $`0`$ in the cases (a), (b) and (c) | 32.1 |
@@ -1075,12 +1205,13 @@ This index lists the common notation of the documents and selected symbols of th
 | polynomial | the polynomial in $`x`$, $`y`$, $`z`$ of a function or of an invariant, or in the components of two vectors | 0.1 |
 | properties | the tensor properties that a row names, in words | 35 |
 | $`\psi`$ | the azimuth of an element of an atom of the class space, $`\mathsfit{\sigma_v}(\psi)`$ or $`\mathsfit{C_2'}(\psi)`$ | 0.2 |
+| $`q_m`$ | the integer coefficients of a vector stored with a common factor | 14 |
 | $`\mathsfit{R}`$ | the rotation part $`(\det \mathsfit{g})\,\mathsfit{g}`$ of an element $`\mathsfit{g}`$ | 4 |
 | $`\mathbb{R}`$ | the real numbers | 0.1 |
-| $`\operatorname{Re}`$ | the real part | 0.1 |
 | reality | the reality of an irrep: real, pseudoreal or complex | 0.1 |
 | rule | the number of couplings of each member of a family to a quantity of a kind at every index and rank, by its conditions | 37.8 |
 | $`\mathsfit{R_{\mathbf{v}}}(\omega)`$ | the rotation by $`\omega`$ about the axis $`\mathbf{v}`$, counterclockwise as seen from its tip ($`\mathsfit{R_z}`$ and $`\mathsfit{R_y}`$ for $`\mathbf{v}`$ along $`z`$ and $`y`$), or the element with matrix $`P(\mathsfit{R_{\mathbf{v}}}(\omega))`$ | 4 |
+| $`S`$ | an intertwiner: from a parent block to an irrep of a derived record, or the splitting matrix of a corepresentation of $`\mathsf{G1'}`$ into the copies of the terms of its restriction | 14 |
 | $`\mathsf{S_{2\mathnormal{N}}}`$ | the cyclic group generated by the rotoreflection $`\mathsfit{\sigma_h} \mathsfit{R_z}(\pi/N)`$ | 3 |
 | $`\mathsfit{\sigma}`$ | a mirror of $`\mathsf{I_{h}}`$, of the class $`\mathsfit{15\sigma}`$ | 5 |
 | $`\mathsfit{\sigma_d}`$ | a vertical mirror outside the class of $`\mathsfit{\sigma_v}(0)`$, or a diagonal mirror of $`\mathsf{T_{d}}`$ and $`\mathsf{O_{h}}`$ | 5 |
@@ -1102,10 +1233,13 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\theta`$ | the sign of an element of the parent: $`+1`$ when it is unitary, $`-1`$ when it is antiunitary | 30.1 |
 | $`\varTheta`$ | time reversal | 30.1 |
 | $`T^{(J)}_{m}`$ | the spherical component $`m`$ of a quantity of rank $`J`$, which transforms as the ket $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$ | 35.2 |
+| $`\mathrm{tot}`$ | the normalization $`\sum_m \lvert e_m\rvert^2 F_m`$ of a basis vector | 14 |
 | type | the magnetic type of a subgroup, I, II or III | 36 |
 | $`U`$ | the unitary part of the matrix of the representative in a corepresentation, $`\mathcal{D}(\mathsfit{a}) = UK`$, with $`U_1`$ and $`U_2`$ those of two factors | 38 |
 | $`U(\mathsfit{R})`$ | the rotation operator $`\mathrm{e}^{-\mathrm{i}\gamma J_z}\mathrm{e}^{-\mathrm{i}\beta J_y}\mathrm{e}^{-\mathrm{i}\alpha J_z}`$ of $`\mathsfit{R}`$, with $`\mathsfit{R}`$ acting on the kets as $`U(\mathsfit{R}^{-1})`$ | 9 |
 | $`\mathbf{v}`$ | the axis of an element, or the normal of its mirror | 4 |
+| $`v`$ | a symmetry-adapted vector, a combination of kets $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$, with $`v_\mu`$ the partner $`\mu`$ of a block | 14 |
+| vector | a symmetry-adapted vector | 0.1 |
 | $`x, y, z`$ | the coordinates of a point and the coordinate axes, or the variables of the polynomials | 4 |
 | $`\mathsf{Z_{\mathnormal{n}}}`$ | the cyclic group of order $`n`$ | 2 |
 | $`\mathsf{Z_{2}^{T}}`$ | the group $`\{\mathsfit{E}, \varTheta\}`$ of time reversal, in the name $`\mathsf{G} \times \mathsf{Z_{2}^{T}}`$ of $`\mathsf{G1'}`$ in condensed-matter physics | 30.2 |

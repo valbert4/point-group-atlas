@@ -1122,6 +1122,11 @@ def record(stem):
         doc["splitting"] = splitting(M, coreps)
         doc["level_operators"] = level_operators(M, coreps)
     doc["subgroup_classes"] = subgroup_classes(M)
+    if not M.grey:
+        # the bases at half-integer J adapted to the representative (sections 42.4 and 49.4): splitting[].blocks and
+        # subduction_basis
+        from . import bw_continuous as BC
+        BC.add_to_record("magnetic-double", stem, doc)
     # the couplings of the spinor levels (section 49.7): level_couplings and vector_series, and the record's file of
     # tensors
     from . import lc_continuous as LCC

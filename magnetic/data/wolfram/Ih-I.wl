@@ -7450,46 +7450,6073 @@ o3m = <|
   },
   "splitting" -> {
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "A1",
+          "partners" -> {<|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1|>}|>}
+        |>
+      },
       "irrep" -> "A1g",
       "terms" -> {<|"corepresentation" -> "A1", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "T1",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> 1, "i" -> 2|>}|>,
+            <|"mu" -> 3, "terms" -> {<|"e" -> 1, "i" -> 3|>}|>
+          }
+        |>
+      },
       "irrep" -> "T1g",
       "terms" -> {<|"corepresentation" -> "T1", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "T2",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> 1, "i" -> 2|>}|>,
+            <|"mu" -> 3, "terms" -> {<|"e" -> 1, "i" -> 3|>}|>
+          }
+        |>
+      },
       "irrep" -> "T2g",
       "terms" -> {<|"corepresentation" -> "T2", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "G",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> 1, "i" -> 2|>}|>,
+            <|"mu" -> 3, "terms" -> {<|"e" -> 1, "i" -> 3|>}|>,
+            <|"mu" -> 4, "terms" -> {<|"e" -> 1, "i" -> 4|>}|>
+          }
+        |>
+      },
       "irrep" -> "Gg",
       "terms" -> {<|"corepresentation" -> "G", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "H",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> 1, "i" -> 2|>}|>,
+            <|"mu" -> 3, "terms" -> {<|"e" -> 1, "i" -> 3|>}|>,
+            <|"mu" -> 4, "terms" -> {<|"e" -> 1, "i" -> 4|>}|>,
+            <|"mu" -> 5, "terms" -> {<|"e" -> 1, "i" -> 5|>}|>
+          }
+        |>
+      },
       "irrep" -> "Hg",
       "terms" -> {<|"corepresentation" -> "H", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "A1",
+          "partners" -> {<|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 1|>}|>}
+        |>
+      },
       "irrep" -> "A1u",
       "terms" -> {<|"corepresentation" -> "A1", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "T1",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 2|>}|>,
+            <|"mu" -> 3, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 3|>}|>
+          }
+        |>
+      },
       "irrep" -> "T1u",
       "terms" -> {<|"corepresentation" -> "T1", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "T2",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 2|>}|>,
+            <|"mu" -> 3, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 3|>}|>
+          }
+        |>
+      },
       "irrep" -> "T2u",
       "terms" -> {<|"corepresentation" -> "T2", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "G",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 2|>}|>,
+            <|"mu" -> 3, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 3|>}|>,
+            <|"mu" -> 4, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 4|>}|>
+          }
+        |>
+      },
       "irrep" -> "Gu",
       "terms" -> {<|"corepresentation" -> "G", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "H",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 2|>}|>,
+            <|"mu" -> 3, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 3|>}|>,
+            <|"mu" -> 4, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 4|>}|>,
+            <|"mu" -> 5, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 5|>}|>
+          }
+        |>
+      },
       "irrep" -> "Hu",
       "terms" -> {<|"corepresentation" -> "H", "multiplicity" -> 1|>}
     |>
   },
+  "subduction_basis" -> <|
+    "enumerated" -> <|
+      "J_max" -> 10,
+      "J_min" -> 0,
+      "block_count" -> 33,
+      "blocks" -> {
+        <|
+          "J" -> 0,
+          "corepresentation" -> "A1",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "A1g", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> 0|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 1,
+          "corepresentation" -> "T1",
+          "dim" -> 3,
+          "from" -> <|"irrep" -> "T1u", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {<|"m" -> -1, "q" -> {1, 1}|>, <|"m" -> 1, "q" -> {-1, 1}|>},
+              "factor" -> Exp[2 Pi I/4],
+              "mu" -> 1
+            |>,
+            <|"components" -> {<|"e" -> -1, "m" -> -1|>, <|"e" -> -1, "m" -> 1|>}, "mu" -> 2|>,
+            <|"components" -> {<|"e" -> Exp[2 Pi I/4], "m" -> 0|>}, "mu" -> 3|>
+          }
+        |>,
+        <|
+          "J" -> 2,
+          "corepresentation" -> "H",
+          "dim" -> 5,
+          "from" -> <|"irrep" -> "Hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (2 + -6 Exp[2 Pi I/60] + 2 Exp[2 Pi I 2/60] + -4 Exp[2 Pi I 4/60] + 9 Exp[2 Pi I 5/60] + -4 Exp[2 Pi I 6/60] + 6 Exp[2 Pi I 7/60] + -2 Exp[2 Pi I 8/60] + 6 Exp[2 Pi I 9/60] + -2 Exp[2 Pi I 10/60] + 6 Exp[2 Pi I 11/60] + -6 Exp[2 Pi I 13/60] + 4 Exp[2 Pi I 14/60] + -6 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-8 + 4 Exp[2 Pi I/60] + -8 Exp[2 Pi I 2/60] + 16 Exp[2 Pi I 4/60] + 4 Exp[2 Pi I 5/60] + 16 Exp[2 Pi I 6/60] + 4 Exp[2 Pi I 7/60] + 8 Exp[2 Pi I 8/60] + -4 Exp[2 Pi I 9/60] + 8 Exp[2 Pi I 10/60] + -4 Exp[2 Pi I 11/60] + -4 Exp[2 Pi I 13/60] + -16 Exp[2 Pi I 14/60] + -4 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|"e" -> 18 Exp[2 Pi I/12], "m" -> 0|>,
+                <|
+                  "e" -> (-8 + -4 Exp[2 Pi I/60] + -8 Exp[2 Pi I 2/60] + 16 Exp[2 Pi I 4/60] + -4 Exp[2 Pi I 5/60] + 16 Exp[2 Pi I 6/60] + -4 Exp[2 Pi I 7/60] + 8 Exp[2 Pi I 8/60] + 4 Exp[2 Pi I 9/60] + 8 Exp[2 Pi I 10/60] + 4 Exp[2 Pi I 11/60] + 4 Exp[2 Pi I 13/60] + -16 Exp[2 Pi I 14/60] + 4 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-2 + -6 Exp[2 Pi I/60] + -2 Exp[2 Pi I 2/60] + 4 Exp[2 Pi I 4/60] + 9 Exp[2 Pi I 5/60] + 4 Exp[2 Pi I 6/60] + 6 Exp[2 Pi I 7/60] + 2 Exp[2 Pi I 8/60] + 6 Exp[2 Pi I 9/60] + 2 Exp[2 Pi I 10/60] + 6 Exp[2 Pi I 11/60] + -6 Exp[2 Pi I 13/60] + -4 Exp[2 Pi I 14/60] + -6 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-2 Exp[2 Pi I/60] + Exp[2 Pi I 7/60] + 2 Exp[2 Pi I 9/60] + 2 Exp[2 Pi I 10/60] + 2 Exp[2 Pi I 11/60] + -1 Exp[2 Pi I 13/60] + -2 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|"e" -> (4 Exp[2 Pi I/12] + -4 Exp[2 Pi I 3/12]), "m" -> -1|>,
+                <|
+                  "e" -> (4 Exp[2 Pi I/60] + -4 Exp[2 Pi I 5/60] + -2 Exp[2 Pi I 7/60] + -4 Exp[2 Pi I 9/60] + -4 Exp[2 Pi I 11/60] + 2 Exp[2 Pi I 13/60]),
+                  "m" -> 0
+                |>,
+                <|"e" -> (-4 Exp[2 Pi I/12] + 4 Exp[2 Pi I 3/12]), "m" -> 1|>,
+                <|
+                  "e" -> (-2 Exp[2 Pi I/60] + Exp[2 Pi I 7/60] + 2 Exp[2 Pi I 9/60] + -2 Exp[2 Pi I 10/60] + 2 Exp[2 Pi I 11/60] + -1 Exp[2 Pi I 13/60] + -2 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-1 Exp[2 Pi I/8] + -1 Exp[2 Pi I 3/8]), "m" -> -2|>,
+                <|"e" -> -4 Exp[2 Pi I 3/8], "m" -> -1|>,
+                <|"e" -> -4 Exp[2 Pi I/8], "m" -> 1|>,
+                <|"e" -> (Exp[2 Pi I/8] + Exp[2 Pi I 3/8]), "m" -> 2|>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-2 + Exp[2 Pi I/60] + Exp[2 Pi I 7/60] + -1 Exp[2 Pi I 9/60] + 2 Exp[2 Pi I 10/60] + -1 Exp[2 Pi I 11/60] + -1 Exp[2 Pi I 13/60] + Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|"e" -> 4 Exp[2 Pi I/12], "m" -> -1|>,
+                <|
+                  "e" -> (-2 Exp[2 Pi I/60] + -4 Exp[2 Pi I 5/60] + -2 Exp[2 Pi I 7/60] + 2 Exp[2 Pi I 9/60] + 2 Exp[2 Pi I 11/60] + 2 Exp[2 Pi I 13/60] + 6 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|"e" -> -4 Exp[2 Pi I/12], "m" -> 1|>,
+                <|
+                  "e" -> (2 + Exp[2 Pi I/60] + Exp[2 Pi I 7/60] + -1 Exp[2 Pi I 9/60] + -2 Exp[2 Pi I 10/60] + -1 Exp[2 Pi I 11/60] + -1 Exp[2 Pi I 13/60] + Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (2 + 2 Exp[2 Pi I 2/60] + 2 Exp[2 Pi I 4/60] + 9 Exp[2 Pi I 5/60] + 2 Exp[2 Pi I 6/60] + 6 Exp[2 Pi I 7/60] + -2 Exp[2 Pi I 8/60] + -2 Exp[2 Pi I 10/60] + -6 Exp[2 Pi I 13/60] + -2 Exp[2 Pi I 14/60] + -9 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-8 + -8 Exp[2 Pi I/60] + -8 Exp[2 Pi I 2/60] + -8 Exp[2 Pi I 4/60] + 4 Exp[2 Pi I 5/60] + -8 Exp[2 Pi I 6/60] + 4 Exp[2 Pi I 7/60] + 8 Exp[2 Pi I 8/60] + 8 Exp[2 Pi I 9/60] + 8 Exp[2 Pi I 10/60] + 8 Exp[2 Pi I 11/60] + -4 Exp[2 Pi I 13/60] + 8 Exp[2 Pi I 14/60] + -4 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|"e" -> (18 Exp[2 Pi I/12] + -18 Exp[2 Pi I 3/12]), "m" -> 0|>,
+                <|
+                  "e" -> (-8 + 8 Exp[2 Pi I/60] + -8 Exp[2 Pi I 2/60] + -8 Exp[2 Pi I 4/60] + -4 Exp[2 Pi I 5/60] + -8 Exp[2 Pi I 6/60] + -4 Exp[2 Pi I 7/60] + 8 Exp[2 Pi I 8/60] + -8 Exp[2 Pi I 9/60] + 8 Exp[2 Pi I 10/60] + -8 Exp[2 Pi I 11/60] + 4 Exp[2 Pi I 13/60] + 8 Exp[2 Pi I 14/60] + 4 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-2 + -2 Exp[2 Pi I 2/60] + -2 Exp[2 Pi I 4/60] + 9 Exp[2 Pi I 5/60] + -2 Exp[2 Pi I 6/60] + 6 Exp[2 Pi I 7/60] + 2 Exp[2 Pi I 8/60] + 2 Exp[2 Pi I 10/60] + -6 Exp[2 Pi I 13/60] + 2 Exp[2 Pi I 14/60] + -9 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>
+              },
+              "mu" -> 5
+            |>
+          }
+        |>,
+        <|
+          "J" -> 3,
+          "corepresentation" -> "T2",
+          "dim" -> 3,
+          "from" -> <|"irrep" -> "T2u", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> Exp[2 Pi I/4], "m" -> -3|>,
+                <|
+                  "e" -> (-12 Exp[2 Pi I 3/20] + 21 Exp[2 Pi I 5/20] + -12 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (12 Exp[2 Pi I 3/20] + -21 Exp[2 Pi I 5/20] + 12 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|"e" -> -1 Exp[2 Pi I/4], "m" -> 3|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -1, "m" -> -3|>,
+                <|"e" -> (9 + -12 Exp[2 Pi I 2/5] + -12 Exp[2 Pi I 3/5]), "m" -> -1|>,
+                <|"e" -> (9 + -12 Exp[2 Pi I 2/5] + -12 Exp[2 Pi I 3/5]), "m" -> 1|>,
+                <|"e" -> -1, "m" -> 3|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -3 Exp[2 Pi I/4], "m" -> -2|>,
+                <|
+                  "e" -> (4 Exp[2 Pi I 3/20] + -2 Exp[2 Pi I 5/20] + 4 Exp[2 Pi I 7/20]),
+                  "m" -> 0
+                |>,
+                <|"e" -> -3 Exp[2 Pi I/4], "m" -> 2|>
+              },
+              "mu" -> 3
+            |>
+          }
+        |>,
+        <|
+          "J" -> 3,
+          "corepresentation" -> "G",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "Gu", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (3 + 7 Exp[2 Pi I/20] + Exp[2 Pi I 2/20] + Exp[2 Pi I 3/20] + 3 Exp[2 Pi I 4/20] + 6 Exp[2 Pi I 5/20] + -3 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (4 + -16 Exp[2 Pi I/20] + -2 Exp[2 Pi I 2/20] + -8 Exp[2 Pi I 3/20] + 4 Exp[2 Pi I 4/20] + -8 Exp[2 Pi I 5/20] + 4 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-25 + 5 Exp[2 Pi I/20] + -15 Exp[2 Pi I 2/20] + -5 Exp[2 Pi I 3/20] + -25 Exp[2 Pi I 4/20] + 10 Exp[2 Pi I 5/20] + -5 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|"e" -> -20 Exp[2 Pi I 3/5], "m" -> 0|>,
+                <|
+                  "e" -> (25 + 5 Exp[2 Pi I/20] + 15 Exp[2 Pi I 2/20] + -5 Exp[2 Pi I 3/20] + 25 Exp[2 Pi I 4/20] + 10 Exp[2 Pi I 5/20] + -5 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (4 + 16 Exp[2 Pi I/20] + -2 Exp[2 Pi I 2/20] + 8 Exp[2 Pi I 3/20] + 4 Exp[2 Pi I 4/20] + 8 Exp[2 Pi I 5/20] + -4 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-3 + 7 Exp[2 Pi I/20] + -1 Exp[2 Pi I 2/20] + Exp[2 Pi I 3/20] + -3 Exp[2 Pi I 4/20] + 6 Exp[2 Pi I 5/20] + -3 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-1 Exp[2 Pi I/20] + 7 Exp[2 Pi I 2/20] + 2 Exp[2 Pi I 3/20] + -11 Exp[2 Pi I 4/20] + 2 Exp[2 Pi I 5/20] + 7 Exp[2 Pi I 6/20] + -1 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (12 Exp[2 Pi I/20] + -4 Exp[2 Pi I 2/20] + -4 Exp[2 Pi I 3/20] + 2 Exp[2 Pi I 4/20] + -4 Exp[2 Pi I 5/20] + -4 Exp[2 Pi I 6/20] + 12 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-15 Exp[2 Pi I/20] + -5 Exp[2 Pi I 2/20] + 10 Exp[2 Pi I 3/20] + 5 Exp[2 Pi I 4/20] + 10 Exp[2 Pi I 5/20] + -5 Exp[2 Pi I 6/20] + -15 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|"e" -> -20 Exp[2 Pi I/5], "m" -> 0|>,
+                <|
+                  "e" -> (-15 Exp[2 Pi I/20] + 5 Exp[2 Pi I 2/20] + 10 Exp[2 Pi I 3/20] + -5 Exp[2 Pi I 4/20] + 10 Exp[2 Pi I 5/20] + 5 Exp[2 Pi I 6/20] + -15 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-12 Exp[2 Pi I/20] + -4 Exp[2 Pi I 2/20] + 4 Exp[2 Pi I 3/20] + 2 Exp[2 Pi I 4/20] + 4 Exp[2 Pi I 5/20] + -4 Exp[2 Pi I 6/20] + -12 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-1 Exp[2 Pi I/20] + -7 Exp[2 Pi I 2/20] + 2 Exp[2 Pi I 3/20] + 11 Exp[2 Pi I 4/20] + 2 Exp[2 Pi I 5/20] + -7 Exp[2 Pi I 6/20] + -1 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-7 + -1 Exp[2 Pi I/20] + 7 Exp[2 Pi I 2/20] + 2 Exp[2 Pi I 3/20] + -3 Exp[2 Pi I 5/20] + -4 Exp[2 Pi I 6/20] + -1 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (4 + 12 Exp[2 Pi I/20] + -4 Exp[2 Pi I 2/20] + -24 Exp[2 Pi I 3/20] + 16 Exp[2 Pi I 5/20] + -2 Exp[2 Pi I 6/20] + -8 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (5 + -15 Exp[2 Pi I/20] + -5 Exp[2 Pi I 2/20] + 30 Exp[2 Pi I 3/20] + -25 Exp[2 Pi I 5/20] + 5 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-20 + -20 Exp[2 Pi I/5] + -20 Exp[2 Pi I 2/5] + -20 Exp[2 Pi I 3/5]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-5 + -15 Exp[2 Pi I/20] + 5 Exp[2 Pi I 2/20] + 30 Exp[2 Pi I 3/20] + -25 Exp[2 Pi I 5/20] + 5 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (4 + -12 Exp[2 Pi I/20] + -4 Exp[2 Pi I 2/20] + 24 Exp[2 Pi I 3/20] + -16 Exp[2 Pi I 5/20] + -2 Exp[2 Pi I 6/20] + 8 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (7 + -1 Exp[2 Pi I/20] + -7 Exp[2 Pi I 2/20] + 2 Exp[2 Pi I 3/20] + -3 Exp[2 Pi I 5/20] + 4 Exp[2 Pi I 6/20] + -1 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-4 + 7 Exp[2 Pi I/20] + Exp[2 Pi I 2/20] + -4 Exp[2 Pi I 3/20] + -1 Exp[2 Pi I 4/20] + Exp[2 Pi I 5/20] + 4 Exp[2 Pi I 6/20] + -8 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-2 + -16 Exp[2 Pi I/20] + -2 Exp[2 Pi I 2/20] + 12 Exp[2 Pi I 3/20] + 2 Exp[2 Pi I 4/20] + -8 Exp[2 Pi I 5/20] + 2 Exp[2 Pi I 6/20] + 24 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (40 + 5 Exp[2 Pi I/20] + -15 Exp[2 Pi I 2/20] + 15 Exp[2 Pi I 4/20] + -5 Exp[2 Pi I 5/20] + -40 Exp[2 Pi I 6/20]),
+                  "m" -> -1
+                |>,
+                <|"e" -> 20 Exp[2 Pi I 2/5], "m" -> 0|>,
+                <|
+                  "e" -> (-40 + 5 Exp[2 Pi I/20] + 15 Exp[2 Pi I 2/20] + -15 Exp[2 Pi I 4/20] + -5 Exp[2 Pi I 5/20] + 40 Exp[2 Pi I 6/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-2 + 16 Exp[2 Pi I/20] + -2 Exp[2 Pi I 2/20] + -12 Exp[2 Pi I 3/20] + 2 Exp[2 Pi I 4/20] + 8 Exp[2 Pi I 5/20] + 2 Exp[2 Pi I 6/20] + -24 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (4 + 7 Exp[2 Pi I/20] + -1 Exp[2 Pi I 2/20] + -4 Exp[2 Pi I 3/20] + Exp[2 Pi I 4/20] + Exp[2 Pi I 5/20] + -4 Exp[2 Pi I 6/20] + -8 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>
+              },
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "J" -> 4,
+          "corepresentation" -> "G",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "Gg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (2 Exp[2 Pi I/20] + 5 Exp[2 Pi I 2/20] + -4 Exp[2 Pi I 3/20] + 6 Exp[2 Pi I 5/20] + -3 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (14 + -18 Exp[2 Pi I/20] + -12 Exp[2 Pi I 2/20] + -2 Exp[2 Pi I 3/20] + 14 Exp[2 Pi I 4/20] + -16 Exp[2 Pi I 5/20] + 8 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-28 Exp[2 Pi I 3/20] + 28 Exp[2 Pi I 5/20] + -14 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (14 + -14 Exp[2 Pi I/20] + 28 Exp[2 Pi I 2/20] + -14 Exp[2 Pi I 3/20] + 14 Exp[2 Pi I 4/20]),
+                  "m" -> -1
+                |>,
+                <|"e" -> -70 Exp[2 Pi I 3/5], "m" -> 0|>,
+                <|
+                  "e" -> (-14 + -14 Exp[2 Pi I/20] + -28 Exp[2 Pi I 2/20] + -14 Exp[2 Pi I 3/20] + -14 Exp[2 Pi I 4/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (28 Exp[2 Pi I 3/20] + -28 Exp[2 Pi I 5/20] + 14 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-14 + -18 Exp[2 Pi I/20] + 12 Exp[2 Pi I 2/20] + -2 Exp[2 Pi I 3/20] + -14 Exp[2 Pi I 4/20] + -16 Exp[2 Pi I 5/20] + 8 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-2 Exp[2 Pi I/20] + 5 Exp[2 Pi I 2/20] + 4 Exp[2 Pi I 3/20] + -6 Exp[2 Pi I 5/20] + 3 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-3 Exp[2 Pi I/20] + -2 Exp[2 Pi I 2/20] + Exp[2 Pi I 3/20] + Exp[2 Pi I 4/20] + Exp[2 Pi I 5/20] + -2 Exp[2 Pi I 6/20] + -3 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-10 Exp[2 Pi I/20] + -10 Exp[2 Pi I 2/20] + 8 Exp[2 Pi I 3/20] + 14 Exp[2 Pi I 4/20] + 8 Exp[2 Pi I 5/20] + -10 Exp[2 Pi I 6/20] + -10 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|"e" -> 14 Exp[2 Pi I/5], "m" -> -2|>,
+                <|
+                  "e" -> (14 Exp[2 Pi I/20] + 42 Exp[2 Pi I 2/20] + -70 Exp[2 Pi I 4/20] + 42 Exp[2 Pi I 6/20] + 14 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-42 Exp[2 Pi I/20] + 14 Exp[2 Pi I 3/20] + 14 Exp[2 Pi I 5/20] + -42 Exp[2 Pi I 7/20]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-14 Exp[2 Pi I/20] + 42 Exp[2 Pi I 2/20] + -70 Exp[2 Pi I 4/20] + 42 Exp[2 Pi I 6/20] + -14 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|"e" -> -14 Exp[2 Pi I/5], "m" -> 2|>,
+                <|
+                  "e" -> (10 Exp[2 Pi I/20] + -10 Exp[2 Pi I 2/20] + -8 Exp[2 Pi I 3/20] + 14 Exp[2 Pi I 4/20] + -8 Exp[2 Pi I 5/20] + -10 Exp[2 Pi I 6/20] + 10 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-3 Exp[2 Pi I/20] + 2 Exp[2 Pi I 2/20] + Exp[2 Pi I 3/20] + -1 Exp[2 Pi I 4/20] + Exp[2 Pi I 5/20] + 2 Exp[2 Pi I 6/20] + -3 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (2 + -3 Exp[2 Pi I/20] + -2 Exp[2 Pi I 2/20] + 6 Exp[2 Pi I 3/20] + -4 Exp[2 Pi I 5/20] + -1 Exp[2 Pi I 6/20] + 2 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (10 + -10 Exp[2 Pi I/20] + -10 Exp[2 Pi I 2/20] + 20 Exp[2 Pi I 3/20] + -18 Exp[2 Pi I 5/20] + 4 Exp[2 Pi I 6/20] + 2 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (14 + 14 Exp[2 Pi I/5] + 14 Exp[2 Pi I 2/5] + 14 Exp[2 Pi I 3/5]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-42 + 14 Exp[2 Pi I/20] + 42 Exp[2 Pi I 2/20] + -28 Exp[2 Pi I 3/20] + 14 Exp[2 Pi I 5/20] + -28 Exp[2 Pi I 6/20] + -14 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-42 Exp[2 Pi I/20] + 84 Exp[2 Pi I 3/20] + -56 Exp[2 Pi I 5/20] + 28 Exp[2 Pi I 7/20]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-42 + -14 Exp[2 Pi I/20] + 42 Exp[2 Pi I 2/20] + 28 Exp[2 Pi I 3/20] + -14 Exp[2 Pi I 5/20] + -28 Exp[2 Pi I 6/20] + 14 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-14 + -14 Exp[2 Pi I/5] + -14 Exp[2 Pi I 2/5] + -14 Exp[2 Pi I 3/5]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (10 + 10 Exp[2 Pi I/20] + -10 Exp[2 Pi I 2/20] + -20 Exp[2 Pi I 3/20] + 18 Exp[2 Pi I 5/20] + 4 Exp[2 Pi I 6/20] + -2 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-2 + -3 Exp[2 Pi I/20] + 2 Exp[2 Pi I 2/20] + 6 Exp[2 Pi I 3/20] + -4 Exp[2 Pi I 5/20] + Exp[2 Pi I 6/20] + 2 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (5 + -2 Exp[2 Pi I/20] + -5 Exp[2 Pi I 2/20] + -1 Exp[2 Pi I 3/20] + 5 Exp[2 Pi I 4/20] + 4 Exp[2 Pi I 5/20] + -5 Exp[2 Pi I 6/20] + -2 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (2 + 18 Exp[2 Pi I/20] + 12 Exp[2 Pi I 2/20] + -10 Exp[2 Pi I 3/20] + -12 Exp[2 Pi I 4/20] + 2 Exp[2 Pi I 5/20] + -2 Exp[2 Pi I 6/20] + -20 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-14 Exp[2 Pi I 3/20] + 28 Exp[2 Pi I 5/20] + -28 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (42 + 14 Exp[2 Pi I/20] + -28 Exp[2 Pi I 2/20] + -14 Exp[2 Pi I 3/20] + 28 Exp[2 Pi I 4/20] + 14 Exp[2 Pi I 5/20] + -42 Exp[2 Pi I 6/20] + -28 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|"e" -> -70 Exp[2 Pi I 2/5], "m" -> 0|>,
+                <|
+                  "e" -> (-42 + 14 Exp[2 Pi I/20] + 28 Exp[2 Pi I 2/20] + -14 Exp[2 Pi I 3/20] + -28 Exp[2 Pi I 4/20] + 14 Exp[2 Pi I 5/20] + 42 Exp[2 Pi I 6/20] + -28 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (14 Exp[2 Pi I 3/20] + -28 Exp[2 Pi I 5/20] + 28 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-2 + 18 Exp[2 Pi I/20] + -12 Exp[2 Pi I 2/20] + -10 Exp[2 Pi I 3/20] + 12 Exp[2 Pi I 4/20] + 2 Exp[2 Pi I 5/20] + 2 Exp[2 Pi I 6/20] + -20 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (5 + 2 Exp[2 Pi I/20] + -5 Exp[2 Pi I 2/20] + Exp[2 Pi I 3/20] + 5 Exp[2 Pi I 4/20] + -4 Exp[2 Pi I 5/20] + -5 Exp[2 Pi I 6/20] + 2 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>
+              },
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "J" -> 4,
+          "corepresentation" -> "H",
+          "dim" -> 5,
+          "from" -> <|"irrep" -> "Hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (24 + 4 Exp[2 Pi I 2/60] + -8 Exp[2 Pi I 4/60] + 57 Exp[2 Pi I 5/60] + -8 Exp[2 Pi I 6/60] + -4 Exp[2 Pi I 8/60] + 16 Exp[2 Pi I 10/60] + 8 Exp[2 Pi I 14/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (176 + 32 Exp[2 Pi I/60] + 80 Exp[2 Pi I 2/60] + -160 Exp[2 Pi I 4/60] + 24 Exp[2 Pi I 5/60] + -160 Exp[2 Pi I 6/60] + 32 Exp[2 Pi I 7/60] + -80 Exp[2 Pi I 8/60] + -32 Exp[2 Pi I 9/60] + 16 Exp[2 Pi I 10/60] + -32 Exp[2 Pi I 11/60] + -32 Exp[2 Pi I 13/60] + 160 Exp[2 Pi I 14/60] + -16 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-128 + 216 Exp[2 Pi I/60] + -72 Exp[2 Pi I 2/60] + 144 Exp[2 Pi I 4/60] + 180 Exp[2 Pi I 5/60] + 144 Exp[2 Pi I 6/60] + -216 Exp[2 Pi I 7/60] + 72 Exp[2 Pi I 8/60] + -216 Exp[2 Pi I 9/60] + 16 Exp[2 Pi I 10/60] + -216 Exp[2 Pi I 11/60] + 216 Exp[2 Pi I 13/60] + -144 Exp[2 Pi I 14/60] + 216 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (208 + 64 Exp[2 Pi I/60] + -16 Exp[2 Pi I 2/60] + 32 Exp[2 Pi I 4/60] + -104 Exp[2 Pi I 5/60] + 32 Exp[2 Pi I 6/60] + 64 Exp[2 Pi I 7/60] + 16 Exp[2 Pi I 8/60] + -64 Exp[2 Pi I 9/60] + 240 Exp[2 Pi I 10/60] + -64 Exp[2 Pi I 11/60] + -64 Exp[2 Pi I 13/60] + -32 Exp[2 Pi I 14/60] + 272 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|"e" -> -570 Exp[2 Pi I/12], "m" -> 0|>,
+                <|
+                  "e" -> (208 + -64 Exp[2 Pi I/60] + -16 Exp[2 Pi I 2/60] + 32 Exp[2 Pi I 4/60] + 104 Exp[2 Pi I 5/60] + 32 Exp[2 Pi I 6/60] + -64 Exp[2 Pi I 7/60] + 16 Exp[2 Pi I 8/60] + 64 Exp[2 Pi I 9/60] + 240 Exp[2 Pi I 10/60] + 64 Exp[2 Pi I 11/60] + 64 Exp[2 Pi I 13/60] + -32 Exp[2 Pi I 14/60] + -272 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (128 + 216 Exp[2 Pi I/60] + 72 Exp[2 Pi I 2/60] + -144 Exp[2 Pi I 4/60] + 180 Exp[2 Pi I 5/60] + -144 Exp[2 Pi I 6/60] + -216 Exp[2 Pi I 7/60] + -72 Exp[2 Pi I 8/60] + -216 Exp[2 Pi I 9/60] + -16 Exp[2 Pi I 10/60] + -216 Exp[2 Pi I 11/60] + 216 Exp[2 Pi I 13/60] + 144 Exp[2 Pi I 14/60] + 216 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (176 + -32 Exp[2 Pi I/60] + 80 Exp[2 Pi I 2/60] + -160 Exp[2 Pi I 4/60] + -24 Exp[2 Pi I 5/60] + -160 Exp[2 Pi I 6/60] + -32 Exp[2 Pi I 7/60] + -80 Exp[2 Pi I 8/60] + 32 Exp[2 Pi I 9/60] + 16 Exp[2 Pi I 10/60] + 32 Exp[2 Pi I 11/60] + 32 Exp[2 Pi I 13/60] + 160 Exp[2 Pi I 14/60] + 16 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-24 + -4 Exp[2 Pi I 2/60] + 8 Exp[2 Pi I 4/60] + 57 Exp[2 Pi I 5/60] + 8 Exp[2 Pi I 6/60] + 4 Exp[2 Pi I 8/60] + -16 Exp[2 Pi I 10/60] + -8 Exp[2 Pi I 14/60]),
+                  "m" -> 4
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (4 + 4 Exp[2 Pi I/60] + 4 Exp[2 Pi I 2/60] + -4 Exp[2 Pi I 4/60] + Exp[2 Pi I 5/60] + -4 Exp[2 Pi I 6/60] + -2 Exp[2 Pi I 7/60] + -4 Exp[2 Pi I 8/60] + -4 Exp[2 Pi I 9/60] + -4 Exp[2 Pi I 11/60] + 2 Exp[2 Pi I 13/60] + 4 Exp[2 Pi I 14/60] + 5 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|"e" -> (8 Exp[2 Pi I/12] + -8 Exp[2 Pi I 3/12]), "m" -> -3|>,
+                <|
+                  "e" -> (-8 + -32 Exp[2 Pi I/60] + -8 Exp[2 Pi I 2/60] + 8 Exp[2 Pi I 4/60] + 4 Exp[2 Pi I 5/60] + 8 Exp[2 Pi I 6/60] + 16 Exp[2 Pi I 7/60] + 8 Exp[2 Pi I 8/60] + 32 Exp[2 Pi I 9/60] + -16 Exp[2 Pi I 10/60] + 32 Exp[2 Pi I 11/60] + -16 Exp[2 Pi I 13/60] + -8 Exp[2 Pi I 14/60] + -28 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (8 Exp[2 Pi I 5/60] + -32 Exp[2 Pi I 7/60] + 32 Exp[2 Pi I 13/60] + -8 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-40 Exp[2 Pi I/60] + -10 Exp[2 Pi I 5/60] + 20 Exp[2 Pi I 7/60] + 40 Exp[2 Pi I 9/60] + 40 Exp[2 Pi I 11/60] + -20 Exp[2 Pi I 13/60] + -50 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-8 Exp[2 Pi I 5/60] + 32 Exp[2 Pi I 7/60] + -32 Exp[2 Pi I 13/60] + 8 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (8 + -32 Exp[2 Pi I/60] + 8 Exp[2 Pi I 2/60] + -8 Exp[2 Pi I 4/60] + 4 Exp[2 Pi I 5/60] + -8 Exp[2 Pi I 6/60] + 16 Exp[2 Pi I 7/60] + -8 Exp[2 Pi I 8/60] + 32 Exp[2 Pi I 9/60] + 16 Exp[2 Pi I 10/60] + 32 Exp[2 Pi I 11/60] + -16 Exp[2 Pi I 13/60] + 8 Exp[2 Pi I 14/60] + -28 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|"e" -> (-8 Exp[2 Pi I/12] + 8 Exp[2 Pi I 3/12]), "m" -> 3|>,
+                <|
+                  "e" -> (-4 + 4 Exp[2 Pi I/60] + -4 Exp[2 Pi I 2/60] + 4 Exp[2 Pi I 4/60] + Exp[2 Pi I 5/60] + 4 Exp[2 Pi I 6/60] + -2 Exp[2 Pi I 7/60] + 4 Exp[2 Pi I 8/60] + -4 Exp[2 Pi I 9/60] + -4 Exp[2 Pi I 11/60] + 2 Exp[2 Pi I 13/60] + -4 Exp[2 Pi I 14/60] + 5 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> Exp[2 Pi I/4], "m" -> -4|>,
+                <|
+                  "e" -> (2 + 2 Exp[2 Pi I 3/20] + 2 Exp[2 Pi I 4/20] + -2 Exp[2 Pi I 5/20] + -2 Exp[2 Pi I 6/20] + 2 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (4 Exp[2 Pi I 3/20] + -2 Exp[2 Pi I 5/20] + 4 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-6 + -2 Exp[2 Pi I 3/20] + 2 Exp[2 Pi I 4/20] + -6 Exp[2 Pi I 5/20] + -2 Exp[2 Pi I 6/20] + -2 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (6 + -2 Exp[2 Pi I 3/20] + -2 Exp[2 Pi I 4/20] + -6 Exp[2 Pi I 5/20] + 2 Exp[2 Pi I 6/20] + -2 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-4 Exp[2 Pi I 3/20] + 2 Exp[2 Pi I 5/20] + -4 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-2 + 2 Exp[2 Pi I 3/20] + -2 Exp[2 Pi I 4/20] + -2 Exp[2 Pi I 5/20] + 2 Exp[2 Pi I 6/20] + 2 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|"e" -> -1 Exp[2 Pi I/4], "m" -> 4|>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-2 Exp[2 Pi I/60] + 4 Exp[2 Pi I 2/60] + Exp[2 Pi I 5/60] + -2 Exp[2 Pi I 7/60] + -4 Exp[2 Pi I 8/60] + 2 Exp[2 Pi I 9/60] + 2 Exp[2 Pi I 11/60] + 2 Exp[2 Pi I 13/60] + -4 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|"e" -> 8 Exp[2 Pi I/12], "m" -> -3|>,
+                <|
+                  "e" -> (16 + 16 Exp[2 Pi I/60] + -8 Exp[2 Pi I 2/60] + 4 Exp[2 Pi I 5/60] + 16 Exp[2 Pi I 7/60] + 8 Exp[2 Pi I 8/60] + -16 Exp[2 Pi I 9/60] + -16 Exp[2 Pi I 10/60] + -16 Exp[2 Pi I 11/60] + -16 Exp[2 Pi I 13/60] + 8 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (32 Exp[2 Pi I/60] + 8 Exp[2 Pi I 5/60] + -32 Exp[2 Pi I 7/60] + -32 Exp[2 Pi I 9/60] + -32 Exp[2 Pi I 11/60] + 32 Exp[2 Pi I 13/60] + 32 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (20 Exp[2 Pi I/60] + -10 Exp[2 Pi I 5/60] + 20 Exp[2 Pi I 7/60] + -20 Exp[2 Pi I 9/60] + -20 Exp[2 Pi I 11/60] + -20 Exp[2 Pi I 13/60] + 40 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-32 Exp[2 Pi I/60] + -8 Exp[2 Pi I 5/60] + 32 Exp[2 Pi I 7/60] + 32 Exp[2 Pi I 9/60] + 32 Exp[2 Pi I 11/60] + -32 Exp[2 Pi I 13/60] + -32 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-16 + 16 Exp[2 Pi I/60] + 8 Exp[2 Pi I 2/60] + 4 Exp[2 Pi I 5/60] + 16 Exp[2 Pi I 7/60] + -8 Exp[2 Pi I 8/60] + -16 Exp[2 Pi I 9/60] + 16 Exp[2 Pi I 10/60] + -16 Exp[2 Pi I 11/60] + -16 Exp[2 Pi I 13/60] + 8 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|"e" -> -8 Exp[2 Pi I/12], "m" -> 3|>,
+                <|
+                  "e" -> (-2 Exp[2 Pi I/60] + -4 Exp[2 Pi I 2/60] + Exp[2 Pi I 5/60] + -2 Exp[2 Pi I 7/60] + 4 Exp[2 Pi I 8/60] + 2 Exp[2 Pi I 9/60] + 2 Exp[2 Pi I 11/60] + 2 Exp[2 Pi I 13/60] + -4 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-36 + 4 Exp[2 Pi I 2/60] + 4 Exp[2 Pi I 4/60] + 57 Exp[2 Pi I 5/60] + 4 Exp[2 Pi I 6/60] + -4 Exp[2 Pi I 8/60] + 16 Exp[2 Pi I 10/60] + -4 Exp[2 Pi I 14/60] + -57 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-112 + -64 Exp[2 Pi I/60] + 80 Exp[2 Pi I 2/60] + 80 Exp[2 Pi I 4/60] + 24 Exp[2 Pi I 5/60] + 80 Exp[2 Pi I 6/60] + 32 Exp[2 Pi I 7/60] + -80 Exp[2 Pi I 8/60] + 64 Exp[2 Pi I 9/60] + 16 Exp[2 Pi I 10/60] + 64 Exp[2 Pi I 11/60] + -32 Exp[2 Pi I 13/60] + -80 Exp[2 Pi I 14/60] + -40 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (40 + -72 Exp[2 Pi I 2/60] + -72 Exp[2 Pi I 4/60] + 180 Exp[2 Pi I 5/60] + -72 Exp[2 Pi I 6/60] + -216 Exp[2 Pi I 7/60] + 72 Exp[2 Pi I 8/60] + 16 Exp[2 Pi I 10/60] + 216 Exp[2 Pi I 13/60] + 72 Exp[2 Pi I 14/60] + -180 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-464 + -128 Exp[2 Pi I/60] + -16 Exp[2 Pi I 2/60] + -16 Exp[2 Pi I 4/60] + -104 Exp[2 Pi I 5/60] + -16 Exp[2 Pi I 6/60] + 64 Exp[2 Pi I 7/60] + 16 Exp[2 Pi I 8/60] + 128 Exp[2 Pi I 9/60] + 240 Exp[2 Pi I 10/60] + 128 Exp[2 Pi I 11/60] + -64 Exp[2 Pi I 13/60] + 16 Exp[2 Pi I 14/60] + -232 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|"e" -> (-570 Exp[2 Pi I/12] + 570 Exp[2 Pi I 3/12]), "m" -> 0|>,
+                <|
+                  "e" -> (-464 + 128 Exp[2 Pi I/60] + -16 Exp[2 Pi I 2/60] + -16 Exp[2 Pi I 4/60] + 104 Exp[2 Pi I 5/60] + -16 Exp[2 Pi I 6/60] + -64 Exp[2 Pi I 7/60] + 16 Exp[2 Pi I 8/60] + -128 Exp[2 Pi I 9/60] + 240 Exp[2 Pi I 10/60] + -128 Exp[2 Pi I 11/60] + 64 Exp[2 Pi I 13/60] + 16 Exp[2 Pi I 14/60] + 232 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-40 + 72 Exp[2 Pi I 2/60] + 72 Exp[2 Pi I 4/60] + 180 Exp[2 Pi I 5/60] + 72 Exp[2 Pi I 6/60] + -216 Exp[2 Pi I 7/60] + -72 Exp[2 Pi I 8/60] + -16 Exp[2 Pi I 10/60] + 216 Exp[2 Pi I 13/60] + -72 Exp[2 Pi I 14/60] + -180 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-112 + 64 Exp[2 Pi I/60] + 80 Exp[2 Pi I 2/60] + 80 Exp[2 Pi I 4/60] + -24 Exp[2 Pi I 5/60] + 80 Exp[2 Pi I 6/60] + -32 Exp[2 Pi I 7/60] + -80 Exp[2 Pi I 8/60] + -64 Exp[2 Pi I 9/60] + 16 Exp[2 Pi I 10/60] + -64 Exp[2 Pi I 11/60] + 32 Exp[2 Pi I 13/60] + -80 Exp[2 Pi I 14/60] + 40 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (36 + -4 Exp[2 Pi I 2/60] + -4 Exp[2 Pi I 4/60] + 57 Exp[2 Pi I 5/60] + -4 Exp[2 Pi I 6/60] + 4 Exp[2 Pi I 8/60] + -16 Exp[2 Pi I 10/60] + 4 Exp[2 Pi I 14/60] + -57 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>
+              },
+              "mu" -> 5
+            |>
+          }
+        |>,
+        <|
+          "J" -> 5,
+          "corepresentation" -> "T1",
+          "dim" -> 3,
+          "from" -> <|"irrep" -> "T1u", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 11 Exp[2 Pi I/4], "m" -> -5|>,
+                <|
+                  "e" -> (72 Exp[2 Pi I 3/20] + 9 Exp[2 Pi I 5/20] + 72 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (24 Exp[2 Pi I 3/20] + -162 Exp[2 Pi I 5/20] + 24 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-24 Exp[2 Pi I 3/20] + 162 Exp[2 Pi I 5/20] + -24 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-72 Exp[2 Pi I 3/20] + -9 Exp[2 Pi I 5/20] + -72 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|"e" -> -11 Exp[2 Pi I/4], "m" -> 5|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (1 + -8 Exp[2 Pi I 2/5] + -8 Exp[2 Pi I 3/5]), "m" -> -5|>,
+                <|"e" -> 45, "m" -> -3|>,
+                <|"e" -> (-30 + 120 Exp[2 Pi I 2/5] + 120 Exp[2 Pi I 3/5]), "m" -> -1|>,
+                <|"e" -> (-30 + 120 Exp[2 Pi I 2/5] + 120 Exp[2 Pi I 3/5]), "m" -> 1|>,
+                <|"e" -> 45, "m" -> 3|>,
+                <|"e" -> (1 + -8 Exp[2 Pi I 2/5] + -8 Exp[2 Pi I 3/5]), "m" -> 5|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 5 Exp[2 Pi I/4], "m" -> -4|>,
+                <|
+                  "e" -> (-24 Exp[2 Pi I 3/20] + 12 Exp[2 Pi I 5/20] + -24 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|"e" -> -18 Exp[2 Pi I/4], "m" -> 0|>,
+                <|
+                  "e" -> (-24 Exp[2 Pi I 3/20] + 12 Exp[2 Pi I 5/20] + -24 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|"e" -> 5 Exp[2 Pi I/4], "m" -> 4|>
+              },
+              "mu" -> 3
+            |>
+          }
+        |>,
+        <|
+          "J" -> 5,
+          "corepresentation" -> "T2",
+          "dim" -> 3,
+          "from" -> <|"irrep" -> "T2u", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> Exp[2 Pi I/4], "m" -> -5|>,
+                <|
+                  "e" -> (8 Exp[2 Pi I 3/20] + 11 Exp[2 Pi I 5/20] + 8 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (56 Exp[2 Pi I 3/20] + 42 Exp[2 Pi I 5/20] + 56 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-56 Exp[2 Pi I 3/20] + -42 Exp[2 Pi I 5/20] + -56 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-8 Exp[2 Pi I 3/20] + -11 Exp[2 Pi I 5/20] + -8 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|"e" -> -1 Exp[2 Pi I/4], "m" -> 5|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -1, "m" -> -5|>,
+                <|"e" -> (19 + 8 Exp[2 Pi I 2/5] + 8 Exp[2 Pi I 3/5]), "m" -> -3|>,
+                <|"e" -> (-98 + -56 Exp[2 Pi I 2/5] + -56 Exp[2 Pi I 3/5]), "m" -> -1|>,
+                <|"e" -> (-98 + -56 Exp[2 Pi I 2/5] + -56 Exp[2 Pi I 3/5]), "m" -> 1|>,
+                <|"e" -> (19 + 8 Exp[2 Pi I 2/5] + 8 Exp[2 Pi I 3/5]), "m" -> 3|>,
+                <|"e" -> -1, "m" -> 5|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 5 Exp[2 Pi I/4], "m" -> -4|>,
+                <|
+                  "e" -> (8 Exp[2 Pi I 3/20] + -4 Exp[2 Pi I 5/20] + 8 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|"e" -> 14 Exp[2 Pi I/4], "m" -> 0|>,
+                <|
+                  "e" -> (8 Exp[2 Pi I 3/20] + -4 Exp[2 Pi I 5/20] + 8 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|"e" -> 5 Exp[2 Pi I/4], "m" -> 4|>
+              },
+              "mu" -> 3
+            |>
+          }
+        |>,
+        <|
+          "J" -> 5,
+          "corepresentation" -> "H",
+          "dim" -> 5,
+          "from" -> <|"irrep" -> "Hu", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-2 + -2 Exp[2 Pi I/60] + Exp[2 Pi I 2/60] + 6 Exp[2 Pi I 5/60] + 2 Exp[2 Pi I 7/60] + -1 Exp[2 Pi I 8/60] + 2 Exp[2 Pi I 9/60] + 2 Exp[2 Pi I 10/60] + 2 Exp[2 Pi I 11/60] + -2 Exp[2 Pi I 13/60] + -2 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-16 + -8 Exp[2 Pi I 2/60] + 16 Exp[2 Pi I 4/60] + 2 Exp[2 Pi I 5/60] + 16 Exp[2 Pi I 6/60] + 8 Exp[2 Pi I 8/60] + -16 Exp[2 Pi I 14/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-18 + -6 Exp[2 Pi I/60] + -3 Exp[2 Pi I 2/60] + -30 Exp[2 Pi I 5/60] + 6 Exp[2 Pi I 7/60] + 3 Exp[2 Pi I 8/60] + 6 Exp[2 Pi I 9/60] + 18 Exp[2 Pi I 10/60] + 6 Exp[2 Pi I 11/60] + -6 Exp[2 Pi I 13/60] + -6 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-64 + -16 Exp[2 Pi I/60] + -48 Exp[2 Pi I 2/60] + 96 Exp[2 Pi I 4/60] + 8 Exp[2 Pi I 5/60] + 96 Exp[2 Pi I 6/60] + 16 Exp[2 Pi I 7/60] + 48 Exp[2 Pi I 8/60] + 16 Exp[2 Pi I 9/60] + 32 Exp[2 Pi I 10/60] + 16 Exp[2 Pi I 11/60] + -16 Exp[2 Pi I 13/60] + -96 Exp[2 Pi I 14/60] + -16 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-28 + 28 Exp[2 Pi I/60] + -14 Exp[2 Pi I 2/60] + 28 Exp[2 Pi I 5/60] + -28 Exp[2 Pi I 7/60] + 14 Exp[2 Pi I 8/60] + -28 Exp[2 Pi I 9/60] + 28 Exp[2 Pi I 10/60] + -28 Exp[2 Pi I 11/60] + 28 Exp[2 Pi I 13/60] + 28 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|"e" -> -84 Exp[2 Pi I/12], "m" -> 0|>,
+                <|
+                  "e" -> (-28 + -28 Exp[2 Pi I/60] + -14 Exp[2 Pi I 2/60] + -28 Exp[2 Pi I 5/60] + 28 Exp[2 Pi I 7/60] + 14 Exp[2 Pi I 8/60] + 28 Exp[2 Pi I 9/60] + 28 Exp[2 Pi I 10/60] + 28 Exp[2 Pi I 11/60] + -28 Exp[2 Pi I 13/60] + -28 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (64 + -16 Exp[2 Pi I/60] + 48 Exp[2 Pi I 2/60] + -96 Exp[2 Pi I 4/60] + 8 Exp[2 Pi I 5/60] + -96 Exp[2 Pi I 6/60] + 16 Exp[2 Pi I 7/60] + -48 Exp[2 Pi I 8/60] + 16 Exp[2 Pi I 9/60] + -32 Exp[2 Pi I 10/60] + 16 Exp[2 Pi I 11/60] + -16 Exp[2 Pi I 13/60] + 96 Exp[2 Pi I 14/60] + -16 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-18 + 6 Exp[2 Pi I/60] + -3 Exp[2 Pi I 2/60] + 30 Exp[2 Pi I 5/60] + -6 Exp[2 Pi I 7/60] + 3 Exp[2 Pi I 8/60] + -6 Exp[2 Pi I 9/60] + 18 Exp[2 Pi I 10/60] + -6 Exp[2 Pi I 11/60] + 6 Exp[2 Pi I 13/60] + 6 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (16 + 8 Exp[2 Pi I 2/60] + -16 Exp[2 Pi I 4/60] + 2 Exp[2 Pi I 5/60] + -16 Exp[2 Pi I 6/60] + -8 Exp[2 Pi I 8/60] + 16 Exp[2 Pi I 14/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-2 + 2 Exp[2 Pi I/60] + Exp[2 Pi I 2/60] + -6 Exp[2 Pi I 5/60] + -2 Exp[2 Pi I 7/60] + -1 Exp[2 Pi I 8/60] + -2 Exp[2 Pi I 9/60] + 2 Exp[2 Pi I 10/60] + -2 Exp[2 Pi I 11/60] + 2 Exp[2 Pi I 13/60] + 2 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-15 Exp[2 Pi I/12] + 15 Exp[2 Pi I 3/12]), "m" -> -5|>,
+                <|
+                  "e" -> (6 + -128 Exp[2 Pi I/60] + 6 Exp[2 Pi I 2/60] + -6 Exp[2 Pi I 4/60] + 72 Exp[2 Pi I 5/60] + -6 Exp[2 Pi I 6/60] + 64 Exp[2 Pi I 7/60] + -6 Exp[2 Pi I 8/60] + 128 Exp[2 Pi I 9/60] + -18 Exp[2 Pi I 10/60] + 128 Exp[2 Pi I 11/60] + -64 Exp[2 Pi I 13/60] + 6 Exp[2 Pi I 14/60] + -56 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-171 Exp[2 Pi I 5/60] + -72 Exp[2 Pi I 7/60] + 72 Exp[2 Pi I 13/60] + 171 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (120 + 192 Exp[2 Pi I/60] + 120 Exp[2 Pi I 2/60] + -120 Exp[2 Pi I 4/60] + -48 Exp[2 Pi I 5/60] + -120 Exp[2 Pi I 6/60] + -96 Exp[2 Pi I 7/60] + -120 Exp[2 Pi I 8/60] + -192 Exp[2 Pi I 9/60] + -120 Exp[2 Pi I 10/60] + -192 Exp[2 Pi I 11/60] + 96 Exp[2 Pi I 13/60] + 120 Exp[2 Pi I 14/60] + 144 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-294 Exp[2 Pi I 5/60] + -168 Exp[2 Pi I 7/60] + 168 Exp[2 Pi I 13/60] + 294 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (504 + 252 Exp[2 Pi I/15] + 252 Exp[2 Pi I 4/15] + 504 Exp[2 Pi I 5/15]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-294 Exp[2 Pi I 5/60] + -168 Exp[2 Pi I 7/60] + 168 Exp[2 Pi I 13/60] + 294 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (120 + -192 Exp[2 Pi I/60] + 120 Exp[2 Pi I 2/60] + -120 Exp[2 Pi I 4/60] + 48 Exp[2 Pi I 5/60] + -120 Exp[2 Pi I 6/60] + 96 Exp[2 Pi I 7/60] + -120 Exp[2 Pi I 8/60] + 192 Exp[2 Pi I 9/60] + -120 Exp[2 Pi I 10/60] + 192 Exp[2 Pi I 11/60] + -96 Exp[2 Pi I 13/60] + 120 Exp[2 Pi I 14/60] + -144 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-171 Exp[2 Pi I 5/60] + -72 Exp[2 Pi I 7/60] + 72 Exp[2 Pi I 13/60] + 171 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (6 + 128 Exp[2 Pi I/60] + 6 Exp[2 Pi I 2/60] + -6 Exp[2 Pi I 4/60] + -72 Exp[2 Pi I 5/60] + -6 Exp[2 Pi I 6/60] + -64 Exp[2 Pi I 7/60] + -6 Exp[2 Pi I 8/60] + -128 Exp[2 Pi I 9/60] + -18 Exp[2 Pi I 10/60] + -128 Exp[2 Pi I 11/60] + 64 Exp[2 Pi I 13/60] + 6 Exp[2 Pi I 14/60] + 56 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|"e" -> (-15 Exp[2 Pi I/12] + 15 Exp[2 Pi I 3/12]), "m" -> 5|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-2 + -1 Exp[2 Pi I 3/20] + Exp[2 Pi I 4/20] + -2 Exp[2 Pi I 5/20] + -1 Exp[2 Pi I 6/20] + -1 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|"e" -> 2 Exp[2 Pi I/4], "m" -> -4|>,
+                <|
+                  "e" -> (-18 + -3 Exp[2 Pi I 3/20] + -3 Exp[2 Pi I 4/20] + 18 Exp[2 Pi I 5/20] + 3 Exp[2 Pi I 6/20] + -3 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (16 Exp[2 Pi I 3/20] + -8 Exp[2 Pi I 5/20] + 16 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-28 + 14 Exp[2 Pi I 3/20] + -14 Exp[2 Pi I 4/20] + -28 Exp[2 Pi I 5/20] + 14 Exp[2 Pi I 6/20] + 14 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|"e" -> -84 Exp[2 Pi I/4], "m" -> 0|>,
+                <|
+                  "e" -> (-28 + -14 Exp[2 Pi I 3/20] + -14 Exp[2 Pi I 4/20] + 28 Exp[2 Pi I 5/20] + 14 Exp[2 Pi I 6/20] + -14 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (16 Exp[2 Pi I 3/20] + -8 Exp[2 Pi I 5/20] + 16 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-18 + 3 Exp[2 Pi I 3/20] + -3 Exp[2 Pi I 4/20] + -18 Exp[2 Pi I 5/20] + 3 Exp[2 Pi I 6/20] + 3 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|"e" -> 2 Exp[2 Pi I/4], "m" -> 4|>,
+                <|
+                  "e" -> (-2 + Exp[2 Pi I 3/20] + Exp[2 Pi I 4/20] + 2 Exp[2 Pi I 5/20] + -1 Exp[2 Pi I 6/20] + Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -15 Exp[2 Pi I/12], "m" -> -5|>,
+                <|
+                  "e" -> (18 + 64 Exp[2 Pi I/60] + 6 Exp[2 Pi I 2/60] + 72 Exp[2 Pi I 5/60] + 64 Exp[2 Pi I 7/60] + -6 Exp[2 Pi I 8/60] + -64 Exp[2 Pi I 9/60] + -18 Exp[2 Pi I 10/60] + -64 Exp[2 Pi I 11/60] + -64 Exp[2 Pi I 13/60] + -80 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (72 Exp[2 Pi I/60] + -171 Exp[2 Pi I 5/60] + -72 Exp[2 Pi I 7/60] + -72 Exp[2 Pi I 9/60] + -72 Exp[2 Pi I 11/60] + 72 Exp[2 Pi I 13/60] + 72 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (120 + -96 Exp[2 Pi I/60] + 120 Exp[2 Pi I 2/60] + -48 Exp[2 Pi I 5/60] + -96 Exp[2 Pi I 7/60] + -120 Exp[2 Pi I 8/60] + 96 Exp[2 Pi I 9/60] + -120 Exp[2 Pi I 10/60] + 96 Exp[2 Pi I 11/60] + 96 Exp[2 Pi I 13/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (168 Exp[2 Pi I/60] + -294 Exp[2 Pi I 5/60] + -168 Exp[2 Pi I 7/60] + -168 Exp[2 Pi I 9/60] + -168 Exp[2 Pi I 11/60] + 168 Exp[2 Pi I 13/60] + 168 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-252 + 252 Exp[2 Pi I/15] + 252 Exp[2 Pi I 2/15] + -252 Exp[2 Pi I 3/15] + 252 Exp[2 Pi I 4/15] + 504 Exp[2 Pi I 5/15] + 252 Exp[2 Pi I 7/15]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (168 Exp[2 Pi I/60] + -294 Exp[2 Pi I 5/60] + -168 Exp[2 Pi I 7/60] + -168 Exp[2 Pi I 9/60] + -168 Exp[2 Pi I 11/60] + 168 Exp[2 Pi I 13/60] + 168 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (120 + 96 Exp[2 Pi I/60] + 120 Exp[2 Pi I 2/60] + 48 Exp[2 Pi I 5/60] + 96 Exp[2 Pi I 7/60] + -120 Exp[2 Pi I 8/60] + -96 Exp[2 Pi I 9/60] + -120 Exp[2 Pi I 10/60] + -96 Exp[2 Pi I 11/60] + -96 Exp[2 Pi I 13/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (72 Exp[2 Pi I/60] + -171 Exp[2 Pi I 5/60] + -72 Exp[2 Pi I 7/60] + -72 Exp[2 Pi I 9/60] + -72 Exp[2 Pi I 11/60] + 72 Exp[2 Pi I 13/60] + 72 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (18 + -64 Exp[2 Pi I/60] + 6 Exp[2 Pi I 2/60] + -72 Exp[2 Pi I 5/60] + -64 Exp[2 Pi I 7/60] + -6 Exp[2 Pi I 8/60] + 64 Exp[2 Pi I 9/60] + -18 Exp[2 Pi I 10/60] + 64 Exp[2 Pi I 11/60] + 64 Exp[2 Pi I 13/60] + 80 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|"e" -> -15 Exp[2 Pi I/12], "m" -> 5|>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-1 + -1 Exp[2 Pi I 2/60] + Exp[2 Pi I 4/60] + -6 Exp[2 Pi I 5/60] + Exp[2 Pi I 6/60] + -2 Exp[2 Pi I 7/60] + Exp[2 Pi I 8/60] + -2 Exp[2 Pi I 10/60] + 2 Exp[2 Pi I 13/60] + -1 Exp[2 Pi I 14/60] + 6 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-8 + 8 Exp[2 Pi I 2/60] + 8 Exp[2 Pi I 4/60] + -2 Exp[2 Pi I 5/60] + 8 Exp[2 Pi I 6/60] + -8 Exp[2 Pi I 8/60] + -8 Exp[2 Pi I 14/60] + 2 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (3 + 3 Exp[2 Pi I 2/60] + -3 Exp[2 Pi I 4/60] + 30 Exp[2 Pi I 5/60] + -3 Exp[2 Pi I 6/60] + -6 Exp[2 Pi I 7/60] + -3 Exp[2 Pi I 8/60] + -18 Exp[2 Pi I 10/60] + 6 Exp[2 Pi I 13/60] + 3 Exp[2 Pi I 14/60] + -30 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (16 + 48 Exp[2 Pi I 2/60] + 48 Exp[2 Pi I 4/60] + -8 Exp[2 Pi I 5/60] + 48 Exp[2 Pi I 6/60] + -16 Exp[2 Pi I 7/60] + -48 Exp[2 Pi I 8/60] + -32 Exp[2 Pi I 10/60] + 16 Exp[2 Pi I 13/60] + -48 Exp[2 Pi I 14/60] + 8 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (14 + 14 Exp[2 Pi I 2/60] + -14 Exp[2 Pi I 4/60] + -28 Exp[2 Pi I 5/60] + -14 Exp[2 Pi I 6/60] + 28 Exp[2 Pi I 7/60] + -14 Exp[2 Pi I 8/60] + -28 Exp[2 Pi I 10/60] + -28 Exp[2 Pi I 13/60] + 14 Exp[2 Pi I 14/60] + 28 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|"e" -> (84 Exp[2 Pi I/12] + -84 Exp[2 Pi I 3/12]), "m" -> 0|>,
+                <|
+                  "e" -> (14 + 14 Exp[2 Pi I 2/60] + -14 Exp[2 Pi I 4/60] + 28 Exp[2 Pi I 5/60] + -14 Exp[2 Pi I 6/60] + -28 Exp[2 Pi I 7/60] + -14 Exp[2 Pi I 8/60] + -28 Exp[2 Pi I 10/60] + 28 Exp[2 Pi I 13/60] + 14 Exp[2 Pi I 14/60] + -28 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-16 + -48 Exp[2 Pi I 2/60] + -48 Exp[2 Pi I 4/60] + -8 Exp[2 Pi I 5/60] + -48 Exp[2 Pi I 6/60] + -16 Exp[2 Pi I 7/60] + 48 Exp[2 Pi I 8/60] + 32 Exp[2 Pi I 10/60] + 16 Exp[2 Pi I 13/60] + 48 Exp[2 Pi I 14/60] + 8 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (3 + 3 Exp[2 Pi I 2/60] + -3 Exp[2 Pi I 4/60] + -30 Exp[2 Pi I 5/60] + -3 Exp[2 Pi I 6/60] + 6 Exp[2 Pi I 7/60] + -3 Exp[2 Pi I 8/60] + -18 Exp[2 Pi I 10/60] + -6 Exp[2 Pi I 13/60] + 3 Exp[2 Pi I 14/60] + 30 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (8 + -8 Exp[2 Pi I 2/60] + -8 Exp[2 Pi I 4/60] + -2 Exp[2 Pi I 5/60] + -8 Exp[2 Pi I 6/60] + 8 Exp[2 Pi I 8/60] + 8 Exp[2 Pi I 14/60] + 2 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-1 + -1 Exp[2 Pi I 2/60] + Exp[2 Pi I 4/60] + 6 Exp[2 Pi I 5/60] + Exp[2 Pi I 6/60] + 2 Exp[2 Pi I 7/60] + Exp[2 Pi I 8/60] + -2 Exp[2 Pi I 10/60] + -2 Exp[2 Pi I 13/60] + -1 Exp[2 Pi I 14/60] + -6 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>
+              },
+              "mu" -> 5
+            |>
+          }
+        |>,
+        <|
+          "J" -> 6,
+          "corepresentation" -> "A1",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "A1g", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 5, "m" -> -6|>,
+                <|"e" -> (-22 + -44 Exp[2 Pi I 2/5] + -44 Exp[2 Pi I 3/5]), "m" -> -4|>,
+                <|"e" -> -165, "m" -> -2|>,
+                <|"e" -> (44 + 88 Exp[2 Pi I 2/5] + 88 Exp[2 Pi I 3/5]), "m" -> 0|>,
+                <|"e" -> -165, "m" -> 2|>,
+                <|"e" -> (-22 + -44 Exp[2 Pi I 2/5] + -44 Exp[2 Pi I 3/5]), "m" -> 4|>,
+                <|"e" -> 5, "m" -> 6|>
+              },
+              "mu" -> 1
+            |>
+          }
+        |>,
+        <|
+          "J" -> 6,
+          "corepresentation" -> "T1",
+          "dim" -> 3,
+          "from" -> <|"irrep" -> "T1g", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (4 Exp[2 Pi I 3/20] + -1 Exp[2 Pi I 5/20] + 4 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (44 Exp[2 Pi I 3/20] + -77 Exp[2 Pi I 5/20] + 44 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|"e" -> -66 Exp[2 Pi I/4], "m" -> -1|>,
+                <|"e" -> -66 Exp[2 Pi I/4], "m" -> 1|>,
+                <|
+                  "e" -> (44 Exp[2 Pi I 3/20] + -77 Exp[2 Pi I 5/20] + 44 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (4 Exp[2 Pi I 3/20] + -1 Exp[2 Pi I 5/20] + 4 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (3 + 4 Exp[2 Pi I 2/5] + 4 Exp[2 Pi I 3/5]), "m" -> -5|>,
+                <|"e" -> (33 + -44 Exp[2 Pi I 2/5] + -44 Exp[2 Pi I 3/5]), "m" -> -3|>,
+                <|"e" -> -66, "m" -> -1|>,
+                <|"e" -> 66, "m" -> 1|>,
+                <|"e" -> (-33 + 44 Exp[2 Pi I 2/5] + 44 Exp[2 Pi I 3/5]), "m" -> 3|>,
+                <|"e" -> (-3 + -4 Exp[2 Pi I 2/5] + -4 Exp[2 Pi I 3/5]), "m" -> 5|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -15 Exp[2 Pi I/4], "m" -> -6|>,
+                <|
+                  "e" -> (-88 Exp[2 Pi I 3/20] + 44 Exp[2 Pi I 5/20] + -88 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|"e" -> 165 Exp[2 Pi I/4], "m" -> -2|>,
+                <|"e" -> -165 Exp[2 Pi I/4], "m" -> 2|>,
+                <|
+                  "e" -> (88 Exp[2 Pi I 3/20] + -44 Exp[2 Pi I 5/20] + 88 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|"e" -> 15 Exp[2 Pi I/4], "m" -> 6|>
+              },
+              "mu" -> 3
+            |>
+          }
+        |>,
+        <|
+          "J" -> 6,
+          "corepresentation" -> "G",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "Gg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (10 + -5 Exp[2 Pi I 2/20] + -20 Exp[2 Pi I 3/20] + 10 Exp[2 Pi I 4/20] + 20 Exp[2 Pi I 5/20] + -10 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-60 + -84 Exp[2 Pi I/20] + 60 Exp[2 Pi I 2/20] + -12 Exp[2 Pi I 3/20] + -60 Exp[2 Pi I 4/20] + -72 Exp[2 Pi I 5/20] + 36 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (48 Exp[2 Pi I/20] + -210 Exp[2 Pi I 2/20] + -96 Exp[2 Pi I 3/20] + 144 Exp[2 Pi I 5/20] + -72 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-20 + -100 Exp[2 Pi I/20] + -140 Exp[2 Pi I 2/20] + -60 Exp[2 Pi I 3/20] + -20 Exp[2 Pi I 4/20] + -40 Exp[2 Pi I 5/20] + 20 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-330 + 165 Exp[2 Pi I 2/20] + -420 Exp[2 Pi I 3/20] + -330 Exp[2 Pi I 4/20] + 420 Exp[2 Pi I 5/20] + -210 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-600 + -456 Exp[2 Pi I/20] + 120 Exp[2 Pi I 2/20] + 72 Exp[2 Pi I 3/20] + -600 Exp[2 Pi I 4/20] + -528 Exp[2 Pi I 5/20] + 264 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|"e" -> -420 Exp[2 Pi I 3/5], "m" -> 0|>,
+                <|
+                  "e" -> (600 + -456 Exp[2 Pi I/20] + -120 Exp[2 Pi I 2/20] + 72 Exp[2 Pi I 3/20] + 600 Exp[2 Pi I 4/20] + -528 Exp[2 Pi I 5/20] + 264 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-330 + 165 Exp[2 Pi I 2/20] + 420 Exp[2 Pi I 3/20] + -330 Exp[2 Pi I 4/20] + -420 Exp[2 Pi I 5/20] + 210 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (20 + -100 Exp[2 Pi I/20] + 140 Exp[2 Pi I 2/20] + -60 Exp[2 Pi I 3/20] + 20 Exp[2 Pi I 4/20] + -40 Exp[2 Pi I 5/20] + 20 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-48 Exp[2 Pi I/20] + -210 Exp[2 Pi I 2/20] + 96 Exp[2 Pi I 3/20] + -144 Exp[2 Pi I 5/20] + 72 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (60 + -84 Exp[2 Pi I/20] + -60 Exp[2 Pi I 2/20] + -12 Exp[2 Pi I 3/20] + 60 Exp[2 Pi I 4/20] + -72 Exp[2 Pi I 5/20] + 36 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (10 + -5 Exp[2 Pi I 2/20] + 20 Exp[2 Pi I 3/20] + 10 Exp[2 Pi I 4/20] + -20 Exp[2 Pi I 5/20] + 10 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (10 Exp[2 Pi I/20] + -10 Exp[2 Pi I 2/20] + 10 Exp[2 Pi I 3/20] + 5 Exp[2 Pi I 4/20] + 10 Exp[2 Pi I 5/20] + -10 Exp[2 Pi I 6/20] + 10 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (12 Exp[2 Pi I/20] + -60 Exp[2 Pi I 2/20] + -24 Exp[2 Pi I 3/20] + 60 Exp[2 Pi I 4/20] + -24 Exp[2 Pi I 5/20] + -60 Exp[2 Pi I 6/20] + 12 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-24 Exp[2 Pi I/20] + -72 Exp[2 Pi I 3/20] + 210 Exp[2 Pi I 4/20] + -72 Exp[2 Pi I 5/20] + -24 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-100 Exp[2 Pi I/20] + -20 Exp[2 Pi I 2/20] + 40 Exp[2 Pi I 3/20] + -140 Exp[2 Pi I 4/20] + 40 Exp[2 Pi I 5/20] + -20 Exp[2 Pi I 6/20] + -100 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (210 Exp[2 Pi I/20] + 330 Exp[2 Pi I 2/20] + 210 Exp[2 Pi I 3/20] + -165 Exp[2 Pi I 4/20] + 210 Exp[2 Pi I 5/20] + 330 Exp[2 Pi I 6/20] + 210 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (408 Exp[2 Pi I/20] + -600 Exp[2 Pi I 2/20] + -336 Exp[2 Pi I 3/20] + 120 Exp[2 Pi I 4/20] + -336 Exp[2 Pi I 5/20] + -600 Exp[2 Pi I 6/20] + 408 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|"e" -> -420 Exp[2 Pi I/5], "m" -> 0|>,
+                <|
+                  "e" -> (408 Exp[2 Pi I/20] + 600 Exp[2 Pi I 2/20] + -336 Exp[2 Pi I 3/20] + -120 Exp[2 Pi I 4/20] + -336 Exp[2 Pi I 5/20] + 600 Exp[2 Pi I 6/20] + 408 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-210 Exp[2 Pi I/20] + 330 Exp[2 Pi I 2/20] + -210 Exp[2 Pi I 3/20] + -165 Exp[2 Pi I 4/20] + -210 Exp[2 Pi I 5/20] + 330 Exp[2 Pi I 6/20] + -210 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-100 Exp[2 Pi I/20] + 20 Exp[2 Pi I 2/20] + 40 Exp[2 Pi I 3/20] + 140 Exp[2 Pi I 4/20] + 40 Exp[2 Pi I 5/20] + 20 Exp[2 Pi I 6/20] + -100 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (24 Exp[2 Pi I/20] + 72 Exp[2 Pi I 3/20] + 210 Exp[2 Pi I 4/20] + 72 Exp[2 Pi I 5/20] + 24 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (12 Exp[2 Pi I/20] + 60 Exp[2 Pi I 2/20] + -24 Exp[2 Pi I 3/20] + -60 Exp[2 Pi I 4/20] + -24 Exp[2 Pi I 5/20] + 60 Exp[2 Pi I 6/20] + 12 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-10 Exp[2 Pi I/20] + -10 Exp[2 Pi I 2/20] + -10 Exp[2 Pi I 3/20] + 5 Exp[2 Pi I 4/20] + -10 Exp[2 Pi I 5/20] + -10 Exp[2 Pi I 6/20] + -10 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-10 + -10 Exp[2 Pi I/20] + 10 Exp[2 Pi I 2/20] + 20 Exp[2 Pi I 3/20] + 5 Exp[2 Pi I 6/20] + 20 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-60 + -12 Exp[2 Pi I/20] + 60 Exp[2 Pi I 2/20] + 24 Exp[2 Pi I 3/20] + -36 Exp[2 Pi I 5/20] + -12 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (24 Exp[2 Pi I/20] + -48 Exp[2 Pi I 3/20] + -48 Exp[2 Pi I 5/20] + -210 Exp[2 Pi I 6/20] + -96 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-20 + 100 Exp[2 Pi I/20] + 20 Exp[2 Pi I 2/20] + -200 Exp[2 Pi I 3/20] + 140 Exp[2 Pi I 5/20] + 160 Exp[2 Pi I 6/20] + -60 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (330 + -210 Exp[2 Pi I/20] + -330 Exp[2 Pi I 2/20] + 420 Exp[2 Pi I 3/20] + -165 Exp[2 Pi I 6/20] + 420 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-600 + -408 Exp[2 Pi I/20] + 600 Exp[2 Pi I 2/20] + 816 Exp[2 Pi I 3/20] + -744 Exp[2 Pi I 5/20] + 480 Exp[2 Pi I 6/20] + 72 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (420 + 420 Exp[2 Pi I/5] + 420 Exp[2 Pi I 2/5] + 420 Exp[2 Pi I 3/5]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (600 + -408 Exp[2 Pi I/20] + -600 Exp[2 Pi I 2/20] + 816 Exp[2 Pi I 3/20] + -744 Exp[2 Pi I 5/20] + -480 Exp[2 Pi I 6/20] + 72 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (330 + 210 Exp[2 Pi I/20] + -330 Exp[2 Pi I 2/20] + -420 Exp[2 Pi I 3/20] + -165 Exp[2 Pi I 6/20] + -420 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (20 + 100 Exp[2 Pi I/20] + -20 Exp[2 Pi I 2/20] + -200 Exp[2 Pi I 3/20] + 140 Exp[2 Pi I 5/20] + -160 Exp[2 Pi I 6/20] + -60 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-24 Exp[2 Pi I/20] + 48 Exp[2 Pi I 3/20] + 48 Exp[2 Pi I 5/20] + -210 Exp[2 Pi I 6/20] + 96 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (60 + -12 Exp[2 Pi I/20] + -60 Exp[2 Pi I 2/20] + 24 Exp[2 Pi I 3/20] + -36 Exp[2 Pi I 5/20] + -12 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-10 + 10 Exp[2 Pi I/20] + 10 Exp[2 Pi I 2/20] + -20 Exp[2 Pi I 3/20] + 5 Exp[2 Pi I 6/20] + -20 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (5 + 5 Exp[2 Pi I 2/20] + -10 Exp[2 Pi I 3/20] + -5 Exp[2 Pi I 4/20] + 20 Exp[2 Pi I 5/20] + -5 Exp[2 Pi I 6/20] + -20 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (84 Exp[2 Pi I/20] + -60 Exp[2 Pi I 2/20] + -48 Exp[2 Pi I 3/20] + 60 Exp[2 Pi I 4/20] + 12 Exp[2 Pi I 5/20] + -96 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-210 + -48 Exp[2 Pi I/20] + 210 Exp[2 Pi I 2/20] + -24 Exp[2 Pi I 3/20] + -210 Exp[2 Pi I 4/20] + 96 Exp[2 Pi I 5/20] + 210 Exp[2 Pi I 6/20] + -48 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-160 + 100 Exp[2 Pi I/20] + 140 Exp[2 Pi I 2/20] + -80 Exp[2 Pi I 3/20] + -140 Exp[2 Pi I 4/20] + 60 Exp[2 Pi I 5/20] + 160 Exp[2 Pi I 6/20] + -160 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-165 + -165 Exp[2 Pi I 2/20] + -210 Exp[2 Pi I 3/20] + 165 Exp[2 Pi I 4/20] + 420 Exp[2 Pi I 5/20] + 165 Exp[2 Pi I 6/20] + -420 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-480 + 456 Exp[2 Pi I/20] + -120 Exp[2 Pi I 2/20] + -192 Exp[2 Pi I 3/20] + 120 Exp[2 Pi I 4/20] + -72 Exp[2 Pi I 5/20] + 480 Exp[2 Pi I 6/20] + -384 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|"e" -> -420 Exp[2 Pi I 2/5], "m" -> 0|>,
+                <|
+                  "e" -> (480 + 456 Exp[2 Pi I/20] + 120 Exp[2 Pi I 2/20] + -192 Exp[2 Pi I 3/20] + -120 Exp[2 Pi I 4/20] + -72 Exp[2 Pi I 5/20] + -480 Exp[2 Pi I 6/20] + -384 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-165 + -165 Exp[2 Pi I 2/20] + 210 Exp[2 Pi I 3/20] + 165 Exp[2 Pi I 4/20] + -420 Exp[2 Pi I 5/20] + 165 Exp[2 Pi I 6/20] + 420 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (160 + 100 Exp[2 Pi I/20] + -140 Exp[2 Pi I 2/20] + -80 Exp[2 Pi I 3/20] + 140 Exp[2 Pi I 4/20] + 60 Exp[2 Pi I 5/20] + -160 Exp[2 Pi I 6/20] + -160 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-210 + 48 Exp[2 Pi I/20] + 210 Exp[2 Pi I 2/20] + 24 Exp[2 Pi I 3/20] + -210 Exp[2 Pi I 4/20] + -96 Exp[2 Pi I 5/20] + 210 Exp[2 Pi I 6/20] + 48 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (84 Exp[2 Pi I/20] + 60 Exp[2 Pi I 2/20] + -48 Exp[2 Pi I 3/20] + -60 Exp[2 Pi I 4/20] + 12 Exp[2 Pi I 5/20] + -96 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (5 + 5 Exp[2 Pi I 2/20] + 10 Exp[2 Pi I 3/20] + -5 Exp[2 Pi I 4/20] + -20 Exp[2 Pi I 5/20] + -5 Exp[2 Pi I 6/20] + 20 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>
+              },
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "J" -> 6,
+          "corepresentation" -> "H",
+          "dim" -> 5,
+          "from" -> <|"irrep" -> "Hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-3 + 18 Exp[2 Pi I/60] + -1 Exp[2 Pi I 2/60] + 2 Exp[2 Pi I 4/60] + 15 Exp[2 Pi I 5/60] + 2 Exp[2 Pi I 6/60] + -18 Exp[2 Pi I 7/60] + Exp[2 Pi I 8/60] + -18 Exp[2 Pi I 9/60] + -1 Exp[2 Pi I 10/60] + -18 Exp[2 Pi I 11/60] + 18 Exp[2 Pi I 13/60] + -2 Exp[2 Pi I 14/60] + 18 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-96 + -36 Exp[2 Pi I 2/60] + 72 Exp[2 Pi I 4/60] + -6 Exp[2 Pi I 5/60] + 72 Exp[2 Pi I 6/60] + 36 Exp[2 Pi I 8/60] + -24 Exp[2 Pi I 10/60] + -72 Exp[2 Pi I 14/60] + 12 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-84 + -36 Exp[2 Pi I 2/60] + 72 Exp[2 Pi I 4/60] + -18 Exp[2 Pi I 5/60] + 72 Exp[2 Pi I 6/60] + 36 Exp[2 Pi I 8/60] + -12 Exp[2 Pi I 10/60] + -72 Exp[2 Pi I 14/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (80 Exp[2 Pi I/60] + -20 Exp[2 Pi I 2/60] + 40 Exp[2 Pi I 4/60] + -50 Exp[2 Pi I 5/60] + 40 Exp[2 Pi I 6/60] + 80 Exp[2 Pi I 7/60] + 20 Exp[2 Pi I 8/60] + -80 Exp[2 Pi I 9/60] + 40 Exp[2 Pi I 10/60] + -80 Exp[2 Pi I 11/60] + -80 Exp[2 Pi I 13/60] + -40 Exp[2 Pi I 14/60] + 180 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (225 + 270 Exp[2 Pi I/60] + 75 Exp[2 Pi I 2/60] + -150 Exp[2 Pi I 4/60] + 225 Exp[2 Pi I 5/60] + -150 Exp[2 Pi I 6/60] + -270 Exp[2 Pi I 7/60] + -75 Exp[2 Pi I 8/60] + -270 Exp[2 Pi I 9/60] + 75 Exp[2 Pi I 10/60] + -270 Exp[2 Pi I 11/60] + 270 Exp[2 Pi I 13/60] + 150 Exp[2 Pi I 14/60] + 270 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (288 + 48 Exp[2 Pi I/60] + 120 Exp[2 Pi I 2/60] + -240 Exp[2 Pi I 4/60] + -12 Exp[2 Pi I 5/60] + -240 Exp[2 Pi I 6/60] + 48 Exp[2 Pi I 7/60] + -120 Exp[2 Pi I 8/60] + -48 Exp[2 Pi I 9/60] + 48 Exp[2 Pi I 10/60] + -48 Exp[2 Pi I 11/60] + -48 Exp[2 Pi I 13/60] + 240 Exp[2 Pi I 14/60] + 72 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|"e" -> -252 Exp[2 Pi I/12], "m" -> 0|>,
+                <|
+                  "e" -> (288 + -48 Exp[2 Pi I/60] + 120 Exp[2 Pi I 2/60] + -240 Exp[2 Pi I 4/60] + 12 Exp[2 Pi I 5/60] + -240 Exp[2 Pi I 6/60] + -48 Exp[2 Pi I 7/60] + -120 Exp[2 Pi I 8/60] + 48 Exp[2 Pi I 9/60] + 48 Exp[2 Pi I 10/60] + 48 Exp[2 Pi I 11/60] + 48 Exp[2 Pi I 13/60] + 240 Exp[2 Pi I 14/60] + -72 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-225 + 270 Exp[2 Pi I/60] + -75 Exp[2 Pi I 2/60] + 150 Exp[2 Pi I 4/60] + 225 Exp[2 Pi I 5/60] + 150 Exp[2 Pi I 6/60] + -270 Exp[2 Pi I 7/60] + 75 Exp[2 Pi I 8/60] + -270 Exp[2 Pi I 9/60] + -75 Exp[2 Pi I 10/60] + -270 Exp[2 Pi I 11/60] + 270 Exp[2 Pi I 13/60] + -150 Exp[2 Pi I 14/60] + 270 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-80 Exp[2 Pi I/60] + -20 Exp[2 Pi I 2/60] + 40 Exp[2 Pi I 4/60] + 50 Exp[2 Pi I 5/60] + 40 Exp[2 Pi I 6/60] + -80 Exp[2 Pi I 7/60] + 20 Exp[2 Pi I 8/60] + 80 Exp[2 Pi I 9/60] + 40 Exp[2 Pi I 10/60] + 80 Exp[2 Pi I 11/60] + 80 Exp[2 Pi I 13/60] + -40 Exp[2 Pi I 14/60] + -180 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (84 + 36 Exp[2 Pi I 2/60] + -72 Exp[2 Pi I 4/60] + -18 Exp[2 Pi I 5/60] + -72 Exp[2 Pi I 6/60] + -36 Exp[2 Pi I 8/60] + 12 Exp[2 Pi I 10/60] + 72 Exp[2 Pi I 14/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-96 + -36 Exp[2 Pi I 2/60] + 72 Exp[2 Pi I 4/60] + 6 Exp[2 Pi I 5/60] + 72 Exp[2 Pi I 6/60] + 36 Exp[2 Pi I 8/60] + -24 Exp[2 Pi I 10/60] + -72 Exp[2 Pi I 14/60] + -12 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (3 + 18 Exp[2 Pi I/60] + Exp[2 Pi I 2/60] + -2 Exp[2 Pi I 4/60] + 15 Exp[2 Pi I 5/60] + -2 Exp[2 Pi I 6/60] + -18 Exp[2 Pi I 7/60] + -1 Exp[2 Pi I 8/60] + -18 Exp[2 Pi I 9/60] + Exp[2 Pi I 10/60] + -18 Exp[2 Pi I 11/60] + 18 Exp[2 Pi I 13/60] + 2 Exp[2 Pi I 14/60] + 18 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (1 + Exp[2 Pi I 2/60] + -1 Exp[2 Pi I 4/60] + -1 Exp[2 Pi I 5/60] + -1 Exp[2 Pi I 6/60] + -1 Exp[2 Pi I 8/60] + Exp[2 Pi I 10/60] + Exp[2 Pi I 14/60] + -1 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|"e" -> (-6 Exp[2 Pi I/12] + 6 Exp[2 Pi I 3/12]), "m" -> -5|>,
+                <|
+                  "e" -> (36 + -24 Exp[2 Pi I/60] + 36 Exp[2 Pi I 2/60] + -36 Exp[2 Pi I 4/60] + -10 Exp[2 Pi I 5/60] + -36 Exp[2 Pi I 6/60] + 12 Exp[2 Pi I 7/60] + -36 Exp[2 Pi I 8/60] + 24 Exp[2 Pi I 9/60] + 12 Exp[2 Pi I 10/60] + 24 Exp[2 Pi I 11/60] + -12 Exp[2 Pi I 13/60] + 36 Exp[2 Pi I 14/60] + -34 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-50 Exp[2 Pi I 5/60] + 80 Exp[2 Pi I 7/60] + -80 Exp[2 Pi I 13/60] + 50 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-75 + -75 Exp[2 Pi I 2/60] + 75 Exp[2 Pi I 4/60] + -15 Exp[2 Pi I 5/60] + 75 Exp[2 Pi I 6/60] + 75 Exp[2 Pi I 8/60] + -75 Exp[2 Pi I 10/60] + -75 Exp[2 Pi I 14/60] + -15 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-12 Exp[2 Pi I 5/60] + 48 Exp[2 Pi I 7/60] + -48 Exp[2 Pi I 13/60] + 12 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-336 Exp[2 Pi I/60] + -140 Exp[2 Pi I 5/60] + 168 Exp[2 Pi I 7/60] + 336 Exp[2 Pi I 9/60] + 336 Exp[2 Pi I 11/60] + -168 Exp[2 Pi I 13/60] + -476 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (12 Exp[2 Pi I 5/60] + -48 Exp[2 Pi I 7/60] + 48 Exp[2 Pi I 13/60] + -12 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (75 + 75 Exp[2 Pi I 2/60] + -75 Exp[2 Pi I 4/60] + -15 Exp[2 Pi I 5/60] + -75 Exp[2 Pi I 6/60] + -75 Exp[2 Pi I 8/60] + 75 Exp[2 Pi I 10/60] + 75 Exp[2 Pi I 14/60] + -15 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (50 Exp[2 Pi I 5/60] + -80 Exp[2 Pi I 7/60] + 80 Exp[2 Pi I 13/60] + -50 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-36 + -24 Exp[2 Pi I/60] + -36 Exp[2 Pi I 2/60] + 36 Exp[2 Pi I 4/60] + -10 Exp[2 Pi I 5/60] + 36 Exp[2 Pi I 6/60] + 12 Exp[2 Pi I 7/60] + 36 Exp[2 Pi I 8/60] + 24 Exp[2 Pi I 9/60] + -12 Exp[2 Pi I 10/60] + 24 Exp[2 Pi I 11/60] + -12 Exp[2 Pi I 13/60] + -36 Exp[2 Pi I 14/60] + -34 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|"e" -> (6 Exp[2 Pi I/12] + -6 Exp[2 Pi I 3/12]), "m" -> 5|>,
+                <|
+                  "e" -> (-1 + -1 Exp[2 Pi I 2/60] + Exp[2 Pi I 4/60] + -1 Exp[2 Pi I 5/60] + Exp[2 Pi I 6/60] + Exp[2 Pi I 8/60] + -1 Exp[2 Pi I 10/60] + -1 Exp[2 Pi I 14/60] + -1 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -1 Exp[2 Pi I/4], "m" -> -6|>,
+                <|
+                  "e" -> (-12 + -6 Exp[2 Pi I 3/20] + -6 Exp[2 Pi I 4/20] + 12 Exp[2 Pi I 5/20] + 6 Exp[2 Pi I 6/20] + -6 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (24 Exp[2 Pi I 3/20] + -12 Exp[2 Pi I 5/20] + 24 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-20 + -30 Exp[2 Pi I 3/20] + 30 Exp[2 Pi I 4/20] + -20 Exp[2 Pi I 5/20] + -30 Exp[2 Pi I 6/20] + -30 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|"e" -> 75 Exp[2 Pi I/4], "m" -> -2|>,
+                <|
+                  "e" -> (24 + 36 Exp[2 Pi I 3/20] + 36 Exp[2 Pi I 4/20] + -24 Exp[2 Pi I 5/20] + -36 Exp[2 Pi I 6/20] + 36 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-24 + 36 Exp[2 Pi I 3/20] + -36 Exp[2 Pi I 4/20] + -24 Exp[2 Pi I 5/20] + 36 Exp[2 Pi I 6/20] + 36 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|"e" -> -75 Exp[2 Pi I/4], "m" -> 2|>,
+                <|
+                  "e" -> (20 + -30 Exp[2 Pi I 3/20] + -30 Exp[2 Pi I 4/20] + -20 Exp[2 Pi I 5/20] + 30 Exp[2 Pi I 6/20] + -30 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-24 Exp[2 Pi I 3/20] + 12 Exp[2 Pi I 5/20] + -24 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (12 + -6 Exp[2 Pi I 3/20] + 6 Exp[2 Pi I 4/20] + 12 Exp[2 Pi I 5/20] + -6 Exp[2 Pi I 6/20] + -6 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|"e" -> Exp[2 Pi I/4], "m" -> 6|>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-1 + Exp[2 Pi I 2/60] + -1 Exp[2 Pi I 5/60] + -1 Exp[2 Pi I 8/60] + Exp[2 Pi I 10/60] + 2 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|"e" -> -6 Exp[2 Pi I/12], "m" -> -5|>,
+                <|
+                  "e" -> (-12 + 12 Exp[2 Pi I/60] + 36 Exp[2 Pi I 2/60] + -10 Exp[2 Pi I 5/60] + 12 Exp[2 Pi I 7/60] + -36 Exp[2 Pi I 8/60] + -12 Exp[2 Pi I 9/60] + 12 Exp[2 Pi I 10/60] + -12 Exp[2 Pi I 11/60] + -12 Exp[2 Pi I 13/60] + 32 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-80 Exp[2 Pi I/60] + -50 Exp[2 Pi I 5/60] + 80 Exp[2 Pi I 7/60] + 80 Exp[2 Pi I 9/60] + 80 Exp[2 Pi I 11/60] + -80 Exp[2 Pi I 13/60] + -80 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (75 + -75 Exp[2 Pi I 2/60] + -15 Exp[2 Pi I 5/60] + 75 Exp[2 Pi I 8/60] + -75 Exp[2 Pi I 10/60] + 30 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-48 Exp[2 Pi I/60] + -12 Exp[2 Pi I 5/60] + 48 Exp[2 Pi I 7/60] + 48 Exp[2 Pi I 9/60] + 48 Exp[2 Pi I 11/60] + -48 Exp[2 Pi I 13/60] + -48 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (168 Exp[2 Pi I/60] + -140 Exp[2 Pi I 5/60] + 168 Exp[2 Pi I 7/60] + -168 Exp[2 Pi I 9/60] + -168 Exp[2 Pi I 11/60] + -168 Exp[2 Pi I 13/60] + 448 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (48 Exp[2 Pi I/60] + 12 Exp[2 Pi I 5/60] + -48 Exp[2 Pi I 7/60] + -48 Exp[2 Pi I 9/60] + -48 Exp[2 Pi I 11/60] + 48 Exp[2 Pi I 13/60] + 48 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-75 + 75 Exp[2 Pi I 2/60] + -15 Exp[2 Pi I 5/60] + -75 Exp[2 Pi I 8/60] + 75 Exp[2 Pi I 10/60] + 30 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (80 Exp[2 Pi I/60] + 50 Exp[2 Pi I 5/60] + -80 Exp[2 Pi I 7/60] + -80 Exp[2 Pi I 9/60] + -80 Exp[2 Pi I 11/60] + 80 Exp[2 Pi I 13/60] + 80 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (12 + 12 Exp[2 Pi I/60] + -36 Exp[2 Pi I 2/60] + -10 Exp[2 Pi I 5/60] + 12 Exp[2 Pi I 7/60] + 36 Exp[2 Pi I 8/60] + -12 Exp[2 Pi I 9/60] + -12 Exp[2 Pi I 10/60] + -12 Exp[2 Pi I 11/60] + -12 Exp[2 Pi I 13/60] + 32 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|"e" -> 6 Exp[2 Pi I/12], "m" -> 5|>,
+                <|
+                  "e" -> (1 + -1 Exp[2 Pi I 2/60] + -1 Exp[2 Pi I 5/60] + Exp[2 Pi I 8/60] + -1 Exp[2 Pi I 10/60] + 2 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (3 + -1 Exp[2 Pi I 2/60] + -1 Exp[2 Pi I 4/60] + 15 Exp[2 Pi I 5/60] + -1 Exp[2 Pi I 6/60] + -18 Exp[2 Pi I 7/60] + Exp[2 Pi I 8/60] + -1 Exp[2 Pi I 10/60] + 18 Exp[2 Pi I 13/60] + Exp[2 Pi I 14/60] + -15 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (84 + -36 Exp[2 Pi I 2/60] + -36 Exp[2 Pi I 4/60] + -6 Exp[2 Pi I 5/60] + -36 Exp[2 Pi I 6/60] + 36 Exp[2 Pi I 8/60] + -24 Exp[2 Pi I 10/60] + 36 Exp[2 Pi I 14/60] + -6 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (60 + -36 Exp[2 Pi I 2/60] + -36 Exp[2 Pi I 4/60] + -18 Exp[2 Pi I 5/60] + -36 Exp[2 Pi I 6/60] + 36 Exp[2 Pi I 8/60] + -12 Exp[2 Pi I 10/60] + 36 Exp[2 Pi I 14/60] + 18 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-60 + -160 Exp[2 Pi I/60] + -20 Exp[2 Pi I 2/60] + -20 Exp[2 Pi I 4/60] + -50 Exp[2 Pi I 5/60] + -20 Exp[2 Pi I 6/60] + 80 Exp[2 Pi I 7/60] + 20 Exp[2 Pi I 8/60] + 160 Exp[2 Pi I 9/60] + 40 Exp[2 Pi I 10/60] + 160 Exp[2 Pi I 11/60] + -80 Exp[2 Pi I 13/60] + 20 Exp[2 Pi I 14/60] + -210 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-225 + 75 Exp[2 Pi I 2/60] + 75 Exp[2 Pi I 4/60] + 225 Exp[2 Pi I 5/60] + 75 Exp[2 Pi I 6/60] + -270 Exp[2 Pi I 7/60] + -75 Exp[2 Pi I 8/60] + 75 Exp[2 Pi I 10/60] + 270 Exp[2 Pi I 13/60] + -75 Exp[2 Pi I 14/60] + -225 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-216 + -96 Exp[2 Pi I/60] + 120 Exp[2 Pi I 2/60] + 120 Exp[2 Pi I 4/60] + -12 Exp[2 Pi I 5/60] + 120 Exp[2 Pi I 6/60] + 48 Exp[2 Pi I 7/60] + -120 Exp[2 Pi I 8/60] + 96 Exp[2 Pi I 9/60] + 48 Exp[2 Pi I 10/60] + 96 Exp[2 Pi I 11/60] + -48 Exp[2 Pi I 13/60] + -120 Exp[2 Pi I 14/60] + -108 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|"e" -> (-252 Exp[2 Pi I/12] + 252 Exp[2 Pi I 3/12]), "m" -> 0|>,
+                <|
+                  "e" -> (-216 + 96 Exp[2 Pi I/60] + 120 Exp[2 Pi I 2/60] + 120 Exp[2 Pi I 4/60] + 12 Exp[2 Pi I 5/60] + 120 Exp[2 Pi I 6/60] + -48 Exp[2 Pi I 7/60] + -120 Exp[2 Pi I 8/60] + -96 Exp[2 Pi I 9/60] + 48 Exp[2 Pi I 10/60] + -96 Exp[2 Pi I 11/60] + 48 Exp[2 Pi I 13/60] + -120 Exp[2 Pi I 14/60] + 108 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (225 + -75 Exp[2 Pi I 2/60] + -75 Exp[2 Pi I 4/60] + 225 Exp[2 Pi I 5/60] + -75 Exp[2 Pi I 6/60] + -270 Exp[2 Pi I 7/60] + 75 Exp[2 Pi I 8/60] + -75 Exp[2 Pi I 10/60] + 270 Exp[2 Pi I 13/60] + 75 Exp[2 Pi I 14/60] + -225 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-60 + 160 Exp[2 Pi I/60] + -20 Exp[2 Pi I 2/60] + -20 Exp[2 Pi I 4/60] + 50 Exp[2 Pi I 5/60] + -20 Exp[2 Pi I 6/60] + -80 Exp[2 Pi I 7/60] + 20 Exp[2 Pi I 8/60] + -160 Exp[2 Pi I 9/60] + 40 Exp[2 Pi I 10/60] + -160 Exp[2 Pi I 11/60] + 80 Exp[2 Pi I 13/60] + 20 Exp[2 Pi I 14/60] + 210 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-60 + 36 Exp[2 Pi I 2/60] + 36 Exp[2 Pi I 4/60] + -18 Exp[2 Pi I 5/60] + 36 Exp[2 Pi I 6/60] + -36 Exp[2 Pi I 8/60] + 12 Exp[2 Pi I 10/60] + -36 Exp[2 Pi I 14/60] + 18 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (84 + -36 Exp[2 Pi I 2/60] + -36 Exp[2 Pi I 4/60] + 6 Exp[2 Pi I 5/60] + -36 Exp[2 Pi I 6/60] + 36 Exp[2 Pi I 8/60] + -24 Exp[2 Pi I 10/60] + 36 Exp[2 Pi I 14/60] + 6 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-3 + Exp[2 Pi I 2/60] + Exp[2 Pi I 4/60] + 15 Exp[2 Pi I 5/60] + Exp[2 Pi I 6/60] + -18 Exp[2 Pi I 7/60] + -1 Exp[2 Pi I 8/60] + Exp[2 Pi I 10/60] + 18 Exp[2 Pi I 13/60] + -1 Exp[2 Pi I 14/60] + -15 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>
+              },
+              "mu" -> 5
+            |>
+          }
+        |>,
+        <|
+          "J" -> 7,
+          "corepresentation" -> "T1",
+          "dim" -> 3,
+          "from" -> <|"irrep" -> "T1u", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 5 Exp[2 Pi I/4], "m" -> -7|>,
+                <|
+                  "e" -> (44 Exp[2 Pi I 3/20] + -27 Exp[2 Pi I 5/20] + 44 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-44 Exp[2 Pi I 3/20] + -143 Exp[2 Pi I 5/20] + -44 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-88 Exp[2 Pi I 3/20] + 209 Exp[2 Pi I 5/20] + -88 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (88 Exp[2 Pi I 3/20] + -209 Exp[2 Pi I 5/20] + 88 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (44 Exp[2 Pi I 3/20] + 143 Exp[2 Pi I 5/20] + 44 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-44 Exp[2 Pi I 3/20] + 27 Exp[2 Pi I 5/20] + -44 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|"e" -> -5 Exp[2 Pi I/4], "m" -> 7|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -5, "m" -> -7|>,
+                <|"e" -> (17 + 44 Exp[2 Pi I 2/5] + 44 Exp[2 Pi I 3/5]), "m" -> -5|>,
+                <|"e" -> (187 + 44 Exp[2 Pi I 2/5] + 44 Exp[2 Pi I 3/5]), "m" -> -3|>,
+                <|"e" -> (121 + -88 Exp[2 Pi I 2/5] + -88 Exp[2 Pi I 3/5]), "m" -> -1|>,
+                <|"e" -> (121 + -88 Exp[2 Pi I 2/5] + -88 Exp[2 Pi I 3/5]), "m" -> 1|>,
+                <|"e" -> (187 + 44 Exp[2 Pi I 2/5] + 44 Exp[2 Pi I 3/5]), "m" -> 3|>,
+                <|"e" -> (17 + 44 Exp[2 Pi I 2/5] + 44 Exp[2 Pi I 3/5]), "m" -> 5|>,
+                <|"e" -> -5, "m" -> 7|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (2 Exp[2 Pi I 3/20] + -1 Exp[2 Pi I 5/20] + 2 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|"e" -> 22 Exp[2 Pi I/4], "m" -> -4|>,
+                <|
+                  "e" -> (-66 Exp[2 Pi I 3/20] + 33 Exp[2 Pi I 5/20] + -66 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|"e" -> -44 Exp[2 Pi I/4], "m" -> 0|>,
+                <|
+                  "e" -> (-66 Exp[2 Pi I 3/20] + 33 Exp[2 Pi I 5/20] + -66 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|"e" -> 22 Exp[2 Pi I/4], "m" -> 4|>,
+                <|
+                  "e" -> (2 Exp[2 Pi I 3/20] + -1 Exp[2 Pi I 5/20] + 2 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>
+              },
+              "mu" -> 3
+            |>
+          }
+        |>,
+        <|
+          "J" -> 7,
+          "corepresentation" -> "T2",
+          "dim" -> 3,
+          "from" -> <|"irrep" -> "T2u", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 5 Exp[2 Pi I/4], "m" -> -7|>,
+                <|
+                  "e" -> (-28 Exp[2 Pi I 3/20] + -35 Exp[2 Pi I 5/20] + -28 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-196 Exp[2 Pi I 3/20] + 217 Exp[2 Pi I 5/20] + -196 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-168 Exp[2 Pi I 3/20] + -63 Exp[2 Pi I 5/20] + -168 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (168 Exp[2 Pi I 3/20] + 63 Exp[2 Pi I 5/20] + 168 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (196 Exp[2 Pi I 3/20] + -217 Exp[2 Pi I 5/20] + 196 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (28 Exp[2 Pi I 3/20] + 35 Exp[2 Pi I 5/20] + 28 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|"e" -> -5 Exp[2 Pi I/4], "m" -> 7|>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 5, "m" -> -7|>,
+                <|"e" -> (63 + 28 Exp[2 Pi I 2/5] + 28 Exp[2 Pi I 3/5]), "m" -> -5|>,
+                <|"e" -> (21 + -196 Exp[2 Pi I 2/5] + -196 Exp[2 Pi I 3/5]), "m" -> -3|>,
+                <|"e" -> (231 + 168 Exp[2 Pi I 2/5] + 168 Exp[2 Pi I 3/5]), "m" -> -1|>,
+                <|"e" -> (231 + 168 Exp[2 Pi I 2/5] + 168 Exp[2 Pi I 3/5]), "m" -> 1|>,
+                <|"e" -> (21 + -196 Exp[2 Pi I 2/5] + -196 Exp[2 Pi I 3/5]), "m" -> 3|>,
+                <|"e" -> (63 + 28 Exp[2 Pi I 2/5] + 28 Exp[2 Pi I 3/5]), "m" -> 5|>,
+                <|"e" -> 5, "m" -> 7|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (14 Exp[2 Pi I 3/20] + -7 Exp[2 Pi I 5/20] + 14 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|"e" -> -14 Exp[2 Pi I/4], "m" -> -4|>,
+                <|
+                  "e" -> (-14 Exp[2 Pi I 3/20] + 7 Exp[2 Pi I 5/20] + -14 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|"e" -> 348 Exp[2 Pi I/4], "m" -> 0|>,
+                <|
+                  "e" -> (-14 Exp[2 Pi I 3/20] + 7 Exp[2 Pi I 5/20] + -14 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|"e" -> -14 Exp[2 Pi I/4], "m" -> 4|>,
+                <|
+                  "e" -> (14 Exp[2 Pi I 3/20] + -7 Exp[2 Pi I 5/20] + 14 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>
+              },
+              "mu" -> 3
+            |>
+          }
+        |>,
+        <|
+          "J" -> 7,
+          "corepresentation" -> "G",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "Gu", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (12 + -12 Exp[2 Pi I/20] + 9 Exp[2 Pi I 2/20] + -6 Exp[2 Pi I 3/20] + 12 Exp[2 Pi I 4/20] + -6 Exp[2 Pi I 5/20] + 3 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-20 + -64 Exp[2 Pi I/20] + 10 Exp[2 Pi I 2/20] + -32 Exp[2 Pi I 3/20] + -20 Exp[2 Pi I 4/20] + -32 Exp[2 Pi I 5/20] + 16 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-104 + 208 Exp[2 Pi I/20] + -39 Exp[2 Pi I 2/20] + 26 Exp[2 Pi I 3/20] + -104 Exp[2 Pi I 4/20] + 182 Exp[2 Pi I 5/20] + -91 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|"e" -> 156 Exp[2 Pi I 3/5], "m" -> -4|>,
+                <|
+                  "e" -> (208 + 104 Exp[2 Pi I/20] + 117 Exp[2 Pi I 2/20] + -26 Exp[2 Pi I 3/20] + 208 Exp[2 Pi I 4/20] + 130 Exp[2 Pi I 5/20] + -65 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-364 + -832 Exp[2 Pi I/20] + 182 Exp[2 Pi I 2/20] + -416 Exp[2 Pi I 3/20] + -364 Exp[2 Pi I 4/20] + -416 Exp[2 Pi I 5/20] + 208 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (1092 + 468 Exp[2 Pi I/20] + 741 Exp[2 Pi I 2/20] + 390 Exp[2 Pi I 3/20] + 1092 Exp[2 Pi I 4/20] + 78 Exp[2 Pi I 5/20] + -39 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|"e" -> -312 Exp[2 Pi I 3/5], "m" -> 0|>,
+                <|
+                  "e" -> (-1092 + 468 Exp[2 Pi I/20] + -741 Exp[2 Pi I 2/20] + 390 Exp[2 Pi I 3/20] + -1092 Exp[2 Pi I 4/20] + 78 Exp[2 Pi I 5/20] + -39 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-364 + 832 Exp[2 Pi I/20] + 182 Exp[2 Pi I 2/20] + 416 Exp[2 Pi I 3/20] + -364 Exp[2 Pi I 4/20] + 416 Exp[2 Pi I 5/20] + -208 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-208 + 104 Exp[2 Pi I/20] + -117 Exp[2 Pi I 2/20] + -26 Exp[2 Pi I 3/20] + -208 Exp[2 Pi I 4/20] + 130 Exp[2 Pi I 5/20] + -65 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|"e" -> 156 Exp[2 Pi I 3/5], "m" -> 4|>,
+                <|
+                  "e" -> (104 + 208 Exp[2 Pi I/20] + 39 Exp[2 Pi I 2/20] + 26 Exp[2 Pi I 3/20] + 104 Exp[2 Pi I 4/20] + 182 Exp[2 Pi I 5/20] + -91 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-20 + 64 Exp[2 Pi I/20] + 10 Exp[2 Pi I 2/20] + 32 Exp[2 Pi I 3/20] + -20 Exp[2 Pi I 4/20] + 32 Exp[2 Pi I 5/20] + -16 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (-12 + -12 Exp[2 Pi I/20] + -9 Exp[2 Pi I 2/20] + -6 Exp[2 Pi I 3/20] + -12 Exp[2 Pi I 4/20] + -6 Exp[2 Pi I 5/20] + 3 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-9 Exp[2 Pi I/20] + -12 Exp[2 Pi I 2/20] + 3 Exp[2 Pi I 3/20] + 21 Exp[2 Pi I 4/20] + 3 Exp[2 Pi I 5/20] + -12 Exp[2 Pi I 6/20] + -9 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (48 Exp[2 Pi I/20] + 20 Exp[2 Pi I 2/20] + -16 Exp[2 Pi I 3/20] + -10 Exp[2 Pi I 4/20] + -16 Exp[2 Pi I 5/20] + 20 Exp[2 Pi I 6/20] + 48 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-39 Exp[2 Pi I/20] + -208 Exp[2 Pi I 2/20] + 65 Exp[2 Pi I 3/20] + 325 Exp[2 Pi I 4/20] + 65 Exp[2 Pi I 5/20] + -208 Exp[2 Pi I 6/20] + -39 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|"e" -> 156 Exp[2 Pi I/5], "m" -> -4|>,
+                <|
+                  "e" -> (-117 Exp[2 Pi I/20] + 104 Exp[2 Pi I 2/20] + 91 Exp[2 Pi I 3/20] + -143 Exp[2 Pi I 4/20] + 91 Exp[2 Pi I 5/20] + 104 Exp[2 Pi I 6/20] + -117 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (624 Exp[2 Pi I/20] + 364 Exp[2 Pi I 2/20] + -208 Exp[2 Pi I 3/20] + -182 Exp[2 Pi I 4/20] + -208 Exp[2 Pi I 5/20] + 364 Exp[2 Pi I 6/20] + 624 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (741 Exp[2 Pi I/20] + -468 Exp[2 Pi I 2/20] + -351 Exp[2 Pi I 3/20] + 897 Exp[2 Pi I 4/20] + -351 Exp[2 Pi I 5/20] + -468 Exp[2 Pi I 6/20] + 741 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|"e" -> -312 Exp[2 Pi I/5], "m" -> 0|>,
+                <|
+                  "e" -> (741 Exp[2 Pi I/20] + 468 Exp[2 Pi I 2/20] + -351 Exp[2 Pi I 3/20] + -897 Exp[2 Pi I 4/20] + -351 Exp[2 Pi I 5/20] + 468 Exp[2 Pi I 6/20] + 741 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-624 Exp[2 Pi I/20] + 364 Exp[2 Pi I 2/20] + 208 Exp[2 Pi I 3/20] + -182 Exp[2 Pi I 4/20] + 208 Exp[2 Pi I 5/20] + 364 Exp[2 Pi I 6/20] + -624 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-117 Exp[2 Pi I/20] + -104 Exp[2 Pi I 2/20] + 91 Exp[2 Pi I 3/20] + 143 Exp[2 Pi I 4/20] + 91 Exp[2 Pi I 5/20] + -104 Exp[2 Pi I 6/20] + -117 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|"e" -> 156 Exp[2 Pi I/5], "m" -> 4|>,
+                <|
+                  "e" -> (-39 Exp[2 Pi I/20] + 208 Exp[2 Pi I 2/20] + 65 Exp[2 Pi I 3/20] + -325 Exp[2 Pi I 4/20] + 65 Exp[2 Pi I 5/20] + 208 Exp[2 Pi I 6/20] + -39 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-48 Exp[2 Pi I/20] + 20 Exp[2 Pi I 2/20] + 16 Exp[2 Pi I 3/20] + -10 Exp[2 Pi I 4/20] + 16 Exp[2 Pi I 5/20] + 20 Exp[2 Pi I 6/20] + -48 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (-9 Exp[2 Pi I/20] + 12 Exp[2 Pi I 2/20] + 3 Exp[2 Pi I 3/20] + -21 Exp[2 Pi I 4/20] + 3 Exp[2 Pi I 5/20] + 12 Exp[2 Pi I 6/20] + -9 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (12 + -9 Exp[2 Pi I/20] + -12 Exp[2 Pi I 2/20] + 18 Exp[2 Pi I 3/20] + -12 Exp[2 Pi I 5/20] + 9 Exp[2 Pi I 6/20] + 6 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-20 + 48 Exp[2 Pi I/20] + 20 Exp[2 Pi I 2/20] + -96 Exp[2 Pi I 3/20] + 64 Exp[2 Pi I 5/20] + 10 Exp[2 Pi I 6/20] + -32 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (208 + -39 Exp[2 Pi I/20] + -208 Exp[2 Pi I 2/20] + 78 Exp[2 Pi I 3/20] + -104 Exp[2 Pi I 5/20] + 117 Exp[2 Pi I 6/20] + -26 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (156 + 156 Exp[2 Pi I/5] + 156 Exp[2 Pi I 2/5] + 156 Exp[2 Pi I 3/5]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-104 + -117 Exp[2 Pi I/20] + 104 Exp[2 Pi I 2/20] + 234 Exp[2 Pi I 3/20] + -208 Exp[2 Pi I 5/20] + -39 Exp[2 Pi I 6/20] + 26 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-364 + 624 Exp[2 Pi I/20] + 364 Exp[2 Pi I 2/20] + -1248 Exp[2 Pi I 3/20] + 832 Exp[2 Pi I 5/20] + 182 Exp[2 Pi I 6/20] + -416 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (468 + 741 Exp[2 Pi I/20] + -468 Exp[2 Pi I 2/20] + -1482 Exp[2 Pi I 3/20] + 1092 Exp[2 Pi I 5/20] + 429 Exp[2 Pi I 6/20] + -390 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-312 + -312 Exp[2 Pi I/5] + -312 Exp[2 Pi I 2/5] + -312 Exp[2 Pi I 3/5]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-468 + 741 Exp[2 Pi I/20] + 468 Exp[2 Pi I 2/20] + -1482 Exp[2 Pi I 3/20] + 1092 Exp[2 Pi I 5/20] + -429 Exp[2 Pi I 6/20] + -390 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-364 + -624 Exp[2 Pi I/20] + 364 Exp[2 Pi I 2/20] + 1248 Exp[2 Pi I 3/20] + -832 Exp[2 Pi I 5/20] + 182 Exp[2 Pi I 6/20] + 416 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (104 + -117 Exp[2 Pi I/20] + -104 Exp[2 Pi I 2/20] + 234 Exp[2 Pi I 3/20] + -208 Exp[2 Pi I 5/20] + 39 Exp[2 Pi I 6/20] + 26 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (156 + 156 Exp[2 Pi I/5] + 156 Exp[2 Pi I 2/5] + 156 Exp[2 Pi I 3/5]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-208 + -39 Exp[2 Pi I/20] + 208 Exp[2 Pi I 2/20] + 78 Exp[2 Pi I 3/20] + -104 Exp[2 Pi I 5/20] + -117 Exp[2 Pi I 6/20] + -26 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-20 + -48 Exp[2 Pi I/20] + 20 Exp[2 Pi I 2/20] + 96 Exp[2 Pi I 3/20] + -64 Exp[2 Pi I 5/20] + 10 Exp[2 Pi I 6/20] + 32 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (-12 + -9 Exp[2 Pi I/20] + 12 Exp[2 Pi I 2/20] + 18 Exp[2 Pi I 3/20] + -12 Exp[2 Pi I 5/20] + -9 Exp[2 Pi I 6/20] + 6 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-21 + -12 Exp[2 Pi I/20] + 9 Exp[2 Pi I 2/20] + 9 Exp[2 Pi I 3/20] + -9 Exp[2 Pi I 4/20] + -6 Exp[2 Pi I 5/20] + 21 Exp[2 Pi I 6/20] + 18 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (10 + -64 Exp[2 Pi I/20] + 10 Exp[2 Pi I 2/20] + 48 Exp[2 Pi I 3/20] + -10 Exp[2 Pi I 4/20] + -32 Exp[2 Pi I 5/20] + -10 Exp[2 Pi I 6/20] + 96 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (143 + 208 Exp[2 Pi I/20] + -39 Exp[2 Pi I 2/20] + -117 Exp[2 Pi I 3/20] + 39 Exp[2 Pi I 4/20] + 26 Exp[2 Pi I 5/20] + -143 Exp[2 Pi I 6/20] + -234 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|"e" -> -156 Exp[2 Pi I 2/5], "m" -> -4|>,
+                <|
+                  "e" -> (-325 + 104 Exp[2 Pi I/20] + 117 Exp[2 Pi I 2/20] + -39 Exp[2 Pi I 3/20] + -117 Exp[2 Pi I 4/20] + -26 Exp[2 Pi I 5/20] + 325 Exp[2 Pi I 6/20] + -78 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (182 + -832 Exp[2 Pi I/20] + 182 Exp[2 Pi I 2/20] + 624 Exp[2 Pi I 3/20] + -182 Exp[2 Pi I 4/20] + -416 Exp[2 Pi I 5/20] + -182 Exp[2 Pi I 6/20] + 1248 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-1833 + 468 Exp[2 Pi I/20] + 741 Exp[2 Pi I 2/20] + -429 Exp[2 Pi I 3/20] + -741 Exp[2 Pi I 4/20] + 390 Exp[2 Pi I 5/20] + 1833 Exp[2 Pi I 6/20] + -858 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|"e" -> 312 Exp[2 Pi I 2/5], "m" -> 0|>,
+                <|
+                  "e" -> (1833 + 468 Exp[2 Pi I/20] + -741 Exp[2 Pi I 2/20] + -429 Exp[2 Pi I 3/20] + 741 Exp[2 Pi I 4/20] + 390 Exp[2 Pi I 5/20] + -1833 Exp[2 Pi I 6/20] + -858 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (182 + 832 Exp[2 Pi I/20] + 182 Exp[2 Pi I 2/20] + -624 Exp[2 Pi I 3/20] + -182 Exp[2 Pi I 4/20] + 416 Exp[2 Pi I 5/20] + -182 Exp[2 Pi I 6/20] + -1248 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (325 + 104 Exp[2 Pi I/20] + -117 Exp[2 Pi I 2/20] + -39 Exp[2 Pi I 3/20] + 117 Exp[2 Pi I 4/20] + -26 Exp[2 Pi I 5/20] + -325 Exp[2 Pi I 6/20] + -78 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|"e" -> -156 Exp[2 Pi I 2/5], "m" -> 4|>,
+                <|
+                  "e" -> (-143 + 208 Exp[2 Pi I/20] + 39 Exp[2 Pi I 2/20] + -117 Exp[2 Pi I 3/20] + -39 Exp[2 Pi I 4/20] + 26 Exp[2 Pi I 5/20] + 143 Exp[2 Pi I 6/20] + -234 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (10 + 64 Exp[2 Pi I/20] + 10 Exp[2 Pi I 2/20] + -48 Exp[2 Pi I 3/20] + -10 Exp[2 Pi I 4/20] + 32 Exp[2 Pi I 5/20] + -10 Exp[2 Pi I 6/20] + -96 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (21 + -12 Exp[2 Pi I/20] + -9 Exp[2 Pi I 2/20] + 9 Exp[2 Pi I 3/20] + 9 Exp[2 Pi I 4/20] + -6 Exp[2 Pi I 5/20] + -21 Exp[2 Pi I 6/20] + 18 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>
+              },
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "J" -> 7,
+          "corepresentation" -> "H",
+          "dim" -> 5,
+          "from" -> <|"irrep" -> "Hu", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> (60 + 75 Exp[2 Pi I/12] + -30 Exp[2 Pi I 3/12]), "m" -> -7|>,
+                <|
+                  "e" -> (-202 + -124 Exp[2 Pi I/60] + -68 Exp[2 Pi I 2/60] + 136 Exp[2 Pi I 4/60] + -88 Exp[2 Pi I 5/60] + 136 Exp[2 Pi I 6/60] + 124 Exp[2 Pi I 7/60] + 68 Exp[2 Pi I 8/60] + 124 Exp[2 Pi I 9/60] + -66 Exp[2 Pi I 10/60] + 124 Exp[2 Pi I 11/60] + -124 Exp[2 Pi I 13/60] + -136 Exp[2 Pi I 14/60] + -124 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-88 + -132 Exp[2 Pi I/60] + 176 Exp[2 Pi I 4/60] + 245 Exp[2 Pi I 5/60] + 176 Exp[2 Pi I 6/60] + 220 Exp[2 Pi I 7/60] + 132 Exp[2 Pi I 9/60] + 180 Exp[2 Pi I 10/60] + 132 Exp[2 Pi I 11/60] + -220 Exp[2 Pi I 13/60] + -176 Exp[2 Pi I 14/60] + -86 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (756 + -144 Exp[2 Pi I/60] + -96 Exp[2 Pi I 2/60] + 192 Exp[2 Pi I 4/60] + 1272 Exp[2 Pi I 5/60] + 192 Exp[2 Pi I 6/60] + 144 Exp[2 Pi I 7/60] + 96 Exp[2 Pi I 8/60] + 144 Exp[2 Pi I 9/60] + 948 Exp[2 Pi I 10/60] + 144 Exp[2 Pi I 11/60] + -144 Exp[2 Pi I 13/60] + -192 Exp[2 Pi I 14/60] + -144 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-572 + -1540 Exp[2 Pi I/60] + -1232 Exp[2 Pi I 2/60] + 1232 Exp[2 Pi I 4/60] + 1287 Exp[2 Pi I 5/60] + 1232 Exp[2 Pi I 6/60] + 924 Exp[2 Pi I 7/60] + 1232 Exp[2 Pi I 8/60] + 1540 Exp[2 Pi I 9/60] + 616 Exp[2 Pi I 10/60] + 1540 Exp[2 Pi I 11/60] + -924 Exp[2 Pi I 13/60] + -1232 Exp[2 Pi I 14/60] + -1562 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (1562 + 484 Exp[2 Pi I/60] + 308 Exp[2 Pi I 2/60] + -616 Exp[2 Pi I 4/60] + 1408 Exp[2 Pi I 5/60] + -616 Exp[2 Pi I 6/60] + -484 Exp[2 Pi I 7/60] + -308 Exp[2 Pi I 8/60] + -484 Exp[2 Pi I 9/60] + 946 Exp[2 Pi I 10/60] + -484 Exp[2 Pi I 11/60] + 484 Exp[2 Pi I 13/60] + 616 Exp[2 Pi I 14/60] + 484 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-528 + -792 Exp[2 Pi I/60] + 1056 Exp[2 Pi I 4/60] + -1815 Exp[2 Pi I 5/60] + 1056 Exp[2 Pi I 6/60] + 1320 Exp[2 Pi I 7/60] + 792 Exp[2 Pi I 9/60] + -3300 Exp[2 Pi I 10/60] + 792 Exp[2 Pi I 11/60] + -1320 Exp[2 Pi I 13/60] + -1056 Exp[2 Pi I 14/60] + -2706 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|"e" -> (-1320 + -2640 Exp[2 Pi I/12] + -1320 Exp[2 Pi I 2/12]), "m" -> 0|>,
+                <|
+                  "e" -> (4356 + 1320 Exp[2 Pi I/60] + 1056 Exp[2 Pi I 2/60] + -1056 Exp[2 Pi I 4/60] + 3729 Exp[2 Pi I 5/60] + -1056 Exp[2 Pi I 6/60] + -792 Exp[2 Pi I 7/60] + -1056 Exp[2 Pi I 8/60] + -1320 Exp[2 Pi I 9/60] + -528 Exp[2 Pi I 10/60] + -1320 Exp[2 Pi I 11/60] + 792 Exp[2 Pi I 13/60] + 1056 Exp[2 Pi I 14/60] + -594 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-1430 + -308 Exp[2 Pi I/60] + -220 Exp[2 Pi I 2/60] + 440 Exp[2 Pi I 4/60] + -1496 Exp[2 Pi I 5/60] + 440 Exp[2 Pi I 6/60] + 308 Exp[2 Pi I 7/60] + 220 Exp[2 Pi I 8/60] + 308 Exp[2 Pi I 9/60] + -990 Exp[2 Pi I 10/60] + 308 Exp[2 Pi I 11/60] + -308 Exp[2 Pi I 13/60] + -440 Exp[2 Pi I 14/60] + -308 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (616 + 924 Exp[2 Pi I/60] + -1232 Exp[2 Pi I 4/60] + -1265 Exp[2 Pi I 5/60] + -1232 Exp[2 Pi I 6/60] + -1540 Exp[2 Pi I 7/60] + -924 Exp[2 Pi I 9/60] + -660 Exp[2 Pi I 10/60] + -924 Exp[2 Pi I 11/60] + 1540 Exp[2 Pi I 13/60] + 1232 Exp[2 Pi I 14/60] + 902 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-1356 + 144 Exp[2 Pi I/60] + 96 Exp[2 Pi I 2/60] + -192 Exp[2 Pi I 4/60] + -2472 Exp[2 Pi I 5/60] + -192 Exp[2 Pi I 6/60] + -144 Exp[2 Pi I 7/60] + -96 Exp[2 Pi I 8/60] + -144 Exp[2 Pi I 9/60] + -1548 Exp[2 Pi I 10/60] + -144 Exp[2 Pi I 11/60] + 144 Exp[2 Pi I 13/60] + 192 Exp[2 Pi I 14/60] + 144 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-4 + 220 Exp[2 Pi I/60] + 176 Exp[2 Pi I 2/60] + -176 Exp[2 Pi I 4/60] + -291 Exp[2 Pi I 5/60] + -176 Exp[2 Pi I 6/60] + -132 Exp[2 Pi I 7/60] + -176 Exp[2 Pi I 8/60] + -220 Exp[2 Pi I 9/60] + -88 Exp[2 Pi I 10/60] + -220 Exp[2 Pi I 11/60] + 132 Exp[2 Pi I 13/60] + 176 Exp[2 Pi I 14/60] + 266 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (70 + -52 Exp[2 Pi I/60] + -20 Exp[2 Pi I 2/60] + 40 Exp[2 Pi I 4/60] + 176 Exp[2 Pi I 5/60] + 40 Exp[2 Pi I 6/60] + 52 Exp[2 Pi I 7/60] + 20 Exp[2 Pi I 8/60] + 52 Exp[2 Pi I 9/60] + 110 Exp[2 Pi I 10/60] + 52 Exp[2 Pi I 11/60] + -52 Exp[2 Pi I 13/60] + -40 Exp[2 Pi I 14/60] + -52 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (-45 Exp[2 Pi I/12] + -60 Exp[2 Pi I 2/12] + -30 Exp[2 Pi I 3/12]),
+                  "m" -> 7
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (15 Exp[2 Pi I/12] + -15 Exp[2 Pi I 3/12]), "m" -> -7|>,
+                <|
+                  "e" -> (44 + 8 Exp[2 Pi I/60] + 44 Exp[2 Pi I 2/60] + -44 Exp[2 Pi I 4/60] + -52 Exp[2 Pi I 5/60] + -44 Exp[2 Pi I 6/60] + -4 Exp[2 Pi I 7/60] + -44 Exp[2 Pi I 8/60] + -8 Exp[2 Pi I 9/60] + -22 Exp[2 Pi I 10/60] + -8 Exp[2 Pi I 11/60] + 4 Exp[2 Pi I 13/60] + 44 Exp[2 Pi I 14/60] + -44 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-23 Exp[2 Pi I 5/60] + 44 Exp[2 Pi I 7/60] + -44 Exp[2 Pi I 13/60] + 23 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-96 Exp[2 Pi I/60] + -176 Exp[2 Pi I 5/60] + 48 Exp[2 Pi I 7/60] + 96 Exp[2 Pi I 9/60] + 300 Exp[2 Pi I 10/60] + 96 Exp[2 Pi I 11/60] + -48 Exp[2 Pi I 13/60] + -272 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (11 Exp[2 Pi I 5/60] + -308 Exp[2 Pi I 7/60] + 308 Exp[2 Pi I 13/60] + -11 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-44 + -88 Exp[2 Pi I/60] + -44 Exp[2 Pi I 2/60] + 44 Exp[2 Pi I 4/60] + 572 Exp[2 Pi I 5/60] + 44 Exp[2 Pi I 6/60] + 44 Exp[2 Pi I 7/60] + 44 Exp[2 Pi I 8/60] + 88 Exp[2 Pi I 9/60] + 22 Exp[2 Pi I 10/60] + 88 Exp[2 Pi I 11/60] + -44 Exp[2 Pi I 13/60] + -44 Exp[2 Pi I 14/60] + 484 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (957 Exp[2 Pi I 5/60] + 264 Exp[2 Pi I 7/60] + -264 Exp[2 Pi I 13/60] + -957 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|"e" -> (1320 + 1320 Exp[2 Pi I/3]), "m" -> 0|>,
+                <|
+                  "e" -> (957 Exp[2 Pi I 5/60] + 264 Exp[2 Pi I 7/60] + -264 Exp[2 Pi I 13/60] + -957 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-44 + 88 Exp[2 Pi I/60] + -44 Exp[2 Pi I 2/60] + 44 Exp[2 Pi I 4/60] + -572 Exp[2 Pi I 5/60] + 44 Exp[2 Pi I 6/60] + -44 Exp[2 Pi I 7/60] + 44 Exp[2 Pi I 8/60] + -88 Exp[2 Pi I 9/60] + 22 Exp[2 Pi I 10/60] + -88 Exp[2 Pi I 11/60] + 44 Exp[2 Pi I 13/60] + -44 Exp[2 Pi I 14/60] + -484 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (11 Exp[2 Pi I 5/60] + -308 Exp[2 Pi I 7/60] + 308 Exp[2 Pi I 13/60] + -11 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (96 Exp[2 Pi I/60] + 176 Exp[2 Pi I 5/60] + -48 Exp[2 Pi I 7/60] + -96 Exp[2 Pi I 9/60] + 300 Exp[2 Pi I 10/60] + -96 Exp[2 Pi I 11/60] + 48 Exp[2 Pi I 13/60] + 272 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-23 Exp[2 Pi I 5/60] + 44 Exp[2 Pi I 7/60] + -44 Exp[2 Pi I 13/60] + 23 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (44 + -8 Exp[2 Pi I/60] + 44 Exp[2 Pi I 2/60] + -44 Exp[2 Pi I 4/60] + 52 Exp[2 Pi I 5/60] + -44 Exp[2 Pi I 6/60] + 4 Exp[2 Pi I 7/60] + -44 Exp[2 Pi I 8/60] + 8 Exp[2 Pi I 9/60] + -22 Exp[2 Pi I 10/60] + 8 Exp[2 Pi I 11/60] + -4 Exp[2 Pi I 13/60] + 44 Exp[2 Pi I 14/60] + 44 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|"e" -> (15 Exp[2 Pi I/12] + -15 Exp[2 Pi I 3/12]), "m" -> 7|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (3 + -6 Exp[2 Pi I 3/20] + 6 Exp[2 Pi I 4/20] + 3 Exp[2 Pi I 5/20] + -6 Exp[2 Pi I 6/20] + -6 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|"e" -> 22 Exp[2 Pi I/4], "m" -> -6|>,
+                <|
+                  "e" -> (13 + -18 Exp[2 Pi I 3/20] + -18 Exp[2 Pi I 4/20] + -13 Exp[2 Pi I 5/20] + 18 Exp[2 Pi I 6/20] + -18 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-120 Exp[2 Pi I 3/20] + 60 Exp[2 Pi I 5/20] + -120 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-121 + -66 Exp[2 Pi I 3/20] + 66 Exp[2 Pi I 4/20] + -121 Exp[2 Pi I 5/20] + -66 Exp[2 Pi I 6/20] + -66 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|"e" -> -22 Exp[2 Pi I/4], "m" -> -2|>,
+                <|
+                  "e" -> (297 + 330 Exp[2 Pi I 3/20] + 330 Exp[2 Pi I 4/20] + -297 Exp[2 Pi I 5/20] + -330 Exp[2 Pi I 6/20] + 330 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-528 Exp[2 Pi I 3/20] + 264 Exp[2 Pi I 5/20] + -528 Exp[2 Pi I 7/20]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (297 + -330 Exp[2 Pi I 3/20] + 330 Exp[2 Pi I 4/20] + 297 Exp[2 Pi I 5/20] + -330 Exp[2 Pi I 6/20] + -330 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|"e" -> -22 Exp[2 Pi I/4], "m" -> 2|>,
+                <|
+                  "e" -> (-121 + 66 Exp[2 Pi I 3/20] + 66 Exp[2 Pi I 4/20] + 121 Exp[2 Pi I 5/20] + -66 Exp[2 Pi I 6/20] + 66 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-120 Exp[2 Pi I 3/20] + 60 Exp[2 Pi I 5/20] + -120 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (13 + 18 Exp[2 Pi I 3/20] + -18 Exp[2 Pi I 4/20] + 13 Exp[2 Pi I 5/20] + 18 Exp[2 Pi I 6/20] + 18 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|"e" -> 22 Exp[2 Pi I/4], "m" -> 6|>,
+                <|
+                  "e" -> (3 + 6 Exp[2 Pi I 3/20] + 6 Exp[2 Pi I 4/20] + -3 Exp[2 Pi I 5/20] + -6 Exp[2 Pi I 6/20] + 6 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 15 Exp[2 Pi I/12], "m" -> -7|>,
+                <|
+                  "e" -> (22 + -4 Exp[2 Pi I/60] + 44 Exp[2 Pi I 2/60] + -52 Exp[2 Pi I 5/60] + -4 Exp[2 Pi I 7/60] + -44 Exp[2 Pi I 8/60] + 4 Exp[2 Pi I 9/60] + -22 Exp[2 Pi I 10/60] + 4 Exp[2 Pi I 11/60] + 4 Exp[2 Pi I 13/60] + 100 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-44 Exp[2 Pi I/60] + -23 Exp[2 Pi I 5/60] + 44 Exp[2 Pi I 7/60] + 44 Exp[2 Pi I 9/60] + 44 Exp[2 Pi I 11/60] + -44 Exp[2 Pi I 13/60] + -44 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-300 + 48 Exp[2 Pi I/60] + -176 Exp[2 Pi I 5/60] + 48 Exp[2 Pi I 7/60] + -48 Exp[2 Pi I 9/60] + 300 Exp[2 Pi I 10/60] + -48 Exp[2 Pi I 11/60] + -48 Exp[2 Pi I 13/60] + 400 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (308 Exp[2 Pi I/60] + 11 Exp[2 Pi I 5/60] + -308 Exp[2 Pi I 7/60] + -308 Exp[2 Pi I 9/60] + -308 Exp[2 Pi I 11/60] + 308 Exp[2 Pi I 13/60] + 308 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-22 + 44 Exp[2 Pi I/60] + -44 Exp[2 Pi I 2/60] + 572 Exp[2 Pi I 5/60] + 44 Exp[2 Pi I 7/60] + 44 Exp[2 Pi I 8/60] + -44 Exp[2 Pi I 9/60] + 22 Exp[2 Pi I 10/60] + -44 Exp[2 Pi I 11/60] + -44 Exp[2 Pi I 13/60] + -1100 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-264 Exp[2 Pi I/60] + 957 Exp[2 Pi I 5/60] + 264 Exp[2 Pi I 7/60] + 264 Exp[2 Pi I 9/60] + 264 Exp[2 Pi I 11/60] + -264 Exp[2 Pi I 13/60] + -264 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|"e" -> 1320 Exp[2 Pi I/3], "m" -> 0|>,
+                <|
+                  "e" -> (-264 Exp[2 Pi I/60] + 957 Exp[2 Pi I 5/60] + 264 Exp[2 Pi I 7/60] + 264 Exp[2 Pi I 9/60] + 264 Exp[2 Pi I 11/60] + -264 Exp[2 Pi I 13/60] + -264 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-22 + -44 Exp[2 Pi I/60] + -44 Exp[2 Pi I 2/60] + -572 Exp[2 Pi I 5/60] + -44 Exp[2 Pi I 7/60] + 44 Exp[2 Pi I 8/60] + 44 Exp[2 Pi I 9/60] + 22 Exp[2 Pi I 10/60] + 44 Exp[2 Pi I 11/60] + 44 Exp[2 Pi I 13/60] + 1100 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (308 Exp[2 Pi I/60] + 11 Exp[2 Pi I 5/60] + -308 Exp[2 Pi I 7/60] + -308 Exp[2 Pi I 9/60] + -308 Exp[2 Pi I 11/60] + 308 Exp[2 Pi I 13/60] + 308 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-300 + -48 Exp[2 Pi I/60] + 176 Exp[2 Pi I 5/60] + -48 Exp[2 Pi I 7/60] + 48 Exp[2 Pi I 9/60] + 300 Exp[2 Pi I 10/60] + 48 Exp[2 Pi I 11/60] + 48 Exp[2 Pi I 13/60] + -400 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-44 Exp[2 Pi I/60] + -23 Exp[2 Pi I 5/60] + 44 Exp[2 Pi I 7/60] + 44 Exp[2 Pi I 9/60] + 44 Exp[2 Pi I 11/60] + -44 Exp[2 Pi I 13/60] + -44 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (22 + 4 Exp[2 Pi I/60] + 44 Exp[2 Pi I 2/60] + 52 Exp[2 Pi I 5/60] + 4 Exp[2 Pi I 7/60] + -44 Exp[2 Pi I 8/60] + -4 Exp[2 Pi I 9/60] + -22 Exp[2 Pi I 10/60] + -4 Exp[2 Pi I 11/60] + -4 Exp[2 Pi I 13/60] + -100 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|"e" -> 15 Exp[2 Pi I/12], "m" -> 7|>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-60 + -45 Exp[2 Pi I/12] + 60 Exp[2 Pi I 2/12] + 75 Exp[2 Pi I 3/12]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-200 + -20 Exp[2 Pi I 2/60] + -20 Exp[2 Pi I 4/60] + -176 Exp[2 Pi I 5/60] + -20 Exp[2 Pi I 6/60] + -52 Exp[2 Pi I 7/60] + 20 Exp[2 Pi I 8/60] + 110 Exp[2 Pi I 10/60] + 52 Exp[2 Pi I 13/60] + 20 Exp[2 Pi I 14/60] + 176 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-268 + -88 Exp[2 Pi I/60] + -176 Exp[2 Pi I 2/60] + -291 Exp[2 Pi I 5/60] + -132 Exp[2 Pi I 7/60] + 176 Exp[2 Pi I 8/60] + 88 Exp[2 Pi I 9/60] + 88 Exp[2 Pi I 10/60] + 88 Exp[2 Pi I 11/60] + 132 Exp[2 Pi I 13/60] + 157 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (3000 + 96 Exp[2 Pi I 2/60] + 96 Exp[2 Pi I 4/60] + 2472 Exp[2 Pi I 5/60] + 96 Exp[2 Pi I 6/60] + 144 Exp[2 Pi I 7/60] + -96 Exp[2 Pi I 8/60] + -1548 Exp[2 Pi I 10/60] + -144 Exp[2 Pi I 13/60] + -96 Exp[2 Pi I 14/60] + -2472 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-44 + 616 Exp[2 Pi I/60] + -1232 Exp[2 Pi I 4/60] + -1265 Exp[2 Pi I 5/60] + -1232 Exp[2 Pi I 6/60] + -1540 Exp[2 Pi I 7/60] + -616 Exp[2 Pi I 9/60] + 660 Exp[2 Pi I 10/60] + -616 Exp[2 Pi I 11/60] + 1540 Exp[2 Pi I 13/60] + 1232 Exp[2 Pi I 14/60] + 1903 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (2200 + -220 Exp[2 Pi I 2/60] + -220 Exp[2 Pi I 4/60] + 1496 Exp[2 Pi I 5/60] + -220 Exp[2 Pi I 6/60] + -308 Exp[2 Pi I 7/60] + 220 Exp[2 Pi I 8/60] + -990 Exp[2 Pi I 10/60] + 308 Exp[2 Pi I 13/60] + 220 Exp[2 Pi I 14/60] + -1496 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (2772 + -528 Exp[2 Pi I/60] + -1056 Exp[2 Pi I 2/60] + 3729 Exp[2 Pi I 5/60] + -792 Exp[2 Pi I 7/60] + 1056 Exp[2 Pi I 8/60] + 528 Exp[2 Pi I 9/60] + 528 Exp[2 Pi I 10/60] + 528 Exp[2 Pi I 11/60] + 792 Exp[2 Pi I 13/60] + -2343 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (2640 + 2640 Exp[2 Pi I/12] + -1320 Exp[2 Pi I 2/12] + -2640 Exp[2 Pi I 3/12]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-3828 + -528 Exp[2 Pi I/60] + 1056 Exp[2 Pi I 4/60] + -1815 Exp[2 Pi I 5/60] + 1056 Exp[2 Pi I 6/60] + 1320 Exp[2 Pi I 7/60] + 528 Exp[2 Pi I 9/60] + 3300 Exp[2 Pi I 10/60] + 528 Exp[2 Pi I 11/60] + -1320 Exp[2 Pi I 13/60] + -1056 Exp[2 Pi I 14/60] + 3201 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-2200 + 308 Exp[2 Pi I 2/60] + 308 Exp[2 Pi I 4/60] + -1408 Exp[2 Pi I 5/60] + 308 Exp[2 Pi I 6/60] + 484 Exp[2 Pi I 7/60] + -308 Exp[2 Pi I 8/60] + 946 Exp[2 Pi I 10/60] + -484 Exp[2 Pi I 13/60] + -308 Exp[2 Pi I 14/60] + 1408 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (1276 + 616 Exp[2 Pi I/60] + 1232 Exp[2 Pi I 2/60] + 1287 Exp[2 Pi I 5/60] + 924 Exp[2 Pi I 7/60] + -1232 Exp[2 Pi I 8/60] + -616 Exp[2 Pi I 9/60] + -616 Exp[2 Pi I 10/60] + -616 Exp[2 Pi I 11/60] + -924 Exp[2 Pi I 13/60] + -649 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-1800 + -96 Exp[2 Pi I 2/60] + -96 Exp[2 Pi I 4/60] + -1272 Exp[2 Pi I 5/60] + -96 Exp[2 Pi I 6/60] + -144 Exp[2 Pi I 7/60] + 96 Exp[2 Pi I 8/60] + 948 Exp[2 Pi I 10/60] + 144 Exp[2 Pi I 13/60] + 96 Exp[2 Pi I 14/60] + 1272 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (92 + -88 Exp[2 Pi I/60] + 176 Exp[2 Pi I 4/60] + 245 Exp[2 Pi I 5/60] + 176 Exp[2 Pi I 6/60] + 220 Exp[2 Pi I 7/60] + 88 Exp[2 Pi I 9/60] + -180 Exp[2 Pi I 10/60] + 88 Exp[2 Pi I 11/60] + -220 Exp[2 Pi I 13/60] + -176 Exp[2 Pi I 14/60] + -379 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (200 + -68 Exp[2 Pi I 2/60] + -68 Exp[2 Pi I 4/60] + 88 Exp[2 Pi I 5/60] + -68 Exp[2 Pi I 6/60] + -124 Exp[2 Pi I 7/60] + 68 Exp[2 Pi I 8/60] + -66 Exp[2 Pi I 10/60] + 124 Exp[2 Pi I 13/60] + 68 Exp[2 Pi I 14/60] + -88 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|"e" -> (60 + 75 Exp[2 Pi I/12] + -45 Exp[2 Pi I 3/12]), "m" -> 7|>
+              },
+              "mu" -> 5
+            |>
+          }
+        |>,
+        <|
+          "J" -> 8,
+          "corepresentation" -> "T2",
+          "dim" -> 3,
+          "from" -> <|"irrep" -> "T2g", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (20 Exp[2 Pi I 3/20] + 9 Exp[2 Pi I 5/20] + 20 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-216 Exp[2 Pi I 3/20] + -117 Exp[2 Pi I 5/20] + -216 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|"e" -> -39 Exp[2 Pi I/4], "m" -> -3|>,
+                <|
+                  "e" -> (-572 Exp[2 Pi I 3/20] + -429 Exp[2 Pi I 5/20] + -572 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-572 Exp[2 Pi I 3/20] + -429 Exp[2 Pi I 5/20] + -572 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|"e" -> -39 Exp[2 Pi I/4], "m" -> 3|>,
+                <|
+                  "e" -> (-216 Exp[2 Pi I 3/20] + -117 Exp[2 Pi I 5/20] + -216 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (20 Exp[2 Pi I 3/20] + 9 Exp[2 Pi I 5/20] + 20 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (7 + 24 Exp[2 Pi I 2/5] + 24 Exp[2 Pi I 3/5]), "m" -> -7|>,
+                <|"e" -> (135 + 180 Exp[2 Pi I 2/5] + 180 Exp[2 Pi I 3/5]), "m" -> -5|>,
+                <|"e" -> (-117 + 156 Exp[2 Pi I 2/5] + 156 Exp[2 Pi I 3/5]), "m" -> -3|>,
+                <|"e" -> 715, "m" -> -1|>,
+                <|"e" -> -715, "m" -> 1|>,
+                <|"e" -> (117 + -156 Exp[2 Pi I 2/5] + -156 Exp[2 Pi I 3/5]), "m" -> 3|>,
+                <|"e" -> (-135 + -180 Exp[2 Pi I 2/5] + -180 Exp[2 Pi I 3/5]), "m" -> 5|>,
+                <|"e" -> (-7 + -24 Exp[2 Pi I 2/5] + -24 Exp[2 Pi I 3/5]), "m" -> 7|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (6 Exp[2 Pi I 3/20] + -3 Exp[2 Pi I 5/20] + 6 Exp[2 Pi I 7/20]),
+                  "m" -> -8
+                |>,
+                <|"e" -> -30 Exp[2 Pi I/4], "m" -> -6|>,
+                <|
+                  "e" -> (52 Exp[2 Pi I 3/20] + -26 Exp[2 Pi I 5/20] + 52 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|"e" -> 858 Exp[2 Pi I/4], "m" -> -2|>,
+                <|"e" -> -858 Exp[2 Pi I/4], "m" -> 2|>,
+                <|
+                  "e" -> (-52 Exp[2 Pi I 3/20] + 26 Exp[2 Pi I 5/20] + -52 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|"e" -> 30 Exp[2 Pi I/4], "m" -> 6|>,
+                <|
+                  "e" -> (-6 Exp[2 Pi I 3/20] + 3 Exp[2 Pi I 5/20] + -6 Exp[2 Pi I 7/20]),
+                  "m" -> 8
+                |>
+              },
+              "mu" -> 3
+            |>
+          }
+        |>,
+        <|
+          "J" -> 8,
+          "corepresentation" -> "G",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "Gg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-2 + 8 Exp[2 Pi I/20] + Exp[2 Pi I 2/20] + 4 Exp[2 Pi I 3/20] + -2 Exp[2 Pi I 4/20] + 4 Exp[2 Pi I 5/20] + -2 Exp[2 Pi I 7/20]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (36 + 28 Exp[2 Pi I/20] + 26 Exp[2 Pi I 2/20] + 16 Exp[2 Pi I 3/20] + 36 Exp[2 Pi I 4/20] + 12 Exp[2 Pi I 5/20] + -6 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|"e" -> 30 Exp[2 Pi I 3/5], "m" -> -6|>,
+                <|
+                  "e" -> (-28 + -252 Exp[2 Pi I/20] + 14 Exp[2 Pi I 2/20] + -56 Exp[2 Pi I 3/20] + -28 Exp[2 Pi I 4/20] + -196 Exp[2 Pi I 5/20] + 98 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-252 + 224 Exp[2 Pi I/20] + 126 Exp[2 Pi I 2/20] + 112 Exp[2 Pi I 3/20] + -252 Exp[2 Pi I 4/20] + 112 Exp[2 Pi I 5/20] + -56 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-420 + -252 Exp[2 Pi I/20] + -294 Exp[2 Pi I 2/20] + -168 Exp[2 Pi I 3/20] + -420 Exp[2 Pi I 4/20] + -84 Exp[2 Pi I 5/20] + 42 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|"e" -> -154 Exp[2 Pi I 3/5], "m" -> -2|>,
+                <|
+                  "e" -> (924 + -484 Exp[2 Pi I/20] + 638 Exp[2 Pi I 2/20] + -352 Exp[2 Pi I 3/20] + 924 Exp[2 Pi I 4/20] + -132 Exp[2 Pi I 5/20] + 66 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (1584 Exp[2 Pi I/20] + 792 Exp[2 Pi I 3/20] + 792 Exp[2 Pi I 5/20] + -396 Exp[2 Pi I 7/20]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (924 + 484 Exp[2 Pi I/20] + 638 Exp[2 Pi I 2/20] + 352 Exp[2 Pi I 3/20] + 924 Exp[2 Pi I 4/20] + 132 Exp[2 Pi I 5/20] + -66 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|"e" -> 154 Exp[2 Pi I 3/5], "m" -> 2|>,
+                <|
+                  "e" -> (-420 + 252 Exp[2 Pi I/20] + -294 Exp[2 Pi I 2/20] + 168 Exp[2 Pi I 3/20] + -420 Exp[2 Pi I 4/20] + 84 Exp[2 Pi I 5/20] + -42 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (252 + 224 Exp[2 Pi I/20] + -126 Exp[2 Pi I 2/20] + 112 Exp[2 Pi I 3/20] + 252 Exp[2 Pi I 4/20] + 112 Exp[2 Pi I 5/20] + -56 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-28 + 252 Exp[2 Pi I/20] + 14 Exp[2 Pi I 2/20] + 56 Exp[2 Pi I 3/20] + -28 Exp[2 Pi I 4/20] + 196 Exp[2 Pi I 5/20] + -98 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|"e" -> -30 Exp[2 Pi I 3/5], "m" -> 6|>,
+                <|
+                  "e" -> (36 + -28 Exp[2 Pi I/20] + 26 Exp[2 Pi I 2/20] + -16 Exp[2 Pi I 3/20] + 36 Exp[2 Pi I 4/20] + -12 Exp[2 Pi I 5/20] + 6 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (2 + 8 Exp[2 Pi I/20] + -1 Exp[2 Pi I 2/20] + 4 Exp[2 Pi I 3/20] + 2 Exp[2 Pi I 4/20] + 4 Exp[2 Pi I 5/20] + -2 Exp[2 Pi I 7/20]),
+                  "m" -> 8
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-6 Exp[2 Pi I/20] + 2 Exp[2 Pi I 2/20] + 2 Exp[2 Pi I 3/20] + -1 Exp[2 Pi I 4/20] + 2 Exp[2 Pi I 5/20] + 2 Exp[2 Pi I 6/20] + -6 Exp[2 Pi I 7/20]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (26 Exp[2 Pi I/20] + -28 Exp[2 Pi I 2/20] + -10 Exp[2 Pi I 3/20] + 50 Exp[2 Pi I 4/20] + -10 Exp[2 Pi I 5/20] + -28 Exp[2 Pi I 6/20] + 26 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|"e" -> 30 Exp[2 Pi I/5], "m" -> -6|>,
+                <|
+                  "e" -> (-14 Exp[2 Pi I/20] + -252 Exp[2 Pi I 2/20] + -42 Exp[2 Pi I 3/20] + 406 Exp[2 Pi I 4/20] + -42 Exp[2 Pi I 5/20] + -252 Exp[2 Pi I 6/20] + -14 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-168 Exp[2 Pi I/20] + 252 Exp[2 Pi I 2/20] + 56 Exp[2 Pi I 3/20] + -126 Exp[2 Pi I 4/20] + 56 Exp[2 Pi I 5/20] + 252 Exp[2 Pi I 6/20] + -168 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-294 Exp[2 Pi I/20] + 252 Exp[2 Pi I 2/20] + 126 Exp[2 Pi I 3/20] + -462 Exp[2 Pi I 4/20] + 126 Exp[2 Pi I 5/20] + 252 Exp[2 Pi I 6/20] + -294 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|"e" -> -154 Exp[2 Pi I/5], "m" -> -2|>,
+                <|
+                  "e" -> (-638 Exp[2 Pi I/20] + -484 Exp[2 Pi I 2/20] + 286 Exp[2 Pi I 3/20] + 902 Exp[2 Pi I 4/20] + 286 Exp[2 Pi I 5/20] + -484 Exp[2 Pi I 6/20] + -638 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-1188 Exp[2 Pi I/20] + 396 Exp[2 Pi I 3/20] + 396 Exp[2 Pi I 5/20] + -1188 Exp[2 Pi I 7/20]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (638 Exp[2 Pi I/20] + -484 Exp[2 Pi I 2/20] + -286 Exp[2 Pi I 3/20] + 902 Exp[2 Pi I 4/20] + -286 Exp[2 Pi I 5/20] + -484 Exp[2 Pi I 6/20] + 638 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|"e" -> 154 Exp[2 Pi I/5], "m" -> 2|>,
+                <|
+                  "e" -> (294 Exp[2 Pi I/20] + 252 Exp[2 Pi I 2/20] + -126 Exp[2 Pi I 3/20] + -462 Exp[2 Pi I 4/20] + -126 Exp[2 Pi I 5/20] + 252 Exp[2 Pi I 6/20] + 294 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-168 Exp[2 Pi I/20] + -252 Exp[2 Pi I 2/20] + 56 Exp[2 Pi I 3/20] + 126 Exp[2 Pi I 4/20] + 56 Exp[2 Pi I 5/20] + -252 Exp[2 Pi I 6/20] + -168 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (14 Exp[2 Pi I/20] + -252 Exp[2 Pi I 2/20] + 42 Exp[2 Pi I 3/20] + 406 Exp[2 Pi I 4/20] + 42 Exp[2 Pi I 5/20] + -252 Exp[2 Pi I 6/20] + 14 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|"e" -> -30 Exp[2 Pi I/5], "m" -> 6|>,
+                <|
+                  "e" -> (-26 Exp[2 Pi I/20] + -28 Exp[2 Pi I 2/20] + 10 Exp[2 Pi I 3/20] + 50 Exp[2 Pi I 4/20] + 10 Exp[2 Pi I 5/20] + -28 Exp[2 Pi I 6/20] + -26 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-6 Exp[2 Pi I/20] + -2 Exp[2 Pi I 2/20] + 2 Exp[2 Pi I 3/20] + Exp[2 Pi I 4/20] + 2 Exp[2 Pi I 5/20] + -2 Exp[2 Pi I 6/20] + -6 Exp[2 Pi I 7/20]),
+                  "m" -> 8
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-2 + -6 Exp[2 Pi I/20] + 2 Exp[2 Pi I 2/20] + 12 Exp[2 Pi I 3/20] + -8 Exp[2 Pi I 5/20] + Exp[2 Pi I 6/20] + 4 Exp[2 Pi I 7/20]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (28 + 26 Exp[2 Pi I/20] + -28 Exp[2 Pi I 2/20] + -52 Exp[2 Pi I 3/20] + 36 Exp[2 Pi I 5/20] + 22 Exp[2 Pi I 6/20] + -16 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (30 + 30 Exp[2 Pi I/5] + 30 Exp[2 Pi I 2/5] + 30 Exp[2 Pi I 3/5]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (252 + -14 Exp[2 Pi I/20] + -252 Exp[2 Pi I 2/20] + 28 Exp[2 Pi I 3/20] + 28 Exp[2 Pi I 5/20] + 154 Exp[2 Pi I 6/20] + 56 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-252 + -168 Exp[2 Pi I/20] + 252 Exp[2 Pi I 2/20] + 336 Exp[2 Pi I 3/20] + -224 Exp[2 Pi I 5/20] + 126 Exp[2 Pi I 6/20] + 112 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-252 + -294 Exp[2 Pi I/20] + 252 Exp[2 Pi I 2/20] + 588 Exp[2 Pi I 3/20] + -420 Exp[2 Pi I 5/20] + -210 Exp[2 Pi I 6/20] + 168 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-154 + -154 Exp[2 Pi I/5] + -154 Exp[2 Pi I 2/5] + -154 Exp[2 Pi I 3/5]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (484 + -638 Exp[2 Pi I/20] + -484 Exp[2 Pi I 2/20] + 1276 Exp[2 Pi I 3/20] + -924 Exp[2 Pi I 5/20] + 418 Exp[2 Pi I 6/20] + 352 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-1188 Exp[2 Pi I/20] + 2376 Exp[2 Pi I 3/20] + -1584 Exp[2 Pi I 5/20] + 792 Exp[2 Pi I 7/20]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (484 + 638 Exp[2 Pi I/20] + -484 Exp[2 Pi I 2/20] + -1276 Exp[2 Pi I 3/20] + 924 Exp[2 Pi I 5/20] + 418 Exp[2 Pi I 6/20] + -352 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (154 + 154 Exp[2 Pi I/5] + 154 Exp[2 Pi I 2/5] + 154 Exp[2 Pi I 3/5]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-252 + 294 Exp[2 Pi I/20] + 252 Exp[2 Pi I 2/20] + -588 Exp[2 Pi I 3/20] + 420 Exp[2 Pi I 5/20] + -210 Exp[2 Pi I 6/20] + -168 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (252 + -168 Exp[2 Pi I/20] + -252 Exp[2 Pi I 2/20] + 336 Exp[2 Pi I 3/20] + -224 Exp[2 Pi I 5/20] + -126 Exp[2 Pi I 6/20] + 112 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (252 + 14 Exp[2 Pi I/20] + -252 Exp[2 Pi I 2/20] + -28 Exp[2 Pi I 3/20] + -28 Exp[2 Pi I 5/20] + 154 Exp[2 Pi I 6/20] + -56 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-30 + -30 Exp[2 Pi I/5] + -30 Exp[2 Pi I 2/5] + -30 Exp[2 Pi I 3/5]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (28 + -26 Exp[2 Pi I/20] + -28 Exp[2 Pi I 2/20] + 52 Exp[2 Pi I 3/20] + -36 Exp[2 Pi I 5/20] + 22 Exp[2 Pi I 6/20] + 16 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (2 + -6 Exp[2 Pi I/20] + -2 Exp[2 Pi I 2/20] + 12 Exp[2 Pi I 3/20] + -8 Exp[2 Pi I 5/20] + -1 Exp[2 Pi I 6/20] + 4 Exp[2 Pi I 7/20]),
+                  "m" -> 8
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (1 + 8 Exp[2 Pi I/20] + Exp[2 Pi I 2/20] + -6 Exp[2 Pi I 3/20] + -1 Exp[2 Pi I 4/20] + 4 Exp[2 Pi I 5/20] + -1 Exp[2 Pi I 6/20] + -12 Exp[2 Pi I 7/20]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (-62 + 28 Exp[2 Pi I/20] + 26 Exp[2 Pi I 2/20] + -22 Exp[2 Pi I 3/20] + -26 Exp[2 Pi I 4/20] + 16 Exp[2 Pi I 5/20] + 62 Exp[2 Pi I 6/20] + -44 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|"e" -> -30 Exp[2 Pi I 2/5], "m" -> -6|>,
+                <|
+                  "e" -> (14 + -252 Exp[2 Pi I/20] + 14 Exp[2 Pi I 2/20] + 154 Exp[2 Pi I 3/20] + -14 Exp[2 Pi I 4/20] + -56 Exp[2 Pi I 5/20] + -14 Exp[2 Pi I 6/20] + 308 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (126 + 224 Exp[2 Pi I/20] + 126 Exp[2 Pi I 2/20] + -168 Exp[2 Pi I 3/20] + -126 Exp[2 Pi I 4/20] + 112 Exp[2 Pi I 5/20] + -126 Exp[2 Pi I 6/20] + -336 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (714 + -252 Exp[2 Pi I/20] + -294 Exp[2 Pi I 2/20] + 210 Exp[2 Pi I 3/20] + 294 Exp[2 Pi I 4/20] + -168 Exp[2 Pi I 5/20] + -714 Exp[2 Pi I 6/20] + 420 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|"e" -> 154 Exp[2 Pi I 2/5], "m" -> -2|>,
+                <|
+                  "e" -> (-1562 + -484 Exp[2 Pi I/20] + 638 Exp[2 Pi I 2/20] + 418 Exp[2 Pi I 3/20] + -638 Exp[2 Pi I 4/20] + -352 Exp[2 Pi I 5/20] + 1562 Exp[2 Pi I 6/20] + 836 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (1584 Exp[2 Pi I/20] + -1188 Exp[2 Pi I 3/20] + 792 Exp[2 Pi I 5/20] + -2376 Exp[2 Pi I 7/20]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-1562 + 484 Exp[2 Pi I/20] + 638 Exp[2 Pi I 2/20] + -418 Exp[2 Pi I 3/20] + -638 Exp[2 Pi I 4/20] + 352 Exp[2 Pi I 5/20] + 1562 Exp[2 Pi I 6/20] + -836 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|"e" -> -154 Exp[2 Pi I 2/5], "m" -> 2|>,
+                <|
+                  "e" -> (714 + 252 Exp[2 Pi I/20] + -294 Exp[2 Pi I 2/20] + -210 Exp[2 Pi I 3/20] + 294 Exp[2 Pi I 4/20] + 168 Exp[2 Pi I 5/20] + -714 Exp[2 Pi I 6/20] + -420 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-126 + 224 Exp[2 Pi I/20] + -126 Exp[2 Pi I 2/20] + -168 Exp[2 Pi I 3/20] + 126 Exp[2 Pi I 4/20] + 112 Exp[2 Pi I 5/20] + 126 Exp[2 Pi I 6/20] + -336 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (14 + 252 Exp[2 Pi I/20] + 14 Exp[2 Pi I 2/20] + -154 Exp[2 Pi I 3/20] + -14 Exp[2 Pi I 4/20] + 56 Exp[2 Pi I 5/20] + -14 Exp[2 Pi I 6/20] + -308 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|"e" -> 30 Exp[2 Pi I 2/5], "m" -> 6|>,
+                <|
+                  "e" -> (-62 + -28 Exp[2 Pi I/20] + 26 Exp[2 Pi I 2/20] + 22 Exp[2 Pi I 3/20] + -26 Exp[2 Pi I 4/20] + -16 Exp[2 Pi I 5/20] + 62 Exp[2 Pi I 6/20] + 44 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-1 + 8 Exp[2 Pi I/20] + -1 Exp[2 Pi I 2/20] + -6 Exp[2 Pi I 3/20] + Exp[2 Pi I 4/20] + 4 Exp[2 Pi I 5/20] + Exp[2 Pi I 6/20] + -12 Exp[2 Pi I 7/20]),
+                  "m" -> 8
+                |>
+              },
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "J" -> 8,
+          "corepresentation" -> "H",
+          "dim" -> 5,
+          "from" -> <|"irrep" -> "Hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (40 + 86 Exp[2 Pi I/60] + -55 Exp[2 Pi I 2/60] + 110 Exp[2 Pi I 4/60] + -188 Exp[2 Pi I 5/60] + 110 Exp[2 Pi I 6/60] + -86 Exp[2 Pi I 7/60] + 55 Exp[2 Pi I 8/60] + -86 Exp[2 Pi I 9/60] + 150 Exp[2 Pi I 10/60] + -86 Exp[2 Pi I 11/60] + 86 Exp[2 Pi I 13/60] + -110 Exp[2 Pi I 14/60] + 86 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|"e" -> 640 Exp[2 Pi I/4], "m" -> -7|>,
+                <|
+                  "e" -> (-2064 + 3568 Exp[2 Pi I/60] + -936 Exp[2 Pi I 2/60] + 1872 Exp[2 Pi I 4/60] + -4672 Exp[2 Pi I 5/60] + 1872 Exp[2 Pi I 6/60] + -3568 Exp[2 Pi I 7/60] + 936 Exp[2 Pi I 8/60] + -3568 Exp[2 Pi I 9/60] + -192 Exp[2 Pi I 10/60] + -3568 Exp[2 Pi I 11/60] + 3568 Exp[2 Pi I 13/60] + -1872 Exp[2 Pi I 14/60] + 3568 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (4480 + -3072 Exp[2 Pi I/60] + 3200 Exp[2 Pi I 2/60] + -5120 Exp[2 Pi I 4/60] + 896 Exp[2 Pi I 5/60] + -5120 Exp[2 Pi I 6/60] + -3200 Exp[2 Pi I 8/60] + 3072 Exp[2 Pi I 9/60] + -1408 Exp[2 Pi I 10/60] + 3072 Exp[2 Pi I 11/60] + 5120 Exp[2 Pi I 14/60] + -2432 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (1248 + -1144 Exp[2 Pi I/60] + 2204 Exp[2 Pi I 2/60] + -4408 Exp[2 Pi I 4/60] + 1584 Exp[2 Pi I 5/60] + -4408 Exp[2 Pi I 6/60] + 1144 Exp[2 Pi I 7/60] + -2204 Exp[2 Pi I 8/60] + 1144 Exp[2 Pi I 9/60] + -3160 Exp[2 Pi I 10/60] + 1144 Exp[2 Pi I 11/60] + -1144 Exp[2 Pi I 13/60] + 4408 Exp[2 Pi I 14/60] + -1144 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (12416 + 384 Exp[2 Pi I 2/60] + -1024 Exp[2 Pi I 4/60] + 2560 Exp[2 Pi I 5/60] + -1024 Exp[2 Pi I 6/60] + 5120 Exp[2 Pi I 7/60] + -384 Exp[2 Pi I 8/60] + 19328 Exp[2 Pi I 10/60] + -5120 Exp[2 Pi I 13/60] + 1024 Exp[2 Pi I 14/60] + -8064 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (5136 + -28464 Exp[2 Pi I/60] + 5992 Exp[2 Pi I 2/60] + -11984 Exp[2 Pi I 4/60] + -10816 Exp[2 Pi I 5/60] + -11984 Exp[2 Pi I 6/60] + 28464 Exp[2 Pi I 7/60] + -5992 Exp[2 Pi I 8/60] + 28464 Exp[2 Pi I 9/60] + -6848 Exp[2 Pi I 10/60] + 28464 Exp[2 Pi I 11/60] + -28464 Exp[2 Pi I 13/60] + 11984 Exp[2 Pi I 14/60] + -28464 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-12544 + -14080 Exp[2 Pi I 2/60] + 22528 Exp[2 Pi I 4/60] + -16512 Exp[2 Pi I 5/60] + 22528 Exp[2 Pi I 6/60] + 14080 Exp[2 Pi I 8/60] + 10496 Exp[2 Pi I 10/60] + -22528 Exp[2 Pi I 14/60] + 16512 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-8784 + -10908 Exp[2 Pi I/60] + -1290 Exp[2 Pi I 2/60] + 2580 Exp[2 Pi I 4/60] + 19800 Exp[2 Pi I 5/60] + 2580 Exp[2 Pi I 6/60] + 10908 Exp[2 Pi I 7/60] + 1290 Exp[2 Pi I 8/60] + 10908 Exp[2 Pi I 9/60] + -6204 Exp[2 Pi I 10/60] + 10908 Exp[2 Pi I 11/60] + -10908 Exp[2 Pi I 13/60] + -2580 Exp[2 Pi I 14/60] + -10908 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-12032 + -8448 Exp[2 Pi I 2/60] + 22528 Exp[2 Pi I 4/60] + 22528 Exp[2 Pi I 6/60] + 8448 Exp[2 Pi I 8/60] + 9984 Exp[2 Pi I 10/60] + -22528 Exp[2 Pi I 14/60] + -16512 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (5776 + -26352 Exp[2 Pi I/60] + 1768 Exp[2 Pi I 2/60] + -3536 Exp[2 Pi I 4/60] + -8384 Exp[2 Pi I 5/60] + -3536 Exp[2 Pi I 6/60] + 26352 Exp[2 Pi I 7/60] + -1768 Exp[2 Pi I 8/60] + 26352 Exp[2 Pi I 9/60] + 2240 Exp[2 Pi I 10/60] + 26352 Exp[2 Pi I 11/60] + -26352 Exp[2 Pi I 13/60] + 3536 Exp[2 Pi I 14/60] + -26352 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (20352 + -5120 Exp[2 Pi I/60] + 640 Exp[2 Pi I 2/60] + -1024 Exp[2 Pi I 4/60] + -5504 Exp[2 Pi I 5/60] + -1024 Exp[2 Pi I 6/60] + -640 Exp[2 Pi I 8/60] + 5120 Exp[2 Pi I 9/60] + 11392 Exp[2 Pi I 10/60] + 5120 Exp[2 Pi I 11/60] + 1024 Exp[2 Pi I 14/60] + 2944 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (6496 + -1208 Exp[2 Pi I/60] + 2076 Exp[2 Pi I 2/60] + -4152 Exp[2 Pi I 4/60] + -1104 Exp[2 Pi I 5/60] + -4152 Exp[2 Pi I 6/60] + 1208 Exp[2 Pi I 7/60] + -2076 Exp[2 Pi I 8/60] + 1208 Exp[2 Pi I 9/60] + 2344 Exp[2 Pi I 10/60] + 1208 Exp[2 Pi I 11/60] + -1208 Exp[2 Pi I 13/60] + 4152 Exp[2 Pi I 14/60] + -1208 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (3712 + 1920 Exp[2 Pi I 2/60] + -5120 Exp[2 Pi I 4/60] + 1536 Exp[2 Pi I 5/60] + -5120 Exp[2 Pi I 6/60] + 3072 Exp[2 Pi I 7/60] + -1920 Exp[2 Pi I 8/60] + -640 Exp[2 Pi I 10/60] + -3072 Exp[2 Pi I 13/60] + 5120 Exp[2 Pi I 14/60] + -640 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (1136 + 2864 Exp[2 Pi I/60] + 472 Exp[2 Pi I 2/60] + -944 Exp[2 Pi I 4/60] + -3776 Exp[2 Pi I 5/60] + -944 Exp[2 Pi I 6/60] + -2864 Exp[2 Pi I 7/60] + -472 Exp[2 Pi I 8/60] + -2864 Exp[2 Pi I 9/60] + 192 Exp[2 Pi I 10/60] + -2864 Exp[2 Pi I 11/60] + 2864 Exp[2 Pi I 13/60] + 944 Exp[2 Pi I 14/60] + 2864 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|"e" -> (640 Exp[2 Pi I/12] + -640 Exp[2 Pi I 3/12]), "m" -> 7|>,
+                <|
+                  "e" -> (-24 + 118 Exp[2 Pi I/60] + 9 Exp[2 Pi I 2/60] + -18 Exp[2 Pi I 4/60] + -124 Exp[2 Pi I 5/60] + -18 Exp[2 Pi I 6/60] + -118 Exp[2 Pi I 7/60] + -9 Exp[2 Pi I 8/60] + -118 Exp[2 Pi I 9/60] + -42 Exp[2 Pi I 10/60] + -118 Exp[2 Pi I 11/60] + 118 Exp[2 Pi I 13/60] + 18 Exp[2 Pi I 14/60] + 118 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (39 + 284 Exp[2 Pi I/60] + 39 Exp[2 Pi I 2/60] + -39 Exp[2 Pi I 4/60] + 104 Exp[2 Pi I 5/60] + -39 Exp[2 Pi I 6/60] + -142 Exp[2 Pi I 7/60] + -39 Exp[2 Pi I 8/60] + -284 Exp[2 Pi I 9/60] + -252 Exp[2 Pi I 10/60] + -284 Exp[2 Pi I 11/60] + 142 Exp[2 Pi I 13/60] + 39 Exp[2 Pi I 14/60] + 388 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|"e" -> (-960 Exp[2 Pi I/12] + 960 Exp[2 Pi I 3/12]), "m" -> -7|>,
+                <|
+                  "e" -> (2952 + -416 Exp[2 Pi I/60] + 2952 Exp[2 Pi I 2/60] + -2952 Exp[2 Pi I 4/60] + -32 Exp[2 Pi I 5/60] + -2952 Exp[2 Pi I 6/60] + 208 Exp[2 Pi I 7/60] + -2952 Exp[2 Pi I 8/60] + 416 Exp[2 Pi I 9/60] + 912 Exp[2 Pi I 10/60] + 416 Exp[2 Pi I 11/60] + -208 Exp[2 Pi I 13/60] + 2952 Exp[2 Pi I 14/60] + -448 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (128 + 640 Exp[2 Pi I 2/60] + 640 Exp[2 Pi I 4/60] + -960 Exp[2 Pi I 5/60] + 640 Exp[2 Pi I 6/60] + -4608 Exp[2 Pi I 7/60] + -640 Exp[2 Pi I 8/60] + -384 Exp[2 Pi I 10/60] + 4608 Exp[2 Pi I 13/60] + -640 Exp[2 Pi I 14/60] + 960 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (2340 + -17968 Exp[2 Pi I/60] + 2340 Exp[2 Pi I 2/60] + -2340 Exp[2 Pi I 4/60] + 5664 Exp[2 Pi I 5/60] + -2340 Exp[2 Pi I 6/60] + 8984 Exp[2 Pi I 7/60] + -2340 Exp[2 Pi I 8/60] + 17968 Exp[2 Pi I 9/60] + 7536 Exp[2 Pi I 10/60] + 17968 Exp[2 Pi I 11/60] + -8984 Exp[2 Pi I 13/60] + 2340 Exp[2 Pi I 14/60] + -12304 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-7808 + -128 Exp[2 Pi I 2/60] + -128 Exp[2 Pi I 4/60] + 12096 Exp[2 Pi I 5/60] + -128 Exp[2 Pi I 6/60] + 7680 Exp[2 Pi I 7/60] + 128 Exp[2 Pi I 8/60] + 3968 Exp[2 Pi I 10/60] + -7680 Exp[2 Pi I 13/60] + 128 Exp[2 Pi I 14/60] + -12096 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-11592 + 14880 Exp[2 Pi I/60] + -11592 Exp[2 Pi I 2/60] + 11592 Exp[2 Pi I 4/60] + -8288 Exp[2 Pi I 5/60] + 11592 Exp[2 Pi I 6/60] + -7440 Exp[2 Pi I 7/60] + 11592 Exp[2 Pi I 8/60] + -14880 Exp[2 Pi I 9/60] + 23664 Exp[2 Pi I 10/60] + -14880 Exp[2 Pi I 11/60] + 7440 Exp[2 Pi I 13/60] + -11592 Exp[2 Pi I 14/60] + 6592 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (2304 + -2816 Exp[2 Pi I 2/60] + -2816 Exp[2 Pi I 4/60] + -24768 Exp[2 Pi I 5/60] + -2816 Exp[2 Pi I 6/60] + 2816 Exp[2 Pi I 8/60] + 256 Exp[2 Pi I 10/60] + 2816 Exp[2 Pi I 14/60] + 24768 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (2346 + 3048 Exp[2 Pi I/60] + 2346 Exp[2 Pi I 2/60] + -2346 Exp[2 Pi I 4/60] + -23376 Exp[2 Pi I 5/60] + -2346 Exp[2 Pi I 6/60] + -1524 Exp[2 Pi I 7/60] + -2346 Exp[2 Pi I 8/60] + -3048 Exp[2 Pi I 9/60] + -3240 Exp[2 Pi I 10/60] + -3048 Exp[2 Pi I 11/60] + 1524 Exp[2 Pi I 13/60] + 2346 Exp[2 Pi I 14/60] + -20328 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-2304 + 2816 Exp[2 Pi I 2/60] + 2816 Exp[2 Pi I 4/60] + 24768 Exp[2 Pi I 5/60] + 2816 Exp[2 Pi I 6/60] + -2816 Exp[2 Pi I 8/60] + -256 Exp[2 Pi I 10/60] + -2816 Exp[2 Pi I 14/60] + -24768 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (1080 + 10656 Exp[2 Pi I/60] + 1080 Exp[2 Pi I 2/60] + -1080 Exp[2 Pi I 4/60] + -10720 Exp[2 Pi I 5/60] + -1080 Exp[2 Pi I 6/60] + -5328 Exp[2 Pi I 7/60] + -1080 Exp[2 Pi I 8/60] + -10656 Exp[2 Pi I 9/60] + -3600 Exp[2 Pi I 10/60] + -10656 Exp[2 Pi I 11/60] + 5328 Exp[2 Pi I 13/60] + 1080 Exp[2 Pi I 14/60] + -64 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (7808 + 128 Exp[2 Pi I 2/60] + 128 Exp[2 Pi I 4/60] + -12096 Exp[2 Pi I 5/60] + 128 Exp[2 Pi I 6/60] + -7680 Exp[2 Pi I 7/60] + -128 Exp[2 Pi I 8/60] + -3968 Exp[2 Pi I 10/60] + 7680 Exp[2 Pi I 13/60] + -128 Exp[2 Pi I 14/60] + 12096 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (2724 + -17840 Exp[2 Pi I/60] + 2724 Exp[2 Pi I 2/60] + -2724 Exp[2 Pi I 4/60] + 8352 Exp[2 Pi I 5/60] + -2724 Exp[2 Pi I 6/60] + 8920 Exp[2 Pi I 7/60] + -2724 Exp[2 Pi I 8/60] + 17840 Exp[2 Pi I 9/60] + -8976 Exp[2 Pi I 10/60] + 17840 Exp[2 Pi I 11/60] + -8920 Exp[2 Pi I 13/60] + 2724 Exp[2 Pi I 14/60] + -9488 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-128 + -640 Exp[2 Pi I 2/60] + -640 Exp[2 Pi I 4/60] + 960 Exp[2 Pi I 5/60] + -640 Exp[2 Pi I 6/60] + 4608 Exp[2 Pi I 7/60] + 640 Exp[2 Pi I 8/60] + 384 Exp[2 Pi I 10/60] + -4608 Exp[2 Pi I 13/60] + 640 Exp[2 Pi I 14/60] + -960 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-1272 + 992 Exp[2 Pi I/60] + -1272 Exp[2 Pi I 2/60] + 1272 Exp[2 Pi I 4/60] + -928 Exp[2 Pi I 5/60] + 1272 Exp[2 Pi I 6/60] + -496 Exp[2 Pi I 7/60] + 1272 Exp[2 Pi I 8/60] + -992 Exp[2 Pi I 9/60] + -240 Exp[2 Pi I 10/60] + -992 Exp[2 Pi I 11/60] + 496 Exp[2 Pi I 13/60] + -1272 Exp[2 Pi I 14/60] + 64 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|"e" -> (960 Exp[2 Pi I/12] + -960 Exp[2 Pi I 3/12]), "m" -> 7|>,
+                <|
+                  "e" -> (-153 + 220 Exp[2 Pi I/60] + -153 Exp[2 Pi I 2/60] + 153 Exp[2 Pi I 4/60] + 40 Exp[2 Pi I 5/60] + 153 Exp[2 Pi I 6/60] + -110 Exp[2 Pi I 7/60] + 153 Exp[2 Pi I 8/60] + -220 Exp[2 Pi I 9/60] + 324 Exp[2 Pi I 10/60] + -220 Exp[2 Pi I 11/60] + 110 Exp[2 Pi I 13/60] + -153 Exp[2 Pi I 14/60] + 260 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 305 Exp[2 Pi I/4], "m" -> -8|>,
+                <|
+                  "e" -> (-3940 + -1470 Exp[2 Pi I/60] + -640 Exp[2 Pi I 2/60] + 2240 Exp[2 Pi I 4/60] + -1320 Exp[2 Pi I 5/60] + 2240 Exp[2 Pi I 6/60] + 1960 Exp[2 Pi I 7/60] + 640 Exp[2 Pi I 8/60] + 1470 Exp[2 Pi I 9/60] + -680 Exp[2 Pi I 10/60] + 1470 Exp[2 Pi I 11/60] + -1960 Exp[2 Pi I 13/60] + -2240 Exp[2 Pi I 14/60] + -1140 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-840 + -9432 Exp[2 Pi I/60] + -7280 Exp[2 Pi I 2/60] + 3640 Exp[2 Pi I 4/60] + 3640 Exp[2 Pi I 6/60] + 7280 Exp[2 Pi I 8/60] + 9432 Exp[2 Pi I 9/60] + -5600 Exp[2 Pi I 10/60] + 9432 Exp[2 Pi I 11/60] + -3640 Exp[2 Pi I 14/60] + -14726 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (20572 + -5674 Exp[2 Pi I/60] + -6080 Exp[2 Pi I 2/60] + -11944 Exp[2 Pi I 4/60] + 7160 Exp[2 Pi I 5/60] + -11944 Exp[2 Pi I 6/60] + -10040 Exp[2 Pi I 7/60] + 6080 Exp[2 Pi I 8/60] + 5674 Exp[2 Pi I 9/60] + -5240 Exp[2 Pi I 10/60] + 5674 Exp[2 Pi I 11/60] + 10040 Exp[2 Pi I 13/60] + 11944 Exp[2 Pi I 14/60] + -12572 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-2720 + -11440 Exp[2 Pi I/60] + -10560 Exp[2 Pi I 2/60] + 5280 Exp[2 Pi I 4/60] + 5280 Exp[2 Pi I 6/60] + 10560 Exp[2 Pi I 8/60] + 11440 Exp[2 Pi I 9/60] + -5120 Exp[2 Pi I 10/60] + 11440 Exp[2 Pi I 11/60] + -5280 Exp[2 Pi I 14/60] + -25730 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-22012 + -48614 Exp[2 Pi I/60] + -36160 Exp[2 Pi I 2/60] + 37064 Exp[2 Pi I 4/60] + -15400 Exp[2 Pi I 5/60] + 37064 Exp[2 Pi I 6/60] + 16360 Exp[2 Pi I 7/60] + 36160 Exp[2 Pi I 8/60] + 48614 Exp[2 Pi I 9/60] + -25000 Exp[2 Pi I 10/60] + 48614 Exp[2 Pi I 11/60] + -16360 Exp[2 Pi I 13/60] + -37064 Exp[2 Pi I 14/60] + -85972 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-2280 + -10264 Exp[2 Pi I/60] + -19760 Exp[2 Pi I 2/60] + 9880 Exp[2 Pi I 4/60] + 9880 Exp[2 Pi I 6/60] + 19760 Exp[2 Pi I 8/60] + 10264 Exp[2 Pi I 9/60] + -15200 Exp[2 Pi I 10/60] + 10264 Exp[2 Pi I 11/60] + -9880 Exp[2 Pi I 14/60] + -32302 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-74444 + 37438 Exp[2 Pi I/60] + 42880 Exp[2 Pi I 2/60] + 14448 Exp[2 Pi I 4/60] + -23880 Exp[2 Pi I 5/60] + 14448 Exp[2 Pi I 6/60] + 28360 Exp[2 Pi I 7/60] + -42880 Exp[2 Pi I 8/60] + -37438 Exp[2 Pi I 9/60] + 30920 Exp[2 Pi I 10/60] + -37438 Exp[2 Pi I 11/60] + -28360 Exp[2 Pi I 13/60] + -14448 Exp[2 Pi I 14/60] + 59044 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (86404 + 65798 Exp[2 Pi I/60] + 42880 Exp[2 Pi I 2/60] + -57328 Exp[2 Pi I 4/60] + 23880 Exp[2 Pi I 5/60] + -57328 Exp[2 Pi I 6/60] + -28360 Exp[2 Pi I 7/60] + -42880 Exp[2 Pi I 8/60] + -65798 Exp[2 Pi I 9/60] + 30920 Exp[2 Pi I 10/60] + -65798 Exp[2 Pi I 11/60] + 28360 Exp[2 Pi I 13/60] + 57328 Exp[2 Pi I 14/60] + 63524 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (2280 + 10264 Exp[2 Pi I/60] + 19760 Exp[2 Pi I 2/60] + -9880 Exp[2 Pi I 4/60] + -9880 Exp[2 Pi I 6/60] + -19760 Exp[2 Pi I 8/60] + -10264 Exp[2 Pi I 9/60] + 15200 Exp[2 Pi I 10/60] + -10264 Exp[2 Pi I 11/60] + 9880 Exp[2 Pi I 14/60] + 32302 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (10852 + -32254 Exp[2 Pi I/60] + -36160 Exp[2 Pi I 2/60] + -904 Exp[2 Pi I 4/60] + 15400 Exp[2 Pi I 5/60] + -904 Exp[2 Pi I 6/60] + -16360 Exp[2 Pi I 7/60] + 36160 Exp[2 Pi I 8/60] + 32254 Exp[2 Pi I 9/60] + -25000 Exp[2 Pi I 10/60] + 32254 Exp[2 Pi I 11/60] + 16360 Exp[2 Pi I 13/60] + 904 Exp[2 Pi I 14/60] + -85012 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (2720 + 11440 Exp[2 Pi I/60] + 10560 Exp[2 Pi I 2/60] + -5280 Exp[2 Pi I 4/60] + -5280 Exp[2 Pi I 6/60] + -10560 Exp[2 Pi I 8/60] + -11440 Exp[2 Pi I 9/60] + 5120 Exp[2 Pi I 10/60] + -11440 Exp[2 Pi I 11/60] + 5280 Exp[2 Pi I 14/60] + 25730 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-21412 + -15714 Exp[2 Pi I/60] + -6080 Exp[2 Pi I 2/60] + 18024 Exp[2 Pi I 4/60] + -7160 Exp[2 Pi I 5/60] + 18024 Exp[2 Pi I 6/60] + 10040 Exp[2 Pi I 7/60] + 6080 Exp[2 Pi I 8/60] + 15714 Exp[2 Pi I 9/60] + -5240 Exp[2 Pi I 10/60] + 15714 Exp[2 Pi I 11/60] + -10040 Exp[2 Pi I 13/60] + -18024 Exp[2 Pi I 14/60] + -15452 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (840 + 9432 Exp[2 Pi I/60] + 7280 Exp[2 Pi I 2/60] + -3640 Exp[2 Pi I 4/60] + -3640 Exp[2 Pi I 6/60] + -7280 Exp[2 Pi I 8/60] + -9432 Exp[2 Pi I 9/60] + 5600 Exp[2 Pi I 10/60] + -9432 Exp[2 Pi I 11/60] + 3640 Exp[2 Pi I 14/60] + 14726 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (3980 + 490 Exp[2 Pi I/60] + -640 Exp[2 Pi I 2/60] + -1600 Exp[2 Pi I 4/60] + 1320 Exp[2 Pi I 5/60] + -1600 Exp[2 Pi I 6/60] + -1960 Exp[2 Pi I 7/60] + 640 Exp[2 Pi I 8/60] + -490 Exp[2 Pi I 9/60] + -680 Exp[2 Pi I 10/60] + -490 Exp[2 Pi I 11/60] + 1960 Exp[2 Pi I 13/60] + 1600 Exp[2 Pi I 14/60] + -500 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|"e" -> -305 Exp[2 Pi I/4], "m" -> 8|>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (324 + -110 Exp[2 Pi I/60] + 153 Exp[2 Pi I 2/60] + 40 Exp[2 Pi I 5/60] + -110 Exp[2 Pi I 7/60] + -153 Exp[2 Pi I 8/60] + 110 Exp[2 Pi I 9/60] + -324 Exp[2 Pi I 10/60] + 110 Exp[2 Pi I 11/60] + 110 Exp[2 Pi I 13/60] + -190 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|"e" -> -960 Exp[2 Pi I/12], "m" -> -7|>,
+                <|
+                  "e" -> (-240 + -496 Exp[2 Pi I/60] + 1272 Exp[2 Pi I 2/60] + -928 Exp[2 Pi I 5/60] + -496 Exp[2 Pi I 7/60] + -1272 Exp[2 Pi I 8/60] + 496 Exp[2 Pi I 9/60] + 240 Exp[2 Pi I 10/60] + 496 Exp[2 Pi I 11/60] + 496 Exp[2 Pi I 13/60] + 1360 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-896 + 4608 Exp[2 Pi I/60] + -640 Exp[2 Pi I 2/60] + 1280 Exp[2 Pi I 4/60] + -960 Exp[2 Pi I 5/60] + 1280 Exp[2 Pi I 6/60] + -4608 Exp[2 Pi I 7/60] + 640 Exp[2 Pi I 8/60] + -4608 Exp[2 Pi I 9/60] + 384 Exp[2 Pi I 10/60] + -4608 Exp[2 Pi I 11/60] + 4608 Exp[2 Pi I 13/60] + -1280 Exp[2 Pi I 14/60] + 4608 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-8976 + 8920 Exp[2 Pi I/60] + -2724 Exp[2 Pi I 2/60] + 8352 Exp[2 Pi I 5/60] + 8920 Exp[2 Pi I 7/60] + 2724 Exp[2 Pi I 8/60] + -8920 Exp[2 Pi I 9/60] + 8976 Exp[2 Pi I 10/60] + -8920 Exp[2 Pi I 11/60] + -8920 Exp[2 Pi I 13/60] + -7784 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-3712 + -7680 Exp[2 Pi I/60] + 128 Exp[2 Pi I 2/60] + -256 Exp[2 Pi I 4/60] + 12096 Exp[2 Pi I 5/60] + -256 Exp[2 Pi I 6/60] + 7680 Exp[2 Pi I 7/60] + -128 Exp[2 Pi I 8/60] + 7680 Exp[2 Pi I 9/60] + -3968 Exp[2 Pi I 10/60] + 7680 Exp[2 Pi I 11/60] + -7680 Exp[2 Pi I 13/60] + 256 Exp[2 Pi I 14/60] + -7680 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-3600 + -5328 Exp[2 Pi I/60] + -1080 Exp[2 Pi I 2/60] + -10720 Exp[2 Pi I 5/60] + -5328 Exp[2 Pi I 7/60] + 1080 Exp[2 Pi I 8/60] + 5328 Exp[2 Pi I 9/60] + 3600 Exp[2 Pi I 10/60] + 5328 Exp[2 Pi I 11/60] + 5328 Exp[2 Pi I 13/60] + 16112 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (5376 + 2816 Exp[2 Pi I 2/60] + -5632 Exp[2 Pi I 4/60] + -24768 Exp[2 Pi I 5/60] + -5632 Exp[2 Pi I 6/60] + -2816 Exp[2 Pi I 8/60] + -256 Exp[2 Pi I 10/60] + 5632 Exp[2 Pi I 14/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-3240 + -1524 Exp[2 Pi I/60] + -2346 Exp[2 Pi I 2/60] + -23376 Exp[2 Pi I 5/60] + -1524 Exp[2 Pi I 7/60] + 2346 Exp[2 Pi I 8/60] + 1524 Exp[2 Pi I 9/60] + 3240 Exp[2 Pi I 10/60] + 1524 Exp[2 Pi I 11/60] + 1524 Exp[2 Pi I 13/60] + 45228 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-5376 + -2816 Exp[2 Pi I 2/60] + 5632 Exp[2 Pi I 4/60] + 24768 Exp[2 Pi I 5/60] + 5632 Exp[2 Pi I 6/60] + 2816 Exp[2 Pi I 8/60] + 256 Exp[2 Pi I 10/60] + -5632 Exp[2 Pi I 14/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (23664 + -7440 Exp[2 Pi I/60] + 11592 Exp[2 Pi I 2/60] + -8288 Exp[2 Pi I 5/60] + -7440 Exp[2 Pi I 7/60] + -11592 Exp[2 Pi I 8/60] + 7440 Exp[2 Pi I 9/60] + -23664 Exp[2 Pi I 10/60] + 7440 Exp[2 Pi I 11/60] + 7440 Exp[2 Pi I 13/60] + 9136 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (3712 + 7680 Exp[2 Pi I/60] + -128 Exp[2 Pi I 2/60] + 256 Exp[2 Pi I 4/60] + -12096 Exp[2 Pi I 5/60] + 256 Exp[2 Pi I 6/60] + -7680 Exp[2 Pi I 7/60] + 128 Exp[2 Pi I 8/60] + -7680 Exp[2 Pi I 9/60] + 3968 Exp[2 Pi I 10/60] + -7680 Exp[2 Pi I 11/60] + 7680 Exp[2 Pi I 13/60] + -256 Exp[2 Pi I 14/60] + 7680 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (7536 + 8984 Exp[2 Pi I/60] + -2340 Exp[2 Pi I 2/60] + 5664 Exp[2 Pi I 5/60] + 8984 Exp[2 Pi I 7/60] + 2340 Exp[2 Pi I 8/60] + -8984 Exp[2 Pi I 9/60] + -7536 Exp[2 Pi I 10/60] + -8984 Exp[2 Pi I 11/60] + -8984 Exp[2 Pi I 13/60] + -2344 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (896 + -4608 Exp[2 Pi I/60] + 640 Exp[2 Pi I 2/60] + -1280 Exp[2 Pi I 4/60] + 960 Exp[2 Pi I 5/60] + -1280 Exp[2 Pi I 6/60] + 4608 Exp[2 Pi I 7/60] + -640 Exp[2 Pi I 8/60] + 4608 Exp[2 Pi I 9/60] + -384 Exp[2 Pi I 10/60] + 4608 Exp[2 Pi I 11/60] + -4608 Exp[2 Pi I 13/60] + 1280 Exp[2 Pi I 14/60] + -4608 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (912 + 208 Exp[2 Pi I/60] + -2952 Exp[2 Pi I 2/60] + -32 Exp[2 Pi I 5/60] + 208 Exp[2 Pi I 7/60] + 2952 Exp[2 Pi I 8/60] + -208 Exp[2 Pi I 9/60] + -912 Exp[2 Pi I 10/60] + -208 Exp[2 Pi I 11/60] + -208 Exp[2 Pi I 13/60] + 272 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|"e" -> 960 Exp[2 Pi I/12], "m" -> 7|>,
+                <|
+                  "e" -> (-252 + -142 Exp[2 Pi I/60] + -39 Exp[2 Pi I 2/60] + 104 Exp[2 Pi I 5/60] + -142 Exp[2 Pi I 7/60] + 39 Exp[2 Pi I 8/60] + 142 Exp[2 Pi I 9/60] + 252 Exp[2 Pi I 10/60] + 142 Exp[2 Pi I 11/60] + 142 Exp[2 Pi I 13/60] + -350 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-75 + -9 Exp[2 Pi I 2/60] + -9 Exp[2 Pi I 4/60] + -124 Exp[2 Pi I 5/60] + -9 Exp[2 Pi I 6/60] + -118 Exp[2 Pi I 7/60] + 9 Exp[2 Pi I 8/60] + 42 Exp[2 Pi I 10/60] + 118 Exp[2 Pi I 13/60] + 9 Exp[2 Pi I 14/60] + 124 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|"e" -> -640 Exp[2 Pi I/12], "m" -> -7|>,
+                <|
+                  "e" -> (856 + -472 Exp[2 Pi I 2/60] + -472 Exp[2 Pi I 4/60] + -3776 Exp[2 Pi I 5/60] + -472 Exp[2 Pi I 6/60] + -2864 Exp[2 Pi I 7/60] + 472 Exp[2 Pi I 8/60] + -192 Exp[2 Pi I 10/60] + 2864 Exp[2 Pi I 13/60] + 472 Exp[2 Pi I 14/60] + 3776 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-1152 + 3072 Exp[2 Pi I/60] + 1920 Exp[2 Pi I 2/60] + 3200 Exp[2 Pi I 4/60] + -1536 Exp[2 Pi I 5/60] + 3200 Exp[2 Pi I 6/60] + -3072 Exp[2 Pi I 7/60] + -1920 Exp[2 Pi I 8/60] + -3072 Exp[2 Pi I 9/60] + -640 Exp[2 Pi I 10/60] + -3072 Exp[2 Pi I 11/60] + 3072 Exp[2 Pi I 13/60] + -3200 Exp[2 Pi I 14/60] + 3968 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (6764 + -2076 Exp[2 Pi I 2/60] + -2076 Exp[2 Pi I 4/60] + -1104 Exp[2 Pi I 5/60] + -2076 Exp[2 Pi I 6/60] + 1208 Exp[2 Pi I 7/60] + 2076 Exp[2 Pi I 8/60] + -2344 Exp[2 Pi I 10/60] + -1208 Exp[2 Pi I 13/60] + 2076 Exp[2 Pi I 14/60] + 1104 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-31104 + -5120 Exp[2 Pi I/60] + 640 Exp[2 Pi I 2/60] + 384 Exp[2 Pi I 4/60] + 5504 Exp[2 Pi I 5/60] + 384 Exp[2 Pi I 6/60] + -640 Exp[2 Pi I 8/60] + 5120 Exp[2 Pi I 9/60] + 11392 Exp[2 Pi I 10/60] + 5120 Exp[2 Pi I 11/60] + -384 Exp[2 Pi I 14/60] + -2560 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (6248 + -1768 Exp[2 Pi I 2/60] + -1768 Exp[2 Pi I 4/60] + -8384 Exp[2 Pi I 5/60] + -1768 Exp[2 Pi I 6/60] + 26352 Exp[2 Pi I 7/60] + 1768 Exp[2 Pi I 8/60] + -2240 Exp[2 Pi I 10/60] + -26352 Exp[2 Pi I 13/60] + 1768 Exp[2 Pi I 14/60] + 8384 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-6400 + -8448 Exp[2 Pi I 2/60] + -14080 Exp[2 Pi I 4/60] + -14080 Exp[2 Pi I 6/60] + 8448 Exp[2 Pi I 8/60] + 9984 Exp[2 Pi I 10/60] + 14080 Exp[2 Pi I 14/60] + -16512 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-13698 + 1290 Exp[2 Pi I 2/60] + 1290 Exp[2 Pi I 4/60] + 19800 Exp[2 Pi I 5/60] + 1290 Exp[2 Pi I 6/60] + 10908 Exp[2 Pi I 7/60] + -1290 Exp[2 Pi I 8/60] + 6204 Exp[2 Pi I 10/60] + -10908 Exp[2 Pi I 13/60] + -1290 Exp[2 Pi I 14/60] + -19800 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-12032 + -14080 Exp[2 Pi I 2/60] + -8448 Exp[2 Pi I 4/60] + 16512 Exp[2 Pi I 5/60] + -8448 Exp[2 Pi I 6/60] + 14080 Exp[2 Pi I 8/60] + 10496 Exp[2 Pi I 10/60] + 8448 Exp[2 Pi I 14/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-7704 + -5992 Exp[2 Pi I 2/60] + -5992 Exp[2 Pi I 4/60] + -10816 Exp[2 Pi I 5/60] + -5992 Exp[2 Pi I 6/60] + 28464 Exp[2 Pi I 7/60] + 5992 Exp[2 Pi I 8/60] + 6848 Exp[2 Pi I 10/60] + -28464 Exp[2 Pi I 13/60] + 5992 Exp[2 Pi I 14/60] + 10816 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-31360 + 5120 Exp[2 Pi I/60] + 384 Exp[2 Pi I 2/60] + 640 Exp[2 Pi I 4/60] + -2560 Exp[2 Pi I 5/60] + 640 Exp[2 Pi I 6/60] + -5120 Exp[2 Pi I 7/60] + -384 Exp[2 Pi I 8/60] + -5120 Exp[2 Pi I 9/60] + 19328 Exp[2 Pi I 10/60] + -5120 Exp[2 Pi I 11/60] + 5120 Exp[2 Pi I 13/60] + -640 Exp[2 Pi I 14/60] + -384 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-4116 + -2204 Exp[2 Pi I 2/60] + -2204 Exp[2 Pi I 4/60] + 1584 Exp[2 Pi I 5/60] + -2204 Exp[2 Pi I 6/60] + 1144 Exp[2 Pi I 7/60] + 2204 Exp[2 Pi I 8/60] + 3160 Exp[2 Pi I 10/60] + -1144 Exp[2 Pi I 13/60] + 2204 Exp[2 Pi I 14/60] + -1584 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (128 + -3072 Exp[2 Pi I/60] + 3200 Exp[2 Pi I 2/60] + 1920 Exp[2 Pi I 4/60] + -896 Exp[2 Pi I 5/60] + 1920 Exp[2 Pi I 6/60] + -3200 Exp[2 Pi I 8/60] + 3072 Exp[2 Pi I 9/60] + -1408 Exp[2 Pi I 10/60] + 3072 Exp[2 Pi I 11/60] + -1920 Exp[2 Pi I 14/60] + -1536 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-1320 + 936 Exp[2 Pi I 2/60] + 936 Exp[2 Pi I 4/60] + -4672 Exp[2 Pi I 5/60] + 936 Exp[2 Pi I 6/60] + -3568 Exp[2 Pi I 7/60] + -936 Exp[2 Pi I 8/60] + 192 Exp[2 Pi I 10/60] + 3568 Exp[2 Pi I 13/60] + -936 Exp[2 Pi I 14/60] + 4672 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|"e" -> 640 Exp[2 Pi I/4], "m" -> 7|>,
+                <|
+                  "e" -> (245 + 55 Exp[2 Pi I 2/60] + 55 Exp[2 Pi I 4/60] + -188 Exp[2 Pi I 5/60] + 55 Exp[2 Pi I 6/60] + -86 Exp[2 Pi I 7/60] + -55 Exp[2 Pi I 8/60] + -150 Exp[2 Pi I 10/60] + 86 Exp[2 Pi I 13/60] + -55 Exp[2 Pi I 14/60] + 188 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>
+              },
+              "mu" -> 5
+            |>
+          }
+        |>,
+        <|
+          "J" -> 8,
+          "corepresentation" -> "H",
+          "dim" -> 5,
+          "from" -> <|"irrep" -> "Hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (19540780917 + -38876410233 Exp[2 Pi I/60] + 7584880162 Exp[2 Pi I 2/60] + -15169760324 Exp[2 Pi I 4/60] + 50585400120 Exp[2 Pi I 5/60] + -15169760324 Exp[2 Pi I 6/60] + 38876410233 Exp[2 Pi I 7/60] + -7584880162 Exp[2 Pi I 8/60] + 38876410233 Exp[2 Pi I 9/60] + 4371020593 Exp[2 Pi I 10/60] + 38876410233 Exp[2 Pi I 11/60] + -38876410233 Exp[2 Pi I 13/60] + 15169760324 Exp[2 Pi I 14/60] + -38876410233 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (-141733070348 + -12386800256 Exp[2 Pi I/60] + -107675065196 Exp[2 Pi I 2/60] + 276326220832 Exp[2 Pi I 4/60] + -89633657940 Exp[2 Pi I 5/60] + 276326220832 Exp[2 Pi I 6/60] + -55745974256 Exp[2 Pi I 7/60] + 107675065196 Exp[2 Pi I 8/60] + 12386800256 Exp[2 Pi I 9/60] + 71541296444 Exp[2 Pi I 10/60] + 12386800256 Exp[2 Pi I 11/60] + 55745974256 Exp[2 Pi I 13/60] + -276326220832 Exp[2 Pi I 14/60] + 41733864664 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (152967026460 + 364254993900 Exp[2 Pi I/60] + 82699689240 Exp[2 Pi I 2/60] + -165399378480 Exp[2 Pi I 4/60] + -335766757140 Exp[2 Pi I 5/60] + -165399378480 Exp[2 Pi I 6/60] + -364254993900 Exp[2 Pi I 7/60] + -82699689240 Exp[2 Pi I 8/60] + -364254993900 Exp[2 Pi I 9/60] + -12432352020 Exp[2 Pi I 10/60] + -364254993900 Exp[2 Pi I 11/60] + 364254993900 Exp[2 Pi I 13/60] + 165399378480 Exp[2 Pi I 14/60] + 364254993900 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (147944474020 + 267974210560 Exp[2 Pi I/60] + -375928664860 Exp[2 Pi I 2/60] + 607191122720 Exp[2 Pi I 4/60] + 212374571500 Exp[2 Pi I 5/60] + 607191122720 Exp[2 Pi I 6/60] + -77640941840 Exp[2 Pi I 7/60] + 375928664860 Exp[2 Pi I 8/60] + -267974210560 Exp[2 Pi I 9/60] + 636292837740 Exp[2 Pi I 10/60] + -267974210560 Exp[2 Pi I 11/60] + 77640941840 Exp[2 Pi I 13/60] + -607191122720 Exp[2 Pi I 14/60] + -150881584840 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-809831950200 + -350879747400 Exp[2 Pi I/60] + -584449866000 Exp[2 Pi I 2/60] + 1168899732000 Exp[2 Pi I 4/60] + -3004059736860 Exp[2 Pi I 5/60] + 1168899732000 Exp[2 Pi I 6/60] + 350879747400 Exp[2 Pi I 7/60] + 584449866000 Exp[2 Pi I 8/60] + 350879747400 Exp[2 Pi I 9/60] + 359067781800 Exp[2 Pi I 10/60] + 350879747400 Exp[2 Pi I 11/60] + -350879747400 Exp[2 Pi I 13/60] + -1168899732000 Exp[2 Pi I 14/60] + -350879747400 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (558877677540 + 363193194000 Exp[2 Pi I/60] + -837346922412 Exp[2 Pi I 2/60] + 1460157744864 Exp[2 Pi I 4/60] + -2069870551476 Exp[2 Pi I 5/60] + 1460157744864 Exp[2 Pi I 6/60] + -3015185540640 Exp[2 Pi I 7/60] + 837346922412 Exp[2 Pi I 8/60] + -363193194000 Exp[2 Pi I 9/60] + 1732135365324 Exp[2 Pi I 10/60] + -363193194000 Exp[2 Pi I 11/60] + 3015185540640 Exp[2 Pi I 13/60] + -1460157744864 Exp[2 Pi I 14/60] + 1802808250152 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-84272643364 + 2942557152444 Exp[2 Pi I/60] + 151160451624 Exp[2 Pi I 2/60] + -302320903248 Exp[2 Pi I 4/60] + -4330833811668 Exp[2 Pi I 5/60] + -302320903248 Exp[2 Pi I 6/60] + -2942557152444 Exp[2 Pi I 7/60] + -151160451624 Exp[2 Pi I 8/60] + -2942557152444 Exp[2 Pi I 9/60] + -386593546612 Exp[2 Pi I 10/60] + -2942557152444 Exp[2 Pi I 11/60] + 2942557152444 Exp[2 Pi I 13/60] + 302320903248 Exp[2 Pi I 14/60] + 2942557152444 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (5902335018580 + -227781932560 Exp[2 Pi I/60] + 3884897120260 Exp[2 Pi I 2/60] + -5442193970720 Exp[2 Pi I 4/60] + -2464062786900 Exp[2 Pi I 5/60] + -5442193970720 Exp[2 Pi I 6/60] + -1133417016160 Exp[2 Pi I 7/60] + -3884897120260 Exp[2 Pi I 8/60] + 227781932560 Exp[2 Pi I 9/60] + -1648274838340 Exp[2 Pi I 10/60] + 227781932560 Exp[2 Pi I 11/60] + 1133417016160 Exp[2 Pi I 13/60] + 5442193970720 Exp[2 Pi I 14/60] + 3765109523240 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (899399363850 + 6591313973790 Exp[2 Pi I/60] + 385148754900 Exp[2 Pi I 2/60] + -770297509800 Exp[2 Pi I 4/60] + -1488141221580 Exp[2 Pi I 5/60] + -770297509800 Exp[2 Pi I 6/60] + -6591313973790 Exp[2 Pi I 7/60] + -385148754900 Exp[2 Pi I 8/60] + -6591313973790 Exp[2 Pi I 9/60] + 129101854050 Exp[2 Pi I 10/60] + -6591313973790 Exp[2 Pi I 11/60] + 6591313973790 Exp[2 Pi I 13/60] + 770297509800 Exp[2 Pi I 14/60] + 6591313973790 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (3793919132380 + 1133417016160 Exp[2 Pi I/60] + 1557296850460 Exp[2 Pi I 2/60] + -5442193970720 Exp[2 Pi I 4/60] + 1528828668900 Exp[2 Pi I 5/60] + -5442193970720 Exp[2 Pi I 6/60] + 227781932560 Exp[2 Pi I 7/60] + -1557296850460 Exp[2 Pi I 8/60] + -1133417016160 Exp[2 Pi I 9/60] + 460141047860 Exp[2 Pi I 10/60] + -1133417016160 Exp[2 Pi I 11/60] + -227781932560 Exp[2 Pi I 13/60] + 5442193970720 Exp[2 Pi I 14/60] + -2859474439640 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-3308004455756 + 3716983863684 Exp[2 Pi I/60] + -2005517516184 Exp[2 Pi I 2/60] + 4011035032368 Exp[2 Pi I 4/60] + -5961084335388 Exp[2 Pi I 5/60] + 4011035032368 Exp[2 Pi I 6/60] + -3716983863684 Exp[2 Pi I 7/60] + 2005517516184 Exp[2 Pi I 8/60] + -3716983863684 Exp[2 Pi I 9/60] + 703030576612 Exp[2 Pi I 10/60] + -3716983863684 Exp[2 Pi I 11/60] + 3716983863684 Exp[2 Pi I 13/60] + -4011035032368 Exp[2 Pi I 14/60] + 3716983863684 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (271977620460 + 3015185540640 Exp[2 Pi I/60] + -622810822452 Exp[2 Pi I 2/60] + 1460157744864 Exp[2 Pi I 4/60] + -630255495324 Exp[2 Pi I 5/60] + 1460157744864 Exp[2 Pi I 6/60] + -363193194000 Exp[2 Pi I 7/60] + 622810822452 Exp[2 Pi I 8/60] + -3015185540640 Exp[2 Pi I 9/60] + 2019035422404 Exp[2 Pi I 10/60] + -3015185540640 Exp[2 Pi I 11/60] + 363193194000 Exp[2 Pi I 13/60] + -1460157744864 Exp[2 Pi I 14/60] + 1575570484488 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|"e" -> -3037220883060 Exp[2 Pi I/12], "m" -> 4|>,
+                <|
+                  "e" -> (29101715020 + 77640941840 Exp[2 Pi I/60] + -231262457860 Exp[2 Pi I 2/60] + 607191122720 Exp[2 Pi I 4/60] + -206481223900 Exp[2 Pi I 5/60] + 607191122720 Exp[2 Pi I 6/60] + -267974210560 Exp[2 Pi I 7/60] + 231262457860 Exp[2 Pi I 8/60] + -77640941840 Exp[2 Pi I 9/60] + 755135596740 Exp[2 Pi I 10/60] + -77640941840 Exp[2 Pi I 11/60] + 267974210560 Exp[2 Pi I 13/60] + -607191122720 Exp[2 Pi I 14/60] + 496496737240 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-134609737260 + 546943036500 Exp[2 Pi I/60] + -298652374440 Exp[2 Pi I 2/60] + 597304748880 Exp[2 Pi I 4/60] + -462350873340 Exp[2 Pi I 5/60] + 597304748880 Exp[2 Pi I 6/60] + -546943036500 Exp[2 Pi I 7/60] + 298652374440 Exp[2 Pi I 8/60] + -546943036500 Exp[2 Pi I 9/60] + 462695011620 Exp[2 Pi I 10/60] + -546943036500 Exp[2 Pi I 11/60] + 546943036500 Exp[2 Pi I 13/60] + -597304748880 Exp[2 Pi I 14/60] + 546943036500 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (-204784924388 + 55745974256 Exp[2 Pi I/60] + -168651155636 Exp[2 Pi I 2/60] + 276326220832 Exp[2 Pi I 4/60] + -35512993020 Exp[2 Pi I 5/60] + 276326220832 Exp[2 Pi I 6/60] + 12386800256 Exp[2 Pi I 7/60] + 168651155636 Exp[2 Pi I 8/60] + -55745974256 Exp[2 Pi I 9/60] + 134593150484 Exp[2 Pi I 10/60] + -55745974256 Exp[2 Pi I 11/60] + -12386800256 Exp[2 Pi I 13/60] + -276326220832 Exp[2 Pi I 14/60] + 1625309336 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-20918741127 + -57130270173 Exp[2 Pi I/60] + -4518709222 Exp[2 Pi I 2/60] + 9037418444 Exp[2 Pi I 4/60] + 65251858980 Exp[2 Pi I 5/60] + 9037418444 Exp[2 Pi I 6/60] + 57130270173 Exp[2 Pi I 7/60] + 4518709222 Exp[2 Pi I 8/60] + 57130270173 Exp[2 Pi I 9/60] + -11881322683 Exp[2 Pi I 10/60] + 57130270173 Exp[2 Pi I 11/60] + -57130270173 Exp[2 Pi I 13/60] + -9037418444 Exp[2 Pi I 14/60] + -57130270173 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (24108579 + -55525976 Exp[2 Pi I/60] + 24108579 Exp[2 Pi I 2/60] + -24108579 Exp[2 Pi I 4/60] + -17444119 Exp[2 Pi I 5/60] + -24108579 Exp[2 Pi I 6/60] + 27762988 Exp[2 Pi I 7/60] + -24108579 Exp[2 Pi I 8/60] + 55525976 Exp[2 Pi I 9/60] + 82928604 Exp[2 Pi I 10/60] + 55525976 Exp[2 Pi I 11/60] + -27762988 Exp[2 Pi I 13/60] + 24108579 Exp[2 Pi I 14/60] + -72970095 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (434939192 + -243340640 Exp[2 Pi I 2/60] + -243340640 Exp[2 Pi I 4/60] + -213193260 Exp[2 Pi I 5/60] + -243340640 Exp[2 Pi I 6/60] + 401144940 Exp[2 Pi I 7/60] + 243340640 Exp[2 Pi I 8/60] + -95799276 Exp[2 Pi I 10/60] + -401144940 Exp[2 Pi I 13/60] + 243340640 Exp[2 Pi I 14/60] + 213193260 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-1684939860 + 1770114240 Exp[2 Pi I/60] + -1684939860 Exp[2 Pi I 2/60] + 1684939860 Exp[2 Pi I 4/60] + 1026359340 Exp[2 Pi I 5/60] + 1684939860 Exp[2 Pi I 6/60] + -885057120 Exp[2 Pi I 7/60] + 1684939860 Exp[2 Pi I 8/60] + -1770114240 Exp[2 Pi I 9/60] + -1183392900 Exp[2 Pi I 10/60] + -1770114240 Exp[2 Pi I 11/60] + 885057120 Exp[2 Pi I 13/60] + -1684939860 Exp[2 Pi I 14/60] + 2796473580 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-257888120 + 452258800 Exp[2 Pi I 2/60] + 452258800 Exp[2 Pi I 4/60] + 425999700 Exp[2 Pi I 5/60] + 452258800 Exp[2 Pi I 6/60] + -337472100 Exp[2 Pi I 7/60] + -452258800 Exp[2 Pi I 8/60] + -97185340 Exp[2 Pi I 10/60] + 337472100 Exp[2 Pi I 13/60] + -452258800 Exp[2 Pi I 14/60] + -425999700 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-2542012200 + 3965270400 Exp[2 Pi I/60] + -2542012200 Exp[2 Pi I 2/60] + 2542012200 Exp[2 Pi I 4/60] + 162325800 Exp[2 Pi I 5/60] + 2542012200 Exp[2 Pi I 6/60] + -1982635200 Exp[2 Pi I 7/60] + 2542012200 Exp[2 Pi I 8/60] + -3965270400 Exp[2 Pi I 9/60] + -1608685260 Exp[2 Pi I 10/60] + -3965270400 Exp[2 Pi I 11/60] + 1982635200 Exp[2 Pi I 13/60] + -2542012200 Exp[2 Pi I 14/60] + 4127596200 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (13503866376 + -7937193264 Exp[2 Pi I 2/60] + -7937193264 Exp[2 Pi I 4/60] + -8579991420 Exp[2 Pi I 5/60] + -7937193264 Exp[2 Pi I 6/60] + 12227555340 Exp[2 Pi I 7/60] + 7937193264 Exp[2 Pi I 8/60] + -2783336556 Exp[2 Pi I 10/60] + -12227555340 Exp[2 Pi I 13/60] + 7937193264 Exp[2 Pi I 14/60] + 8579991420 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (4510806300 + -10346752416 Exp[2 Pi I/60] + 4510806300 Exp[2 Pi I 2/60] + -4510806300 Exp[2 Pi I 4/60] + -831666836 Exp[2 Pi I 5/60] + -4510806300 Exp[2 Pi I 6/60] + 5173376208 Exp[2 Pi I 7/60] + -4510806300 Exp[2 Pi I 8/60] + 10346752416 Exp[2 Pi I 9/60] + 10022680668 Exp[2 Pi I 10/60] + 10346752416 Exp[2 Pi I 11/60] + -5173376208 Exp[2 Pi I 13/60] + 4510806300 Exp[2 Pi I 14/60] + -11178419252 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-7972644680 + 946774400 Exp[2 Pi I 2/60] + 946774400 Exp[2 Pi I 4/60] + 3222519300 Exp[2 Pi I 5/60] + 946774400 Exp[2 Pi I 6/60] + -4094590500 Exp[2 Pi I 7/60] + -946774400 Exp[2 Pi I 8/60] + 3512935140 Exp[2 Pi I 10/60] + 4094590500 Exp[2 Pi I 13/60] + -946774400 Exp[2 Pi I 14/60] + -3222519300 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (16735234230 + -16205389200 Exp[2 Pi I/60] + 16735234230 Exp[2 Pi I 2/60] + -16735234230 Exp[2 Pi I 4/60] + -4287833550 Exp[2 Pi I 5/60] + -16735234230 Exp[2 Pi I 6/60] + 8102694600 Exp[2 Pi I 7/60] + -16735234230 Exp[2 Pi I 8/60] + 16205389200 Exp[2 Pi I 9/60] + 2625093900 Exp[2 Pi I 10/60] + 16205389200 Exp[2 Pi I 11/60] + -8102694600 Exp[2 Pi I 13/60] + 16735234230 Exp[2 Pi I 14/60] + -20493222750 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (7972644680 + -946774400 Exp[2 Pi I 2/60] + -946774400 Exp[2 Pi I 4/60] + -3222519300 Exp[2 Pi I 5/60] + -946774400 Exp[2 Pi I 6/60] + 4094590500 Exp[2 Pi I 7/60] + 946774400 Exp[2 Pi I 8/60] + -3512935140 Exp[2 Pi I 10/60] + -4094590500 Exp[2 Pi I 13/60] + 946774400 Exp[2 Pi I 14/60] + 3222519300 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-18243405180 + 16791430656 Exp[2 Pi I/60] + -18243405180 Exp[2 Pi I 2/60] + 18243405180 Exp[2 Pi I 4/60] + 4701212516 Exp[2 Pi I 5/60] + 18243405180 Exp[2 Pi I 6/60] + -8395715328 Exp[2 Pi I 7/60] + 18243405180 Exp[2 Pi I 8/60] + -16791430656 Exp[2 Pi I 9/60] + -2885774892 Exp[2 Pi I 10/60] + -16791430656 Exp[2 Pi I 11/60] + 8395715328 Exp[2 Pi I 13/60] + -18243405180 Exp[2 Pi I 14/60] + 21492643172 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-13503866376 + 7937193264 Exp[2 Pi I 2/60] + 7937193264 Exp[2 Pi I 4/60] + 8579991420 Exp[2 Pi I 5/60] + 7937193264 Exp[2 Pi I 6/60] + -12227555340 Exp[2 Pi I 7/60] + -7937193264 Exp[2 Pi I 8/60] + 2783336556 Exp[2 Pi I 10/60] + 12227555340 Exp[2 Pi I 13/60] + -7937193264 Exp[2 Pi I 14/60] + -8579991420 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|"e" -> (838978140 + 838978140 Exp[2 Pi I/3]), "m" -> 4|>,
+                <|
+                  "e" -> (257888120 + -452258800 Exp[2 Pi I 2/60] + -452258800 Exp[2 Pi I 4/60] + -425999700 Exp[2 Pi I 5/60] + -452258800 Exp[2 Pi I 6/60] + 337472100 Exp[2 Pi I 7/60] + 452258800 Exp[2 Pi I 8/60] + 97185340 Exp[2 Pi I 10/60] + -337472100 Exp[2 Pi I 13/60] + 452258800 Exp[2 Pi I 14/60] + 425999700 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-3997203660 + 5350952160 Exp[2 Pi I/60] + -3997203660 Exp[2 Pi I 2/60] + 3997203660 Exp[2 Pi I 4/60] + 1202857860 Exp[2 Pi I 5/60] + 3997203660 Exp[2 Pi I 6/60] + -2675476080 Exp[2 Pi I 7/60] + 3997203660 Exp[2 Pi I 8/60] + -5350952160 Exp[2 Pi I 9/60] + -2801270700 Exp[2 Pi I 10/60] + -5350952160 Exp[2 Pi I 11/60] + 2675476080 Exp[2 Pi I 13/60] + -3997203660 Exp[2 Pi I 14/60] + 6553810020 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (-434939192 + 243340640 Exp[2 Pi I 2/60] + 243340640 Exp[2 Pi I 4/60] + 213193260 Exp[2 Pi I 5/60] + 243340640 Exp[2 Pi I 6/60] + -401144940 Exp[2 Pi I 7/60] + -243340640 Exp[2 Pi I 8/60] + 95799276 Exp[2 Pi I 10/60] + 401144940 Exp[2 Pi I 13/60] + -243340640 Exp[2 Pi I 14/60] + -213193260 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-242465841 + 243835496 Exp[2 Pi I/60] + -242465841 Exp[2 Pi I 2/60] + 242465841 Exp[2 Pi I 4/60] + 80913469 Exp[2 Pi I 5/60] + 242465841 Exp[2 Pi I 6/60] + -121917748 Exp[2 Pi I 7/60] + 242465841 Exp[2 Pi I 8/60] + -243835496 Exp[2 Pi I 9/60] + -111473016 Exp[2 Pi I 10/60] + -243835496 Exp[2 Pi I 11/60] + 121917748 Exp[2 Pi I 13/60] + -242465841 Exp[2 Pi I 14/60] + 324748965 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (768 + -1664 Exp[2 Pi I/60] + 1024 Exp[2 Pi I 2/60] + -512 Exp[2 Pi I 4/60] + -512 Exp[2 Pi I 6/60] + -1024 Exp[2 Pi I 8/60] + 1664 Exp[2 Pi I 9/60] + -512 Exp[2 Pi I 10/60] + 1664 Exp[2 Pi I 11/60] + 512 Exp[2 Pi I 14/60] + -1995 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (-9258 + 448 Exp[2 Pi I/60] + -128 Exp[2 Pi I 2/60] + 96 Exp[2 Pi I 4/60] + 5376 Exp[2 Pi I 5/60] + 96 Exp[2 Pi I 6/60] + -128 Exp[2 Pi I 7/60] + 128 Exp[2 Pi I 8/60] + -448 Exp[2 Pi I 9/60] + 5504 Exp[2 Pi I 10/60] + -448 Exp[2 Pi I 11/60] + 128 Exp[2 Pi I 13/60] + -96 Exp[2 Pi I 14/60] + -13686 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-9600 + 11220 Exp[2 Pi I/60] + -11220 Exp[2 Pi I 9/60] + 19200 Exp[2 Pi I 10/60] + -11220 Exp[2 Pi I 11/60] + -25590 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-490 + 26600 Exp[2 Pi I/60] + -4480 Exp[2 Pi I 2/60] + 16520 Exp[2 Pi I 4/60] + -8960 Exp[2 Pi I 5/60] + 16520 Exp[2 Pi I 6/60] + 4480 Exp[2 Pi I 7/60] + 4480 Exp[2 Pi I 8/60] + -26600 Exp[2 Pi I 9/60] + 13440 Exp[2 Pi I 10/60] + -26600 Exp[2 Pi I 11/60] + -4480 Exp[2 Pi I 13/60] + -16520 Exp[2 Pi I 14/60] + -4130 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|"e" -> 40950 Exp[2 Pi I/4], "m" -> -4|>,
+                <|
+                  "e" -> (-306306 + 98280 Exp[2 Pi I/60] + -34944 Exp[2 Pi I 2/60] + 50232 Exp[2 Pi I 4/60] + 69888 Exp[2 Pi I 5/60] + 50232 Exp[2 Pi I 6/60] + -34944 Exp[2 Pi I 7/60] + 34944 Exp[2 Pi I 8/60] + -98280 Exp[2 Pi I 9/60] + 104832 Exp[2 Pi I 10/60] + -98280 Exp[2 Pi I 11/60] + 34944 Exp[2 Pi I 13/60] + -50232 Exp[2 Pi I 14/60] + -40950 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-58240 + -28028 Exp[2 Pi I/60] + 28028 Exp[2 Pi I 9/60] + 116480 Exp[2 Pi I 10/60] + 28028 Exp[2 Pi I 11/60] + -203294 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-12610 + 57200 Exp[2 Pi I/60] + -91520 Exp[2 Pi I 2/60] + -148720 Exp[2 Pi I 4/60] + 149760 Exp[2 Pi I 5/60] + -148720 Exp[2 Pi I 6/60] + 91520 Exp[2 Pi I 7/60] + 91520 Exp[2 Pi I 8/60] + -57200 Exp[2 Pi I 9/60] + -58240 Exp[2 Pi I 10/60] + -57200 Exp[2 Pi I 11/60] + -91520 Exp[2 Pi I 13/60] + 148720 Exp[2 Pi I 14/60] + 175630 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-20670 + 148720 Exp[2 Pi I/60] + -91520 Exp[2 Pi I 2/60] + 240240 Exp[2 Pi I 4/60] + -149760 Exp[2 Pi I 5/60] + 240240 Exp[2 Pi I 6/60] + -91520 Exp[2 Pi I 7/60] + 91520 Exp[2 Pi I 8/60] + -148720 Exp[2 Pi I 9/60] + -58240 Exp[2 Pi I 10/60] + -148720 Exp[2 Pi I 11/60] + 91520 Exp[2 Pi I 13/60] + -240240 Exp[2 Pi I 14/60] + 416910 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (58240 + 28028 Exp[2 Pi I/60] + -28028 Exp[2 Pi I 9/60] + -116480 Exp[2 Pi I 10/60] + -28028 Exp[2 Pi I 11/60] + 203294 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (166530 + 63336 Exp[2 Pi I/60] + -34944 Exp[2 Pi I 2/60] + -15288 Exp[2 Pi I 4/60] + -69888 Exp[2 Pi I 5/60] + -15288 Exp[2 Pi I 6/60] + 34944 Exp[2 Pi I 7/60] + 34944 Exp[2 Pi I 8/60] + -63336 Exp[2 Pi I 9/60] + 104832 Exp[2 Pi I 10/60] + -63336 Exp[2 Pi I 11/60] + -34944 Exp[2 Pi I 13/60] + 15288 Exp[2 Pi I 14/60] + -6006 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|"e" -> -40950 Exp[2 Pi I/4], "m" -> 4|>,
+                <|
+                  "e" -> (-17430 + 31080 Exp[2 Pi I/60] + -4480 Exp[2 Pi I 2/60] + -12040 Exp[2 Pi I 4/60] + 8960 Exp[2 Pi I 5/60] + -12040 Exp[2 Pi I 6/60] + -4480 Exp[2 Pi I 7/60] + 4480 Exp[2 Pi I 8/60] + -31080 Exp[2 Pi I 9/60] + 13440 Exp[2 Pi I 10/60] + -31080 Exp[2 Pi I 11/60] + 4480 Exp[2 Pi I 13/60] + 12040 Exp[2 Pi I 14/60] + -8610 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (9600 + -11220 Exp[2 Pi I/60] + 11220 Exp[2 Pi I 9/60] + -19200 Exp[2 Pi I 10/60] + 11220 Exp[2 Pi I 11/60] + 25590 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (3626 + 320 Exp[2 Pi I/60] + -128 Exp[2 Pi I 2/60] + 32 Exp[2 Pi I 4/60] + -5376 Exp[2 Pi I 5/60] + 32 Exp[2 Pi I 6/60] + 128 Exp[2 Pi I 7/60] + 128 Exp[2 Pi I 8/60] + -320 Exp[2 Pi I 9/60] + 5504 Exp[2 Pi I 10/60] + -320 Exp[2 Pi I 11/60] + -128 Exp[2 Pi I 13/60] + -32 Exp[2 Pi I 14/60] + -8438 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-768 + 1664 Exp[2 Pi I/60] + -1024 Exp[2 Pi I 2/60] + 512 Exp[2 Pi I 4/60] + 512 Exp[2 Pi I 6/60] + 1024 Exp[2 Pi I 8/60] + -1664 Exp[2 Pi I 9/60] + 512 Exp[2 Pi I 10/60] + -1664 Exp[2 Pi I 11/60] + -512 Exp[2 Pi I 14/60] + 1995 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-111473016 + -121917748 Exp[2 Pi I/60] + 242465841 Exp[2 Pi I 2/60] + 80913469 Exp[2 Pi I 5/60] + -121917748 Exp[2 Pi I 7/60] + -242465841 Exp[2 Pi I 8/60] + 121917748 Exp[2 Pi I 9/60] + 111473016 Exp[2 Pi I 10/60] + 121917748 Exp[2 Pi I 11/60] + 121917748 Exp[2 Pi I 13/60] + -283744686 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (582480556 + -401144940 Exp[2 Pi I/60] + 243340640 Exp[2 Pi I 2/60] + -486681280 Exp[2 Pi I 4/60] + -213193260 Exp[2 Pi I 5/60] + -486681280 Exp[2 Pi I 6/60] + 401144940 Exp[2 Pi I 7/60] + -243340640 Exp[2 Pi I 8/60] + 401144940 Exp[2 Pi I 9/60] + 95799276 Exp[2 Pi I 10/60] + 401144940 Exp[2 Pi I 11/60] + -401144940 Exp[2 Pi I 13/60] + 486681280 Exp[2 Pi I 14/60] + -401144940 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-2801270700 + -2675476080 Exp[2 Pi I/60] + 3997203660 Exp[2 Pi I 2/60] + 1202857860 Exp[2 Pi I 5/60] + -2675476080 Exp[2 Pi I 7/60] + -3997203660 Exp[2 Pi I 8/60] + 2675476080 Exp[2 Pi I 9/60] + 2801270700 Exp[2 Pi I 10/60] + 2675476080 Exp[2 Pi I 11/60] + 2675476080 Exp[2 Pi I 13/60] + -5081191800 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-807332260 + 337472100 Exp[2 Pi I/60] + -452258800 Exp[2 Pi I 2/60] + 904517600 Exp[2 Pi I 4/60] + 425999700 Exp[2 Pi I 5/60] + 904517600 Exp[2 Pi I 6/60] + -337472100 Exp[2 Pi I 7/60] + 452258800 Exp[2 Pi I 8/60] + -337472100 Exp[2 Pi I 9/60] + 97185340 Exp[2 Pi I 10/60] + -337472100 Exp[2 Pi I 11/60] + 337472100 Exp[2 Pi I 13/60] + -904517600 Exp[2 Pi I 14/60] + 337472100 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|"e" -> -838978140 Exp[2 Pi I/3], "m" -> -4|>,
+                <|
+                  "e" -> (18657723084 + -12227555340 Exp[2 Pi I/60] + 7937193264 Exp[2 Pi I 2/60] + -15874386528 Exp[2 Pi I 4/60] + -8579991420 Exp[2 Pi I 5/60] + -15874386528 Exp[2 Pi I 6/60] + 12227555340 Exp[2 Pi I 7/60] + -7937193264 Exp[2 Pi I 8/60] + 12227555340 Exp[2 Pi I 9/60] + 2783336556 Exp[2 Pi I 10/60] + 12227555340 Exp[2 Pi I 11/60] + -12227555340 Exp[2 Pi I 13/60] + 15874386528 Exp[2 Pi I 14/60] + -12227555340 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-2885774892 + -8395715328 Exp[2 Pi I/60] + 18243405180 Exp[2 Pi I 2/60] + 4701212516 Exp[2 Pi I 5/60] + -8395715328 Exp[2 Pi I 7/60] + -18243405180 Exp[2 Pi I 8/60] + 8395715328 Exp[2 Pi I 9/60] + 2885774892 Exp[2 Pi I 10/60] + 8395715328 Exp[2 Pi I 11/60] + 8395715328 Exp[2 Pi I 13/60] + -17798140360 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-5406483940 + 4094590500 Exp[2 Pi I/60] + -946774400 Exp[2 Pi I 2/60] + 1893548800 Exp[2 Pi I 4/60] + 3222519300 Exp[2 Pi I 5/60] + 1893548800 Exp[2 Pi I 6/60] + -4094590500 Exp[2 Pi I 7/60] + 946774400 Exp[2 Pi I 8/60] + -4094590500 Exp[2 Pi I 9/60] + -3512935140 Exp[2 Pi I 10/60] + -4094590500 Exp[2 Pi I 11/60] + 4094590500 Exp[2 Pi I 13/60] + -1893548800 Exp[2 Pi I 14/60] + 4094590500 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (2625093900 + 8102694600 Exp[2 Pi I/60] + -16735234230 Exp[2 Pi I 2/60] + -4287833550 Exp[2 Pi I 5/60] + 8102694600 Exp[2 Pi I 7/60] + 16735234230 Exp[2 Pi I 8/60] + -8102694600 Exp[2 Pi I 9/60] + -2625093900 Exp[2 Pi I 10/60] + -8102694600 Exp[2 Pi I 11/60] + -8102694600 Exp[2 Pi I 13/60] + 16678361700 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (5406483940 + -4094590500 Exp[2 Pi I/60] + 946774400 Exp[2 Pi I 2/60] + -1893548800 Exp[2 Pi I 4/60] + -3222519300 Exp[2 Pi I 5/60] + -1893548800 Exp[2 Pi I 6/60] + 4094590500 Exp[2 Pi I 7/60] + -946774400 Exp[2 Pi I 8/60] + 4094590500 Exp[2 Pi I 9/60] + 3512935140 Exp[2 Pi I 10/60] + 4094590500 Exp[2 Pi I 11/60] + -4094590500 Exp[2 Pi I 13/60] + 1893548800 Exp[2 Pi I 14/60] + -4094590500 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (10022680668 + 5173376208 Exp[2 Pi I/60] + -4510806300 Exp[2 Pi I 2/60] + -831666836 Exp[2 Pi I 5/60] + 5173376208 Exp[2 Pi I 7/60] + 4510806300 Exp[2 Pi I 8/60] + -5173376208 Exp[2 Pi I 9/60] + -10022680668 Exp[2 Pi I 10/60] + -5173376208 Exp[2 Pi I 11/60] + -5173376208 Exp[2 Pi I 13/60] + 6836709880 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-18657723084 + 12227555340 Exp[2 Pi I/60] + -7937193264 Exp[2 Pi I 2/60] + 15874386528 Exp[2 Pi I 4/60] + 8579991420 Exp[2 Pi I 5/60] + 15874386528 Exp[2 Pi I 6/60] + -12227555340 Exp[2 Pi I 7/60] + 7937193264 Exp[2 Pi I 8/60] + -12227555340 Exp[2 Pi I 9/60] + -2783336556 Exp[2 Pi I 10/60] + -12227555340 Exp[2 Pi I 11/60] + 12227555340 Exp[2 Pi I 13/60] + -15874386528 Exp[2 Pi I 14/60] + 12227555340 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-1608685260 + -1982635200 Exp[2 Pi I/60] + 2542012200 Exp[2 Pi I 2/60] + 162325800 Exp[2 Pi I 5/60] + -1982635200 Exp[2 Pi I 7/60] + -2542012200 Exp[2 Pi I 8/60] + 1982635200 Exp[2 Pi I 9/60] + 1608685260 Exp[2 Pi I 10/60] + 1982635200 Exp[2 Pi I 11/60] + 1982635200 Exp[2 Pi I 13/60] + -2307286800 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (807332260 + -337472100 Exp[2 Pi I/60] + 452258800 Exp[2 Pi I 2/60] + -904517600 Exp[2 Pi I 4/60] + -425999700 Exp[2 Pi I 5/60] + -904517600 Exp[2 Pi I 6/60] + 337472100 Exp[2 Pi I 7/60] + -452258800 Exp[2 Pi I 8/60] + 337472100 Exp[2 Pi I 9/60] + -97185340 Exp[2 Pi I 10/60] + 337472100 Exp[2 Pi I 11/60] + -337472100 Exp[2 Pi I 13/60] + 904517600 Exp[2 Pi I 14/60] + -337472100 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-1183392900 + -885057120 Exp[2 Pi I/60] + 1684939860 Exp[2 Pi I 2/60] + 1026359340 Exp[2 Pi I 5/60] + -885057120 Exp[2 Pi I 7/60] + -1684939860 Exp[2 Pi I 8/60] + 885057120 Exp[2 Pi I 9/60] + 1183392900 Exp[2 Pi I 10/60] + 885057120 Exp[2 Pi I 11/60] + 885057120 Exp[2 Pi I 13/60] + -2937775800 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (-582480556 + 401144940 Exp[2 Pi I/60] + -243340640 Exp[2 Pi I 2/60] + 486681280 Exp[2 Pi I 4/60] + 213193260 Exp[2 Pi I 5/60] + 486681280 Exp[2 Pi I 6/60] + -401144940 Exp[2 Pi I 7/60] + 243340640 Exp[2 Pi I 8/60] + -401144940 Exp[2 Pi I 9/60] + -95799276 Exp[2 Pi I 10/60] + -401144940 Exp[2 Pi I 11/60] + 401144940 Exp[2 Pi I 13/60] + -486681280 Exp[2 Pi I 14/60] + 401144940 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (82928604 + 27762988 Exp[2 Pi I/60] + -24108579 Exp[2 Pi I 2/60] + -17444119 Exp[2 Pi I 5/60] + 27762988 Exp[2 Pi I 7/60] + 24108579 Exp[2 Pi I 8/60] + -27762988 Exp[2 Pi I 9/60] + -82928604 Exp[2 Pi I 10/60] + -27762988 Exp[2 Pi I 11/60] + -27762988 Exp[2 Pi I 13/60] + 62651226 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-28281354588 + 4518709222 Exp[2 Pi I 2/60] + 4518709222 Exp[2 Pi I 4/60] + 65251858980 Exp[2 Pi I 5/60] + 4518709222 Exp[2 Pi I 6/60] + 57130270173 Exp[2 Pi I 7/60] + -4518709222 Exp[2 Pi I 8/60] + 11881322683 Exp[2 Pi I 10/60] + -57130270173 Exp[2 Pi I 13/60] + -4518709222 Exp[2 Pi I 14/60] + -65251858980 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (-98459381732 + 68132774512 Exp[2 Pi I/60] + -168651155636 Exp[2 Pi I 2/60] + -107675065196 Exp[2 Pi I 4/60] + 35512993020 Exp[2 Pi I 5/60] + -107675065196 Exp[2 Pi I 6/60] + -12386800256 Exp[2 Pi I 7/60] + 168651155636 Exp[2 Pi I 8/60] + -68132774512 Exp[2 Pi I 9/60] + 134593150484 Exp[2 Pi I 10/60] + -68132774512 Exp[2 Pi I 11/60] + 12386800256 Exp[2 Pi I 13/60] + 107675065196 Exp[2 Pi I 14/60] + -21500883428 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (626737648800 + 298652374440 Exp[2 Pi I 2/60] + 298652374440 Exp[2 Pi I 4/60] + -462350873340 Exp[2 Pi I 5/60] + 298652374440 Exp[2 Pi I 6/60] + -546943036500 Exp[2 Pi I 7/60] + -298652374440 Exp[2 Pi I 8/60] + -462695011620 Exp[2 Pi I 10/60] + 546943036500 Exp[2 Pi I 13/60] + -298652374440 Exp[2 Pi I 14/60] + 462350873340 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-1015499769620 + -190333268720 Exp[2 Pi I/60] + -231262457860 Exp[2 Pi I 2/60] + -375928664860 Exp[2 Pi I 4/60] + 206481223900 Exp[2 Pi I 5/60] + -375928664860 Exp[2 Pi I 6/60] + 267974210560 Exp[2 Pi I 7/60] + 231262457860 Exp[2 Pi I 8/60] + 190333268720 Exp[2 Pi I 9/60] + 755135596740 Exp[2 Pi I 10/60] + 190333268720 Exp[2 Pi I 11/60] + -267974210560 Exp[2 Pi I 13/60] + 375928664860 Exp[2 Pi I 14/60] + 22041302780 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-3037220883060 Exp[2 Pi I/12] + 3037220883060 Exp[2 Pi I 3/12]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-2913823865316 + 2651992346640 Exp[2 Pi I/60] + -622810822452 Exp[2 Pi I 2/60] + -837346922412 Exp[2 Pi I 4/60] + 630255495324 Exp[2 Pi I 5/60] + -837346922412 Exp[2 Pi I 6/60] + 363193194000 Exp[2 Pi I 7/60] + 622810822452 Exp[2 Pi I 8/60] + -2651992346640 Exp[2 Pi I 9/60] + 2019035422404 Exp[2 Pi I 10/60] + -2651992346640 Exp[2 Pi I 11/60] + -363193194000 Exp[2 Pi I 13/60] + 837346922412 Exp[2 Pi I 14/60] + 582121795164 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-599456362960 + 2005517516184 Exp[2 Pi I 2/60] + 2005517516184 Exp[2 Pi I 4/60] + -5961084335388 Exp[2 Pi I 5/60] + 2005517516184 Exp[2 Pi I 6/60] + -3716983863684 Exp[2 Pi I 7/60] + -2005517516184 Exp[2 Pi I 8/60] + -703030576612 Exp[2 Pi I 10/60] + 3716983863684 Exp[2 Pi I 13/60] + -2005517516184 Exp[2 Pi I 14/60] + 5961084335388 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-2696763329780 + 1361198948720 Exp[2 Pi I/60] + 1557296850460 Exp[2 Pi I 2/60] + 3884897120260 Exp[2 Pi I 4/60] + -1528828668900 Exp[2 Pi I 5/60] + 3884897120260 Exp[2 Pi I 6/60] + -227781932560 Exp[2 Pi I 7/60] + -1557296850460 Exp[2 Pi I 8/60] + -1361198948720 Exp[2 Pi I 9/60] + 460141047860 Exp[2 Pi I 10/60] + -1361198948720 Exp[2 Pi I 11/60] + 227781932560 Exp[2 Pi I 13/60] + -3884897120260 Exp[2 Pi I 14/60] + -1102863838180 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (643352463000 + -385148754900 Exp[2 Pi I 2/60] + -385148754900 Exp[2 Pi I 4/60] + -1488141221580 Exp[2 Pi I 5/60] + -385148754900 Exp[2 Pi I 6/60] + -6591313973790 Exp[2 Pi I 7/60] + 385148754900 Exp[2 Pi I 8/60] + -129101854050 Exp[2 Pi I 10/60] + 6591313973790 Exp[2 Pi I 13/60] + 385148754900 Exp[2 Pi I 14/60] + 1488141221580 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-369163059980 + -1361198948720 Exp[2 Pi I/60] + 3884897120260 Exp[2 Pi I 2/60] + 1557296850460 Exp[2 Pi I 4/60] + 2464062786900 Exp[2 Pi I 5/60] + 1557296850460 Exp[2 Pi I 6/60] + 1133417016160 Exp[2 Pi I 7/60] + -3884897120260 Exp[2 Pi I 8/60] + 1361198948720 Exp[2 Pi I 9/60] + -1648274838340 Exp[2 Pi I 10/60] + 1361198948720 Exp[2 Pi I 11/60] + -1133417016160 Exp[2 Pi I 13/60] + -1557296850460 Exp[2 Pi I 14/60] + 167629720180 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-622026641600 + -151160451624 Exp[2 Pi I 2/60] + -151160451624 Exp[2 Pi I 4/60] + -4330833811668 Exp[2 Pi I 5/60] + -151160451624 Exp[2 Pi I 6/60] + -2942557152444 Exp[2 Pi I 7/60] + 151160451624 Exp[2 Pi I 8/60] + 386593546612 Exp[2 Pi I 10/60] + 2942557152444 Exp[2 Pi I 13/60] + 151160451624 Exp[2 Pi I 14/60] + 4330833811668 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-3128359965276 + -2651992346640 Exp[2 Pi I/60] + -837346922412 Exp[2 Pi I 2/60] + -622810822452 Exp[2 Pi I 4/60] + 2069870551476 Exp[2 Pi I 5/60] + -622810822452 Exp[2 Pi I 6/60] + 3015185540640 Exp[2 Pi I 7/60] + 837346922412 Exp[2 Pi I 8/60] + 2651992346640 Exp[2 Pi I 9/60] + 1732135365324 Exp[2 Pi I 10/60] + 2651992346640 Exp[2 Pi I 11/60] + -3015185540640 Exp[2 Pi I 13/60] + 622810822452 Exp[2 Pi I 14/60] + -3282247841964 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (133685697600 + 584449866000 Exp[2 Pi I 2/60] + 584449866000 Exp[2 Pi I 4/60] + -3004059736860 Exp[2 Pi I 5/60] + 584449866000 Exp[2 Pi I 6/60] + 350879747400 Exp[2 Pi I 7/60] + -584449866000 Exp[2 Pi I 8/60] + -359067781800 Exp[2 Pi I 10/60] + -350879747400 Exp[2 Pi I 13/60] + -584449866000 Exp[2 Pi I 14/60] + 3004059736860 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-1160165976620 + 190333268720 Exp[2 Pi I/60] + -375928664860 Exp[2 Pi I 2/60] + -231262457860 Exp[2 Pi I 4/60] + -212374571500 Exp[2 Pi I 5/60] + -231262457860 Exp[2 Pi I 6/60] + 77640941840 Exp[2 Pi I 7/60] + 375928664860 Exp[2 Pi I 8/60] + -190333268720 Exp[2 Pi I 9/60] + 636292837740 Exp[2 Pi I 10/60] + -190333268720 Exp[2 Pi I 11/60] + -77640941840 Exp[2 Pi I 13/60] + 231262457860 Exp[2 Pi I 14/60] + -16147955180 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (57834985200 + -82699689240 Exp[2 Pi I 2/60] + -82699689240 Exp[2 Pi I 4/60] + -335766757140 Exp[2 Pi I 5/60] + -82699689240 Exp[2 Pi I 6/60] + -364254993900 Exp[2 Pi I 7/60] + 82699689240 Exp[2 Pi I 8/60] + 12432352020 Exp[2 Pi I 10/60] + 364254993900 Exp[2 Pi I 13/60] + 82699689240 Exp[2 Pi I 14/60] + 335766757140 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (-37483291292 + -68132774512 Exp[2 Pi I/60] + -107675065196 Exp[2 Pi I 2/60] + -168651155636 Exp[2 Pi I 4/60] + 89633657940 Exp[2 Pi I 5/60] + -168651155636 Exp[2 Pi I 6/60] + 55745974256 Exp[2 Pi I 7/60] + 107675065196 Exp[2 Pi I 8/60] + 68132774512 Exp[2 Pi I 9/60] + 71541296444 Exp[2 Pi I 10/60] + 68132774512 Exp[2 Pi I 11/60] + -55745974256 Exp[2 Pi I 13/60] + 168651155636 Exp[2 Pi I 14/60] + -103645767532 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (16326921348 + -7584880162 Exp[2 Pi I 2/60] + -7584880162 Exp[2 Pi I 4/60] + 50585400120 Exp[2 Pi I 5/60] + -7584880162 Exp[2 Pi I 6/60] + 38876410233 Exp[2 Pi I 7/60] + 7584880162 Exp[2 Pi I 8/60] + -4371020593 Exp[2 Pi I 10/60] + -38876410233 Exp[2 Pi I 13/60] + 7584880162 Exp[2 Pi I 14/60] + -50585400120 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>
+              },
+              "mu" -> 5
+            |>
+          }
+        |>,
+        <|
+          "J" -> 9,
+          "corepresentation" -> "T1",
+          "dim" -> 3,
+          "from" -> <|"irrep" -> "T1u", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> (8 Exp[2 Pi I 3/20] + Exp[2 Pi I 5/20] + 8 Exp[2 Pi I 7/20]), "m" -> -9|>,
+                <|
+                  "e" -> (-72 Exp[2 Pi I 3/20] + -153 Exp[2 Pi I 5/20] + -72 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|"e" -> 180 Exp[2 Pi I/4], "m" -> -5|>,
+                <|"e" -> -1092 Exp[2 Pi I/4], "m" -> -3|>,
+                <|
+                  "e" -> (-1872 Exp[2 Pi I 3/20] + -1170 Exp[2 Pi I 5/20] + -1872 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (1872 Exp[2 Pi I 3/20] + 1170 Exp[2 Pi I 5/20] + 1872 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|"e" -> 1092 Exp[2 Pi I/4], "m" -> 3|>,
+                <|"e" -> -180 Exp[2 Pi I/4], "m" -> 5|>,
+                <|
+                  "e" -> (72 Exp[2 Pi I 3/20] + 153 Exp[2 Pi I 5/20] + 72 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-8 Exp[2 Pi I 3/20] + -1 Exp[2 Pi I 5/20] + -8 Exp[2 Pi I 7/20]),
+                  "m" -> 9
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-9 + -8 Exp[2 Pi I 2/5] + -8 Exp[2 Pi I 3/5]), "m" -> -9|>,
+                <|"e" -> (-225 + -72 Exp[2 Pi I 2/5] + -72 Exp[2 Pi I 3/5]), "m" -> -7|>,
+                <|"e" -> -180, "m" -> -5|>,
+                <|"e" -> -1092, "m" -> -3|>,
+                <|"e" -> (3042 + 1872 Exp[2 Pi I 2/5] + 1872 Exp[2 Pi I 3/5]), "m" -> -1|>,
+                <|"e" -> (3042 + 1872 Exp[2 Pi I 2/5] + 1872 Exp[2 Pi I 3/5]), "m" -> 1|>,
+                <|"e" -> -1092, "m" -> 3|>,
+                <|"e" -> -180, "m" -> 5|>,
+                <|"e" -> (-225 + -72 Exp[2 Pi I 2/5] + -72 Exp[2 Pi I 3/5]), "m" -> 7|>,
+                <|"e" -> (-9 + -8 Exp[2 Pi I 2/5] + -8 Exp[2 Pi I 3/5]), "m" -> 9|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-18 Exp[2 Pi I 3/20] + 9 Exp[2 Pi I 5/20] + -18 Exp[2 Pi I 7/20]),
+                  "m" -> -8
+                |>,
+                <|"e" -> -24 Exp[2 Pi I/4], "m" -> -6|>,
+                <|
+                  "e" -> (-504 Exp[2 Pi I 3/20] + 252 Exp[2 Pi I 5/20] + -504 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|"e" -> -936 Exp[2 Pi I/4], "m" -> -2|>,
+                <|
+                  "e" -> (1300 Exp[2 Pi I 3/20] + -650 Exp[2 Pi I 5/20] + 1300 Exp[2 Pi I 7/20]),
+                  "m" -> 0
+                |>,
+                <|"e" -> -936 Exp[2 Pi I/4], "m" -> 2|>,
+                <|
+                  "e" -> (-504 Exp[2 Pi I 3/20] + 252 Exp[2 Pi I 5/20] + -504 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|"e" -> -24 Exp[2 Pi I/4], "m" -> 6|>,
+                <|
+                  "e" -> (-18 Exp[2 Pi I 3/20] + 9 Exp[2 Pi I 5/20] + -18 Exp[2 Pi I 7/20]),
+                  "m" -> 8
+                |>
+              },
+              "mu" -> 3
+            |>
+          }
+        |>,
+        <|
+          "J" -> 9,
+          "corepresentation" -> "T2",
+          "dim" -> 3,
+          "from" -> <|"irrep" -> "T2u", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (4 Exp[2 Pi I 3/20] + 3 Exp[2 Pi I 5/20] + 4 Exp[2 Pi I 7/20]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (44 Exp[2 Pi I 3/20] + 37 Exp[2 Pi I 5/20] + 44 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|"e" -> -180 Exp[2 Pi I/4], "m" -> -5|>,
+                <|
+                  "e" -> (-224 Exp[2 Pi I 3/20] + -476 Exp[2 Pi I 5/20] + -224 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-440 Exp[2 Pi I 3/20] + 506 Exp[2 Pi I 5/20] + -440 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (440 Exp[2 Pi I 3/20] + -506 Exp[2 Pi I 5/20] + 440 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (224 Exp[2 Pi I 3/20] + 476 Exp[2 Pi I 5/20] + 224 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|"e" -> 180 Exp[2 Pi I/4], "m" -> 5|>,
+                <|
+                  "e" -> (-44 Exp[2 Pi I 3/20] + -37 Exp[2 Pi I 5/20] + -44 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-4 Exp[2 Pi I 3/20] + -3 Exp[2 Pi I 5/20] + -4 Exp[2 Pi I 7/20]),
+                  "m" -> 9
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-7 + -4 Exp[2 Pi I 2/5] + -4 Exp[2 Pi I 3/5]), "m" -> -9|>,
+                <|"e" -> (81 + 44 Exp[2 Pi I 2/5] + 44 Exp[2 Pi I 3/5]), "m" -> -7|>,
+                <|"e" -> 180, "m" -> -5|>,
+                <|"e" -> (-700 + -224 Exp[2 Pi I 2/5] + -224 Exp[2 Pi I 3/5]), "m" -> -3|>,
+                <|"e" -> (-66 + 440 Exp[2 Pi I 2/5] + 440 Exp[2 Pi I 3/5]), "m" -> -1|>,
+                <|"e" -> (-66 + 440 Exp[2 Pi I 2/5] + 440 Exp[2 Pi I 3/5]), "m" -> 1|>,
+                <|"e" -> (-700 + -224 Exp[2 Pi I 2/5] + -224 Exp[2 Pi I 3/5]), "m" -> 3|>,
+                <|"e" -> 180, "m" -> 5|>,
+                <|"e" -> (81 + 44 Exp[2 Pi I 2/5] + 44 Exp[2 Pi I 3/5]), "m" -> 7|>,
+                <|"e" -> (-7 + -4 Exp[2 Pi I 2/5] + -4 Exp[2 Pi I 3/5]), "m" -> 9|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> -15 Exp[2 Pi I/4], "m" -> -8|>,
+                <|
+                  "e" -> (-112 Exp[2 Pi I 3/20] + 56 Exp[2 Pi I 5/20] + -112 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|"e" -> 700 Exp[2 Pi I/4], "m" -> -4|>,
+                <|
+                  "e" -> (-528 Exp[2 Pi I 3/20] + 264 Exp[2 Pi I 5/20] + -528 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|"e" -> 550 Exp[2 Pi I/4], "m" -> 0|>,
+                <|
+                  "e" -> (-528 Exp[2 Pi I 3/20] + 264 Exp[2 Pi I 5/20] + -528 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|"e" -> 700 Exp[2 Pi I/4], "m" -> 4|>,
+                <|
+                  "e" -> (-112 Exp[2 Pi I 3/20] + 56 Exp[2 Pi I 5/20] + -112 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>,
+                <|"e" -> -15 Exp[2 Pi I/4], "m" -> 8|>
+              },
+              "mu" -> 3
+            |>
+          }
+        |>,
+        <|
+          "J" -> 9,
+          "corepresentation" -> "G",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "Gu", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (145 + 63 Exp[2 Pi I/20] + 80 Exp[2 Pi I 2/20] + 19 Exp[2 Pi I 3/20] + 145 Exp[2 Pi I 4/20] + 44 Exp[2 Pi I 5/20] + -22 Exp[2 Pi I 7/20]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (447 + 471 Exp[2 Pi I/20] + 234 Exp[2 Pi I 2/20] + 327 Exp[2 Pi I 3/20] + 447 Exp[2 Pi I 4/20] + 144 Exp[2 Pi I 5/20] + -72 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-1000 + -4096 Exp[2 Pi I/20] + 500 Exp[2 Pi I 2/20] + -496 Exp[2 Pi I 3/20] + -1000 Exp[2 Pi I 4/20] + -3600 Exp[2 Pi I 5/20] + 1800 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-1440 + -10512 Exp[2 Pi I/20] + 3540 Exp[2 Pi I 2/20] + -1896 Exp[2 Pi I 3/20] + -1440 Exp[2 Pi I 4/20] + -8616 Exp[2 Pi I 5/20] + 4308 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (480 Exp[2 Pi I/20] + 10020 Exp[2 Pi I 2/20] + -960 Exp[2 Pi I 3/20] + 1440 Exp[2 Pi I 5/20] + -720 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (11536 + 13952 Exp[2 Pi I/20] + 17972 Exp[2 Pi I 2/20] + -2152 Exp[2 Pi I 3/20] + 11536 Exp[2 Pi I 4/20] + 16104 Exp[2 Pi I 5/20] + -8052 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-5256 + 12288 Exp[2 Pi I/20] + 2628 Exp[2 Pi I 2/20] + -8208 Exp[2 Pi I 3/20] + -5256 Exp[2 Pi I 4/20] + 20496 Exp[2 Pi I 5/20] + -10248 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (1914 + -29898 Exp[2 Pi I/20] + 6468 Exp[2 Pi I 2/20] + -6138 Exp[2 Pi I 3/20] + 1914 Exp[2 Pi I 4/20] + -23760 Exp[2 Pi I 5/20] + 11880 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-9152 Exp[2 Pi I/20] + 4180 Exp[2 Pi I 2/20] + 18304 Exp[2 Pi I 3/20] + -27456 Exp[2 Pi I 5/20] + 13728 Exp[2 Pi I 7/20]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-8778 + -16170 Exp[2 Pi I/20] + 5544 Exp[2 Pi I 2/20] + -2706 Exp[2 Pi I 3/20] + -8778 Exp[2 Pi I 4/20] + -13464 Exp[2 Pi I 5/20] + 6732 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-13368 + -12288 Exp[2 Pi I/20] + 6684 Exp[2 Pi I 2/20] + -20496 Exp[2 Pi I 3/20] + -13368 Exp[2 Pi I 4/20] + 8208 Exp[2 Pi I 5/20] + -4104 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-25368 + -5496 Exp[2 Pi I/20] + -4036 Exp[2 Pi I 2/20] + -4960 Exp[2 Pi I 3/20] + -25368 Exp[2 Pi I 4/20] + -536 Exp[2 Pi I 5/20] + 268 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (480 Exp[2 Pi I/20] + -8340 Exp[2 Pi I 2/20] + -960 Exp[2 Pi I 3/20] + 1440 Exp[2 Pi I 5/20] + -720 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-4440 + -1608 Exp[2 Pi I/20] + 3180 Exp[2 Pi I 2/20] + -384 Exp[2 Pi I 3/20] + -4440 Exp[2 Pi I 4/20] + -1224 Exp[2 Pi I 5/20] + 612 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (1704 + 4096 Exp[2 Pi I/20] + -852 Exp[2 Pi I 2/20] + 3600 Exp[2 Pi I 3/20] + 1704 Exp[2 Pi I 4/20] + 496 Exp[2 Pi I 5/20] + -248 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (429 + 531 Exp[2 Pi I/20] + 348 Exp[2 Pi I 2/20] + -81 Exp[2 Pi I 3/20] + 429 Exp[2 Pi I 4/20] + 612 Exp[2 Pi I 5/20] + -306 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|"e" -> -540 Exp[2 Pi I 3/5], "m" -> 8|>,
+                <|
+                  "e" -> (-45 + 27 Exp[2 Pi I/20] + -50 Exp[2 Pi I 2/20] + 51 Exp[2 Pi I 3/20] + -45 Exp[2 Pi I 4/20] + -24 Exp[2 Pi I 5/20] + 12 Exp[2 Pi I 7/20]),
+                  "m" -> 9
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (117 Exp[2 Pi I/20] + 10 Exp[2 Pi I 2/20] + -44 Exp[2 Pi I 3/20] + 75 Exp[2 Pi I 4/20] + -44 Exp[2 Pi I 5/20] + 10 Exp[2 Pi I 6/20] + 117 Exp[2 Pi I 7/20]),
+                  "m" -> -9
+                |>,
+                <|"e" -> -540 Exp[2 Pi I/5], "m" -> -8|>,
+                <|
+                  "e" -> (-723 Exp[2 Pi I/20] + 480 Exp[2 Pi I 2/20] + 714 Exp[2 Pi I 3/20] + -165 Exp[2 Pi I 4/20] + 714 Exp[2 Pi I 5/20] + 480 Exp[2 Pi I 6/20] + -723 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (2048 Exp[2 Pi I/20] + -1204 Exp[2 Pi I 2/20] + 248 Exp[2 Pi I 3/20] + 1852 Exp[2 Pi I 4/20] + 248 Exp[2 Pi I 5/20] + -1204 Exp[2 Pi I 6/20] + 2048 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-2568 Exp[2 Pi I/20] + 5820 Exp[2 Pi I 2/20] + -2124 Exp[2 Pi I 3/20] + -9900 Exp[2 Pi I 4/20] + -2124 Exp[2 Pi I 5/20] + 5820 Exp[2 Pi I 6/20] + -2568 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-480 Exp[2 Pi I/20] + -10020 Exp[2 Pi I 2/20] + -240 Exp[2 Pi I 3/20] + 8340 Exp[2 Pi I 4/20] + -240 Exp[2 Pi I 5/20] + -10020 Exp[2 Pi I 6/20] + -480 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (552 Exp[2 Pi I/20] + 10860 Exp[2 Pi I 2/20] + 2540 Exp[2 Pi I 3/20] + -14220 Exp[2 Pi I 4/20] + 2540 Exp[2 Pi I 5/20] + 10860 Exp[2 Pi I 6/20] + 552 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-6144 Exp[2 Pi I/20] + 15996 Exp[2 Pi I 2/20] + 4104 Exp[2 Pi I 3/20] + -1428 Exp[2 Pi I 4/20] + 4104 Exp[2 Pi I 5/20] + 15996 Exp[2 Pi I 6/20] + -6144 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-4422 Exp[2 Pi I/20] + 15312 Exp[2 Pi I 2/20] + -10164 Exp[2 Pi I 3/20] + -23166 Exp[2 Pi I 4/20] + -10164 Exp[2 Pi I 5/20] + 15312 Exp[2 Pi I 6/20] + -4422 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (9152 Exp[2 Pi I/20] + -4180 Exp[2 Pi I 2/20] + 4576 Exp[2 Pi I 3/20] + -4180 Exp[2 Pi I 4/20] + 4576 Exp[2 Pi I 5/20] + -4180 Exp[2 Pi I 6/20] + 9152 Exp[2 Pi I 7/20]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-4422 Exp[2 Pi I/20] + -3300 Exp[2 Pi I 2/20] + -8448 Exp[2 Pi I 3/20] + 4290 Exp[2 Pi I 4/20] + -8448 Exp[2 Pi I 5/20] + -3300 Exp[2 Pi I 6/20] + -4422 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (6144 Exp[2 Pi I/20] + 11940 Exp[2 Pi I 2/20] + 10248 Exp[2 Pi I 3/20] + 10740 Exp[2 Pi I 4/20] + 10248 Exp[2 Pi I 5/20] + 11940 Exp[2 Pi I 6/20] + 6144 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-7664 Exp[2 Pi I/20] + 3076 Exp[2 Pi I 2/20] + 5244 Exp[2 Pi I 3/20] + -13548 Exp[2 Pi I 4/20] + 5244 Exp[2 Pi I 5/20] + 3076 Exp[2 Pi I 6/20] + -7664 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-480 Exp[2 Pi I/20] + 8340 Exp[2 Pi I 2/20] + -240 Exp[2 Pi I 3/20] + -10020 Exp[2 Pi I 4/20] + -240 Exp[2 Pi I 5/20] + 8340 Exp[2 Pi I 6/20] + -480 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (288 Exp[2 Pi I/20] + 900 Exp[2 Pi I 2/20] + -2796 Exp[2 Pi I 3/20] + -2700 Exp[2 Pi I 4/20] + -2796 Exp[2 Pi I 5/20] + 900 Exp[2 Pi I 6/20] + 288 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-2048 Exp[2 Pi I/20] + 148 Exp[2 Pi I 2/20] + -1800 Exp[2 Pi I 3/20] + -2204 Exp[2 Pi I 4/20] + -1800 Exp[2 Pi I 5/20] + 148 Exp[2 Pi I 6/20] + -2048 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (969 Exp[2 Pi I/20] + 102 Exp[2 Pi I 2/20] + -336 Exp[2 Pi I 3/20] + 459 Exp[2 Pi I 4/20] + -336 Exp[2 Pi I 5/20] + 102 Exp[2 Pi I 6/20] + 969 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|"e" -> (-540 + -540 Exp[2 Pi I/5] + -540 Exp[2 Pi I 2/5]), "m" -> 8|>,
+                <|
+                  "e" -> (-47 Exp[2 Pi I/20] + 20 Exp[2 Pi I 2/20] + 54 Exp[2 Pi I 3/20] + -5 Exp[2 Pi I 4/20] + 54 Exp[2 Pi I 5/20] + 20 Exp[2 Pi I 6/20] + -47 Exp[2 Pi I 7/20]),
+                  "m" -> 9
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (20 + -47 Exp[2 Pi I/20] + -20 Exp[2 Pi I 2/20] + 94 Exp[2 Pi I 3/20] + -101 Exp[2 Pi I 5/20] + -15 Exp[2 Pi I 6/20] + -7 Exp[2 Pi I 7/20]),
+                  "m" -> -9
+                |>,
+                <|"e" -> (-540 Exp[2 Pi I/5] + -540 Exp[2 Pi I 2/5]), "m" -> -8|>,
+                <|
+                  "e" -> (102 + 969 Exp[2 Pi I/20] + -102 Exp[2 Pi I 2/20] + -1938 Exp[2 Pi I 3/20] + 1305 Exp[2 Pi I 5/20] + -561 Exp[2 Pi I 6/20] + -633 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-148 + 2048 Exp[2 Pi I/20] + 148 Exp[2 Pi I 2/20] + -4096 Exp[2 Pi I 3/20] + 248 Exp[2 Pi I 5/20] + -2056 Exp[2 Pi I 6/20] + -3848 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (900 + 288 Exp[2 Pi I/20] + -900 Exp[2 Pi I 2/20] + -576 Exp[2 Pi I 3/20] + 3084 Exp[2 Pi I 5/20] + 1800 Exp[2 Pi I 6/20] + 2508 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-8340 + 480 Exp[2 Pi I/20] + 8340 Exp[2 Pi I 2/20] + -960 Exp[2 Pi I 3/20] + 240 Exp[2 Pi I 5/20] + -1680 Exp[2 Pi I 6/20] + -720 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (3076 + -7664 Exp[2 Pi I/20] + -3076 Exp[2 Pi I 2/20] + 15328 Exp[2 Pi I 3/20] + -12908 Exp[2 Pi I 5/20] + 10472 Exp[2 Pi I 6/20] + 2420 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-11940 + -6144 Exp[2 Pi I/20] + 11940 Exp[2 Pi I 2/20] + 12288 Exp[2 Pi I 3/20] + 4104 Exp[2 Pi I 5/20] + 22680 Exp[2 Pi I 6/20] + 16392 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-3300 + -4422 Exp[2 Pi I/20] + 3300 Exp[2 Pi I 2/20] + 8844 Exp[2 Pi I 3/20] + 4026 Exp[2 Pi I 5/20] + -990 Exp[2 Pi I 6/20] + 12870 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (4180 + -9152 Exp[2 Pi I/20] + -4180 Exp[2 Pi I 2/20] + 18304 Exp[2 Pi I 3/20] + -4576 Exp[2 Pi I 5/20] + -8360 Exp[2 Pi I 6/20] + 13728 Exp[2 Pi I 7/20]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (15312 + -4422 Exp[2 Pi I/20] + -15312 Exp[2 Pi I 2/20] + 8844 Exp[2 Pi I 3/20] + 5742 Exp[2 Pi I 5/20] + 7854 Exp[2 Pi I 6/20] + 14586 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-15996 + 6144 Exp[2 Pi I/20] + 15996 Exp[2 Pi I 2/20] + -12288 Exp[2 Pi I 3/20] + 10248 Exp[2 Pi I 5/20] + 14568 Exp[2 Pi I 6/20] + -2040 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (10860 + 552 Exp[2 Pi I/20] + -10860 Exp[2 Pi I 2/20] + -1104 Exp[2 Pi I 3/20] + -1988 Exp[2 Pi I 5/20] + 3360 Exp[2 Pi I 6/20] + -3092 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (10020 + 480 Exp[2 Pi I/20] + -10020 Exp[2 Pi I 2/20] + -960 Exp[2 Pi I 3/20] + 240 Exp[2 Pi I 5/20] + -1680 Exp[2 Pi I 6/20] + -720 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (5820 + -2568 Exp[2 Pi I/20] + -5820 Exp[2 Pi I 2/20] + 5136 Exp[2 Pi I 3/20] + -444 Exp[2 Pi I 5/20] + 4080 Exp[2 Pi I 6/20] + 4692 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (1204 + -2048 Exp[2 Pi I/20] + -1204 Exp[2 Pi I 2/20] + 4096 Exp[2 Pi I 3/20] + -1800 Exp[2 Pi I 5/20] + 648 Exp[2 Pi I 6/20] + 2296 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (480 + -723 Exp[2 Pi I/20] + -480 Exp[2 Pi I 2/20] + 1446 Exp[2 Pi I 3/20] + -1437 Exp[2 Pi I 5/20] + -315 Exp[2 Pi I 6/20] + 9 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-540 + -540 Exp[2 Pi I/5] + -540 Exp[2 Pi I 2/5] + -540 Exp[2 Pi I 3/5]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (10 + 117 Exp[2 Pi I/20] + -10 Exp[2 Pi I 2/20] + -234 Exp[2 Pi I 3/20] + 161 Exp[2 Pi I 5/20] + -85 Exp[2 Pi I 6/20] + -73 Exp[2 Pi I 7/20]),
+                  "m" -> 9
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-95 + 27 Exp[2 Pi I/20] + 50 Exp[2 Pi I 2/20] + -39 Exp[2 Pi I 3/20] + -50 Exp[2 Pi I 4/20] + 51 Exp[2 Pi I 5/20] + 95 Exp[2 Pi I 6/20] + -78 Exp[2 Pi I 7/20]),
+                  "m" -> -9
+                |>,
+                <|"e" -> 540 Exp[2 Pi I 2/5], "m" -> -8|>,
+                <|
+                  "e" -> (777 + 531 Exp[2 Pi I/20] + -348 Exp[2 Pi I 2/20] + -225 Exp[2 Pi I 3/20] + 348 Exp[2 Pi I 4/20] + -81 Exp[2 Pi I 5/20] + -777 Exp[2 Pi I 6/20] + -450 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-852 + -4096 Exp[2 Pi I/20] + -852 Exp[2 Pi I 2/20] + 3848 Exp[2 Pi I 3/20] + 852 Exp[2 Pi I 4/20] + -3600 Exp[2 Pi I 5/20] + 852 Exp[2 Pi I 6/20] + 7696 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-1260 + -1608 Exp[2 Pi I/20] + -3180 Exp[2 Pi I 2/20] + 996 Exp[2 Pi I 3/20] + 3180 Exp[2 Pi I 4/20] + -384 Exp[2 Pi I 5/20] + 1260 Exp[2 Pi I 6/20] + 1992 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (8340 + -480 Exp[2 Pi I/20] + -8340 Exp[2 Pi I 2/20] + -240 Exp[2 Pi I 3/20] + 8340 Exp[2 Pi I 4/20] + 960 Exp[2 Pi I 5/20] + -8340 Exp[2 Pi I 6/20] + -480 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-29404 + -5496 Exp[2 Pi I/20] + 4036 Exp[2 Pi I 2/20] + 5228 Exp[2 Pi I 3/20] + -4036 Exp[2 Pi I 4/20] + -4960 Exp[2 Pi I 5/20] + 29404 Exp[2 Pi I 6/20] + 10456 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (6684 + 12288 Exp[2 Pi I/20] + 6684 Exp[2 Pi I 2/20] + -16392 Exp[2 Pi I 3/20] + -6684 Exp[2 Pi I 4/20] + 20496 Exp[2 Pi I 5/20] + -6684 Exp[2 Pi I 6/20] + -32784 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-3234 + -16170 Exp[2 Pi I/20] + -5544 Exp[2 Pi I 2/20] + 9438 Exp[2 Pi I 3/20] + 5544 Exp[2 Pi I 4/20] + -2706 Exp[2 Pi I 5/20] + 3234 Exp[2 Pi I 6/20] + 18876 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-4180 + 9152 Exp[2 Pi I/20] + 4180 Exp[2 Pi I 2/20] + 4576 Exp[2 Pi I 3/20] + -4180 Exp[2 Pi I 4/20] + -18304 Exp[2 Pi I 5/20] + 4180 Exp[2 Pi I 6/20] + 9152 Exp[2 Pi I 7/20]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (8382 + -29898 Exp[2 Pi I/20] + -6468 Exp[2 Pi I 2/20] + 18018 Exp[2 Pi I 3/20] + 6468 Exp[2 Pi I 4/20] + -6138 Exp[2 Pi I 5/20] + -8382 Exp[2 Pi I 6/20] + 36036 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (2628 + -12288 Exp[2 Pi I/20] + 2628 Exp[2 Pi I 2/20] + 2040 Exp[2 Pi I 3/20] + -2628 Exp[2 Pi I 4/20] + 8208 Exp[2 Pi I 5/20] + -2628 Exp[2 Pi I 6/20] + 4080 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (29508 + 13952 Exp[2 Pi I/20] + -17972 Exp[2 Pi I 2/20] + -5900 Exp[2 Pi I 3/20] + 17972 Exp[2 Pi I 4/20] + -2152 Exp[2 Pi I 5/20] + -29508 Exp[2 Pi I 6/20] + -11800 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-10020 + -480 Exp[2 Pi I/20] + 10020 Exp[2 Pi I 2/20] + -240 Exp[2 Pi I 3/20] + -10020 Exp[2 Pi I 4/20] + 960 Exp[2 Pi I 5/20] + 10020 Exp[2 Pi I 6/20] + -480 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (2100 + -10512 Exp[2 Pi I/20] + -3540 Exp[2 Pi I 2/20] + 6204 Exp[2 Pi I 3/20] + 3540 Exp[2 Pi I 4/20] + -1896 Exp[2 Pi I 5/20] + -2100 Exp[2 Pi I 6/20] + 12408 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (500 + 4096 Exp[2 Pi I/20] + 500 Exp[2 Pi I 2/20] + -2296 Exp[2 Pi I 3/20] + -500 Exp[2 Pi I 4/20] + 496 Exp[2 Pi I 5/20] + -500 Exp[2 Pi I 6/20] + -4592 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (681 + 471 Exp[2 Pi I/20] + -234 Exp[2 Pi I 2/20] + -399 Exp[2 Pi I 3/20] + 234 Exp[2 Pi I 4/20] + 327 Exp[2 Pi I 5/20] + -681 Exp[2 Pi I 6/20] + -798 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (225 + 63 Exp[2 Pi I/20] + -80 Exp[2 Pi I 2/20] + -41 Exp[2 Pi I 3/20] + 80 Exp[2 Pi I 4/20] + 19 Exp[2 Pi I 5/20] + -225 Exp[2 Pi I 6/20] + -82 Exp[2 Pi I 7/20]),
+                  "m" -> 9
+                |>
+              },
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "J" -> 9,
+          "corepresentation" -> "G",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "Gu", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (2005492995 + -2438355495 Exp[2 Pi I/20] + 642919005 Exp[2 Pi I 2/20] + 2594333175 Exp[2 Pi I 3/20] + 2005492995 Exp[2 Pi I 4/20] + -5032688670 Exp[2 Pi I 5/20] + 2516344335 Exp[2 Pi I 7/20]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (-36036116480 + -6467697600 Exp[2 Pi I/20] + 18421310630 Exp[2 Pi I 2/20] + -10854072320 Exp[2 Pi I 3/20] + -36036116480 Exp[2 Pi I 4/20] + 4386374720 Exp[2 Pi I 5/20] + -2193187360 Exp[2 Pi I 7/20]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (44986348821 + 5565729297 Exp[2 Pi I/20] + 28050602667 Exp[2 Pi I 2/20] + -2855083649 Exp[2 Pi I 3/20] + 44986348821 Exp[2 Pi I 4/20] + 8420812946 Exp[2 Pi I 5/20] + -4210406473 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-5409521312 + 164024658304 Exp[2 Pi I/20] + 12336258896 Exp[2 Pi I 2/20] + -105080499008 Exp[2 Pi I 3/20] + -5409521312 Exp[2 Pi I 4/20] + 269105157312 Exp[2 Pi I 5/20] + -134552578656 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (30990730380 + -452031559580 Exp[2 Pi I/20] + -222847128540 Exp[2 Pi I 2/20] + 22278928060 Exp[2 Pi I 3/20] + 30990730380 Exp[2 Pi I 4/20] + -474310487640 Exp[2 Pi I 5/20] + 237155243820 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (580677959680 + 121661601600 Exp[2 Pi I/20] + 148464014440 Exp[2 Pi I 2/20] + 204172165120 Exp[2 Pi I 3/20] + 580677959680 Exp[2 Pi I 4/20] + -82510563520 Exp[2 Pi I 5/20] + 41255281760 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-513913331932 + 412362175316 Exp[2 Pi I/20] + -545258485044 Exp[2 Pi I 2/20] + -228628029812 Exp[2 Pi I 3/20] + -513913331932 Exp[2 Pi I 4/20] + 640990205128 Exp[2 Pi I 5/20] + -320495102564 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-233748263008 + -633740957824 Exp[2 Pi I/20] + 533056239664 Exp[2 Pi I 2/20] + 405998810048 Exp[2 Pi I 3/20] + -233748263008 Exp[2 Pi I 4/20] + -1039739767872 Exp[2 Pi I 5/20] + 519869883936 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (489871330234 + -400650615794 Exp[2 Pi I/20] + -325629586282 Exp[2 Pi I 2/20] + 221037600498 Exp[2 Pi I 3/20] + 489871330234 Exp[2 Pi I 4/20] + -621688216292 Exp[2 Pi I 5/20] + 310844108146 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-738837299200 + -465176712000 Exp[2 Pi I/20] + 888127683300 Exp[2 Pi I 2/20] + -780658278400 Exp[2 Pi I 3/20] + -738837299200 Exp[2 Pi I 4/20] + 315481566400 Exp[2 Pi I 5/20] + -157740783200 Exp[2 Pi I 7/20]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (661319190246 + 1563263111982 Exp[2 Pi I/20] + 478542986922 Exp[2 Pi I 2/20] + 580881532946 Exp[2 Pi I 3/20] + 661319190246 Exp[2 Pi I 4/20] + 982381579036 Exp[2 Pi I 5/20] + -491190789518 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-233748263008 + 86217213056 Exp[2 Pi I/20] + 533056239664 Exp[2 Pi I 2/20] + -55234059712 Exp[2 Pi I 3/20] + -233748263008 Exp[2 Pi I 4/20] + 141451272768 Exp[2 Pi I 5/20] + -70725636384 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (68373866652 + -563785517932 Exp[2 Pi I/20] + -15294118476 Exp[2 Pi I 2/20] + -525041447476 Exp[2 Pi I 3/20] + 68373866652 Exp[2 Pi I 4/20] + -38744070456 Exp[2 Pi I 5/20] + 19372035228 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-644550000640 + -98240116800 Exp[2 Pi I/20] + -71685909400 Exp[2 Pi I 2/20] + -164866293760 Exp[2 Pi I 3/20] + -644550000640 Exp[2 Pi I 4/20] + 66626176960 Exp[2 Pi I 5/20] + -33313088480 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (189356333620 + 684837282340 Exp[2 Pi I/20] + 32373634140 Exp[2 Pi I 2/20] + 282107793020 Exp[2 Pi I 3/20] + 189356333620 Exp[2 Pi I 4/20] + 402729489320 Exp[2 Pi I 5/20] + -201364744660 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-5409521312 + -75961398656 Exp[2 Pi I/20] + 12336258896 Exp[2 Pi I 2/20] + 48663790912 Exp[2 Pi I 3/20] + -5409521312 Exp[2 Pi I 4/20] + -124625189568 Exp[2 Pi I 5/20] + 62312594784 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (44215146779 + -2183567839 Exp[2 Pi I/20] + 25504290613 Exp[2 Pi I 2/20] + 5503824783 Exp[2 Pi I 3/20] + 44215146779 Exp[2 Pi I 4/20] + -7687392622 Exp[2 Pi I 5/20] + 3843696311 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|"e" -> -24896308390 Exp[2 Pi I 3/5], "m" -> 8|>,
+                <|
+                  "e" -> (6874293165 + 1474161225 Exp[2 Pi I/20] + 3781283715 Exp[2 Pi I 2/20] + 2550436455 Exp[2 Pi I 3/20] + 6874293165 Exp[2 Pi I 4/20] + -1076275230 Exp[2 Pi I 5/20] + 538137615 Exp[2 Pi I 7/20]),
+                  "m" -> 9
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-13393707645 Exp[2 Pi I/20] + -15435980895 Exp[2 Pi I 2/20] + 16816814430 Exp[2 Pi I 3/20] + 19061622015 Exp[2 Pi I 4/20] + 16816814430 Exp[2 Pi I 5/20] + -15435980895 Exp[2 Pi I 6/20] + -13393707645 Exp[2 Pi I 7/20]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (-93521170960 Exp[2 Pi I/20] + -90186566400 Exp[2 Pi I 2/20] + 112578660880 Exp[2 Pi I 3/20] + 178697674630 Exp[2 Pi I 4/20] + 112578660880 Exp[2 Pi I 5/20] + -90186566400 Exp[2 Pi I 6/20] + -93521170960 Exp[2 Pi I 7/20]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (-629428637269 Exp[2 Pi I/20] + -577304557353 Exp[2 Pi I 2/20] + 490511454558 Exp[2 Pi I 3/20] + 882089292089 Exp[2 Pi I 4/20] + 490511454558 Exp[2 Pi I 5/20] + -577304557353 Exp[2 Pi I 6/20] + -629428637269 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-3266906032224 Exp[2 Pi I/20] + -3380789500064 Exp[2 Pi I 2/20] + 2130711356448 Exp[2 Pi I 3/20] + 4691663704912 Exp[2 Pi I 4/20] + 2130711356448 Exp[2 Pi I 5/20] + -3380789500064 Exp[2 Pi I 6/20] + -3266906032224 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-6473706919460 Exp[2 Pi I/20] + -7646560604540 Exp[2 Pi I 2/20] + 4019073298120 Exp[2 Pi I 3/20] + 12391695169420 Exp[2 Pi I 4/20] + 4019073298120 Exp[2 Pi I 5/20] + -7646560604540 Exp[2 Pi I 6/20] + -6473706919460 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (31559694880 Exp[2 Pi I/20] + -2597387143680 Exp[2 Pi I 2/20] + -991515673120 Exp[2 Pi I 3/20] + 4160458650600 Exp[2 Pi I 4/20] + -991515673120 Exp[2 Pi I 5/20] + -2597387143680 Exp[2 Pi I 6/20] + 31559694880 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (12845020456268 Exp[2 Pi I/20] + 9775650280396 Exp[2 Pi I 2/20] + -8761063727416 Exp[2 Pi I 3/20] + -15449224043708 Exp[2 Pi I 4/20] + -8761063727416 Exp[2 Pi I 5/20] + 9775650280396 Exp[2 Pi I 6/20] + 12845020456268 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (5481725562144 Exp[2 Pi I/20] + 5700264081824 Exp[2 Pi I 2/20] + -4697848123488 Exp[2 Pi I 3/20] + -4920751690192 Exp[2 Pi I 4/20] + -4697848123488 Exp[2 Pi I 5/20] + 5700264081824 Exp[2 Pi I 6/20] + 5481725562144 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-21443349966038 Exp[2 Pi I/20] + -32029777175682 Exp[2 Pi I 2/20] + 13950674476596 Exp[2 Pi I 3/20] + 52607228682866 Exp[2 Pi I 4/20] + 13950674476596 Exp[2 Pi I 5/20] + -32029777175682 Exp[2 Pi I 6/20] + -21443349966038 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|"e" -> 7542731524900 Exp[2 Pi I/5], "m" -> 0|>,
+                <|
+                  "e" -> (13652672018986 Exp[2 Pi I/20] + 31645154857602 Exp[2 Pi I 2/20] + -7712501265612 Exp[2 Pi I 3/20] + -49110929476466 Exp[2 Pi I 4/20] + -7712501265612 Exp[2 Pi I 5/20] + 31645154857602 Exp[2 Pi I 6/20] + 13652672018986 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-15762144411936 Exp[2 Pi I/20] + -14419428820576 Exp[2 Pi I 2/20] + 8730725938272 Exp[2 Pi I 3/20] + 25783272642608 Exp[2 Pi I 4/20] + 8730725938272 Exp[2 Pi I 5/20] + -14419428820576 Exp[2 Pi I 6/20] + -15762144411936 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (15767936216396 Exp[2 Pi I/20] + 19447198531124 Exp[2 Pi I 2/20] + -10087128563512 Exp[2 Pi I 3/20] + -32056176706372 Exp[2 Pi I 4/20] + -10087128563512 Exp[2 Pi I 5/20] + 19447198531124 Exp[2 Pi I 6/20] + 15767936216396 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-682903167520 Exp[2 Pi I/20] + 1425580853760 Exp[2 Pi I 2/20] + 1578307148320 Exp[2 Pi I 3/20] + -2751976183320 Exp[2 Pi I 4/20] + 1578307148320 Exp[2 Pi I 5/20] + 1425580853760 Exp[2 Pi I 6/20] + -682903167520 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (3555097325020 Exp[2 Pi I/20] + 8842146178940 Exp[2 Pi I 2/20] + -2192633482040 Exp[2 Pi I 3/20] + -13504164289420 Exp[2 Pi I 4/20] + -2192633482040 Exp[2 Pi I 5/20] + 8842146178940 Exp[2 Pi I 6/20] + 3555097325020 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (3814383959136 Exp[2 Pi I/20] + 3325774800736 Exp[2 Pi I 2/20] + -2345479997472 Exp[2 Pi I 3/20] + -5543011072688 Exp[2 Pi I 4/20] + -2345479997472 Exp[2 Pi I 5/20] + 3325774800736 Exp[2 Pi I 6/20] + 3814383959136 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (684037126187 Exp[2 Pi I/20] + 513369455913 Exp[2 Pi I 2/20] + -321514096674 Exp[2 Pi I 3/20] + -886245114809 Exp[2 Pi I 4/20] + -321514096674 Exp[2 Pi I 5/20] + 513369455913 Exp[2 Pi I 6/20] + 684037126187 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-72507557360 Exp[2 Pi I/20] + -208509154560 Exp[2 Pi I 2/20] + 36995636720 Exp[2 Pi I 3/20] + 382004581510 Exp[2 Pi I 4/20] + 36995636720 Exp[2 Pi I 5/20] + -208509154560 Exp[2 Pi I 6/20] + -72507557360 Exp[2 Pi I 7/20]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (-141949148925 Exp[2 Pi I/20] + -125991418785 Exp[2 Pi I 2/20] + 98507755230 Exp[2 Pi I 3/20] + 199159773825 Exp[2 Pi I 4/20] + 98507755230 Exp[2 Pi I 5/20] + -125991418785 Exp[2 Pi I 6/20] + -141949148925 Exp[2 Pi I 7/20]),
+                  "m" -> 9
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-125991418785 + -141949148925 Exp[2 Pi I/20] + 125991418785 Exp[2 Pi I 2/20] + 283898297850 Exp[2 Pi I 3/20] + -240456904155 Exp[2 Pi I 5/20] + -73168355040 Exp[2 Pi I 6/20] + 43441393695 Exp[2 Pi I 7/20]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (208509154560 + 72507557360 Exp[2 Pi I/20] + -208509154560 Exp[2 Pi I 2/20] + -145015114720 Exp[2 Pi I 3/20] + 109503194080 Exp[2 Pi I 5/20] + 173495426950 Exp[2 Pi I 6/20] + -35511920640 Exp[2 Pi I 7/20]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (513369455913 + 684037126187 Exp[2 Pi I/20] + -513369455913 Exp[2 Pi I 2/20] + -1368074252374 Exp[2 Pi I 3/20] + 1005551222861 Exp[2 Pi I 5/20] + 372875658896 Exp[2 Pi I 6/20] + -362523029513 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-3325774800736 + -3814383959136 Exp[2 Pi I/20] + 3325774800736 Exp[2 Pi I 2/20] + 7628767918272 Exp[2 Pi I 3/20] + -6159863956608 Exp[2 Pi I 5/20] + -2217236271952 Exp[2 Pi I 6/20] + 1468903961664 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (8842146178940 + 3555097325020 Exp[2 Pi I/20] + -8842146178940 Exp[2 Pi I 2/20] + -7110194650040 Exp[2 Pi I 3/20] + 5747730807060 Exp[2 Pi I 5/20] + 4662018110480 Exp[2 Pi I 6/20] + -1362463842980 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-1425580853760 + 682903167520 Exp[2 Pi I/20] + 1425580853760 Exp[2 Pi I 2/20] + -1365806335040 Exp[2 Pi I 3/20] + 2261210315840 Exp[2 Pi I 5/20] + -1326395329560 Exp[2 Pi I 6/20] + 895403980800 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (19447198531124 + 15767936216396 Exp[2 Pi I/20] + -19447198531124 Exp[2 Pi I 2/20] + -31535872432792 Exp[2 Pi I 3/20] + 25855064779908 Exp[2 Pi I 5/20] + 12608978175248 Exp[2 Pi I 6/20] + -5680807652884 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (14419428820576 + 15762144411936 Exp[2 Pi I/20] + -14419428820576 Exp[2 Pi I 2/20] + -31524288823872 Exp[2 Pi I 3/20] + 24492870350208 Exp[2 Pi I 5/20] + 11363843822032 Exp[2 Pi I 6/20] + -7031418473664 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (31645154857602 + 13652672018986 Exp[2 Pi I/20] + -31645154857602 Exp[2 Pi I 2/20] + -27305344037972 Exp[2 Pi I 3/20] + 21365173284598 Exp[2 Pi I 5/20] + 17465774618864 Exp[2 Pi I 6/20] + -5940170753374 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (7542731524900 + 7542731524900 Exp[2 Pi I/5] + 7542731524900 Exp[2 Pi I 2/5] + 7542731524900 Exp[2 Pi I 3/5]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-32029777175682 + -21443349966038 Exp[2 Pi I/20] + 32029777175682 Exp[2 Pi I 2/20] + 42886699932076 Exp[2 Pi I 3/20] + -35394024442634 Exp[2 Pi I 5/20] + -20577451507184 Exp[2 Pi I 6/20] + 7492675489442 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-5700264081824 + -5481725562144 Exp[2 Pi I/20] + 5700264081824 Exp[2 Pi I 2/20] + 10963451124288 Exp[2 Pi I 3/20] + -10179573685632 Exp[2 Pi I 5/20] + 779512391632 Exp[2 Pi I 6/20] + 783877438656 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (9775650280396 + 12845020456268 Exp[2 Pi I/20] + -9775650280396 Exp[2 Pi I 2/20] + -25690040912536 Exp[2 Pi I 3/20] + 21606084183684 Exp[2 Pi I 5/20] + 5673573763312 Exp[2 Pi I 6/20] + -4083956728852 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (2597387143680 + -31559694880 Exp[2 Pi I/20] + -2597387143680 Exp[2 Pi I 2/20] + 63119389760 Exp[2 Pi I 3/20] + -1023075368000 Exp[2 Pi I 5/20] + 1563071506920 Exp[2 Pi I 6/20] + -959955978240 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-7646560604540 + -6473706919460 Exp[2 Pi I/20] + 7646560604540 Exp[2 Pi I 2/20] + 12947413838920 Exp[2 Pi I 3/20] + -10492780217580 Exp[2 Pi I 5/20] + -4745134564880 Exp[2 Pi I 6/20] + 2454633621340 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (3380789500064 + 3266906032224 Exp[2 Pi I/20] + -3380789500064 Exp[2 Pi I 2/20] + -6533812064448 Exp[2 Pi I 3/20] + 5397617388672 Exp[2 Pi I 5/20] + 1310874204848 Exp[2 Pi I 6/20] + -1136194675776 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (-577304557353 + -629428637269 Exp[2 Pi I/20] + 577304557353 Exp[2 Pi I 2/20] + 1258857274538 Exp[2 Pi I 3/20] + -1119940091827 Exp[2 Pi I 5/20] + -304784734736 Exp[2 Pi I 6/20] + 138917182711 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (90186566400 + 93521170960 Exp[2 Pi I/20] + -90186566400 Exp[2 Pi I 2/20] + -187042341920 Exp[2 Pi I 3/20] + 206099831840 Exp[2 Pi I 5/20] + 88511108230 Exp[2 Pi I 6/20] + 19057489920 Exp[2 Pi I 7/20]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (-15435980895 + -13393707645 Exp[2 Pi I/20] + 15435980895 Exp[2 Pi I 2/20] + 26787415290 Exp[2 Pi I 3/20] + -30210522075 Exp[2 Pi I 5/20] + -3625641120 Exp[2 Pi I 6/20] + -3423106785 Exp[2 Pi I 7/20]),
+                  "m" -> 9
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (10655576880 + 1474161225 Exp[2 Pi I/20] + -3781283715 Exp[2 Pi I 2/20] + -2012298840 Exp[2 Pi I 3/20] + 3781283715 Exp[2 Pi I 4/20] + 2550436455 Exp[2 Pi I 5/20] + -10655576880 Exp[2 Pi I 6/20] + -4024597680 Exp[2 Pi I 7/20]),
+                  "m" -> -9
+                |>,
+                <|"e" -> 24896308390 Exp[2 Pi I 2/5], "m" -> -8|>,
+                <|
+                  "e" -> (69719437392 + -2183567839 Exp[2 Pi I/20] + -25504290613 Exp[2 Pi I 2/20] + -1660128472 Exp[2 Pi I 3/20] + 25504290613 Exp[2 Pi I 4/20] + 5503824783 Exp[2 Pi I 5/20] + -69719437392 Exp[2 Pi I 6/20] + -3320256944 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-6926737584 + 75961398656 Exp[2 Pi I/20] + 12336258896 Exp[2 Pi I 2/20] + -13648803872 Exp[2 Pi I 3/20] + -12336258896 Exp[2 Pi I 4/20] + -48663790912 Exp[2 Pi I 5/20] + 6926737584 Exp[2 Pi I 6/20] + -27297607744 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (221729967760 + 684837282340 Exp[2 Pi I/20] + -32373634140 Exp[2 Pi I 2/20] + -483472537680 Exp[2 Pi I 3/20] + 32373634140 Exp[2 Pi I 4/20] + 282107793020 Exp[2 Pi I 5/20] + -221729967760 Exp[2 Pi I 6/20] + -966945075360 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (716235910040 + 98240116800 Exp[2 Pi I/20] + -71685909400 Exp[2 Pi I 2/20] + -131553205280 Exp[2 Pi I 3/20] + 71685909400 Exp[2 Pi I 4/20] + 164866293760 Exp[2 Pi I 5/20] + -716235910040 Exp[2 Pi I 6/20] + -263106410560 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (53079748176 + -563785517932 Exp[2 Pi I/20] + 15294118476 Exp[2 Pi I 2/20] + 544413482704 Exp[2 Pi I 3/20] + -15294118476 Exp[2 Pi I 4/20] + -525041447476 Exp[2 Pi I 5/20] + -53079748176 Exp[2 Pi I 6/20] + 1088826965408 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-299307976656 + -86217213056 Exp[2 Pi I/20] + 533056239664 Exp[2 Pi I 2/20] + 15491576672 Exp[2 Pi I 3/20] + -533056239664 Exp[2 Pi I 4/20] + 55234059712 Exp[2 Pi I 5/20] + 299307976656 Exp[2 Pi I 6/20] + 30983153344 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (1139862177168 + 1563263111982 Exp[2 Pi I/20] + -478542986922 Exp[2 Pi I 2/20] + -1072072322464 Exp[2 Pi I 3/20] + 478542986922 Exp[2 Pi I 4/20] + 580881532946 Exp[2 Pi I 5/20] + -1139862177168 Exp[2 Pi I 6/20] + -2144144644928 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-149290384100 + 465176712000 Exp[2 Pi I/20] + 888127683300 Exp[2 Pi I 2/20] + -622917495200 Exp[2 Pi I 3/20] + -888127683300 Exp[2 Pi I 4/20] + 780658278400 Exp[2 Pi I 5/20] + 149290384100 Exp[2 Pi I 6/20] + -1245834990400 Exp[2 Pi I 7/20]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (164241743952 + -400650615794 Exp[2 Pi I/20] + 325629586282 Exp[2 Pi I 2/20] + 89806507648 Exp[2 Pi I 3/20] + -325629586282 Exp[2 Pi I 4/20] + 221037600498 Exp[2 Pi I 5/20] + -164241743952 Exp[2 Pi I 6/20] + 179613015296 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-299307976656 + 633740957824 Exp[2 Pi I/20] + 533056239664 Exp[2 Pi I 2/20] + -113871073888 Exp[2 Pi I 3/20] + -533056239664 Exp[2 Pi I 4/20] + -405998810048 Exp[2 Pi I 5/20] + 299307976656 Exp[2 Pi I 6/20] + -227742147776 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-1059171816976 + 412362175316 Exp[2 Pi I/20] + 545258485044 Exp[2 Pi I 2/20] + -91867072752 Exp[2 Pi I 3/20] + -545258485044 Exp[2 Pi I 4/20] + -228628029812 Exp[2 Pi I 5/20] + 1059171816976 Exp[2 Pi I 6/20] + -183734145504 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-729141974120 + -121661601600 Exp[2 Pi I/20] + 148464014440 Exp[2 Pi I 2/20] + 162916883360 Exp[2 Pi I 3/20] + -148464014440 Exp[2 Pi I 4/20] + -204172165120 Exp[2 Pi I 5/20] + 729141974120 Exp[2 Pi I 6/20] + 325833766720 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-191856398160 + -452031559580 Exp[2 Pi I/20] + 222847128540 Exp[2 Pi I 2/20] + 214876315760 Exp[2 Pi I 3/20] + -222847128540 Exp[2 Pi I 4/20] + 22278928060 Exp[2 Pi I 5/20] + 191856398160 Exp[2 Pi I 6/20] + 429752631520 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-6926737584 + -164024658304 Exp[2 Pi I/20] + 12336258896 Exp[2 Pi I 2/20] + 29472079648 Exp[2 Pi I 3/20] + -12336258896 Exp[2 Pi I 4/20] + 105080499008 Exp[2 Pi I 5/20] + 6926737584 Exp[2 Pi I 6/20] + 58944159296 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (73036951488 + 5565729297 Exp[2 Pi I/20] + -28050602667 Exp[2 Pi I 2/20] + -1355322824 Exp[2 Pi I 3/20] + 28050602667 Exp[2 Pi I 4/20] + -2855083649 Exp[2 Pi I 5/20] + -73036951488 Exp[2 Pi I 6/20] + -2710645648 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (17614805850 + 6467697600 Exp[2 Pi I/20] + 18421310630 Exp[2 Pi I 2/20] + -8660884960 Exp[2 Pi I 3/20] + -18421310630 Exp[2 Pi I 4/20] + 10854072320 Exp[2 Pi I 5/20] + -17614805850 Exp[2 Pi I 6/20] + -17321769920 Exp[2 Pi I 7/20]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (2648412000 + -2438355495 Exp[2 Pi I/20] + -642919005 Exp[2 Pi I 2/20] + -77988840 Exp[2 Pi I 3/20] + 642919005 Exp[2 Pi I 4/20] + 2594333175 Exp[2 Pi I 5/20] + -2648412000 Exp[2 Pi I 6/20] + -155977680 Exp[2 Pi I 7/20]),
+                  "m" -> 9
+                |>
+              },
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "J" -> 9,
+          "corepresentation" -> "H",
+          "dim" -> 5,
+          "from" -> <|"irrep" -> "Hu", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-9 + 6 Exp[2 Pi I/60] + -3 Exp[2 Pi I 2/60] + 12 Exp[2 Pi I 5/60] + -6 Exp[2 Pi I 7/60] + 3 Exp[2 Pi I 8/60] + -6 Exp[2 Pi I 9/60] + 9 Exp[2 Pi I 10/60] + -6 Exp[2 Pi I 11/60] + 6 Exp[2 Pi I 13/60] + 6 Exp[2 Pi I 15/60]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (96 + 16 Exp[2 Pi I 2/60] + -32 Exp[2 Pi I 4/60] + 14 Exp[2 Pi I 5/60] + -32 Exp[2 Pi I 6/60] + -16 Exp[2 Pi I 8/60] + 64 Exp[2 Pi I 10/60] + 32 Exp[2 Pi I 14/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (31 + 170 Exp[2 Pi I/60] + 85 Exp[2 Pi I 2/60] + -108 Exp[2 Pi I 5/60] + -170 Exp[2 Pi I 7/60] + -85 Exp[2 Pi I 8/60] + -170 Exp[2 Pi I 9/60] + -31 Exp[2 Pi I 10/60] + -170 Exp[2 Pi I 11/60] + 170 Exp[2 Pi I 13/60] + 170 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (352 Exp[2 Pi I/60] + 96 Exp[2 Pi I 2/60] + -192 Exp[2 Pi I 4/60] + -176 Exp[2 Pi I 5/60] + -192 Exp[2 Pi I 6/60] + -352 Exp[2 Pi I 7/60] + -96 Exp[2 Pi I 8/60] + -352 Exp[2 Pi I 9/60] + -192 Exp[2 Pi I 10/60] + -352 Exp[2 Pi I 11/60] + 352 Exp[2 Pi I 13/60] + 192 Exp[2 Pi I 14/60] + 352 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-180 + 760 Exp[2 Pi I/60] + -380 Exp[2 Pi I 2/60] + -400 Exp[2 Pi I 5/60] + -760 Exp[2 Pi I 7/60] + 380 Exp[2 Pi I 8/60] + -760 Exp[2 Pi I 9/60] + 180 Exp[2 Pi I 10/60] + -760 Exp[2 Pi I 11/60] + 760 Exp[2 Pi I 13/60] + 760 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (1344 + 224 Exp[2 Pi I 2/60] + -448 Exp[2 Pi I 4/60] + -504 Exp[2 Pi I 5/60] + -448 Exp[2 Pi I 6/60] + -224 Exp[2 Pi I 8/60] + 896 Exp[2 Pi I 10/60] + 448 Exp[2 Pi I 14/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-1092 + -728 Exp[2 Pi I/60] + -364 Exp[2 Pi I 2/60] + -1456 Exp[2 Pi I 5/60] + 728 Exp[2 Pi I 7/60] + 364 Exp[2 Pi I 8/60] + 728 Exp[2 Pi I 9/60] + 1092 Exp[2 Pi I 10/60] + 728 Exp[2 Pi I 11/60] + -728 Exp[2 Pi I 13/60] + -728 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (416 Exp[2 Pi I/60] + 1248 Exp[2 Pi I 2/60] + -2496 Exp[2 Pi I 4/60] + -208 Exp[2 Pi I 5/60] + -2496 Exp[2 Pi I 6/60] + -416 Exp[2 Pi I 7/60] + -1248 Exp[2 Pi I 8/60] + -416 Exp[2 Pi I 9/60] + -2496 Exp[2 Pi I 10/60] + -416 Exp[2 Pi I 11/60] + 416 Exp[2 Pi I 13/60] + 2496 Exp[2 Pi I 14/60] + 416 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-286 + -2860 Exp[2 Pi I/60] + 1430 Exp[2 Pi I 2/60] + 3432 Exp[2 Pi I 5/60] + 2860 Exp[2 Pi I 7/60] + -1430 Exp[2 Pi I 8/60] + 2860 Exp[2 Pi I 9/60] + 286 Exp[2 Pi I 10/60] + 2860 Exp[2 Pi I 11/60] + -2860 Exp[2 Pi I 13/60] + -2860 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|"e" -> -2860 Exp[2 Pi I/12], "m" -> 0|>,
+                <|
+                  "e" -> (-286 + 2860 Exp[2 Pi I/60] + 1430 Exp[2 Pi I 2/60] + -3432 Exp[2 Pi I 5/60] + -2860 Exp[2 Pi I 7/60] + -1430 Exp[2 Pi I 8/60] + -2860 Exp[2 Pi I 9/60] + 286 Exp[2 Pi I 10/60] + -2860 Exp[2 Pi I 11/60] + 2860 Exp[2 Pi I 13/60] + 2860 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (416 Exp[2 Pi I/60] + -1248 Exp[2 Pi I 2/60] + 2496 Exp[2 Pi I 4/60] + -208 Exp[2 Pi I 5/60] + 2496 Exp[2 Pi I 6/60] + -416 Exp[2 Pi I 7/60] + 1248 Exp[2 Pi I 8/60] + -416 Exp[2 Pi I 9/60] + 2496 Exp[2 Pi I 10/60] + -416 Exp[2 Pi I 11/60] + 416 Exp[2 Pi I 13/60] + -2496 Exp[2 Pi I 14/60] + 416 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-1092 + 728 Exp[2 Pi I/60] + -364 Exp[2 Pi I 2/60] + 1456 Exp[2 Pi I 5/60] + -728 Exp[2 Pi I 7/60] + 364 Exp[2 Pi I 8/60] + -728 Exp[2 Pi I 9/60] + 1092 Exp[2 Pi I 10/60] + -728 Exp[2 Pi I 11/60] + 728 Exp[2 Pi I 13/60] + 728 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-1344 + -224 Exp[2 Pi I 2/60] + 448 Exp[2 Pi I 4/60] + -504 Exp[2 Pi I 5/60] + 448 Exp[2 Pi I 6/60] + 224 Exp[2 Pi I 8/60] + -896 Exp[2 Pi I 10/60] + -448 Exp[2 Pi I 14/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-180 + -760 Exp[2 Pi I/60] + -380 Exp[2 Pi I 2/60] + 400 Exp[2 Pi I 5/60] + 760 Exp[2 Pi I 7/60] + 380 Exp[2 Pi I 8/60] + 760 Exp[2 Pi I 9/60] + 180 Exp[2 Pi I 10/60] + 760 Exp[2 Pi I 11/60] + -760 Exp[2 Pi I 13/60] + -760 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (352 Exp[2 Pi I/60] + -96 Exp[2 Pi I 2/60] + 192 Exp[2 Pi I 4/60] + -176 Exp[2 Pi I 5/60] + 192 Exp[2 Pi I 6/60] + -352 Exp[2 Pi I 7/60] + 96 Exp[2 Pi I 8/60] + -352 Exp[2 Pi I 9/60] + 192 Exp[2 Pi I 10/60] + -352 Exp[2 Pi I 11/60] + 352 Exp[2 Pi I 13/60] + -192 Exp[2 Pi I 14/60] + 352 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (31 + -170 Exp[2 Pi I/60] + 85 Exp[2 Pi I 2/60] + 108 Exp[2 Pi I 5/60] + 170 Exp[2 Pi I 7/60] + -85 Exp[2 Pi I 8/60] + 170 Exp[2 Pi I 9/60] + -31 Exp[2 Pi I 10/60] + 170 Exp[2 Pi I 11/60] + -170 Exp[2 Pi I 13/60] + -170 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-96 + -16 Exp[2 Pi I 2/60] + 32 Exp[2 Pi I 4/60] + 14 Exp[2 Pi I 5/60] + 32 Exp[2 Pi I 6/60] + 16 Exp[2 Pi I 8/60] + -64 Exp[2 Pi I 10/60] + -32 Exp[2 Pi I 14/60]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (-9 + -6 Exp[2 Pi I/60] + -3 Exp[2 Pi I 2/60] + -12 Exp[2 Pi I 5/60] + 6 Exp[2 Pi I 7/60] + 3 Exp[2 Pi I 8/60] + 6 Exp[2 Pi I 9/60] + 9 Exp[2 Pi I 10/60] + 6 Exp[2 Pi I 11/60] + -6 Exp[2 Pi I 13/60] + -6 Exp[2 Pi I 15/60]),
+                  "m" -> 9
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-9 Exp[2 Pi I 5/60] + -3 Exp[2 Pi I 7/60] + 3 Exp[2 Pi I 13/60] + 9 Exp[2 Pi I 15/60]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (32 Exp[2 Pi I/60] + -32 Exp[2 Pi I 5/60] + -16 Exp[2 Pi I 7/60] + -32 Exp[2 Pi I 9/60] + -14 Exp[2 Pi I 10/60] + -32 Exp[2 Pi I 11/60] + 16 Exp[2 Pi I 13/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (31 Exp[2 Pi I 5/60] + 85 Exp[2 Pi I 7/60] + -85 Exp[2 Pi I 13/60] + -31 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-352 + -64 Exp[2 Pi I/60] + -352 Exp[2 Pi I 2/60] + 352 Exp[2 Pi I 4/60] + -128 Exp[2 Pi I 5/60] + 352 Exp[2 Pi I 6/60] + 32 Exp[2 Pi I 7/60] + 352 Exp[2 Pi I 8/60] + 64 Exp[2 Pi I 9/60] + 176 Exp[2 Pi I 10/60] + 64 Exp[2 Pi I 11/60] + -32 Exp[2 Pi I 13/60] + -352 Exp[2 Pi I 14/60] + -192 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-180 Exp[2 Pi I 5/60] + -380 Exp[2 Pi I 7/60] + 380 Exp[2 Pi I 13/60] + 180 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (448 Exp[2 Pi I/60] + -448 Exp[2 Pi I 5/60] + -224 Exp[2 Pi I 7/60] + -448 Exp[2 Pi I 9/60] + 504 Exp[2 Pi I 10/60] + -448 Exp[2 Pi I 11/60] + 224 Exp[2 Pi I 13/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-1092 Exp[2 Pi I 5/60] + -364 Exp[2 Pi I 7/60] + 364 Exp[2 Pi I 13/60] + 1092 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-416 + -832 Exp[2 Pi I/60] + -416 Exp[2 Pi I 2/60] + 416 Exp[2 Pi I 4/60] + -1664 Exp[2 Pi I 5/60] + 416 Exp[2 Pi I 6/60] + 416 Exp[2 Pi I 7/60] + 416 Exp[2 Pi I 8/60] + 832 Exp[2 Pi I 9/60] + 208 Exp[2 Pi I 10/60] + 832 Exp[2 Pi I 11/60] + -416 Exp[2 Pi I 13/60] + -416 Exp[2 Pi I 14/60] + -2496 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-286 Exp[2 Pi I 5/60] + 1430 Exp[2 Pi I 7/60] + -1430 Exp[2 Pi I 13/60] + 286 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|"e" -> (2860 + 2860 Exp[2 Pi I/3]), "m" -> 0|>,
+                <|
+                  "e" -> (-286 Exp[2 Pi I 5/60] + 1430 Exp[2 Pi I 7/60] + -1430 Exp[2 Pi I 13/60] + 286 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-416 + 832 Exp[2 Pi I/60] + -416 Exp[2 Pi I 2/60] + 416 Exp[2 Pi I 4/60] + 1664 Exp[2 Pi I 5/60] + 416 Exp[2 Pi I 6/60] + -416 Exp[2 Pi I 7/60] + 416 Exp[2 Pi I 8/60] + -832 Exp[2 Pi I 9/60] + 208 Exp[2 Pi I 10/60] + -832 Exp[2 Pi I 11/60] + 416 Exp[2 Pi I 13/60] + -416 Exp[2 Pi I 14/60] + 2496 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-1092 Exp[2 Pi I 5/60] + -364 Exp[2 Pi I 7/60] + 364 Exp[2 Pi I 13/60] + 1092 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-448 Exp[2 Pi I/60] + 448 Exp[2 Pi I 5/60] + 224 Exp[2 Pi I 7/60] + 448 Exp[2 Pi I 9/60] + 504 Exp[2 Pi I 10/60] + 448 Exp[2 Pi I 11/60] + -224 Exp[2 Pi I 13/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-180 Exp[2 Pi I 5/60] + -380 Exp[2 Pi I 7/60] + 380 Exp[2 Pi I 13/60] + 180 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-352 + 64 Exp[2 Pi I/60] + -352 Exp[2 Pi I 2/60] + 352 Exp[2 Pi I 4/60] + 128 Exp[2 Pi I 5/60] + 352 Exp[2 Pi I 6/60] + -32 Exp[2 Pi I 7/60] + 352 Exp[2 Pi I 8/60] + -64 Exp[2 Pi I 9/60] + 176 Exp[2 Pi I 10/60] + -64 Exp[2 Pi I 11/60] + 32 Exp[2 Pi I 13/60] + -352 Exp[2 Pi I 14/60] + 192 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (31 Exp[2 Pi I 5/60] + 85 Exp[2 Pi I 7/60] + -85 Exp[2 Pi I 13/60] + -31 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-32 Exp[2 Pi I/60] + 32 Exp[2 Pi I 5/60] + 16 Exp[2 Pi I 7/60] + 32 Exp[2 Pi I 9/60] + -14 Exp[2 Pi I 10/60] + 32 Exp[2 Pi I 11/60] + -16 Exp[2 Pi I 13/60]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (-9 Exp[2 Pi I 5/60] + -3 Exp[2 Pi I 7/60] + 3 Exp[2 Pi I 13/60] + 9 Exp[2 Pi I 15/60]),
+                  "m" -> 9
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-15 + -15 Exp[2 Pi I 3/20] + -15 Exp[2 Pi I 4/20] + 15 Exp[2 Pi I 5/20] + 15 Exp[2 Pi I 6/20] + -15 Exp[2 Pi I 7/20]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (28 Exp[2 Pi I 3/20] + -14 Exp[2 Pi I 5/20] + 28 Exp[2 Pi I 7/20]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (201 + 23 Exp[2 Pi I 3/20] + -23 Exp[2 Pi I 4/20] + 201 Exp[2 Pi I 5/20] + 23 Exp[2 Pi I 6/20] + 23 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|"e" -> -880 Exp[2 Pi I/4], "m" -> -6|>,
+                <|
+                  "e" -> (-940 + 20 Exp[2 Pi I 3/20] + 20 Exp[2 Pi I 4/20] + 940 Exp[2 Pi I 5/20] + -20 Exp[2 Pi I 6/20] + 20 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-1008 Exp[2 Pi I 3/20] + 504 Exp[2 Pi I 5/20] + -1008 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-1820 + 1820 Exp[2 Pi I 3/20] + -1820 Exp[2 Pi I 4/20] + -1820 Exp[2 Pi I 5/20] + 1820 Exp[2 Pi I 6/20] + 1820 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|"e" -> -1040 Exp[2 Pi I/4], "m" -> -2|>,
+                <|
+                  "e" -> (2574 + -2002 Exp[2 Pi I 3/20] + -2002 Exp[2 Pi I 4/20] + -2574 Exp[2 Pi I 5/20] + 2002 Exp[2 Pi I 6/20] + -2002 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-5720 Exp[2 Pi I 3/20] + 2860 Exp[2 Pi I 5/20] + -5720 Exp[2 Pi I 7/20]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (2574 + 2002 Exp[2 Pi I 3/20] + -2002 Exp[2 Pi I 4/20] + 2574 Exp[2 Pi I 5/20] + 2002 Exp[2 Pi I 6/20] + 2002 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|"e" -> -1040 Exp[2 Pi I/4], "m" -> 2|>,
+                <|
+                  "e" -> (-1820 + -1820 Exp[2 Pi I 3/20] + -1820 Exp[2 Pi I 4/20] + 1820 Exp[2 Pi I 5/20] + 1820 Exp[2 Pi I 6/20] + -1820 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-1008 Exp[2 Pi I 3/20] + 504 Exp[2 Pi I 5/20] + -1008 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-940 + -20 Exp[2 Pi I 3/20] + 20 Exp[2 Pi I 4/20] + -940 Exp[2 Pi I 5/20] + -20 Exp[2 Pi I 6/20] + -20 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|"e" -> -880 Exp[2 Pi I/4], "m" -> 6|>,
+                <|
+                  "e" -> (201 + -23 Exp[2 Pi I 3/20] + -23 Exp[2 Pi I 4/20] + -201 Exp[2 Pi I 5/20] + 23 Exp[2 Pi I 6/20] + -23 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (28 Exp[2 Pi I 3/20] + -14 Exp[2 Pi I 5/20] + 28 Exp[2 Pi I 7/20]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (-15 + 15 Exp[2 Pi I 3/20] + -15 Exp[2 Pi I 4/20] + -15 Exp[2 Pi I 5/20] + 15 Exp[2 Pi I 6/20] + 15 Exp[2 Pi I 7/20]),
+                  "m" -> 9
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (3 Exp[2 Pi I/60] + -9 Exp[2 Pi I 5/60] + -3 Exp[2 Pi I 7/60] + -3 Exp[2 Pi I 9/60] + -3 Exp[2 Pi I 11/60] + 3 Exp[2 Pi I 13/60] + 3 Exp[2 Pi I 15/60]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (14 + -16 Exp[2 Pi I/60] + -32 Exp[2 Pi I 5/60] + -16 Exp[2 Pi I 7/60] + 16 Exp[2 Pi I 9/60] + -14 Exp[2 Pi I 10/60] + 16 Exp[2 Pi I 11/60] + 16 Exp[2 Pi I 13/60] + 48 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (-85 Exp[2 Pi I/60] + 31 Exp[2 Pi I 5/60] + 85 Exp[2 Pi I 7/60] + 85 Exp[2 Pi I 9/60] + 85 Exp[2 Pi I 11/60] + -85 Exp[2 Pi I 13/60] + -85 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-176 + 32 Exp[2 Pi I/60] + -352 Exp[2 Pi I 2/60] + -128 Exp[2 Pi I 5/60] + 32 Exp[2 Pi I 7/60] + 352 Exp[2 Pi I 8/60] + -32 Exp[2 Pi I 9/60] + 176 Exp[2 Pi I 10/60] + -32 Exp[2 Pi I 11/60] + -32 Exp[2 Pi I 13/60] + 288 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (380 Exp[2 Pi I/60] + -180 Exp[2 Pi I 5/60] + -380 Exp[2 Pi I 7/60] + -380 Exp[2 Pi I 9/60] + -380 Exp[2 Pi I 11/60] + 380 Exp[2 Pi I 13/60] + 380 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-504 + -224 Exp[2 Pi I/60] + -448 Exp[2 Pi I 5/60] + -224 Exp[2 Pi I 7/60] + 224 Exp[2 Pi I 9/60] + 504 Exp[2 Pi I 10/60] + 224 Exp[2 Pi I 11/60] + 224 Exp[2 Pi I 13/60] + 672 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (364 Exp[2 Pi I/60] + -1092 Exp[2 Pi I 5/60] + -364 Exp[2 Pi I 7/60] + -364 Exp[2 Pi I 9/60] + -364 Exp[2 Pi I 11/60] + 364 Exp[2 Pi I 13/60] + 364 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-208 + 416 Exp[2 Pi I/60] + -416 Exp[2 Pi I 2/60] + -1664 Exp[2 Pi I 5/60] + 416 Exp[2 Pi I 7/60] + 416 Exp[2 Pi I 8/60] + -416 Exp[2 Pi I 9/60] + 208 Exp[2 Pi I 10/60] + -416 Exp[2 Pi I 11/60] + -416 Exp[2 Pi I 13/60] + 3744 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-1430 Exp[2 Pi I/60] + -286 Exp[2 Pi I 5/60] + 1430 Exp[2 Pi I 7/60] + 1430 Exp[2 Pi I 9/60] + 1430 Exp[2 Pi I 11/60] + -1430 Exp[2 Pi I 13/60] + -1430 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|"e" -> 2860 Exp[2 Pi I/3], "m" -> 0|>,
+                <|
+                  "e" -> (-1430 Exp[2 Pi I/60] + -286 Exp[2 Pi I 5/60] + 1430 Exp[2 Pi I 7/60] + 1430 Exp[2 Pi I 9/60] + 1430 Exp[2 Pi I 11/60] + -1430 Exp[2 Pi I 13/60] + -1430 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-208 + -416 Exp[2 Pi I/60] + -416 Exp[2 Pi I 2/60] + 1664 Exp[2 Pi I 5/60] + -416 Exp[2 Pi I 7/60] + 416 Exp[2 Pi I 8/60] + 416 Exp[2 Pi I 9/60] + 208 Exp[2 Pi I 10/60] + 416 Exp[2 Pi I 11/60] + 416 Exp[2 Pi I 13/60] + -3744 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (364 Exp[2 Pi I/60] + -1092 Exp[2 Pi I 5/60] + -364 Exp[2 Pi I 7/60] + -364 Exp[2 Pi I 9/60] + -364 Exp[2 Pi I 11/60] + 364 Exp[2 Pi I 13/60] + 364 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-504 + 224 Exp[2 Pi I/60] + 448 Exp[2 Pi I 5/60] + 224 Exp[2 Pi I 7/60] + -224 Exp[2 Pi I 9/60] + 504 Exp[2 Pi I 10/60] + -224 Exp[2 Pi I 11/60] + -224 Exp[2 Pi I 13/60] + -672 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (380 Exp[2 Pi I/60] + -180 Exp[2 Pi I 5/60] + -380 Exp[2 Pi I 7/60] + -380 Exp[2 Pi I 9/60] + -380 Exp[2 Pi I 11/60] + 380 Exp[2 Pi I 13/60] + 380 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-176 + -32 Exp[2 Pi I/60] + -352 Exp[2 Pi I 2/60] + 128 Exp[2 Pi I 5/60] + -32 Exp[2 Pi I 7/60] + 352 Exp[2 Pi I 8/60] + 32 Exp[2 Pi I 9/60] + 176 Exp[2 Pi I 10/60] + 32 Exp[2 Pi I 11/60] + 32 Exp[2 Pi I 13/60] + -288 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (-85 Exp[2 Pi I/60] + 31 Exp[2 Pi I 5/60] + 85 Exp[2 Pi I 7/60] + 85 Exp[2 Pi I 9/60] + 85 Exp[2 Pi I 11/60] + -85 Exp[2 Pi I 13/60] + -85 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (14 + 16 Exp[2 Pi I/60] + 32 Exp[2 Pi I 5/60] + 16 Exp[2 Pi I 7/60] + -16 Exp[2 Pi I 9/60] + -14 Exp[2 Pi I 10/60] + -16 Exp[2 Pi I 11/60] + -16 Exp[2 Pi I 13/60] + -48 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (3 Exp[2 Pi I/60] + -9 Exp[2 Pi I 5/60] + -3 Exp[2 Pi I 7/60] + -3 Exp[2 Pi I 9/60] + -3 Exp[2 Pi I 11/60] + 3 Exp[2 Pi I 13/60] + 3 Exp[2 Pi I 15/60]),
+                  "m" -> 9
+                |>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (3 + 3 Exp[2 Pi I 2/60] + -3 Exp[2 Pi I 4/60] + -12 Exp[2 Pi I 5/60] + -3 Exp[2 Pi I 6/60] + 6 Exp[2 Pi I 7/60] + -3 Exp[2 Pi I 8/60] + -9 Exp[2 Pi I 10/60] + -6 Exp[2 Pi I 13/60] + 3 Exp[2 Pi I 14/60] + 12 Exp[2 Pi I 15/60]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (144 + -16 Exp[2 Pi I 2/60] + -16 Exp[2 Pi I 4/60] + -14 Exp[2 Pi I 5/60] + -16 Exp[2 Pi I 6/60] + 16 Exp[2 Pi I 8/60] + -64 Exp[2 Pi I 10/60] + 16 Exp[2 Pi I 14/60] + 14 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (-85 + -85 Exp[2 Pi I 2/60] + 85 Exp[2 Pi I 4/60] + 108 Exp[2 Pi I 5/60] + 85 Exp[2 Pi I 6/60] + 170 Exp[2 Pi I 7/60] + 85 Exp[2 Pi I 8/60] + 31 Exp[2 Pi I 10/60] + -170 Exp[2 Pi I 13/60] + -85 Exp[2 Pi I 14/60] + -108 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-288 + -96 Exp[2 Pi I 2/60] + -96 Exp[2 Pi I 4/60] + 176 Exp[2 Pi I 5/60] + -96 Exp[2 Pi I 6/60] + 352 Exp[2 Pi I 7/60] + 96 Exp[2 Pi I 8/60] + 192 Exp[2 Pi I 10/60] + -352 Exp[2 Pi I 13/60] + 96 Exp[2 Pi I 14/60] + -176 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (380 + 380 Exp[2 Pi I 2/60] + -380 Exp[2 Pi I 4/60] + 400 Exp[2 Pi I 5/60] + -380 Exp[2 Pi I 6/60] + 760 Exp[2 Pi I 7/60] + -380 Exp[2 Pi I 8/60] + -180 Exp[2 Pi I 10/60] + -760 Exp[2 Pi I 13/60] + 380 Exp[2 Pi I 14/60] + -400 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (2016 + -224 Exp[2 Pi I 2/60] + -224 Exp[2 Pi I 4/60] + 504 Exp[2 Pi I 5/60] + -224 Exp[2 Pi I 6/60] + 224 Exp[2 Pi I 8/60] + -896 Exp[2 Pi I 10/60] + 224 Exp[2 Pi I 14/60] + -504 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (364 + 364 Exp[2 Pi I 2/60] + -364 Exp[2 Pi I 4/60] + 1456 Exp[2 Pi I 5/60] + -364 Exp[2 Pi I 6/60] + -728 Exp[2 Pi I 7/60] + -364 Exp[2 Pi I 8/60] + -1092 Exp[2 Pi I 10/60] + 728 Exp[2 Pi I 13/60] + 364 Exp[2 Pi I 14/60] + -1456 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-3744 + -1248 Exp[2 Pi I 2/60] + -1248 Exp[2 Pi I 4/60] + 208 Exp[2 Pi I 5/60] + -1248 Exp[2 Pi I 6/60] + 416 Exp[2 Pi I 7/60] + 1248 Exp[2 Pi I 8/60] + 2496 Exp[2 Pi I 10/60] + -416 Exp[2 Pi I 13/60] + 1248 Exp[2 Pi I 14/60] + -208 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-1430 + -1430 Exp[2 Pi I 2/60] + 1430 Exp[2 Pi I 4/60] + -3432 Exp[2 Pi I 5/60] + 1430 Exp[2 Pi I 6/60] + -2860 Exp[2 Pi I 7/60] + 1430 Exp[2 Pi I 8/60] + -286 Exp[2 Pi I 10/60] + 2860 Exp[2 Pi I 13/60] + -1430 Exp[2 Pi I 14/60] + 3432 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|"e" -> (2860 Exp[2 Pi I/12] + -2860 Exp[2 Pi I 3/12]), "m" -> 0|>,
+                <|
+                  "e" -> (-1430 + -1430 Exp[2 Pi I 2/60] + 1430 Exp[2 Pi I 4/60] + 3432 Exp[2 Pi I 5/60] + 1430 Exp[2 Pi I 6/60] + 2860 Exp[2 Pi I 7/60] + 1430 Exp[2 Pi I 8/60] + -286 Exp[2 Pi I 10/60] + -2860 Exp[2 Pi I 13/60] + -1430 Exp[2 Pi I 14/60] + -3432 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (3744 + 1248 Exp[2 Pi I 2/60] + 1248 Exp[2 Pi I 4/60] + 208 Exp[2 Pi I 5/60] + 1248 Exp[2 Pi I 6/60] + 416 Exp[2 Pi I 7/60] + -1248 Exp[2 Pi I 8/60] + -2496 Exp[2 Pi I 10/60] + -416 Exp[2 Pi I 13/60] + -1248 Exp[2 Pi I 14/60] + -208 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (364 + 364 Exp[2 Pi I 2/60] + -364 Exp[2 Pi I 4/60] + -1456 Exp[2 Pi I 5/60] + -364 Exp[2 Pi I 6/60] + 728 Exp[2 Pi I 7/60] + -364 Exp[2 Pi I 8/60] + -1092 Exp[2 Pi I 10/60] + -728 Exp[2 Pi I 13/60] + 364 Exp[2 Pi I 14/60] + 1456 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-2016 + 224 Exp[2 Pi I 2/60] + 224 Exp[2 Pi I 4/60] + 504 Exp[2 Pi I 5/60] + 224 Exp[2 Pi I 6/60] + -224 Exp[2 Pi I 8/60] + 896 Exp[2 Pi I 10/60] + -224 Exp[2 Pi I 14/60] + -504 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (380 + 380 Exp[2 Pi I 2/60] + -380 Exp[2 Pi I 4/60] + -400 Exp[2 Pi I 5/60] + -380 Exp[2 Pi I 6/60] + -760 Exp[2 Pi I 7/60] + -380 Exp[2 Pi I 8/60] + -180 Exp[2 Pi I 10/60] + 760 Exp[2 Pi I 13/60] + 380 Exp[2 Pi I 14/60] + 400 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (288 + 96 Exp[2 Pi I 2/60] + 96 Exp[2 Pi I 4/60] + 176 Exp[2 Pi I 5/60] + 96 Exp[2 Pi I 6/60] + 352 Exp[2 Pi I 7/60] + -96 Exp[2 Pi I 8/60] + -192 Exp[2 Pi I 10/60] + -352 Exp[2 Pi I 13/60] + -96 Exp[2 Pi I 14/60] + -176 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (-85 + -85 Exp[2 Pi I 2/60] + 85 Exp[2 Pi I 4/60] + -108 Exp[2 Pi I 5/60] + 85 Exp[2 Pi I 6/60] + -170 Exp[2 Pi I 7/60] + 85 Exp[2 Pi I 8/60] + 31 Exp[2 Pi I 10/60] + 170 Exp[2 Pi I 13/60] + -85 Exp[2 Pi I 14/60] + 108 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-144 + 16 Exp[2 Pi I 2/60] + 16 Exp[2 Pi I 4/60] + -14 Exp[2 Pi I 5/60] + 16 Exp[2 Pi I 6/60] + -16 Exp[2 Pi I 8/60] + 64 Exp[2 Pi I 10/60] + -16 Exp[2 Pi I 14/60] + 14 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (3 + 3 Exp[2 Pi I 2/60] + -3 Exp[2 Pi I 4/60] + 12 Exp[2 Pi I 5/60] + -3 Exp[2 Pi I 6/60] + -6 Exp[2 Pi I 7/60] + -3 Exp[2 Pi I 8/60] + -9 Exp[2 Pi I 10/60] + 6 Exp[2 Pi I 13/60] + 3 Exp[2 Pi I 14/60] + -12 Exp[2 Pi I 15/60]),
+                  "m" -> 9
+                |>
+              },
+              "mu" -> 5
+            |>
+          }
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "A1",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "A1g", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"e" -> 3, "m" -> -10|>,
+                <|"e" -> (38 + 76 Exp[2 Pi I 2/5] + 76 Exp[2 Pi I 3/5]), "m" -> -8|>,
+                <|"e" -> -57, "m" -> -6|>,
+                <|"e" -> (456 + 912 Exp[2 Pi I 2/5] + 912 Exp[2 Pi I 3/5]), "m" -> -4|>,
+                <|"e" -> -1482, "m" -> -2|>,
+                <|"e" -> (-988 + -1976 Exp[2 Pi I 2/5] + -1976 Exp[2 Pi I 3/5]), "m" -> 0|>,
+                <|"e" -> -1482, "m" -> 2|>,
+                <|"e" -> (456 + 912 Exp[2 Pi I 2/5] + 912 Exp[2 Pi I 3/5]), "m" -> 4|>,
+                <|"e" -> -57, "m" -> 6|>,
+                <|"e" -> (38 + 76 Exp[2 Pi I 2/5] + 76 Exp[2 Pi I 3/5]), "m" -> 8|>,
+                <|"e" -> 3, "m" -> 10|>
+              },
+              "mu" -> 1
+            |>
+          }
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "T1",
+          "dim" -> 3,
+          "from" -> <|"irrep" -> "T1g", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-32 Exp[2 Pi I 3/20] + 91 Exp[2 Pi I 5/20] + -32 Exp[2 Pi I 7/20]),
+                  "m" -> -9
+                |>,
+                <|"e" -> 627 Exp[2 Pi I/4], "m" -> -7|>,
+                <|"e" -> 2508 Exp[2 Pi I/4], "m" -> -5|>,
+                <|
+                  "e" -> (3648 Exp[2 Pi I 3/20] + 3420 Exp[2 Pi I 5/20] + 3648 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (7904 Exp[2 Pi I 3/20] + -14326 Exp[2 Pi I 5/20] + 7904 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (7904 Exp[2 Pi I 3/20] + -14326 Exp[2 Pi I 5/20] + 7904 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (3648 Exp[2 Pi I 3/20] + 3420 Exp[2 Pi I 5/20] + 3648 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|"e" -> 2508 Exp[2 Pi I/4], "m" -> 5|>,
+                <|"e" -> 627 Exp[2 Pi I/4], "m" -> 7|>,
+                <|
+                  "e" -> (-32 Exp[2 Pi I 3/20] + 91 Exp[2 Pi I 5/20] + -32 Exp[2 Pi I 7/20]),
+                  "m" -> 9
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (-59 + 32 Exp[2 Pi I 2/5] + 32 Exp[2 Pi I 3/5]), "m" -> -9|>,
+                <|"e" -> 627, "m" -> -7|>,
+                <|"e" -> -2508, "m" -> -5|>,
+                <|"e" -> (7068 + 3648 Exp[2 Pi I 2/5] + 3648 Exp[2 Pi I 3/5]), "m" -> -3|>,
+                <|"e" -> (6422 + -7904 Exp[2 Pi I 2/5] + -7904 Exp[2 Pi I 3/5]), "m" -> -1|>,
+                <|"e" -> (-6422 + 7904 Exp[2 Pi I 2/5] + 7904 Exp[2 Pi I 3/5]), "m" -> 1|>,
+                <|"e" -> (-7068 + -3648 Exp[2 Pi I 2/5] + -3648 Exp[2 Pi I 3/5]), "m" -> 3|>,
+                <|"e" -> 2508, "m" -> 5|>,
+                <|"e" -> -627, "m" -> 7|>,
+                <|"e" -> (59 + -32 Exp[2 Pi I 2/5] + -32 Exp[2 Pi I 3/5]), "m" -> 9|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 15 Exp[2 Pi I/4], "m" -> -10|>,
+                <|
+                  "e" -> (-304 Exp[2 Pi I 3/20] + 152 Exp[2 Pi I 5/20] + -304 Exp[2 Pi I 7/20]),
+                  "m" -> -8
+                |>,
+                <|"e" -> -171 Exp[2 Pi I/4], "m" -> -6|>,
+                <|
+                  "e" -> (-1824 Exp[2 Pi I 3/20] + 912 Exp[2 Pi I 5/20] + -1824 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|"e" -> -1482 Exp[2 Pi I/4], "m" -> -2|>,
+                <|"e" -> 1482 Exp[2 Pi I/4], "m" -> 2|>,
+                <|
+                  "e" -> (1824 Exp[2 Pi I 3/20] + -912 Exp[2 Pi I 5/20] + 1824 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|"e" -> 171 Exp[2 Pi I/4], "m" -> 6|>,
+                <|
+                  "e" -> (304 Exp[2 Pi I 3/20] + -152 Exp[2 Pi I 5/20] + 304 Exp[2 Pi I 7/20]),
+                  "m" -> 8
+                |>,
+                <|"e" -> -15 Exp[2 Pi I/4], "m" -> 10|>
+              },
+              "mu" -> 3
+            |>
+          }
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "T2",
+          "dim" -> 3,
+          "from" -> <|"irrep" -> "T2g", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (364 Exp[2 Pi I 3/20] + -577 Exp[2 Pi I 5/20] + 364 Exp[2 Pi I 7/20]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (1628 Exp[2 Pi I 3/20] + -2361 Exp[2 Pi I 5/20] + 1628 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|"e" -> 1292 Exp[2 Pi I/4], "m" -> -5|>,
+                <|
+                  "e" -> (-1632 Exp[2 Pi I 3/20] + -68 Exp[2 Pi I 5/20] + -1632 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (26520 Exp[2 Pi I 3/20] + -36686 Exp[2 Pi I 5/20] + 26520 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (26520 Exp[2 Pi I 3/20] + -36686 Exp[2 Pi I 5/20] + 26520 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-1632 Exp[2 Pi I 3/20] + -68 Exp[2 Pi I 5/20] + -1632 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|"e" -> 1292 Exp[2 Pi I/4], "m" -> 5|>,
+                <|
+                  "e" -> (1628 Exp[2 Pi I 3/20] + -2361 Exp[2 Pi I 5/20] + 1628 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (364 Exp[2 Pi I 3/20] + -577 Exp[2 Pi I 5/20] + 364 Exp[2 Pi I 7/20]),
+                  "m" -> 9
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> (471 + -748 Exp[2 Pi I 2/5] + -748 Exp[2 Pi I 3/5]), "m" -> -9|>,
+                <|"e" -> (-2095 + 3068 Exp[2 Pi I 2/5] + 3068 Exp[2 Pi I 3/5]), "m" -> -7|>,
+                <|"e" -> (-68 + 1632 Exp[2 Pi I 2/5] + 1632 Exp[2 Pi I 3/5]), "m" -> -5|>,
+                <|"e" -> 1972, "m" -> -3|>,
+                <|"e" -> (34034 + -47736 Exp[2 Pi I 2/5] + -47736 Exp[2 Pi I 3/5]), "m" -> -1|>,
+                <|"e" -> (-34034 + 47736 Exp[2 Pi I 2/5] + 47736 Exp[2 Pi I 3/5]), "m" -> 1|>,
+                <|"e" -> -1972, "m" -> 3|>,
+                <|"e" -> (68 + -1632 Exp[2 Pi I 2/5] + -1632 Exp[2 Pi I 3/5]), "m" -> 5|>,
+                <|"e" -> (2095 + -3068 Exp[2 Pi I 2/5] + -3068 Exp[2 Pi I 3/5]), "m" -> 7|>,
+                <|"e" -> (-471 + 748 Exp[2 Pi I 2/5] + 748 Exp[2 Pi I 3/5]), "m" -> 9|>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 15 Exp[2 Pi I/4], "m" -> -10|>,
+                <|
+                  "e" -> (-16 Exp[2 Pi I 3/20] + 8 Exp[2 Pi I 5/20] + -16 Exp[2 Pi I 7/20]),
+                  "m" -> -8
+                |>,
+                <|"e" -> 1717 Exp[2 Pi I/4], "m" -> -6|>,
+                <|
+                  "e" -> (2720 Exp[2 Pi I 3/20] + -1360 Exp[2 Pi I 5/20] + 2720 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|"e" -> 3094 Exp[2 Pi I/4], "m" -> -2|>,
+                <|"e" -> -3094 Exp[2 Pi I/4], "m" -> 2|>,
+                <|
+                  "e" -> (-2720 Exp[2 Pi I 3/20] + 1360 Exp[2 Pi I 5/20] + -2720 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|"e" -> -1717 Exp[2 Pi I/4], "m" -> 6|>,
+                <|
+                  "e" -> (16 Exp[2 Pi I 3/20] + -8 Exp[2 Pi I 5/20] + 16 Exp[2 Pi I 7/20]),
+                  "m" -> 8
+                |>,
+                <|"e" -> -15 Exp[2 Pi I/4], "m" -> 10|>
+              },
+              "mu" -> 3
+            |>
+          }
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "G",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "Gg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (10 + -5 Exp[2 Pi I 2/20] + 10 Exp[2 Pi I 3/20] + 10 Exp[2 Pi I 4/20] + -10 Exp[2 Pi I 5/20] + 5 Exp[2 Pi I 7/20]),
+                  "m" -> -10
+                |>,
+                <|
+                  "e" -> (-10 + -38 Exp[2 Pi I/20] + 40 Exp[2 Pi I 2/20] + -14 Exp[2 Pi I 3/20] + -10 Exp[2 Pi I 4/20] + -24 Exp[2 Pi I 5/20] + 12 Exp[2 Pi I 7/20]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (16 Exp[2 Pi I/20] + 110 Exp[2 Pi I 2/20] + -32 Exp[2 Pi I 3/20] + 48 Exp[2 Pi I 5/20] + -24 Exp[2 Pi I 7/20]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (378 + -438 Exp[2 Pi I/20] + -264 Exp[2 Pi I 2/20] + -30 Exp[2 Pi I 3/20] + 378 Exp[2 Pi I 4/20] + -408 Exp[2 Pi I 5/20] + 204 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-190 + 95 Exp[2 Pi I 2/20] + -946 Exp[2 Pi I 3/20] + -190 Exp[2 Pi I 4/20] + 946 Exp[2 Pi I 5/20] + -473 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (568 + 904 Exp[2 Pi I/20] + -704 Exp[2 Pi I 2/20] + 168 Exp[2 Pi I 3/20] + 568 Exp[2 Pi I 4/20] + 736 Exp[2 Pi I 5/20] + -368 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (864 Exp[2 Pi I/20] + 1320 Exp[2 Pi I 2/20] + -1728 Exp[2 Pi I 3/20] + 2592 Exp[2 Pi I 5/20] + -1296 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-3224 + 1832 Exp[2 Pi I/20] + -128 Exp[2 Pi I 2/20] + -696 Exp[2 Pi I 3/20] + -3224 Exp[2 Pi I 4/20] + 2528 Exp[2 Pi I 5/20] + -1264 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-4940 + 2470 Exp[2 Pi I 2/20] + 1508 Exp[2 Pi I 3/20] + -4940 Exp[2 Pi I 4/20] + -1508 Exp[2 Pi I 5/20] + 754 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (1716 + 2860 Exp[2 Pi I/20] + -2288 Exp[2 Pi I 2/20] + 572 Exp[2 Pi I 3/20] + 1716 Exp[2 Pi I 4/20] + 2288 Exp[2 Pi I 5/20] + -1144 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|"e" -> 2860 Exp[2 Pi I 3/5], "m" -> 0|>,
+                <|
+                  "e" -> (-1716 + 2860 Exp[2 Pi I/20] + 2288 Exp[2 Pi I 2/20] + 572 Exp[2 Pi I 3/20] + -1716 Exp[2 Pi I 4/20] + 2288 Exp[2 Pi I 5/20] + -1144 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-4940 + 2470 Exp[2 Pi I 2/20] + -1508 Exp[2 Pi I 3/20] + -4940 Exp[2 Pi I 4/20] + 1508 Exp[2 Pi I 5/20] + -754 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (3224 + 1832 Exp[2 Pi I/20] + 128 Exp[2 Pi I 2/20] + -696 Exp[2 Pi I 3/20] + 3224 Exp[2 Pi I 4/20] + 2528 Exp[2 Pi I 5/20] + -1264 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-864 Exp[2 Pi I/20] + 1320 Exp[2 Pi I 2/20] + 1728 Exp[2 Pi I 3/20] + -2592 Exp[2 Pi I 5/20] + 1296 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-568 + 904 Exp[2 Pi I/20] + 704 Exp[2 Pi I 2/20] + 168 Exp[2 Pi I 3/20] + -568 Exp[2 Pi I 4/20] + 736 Exp[2 Pi I 5/20] + -368 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-190 + 95 Exp[2 Pi I 2/20] + 946 Exp[2 Pi I 3/20] + -190 Exp[2 Pi I 4/20] + -946 Exp[2 Pi I 5/20] + 473 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (-378 + -438 Exp[2 Pi I/20] + 264 Exp[2 Pi I 2/20] + -30 Exp[2 Pi I 3/20] + -378 Exp[2 Pi I 4/20] + -408 Exp[2 Pi I 5/20] + 204 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-16 Exp[2 Pi I/20] + 110 Exp[2 Pi I 2/20] + 32 Exp[2 Pi I 3/20] + -48 Exp[2 Pi I 5/20] + 24 Exp[2 Pi I 7/20]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (10 + -38 Exp[2 Pi I/20] + -40 Exp[2 Pi I 2/20] + -14 Exp[2 Pi I 3/20] + 10 Exp[2 Pi I 4/20] + -24 Exp[2 Pi I 5/20] + 12 Exp[2 Pi I 7/20]),
+                  "m" -> 9
+                |>,
+                <|
+                  "e" -> (10 + -5 Exp[2 Pi I 2/20] + -10 Exp[2 Pi I 3/20] + 10 Exp[2 Pi I 4/20] + 10 Exp[2 Pi I 5/20] + -5 Exp[2 Pi I 7/20]),
+                  "m" -> 10
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-5 Exp[2 Pi I/20] + -10 Exp[2 Pi I 2/20] + -5 Exp[2 Pi I 3/20] + 5 Exp[2 Pi I 4/20] + -5 Exp[2 Pi I 5/20] + -10 Exp[2 Pi I 6/20] + -5 Exp[2 Pi I 7/20]),
+                  "m" -> -10
+                |>,
+                <|
+                  "e" -> (-16 Exp[2 Pi I/20] + -10 Exp[2 Pi I 2/20] + 2 Exp[2 Pi I 3/20] + 40 Exp[2 Pi I 4/20] + 2 Exp[2 Pi I 5/20] + -10 Exp[2 Pi I 6/20] + -16 Exp[2 Pi I 7/20]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (-8 Exp[2 Pi I/20] + -24 Exp[2 Pi I 3/20] + -110 Exp[2 Pi I 4/20] + -24 Exp[2 Pi I 5/20] + -8 Exp[2 Pi I 7/20]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (144 Exp[2 Pi I/20] + 378 Exp[2 Pi I 2/20] + -174 Exp[2 Pi I 3/20] + -264 Exp[2 Pi I 4/20] + -174 Exp[2 Pi I 5/20] + 378 Exp[2 Pi I 6/20] + 144 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (473 Exp[2 Pi I/20] + 190 Exp[2 Pi I 2/20] + 473 Exp[2 Pi I 3/20] + -95 Exp[2 Pi I 4/20] + 473 Exp[2 Pi I 5/20] + 190 Exp[2 Pi I 6/20] + 473 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-32 Exp[2 Pi I/20] + 568 Exp[2 Pi I 2/20] + 200 Exp[2 Pi I 3/20] + -704 Exp[2 Pi I 4/20] + 200 Exp[2 Pi I 5/20] + 568 Exp[2 Pi I 6/20] + -32 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-432 Exp[2 Pi I/20] + -1296 Exp[2 Pi I 3/20] + -1320 Exp[2 Pi I 4/20] + -1296 Exp[2 Pi I 5/20] + -432 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-2656 Exp[2 Pi I/20] + -3224 Exp[2 Pi I 2/20] + 1960 Exp[2 Pi I 3/20] + -128 Exp[2 Pi I 4/20] + 1960 Exp[2 Pi I 5/20] + -3224 Exp[2 Pi I 6/20] + -2656 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-754 Exp[2 Pi I/20] + 4940 Exp[2 Pi I 2/20] + -754 Exp[2 Pi I 3/20] + -2470 Exp[2 Pi I 4/20] + -754 Exp[2 Pi I 5/20] + 4940 Exp[2 Pi I 6/20] + -754 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (1716 Exp[2 Pi I 2/20] + 572 Exp[2 Pi I 3/20] + -2288 Exp[2 Pi I 4/20] + 572 Exp[2 Pi I 5/20] + 1716 Exp[2 Pi I 6/20]),
+                  "m" -> -1
+                |>,
+                <|"e" -> 2860 Exp[2 Pi I/5], "m" -> 0|>,
+                <|
+                  "e" -> (-1716 Exp[2 Pi I 2/20] + 572 Exp[2 Pi I 3/20] + 2288 Exp[2 Pi I 4/20] + 572 Exp[2 Pi I 5/20] + -1716 Exp[2 Pi I 6/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (754 Exp[2 Pi I/20] + 4940 Exp[2 Pi I 2/20] + 754 Exp[2 Pi I 3/20] + -2470 Exp[2 Pi I 4/20] + 754 Exp[2 Pi I 5/20] + 4940 Exp[2 Pi I 6/20] + 754 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-2656 Exp[2 Pi I/20] + 3224 Exp[2 Pi I 2/20] + 1960 Exp[2 Pi I 3/20] + 128 Exp[2 Pi I 4/20] + 1960 Exp[2 Pi I 5/20] + 3224 Exp[2 Pi I 6/20] + -2656 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (432 Exp[2 Pi I/20] + 1296 Exp[2 Pi I 3/20] + -1320 Exp[2 Pi I 4/20] + 1296 Exp[2 Pi I 5/20] + 432 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-32 Exp[2 Pi I/20] + -568 Exp[2 Pi I 2/20] + 200 Exp[2 Pi I 3/20] + 704 Exp[2 Pi I 4/20] + 200 Exp[2 Pi I 5/20] + -568 Exp[2 Pi I 6/20] + -32 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-473 Exp[2 Pi I/20] + 190 Exp[2 Pi I 2/20] + -473 Exp[2 Pi I 3/20] + -95 Exp[2 Pi I 4/20] + -473 Exp[2 Pi I 5/20] + 190 Exp[2 Pi I 6/20] + -473 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (144 Exp[2 Pi I/20] + -378 Exp[2 Pi I 2/20] + -174 Exp[2 Pi I 3/20] + 264 Exp[2 Pi I 4/20] + -174 Exp[2 Pi I 5/20] + -378 Exp[2 Pi I 6/20] + 144 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (8 Exp[2 Pi I/20] + 24 Exp[2 Pi I 3/20] + -110 Exp[2 Pi I 4/20] + 24 Exp[2 Pi I 5/20] + 8 Exp[2 Pi I 7/20]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (-16 Exp[2 Pi I/20] + 10 Exp[2 Pi I 2/20] + 2 Exp[2 Pi I 3/20] + -40 Exp[2 Pi I 4/20] + 2 Exp[2 Pi I 5/20] + 10 Exp[2 Pi I 6/20] + -16 Exp[2 Pi I 7/20]),
+                  "m" -> 9
+                |>,
+                <|
+                  "e" -> (5 Exp[2 Pi I/20] + -10 Exp[2 Pi I 2/20] + 5 Exp[2 Pi I 3/20] + 5 Exp[2 Pi I 4/20] + 5 Exp[2 Pi I 5/20] + -10 Exp[2 Pi I 6/20] + 5 Exp[2 Pi I 7/20]),
+                  "m" -> 10
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-10 + 5 Exp[2 Pi I/20] + 10 Exp[2 Pi I 2/20] + -10 Exp[2 Pi I 3/20] + 5 Exp[2 Pi I 6/20] + -10 Exp[2 Pi I 7/20]),
+                  "m" -> -10
+                |>,
+                <|
+                  "e" -> (-10 + 16 Exp[2 Pi I/20] + 10 Exp[2 Pi I 2/20] + -32 Exp[2 Pi I 3/20] + 18 Exp[2 Pi I 5/20] + -30 Exp[2 Pi I 6/20] + -14 Exp[2 Pi I 7/20]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (8 Exp[2 Pi I/20] + -16 Exp[2 Pi I 3/20] + -16 Exp[2 Pi I 5/20] + 110 Exp[2 Pi I 6/20] + -32 Exp[2 Pi I 7/20]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (378 + -144 Exp[2 Pi I/20] + -378 Exp[2 Pi I 2/20] + 288 Exp[2 Pi I 3/20] + -318 Exp[2 Pi I 5/20] + -114 Exp[2 Pi I 6/20] + -30 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (190 + -473 Exp[2 Pi I/20] + -190 Exp[2 Pi I 2/20] + 946 Exp[2 Pi I 3/20] + -95 Exp[2 Pi I 6/20] + 946 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (568 + 32 Exp[2 Pi I/20] + -568 Exp[2 Pi I 2/20] + -64 Exp[2 Pi I 3/20] + 232 Exp[2 Pi I 5/20] + 136 Exp[2 Pi I 6/20] + 168 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (432 Exp[2 Pi I/20] + -864 Exp[2 Pi I 3/20] + -864 Exp[2 Pi I 5/20] + 1320 Exp[2 Pi I 6/20] + -1728 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-3224 + 2656 Exp[2 Pi I/20] + 3224 Exp[2 Pi I 2/20] + -5312 Exp[2 Pi I 3/20] + 4616 Exp[2 Pi I 5/20] + 3352 Exp[2 Pi I 6/20] + -696 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (4940 + 754 Exp[2 Pi I/20] + -4940 Exp[2 Pi I 2/20] + -1508 Exp[2 Pi I 3/20] + -2470 Exp[2 Pi I 6/20] + -1508 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (1716 + -1716 Exp[2 Pi I 2/20] + 572 Exp[2 Pi I 5/20] + 572 Exp[2 Pi I 6/20] + 572 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-2860 + -2860 Exp[2 Pi I/5] + -2860 Exp[2 Pi I 2/5] + -2860 Exp[2 Pi I 3/5]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-1716 + 1716 Exp[2 Pi I 2/20] + 572 Exp[2 Pi I 5/20] + -572 Exp[2 Pi I 6/20] + 572 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (4940 + -754 Exp[2 Pi I/20] + -4940 Exp[2 Pi I 2/20] + 1508 Exp[2 Pi I 3/20] + -2470 Exp[2 Pi I 6/20] + 1508 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (3224 + 2656 Exp[2 Pi I/20] + -3224 Exp[2 Pi I 2/20] + -5312 Exp[2 Pi I 3/20] + 4616 Exp[2 Pi I 5/20] + -3352 Exp[2 Pi I 6/20] + -696 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-432 Exp[2 Pi I/20] + 864 Exp[2 Pi I 3/20] + 864 Exp[2 Pi I 5/20] + 1320 Exp[2 Pi I 6/20] + 1728 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-568 + 32 Exp[2 Pi I/20] + 568 Exp[2 Pi I 2/20] + -64 Exp[2 Pi I 3/20] + 232 Exp[2 Pi I 5/20] + -136 Exp[2 Pi I 6/20] + 168 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (190 + 473 Exp[2 Pi I/20] + -190 Exp[2 Pi I 2/20] + -946 Exp[2 Pi I 3/20] + -95 Exp[2 Pi I 6/20] + -946 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (-378 + -144 Exp[2 Pi I/20] + 378 Exp[2 Pi I 2/20] + 288 Exp[2 Pi I 3/20] + -318 Exp[2 Pi I 5/20] + 114 Exp[2 Pi I 6/20] + -30 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-8 Exp[2 Pi I/20] + 16 Exp[2 Pi I 3/20] + 16 Exp[2 Pi I 5/20] + 110 Exp[2 Pi I 6/20] + 32 Exp[2 Pi I 7/20]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (10 + 16 Exp[2 Pi I/20] + -10 Exp[2 Pi I 2/20] + -32 Exp[2 Pi I 3/20] + 18 Exp[2 Pi I 5/20] + 30 Exp[2 Pi I 6/20] + -14 Exp[2 Pi I 7/20]),
+                  "m" -> 9
+                |>,
+                <|
+                  "e" -> (-10 + -5 Exp[2 Pi I/20] + 10 Exp[2 Pi I 2/20] + 10 Exp[2 Pi I 3/20] + 5 Exp[2 Pi I 6/20] + 10 Exp[2 Pi I 7/20]),
+                  "m" -> 10
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (5 + 5 Exp[2 Pi I 2/20] + 5 Exp[2 Pi I 3/20] + -5 Exp[2 Pi I 4/20] + -10 Exp[2 Pi I 5/20] + -5 Exp[2 Pi I 6/20] + 10 Exp[2 Pi I 7/20]),
+                  "m" -> -10
+                |>,
+                <|
+                  "e" -> (30 + 38 Exp[2 Pi I/20] + -40 Exp[2 Pi I 2/20] + -26 Exp[2 Pi I 3/20] + 40 Exp[2 Pi I 4/20] + 14 Exp[2 Pi I 5/20] + -30 Exp[2 Pi I 6/20] + -52 Exp[2 Pi I 7/20]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (110 + -16 Exp[2 Pi I/20] + -110 Exp[2 Pi I 2/20] + -8 Exp[2 Pi I 3/20] + 110 Exp[2 Pi I 4/20] + 32 Exp[2 Pi I 5/20] + -110 Exp[2 Pi I 6/20] + -16 Exp[2 Pi I 7/20]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (114 + 438 Exp[2 Pi I/20] + 264 Exp[2 Pi I 2/20] + -234 Exp[2 Pi I 3/20] + -264 Exp[2 Pi I 4/20] + 30 Exp[2 Pi I 5/20] + -114 Exp[2 Pi I 6/20] + -468 Exp[2 Pi I 7/20]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-95 + -95 Exp[2 Pi I 2/20] + -473 Exp[2 Pi I 3/20] + 95 Exp[2 Pi I 4/20] + 946 Exp[2 Pi I 5/20] + 95 Exp[2 Pi I 6/20] + -946 Exp[2 Pi I 7/20]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-136 + -904 Exp[2 Pi I/20] + 704 Exp[2 Pi I 2/20] + 536 Exp[2 Pi I 3/20] + -704 Exp[2 Pi I 4/20] + -168 Exp[2 Pi I 5/20] + 136 Exp[2 Pi I 6/20] + 1072 Exp[2 Pi I 7/20]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (1320 + -864 Exp[2 Pi I/20] + -1320 Exp[2 Pi I 2/20] + -432 Exp[2 Pi I 3/20] + 1320 Exp[2 Pi I 4/20] + 1728 Exp[2 Pi I 5/20] + -1320 Exp[2 Pi I 6/20] + -864 Exp[2 Pi I 7/20]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-3352 + -1832 Exp[2 Pi I/20] + 128 Exp[2 Pi I 2/20] + 568 Exp[2 Pi I 3/20] + -128 Exp[2 Pi I 4/20] + 696 Exp[2 Pi I 5/20] + 3352 Exp[2 Pi I 6/20] + 1136 Exp[2 Pi I 7/20]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-2470 + -2470 Exp[2 Pi I 2/20] + 754 Exp[2 Pi I 3/20] + 2470 Exp[2 Pi I 4/20] + -1508 Exp[2 Pi I 5/20] + 2470 Exp[2 Pi I 6/20] + 1508 Exp[2 Pi I 7/20]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-572 + -2860 Exp[2 Pi I/20] + 2288 Exp[2 Pi I 2/20] + 1716 Exp[2 Pi I 3/20] + -2288 Exp[2 Pi I 4/20] + -572 Exp[2 Pi I 5/20] + 572 Exp[2 Pi I 6/20] + 3432 Exp[2 Pi I 7/20]),
+                  "m" -> -1
+                |>,
+                <|"e" -> 2860 Exp[2 Pi I 2/5], "m" -> 0|>,
+                <|
+                  "e" -> (572 + -2860 Exp[2 Pi I/20] + -2288 Exp[2 Pi I 2/20] + 1716 Exp[2 Pi I 3/20] + 2288 Exp[2 Pi I 4/20] + -572 Exp[2 Pi I 5/20] + -572 Exp[2 Pi I 6/20] + 3432 Exp[2 Pi I 7/20]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-2470 + -2470 Exp[2 Pi I 2/20] + -754 Exp[2 Pi I 3/20] + 2470 Exp[2 Pi I 4/20] + 1508 Exp[2 Pi I 5/20] + 2470 Exp[2 Pi I 6/20] + -1508 Exp[2 Pi I 7/20]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (3352 + -1832 Exp[2 Pi I/20] + -128 Exp[2 Pi I 2/20] + 568 Exp[2 Pi I 3/20] + 128 Exp[2 Pi I 4/20] + 696 Exp[2 Pi I 5/20] + -3352 Exp[2 Pi I 6/20] + 1136 Exp[2 Pi I 7/20]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (1320 + 864 Exp[2 Pi I/20] + -1320 Exp[2 Pi I 2/20] + 432 Exp[2 Pi I 3/20] + 1320 Exp[2 Pi I 4/20] + -1728 Exp[2 Pi I 5/20] + -1320 Exp[2 Pi I 6/20] + 864 Exp[2 Pi I 7/20]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (136 + -904 Exp[2 Pi I/20] + -704 Exp[2 Pi I 2/20] + 536 Exp[2 Pi I 3/20] + 704 Exp[2 Pi I 4/20] + -168 Exp[2 Pi I 5/20] + -136 Exp[2 Pi I 6/20] + 1072 Exp[2 Pi I 7/20]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-95 + -95 Exp[2 Pi I 2/20] + 473 Exp[2 Pi I 3/20] + 95 Exp[2 Pi I 4/20] + -946 Exp[2 Pi I 5/20] + 95 Exp[2 Pi I 6/20] + 946 Exp[2 Pi I 7/20]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (-114 + 438 Exp[2 Pi I/20] + -264 Exp[2 Pi I 2/20] + -234 Exp[2 Pi I 3/20] + 264 Exp[2 Pi I 4/20] + 30 Exp[2 Pi I 5/20] + 114 Exp[2 Pi I 6/20] + -468 Exp[2 Pi I 7/20]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (110 + 16 Exp[2 Pi I/20] + -110 Exp[2 Pi I 2/20] + 8 Exp[2 Pi I 3/20] + 110 Exp[2 Pi I 4/20] + -32 Exp[2 Pi I 5/20] + -110 Exp[2 Pi I 6/20] + 16 Exp[2 Pi I 7/20]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (-30 + 38 Exp[2 Pi I/20] + 40 Exp[2 Pi I 2/20] + -26 Exp[2 Pi I 3/20] + -40 Exp[2 Pi I 4/20] + 14 Exp[2 Pi I 5/20] + 30 Exp[2 Pi I 6/20] + -52 Exp[2 Pi I 7/20]),
+                  "m" -> 9
+                |>,
+                <|
+                  "e" -> (5 + 5 Exp[2 Pi I 2/20] + -5 Exp[2 Pi I 3/20] + -5 Exp[2 Pi I 4/20] + 10 Exp[2 Pi I 5/20] + -5 Exp[2 Pi I 6/20] + -10 Exp[2 Pi I 7/20]),
+                  "m" -> 10
+                |>
+              },
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "H",
+          "dim" -> 5,
+          "from" -> <|"irrep" -> "Hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-260 + -376 Exp[2 Pi I/60] + -205 Exp[2 Pi I 2/60] + 410 Exp[2 Pi I 4/60] + 718 Exp[2 Pi I 5/60] + 410 Exp[2 Pi I 6/60] + 376 Exp[2 Pi I 7/60] + 205 Exp[2 Pi I 8/60] + 376 Exp[2 Pi I 9/60] + 150 Exp[2 Pi I 10/60] + 376 Exp[2 Pi I 11/60] + -376 Exp[2 Pi I 13/60] + -410 Exp[2 Pi I 14/60] + -376 Exp[2 Pi I 15/60]),
+                  "m" -> -10
+                |>,
+                <|"e" -> -1600 Exp[2 Pi I/4], "m" -> -9|>,
+                <|
+                  "e" -> (100 + -840 Exp[2 Pi I/60] + -1550 Exp[2 Pi I 2/60] + 3100 Exp[2 Pi I 4/60] + 8780 Exp[2 Pi I 5/60] + 3100 Exp[2 Pi I 6/60] + 840 Exp[2 Pi I 7/60] + 1550 Exp[2 Pi I 8/60] + 840 Exp[2 Pi I 9/60] + 3200 Exp[2 Pi I 10/60] + 840 Exp[2 Pi I 11/60] + -840 Exp[2 Pi I 13/60] + -3100 Exp[2 Pi I 14/60] + -840 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (-4800 + 3840 Exp[2 Pi I/60] + 10560 Exp[2 Pi I 5/60] + -3840 Exp[2 Pi I 9/60] + -2880 Exp[2 Pi I 10/60] + -3840 Exp[2 Pi I 11/60] + -8640 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (13100 + 31400 Exp[2 Pi I/60] + 2455 Exp[2 Pi I 2/60] + -4910 Exp[2 Pi I 4/60] + -26170 Exp[2 Pi I 5/60] + -4910 Exp[2 Pi I 6/60] + -31400 Exp[2 Pi I 7/60] + -2455 Exp[2 Pi I 8/60] + -31400 Exp[2 Pi I 9/60] + 8190 Exp[2 Pi I 10/60] + -31400 Exp[2 Pi I 11/60] + 31400 Exp[2 Pi I 13/60] + 4910 Exp[2 Pi I 14/60] + 31400 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (33344 + -5376 Exp[2 Pi I 2/60] + 14336 Exp[2 Pi I 4/60] + -9856 Exp[2 Pi I 5/60] + 14336 Exp[2 Pi I 6/60] + -19712 Exp[2 Pi I 7/60] + 5376 Exp[2 Pi I 8/60] + 74688 Exp[2 Pi I 10/60] + 19712 Exp[2 Pi I 13/60] + -14336 Exp[2 Pi I 14/60] + 42496 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-4560 + 63840 Exp[2 Pi I/60] + 11160 Exp[2 Pi I 2/60] + -22320 Exp[2 Pi I 4/60] + -120240 Exp[2 Pi I 5/60] + -22320 Exp[2 Pi I 6/60] + -63840 Exp[2 Pi I 7/60] + -11160 Exp[2 Pi I 8/60] + -63840 Exp[2 Pi I 9/60] + -26880 Exp[2 Pi I 10/60] + -63840 Exp[2 Pi I 11/60] + 63840 Exp[2 Pi I 13/60] + 22320 Exp[2 Pi I 14/60] + 63840 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-30400 + 44800 Exp[2 Pi I/60] + 32000 Exp[2 Pi I 2/60] + -51200 Exp[2 Pi I 4/60] + 28800 Exp[2 Pi I 5/60] + -51200 Exp[2 Pi I 6/60] + -32000 Exp[2 Pi I 8/60] + -44800 Exp[2 Pi I 9/60] + -59200 Exp[2 Pi I 10/60] + -44800 Exp[2 Pi I 11/60] + 51200 Exp[2 Pi I 14/60] + -6400 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-100040 + -109360 Exp[2 Pi I/60] + -18890 Exp[2 Pi I 2/60] + 37780 Exp[2 Pi I 4/60] + 237500 Exp[2 Pi I 5/60] + 37780 Exp[2 Pi I 6/60] + 109360 Exp[2 Pi I 7/60] + 18890 Exp[2 Pi I 8/60] + 109360 Exp[2 Pi I 9/60] + -62260 Exp[2 Pi I 10/60] + 109360 Exp[2 Pi I 11/60] + -109360 Exp[2 Pi I 13/60] + -37780 Exp[2 Pi I 14/60] + -109360 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (96320 + 84480 Exp[2 Pi I 2/60] + -225280 Exp[2 Pi I 4/60] + -31360 Exp[2 Pi I 5/60] + -225280 Exp[2 Pi I 6/60] + -62720 Exp[2 Pi I 7/60] + -84480 Exp[2 Pi I 8/60] + -139840 Exp[2 Pi I 10/60] + 62720 Exp[2 Pi I 13/60] + 225280 Exp[2 Pi I 14/60] + 42880 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (57816 + 186384 Exp[2 Pi I/60] + -3476 Exp[2 Pi I 2/60] + 6952 Exp[2 Pi I 4/60] + 131208 Exp[2 Pi I 5/60] + 6952 Exp[2 Pi I 6/60] + -186384 Exp[2 Pi I 7/60] + 3476 Exp[2 Pi I 8/60] + -186384 Exp[2 Pi I 9/60] + 64768 Exp[2 Pi I 10/60] + -186384 Exp[2 Pi I 11/60] + 186384 Exp[2 Pi I 13/60] + -6952 Exp[2 Pi I 14/60] + 186384 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (85440 + 62720 Exp[2 Pi I/60] + 140800 Exp[2 Pi I 2/60] + -225280 Exp[2 Pi I 4/60] + 11520 Exp[2 Pi I 5/60] + -225280 Exp[2 Pi I 6/60] + -140800 Exp[2 Pi I 8/60] + -62720 Exp[2 Pi I 9/60] + -128960 Exp[2 Pi I 10/60] + -62720 Exp[2 Pi I 11/60] + 225280 Exp[2 Pi I 14/60] + 19840 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-3080 + -113840 Exp[2 Pi I/60] + -27850 Exp[2 Pi I 2/60] + 55700 Exp[2 Pi I 4/60] + 184540 Exp[2 Pi I 5/60] + 55700 Exp[2 Pi I 6/60] + 113840 Exp[2 Pi I 7/60] + 27850 Exp[2 Pi I 8/60] + 113840 Exp[2 Pi I 9/60] + 52620 Exp[2 Pi I 10/60] + 113840 Exp[2 Pi I 11/60] + -113840 Exp[2 Pi I 13/60] + -55700 Exp[2 Pi I 14/60] + -113840 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-8000 + 19200 Exp[2 Pi I 2/60] + -51200 Exp[2 Pi I 4/60] + -22400 Exp[2 Pi I 5/60] + -51200 Exp[2 Pi I 6/60] + -44800 Exp[2 Pi I 7/60] + -19200 Exp[2 Pi I 8/60] + -81600 Exp[2 Pi I 10/60] + 44800 Exp[2 Pi I 13/60] + 51200 Exp[2 Pi I 14/60] + 51200 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (49200 + 65760 Exp[2 Pi I/60] + 7320 Exp[2 Pi I 2/60] + -14640 Exp[2 Pi I 4/60] + -91440 Exp[2 Pi I 5/60] + -14640 Exp[2 Pi I 6/60] + -65760 Exp[2 Pi I 7/60] + -7320 Exp[2 Pi I 8/60] + -65760 Exp[2 Pi I 9/60] + 34560 Exp[2 Pi I 10/60] + -65760 Exp[2 Pi I 11/60] + 65760 Exp[2 Pi I 13/60] + 14640 Exp[2 Pi I 14/60] + 65760 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (60352 + 19712 Exp[2 Pi I/60] + -8960 Exp[2 Pi I 2/60] + 14336 Exp[2 Pi I 4/60] + 32640 Exp[2 Pi I 5/60] + 14336 Exp[2 Pi I 6/60] + 8960 Exp[2 Pi I 8/60] + -19712 Exp[2 Pi I 9/60] + 47680 Exp[2 Pi I 10/60] + -19712 Exp[2 Pi I 11/60] + -14336 Exp[2 Pi I 14/60] + -22784 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (14540 + 32680 Exp[2 Pi I/60] + 5015 Exp[2 Pi I 2/60] + -10030 Exp[2 Pi I 4/60] + -25610 Exp[2 Pi I 5/60] + -10030 Exp[2 Pi I 6/60] + -32680 Exp[2 Pi I 7/60] + -5015 Exp[2 Pi I 8/60] + -32680 Exp[2 Pi I 9/60] + 4510 Exp[2 Pi I 10/60] + -32680 Exp[2 Pi I 11/60] + 32680 Exp[2 Pi I 13/60] + 10030 Exp[2 Pi I 14/60] + 32680 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (-2880 + -1920 Exp[2 Pi I 5/60] + -3840 Exp[2 Pi I 7/60] + -4800 Exp[2 Pi I 10/60] + 3840 Exp[2 Pi I 13/60] + 12480 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-1180 + -1800 Exp[2 Pi I/60] + 370 Exp[2 Pi I 2/60] + -740 Exp[2 Pi I 4/60] + 7180 Exp[2 Pi I 5/60] + -740 Exp[2 Pi I 6/60] + 1800 Exp[2 Pi I 7/60] + -370 Exp[2 Pi I 8/60] + 1800 Exp[2 Pi I 9/60] + -1920 Exp[2 Pi I 10/60] + 1800 Exp[2 Pi I 11/60] + -1800 Exp[2 Pi I 13/60] + 740 Exp[2 Pi I 14/60] + -1800 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>,
+                <|"e" -> (-1600 Exp[2 Pi I/12] + 1600 Exp[2 Pi I 3/12]), "m" -> 9|>,
+                <|
+                  "e" -> (-36 + -248 Exp[2 Pi I/60] + 51 Exp[2 Pi I 2/60] + -102 Exp[2 Pi I 4/60] + 734 Exp[2 Pi I 5/60] + -102 Exp[2 Pi I 6/60] + 248 Exp[2 Pi I 7/60] + -51 Exp[2 Pi I 8/60] + 248 Exp[2 Pi I 9/60] + -138 Exp[2 Pi I 10/60] + 248 Exp[2 Pi I 11/60] + -248 Exp[2 Pi I 13/60] + 102 Exp[2 Pi I 14/60] + -248 Exp[2 Pi I 15/60]),
+                  "m" -> 10
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (411 + 536 Exp[2 Pi I/60] + 411 Exp[2 Pi I 2/60] + -411 Exp[2 Pi I 4/60] + -34 Exp[2 Pi I 5/60] + -411 Exp[2 Pi I 6/60] + -268 Exp[2 Pi I 7/60] + -411 Exp[2 Pi I 8/60] + -536 Exp[2 Pi I 9/60] + -288 Exp[2 Pi I 10/60] + -536 Exp[2 Pi I 11/60] + 268 Exp[2 Pi I 13/60] + 411 Exp[2 Pi I 14/60] + 502 Exp[2 Pi I 15/60]),
+                  "m" -> -10
+                |>,
+                <|"e" -> (2400 Exp[2 Pi I/12] + -2400 Exp[2 Pi I 3/12]), "m" -> -9|>,
+                <|
+                  "e" -> (1850 + -6560 Exp[2 Pi I/60] + 1850 Exp[2 Pi I 2/60] + -1850 Exp[2 Pi I 4/60] + 1660 Exp[2 Pi I 5/60] + -1850 Exp[2 Pi I 6/60] + 3280 Exp[2 Pi I 7/60] + -1850 Exp[2 Pi I 8/60] + 6560 Exp[2 Pi I 9/60] + -9260 Exp[2 Pi I 10/60] + 6560 Exp[2 Pi I 11/60] + -3280 Exp[2 Pi I 13/60] + 1850 Exp[2 Pi I 14/60] + -4900 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (-1920 + 18720 Exp[2 Pi I 5/60] + 5760 Exp[2 Pi I 7/60] + 960 Exp[2 Pi I 10/60] + -5760 Exp[2 Pi I 13/60] + -18720 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-3105 + -7240 Exp[2 Pi I/60] + -3105 Exp[2 Pi I 2/60] + 3105 Exp[2 Pi I 4/60] + 31990 Exp[2 Pi I 5/60] + 3105 Exp[2 Pi I 6/60] + 3620 Exp[2 Pi I 7/60] + 3105 Exp[2 Pi I 8/60] + 7240 Exp[2 Pi I 9/60] + 2880 Exp[2 Pi I 10/60] + 7240 Exp[2 Pi I 11/60] + -3620 Exp[2 Pi I 13/60] + -3105 Exp[2 Pi I 14/60] + 24750 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-28800 + 1792 Exp[2 Pi I 2/60] + 1792 Exp[2 Pi I 4/60] + -63744 Exp[2 Pi I 5/60] + 1792 Exp[2 Pi I 6/60] + -29568 Exp[2 Pi I 7/60] + -1792 Exp[2 Pi I 8/60] + 13504 Exp[2 Pi I 10/60] + 29568 Exp[2 Pi I 13/60] + -1792 Exp[2 Pi I 14/60] + 63744 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (25080 + 119040 Exp[2 Pi I/60] + 25080 Exp[2 Pi I 2/60] + -25080 Exp[2 Pi I 4/60] + -73200 Exp[2 Pi I 5/60] + -25080 Exp[2 Pi I 6/60] + -59520 Exp[2 Pi I 7/60] + -25080 Exp[2 Pi I 8/60] + -119040 Exp[2 Pi I 9/60] + 109680 Exp[2 Pi I 10/60] + -119040 Exp[2 Pi I 11/60] + 59520 Exp[2 Pi I 13/60] + 25080 Exp[2 Pi I 14/60] + 45840 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-28800 + 6400 Exp[2 Pi I 2/60] + 6400 Exp[2 Pi I 4/60] + 76800 Exp[2 Pi I 5/60] + 6400 Exp[2 Pi I 6/60] + 67200 Exp[2 Pi I 7/60] + -6400 Exp[2 Pi I 8/60] + 11200 Exp[2 Pi I 10/60] + -67200 Exp[2 Pi I 13/60] + -6400 Exp[2 Pi I 14/60] + -76800 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (390 + 108080 Exp[2 Pi I/60] + 390 Exp[2 Pi I 2/60] + -390 Exp[2 Pi I 4/60] + -68900 Exp[2 Pi I 5/60] + -390 Exp[2 Pi I 6/60] + -54040 Exp[2 Pi I 7/60] + -390 Exp[2 Pi I 8/60] + -108080 Exp[2 Pi I 9/60] + 200640 Exp[2 Pi I 10/60] + -108080 Exp[2 Pi I 11/60] + 54040 Exp[2 Pi I 13/60] + 390 Exp[2 Pi I 14/60] + 39180 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (39040 + -28160 Exp[2 Pi I 2/60] + -28160 Exp[2 Pi I 4/60] + -64320 Exp[2 Pi I 5/60] + -28160 Exp[2 Pi I 6/60] + -94080 Exp[2 Pi I 7/60] + 28160 Exp[2 Pi I 8/60] + -5440 Exp[2 Pi I 10/60] + 94080 Exp[2 Pi I 13/60] + 28160 Exp[2 Pi I 14/60] + 64320 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (58652 + 96448 Exp[2 Pi I/60] + 58652 Exp[2 Pi I 2/60] + -58652 Exp[2 Pi I 4/60] + -201432 Exp[2 Pi I 5/60] + -58652 Exp[2 Pi I 6/60] + -48224 Exp[2 Pi I 7/60] + -58652 Exp[2 Pi I 8/60] + -96448 Exp[2 Pi I 9/60] + -41096 Exp[2 Pi I 10/60] + -96448 Exp[2 Pi I 11/60] + 48224 Exp[2 Pi I 13/60] + 58652 Exp[2 Pi I 14/60] + -104984 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-39040 + 28160 Exp[2 Pi I 2/60] + 28160 Exp[2 Pi I 4/60] + 64320 Exp[2 Pi I 5/60] + 28160 Exp[2 Pi I 6/60] + 94080 Exp[2 Pi I 7/60] + -28160 Exp[2 Pi I 8/60] + 5440 Exp[2 Pi I 10/60] + -94080 Exp[2 Pi I 13/60] + -28160 Exp[2 Pi I 14/60] + -64320 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (27270 + 117040 Exp[2 Pi I/60] + 27270 Exp[2 Pi I 2/60] + -27270 Exp[2 Pi I 4/60] + -15940 Exp[2 Pi I 5/60] + -27270 Exp[2 Pi I 6/60] + -58520 Exp[2 Pi I 7/60] + -27270 Exp[2 Pi I 8/60] + -117040 Exp[2 Pi I 9/60] + -144000 Exp[2 Pi I 10/60] + -117040 Exp[2 Pi I 11/60] + 58520 Exp[2 Pi I 13/60] + 27270 Exp[2 Pi I 14/60] + 101100 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (28800 + -6400 Exp[2 Pi I 2/60] + -6400 Exp[2 Pi I 4/60] + -76800 Exp[2 Pi I 5/60] + -6400 Exp[2 Pi I 6/60] + -67200 Exp[2 Pi I 7/60] + 6400 Exp[2 Pi I 8/60] + -11200 Exp[2 Pi I 10/60] + 67200 Exp[2 Pi I 13/60] + 6400 Exp[2 Pi I 14/60] + 76800 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (36600 + 115200 Exp[2 Pi I/60] + 36600 Exp[2 Pi I 2/60] + -36600 Exp[2 Pi I 4/60] + -102000 Exp[2 Pi I 5/60] + -36600 Exp[2 Pi I 6/60] + -57600 Exp[2 Pi I 7/60] + -36600 Exp[2 Pi I 8/60] + -115200 Exp[2 Pi I 9/60] + -74640 Exp[2 Pi I 10/60] + -115200 Exp[2 Pi I 11/60] + 57600 Exp[2 Pi I 13/60] + 36600 Exp[2 Pi I 14/60] + 13200 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (28800 + -1792 Exp[2 Pi I 2/60] + -1792 Exp[2 Pi I 4/60] + 63744 Exp[2 Pi I 5/60] + -1792 Exp[2 Pi I 6/60] + 29568 Exp[2 Pi I 7/60] + 1792 Exp[2 Pi I 8/60] + -13504 Exp[2 Pi I 10/60] + -29568 Exp[2 Pi I 13/60] + 1792 Exp[2 Pi I 14/60] + -63744 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-10785 + -9800 Exp[2 Pi I/60] + -10785 Exp[2 Pi I 2/60] + 10785 Exp[2 Pi I 4/60] + 31430 Exp[2 Pi I 5/60] + 10785 Exp[2 Pi I 6/60] + 4900 Exp[2 Pi I 7/60] + 10785 Exp[2 Pi I 8/60] + 9800 Exp[2 Pi I 9/60] + 13920 Exp[2 Pi I 10/60] + 9800 Exp[2 Pi I 11/60] + -4900 Exp[2 Pi I 13/60] + -10785 Exp[2 Pi I 14/60] + 21630 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (1920 + -18720 Exp[2 Pi I 5/60] + -5760 Exp[2 Pi I 7/60] + -960 Exp[2 Pi I 10/60] + 5760 Exp[2 Pi I 13/60] + 18720 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-3910 + -4640 Exp[2 Pi I/60] + -3910 Exp[2 Pi I 2/60] + 3910 Exp[2 Pi I 4/60] + 3260 Exp[2 Pi I 5/60] + 3910 Exp[2 Pi I 6/60] + 2320 Exp[2 Pi I 7/60] + 3910 Exp[2 Pi I 8/60] + 4640 Exp[2 Pi I 9/60] + 6100 Exp[2 Pi I 10/60] + 4640 Exp[2 Pi I 11/60] + -2320 Exp[2 Pi I 13/60] + -3910 Exp[2 Pi I 14/60] + -1380 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>,
+                <|"e" -> (-2400 Exp[2 Pi I/12] + 2400 Exp[2 Pi I 3/12]), "m" -> 9|>,
+                <|
+                  "e" -> (-357 + 280 Exp[2 Pi I/60] + -357 Exp[2 Pi I 2/60] + 357 Exp[2 Pi I 4/60] + -50 Exp[2 Pi I 5/60] + 357 Exp[2 Pi I 6/60] + -140 Exp[2 Pi I 7/60] + 357 Exp[2 Pi I 8/60] + -280 Exp[2 Pi I 9/60] + 576 Exp[2 Pi I 10/60] + -280 Exp[2 Pi I 11/60] + 140 Exp[2 Pi I 13/60] + -357 Exp[2 Pi I 14/60] + 230 Exp[2 Pi I 15/60]),
+                  "m" -> 10
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"e" -> 719 Exp[2 Pi I/4], "m" -> -10|>,
+                <|
+                  "e" -> (165220 + -86640 Exp[2 Pi I/60] + 32320 Exp[2 Pi I 2/60] + -113120 Exp[2 Pi I 4/60] + -71640 Exp[2 Pi I 5/60] + -113120 Exp[2 Pi I 6/60] + 115520 Exp[2 Pi I 7/60] + -32320 Exp[2 Pi I 8/60] + 86640 Exp[2 Pi I 9/60] + 20840 Exp[2 Pi I 10/60] + 86640 Exp[2 Pi I 11/60] + -115520 Exp[2 Pi I 13/60] + 113120 Exp[2 Pi I 14/60] + -68730 Exp[2 Pi I 15/60]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (-3240 + 4988 Exp[2 Pi I/60] + -16640 Exp[2 Pi I 2/60] + 8320 Exp[2 Pi I 4/60] + 8320 Exp[2 Pi I 6/60] + 16640 Exp[2 Pi I 8/60] + -4988 Exp[2 Pi I 9/60] + -10160 Exp[2 Pi I 10/60] + -4988 Exp[2 Pi I 11/60] + -8320 Exp[2 Pi I 14/60] + 18224 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (632124 + 236232 Exp[2 Pi I/60] + -579360 Exp[2 Pi I 2/60] + -153168 Exp[2 Pi I 4/60] + -331560 Exp[2 Pi I 5/60] + -153168 Exp[2 Pi I 6/60] + 529440 Exp[2 Pi I 7/60] + 579360 Exp[2 Pi I 8/60] + -236232 Exp[2 Pi I 9/60] + -362040 Exp[2 Pi I 10/60] + -236232 Exp[2 Pi I 11/60] + -529440 Exp[2 Pi I 13/60] + 153168 Exp[2 Pi I 14/60] + 718086 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-13840 + 62920 Exp[2 Pi I/60] + -73920 Exp[2 Pi I 2/60] + 36960 Exp[2 Pi I 4/60] + 36960 Exp[2 Pi I 6/60] + 73920 Exp[2 Pi I 8/60] + -62920 Exp[2 Pi I 9/60] + -46240 Exp[2 Pi I 10/60] + -62920 Exp[2 Pi I 11/60] + -36960 Exp[2 Pi I 14/60] + 110325 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (1310584 + -2289016 Exp[2 Pi I/60] + 2463840 Exp[2 Pi I 2/60] + -1806064 Exp[2 Pi I 4/60] + -368800 Exp[2 Pi I 5/60] + -1806064 Exp[2 Pi I 6/60] + 566880 Exp[2 Pi I 7/60] + -2463840 Exp[2 Pi I 8/60] + 2289016 Exp[2 Pi I 9/60] + 1527040 Exp[2 Pi I 10/60] + 2289016 Exp[2 Pi I 11/60] + -566880 Exp[2 Pi I 13/60] + 1806064 Exp[2 Pi I 14/60] + -3450160 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (524880 + -2188536 Exp[2 Pi I/60] + 2695680 Exp[2 Pi I 2/60] + -1347840 Exp[2 Pi I 4/60] + -1347840 Exp[2 Pi I 6/60] + -2695680 Exp[2 Pi I 8/60] + 2188536 Exp[2 Pi I 9/60] + 1645920 Exp[2 Pi I 10/60] + 2188536 Exp[2 Pi I 11/60] + 1347840 Exp[2 Pi I 14/60] + -3642528 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-263080 + 3034360 Exp[2 Pi I/60] + -3706080 Exp[2 Pi I 2/60] + 1658480 Exp[2 Pi I 4/60] + -158560 Exp[2 Pi I 5/60] + 1658480 Exp[2 Pi I 6/60] + 211680 Exp[2 Pi I 7/60] + 3706080 Exp[2 Pi I 8/60] + -3034360 Exp[2 Pi I 9/60] + -2292160 Exp[2 Pi I 10/60] + -3034360 Exp[2 Pi I 11/60] + -211680 Exp[2 Pi I 13/60] + -1658480 Exp[2 Pi I 14/60] + 5193440 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (1813040 + -8242520 Exp[2 Pi I/60] + 9683520 Exp[2 Pi I 2/60] + -4841760 Exp[2 Pi I 4/60] + -4841760 Exp[2 Pi I 6/60] + -9683520 Exp[2 Pi I 8/60] + 8242520 Exp[2 Pi I 9/60] + 6057440 Exp[2 Pi I 10/60] + 8242520 Exp[2 Pi I 11/60] + 4841760 Exp[2 Pi I 14/60] + -13535850 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (156352 + -1636056 Exp[2 Pi I/60] + 1789280 Exp[2 Pi I 2/60] + -860944 Exp[2 Pi I 4/60] + -49680 Exp[2 Pi I 5/60] + -860944 Exp[2 Pi I 6/60] + 58720 Exp[2 Pi I 7/60] + -1789280 Exp[2 Pi I 8/60] + 1636056 Exp[2 Pi I 9/60] + 1106320 Exp[2 Pi I 10/60] + 1636056 Exp[2 Pi I 11/60] + -58720 Exp[2 Pi I 13/60] + 860944 Exp[2 Pi I 14/60] + -2275508 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (526608 + -1577336 Exp[2 Pi I/60] + 1789280 Exp[2 Pi I 2/60] + -928336 Exp[2 Pi I 4/60] + 49680 Exp[2 Pi I 5/60] + -928336 Exp[2 Pi I 6/60] + -58720 Exp[2 Pi I 7/60] + -1789280 Exp[2 Pi I 8/60] + 1577336 Exp[2 Pi I 9/60] + 1106320 Exp[2 Pi I 10/60] + 1577336 Exp[2 Pi I 11/60] + 58720 Exp[2 Pi I 13/60] + 928336 Exp[2 Pi I 14/60] + -2266468 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-1813040 + 8242520 Exp[2 Pi I/60] + -9683520 Exp[2 Pi I 2/60] + 4841760 Exp[2 Pi I 4/60] + 4841760 Exp[2 Pi I 6/60] + 9683520 Exp[2 Pi I 8/60] + -8242520 Exp[2 Pi I 9/60] + -6057440 Exp[2 Pi I 10/60] + -8242520 Exp[2 Pi I 11/60] + -4841760 Exp[2 Pi I 14/60] + 13535850 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-1150840 + 3246040 Exp[2 Pi I/60] + -3706080 Exp[2 Pi I 2/60] + 2047600 Exp[2 Pi I 4/60] + 158560 Exp[2 Pi I 5/60] + 2047600 Exp[2 Pi I 6/60] + -211680 Exp[2 Pi I 7/60] + 3706080 Exp[2 Pi I 8/60] + -3246040 Exp[2 Pi I 9/60] + -2292160 Exp[2 Pi I 10/60] + -3246040 Exp[2 Pi I 11/60] + 211680 Exp[2 Pi I 13/60] + -2047600 Exp[2 Pi I 14/60] + 5246560 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-524880 + 2188536 Exp[2 Pi I/60] + -2695680 Exp[2 Pi I 2/60] + 1347840 Exp[2 Pi I 4/60] + 1347840 Exp[2 Pi I 6/60] + 2695680 Exp[2 Pi I 8/60] + -2188536 Exp[2 Pi I 9/60] + -1645920 Exp[2 Pi I 10/60] + -2188536 Exp[2 Pi I 11/60] + -1347840 Exp[2 Pi I 14/60] + 3642528 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-373784 + -1722136 Exp[2 Pi I/60] + 2463840 Exp[2 Pi I 2/60] + -657776 Exp[2 Pi I 4/60] + 368800 Exp[2 Pi I 5/60] + -657776 Exp[2 Pi I 6/60] + -566880 Exp[2 Pi I 7/60] + -2463840 Exp[2 Pi I 8/60] + 1722136 Exp[2 Pi I 9/60] + 1527040 Exp[2 Pi I 10/60] + 1722136 Exp[2 Pi I 11/60] + 566880 Exp[2 Pi I 13/60] + 657776 Exp[2 Pi I 14/60] + -3252080 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (13840 + -62920 Exp[2 Pi I/60] + 73920 Exp[2 Pi I 2/60] + -36960 Exp[2 Pi I 4/60] + -36960 Exp[2 Pi I 6/60] + -73920 Exp[2 Pi I 8/60] + 62920 Exp[2 Pi I 9/60] + 46240 Exp[2 Pi I 10/60] + 62920 Exp[2 Pi I 11/60] + 36960 Exp[2 Pi I 14/60] + -110325 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (-849444 + 765672 Exp[2 Pi I/60] + -579360 Exp[2 Pi I 2/60] + 732528 Exp[2 Pi I 4/60] + 331560 Exp[2 Pi I 5/60] + 732528 Exp[2 Pi I 6/60] + -529440 Exp[2 Pi I 7/60] + 579360 Exp[2 Pi I 8/60] + -765672 Exp[2 Pi I 9/60] + -362040 Exp[2 Pi I 10/60] + -765672 Exp[2 Pi I 11/60] + 529440 Exp[2 Pi I 13/60] + -732528 Exp[2 Pi I 14/60] + 915966 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (3240 + -4988 Exp[2 Pi I/60] + 16640 Exp[2 Pi I 2/60] + -8320 Exp[2 Pi I 4/60] + -8320 Exp[2 Pi I 6/60] + -16640 Exp[2 Pi I 8/60] + 4988 Exp[2 Pi I 9/60] + 10160 Exp[2 Pi I 10/60] + 4988 Exp[2 Pi I 11/60] + 8320 Exp[2 Pi I 14/60] + -18224 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (-153740 + 28880 Exp[2 Pi I/60] + 32320 Exp[2 Pi I 2/60] + 80800 Exp[2 Pi I 4/60] + 71640 Exp[2 Pi I 5/60] + 80800 Exp[2 Pi I 6/60] + -115520 Exp[2 Pi I 7/60] + -32320 Exp[2 Pi I 8/60] + -28880 Exp[2 Pi I 9/60] + 20840 Exp[2 Pi I 10/60] + -28880 Exp[2 Pi I 11/60] + 115520 Exp[2 Pi I 13/60] + -80800 Exp[2 Pi I 14/60] + -24850 Exp[2 Pi I 15/60]),
+                  "m" -> 9
+                |>,
+                <|"e" -> -719 Exp[2 Pi I/4], "m" -> 10|>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (576 + -140 Exp[2 Pi I/60] + 357 Exp[2 Pi I 2/60] + -50 Exp[2 Pi I 5/60] + -140 Exp[2 Pi I 7/60] + -357 Exp[2 Pi I 8/60] + 140 Exp[2 Pi I 9/60] + -576 Exp[2 Pi I 10/60] + 140 Exp[2 Pi I 11/60] + 140 Exp[2 Pi I 13/60] + -40 Exp[2 Pi I 15/60]),
+                  "m" -> -10
+                |>,
+                <|"e" -> 2400 Exp[2 Pi I/12], "m" -> -9|>,
+                <|
+                  "e" -> (6100 + 2320 Exp[2 Pi I/60] + 3910 Exp[2 Pi I 2/60] + 3260 Exp[2 Pi I 5/60] + 2320 Exp[2 Pi I 7/60] + -3910 Exp[2 Pi I 8/60] + -2320 Exp[2 Pi I 9/60] + -6100 Exp[2 Pi I 10/60] + -2320 Exp[2 Pi I 11/60] + -2320 Exp[2 Pi I 13/60] + -4200 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (-960 + -5760 Exp[2 Pi I/60] + 18720 Exp[2 Pi I 5/60] + 5760 Exp[2 Pi I 7/60] + 5760 Exp[2 Pi I 9/60] + -960 Exp[2 Pi I 10/60] + 5760 Exp[2 Pi I 11/60] + -5760 Exp[2 Pi I 13/60] + -5760 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (13920 + 4900 Exp[2 Pi I/60] + 10785 Exp[2 Pi I 2/60] + 31430 Exp[2 Pi I 5/60] + 4900 Exp[2 Pi I 7/60] + -10785 Exp[2 Pi I 8/60] + -4900 Exp[2 Pi I 9/60] + -13920 Exp[2 Pi I 10/60] + -4900 Exp[2 Pi I 11/60] + -4900 Exp[2 Pi I 13/60] + -57960 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-17088 + 29568 Exp[2 Pi I/60] + -1792 Exp[2 Pi I 2/60] + 3584 Exp[2 Pi I 4/60] + -63744 Exp[2 Pi I 5/60] + 3584 Exp[2 Pi I 6/60] + -29568 Exp[2 Pi I 7/60] + 1792 Exp[2 Pi I 8/60] + -29568 Exp[2 Pi I 9/60] + -13504 Exp[2 Pi I 10/60] + -29568 Exp[2 Pi I 11/60] + 29568 Exp[2 Pi I 13/60] + -3584 Exp[2 Pi I 14/60] + 29568 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-74640 + -57600 Exp[2 Pi I/60] + -36600 Exp[2 Pi I 2/60] + -102000 Exp[2 Pi I 5/60] + -57600 Exp[2 Pi I 7/60] + 36600 Exp[2 Pi I 8/60] + 57600 Exp[2 Pi I 9/60] + 74640 Exp[2 Pi I 10/60] + 57600 Exp[2 Pi I 11/60] + 57600 Exp[2 Pi I 13/60] + 146400 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-24000 + -67200 Exp[2 Pi I/60] + -6400 Exp[2 Pi I 2/60] + 12800 Exp[2 Pi I 4/60] + 76800 Exp[2 Pi I 5/60] + 12800 Exp[2 Pi I 6/60] + 67200 Exp[2 Pi I 7/60] + 6400 Exp[2 Pi I 8/60] + 67200 Exp[2 Pi I 9/60] + -11200 Exp[2 Pi I 10/60] + 67200 Exp[2 Pi I 11/60] + -67200 Exp[2 Pi I 13/60] + -12800 Exp[2 Pi I 14/60] + -67200 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (-144000 + -58520 Exp[2 Pi I/60] + -27270 Exp[2 Pi I 2/60] + -15940 Exp[2 Pi I 5/60] + -58520 Exp[2 Pi I 7/60] + 27270 Exp[2 Pi I 8/60] + 58520 Exp[2 Pi I 9/60] + 144000 Exp[2 Pi I 10/60] + 58520 Exp[2 Pi I 11/60] + 58520 Exp[2 Pi I 13/60] + -26640 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (61760 + 94080 Exp[2 Pi I/60] + 28160 Exp[2 Pi I 2/60] + -56320 Exp[2 Pi I 4/60] + -64320 Exp[2 Pi I 5/60] + -56320 Exp[2 Pi I 6/60] + -94080 Exp[2 Pi I 7/60] + -28160 Exp[2 Pi I 8/60] + -94080 Exp[2 Pi I 9/60] + 5440 Exp[2 Pi I 10/60] + -94080 Exp[2 Pi I 11/60] + 94080 Exp[2 Pi I 13/60] + 56320 Exp[2 Pi I 14/60] + 94080 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-41096 + -48224 Exp[2 Pi I/60] + -58652 Exp[2 Pi I 2/60] + -201432 Exp[2 Pi I 5/60] + -48224 Exp[2 Pi I 7/60] + 58652 Exp[2 Pi I 8/60] + 48224 Exp[2 Pi I 9/60] + 41096 Exp[2 Pi I 10/60] + 48224 Exp[2 Pi I 11/60] + 48224 Exp[2 Pi I 13/60] + 354640 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (-61760 + -94080 Exp[2 Pi I/60] + -28160 Exp[2 Pi I 2/60] + 56320 Exp[2 Pi I 4/60] + 64320 Exp[2 Pi I 5/60] + 56320 Exp[2 Pi I 6/60] + 94080 Exp[2 Pi I 7/60] + 28160 Exp[2 Pi I 8/60] + 94080 Exp[2 Pi I 9/60] + -5440 Exp[2 Pi I 10/60] + 94080 Exp[2 Pi I 11/60] + -94080 Exp[2 Pi I 13/60] + -56320 Exp[2 Pi I 14/60] + -94080 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (200640 + -54040 Exp[2 Pi I/60] + -390 Exp[2 Pi I 2/60] + -68900 Exp[2 Pi I 5/60] + -54040 Exp[2 Pi I 7/60] + 390 Exp[2 Pi I 8/60] + 54040 Exp[2 Pi I 9/60] + -200640 Exp[2 Pi I 10/60] + 54040 Exp[2 Pi I 11/60] + 54040 Exp[2 Pi I 13/60] + 83760 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (24000 + 67200 Exp[2 Pi I/60] + 6400 Exp[2 Pi I 2/60] + -12800 Exp[2 Pi I 4/60] + -76800 Exp[2 Pi I 5/60] + -12800 Exp[2 Pi I 6/60] + -67200 Exp[2 Pi I 7/60] + -6400 Exp[2 Pi I 8/60] + -67200 Exp[2 Pi I 9/60] + 11200 Exp[2 Pi I 10/60] + -67200 Exp[2 Pi I 11/60] + 67200 Exp[2 Pi I 13/60] + 12800 Exp[2 Pi I 14/60] + 67200 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (109680 + -59520 Exp[2 Pi I/60] + -25080 Exp[2 Pi I 2/60] + -73200 Exp[2 Pi I 5/60] + -59520 Exp[2 Pi I 7/60] + 25080 Exp[2 Pi I 8/60] + 59520 Exp[2 Pi I 9/60] + -109680 Exp[2 Pi I 10/60] + 59520 Exp[2 Pi I 11/60] + 59520 Exp[2 Pi I 13/60] + 86880 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (17088 + -29568 Exp[2 Pi I/60] + 1792 Exp[2 Pi I 2/60] + -3584 Exp[2 Pi I 4/60] + 63744 Exp[2 Pi I 5/60] + -3584 Exp[2 Pi I 6/60] + 29568 Exp[2 Pi I 7/60] + -1792 Exp[2 Pi I 8/60] + 29568 Exp[2 Pi I 9/60] + 13504 Exp[2 Pi I 10/60] + 29568 Exp[2 Pi I 11/60] + -29568 Exp[2 Pi I 13/60] + 3584 Exp[2 Pi I 14/60] + -29568 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (2880 + 3620 Exp[2 Pi I/60] + 3105 Exp[2 Pi I 2/60] + 31990 Exp[2 Pi I 5/60] + 3620 Exp[2 Pi I 7/60] + -3105 Exp[2 Pi I 8/60] + -3620 Exp[2 Pi I 9/60] + -2880 Exp[2 Pi I 10/60] + -3620 Exp[2 Pi I 11/60] + -3620 Exp[2 Pi I 13/60] + -60360 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (960 + 5760 Exp[2 Pi I/60] + -18720 Exp[2 Pi I 5/60] + -5760 Exp[2 Pi I 7/60] + -5760 Exp[2 Pi I 9/60] + 960 Exp[2 Pi I 10/60] + -5760 Exp[2 Pi I 11/60] + 5760 Exp[2 Pi I 13/60] + 5760 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-9260 + 3280 Exp[2 Pi I/60] + -1850 Exp[2 Pi I 2/60] + 1660 Exp[2 Pi I 5/60] + 3280 Exp[2 Pi I 7/60] + 1850 Exp[2 Pi I 8/60] + -3280 Exp[2 Pi I 9/60] + 9260 Exp[2 Pi I 10/60] + -3280 Exp[2 Pi I 11/60] + -3280 Exp[2 Pi I 13/60] + -40 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>,
+                <|"e" -> -2400 Exp[2 Pi I/12], "m" -> 9|>,
+                <|
+                  "e" -> (-288 + -268 Exp[2 Pi I/60] + -411 Exp[2 Pi I 2/60] + -34 Exp[2 Pi I 5/60] + -268 Exp[2 Pi I 7/60] + 411 Exp[2 Pi I 8/60] + 268 Exp[2 Pi I 9/60] + 288 Exp[2 Pi I 10/60] + 268 Exp[2 Pi I 11/60] + 268 Exp[2 Pi I 13/60] + -200 Exp[2 Pi I 15/60]),
+                  "m" -> 10
+                |>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-225 + -51 Exp[2 Pi I 2/60] + -51 Exp[2 Pi I 4/60] + 734 Exp[2 Pi I 5/60] + -51 Exp[2 Pi I 6/60] + 248 Exp[2 Pi I 7/60] + 51 Exp[2 Pi I 8/60] + 138 Exp[2 Pi I 10/60] + -248 Exp[2 Pi I 13/60] + 51 Exp[2 Pi I 14/60] + -734 Exp[2 Pi I 15/60]),
+                  "m" -> -10
+                |>,
+                <|"e" -> 1600 Exp[2 Pi I/12], "m" -> -9|>,
+                <|
+                  "e" -> (-3470 + -370 Exp[2 Pi I 2/60] + -370 Exp[2 Pi I 4/60] + 7180 Exp[2 Pi I 5/60] + -370 Exp[2 Pi I 6/60] + 1800 Exp[2 Pi I 7/60] + 370 Exp[2 Pi I 8/60] + 1920 Exp[2 Pi I 10/60] + -1800 Exp[2 Pi I 13/60] + 370 Exp[2 Pi I 14/60] + -7180 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (7680 + -3840 Exp[2 Pi I/60] + 1920 Exp[2 Pi I 5/60] + 3840 Exp[2 Pi I 7/60] + 3840 Exp[2 Pi I 9/60] + -4800 Exp[2 Pi I 10/60] + 3840 Exp[2 Pi I 11/60] + -3840 Exp[2 Pi I 13/60] + 6720 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (14035 + -5015 Exp[2 Pi I 2/60] + -5015 Exp[2 Pi I 4/60] + -25610 Exp[2 Pi I 5/60] + -5015 Exp[2 Pi I 6/60] + -32680 Exp[2 Pi I 7/60] + 5015 Exp[2 Pi I 8/60] + -4510 Exp[2 Pi I 10/60] + 32680 Exp[2 Pi I 13/60] + 5015 Exp[2 Pi I 14/60] + 25610 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-116992 + 19712 Exp[2 Pi I/60] + -8960 Exp[2 Pi I 2/60] + -5376 Exp[2 Pi I 4/60] + -32640 Exp[2 Pi I 5/60] + -5376 Exp[2 Pi I 6/60] + 8960 Exp[2 Pi I 8/60] + -19712 Exp[2 Pi I 9/60] + 47680 Exp[2 Pi I 10/60] + -19712 Exp[2 Pi I 11/60] + 5376 Exp[2 Pi I 14/60] + 9856 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (76440 + -7320 Exp[2 Pi I 2/60] + -7320 Exp[2 Pi I 4/60] + -91440 Exp[2 Pi I 5/60] + -7320 Exp[2 Pi I 6/60] + -65760 Exp[2 Pi I 7/60] + 7320 Exp[2 Pi I 8/60] + -34560 Exp[2 Pi I 10/60] + 65760 Exp[2 Pi I 13/60] + 7320 Exp[2 Pi I 14/60] + 91440 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (108800 + -44800 Exp[2 Pi I/60] + 19200 Exp[2 Pi I 2/60] + 32000 Exp[2 Pi I 4/60] + 22400 Exp[2 Pi I 5/60] + 32000 Exp[2 Pi I 6/60] + 44800 Exp[2 Pi I 7/60] + -19200 Exp[2 Pi I 8/60] + 44800 Exp[2 Pi I 9/60] + -81600 Exp[2 Pi I 10/60] + 44800 Exp[2 Pi I 11/60] + -44800 Exp[2 Pi I 13/60] + -32000 Exp[2 Pi I 14/60] + -16000 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (77390 + 27850 Exp[2 Pi I 2/60] + 27850 Exp[2 Pi I 4/60] + 184540 Exp[2 Pi I 5/60] + 27850 Exp[2 Pi I 6/60] + 113840 Exp[2 Pi I 7/60] + -27850 Exp[2 Pi I 8/60] + -52620 Exp[2 Pi I 10/60] + -113840 Exp[2 Pi I 13/60] + -27850 Exp[2 Pi I 14/60] + -184540 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (184320 + 62720 Exp[2 Pi I/60] + 140800 Exp[2 Pi I 2/60] + 84480 Exp[2 Pi I 4/60] + -11520 Exp[2 Pi I 5/60] + 84480 Exp[2 Pi I 6/60] + -140800 Exp[2 Pi I 8/60] + -62720 Exp[2 Pi I 9/60] + -128960 Exp[2 Pi I 10/60] + -62720 Exp[2 Pi I 11/60] + -84480 Exp[2 Pi I 14/60] + 31360 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (126060 + 3476 Exp[2 Pi I 2/60] + 3476 Exp[2 Pi I 4/60] + 131208 Exp[2 Pi I 5/60] + 3476 Exp[2 Pi I 6/60] + -186384 Exp[2 Pi I 7/60] + -3476 Exp[2 Pi I 8/60] + -64768 Exp[2 Pi I 10/60] + 186384 Exp[2 Pi I 13/60] + -3476 Exp[2 Pi I 14/60] + -131208 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (128000 + -62720 Exp[2 Pi I/60] + 84480 Exp[2 Pi I 2/60] + 140800 Exp[2 Pi I 4/60] + 31360 Exp[2 Pi I 5/60] + 140800 Exp[2 Pi I 6/60] + 62720 Exp[2 Pi I 7/60] + -84480 Exp[2 Pi I 8/60] + 62720 Exp[2 Pi I 9/60] + -139840 Exp[2 Pi I 10/60] + 62720 Exp[2 Pi I 11/60] + -62720 Exp[2 Pi I 13/60] + -140800 Exp[2 Pi I 14/60] + -51200 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-143410 + 18890 Exp[2 Pi I 2/60] + 18890 Exp[2 Pi I 4/60] + 237500 Exp[2 Pi I 5/60] + 18890 Exp[2 Pi I 6/60] + 109360 Exp[2 Pi I 7/60] + -18890 Exp[2 Pi I 8/60] + 62260 Exp[2 Pi I 10/60] + -109360 Exp[2 Pi I 13/60] + -18890 Exp[2 Pi I 14/60] + -237500 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (121600 + 44800 Exp[2 Pi I/60] + 32000 Exp[2 Pi I 2/60] + 19200 Exp[2 Pi I 4/60] + -28800 Exp[2 Pi I 5/60] + 19200 Exp[2 Pi I 6/60] + -32000 Exp[2 Pi I 8/60] + -44800 Exp[2 Pi I 9/60] + -59200 Exp[2 Pi I 10/60] + -44800 Exp[2 Pi I 11/60] + -19200 Exp[2 Pi I 14/60] + 22400 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-42600 + -11160 Exp[2 Pi I 2/60] + -11160 Exp[2 Pi I 4/60] + -120240 Exp[2 Pi I 5/60] + -11160 Exp[2 Pi I 6/60] + -63840 Exp[2 Pi I 7/60] + 11160 Exp[2 Pi I 8/60] + 26880 Exp[2 Pi I 10/60] + 63840 Exp[2 Pi I 13/60] + 11160 Exp[2 Pi I 14/60] + 120240 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-113408 + -19712 Exp[2 Pi I/60] + -5376 Exp[2 Pi I 2/60] + -8960 Exp[2 Pi I 4/60] + 9856 Exp[2 Pi I 5/60] + -8960 Exp[2 Pi I 6/60] + 19712 Exp[2 Pi I 7/60] + 5376 Exp[2 Pi I 8/60] + 19712 Exp[2 Pi I 9/60] + 74688 Exp[2 Pi I 10/60] + 19712 Exp[2 Pi I 11/60] + -19712 Exp[2 Pi I 13/60] + 8960 Exp[2 Pi I 14/60] + 12928 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (18835 + -2455 Exp[2 Pi I 2/60] + -2455 Exp[2 Pi I 4/60] + -26170 Exp[2 Pi I 5/60] + -2455 Exp[2 Pi I 6/60] + -31400 Exp[2 Pi I 7/60] + 2455 Exp[2 Pi I 8/60] + -8190 Exp[2 Pi I 10/60] + 31400 Exp[2 Pi I 13/60] + 2455 Exp[2 Pi I 14/60] + 26170 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (7680 + 3840 Exp[2 Pi I/60] + -10560 Exp[2 Pi I 5/60] + -3840 Exp[2 Pi I 9/60] + -2880 Exp[2 Pi I 10/60] + -3840 Exp[2 Pi I 11/60] + 1920 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (4850 + 1550 Exp[2 Pi I 2/60] + 1550 Exp[2 Pi I 4/60] + 8780 Exp[2 Pi I 5/60] + 1550 Exp[2 Pi I 6/60] + 840 Exp[2 Pi I 7/60] + -1550 Exp[2 Pi I 8/60] + -3200 Exp[2 Pi I 10/60] + -840 Exp[2 Pi I 13/60] + -1550 Exp[2 Pi I 14/60] + -8780 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>,
+                <|"e" -> -1600 Exp[2 Pi I/4], "m" -> 9|>,
+                <|
+                  "e" -> (95 + 205 Exp[2 Pi I 2/60] + 205 Exp[2 Pi I 4/60] + 718 Exp[2 Pi I 5/60] + 205 Exp[2 Pi I 6/60] + 376 Exp[2 Pi I 7/60] + -205 Exp[2 Pi I 8/60] + -150 Exp[2 Pi I 10/60] + -376 Exp[2 Pi I 13/60] + -205 Exp[2 Pi I 14/60] + -718 Exp[2 Pi I 15/60]),
+                  "m" -> 10
+                |>
+              },
+              "mu" -> 5
+            |>
+          }
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "H",
+          "dim" -> 5,
+          "from" -> <|"irrep" -> "Hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|
+                  "e" -> (523672837136 + 270302421822 Exp[2 Pi I/60] + 204659012438 Exp[2 Pi I 2/60] + -409318024876 Exp[2 Pi I 4/60] + 243451604385 Exp[2 Pi I 5/60] + -409318024876 Exp[2 Pi I 6/60] + -270302421822 Exp[2 Pi I 7/60] + -204659012438 Exp[2 Pi I 8/60] + -270302421822 Exp[2 Pi I 9/60] + 114354812260 Exp[2 Pi I 10/60] + -270302421822 Exp[2 Pi I 11/60] + 270302421822 Exp[2 Pi I 13/60] + 409318024876 Exp[2 Pi I 14/60] + 270302421822 Exp[2 Pi I 15/60]),
+                  "m" -> -10
+                |>,
+                <|
+                  "e" -> (1030165243080 + 668948955040 Exp[2 Pi I/60] + 247668200600 Exp[2 Pi I 2/60] + -1388580608560 Exp[2 Pi I 4/60] + 746846793660 Exp[2 Pi I 5/60] + -1388580608560 Exp[2 Pi I 6/60] + -1364548688480 Exp[2 Pi I 7/60] + -247668200600 Exp[2 Pi I 8/60] + -668948955040 Exp[2 Pi I 9/60] + -772791812200 Exp[2 Pi I 10/60] + -668948955040 Exp[2 Pi I 11/60] + 1364548688480 Exp[2 Pi I 13/60] + 1388580608560 Exp[2 Pi I 14/60] + 421041592360 Exp[2 Pi I 15/60]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (3416343130592 + -46582699008 Exp[2 Pi I/60] + 1296612666128 Exp[2 Pi I 2/60] + -2593225332256 Exp[2 Pi I 4/60] + 2450247487674 Exp[2 Pi I 5/60] + -2593225332256 Exp[2 Pi I 6/60] + 46582699008 Exp[2 Pi I 7/60] + -1296612666128 Exp[2 Pi I 8/60] + 46582699008 Exp[2 Pi I 9/60] + 823117798336 Exp[2 Pi I 10/60] + 46582699008 Exp[2 Pi I 11/60] + -46582699008 Exp[2 Pi I 13/60] + 2593225332256 Exp[2 Pi I 14/60] + -46582699008 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (-9370278433656 + -13983149187168 Exp[2 Pi I/60] + -8862061330344 Exp[2 Pi I 2/60] + 11454910240848 Exp[2 Pi I 4/60] + -7344928723164 Exp[2 Pi I 5/60] + 11454910240848 Exp[2 Pi I 6/60] + 9155591566752 Exp[2 Pi I 7/60] + 8862061330344 Exp[2 Pi I 8/60] + 13983149187168 Exp[2 Pi I 9/60] + -498661849128 Exp[2 Pi I 10/60] + 13983149187168 Exp[2 Pi I 11/60] + -9155591566752 Exp[2 Pi I 13/60] + -11454910240848 Exp[2 Pi I 14/60] + -12889938642600 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-28725723617360 + -9048439815642 Exp[2 Pi I/60] + -11424005134510 Exp[2 Pi I 2/60] + 22848010269020 Exp[2 Pi I 4/60] + 14455314729261 Exp[2 Pi I 5/60] + 22848010269020 Exp[2 Pi I 6/60] + 9048439815642 Exp[2 Pi I 7/60] + 11424005134510 Exp[2 Pi I 8/60] + 9048439815642 Exp[2 Pi I 9/60] + -5877713348340 Exp[2 Pi I 10/60] + 9048439815642 Exp[2 Pi I 11/60] + -9048439815642 Exp[2 Pi I 13/60] + -22848010269020 Exp[2 Pi I 14/60] + -9048439815642 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (40457062998944 + -14961691721408 Exp[2 Pi I/60] + -6127470450080 Exp[2 Pi I 2/60] + -21801415497920 Exp[2 Pi I 4/60] + -16551815846352 Exp[2 Pi I 5/60] + -21801415497920 Exp[2 Pi I 6/60] + -2202943940288 Exp[2 Pi I 7/60] + 6127470450080 Exp[2 Pi I 8/60] + 14961691721408 Exp[2 Pi I 9/60] + -6927188902176 Exp[2 Pi I 10/60] + 14961691721408 Exp[2 Pi I 11/60] + 2202943940288 Exp[2 Pi I 13/60] + 21801415497920 Exp[2 Pi I 14/60] + -962704288544 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-75950500511424 + -17570754929664 Exp[2 Pi I/60] + -25433071456416 Exp[2 Pi I 2/60] + 50866142912832 Exp[2 Pi I 4/60] + 1408289678712 Exp[2 Pi I 5/60] + 50866142912832 Exp[2 Pi I 6/60] + 17570754929664 Exp[2 Pi I 7/60] + 25433071456416 Exp[2 Pi I 8/60] + 17570754929664 Exp[2 Pi I 9/60] + -25084357598592 Exp[2 Pi I 10/60] + 17570754929664 Exp[2 Pi I 11/60] + -17570754929664 Exp[2 Pi I 13/60] + -50866142912832 Exp[2 Pi I 14/60] + -17570754929664 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-49758271962080 + -77027838472640 Exp[2 Pi I/60] + -45227501120800 Exp[2 Pi I 2/60] + 43781327965760 Exp[2 Pi I 4/60] + -43037202071280 Exp[2 Pi I 5/60] + 43781327965760 Exp[2 Pi I 6/60] + 59687729727040 Exp[2 Pi I 7/60] + 45227501120800 Exp[2 Pi I 8/60] + 77027838472640 Exp[2 Pi I 9/60] + -27935140778400 Exp[2 Pi I 10/60] + 77027838472640 Exp[2 Pi I 11/60] + -59687729727040 Exp[2 Pi I 13/60] + -43781327965760 Exp[2 Pi I 14/60] + -60755825923040 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (75168028492960 + -16893143464548 Exp[2 Pi I/60] + 17219477472860 Exp[2 Pi I 2/60] + -34438954945720 Exp[2 Pi I 4/60] + -1039306814286 Exp[2 Pi I 5/60] + -34438954945720 Exp[2 Pi I 6/60] + 16893143464548 Exp[2 Pi I 7/60] + -17219477472860 Exp[2 Pi I 8/60] + 16893143464548 Exp[2 Pi I 9/60] + 40729073547240 Exp[2 Pi I 10/60] + 16893143464548 Exp[2 Pi I 11/60] + -16893143464548 Exp[2 Pi I 13/60] + 34438954945720 Exp[2 Pi I 14/60] + -16893143464548 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-11039546300432 + -34563054000384 Exp[2 Pi I/60] + 62526598111952 Exp[2 Pi I 2/60] + -23114404971424 Exp[2 Pi I 4/60] + -14337026737592 Exp[2 Pi I 5/60] + -23114404971424 Exp[2 Pi I 6/60] + 34721541593856 Exp[2 Pi I 7/60] + -62526598111952 Exp[2 Pi I 8/60] + 34563054000384 Exp[2 Pi I 9/60] + 21986627951184 Exp[2 Pi I 10/60] + 34563054000384 Exp[2 Pi I 11/60] + -34721541593856 Exp[2 Pi I 13/60] + 23114404971424 Exp[2 Pi I 14/60] + -14000817618320 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|"e" -> 247783929998748 Exp[2 Pi I/12], "m" -> 0|>,
+                <|
+                  "e" -> (45101032922608 + -34721541593856 Exp[2 Pi I/60] + -39412193140528 Exp[2 Pi I 2/60] + -23114404971424 Exp[2 Pi I 4/60] + 6225209644472 Exp[2 Pi I 5/60] + -23114404971424 Exp[2 Pi I 6/60] + 34563054000384 Exp[2 Pi I 7/60] + 39412193140528 Exp[2 Pi I 8/60] + 34721541593856 Exp[2 Pi I 9/60] + -34153951271856 Exp[2 Pi I 10/60] + 34721541593856 Exp[2 Pi I 11/60] + -34563054000384 Exp[2 Pi I 13/60] + 23114404971424 Exp[2 Pi I 14/60] + -55283777975920 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (238203656493920 + 116409881792412 Exp[2 Pi I/60] + 108562562345380 Exp[2 Pi I 2/60] + -217125124690760 Exp[2 Pi I 4/60] + 70640071936434 Exp[2 Pi I 5/60] + -217125124690760 Exp[2 Pi I 6/60] + -116409881792412 Exp[2 Pi I 7/60] + -108562562345380 Exp[2 Pi I 8/60] + -116409881792412 Exp[2 Pi I 9/60] + 21078531803160 Exp[2 Pi I 10/60] + -116409881792412 Exp[2 Pi I 11/60] + 116409881792412 Exp[2 Pi I 13/60] + 217125124690760 Exp[2 Pi I 14/60] + 116409881792412 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-71716468744160 + -59687729727040 Exp[2 Pi I/60] + 1446173155040 Exp[2 Pi I 2/60] + 43781327965760 Exp[2 Pi I 4/60] + -26765189521680 Exp[2 Pi I 5/60] + 43781327965760 Exp[2 Pi I 6/60] + 77027838472640 Exp[2 Pi I 7/60] + -1446173155040 Exp[2 Pi I 8/60] + 59687729727040 Exp[2 Pi I 9/60] + -5976943996320 Exp[2 Pi I 10/60] + 59687729727040 Exp[2 Pi I 11/60] + -77027838472640 Exp[2 Pi I 13/60] + -43781327965760 Exp[2 Pi I 14/60] + -75959742276640 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-51118237352256 + -26946565161984 Exp[2 Pi I/60] + -26289757794144 Exp[2 Pi I 2/60] + 52579515588288 Exp[2 Pi I 4/60] + -9687790080648 Exp[2 Pi I 5/60] + 52579515588288 Exp[2 Pi I 6/60] + 26946565161984 Exp[2 Pi I 7/60] + 26289757794144 Exp[2 Pi I 8/60] + 26946565161984 Exp[2 Pi I 9/60] + 1461278236032 Exp[2 Pi I 10/60] + 26946565161984 Exp[2 Pi I 11/60] + -26946565161984 Exp[2 Pi I 13/60] + -52579515588288 Exp[2 Pi I 14/60] + -26946565161984 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (14874226595744 + 2202943940288 Exp[2 Pi I/60] + 27928885948000 Exp[2 Pi I 2/60] + -21801415497920 Exp[2 Pi I 4/60] + -2552828413488 Exp[2 Pi I 5/60] + -21801415497920 Exp[2 Pi I 6/60] + 14961691721408 Exp[2 Pi I 7/60] + -27928885948000 Exp[2 Pi I 8/60] + -2202943940288 Exp[2 Pi I 9/60] + 18655647501024 Exp[2 Pi I 10/60] + -2202943940288 Exp[2 Pi I 11/60] + -14961691721408 Exp[2 Pi I 13/60] + 21801415497920 Exp[2 Pi I 14/60] + -11796043492576 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-30462232934320 + -12345859715802 Exp[2 Pi I/60] + -12206175125330 Exp[2 Pi I 2/60] + 24412350250660 Exp[2 Pi I 4/60] + 12868616340141 Exp[2 Pi I 5/60] + 24412350250660 Exp[2 Pi I 6/60] + 12345859715802 Exp[2 Pi I 7/60] + 12206175125330 Exp[2 Pi I 8/60] + 12345859715802 Exp[2 Pi I 9/60] + -6049882683660 Exp[2 Pi I 10/60] + 12345859715802 Exp[2 Pi I 11/60] + -12345859715802 Exp[2 Pi I 13/60] + -24412350250660 Exp[2 Pi I 14/60] + -12345859715802 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (-11953572089976 + -9155591566752 Exp[2 Pi I/60] + -2592848910504 Exp[2 Pi I 2/60] + 11454910240848 Exp[2 Pi I 4/60] + -6251718178596 Exp[2 Pi I 5/60] + 11454910240848 Exp[2 Pi I 6/60] + 13983149187168 Exp[2 Pi I 7/60] + 2592848910504 Exp[2 Pi I 8/60] + 9155591566752 Exp[2 Pi I 9/60] + 2084631807192 Exp[2 Pi I 10/60] + 9155591566752 Exp[2 Pi I 11/60] + -13983149187168 Exp[2 Pi I 13/60] + -11454910240848 Exp[2 Pi I 14/60] + -10248802111320 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (4058288508448 + 2665248586752 Exp[2 Pi I/60] + 1745906701552 Exp[2 Pi I 2/60] + -3491813403104 Exp[2 Pi I 4/60] + 4662020717754 Exp[2 Pi I 5/60] + -3491813403104 Exp[2 Pi I 6/60] + -2665248586752 Exp[2 Pi I 7/60] + -1745906701552 Exp[2 Pi I 8/60] + -2665248586752 Exp[2 Pi I 9/60] + 566475105344 Exp[2 Pi I 10/60] + -2665248586752 Exp[2 Pi I 11/60] + 2665248586752 Exp[2 Pi I 13/60] + 3491813403104 Exp[2 Pi I 14/60] + 2665248586752 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (615788796360 + 1364548688480 Exp[2 Pi I/60] + 1140912407960 Exp[2 Pi I 2/60] + -1388580608560 Exp[2 Pi I 4/60] + 498939430980 Exp[2 Pi I 5/60] + -1388580608560 Exp[2 Pi I 6/60] + -668948955040 Exp[2 Pi I 7/60] + -1140912407960 Exp[2 Pi I 8/60] + -1364548688480 Exp[2 Pi I 9/60] + -358415365480 Exp[2 Pi I 10/60] + -1364548688480 Exp[2 Pi I 11/60] + 668948955040 Exp[2 Pi I 13/60] + 1388580608560 Exp[2 Pi I 14/60] + 1612456051160 Exp[2 Pi I 15/60]),
+                  "m" -> 9
+                |>,
+                <|
+                  "e" -> (473126097904 + 36060083262 Exp[2 Pi I/60] + 195936515242 Exp[2 Pi I 2/60] + -391873030484 Exp[2 Pi I 4/60] + 136645243425 Exp[2 Pi I 5/60] + -391873030484 Exp[2 Pi I 6/60] + -36060083262 Exp[2 Pi I 7/60] + -195936515242 Exp[2 Pi I 8/60] + -36060083262 Exp[2 Pi I 9/60] + 81253067420 Exp[2 Pi I 10/60] + -36060083262 Exp[2 Pi I 11/60] + 36060083262 Exp[2 Pi I 13/60] + 391873030484 Exp[2 Pi I 14/60] + 36060083262 Exp[2 Pi I 15/60]),
+                  "m" -> 10
+                |>
+              },
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (-6566542194 + -41830675008 Exp[2 Pi I/60] + -6566542194 Exp[2 Pi I 2/60] + 6566542194 Exp[2 Pi I 4/60] + 29209715637 Exp[2 Pi I 5/60] + 6566542194 Exp[2 Pi I 6/60] + 20915337504 Exp[2 Pi I 7/60] + 6566542194 Exp[2 Pi I 8/60] + 41830675008 Exp[2 Pi I 9/60] + 4570049172 Exp[2 Pi I 10/60] + 41830675008 Exp[2 Pi I 11/60] + -20915337504 Exp[2 Pi I 13/60] + -6566542194 Exp[2 Pi I 14/60] + -12620959371 Exp[2 Pi I 15/60]),
+                  "m" -> -10
+                |>,
+                <|
+                  "e" -> (14194406400 + -25701196800 Exp[2 Pi I 2/60] + -25701196800 Exp[2 Pi I 4/60] + -34497571500 Exp[2 Pi I 5/60] + -25701196800 Exp[2 Pi I 6/60] + -48518608800 Exp[2 Pi I 7/60] + 25701196800 Exp[2 Pi I 8/60] + 5753395200 Exp[2 Pi I 10/60] + 48518608800 Exp[2 Pi I 13/60] + 25701196800 Exp[2 Pi I 14/60] + 34497571500 Exp[2 Pi I 15/60]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (241306914960 + 409330841880 Exp[2 Pi I/60] + 241306914960 Exp[2 Pi I 2/60] + -241306914960 Exp[2 Pi I 4/60] + -202902811430 Exp[2 Pi I 5/60] + -241306914960 Exp[2 Pi I 6/60] + -204665420940 Exp[2 Pi I 7/60] + -241306914960 Exp[2 Pi I 8/60] + -409330841880 Exp[2 Pi I 9/60] + -206267888640 Exp[2 Pi I 10/60] + -409330841880 Exp[2 Pi I 11/60] + 204665420940 Exp[2 Pi I 13/60] + 241306914960 Exp[2 Pi I 14/60] + 206428030450 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (-124416691200 + -203262796800 Exp[2 Pi I 2/60] + -203262796800 Exp[2 Pi I 4/60] + -908356734900 Exp[2 Pi I 5/60] + -203262796800 Exp[2 Pi I 6/60] + -761529013920 Exp[2 Pi I 7/60] + 203262796800 Exp[2 Pi I 8/60] + 163839744000 Exp[2 Pi I 10/60] + 761529013920 Exp[2 Pi I 13/60] + 203262796800 Exp[2 Pi I 14/60] + 908356734900 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (281351807610 + -1785448914240 Exp[2 Pi I/60] + 281351807610 Exp[2 Pi I 2/60] + -281351807610 Exp[2 Pi I 4/60] + 2025224349105 Exp[2 Pi I 5/60] + -281351807610 Exp[2 Pi I 6/60] + 892724457120 Exp[2 Pi I 7/60] + -281351807610 Exp[2 Pi I 8/60] + 1785448914240 Exp[2 Pi I 9/60] + 534490649820 Exp[2 Pi I 10/60] + 1785448914240 Exp[2 Pi I 11/60] + -892724457120 Exp[2 Pi I 13/60] + 281351807610 Exp[2 Pi I 14/60] + 239775434865 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-219906385920 + -263522826240 Exp[2 Pi I 2/60] + -263522826240 Exp[2 Pi I 4/60] + -5062580737776 Exp[2 Pi I 5/60] + -263522826240 Exp[2 Pi I 6/60] + -4548101086272 Exp[2 Pi I 7/60] + 263522826240 Exp[2 Pi I 8/60] + 241714606080 Exp[2 Pi I 10/60] + 4548101086272 Exp[2 Pi I 13/60] + 263522826240 Exp[2 Pi I 14/60] + 5062580737776 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-6381833893920 + -5284381670880 Exp[2 Pi I/60] + -6381833893920 Exp[2 Pi I 2/60] + 6381833893920 Exp[2 Pi I 4/60] + 1686964782840 Exp[2 Pi I 5/60] + 6381833893920 Exp[2 Pi I 6/60] + 2642190835440 Exp[2 Pi I 7/60] + 6381833893920 Exp[2 Pi I 8/60] + 5284381670880 Exp[2 Pi I 9/60] + 7913555498880 Exp[2 Pi I 10/60] + 5284381670880 Exp[2 Pi I 11/60] + -2642190835440 Exp[2 Pi I 13/60] + -6381833893920 Exp[2 Pi I 14/60] + -3597416888040 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-1657503590400 + -810947328000 Exp[2 Pi I 2/60] + -810947328000 Exp[2 Pi I 4/60] + -5783909490000 Exp[2 Pi I 5/60] + -810947328000 Exp[2 Pi I 6/60] + -5314596168000 Exp[2 Pi I 7/60] + 810947328000 Exp[2 Pi I 8/60] + 1234225459200 Exp[2 Pi I 10/60] + 5314596168000 Exp[2 Pi I 13/60] + 810947328000 Exp[2 Pi I 14/60] + 5783909490000 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (13293549510540 + -2002737360000 Exp[2 Pi I/60] + 13293549510540 Exp[2 Pi I 2/60] + -13293549510540 Exp[2 Pi I 4/60] + 2868705733530 Exp[2 Pi I 5/60] + -13293549510540 Exp[2 Pi I 6/60] + 1001368680000 Exp[2 Pi I 7/60] + -13293549510540 Exp[2 Pi I 8/60] + 2002737360000 Exp[2 Pi I 9/60] + -13124685969720 Exp[2 Pi I 10/60] + 2002737360000 Exp[2 Pi I 11/60] + -1001368680000 Exp[2 Pi I 13/60] + 13293549510540 Exp[2 Pi I 14/60] + 865968373530 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-6435034268520 Exp[2 Pi I/12] + 6435034268520 Exp[2 Pi I 3/12]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (-2695852199040 + 8633636483472 Exp[2 Pi I/60] + -2695852199040 Exp[2 Pi I 2/60] + 2695852199040 Exp[2 Pi I 4/60] + -12077137277348 Exp[2 Pi I 5/60] + 2695852199040 Exp[2 Pi I 6/60] + -4316818241736 Exp[2 Pi I 7/60] + 2695852199040 Exp[2 Pi I 8/60] + -8633636483472 Exp[2 Pi I 9/60] + -2549777493120 Exp[2 Pi I 10/60] + -8633636483472 Exp[2 Pi I 11/60] + 4316818241736 Exp[2 Pi I 13/60] + -2695852199040 Exp[2 Pi I 14/60] + -3443500793876 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (6435034268520 Exp[2 Pi I/12] + -6435034268520 Exp[2 Pi I 3/12]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-16011414582540 + -14465966236800 Exp[2 Pi I/60] + -16011414582540 Exp[2 Pi I 2/60] + 16011414582540 Exp[2 Pi I 4/60] + 6906263288730 Exp[2 Pi I 5/60] + 16011414582540 Exp[2 Pi I 6/60] + 7232983118400 Exp[2 Pi I 7/60] + 16011414582540 Exp[2 Pi I 8/60] + 14465966236800 Exp[2 Pi I 9/60] + 19270657780920 Exp[2 Pi I 10/60] + 14465966236800 Exp[2 Pi I 11/60] + -7232983118400 Exp[2 Pi I 13/60] + -16011414582540 Exp[2 Pi I 14/60] + -7559702948070 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (1657503590400 + 810947328000 Exp[2 Pi I 2/60] + 810947328000 Exp[2 Pi I 4/60] + 5783909490000 Exp[2 Pi I 5/60] + 810947328000 Exp[2 Pi I 6/60] + 5314596168000 Exp[2 Pi I 7/60] + -810947328000 Exp[2 Pi I 8/60] + -1234225459200 Exp[2 Pi I 10/60] + -5314596168000 Exp[2 Pi I 13/60] + -810947328000 Exp[2 Pi I 14/60] + -5783909490000 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (2249075250720 + -6026944282080 Exp[2 Pi I/60] + 2249075250720 Exp[2 Pi I 2/60] + -2249075250720 Exp[2 Pi I 4/60] + 635115976440 Exp[2 Pi I 5/60] + -2249075250720 Exp[2 Pi I 6/60] + 3013472141040 Exp[2 Pi I 7/60] + -2249075250720 Exp[2 Pi I 8/60] + 6026944282080 Exp[2 Pi I 9/60] + -4055603460480 Exp[2 Pi I 10/60] + 6026944282080 Exp[2 Pi I 11/60] + -3013472141040 Exp[2 Pi I 13/60] + 2249075250720 Exp[2 Pi I 14/60] + -5391828305640 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (219906385920 + 263522826240 Exp[2 Pi I 2/60] + 263522826240 Exp[2 Pi I 4/60] + 5062580737776 Exp[2 Pi I 5/60] + 263522826240 Exp[2 Pi I 6/60] + 4548101086272 Exp[2 Pi I 7/60] + -263522826240 Exp[2 Pi I 8/60] + -241714606080 Exp[2 Pi I 10/60] + -4548101086272 Exp[2 Pi I 13/60] + -263522826240 Exp[2 Pi I 14/60] + -5062580737776 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (561302913990 + -1635183493440 Exp[2 Pi I/60] + 561302913990 Exp[2 Pi I 2/60] + -561302913990 Exp[2 Pi I 4/60] + 1950658921905 Exp[2 Pi I 5/60] + -561302913990 Exp[2 Pi I 6/60] + 817591746720 Exp[2 Pi I 7/60] + -561302913990 Exp[2 Pi I 8/60] + 1635183493440 Exp[2 Pi I 9/60] + 471203319780 Exp[2 Pi I 10/60] + 1635183493440 Exp[2 Pi I 11/60] + -817591746720 Exp[2 Pi I 13/60] + 561302913990 Exp[2 Pi I 14/60] + 315475428465 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (124416691200 + 203262796800 Exp[2 Pi I 2/60] + 203262796800 Exp[2 Pi I 4/60] + 908356734900 Exp[2 Pi I 5/60] + 203262796800 Exp[2 Pi I 6/60] + 761529013920 Exp[2 Pi I 7/60] + -203262796800 Exp[2 Pi I 8/60] + -163839744000 Exp[2 Pi I 10/60] + -761529013920 Exp[2 Pi I 13/60] + -203262796800 Exp[2 Pi I 14/60] + -908356734900 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-70285074960 + 486887168280 Exp[2 Pi I/60] + -70285074960 Exp[2 Pi I 2/60] + 70285074960 Exp[2 Pi I 4/60] + -256608283430 Exp[2 Pi I 5/60] + 70285074960 Exp[2 Pi I 6/60] + -243443584140 Exp[2 Pi I 7/60] + 70285074960 Exp[2 Pi I 8/60] + -486887168280 Exp[2 Pi I 9/60] + -88846335360 Exp[2 Pi I 10/60] + -486887168280 Exp[2 Pi I 11/60] + 243443584140 Exp[2 Pi I 13/60] + -70285074960 Exp[2 Pi I 14/60] + 230278884850 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (-14194406400 + 25701196800 Exp[2 Pi I 2/60] + 25701196800 Exp[2 Pi I 4/60] + 34497571500 Exp[2 Pi I 5/60] + 25701196800 Exp[2 Pi I 6/60] + 48518608800 Exp[2 Pi I 7/60] + -25701196800 Exp[2 Pi I 8/60] + -5753395200 Exp[2 Pi I 10/60] + -48518608800 Exp[2 Pi I 13/60] + -25701196800 Exp[2 Pi I 14/60] + -34497571500 Exp[2 Pi I 15/60]),
+                  "m" -> 9
+                |>,
+                <|
+                  "e" -> (-787223886 + -36166721088 Exp[2 Pi I/60] + -787223886 Exp[2 Pi I 2/60] + 787223886 Exp[2 Pi I 4/60] + 24715195317 Exp[2 Pi I 5/60] + 787223886 Exp[2 Pi I 6/60] + 18083360544 Exp[2 Pi I 7/60] + 787223886 Exp[2 Pi I 8/60] + 36166721088 Exp[2 Pi I 9/60] + 23475698988 Exp[2 Pi I 10/60] + 36166721088 Exp[2 Pi I 11/60] + -18083360544 Exp[2 Pi I 13/60] + -787223886 Exp[2 Pi I 14/60] + -11451525771 Exp[2 Pi I 15/60]),
+                  "m" -> 10
+                |>
+              },
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (125106176 + -96997888 Exp[2 Pi I/60] + 98162688 Exp[2 Pi I 2/60] + -49081344 Exp[2 Pi I 4/60] + -49081344 Exp[2 Pi I 6/60] + -98162688 Exp[2 Pi I 8/60] + 96997888 Exp[2 Pi I 9/60] + -152049664 Exp[2 Pi I 10/60] + 96997888 Exp[2 Pi I 11/60] + 49081344 Exp[2 Pi I 14/60] + 31128295 Exp[2 Pi I 15/60]),
+                  "m" -> -10
+                |>,
+                <|
+                  "e" -> (2114207220 + -1862129030 Exp[2 Pi I/60] + 1753889280 Exp[2 Pi I 2/60] + -1059455610 Exp[2 Pi I 4/60] + 214090240 Exp[2 Pi I 5/60] + -1059455610 Exp[2 Pi I 6/60] + 209364480 Exp[2 Pi I 7/60] + -1753889280 Exp[2 Pi I 8/60] + 1862129030 Exp[2 Pi I 9/60] + -2826903040 Exp[2 Pi I 10/60] + 1862129030 Exp[2 Pi I 11/60] + -209364480 Exp[2 Pi I 13/60] + 1059455610 Exp[2 Pi I 14/60] + 995704070 Exp[2 Pi I 15/60]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (2078668800 + -1270514032 Exp[2 Pi I/60] + 1544524800 Exp[2 Pi I 2/60] + -772262400 Exp[2 Pi I 4/60] + -772262400 Exp[2 Pi I 6/60] + -1544524800 Exp[2 Pi I 8/60] + 1270514032 Exp[2 Pi I 9/60] + -2612812800 Exp[2 Pi I 10/60] + 1270514032 Exp[2 Pi I 11/60] + 772262400 Exp[2 Pi I 14/60] + 1183453384 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (-13771283316 + 4103544042 Exp[2 Pi I/60] + -7398243840 Exp[2 Pi I 2/60] + -2365189398 Exp[2 Pi I 4/60] + 8956945920 Exp[2 Pi I 5/60] + -2365189398 Exp[2 Pi I 6/60] + 5853719040 Exp[2 Pi I 7/60] + 7398243840 Exp[2 Pi I 8/60] + -4103544042 Exp[2 Pi I 9/60] + 11569758720 Exp[2 Pi I 10/60] + -4103544042 Exp[2 Pi I 11/60] + -5853719040 Exp[2 Pi I 13/60] + 2365189398 Exp[2 Pi I 14/60] + -13028278794 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|"e" -> -380527235 Exp[2 Pi I/4], "m" -> -6|>,
+                <|
+                  "e" -> (-40166852816 + -22010688120 Exp[2 Pi I/60] + -3728584704 Exp[2 Pi I 2/60] + -45039679368 Exp[2 Pi I 4/60] + 79313215488 Exp[2 Pi I 5/60] + -45039679368 Exp[2 Pi I 6/60] + 48785258496 Exp[2 Pi I 7/60] + 3728584704 Exp[2 Pi I 8/60] + 22010688120 Exp[2 Pi I 9/60] + 9522419712 Exp[2 Pi I 10/60] + 22010688120 Exp[2 Pi I 11/60] + -48785258496 Exp[2 Pi I 13/60] + 45039679368 Exp[2 Pi I 14/60] + -67701083560 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-70674739200 + 52938974304 Exp[2 Pi I/60] + -52513843200 Exp[2 Pi I 2/60] + 26256921600 Exp[2 Pi I 4/60] + 26256921600 Exp[2 Pi I 6/60] + 52513843200 Exp[2 Pi I 8/60] + -52938974304 Exp[2 Pi I 9/60] + 88835635200 Exp[2 Pi I 10/60] + -52938974304 Exp[2 Pi I 11/60] + -26256921600 Exp[2 Pi I 14/60] + -35366666448 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (-11436565040 + -35315119320 Exp[2 Pi I/60] + 13741178880 Exp[2 Pi I 2/60] + -47533838040 Exp[2 Pi I 4/60] + 63804149760 Exp[2 Pi I 5/60] + -47533838040 Exp[2 Pi I 6/60] + 38772664320 Exp[2 Pi I 7/60] + -13741178880 Exp[2 Pi I 8/60] + 35315119320 Exp[2 Pi I 9/60] + -25031485440 Exp[2 Pi I 10/60] + 35315119320 Exp[2 Pi I 11/60] + -38772664320 Exp[2 Pi I 13/60] + 47533838040 Exp[2 Pi I 14/60] + -48571168520 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (159510374400 + -123672307200 Exp[2 Pi I/60] + 125157427200 Exp[2 Pi I 2/60] + -62578713600 Exp[2 Pi I 4/60] + -62578713600 Exp[2 Pi I 6/60] + -125157427200 Exp[2 Pi I 8/60] + 123672307200 Exp[2 Pi I 9/60] + -193863321600 Exp[2 Pi I 10/60] + 123672307200 Exp[2 Pi I 11/60] + 62578713600 Exp[2 Pi I 14/60] + 89537643910 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (41156810552 + -64334557716 Exp[2 Pi I/60] + 45891056640 Exp[2 Pi I 2/60] + -72249524204 Exp[2 Pi I 4/60] + 71083217920 Exp[2 Pi I 5/60] + -72249524204 Exp[2 Pi I 6/60] + 45891056640 Exp[2 Pi I 7/60] + -45891056640 Exp[2 Pi I 8/60] + 64334557716 Exp[2 Pi I 9/60] + -71083217920 Exp[2 Pi I 10/60] + 64334557716 Exp[2 Pi I 11/60] + -45891056640 Exp[2 Pi I 13/60] + 72249524204 Exp[2 Pi I 14/60] + -37199327308 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (75817464008 + -18443501076 Exp[2 Pi I/60] + 45891056640 Exp[2 Pi I 2/60] + 26358467564 Exp[2 Pi I 4/60] + -71083217920 Exp[2 Pi I 5/60] + 26358467564 Exp[2 Pi I 6/60] + -45891056640 Exp[2 Pi I 7/60] + -45891056640 Exp[2 Pi I 8/60] + 18443501076 Exp[2 Pi I 9/60] + -71083217920 Exp[2 Pi I 10/60] + 18443501076 Exp[2 Pi I 11/60] + 45891056640 Exp[2 Pi I 13/60] + -26358467564 Exp[2 Pi I 14/60] + 79774947252 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (-159510374400 + 123672307200 Exp[2 Pi I/60] + -125157427200 Exp[2 Pi I 2/60] + 62578713600 Exp[2 Pi I 4/60] + 62578713600 Exp[2 Pi I 6/60] + 125157427200 Exp[2 Pi I 8/60] + -123672307200 Exp[2 Pi I 9/60] + 193863321600 Exp[2 Pi I 10/60] + -123672307200 Exp[2 Pi I 11/60] + -62578713600 Exp[2 Pi I 14/60] + -89537643910 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (50209229360 + 3457545000 Exp[2 Pi I/60] + 13741178880 Exp[2 Pi I 2/60] + 33792659160 Exp[2 Pi I 4/60] + -63804149760 Exp[2 Pi I 5/60] + 33792659160 Exp[2 Pi I 6/60] + -38772664320 Exp[2 Pi I 7/60] + -13741178880 Exp[2 Pi I 8/60] + -3457545000 Exp[2 Pi I 9/60] + -25031485440 Exp[2 Pi I 10/60] + -3457545000 Exp[2 Pi I 11/60] + 38772664320 Exp[2 Pi I 13/60] + -33792659160 Exp[2 Pi I 14/60] + 54005645560 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (70674739200 + -52938974304 Exp[2 Pi I/60] + 52513843200 Exp[2 Pi I 2/60] + -26256921600 Exp[2 Pi I 4/60] + -26256921600 Exp[2 Pi I 6/60] + -52513843200 Exp[2 Pi I 8/60] + 52938974304 Exp[2 Pi I 9/60] + -88835635200 Exp[2 Pi I 10/60] + 52938974304 Exp[2 Pi I 11/60] + 26256921600 Exp[2 Pi I 14/60] + 35366666448 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (26915848400 + 26774570376 Exp[2 Pi I/60] + -3728584704 Exp[2 Pi I 2/60] + 48768264072 Exp[2 Pi I 4/60] + -79313215488 Exp[2 Pi I 5/60] + 48768264072 Exp[2 Pi I 6/60] + -48785258496 Exp[2 Pi I 7/60] + 3728584704 Exp[2 Pi I 8/60] + -26774570376 Exp[2 Pi I 9/60] + 9522419712 Exp[2 Pi I 10/60] + -26774570376 Exp[2 Pi I 11/60] + 48785258496 Exp[2 Pi I 13/60] + -48768264072 Exp[2 Pi I 14/60] + 60397390424 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|"e" -> 380527235 Exp[2 Pi I/4], "m" -> 6|>,
+                <|
+                  "e" -> (-5196719244 + 9957263082 Exp[2 Pi I/60] + -7398243840 Exp[2 Pi I 2/60] + 9763433238 Exp[2 Pi I 4/60] + -8956945920 Exp[2 Pi I 5/60] + 9763433238 Exp[2 Pi I 6/60] + -5853719040 Exp[2 Pi I 7/60] + 7398243840 Exp[2 Pi I 8/60] + -9957263082 Exp[2 Pi I 9/60] + 11569758720 Exp[2 Pi I 10/60] + -9957263082 Exp[2 Pi I 11/60] + 5853719040 Exp[2 Pi I 13/60] + -9763433238 Exp[2 Pi I 14/60] + 1782386166 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-2078668800 + 1270514032 Exp[2 Pi I/60] + -1544524800 Exp[2 Pi I 2/60] + 772262400 Exp[2 Pi I 4/60] + 772262400 Exp[2 Pi I 6/60] + 1544524800 Exp[2 Pi I 8/60] + -1270514032 Exp[2 Pi I 9/60] + 2612812800 Exp[2 Pi I 10/60] + -1270514032 Exp[2 Pi I 11/60] + -772262400 Exp[2 Pi I 14/60] + -1183453384 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (2466585100 + -1652764550 Exp[2 Pi I/60] + 1753889280 Exp[2 Pi I 2/60] + -694433670 Exp[2 Pi I 4/60] + -214090240 Exp[2 Pi I 5/60] + -694433670 Exp[2 Pi I 6/60] + -209364480 Exp[2 Pi I 7/60] + -1753889280 Exp[2 Pi I 8/60] + 1652764550 Exp[2 Pi I 9/60] + -2826903040 Exp[2 Pi I 10/60] + 1652764550 Exp[2 Pi I 11/60] + 209364480 Exp[2 Pi I 13/60] + 694433670 Exp[2 Pi I 14/60] + 1419158790 Exp[2 Pi I 15/60]),
+                  "m" -> 9
+                |>,
+                <|
+                  "e" -> (-125106176 + 96997888 Exp[2 Pi I/60] + -98162688 Exp[2 Pi I 2/60] + 49081344 Exp[2 Pi I 4/60] + 49081344 Exp[2 Pi I 6/60] + 98162688 Exp[2 Pi I 8/60] + -96997888 Exp[2 Pi I 9/60] + 152049664 Exp[2 Pi I 10/60] + -96997888 Exp[2 Pi I 11/60] + -49081344 Exp[2 Pi I 14/60] + -31128295 Exp[2 Pi I 15/60]),
+                  "m" -> 10
+                |>
+              },
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (23475698988 + 18083360544 Exp[2 Pi I/60] + 787223886 Exp[2 Pi I 2/60] + 24715195317 Exp[2 Pi I 5/60] + 18083360544 Exp[2 Pi I 7/60] + -787223886 Exp[2 Pi I 8/60] + -18083360544 Exp[2 Pi I 9/60] + -23475698988 Exp[2 Pi I 10/60] + -18083360544 Exp[2 Pi I 11/60] + -18083360544 Exp[2 Pi I 13/60] + -31347030090 Exp[2 Pi I 15/60]),
+                  "m" -> -10
+                |>,
+                <|
+                  "e" -> (45648998400 + 48518608800 Exp[2 Pi I/60] + 25701196800 Exp[2 Pi I 2/60] + -51402393600 Exp[2 Pi I 4/60] + -34497571500 Exp[2 Pi I 5/60] + -51402393600 Exp[2 Pi I 6/60] + -48518608800 Exp[2 Pi I 7/60] + -25701196800 Exp[2 Pi I 8/60] + -48518608800 Exp[2 Pi I 9/60] + -5753395200 Exp[2 Pi I 10/60] + -48518608800 Exp[2 Pi I 11/60] + 48518608800 Exp[2 Pi I 13/60] + 51402393600 Exp[2 Pi I 14/60] + 48518608800 Exp[2 Pi I 15/60]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (-88846335360 + -243443584140 Exp[2 Pi I/60] + 70285074960 Exp[2 Pi I 2/60] + -256608283430 Exp[2 Pi I 5/60] + -243443584140 Exp[2 Pi I 7/60] + -70285074960 Exp[2 Pi I 8/60] + 243443584140 Exp[2 Pi I 9/60] + 88846335360 Exp[2 Pi I 10/60] + 243443584140 Exp[2 Pi I 11/60] + 243443584140 Exp[2 Pi I 13/60] + 269772982720 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (242685849600 + 761529013920 Exp[2 Pi I/60] + 203262796800 Exp[2 Pi I 2/60] + -406525593600 Exp[2 Pi I 4/60] + -908356734900 Exp[2 Pi I 5/60] + -406525593600 Exp[2 Pi I 6/60] + -761529013920 Exp[2 Pi I 7/60] + -203262796800 Exp[2 Pi I 8/60] + -761529013920 Exp[2 Pi I 9/60] + -163839744000 Exp[2 Pi I 10/60] + -761529013920 Exp[2 Pi I 11/60] + 761529013920 Exp[2 Pi I 13/60] + 406525593600 Exp[2 Pi I 14/60] + 761529013920 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (471203319780 + 817591746720 Exp[2 Pi I/60] + -561302913990 Exp[2 Pi I 2/60] + 1950658921905 Exp[2 Pi I 5/60] + 817591746720 Exp[2 Pi I 7/60] + 561302913990 Exp[2 Pi I 8/60] + -817591746720 Exp[2 Pi I 9/60] + -471203319780 Exp[2 Pi I 10/60] + -817591746720 Exp[2 Pi I 11/60] + -817591746720 Exp[2 Pi I 13/60] + -3083726097090 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (285331046400 + 4548101086272 Exp[2 Pi I/60] + 263522826240 Exp[2 Pi I 2/60] + -527045652480 Exp[2 Pi I 4/60] + -5062580737776 Exp[2 Pi I 5/60] + -527045652480 Exp[2 Pi I 6/60] + -4548101086272 Exp[2 Pi I 7/60] + -263522826240 Exp[2 Pi I 8/60] + -4548101086272 Exp[2 Pi I 9/60] + -241714606080 Exp[2 Pi I 10/60] + -4548101086272 Exp[2 Pi I 11/60] + 4548101086272 Exp[2 Pi I 13/60] + 527045652480 Exp[2 Pi I 14/60] + 4548101086272 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-4055603460480 + 3013472141040 Exp[2 Pi I/60] + -2249075250720 Exp[2 Pi I 2/60] + 635115976440 Exp[2 Pi I 5/60] + 3013472141040 Exp[2 Pi I 7/60] + 2249075250720 Exp[2 Pi I 8/60] + -3013472141040 Exp[2 Pi I 9/60] + 4055603460480 Exp[2 Pi I 10/60] + -3013472141040 Exp[2 Pi I 11/60] + -3013472141040 Exp[2 Pi I 13/60] + 1743240188160 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (387669196800 + 5314596168000 Exp[2 Pi I/60] + 810947328000 Exp[2 Pi I 2/60] + -1621894656000 Exp[2 Pi I 4/60] + -5783909490000 Exp[2 Pi I 5/60] + -1621894656000 Exp[2 Pi I 6/60] + -5314596168000 Exp[2 Pi I 7/60] + -810947328000 Exp[2 Pi I 8/60] + -5314596168000 Exp[2 Pi I 9/60] + -1234225459200 Exp[2 Pi I 10/60] + -5314596168000 Exp[2 Pi I 11/60] + 5314596168000 Exp[2 Pi I 13/60] + 1621894656000 Exp[2 Pi I 14/60] + 5314596168000 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (19270657780920 + 7232983118400 Exp[2 Pi I/60] + 16011414582540 Exp[2 Pi I 2/60] + 6906263288730 Exp[2 Pi I 5/60] + 7232983118400 Exp[2 Pi I 7/60] + -16011414582540 Exp[2 Pi I 8/60] + -7232983118400 Exp[2 Pi I 9/60] + -19270657780920 Exp[2 Pi I 10/60] + -7232983118400 Exp[2 Pi I 11/60] + -7232983118400 Exp[2 Pi I 13/60] + -6579543459060 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|"e" -> -6435034268520 Exp[2 Pi I/12], "m" -> -1|>,
+                <|
+                  "e" -> (-2549777493120 + -4316818241736 Exp[2 Pi I/60] + 2695852199040 Exp[2 Pi I 2/60] + -12077137277348 Exp[2 Pi I 5/60] + -4316818241736 Exp[2 Pi I 7/60] + -2695852199040 Exp[2 Pi I 8/60] + 4316818241736 Exp[2 Pi I 9/60] + 2549777493120 Exp[2 Pi I 10/60] + 4316818241736 Exp[2 Pi I 11/60] + 4316818241736 Exp[2 Pi I 13/60] + 19837456312960 Exp[2 Pi I 15/60]),
+                  "m" -> 0
+                |>,
+                <|"e" -> 6435034268520 Exp[2 Pi I/12], "m" -> 1|>,
+                <|
+                  "e" -> (-13124685969720 + 1001368680000 Exp[2 Pi I/60] + -13293549510540 Exp[2 Pi I 2/60] + 2868705733530 Exp[2 Pi I 5/60] + 1001368680000 Exp[2 Pi I 7/60] + 13293549510540 Exp[2 Pi I 8/60] + -1001368680000 Exp[2 Pi I 9/60] + 13124685969720 Exp[2 Pi I 10/60] + -1001368680000 Exp[2 Pi I 11/60] + -1001368680000 Exp[2 Pi I 13/60] + -4736042787060 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (-387669196800 + -5314596168000 Exp[2 Pi I/60] + -810947328000 Exp[2 Pi I 2/60] + 1621894656000 Exp[2 Pi I 4/60] + 5783909490000 Exp[2 Pi I 5/60] + 1621894656000 Exp[2 Pi I 6/60] + 5314596168000 Exp[2 Pi I 7/60] + 810947328000 Exp[2 Pi I 8/60] + 5314596168000 Exp[2 Pi I 9/60] + 1234225459200 Exp[2 Pi I 10/60] + 5314596168000 Exp[2 Pi I 11/60] + -5314596168000 Exp[2 Pi I 13/60] + -1621894656000 Exp[2 Pi I 14/60] + -5314596168000 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (7913555498880 + 2642190835440 Exp[2 Pi I/60] + 6381833893920 Exp[2 Pi I 2/60] + 1686964782840 Exp[2 Pi I 5/60] + 2642190835440 Exp[2 Pi I 7/60] + -6381833893920 Exp[2 Pi I 8/60] + -2642190835440 Exp[2 Pi I 9/60] + -7913555498880 Exp[2 Pi I 10/60] + -2642190835440 Exp[2 Pi I 11/60] + -2642190835440 Exp[2 Pi I 13/60] + -731738730240 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-285331046400 + -4548101086272 Exp[2 Pi I/60] + -263522826240 Exp[2 Pi I 2/60] + 527045652480 Exp[2 Pi I 4/60] + 5062580737776 Exp[2 Pi I 5/60] + 527045652480 Exp[2 Pi I 6/60] + 4548101086272 Exp[2 Pi I 7/60] + 263522826240 Exp[2 Pi I 8/60] + 4548101086272 Exp[2 Pi I 9/60] + 241714606080 Exp[2 Pi I 10/60] + 4548101086272 Exp[2 Pi I 11/60] + -4548101086272 Exp[2 Pi I 13/60] + -527045652480 Exp[2 Pi I 14/60] + -4548101086272 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (534490649820 + 892724457120 Exp[2 Pi I/60] + -281351807610 Exp[2 Pi I 2/60] + 2025224349105 Exp[2 Pi I 5/60] + 892724457120 Exp[2 Pi I 7/60] + 281351807610 Exp[2 Pi I 8/60] + -892724457120 Exp[2 Pi I 9/60] + -534490649820 Exp[2 Pi I 10/60] + -892724457120 Exp[2 Pi I 11/60] + -892724457120 Exp[2 Pi I 13/60] + -3157724241090 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (-242685849600 + -761529013920 Exp[2 Pi I/60] + -203262796800 Exp[2 Pi I 2/60] + 406525593600 Exp[2 Pi I 4/60] + 908356734900 Exp[2 Pi I 5/60] + 406525593600 Exp[2 Pi I 6/60] + 761529013920 Exp[2 Pi I 7/60] + 203262796800 Exp[2 Pi I 8/60] + 761529013920 Exp[2 Pi I 9/60] + 163839744000 Exp[2 Pi I 10/60] + 761529013920 Exp[2 Pi I 11/60] + -761529013920 Exp[2 Pi I 13/60] + -406525593600 Exp[2 Pi I 14/60] + -761529013920 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (-206267888640 + -204665420940 Exp[2 Pi I/60] + -241306914960 Exp[2 Pi I 2/60] + -202902811430 Exp[2 Pi I 5/60] + -204665420940 Exp[2 Pi I 7/60] + 241306914960 Exp[2 Pi I 8/60] + 204665420940 Exp[2 Pi I 9/60] + 206267888640 Exp[2 Pi I 10/60] + 204665420940 Exp[2 Pi I 11/60] + 204665420940 Exp[2 Pi I 13/60] + 201140201920 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (-45648998400 + -48518608800 Exp[2 Pi I/60] + -25701196800 Exp[2 Pi I 2/60] + 51402393600 Exp[2 Pi I 4/60] + 34497571500 Exp[2 Pi I 5/60] + 51402393600 Exp[2 Pi I 6/60] + 48518608800 Exp[2 Pi I 7/60] + 25701196800 Exp[2 Pi I 8/60] + 48518608800 Exp[2 Pi I 9/60] + 5753395200 Exp[2 Pi I 10/60] + 48518608800 Exp[2 Pi I 11/60] + -48518608800 Exp[2 Pi I 13/60] + -51402393600 Exp[2 Pi I 14/60] + -48518608800 Exp[2 Pi I 15/60]),
+                  "m" -> 9
+                |>,
+                <|
+                  "e" -> (4570049172 + 20915337504 Exp[2 Pi I/60] + 6566542194 Exp[2 Pi I 2/60] + 29209715637 Exp[2 Pi I 5/60] + 20915337504 Exp[2 Pi I 7/60] + -6566542194 Exp[2 Pi I 8/60] + -20915337504 Exp[2 Pi I 9/60] + -4570049172 Exp[2 Pi I 10/60] + -20915337504 Exp[2 Pi I 11/60] + -20915337504 Exp[2 Pi I 13/60] + -37504093770 Exp[2 Pi I 15/60]),
+                  "m" -> 10
+                |>
+              },
+              "mu" -> 4
+            |>,
+            <|
+              "components" -> {
+                <|
+                  "e" -> (358442650082 + -195936515242 Exp[2 Pi I 2/60] + -195936515242 Exp[2 Pi I 4/60] + 136645243425 Exp[2 Pi I 5/60] + -195936515242 Exp[2 Pi I 6/60] + -36060083262 Exp[2 Pi I 7/60] + 195936515242 Exp[2 Pi I 8/60] + -81253067420 Exp[2 Pi I 10/60] + 36060083262 Exp[2 Pi I 13/60] + 195936515242 Exp[2 Pi I 14/60] + -136645243425 Exp[2 Pi I 15/60]),
+                  "m" -> -10
+                |>,
+                <|
+                  "e" -> (883538977080 + 695599733440 Exp[2 Pi I/60] + 1140912407960 Exp[2 Pi I 2/60] + 247668200600 Exp[2 Pi I 4/60] + -498939430980 Exp[2 Pi I 5/60] + 247668200600 Exp[2 Pi I 6/60] + 668948955040 Exp[2 Pi I 7/60] + -1140912407960 Exp[2 Pi I 8/60] + -695599733440 Exp[2 Pi I 9/60] + -358415365480 Exp[2 Pi I 10/60] + -695599733440 Exp[2 Pi I 11/60] + -668948955040 Exp[2 Pi I 13/60] + -247668200600 Exp[2 Pi I 14/60] + 1442446527100 Exp[2 Pi I 15/60]),
+                  "m" -> -9
+                |>,
+                <|
+                  "e" -> (2878856912240 + -1745906701552 Exp[2 Pi I 2/60] + -1745906701552 Exp[2 Pi I 4/60] + 4662020717754 Exp[2 Pi I 5/60] + -1745906701552 Exp[2 Pi I 6/60] + -2665248586752 Exp[2 Pi I 7/60] + 1745906701552 Exp[2 Pi I 8/60] + -566475105344 Exp[2 Pi I 10/60] + 2665248586752 Exp[2 Pi I 13/60] + 1745906701552 Exp[2 Pi I 14/60] + -4662020717754 Exp[2 Pi I 15/60]),
+                  "m" -> -8
+                |>,
+                <|
+                  "e" -> (7276091372280 + 4827557620416 Exp[2 Pi I/60] + -2592848910504 Exp[2 Pi I 2/60] + -8862061330344 Exp[2 Pi I 4/60] + 6251718178596 Exp[2 Pi I 5/60] + -8862061330344 Exp[2 Pi I 6/60] + -13983149187168 Exp[2 Pi I 7/60] + 2592848910504 Exp[2 Pi I 8/60] + -4827557620416 Exp[2 Pi I 9/60] + 2084631807192 Exp[2 Pi I 10/60] + -4827557620416 Exp[2 Pi I 11/60] + 13983149187168 Exp[2 Pi I 13/60] + 8862061330344 Exp[2 Pi I 14/60] + -2517371102748 Exp[2 Pi I 15/60]),
+                  "m" -> -7
+                |>,
+                <|
+                  "e" -> (-24305940492650 + 12206175125330 Exp[2 Pi I 2/60] + 12206175125330 Exp[2 Pi I 4/60] + 12868616340141 Exp[2 Pi I 5/60] + 12206175125330 Exp[2 Pi I 6/60] + 12345859715802 Exp[2 Pi I 7/60] + -12206175125330 Exp[2 Pi I 8/60] + 6049882683660 Exp[2 Pi I 10/60] + -12345859715802 Exp[2 Pi I 13/60] + -12206175125330 Exp[2 Pi I 14/60] + -12868616340141 Exp[2 Pi I 15/60]),
+                  "m" -> -6
+                |>,
+                <|
+                  "e" -> (-5600988148768 + 17164635661696 Exp[2 Pi I/60] + 27928885948000 Exp[2 Pi I 2/60] + -6127470450080 Exp[2 Pi I 4/60] + 2552828413488 Exp[2 Pi I 5/60] + -6127470450080 Exp[2 Pi I 6/60] + -14961691721408 Exp[2 Pi I 7/60] + -27928885948000 Exp[2 Pi I 8/60] + -17164635661696 Exp[2 Pi I 9/60] + 18655647501024 Exp[2 Pi I 10/60] + -17164635661696 Exp[2 Pi I 11/60] + 14961691721408 Exp[2 Pi I 13/60] + 6127470450080 Exp[2 Pi I 14/60] + 612819815344 Exp[2 Pi I 15/60]),
+                  "m" -> -5
+                |>,
+                <|
+                  "e" -> (-23367201322080 + 26289757794144 Exp[2 Pi I 2/60] + 26289757794144 Exp[2 Pi I 4/60] + -9687790080648 Exp[2 Pi I 5/60] + 26289757794144 Exp[2 Pi I 6/60] + 26946565161984 Exp[2 Pi I 7/60] + -26289757794144 Exp[2 Pi I 8/60] + -1461278236032 Exp[2 Pi I 10/60] + -26946565161984 Exp[2 Pi I 13/60] + -26289757794144 Exp[2 Pi I 14/60] + 9687790080648 Exp[2 Pi I 15/60]),
+                  "m" -> -4
+                |>,
+                <|
+                  "e" -> (79139585895520 + 17340108745600 Exp[2 Pi I/60] + 1446173155040 Exp[2 Pi I 2/60] + -45227501120800 Exp[2 Pi I 4/60] + 26765189521680 Exp[2 Pi I 5/60] + -45227501120800 Exp[2 Pi I 6/60] + -77027838472640 Exp[2 Pi I 7/60] + -1446173155040 Exp[2 Pi I 8/60] + -17340108745600 Exp[2 Pi I 9/60] + -5976943996320 Exp[2 Pi I 10/60] + -17340108745600 Exp[2 Pi I 11/60] + 77027838472640 Exp[2 Pi I 13/60] + 45227501120800 Exp[2 Pi I 14/60] + -25697093325680 Exp[2 Pi I 15/60]),
+                  "m" -> -3
+                |>,
+                <|
+                  "e" -> (150719625951700 + -108562562345380 Exp[2 Pi I 2/60] + -108562562345380 Exp[2 Pi I 4/60] + 70640071936434 Exp[2 Pi I 5/60] + -108562562345380 Exp[2 Pi I 6/60] + -116409881792412 Exp[2 Pi I 7/60] + 108562562345380 Exp[2 Pi I 8/60] + -21078531803160 Exp[2 Pi I 10/60] + 116409881792412 Exp[2 Pi I 13/60] + 108562562345380 Exp[2 Pi I 14/60] + -70640071936434 Exp[2 Pi I 15/60]),
+                  "m" -> -2
+                |>,
+                <|
+                  "e" -> (-50359274791280 + -158487593472 Exp[2 Pi I/60] + -39412193140528 Exp[2 Pi I 2/60] + 62526598111952 Exp[2 Pi I 4/60] + -6225209644472 Exp[2 Pi I 5/60] + 62526598111952 Exp[2 Pi I 6/60] + -34563054000384 Exp[2 Pi I 7/60] + 39412193140528 Exp[2 Pi I 8/60] + 158487593472 Exp[2 Pi I 9/60] + -34153951271856 Exp[2 Pi I 10/60] + 158487593472 Exp[2 Pi I 11/60] + 34563054000384 Exp[2 Pi I 13/60] + -62526598111952 Exp[2 Pi I 14/60] + -14495514331064 Exp[2 Pi I 15/60]),
+                  "m" -> -1
+                |>,
+                <|
+                  "e" -> (247783929998748 Exp[2 Pi I/12] + -247783929998748 Exp[2 Pi I 3/12]),
+                  "m" -> 0
+                |>,
+                <|
+                  "e" -> (51579516461200 + 158487593472 Exp[2 Pi I/60] + 62526598111952 Exp[2 Pi I 2/60] + -39412193140528 Exp[2 Pi I 4/60] + 14337026737592 Exp[2 Pi I 5/60] + -39412193140528 Exp[2 Pi I 6/60] + -34721541593856 Exp[2 Pi I 7/60] + -62526598111952 Exp[2 Pi I 8/60] + -158487593472 Exp[2 Pi I 9/60] + 21986627951184 Exp[2 Pi I 10/60] + -158487593472 Exp[2 Pi I 11/60] + 34721541593856 Exp[2 Pi I 13/60] + 39412193140528 Exp[2 Pi I 14/60] + 6383697237944 Exp[2 Pi I 15/60]),
+                  "m" -> 1
+                |>,
+                <|
+                  "e" -> (98677624567340 + -17219477472860 Exp[2 Pi I 2/60] + -17219477472860 Exp[2 Pi I 4/60] + -1039306814286 Exp[2 Pi I 5/60] + -17219477472860 Exp[2 Pi I 6/60] + 16893143464548 Exp[2 Pi I 7/60] + 17219477472860 Exp[2 Pi I 8/60] + -40729073547240 Exp[2 Pi I 10/60] + -16893143464548 Exp[2 Pi I 13/60] + 17219477472860 Exp[2 Pi I 14/60] + 1039306814286 Exp[2 Pi I 15/60]),
+                  "m" -> 2
+                |>,
+                <|
+                  "e" -> (32465911619680 + -17340108745600 Exp[2 Pi I/60] + -45227501120800 Exp[2 Pi I 2/60] + 1446173155040 Exp[2 Pi I 4/60] + 43037202071280 Exp[2 Pi I 5/60] + 1446173155040 Exp[2 Pi I 6/60] + -59687729727040 Exp[2 Pi I 7/60] + 45227501120800 Exp[2 Pi I 8/60] + 17340108745600 Exp[2 Pi I 9/60] + -27935140778400 Exp[2 Pi I 10/60] + 17340108745600 Exp[2 Pi I 11/60] + 59687729727040 Exp[2 Pi I 13/60] + -1446173155040 Exp[2 Pi I 14/60] + -44105298267280 Exp[2 Pi I 15/60]),
+                  "m" -> 3
+                |>,
+                <|
+                  "e" -> (-75601786653600 + 25433071456416 Exp[2 Pi I 2/60] + 25433071456416 Exp[2 Pi I 4/60] + 1408289678712 Exp[2 Pi I 5/60] + 25433071456416 Exp[2 Pi I 6/60] + 17570754929664 Exp[2 Pi I 7/60] + -25433071456416 Exp[2 Pi I 8/60] + 25084357598592 Exp[2 Pi I 10/60] + -17570754929664 Exp[2 Pi I 13/60] + -25433071456416 Exp[2 Pi I 14/60] + -1408289678712 Exp[2 Pi I 15/60]),
+                  "m" -> 4
+                |>,
+                <|
+                  "e" -> (-39657344546848 + -17164635661696 Exp[2 Pi I/60] + -6127470450080 Exp[2 Pi I 2/60] + 27928885948000 Exp[2 Pi I 4/60] + 16551815846352 Exp[2 Pi I 5/60] + 27928885948000 Exp[2 Pi I 6/60] + 2202943940288 Exp[2 Pi I 7/60] + 6127470450080 Exp[2 Pi I 8/60] + 17164635661696 Exp[2 Pi I 9/60] + -6927188902176 Exp[2 Pi I 10/60] + 17164635661696 Exp[2 Pi I 11/60] + -2202943940288 Exp[2 Pi I 13/60] + -27928885948000 Exp[2 Pi I 14/60] + -19717464075184 Exp[2 Pi I 15/60]),
+                  "m" -> 5
+                |>,
+                <|
+                  "e" -> (-23179431831190 + 11424005134510 Exp[2 Pi I 2/60] + 11424005134510 Exp[2 Pi I 4/60] + 14455314729261 Exp[2 Pi I 5/60] + 11424005134510 Exp[2 Pi I 6/60] + 9048439815642 Exp[2 Pi I 7/60] + -11424005134510 Exp[2 Pi I 8/60] + 5877713348340 Exp[2 Pi I 10/60] + -9048439815642 Exp[2 Pi I 13/60] + -11424005134510 Exp[2 Pi I 14/60] + -14455314729261 Exp[2 Pi I 15/60]),
+                  "m" -> 6
+                |>,
+                <|
+                  "e" -> (1006878952440 + -4827557620416 Exp[2 Pi I/60] + -8862061330344 Exp[2 Pi I 2/60] + -2592848910504 Exp[2 Pi I 4/60] + 7344928723164 Exp[2 Pi I 5/60] + -2592848910504 Exp[2 Pi I 6/60] + -9155591566752 Exp[2 Pi I 7/60] + 8862061330344 Exp[2 Pi I 8/60] + 4827557620416 Exp[2 Pi I 9/60] + -498661849128 Exp[2 Pi I 10/60] + 4827557620416 Exp[2 Pi I 11/60] + 9155591566752 Exp[2 Pi I 13/60] + 2592848910504 Exp[2 Pi I 14/60] + -11079275799012 Exp[2 Pi I 15/60]),
+                  "m" -> 7
+                |>,
+                <|
+                  "e" -> (2942848262800 + -1296612666128 Exp[2 Pi I 2/60] + -1296612666128 Exp[2 Pi I 4/60] + 2450247487674 Exp[2 Pi I 5/60] + -1296612666128 Exp[2 Pi I 6/60] + 46582699008 Exp[2 Pi I 7/60] + 1296612666128 Exp[2 Pi I 8/60] + -823117798336 Exp[2 Pi I 10/60] + -46582699008 Exp[2 Pi I 13/60] + 1296612666128 Exp[2 Pi I 14/60] + -2450247487674 Exp[2 Pi I 15/60]),
+                  "m" -> 8
+                |>,
+                <|
+                  "e" -> (-9705230280 + -695599733440 Exp[2 Pi I/60] + 247668200600 Exp[2 Pi I 2/60] + 1140912407960 Exp[2 Pi I 4/60] + -746846793660 Exp[2 Pi I 5/60] + 1140912407960 Exp[2 Pi I 6/60] + 1364548688480 Exp[2 Pi I 7/60] + -247668200600 Exp[2 Pi I 8/60] + 695599733440 Exp[2 Pi I 9/60] + -772791812200 Exp[2 Pi I 10/60] + 695599733440 Exp[2 Pi I 11/60] + -1364548688480 Exp[2 Pi I 13/60] + -1140912407960 Exp[2 Pi I 14/60] + -196660302460 Exp[2 Pi I 15/60]),
+                  "m" -> 9
+                |>,
+                <|
+                  "e" -> (433368636958 + -204659012438 Exp[2 Pi I 2/60] + -204659012438 Exp[2 Pi I 4/60] + 243451604385 Exp[2 Pi I 5/60] + -204659012438 Exp[2 Pi I 6/60] + -270302421822 Exp[2 Pi I 7/60] + 204659012438 Exp[2 Pi I 8/60] + -114354812260 Exp[2 Pi I 10/60] + 270302421822 Exp[2 Pi I 13/60] + 204659012438 Exp[2 Pi I 14/60] + -243451604385 Exp[2 Pi I 15/60]),
+                  "m" -> 10
+                |>
+              },
+              "mu" -> 5
+            |>
+          }
+        |>
+      },
+      "vector_count" -> 121
+    |>,
+    "from" -> "rotation/Ih#/subduction_basis",
+    "full_set" -> "rotation/Ih#/subduction_basis/full_set",
+    "status" -> "split"
+  |>,
   "subduction_corepresentations" -> <|
     "J_max" -> 6,
     "g" -> {

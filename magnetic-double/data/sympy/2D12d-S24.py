@@ -18217,6 +18217,24 @@ o3md = {
     ],
     'splitting': [
         {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '1E1h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'i': 2}]}
+                    ]
+                },
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '2E1h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'i': 1}]}
+                    ]
+                }
+            ],
             'irrep': 'E1h',
             'terms': [
                 {'corepresentation': '1E1h', 'multiplicity': 1},
@@ -18224,6 +18242,24 @@ o3md = {
             ]
         },
         {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '1E3h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'i': 2}]}
+                    ]
+                },
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '2E3h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'i': 1}]}
+                    ]
+                }
+            ],
             'irrep': 'E3h',
             'terms': [
                 {'corepresentation': '1E3h', 'multiplicity': 1},
@@ -18231,6 +18267,24 @@ o3md = {
             ]
         },
         {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '1E5h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'i': 2}]}
+                    ]
+                },
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '2E5h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'i': 1}]}
+                    ]
+                }
+            ],
             'irrep': 'E5h',
             'terms': [
                 {'corepresentation': '1E5h', 'multiplicity': 1},
@@ -18238,6 +18292,24 @@ o3md = {
             ]
         },
         {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '1E7h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'i': 2}]}
+                    ]
+                },
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '2E7h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'i': 1}]}
+                    ]
+                }
+            ],
             'irrep': 'E7h',
             'terms': [
                 {'corepresentation': '1E7h', 'multiplicity': 1},
@@ -18245,6 +18317,24 @@ o3md = {
             ]
         },
         {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '1E9h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'i': 2}]}
+                    ]
+                },
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '2E9h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'i': 1}]}
+                    ]
+                }
+            ],
             'irrep': 'E9h',
             'terms': [
                 {'corepresentation': '1E9h', 'multiplicity': 1},
@@ -18252,6 +18342,24 @@ o3md = {
             ]
         },
         {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '1E11h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'i': 2}]}
+                    ]
+                },
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '2E11h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'i': 1}]}
+                    ]
+                }
+            ],
             'irrep': 'E11h',
             'terms': [
                 {'corepresentation': '1E11h', 'multiplicity': 1},
@@ -18259,6 +18367,24 @@ o3md = {
             ]
         },
         {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '1E13h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'i': 1}]}
+                    ]
+                },
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '2E13h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'i': 2}]}
+                    ]
+                }
+            ],
             'irrep': 'E13h',
             'terms': [
                 {'corepresentation': '1E13h', 'multiplicity': 1},
@@ -18266,6 +18392,24 @@ o3md = {
             ]
         },
         {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '1E15h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'i': 1}]}
+                    ]
+                },
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '2E15h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'i': 2}]}
+                    ]
+                }
+            ],
             'irrep': 'E15h',
             'terms': [
                 {'corepresentation': '1E15h', 'multiplicity': 1},
@@ -18273,6 +18417,24 @@ o3md = {
             ]
         },
         {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '1E17h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'i': 1}]}
+                    ]
+                },
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '2E17h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'i': 2}]}
+                    ]
+                }
+            ],
             'irrep': 'E17h',
             'terms': [
                 {'corepresentation': '1E17h', 'multiplicity': 1},
@@ -18280,6 +18442,24 @@ o3md = {
             ]
         },
         {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '1E19h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'i': 1}]}
+                    ]
+                },
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '2E19h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'i': 2}]}
+                    ]
+                }
+            ],
             'irrep': 'E19h',
             'terms': [
                 {'corepresentation': '1E19h', 'multiplicity': 1},
@@ -18287,6 +18467,24 @@ o3md = {
             ]
         },
         {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '1E21h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'i': 1}]}
+                    ]
+                },
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '2E21h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'i': 2}]}
+                    ]
+                }
+            ],
             'irrep': 'E21h',
             'terms': [
                 {'corepresentation': '1E21h', 'multiplicity': 1},
@@ -18294,6 +18492,24 @@ o3md = {
             ]
         },
         {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '1E23h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'i': 1}]}
+                    ]
+                },
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': '2E23h',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'i': 2}]}
+                    ]
+                }
+            ],
             'irrep': 'E23h',
             'terms': [
                 {'corepresentation': '1E23h', 'multiplicity': 1},
@@ -18301,6 +18517,1734 @@ o3md = {
             ]
         }
     ],
+    'subduction_basis': {
+        'enumerated': {
+            'block_count': 132,
+            'blocks': [
+                {
+                    'corepresentation': '1E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 1,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 1,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 3,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 3,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 3,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 3,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 5,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 5,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 5,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 5,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E5h',
+                    'dim': 1,
+                    'from': {'irrep': 'E5h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 5,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 5}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E5h',
+                    'dim': 1,
+                    'from': {'irrep': 'E5h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 5,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -5}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 7,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 7,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 7,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 7,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E5h',
+                    'dim': 1,
+                    'from': {'irrep': 'E5h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 7,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 5}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E5h',
+                    'dim': 1,
+                    'from': {'irrep': 'E5h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 7,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -5}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E7h',
+                    'dim': 1,
+                    'from': {'irrep': 'E7h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 7,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 7}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E7h',
+                    'dim': 1,
+                    'from': {'irrep': 'E7h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 7,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -7}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 9,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 9,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 9,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 9,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E5h',
+                    'dim': 1,
+                    'from': {'irrep': 'E5h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 9,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 5}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E5h',
+                    'dim': 1,
+                    'from': {'irrep': 'E5h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 9,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -5}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E7h',
+                    'dim': 1,
+                    'from': {'irrep': 'E7h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 9,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 7}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E7h',
+                    'dim': 1,
+                    'from': {'irrep': 'E7h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 9,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -7}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E9h',
+                    'dim': 1,
+                    'from': {'irrep': 'E9h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 9,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 9}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E9h',
+                    'dim': 1,
+                    'from': {'irrep': 'E9h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 9,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -9}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 11,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 11,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 11,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 11,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E5h',
+                    'dim': 1,
+                    'from': {'irrep': 'E5h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 11,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 5}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E5h',
+                    'dim': 1,
+                    'from': {'irrep': 'E5h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 11,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -5}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E7h',
+                    'dim': 1,
+                    'from': {'irrep': 'E7h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 11,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 7}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E7h',
+                    'dim': 1,
+                    'from': {'irrep': 'E7h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 11,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -7}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E9h',
+                    'dim': 1,
+                    'from': {'irrep': 'E9h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 11,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 9}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E9h',
+                    'dim': 1,
+                    'from': {'irrep': 'E9h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 11,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -9}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E11h',
+                    'dim': 1,
+                    'from': {'irrep': 'E11h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 11,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 11}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E11h',
+                    'dim': 1,
+                    'from': {'irrep': 'E11h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 11,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -11}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 13,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 13,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 13,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 13,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E5h',
+                    'dim': 1,
+                    'from': {'irrep': 'E5h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 13,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 5}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E5h',
+                    'dim': 1,
+                    'from': {'irrep': 'E5h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 13,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -5}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E7h',
+                    'dim': 1,
+                    'from': {'irrep': 'E7h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 13,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 7}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E7h',
+                    'dim': 1,
+                    'from': {'irrep': 'E7h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 13,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -7}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E9h',
+                    'dim': 1,
+                    'from': {'irrep': 'E9h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 13,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 9}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E9h',
+                    'dim': 1,
+                    'from': {'irrep': 'E9h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 13,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -9}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E11h',
+                    'dim': 1,
+                    'from': {'irrep': 'E11h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 13,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 11}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E11h',
+                    'dim': 1,
+                    'from': {'irrep': 'E11h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 13,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -11}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E13h',
+                    'dim': 1,
+                    'from': {'irrep': 'E13h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 13,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -13}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E13h',
+                    'dim': 1,
+                    'from': {'irrep': 'E13h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 13,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 13}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 15,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 15,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 15,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 15,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E5h',
+                    'dim': 1,
+                    'from': {'irrep': 'E5h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 15,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 5}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E5h',
+                    'dim': 1,
+                    'from': {'irrep': 'E5h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 15,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -5}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E7h',
+                    'dim': 1,
+                    'from': {'irrep': 'E7h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 15,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 7}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E7h',
+                    'dim': 1,
+                    'from': {'irrep': 'E7h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 15,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -7}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E9h',
+                    'dim': 1,
+                    'from': {'irrep': 'E9h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 15,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 9}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E9h',
+                    'dim': 1,
+                    'from': {'irrep': 'E9h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 15,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -9}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E11h',
+                    'dim': 1,
+                    'from': {'irrep': 'E11h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 15,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 11}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E11h',
+                    'dim': 1,
+                    'from': {'irrep': 'E11h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 15,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -11}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E13h',
+                    'dim': 1,
+                    'from': {'irrep': 'E13h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 15,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -13}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E13h',
+                    'dim': 1,
+                    'from': {'irrep': 'E13h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 15,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 13}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E15h',
+                    'dim': 1,
+                    'from': {'irrep': 'E15h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 15,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -15}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E15h',
+                    'dim': 1,
+                    'from': {'irrep': 'E15h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 15,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 15}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 17,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 17,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 17,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 17,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E5h',
+                    'dim': 1,
+                    'from': {'irrep': 'E5h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 17,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 5}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E5h',
+                    'dim': 1,
+                    'from': {'irrep': 'E5h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 17,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -5}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E7h',
+                    'dim': 1,
+                    'from': {'irrep': 'E7h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 17,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 7}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E7h',
+                    'dim': 1,
+                    'from': {'irrep': 'E7h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 17,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -7}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E9h',
+                    'dim': 1,
+                    'from': {'irrep': 'E9h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 17,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 9}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E9h',
+                    'dim': 1,
+                    'from': {'irrep': 'E9h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 17,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -9}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E11h',
+                    'dim': 1,
+                    'from': {'irrep': 'E11h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 17,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 11}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E11h',
+                    'dim': 1,
+                    'from': {'irrep': 'E11h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 17,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -11}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E13h',
+                    'dim': 1,
+                    'from': {'irrep': 'E13h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 17,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -13}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E13h',
+                    'dim': 1,
+                    'from': {'irrep': 'E13h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 17,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 13}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E15h',
+                    'dim': 1,
+                    'from': {'irrep': 'E15h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 17,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -15}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E15h',
+                    'dim': 1,
+                    'from': {'irrep': 'E15h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 17,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 15}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E17h',
+                    'dim': 1,
+                    'from': {'irrep': 'E17h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 17,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -17}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E17h',
+                    'dim': 1,
+                    'from': {'irrep': 'E17h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 17,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 17}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E5h',
+                    'dim': 1,
+                    'from': {'irrep': 'E5h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 5}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E5h',
+                    'dim': 1,
+                    'from': {'irrep': 'E5h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -5}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E7h',
+                    'dim': 1,
+                    'from': {'irrep': 'E7h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 7}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E7h',
+                    'dim': 1,
+                    'from': {'irrep': 'E7h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -7}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E9h',
+                    'dim': 1,
+                    'from': {'irrep': 'E9h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 9}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E9h',
+                    'dim': 1,
+                    'from': {'irrep': 'E9h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -9}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E11h',
+                    'dim': 1,
+                    'from': {'irrep': 'E11h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 11}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E11h',
+                    'dim': 1,
+                    'from': {'irrep': 'E11h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -11}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E13h',
+                    'dim': 1,
+                    'from': {'irrep': 'E13h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -13}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E13h',
+                    'dim': 1,
+                    'from': {'irrep': 'E13h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 13}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E15h',
+                    'dim': 1,
+                    'from': {'irrep': 'E15h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -15}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E15h',
+                    'dim': 1,
+                    'from': {'irrep': 'E15h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 15}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E17h',
+                    'dim': 1,
+                    'from': {'irrep': 'E17h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -17}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E17h',
+                    'dim': 1,
+                    'from': {'irrep': 'E17h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 17}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E19h',
+                    'dim': 1,
+                    'from': {'irrep': 'E19h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -19}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E19h',
+                    'dim': 1,
+                    'from': {'irrep': 'E19h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 19,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 19}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E1h',
+                    'dim': 1,
+                    'from': {'irrep': 'E1h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -1}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E3h',
+                    'dim': 1,
+                    'from': {'irrep': 'E3h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -3}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E5h',
+                    'dim': 1,
+                    'from': {'irrep': 'E5h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 5}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E5h',
+                    'dim': 1,
+                    'from': {'irrep': 'E5h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -5}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E7h',
+                    'dim': 1,
+                    'from': {'irrep': 'E7h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 7}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E7h',
+                    'dim': 1,
+                    'from': {'irrep': 'E7h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -7}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E9h',
+                    'dim': 1,
+                    'from': {'irrep': 'E9h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 9}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E9h',
+                    'dim': 1,
+                    'from': {'irrep': 'E9h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -9}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E11h',
+                    'dim': 1,
+                    'from': {'irrep': 'E11h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 11}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E11h',
+                    'dim': 1,
+                    'from': {'irrep': 'E11h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -11}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E13h',
+                    'dim': 1,
+                    'from': {'irrep': 'E13h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -13}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E13h',
+                    'dim': 1,
+                    'from': {'irrep': 'E13h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 13}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E15h',
+                    'dim': 1,
+                    'from': {'irrep': 'E15h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -15}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E15h',
+                    'dim': 1,
+                    'from': {'irrep': 'E15h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 15}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E17h',
+                    'dim': 1,
+                    'from': {'irrep': 'E17h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -17}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E17h',
+                    'dim': 1,
+                    'from': {'irrep': 'E17h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 17}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E19h',
+                    'dim': 1,
+                    'from': {'irrep': 'E19h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': -19}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E19h',
+                    'dim': 1,
+                    'from': {'irrep': 'E19h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': 19}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '1E21h',
+                    'dim': 1,
+                    'from': {'irrep': 'E21h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8))), 'twoM': -21}],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'corepresentation': '2E21h',
+                    'dim': 1,
+                    'from': {'irrep': 'E21h', 'kappa': 1},
+                    'kappa': 1,
+                    'twoJ': 21,
+                    'vectors': [
+                        {
+                            'components': [{'e': (Rational(-1,1)*exp(2*pi*I*Rational(3,8))), 'twoM': 21}],
+                            'mu': 1
+                        }
+                    ]
+                }
+            ],
+            'twoJ_max': 21,
+            'twoJ_min': 1,
+            'vector_count': 132
+        },
+        'from': 'double/2D12d#/subduction_basis',
+        'status': 'split'
+    },
     'subduction_corepresentations': {
         'g': [
             {

@@ -744,30 +744,886 @@ o3m = <|
   },
   "splitting" -> {
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "A",
+          "partners" -> {<|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1|>}|>}
+        |>
+      },
       "irrep" -> "Ap",
       "terms" -> {<|"corepresentation" -> "A", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "1E1",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> 1, "i" -> 2|>}|>
+          }
+        |>
+      },
       "irrep" -> "1E1p",
       "terms" -> {<|"corepresentation" -> "1E1", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "1E2",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> 1, "i" -> 2|>}|>
+          }
+        |>
+      },
       "irrep" -> "1E2p",
       "terms" -> {<|"corepresentation" -> "1E2", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "A",
+          "partners" -> {<|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 1|>}|>}
+        |>
+      },
       "irrep" -> "App",
       "terms" -> {<|"corepresentation" -> "A", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "1E1",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> -1, "i" -> 2|>}|>
+          }
+        |>
+      },
       "irrep" -> "1E1pp",
       "terms" -> {<|"corepresentation" -> "1E1", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "1E2",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> -1, "i" -> 2|>}|>
+          }
+        |>
+      },
       "irrep" -> "1E2pp",
       "terms" -> {<|"corepresentation" -> "1E2", "multiplicity" -> 1|>}
     |>
   },
+  "subduction_basis" -> <|
+    "enumerated" -> <|
+      "J_max" -> 10,
+      "J_min" -> 0,
+      "block_count" -> 73,
+      "blocks" -> {
+        <|
+          "J" -> 0,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "Ap", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> 0|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 1,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "App", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> Exp[2 Pi I/4], "m" -> 0|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 1,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1p", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 1|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> -1|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 2,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "Ap", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> 0|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 2,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1pp", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 1|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> -1|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 2,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2p", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 2|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> -2|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 3,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "App", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> Exp[2 Pi I/4], "m" -> 0|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 3,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1p", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 1|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> -1|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 3,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2p", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -3|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> 3|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 3,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2pp", "kappa" -> 1|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 2|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> -2|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 4,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "Ap", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> 0|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 4,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1p", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -4|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> 4|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 4,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1pp", "kappa" -> 1|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 1|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> -1|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 4,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2p", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 2|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> -2|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 4,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2pp", "kappa" -> 1|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -3|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> 3|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 5,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "Ap", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {<|"m" -> 5, "q" -> {1, 1}|>, <|"m" -> -5, "q" -> {1, 1}|>},
+              "factor" -> Exp[2 Pi I/4],
+              "mu" -> 1
+            |>
+          }
+        |>,
+        <|
+          "J" -> 5,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "Ap", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 5|>, <|"e" -> -1, "m" -> -5|>}, "mu" -> 1|>
+          }
+        |>,
+        <|
+          "J" -> 5,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "App", "kappa" -> 1|>,
+          "kappa" -> 3,
+          "vectors" -> {<|"components" -> {<|"e" -> Exp[2 Pi I/4], "m" -> 0|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 5,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1p", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 1|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> -1|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 5,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1pp", "kappa" -> 1|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -4|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> 4|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 5,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2p", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -3|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> 3|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 5,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2pp", "kappa" -> 1|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 2|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> -2|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 6,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "Ap", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> 0|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 6,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "App", "kappa" -> 1|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 5|>, <|"e" -> 1, "m" -> -5|>}, "mu" -> 1|>
+          }
+        |>,
+        <|
+          "J" -> 6,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "App", "kappa" -> 2|>,
+          "kappa" -> 3,
+          "vectors" -> {
+            <|
+              "components" -> {<|"m" -> 5, "q" -> {1, 1}|>, <|"m" -> -5, "q" -> {-1, 1}|>},
+              "factor" -> Exp[2 Pi I/4],
+              "mu" -> 1
+            |>
+          }
+        |>,
+        <|
+          "J" -> 6,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1p", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -4|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> 4|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 6,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1p", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 6|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> -6|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 6,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1pp", "kappa" -> 1|>,
+          "kappa" -> 3,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 1|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> -1|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 6,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2p", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 2|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> -2|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 6,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2pp", "kappa" -> 1|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -3|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> 3|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 7,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "Ap", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {<|"m" -> 5, "q" -> {1, 1}|>, <|"m" -> -5, "q" -> {1, 1}|>},
+              "factor" -> Exp[2 Pi I/4],
+              "mu" -> 1
+            |>
+          }
+        |>,
+        <|
+          "J" -> 7,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "Ap", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 5|>, <|"e" -> -1, "m" -> -5|>}, "mu" -> 1|>
+          }
+        |>,
+        <|
+          "J" -> 7,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "App", "kappa" -> 1|>,
+          "kappa" -> 3,
+          "vectors" -> {<|"components" -> {<|"e" -> Exp[2 Pi I/4], "m" -> 0|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 7,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1p", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 1|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> -1|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 7,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1pp", "kappa" -> 1|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -4|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> 4|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 7,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1pp", "kappa" -> 2|>,
+          "kappa" -> 3,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 6|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> -6|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 7,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2p", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -3|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> 3|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 7,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2p", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 7|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> -7|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 7,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2pp", "kappa" -> 1|>,
+          "kappa" -> 3,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 2|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> -2|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 8,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "Ap", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> 0|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 8,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "App", "kappa" -> 1|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 5|>, <|"e" -> 1, "m" -> -5|>}, "mu" -> 1|>
+          }
+        |>,
+        <|
+          "J" -> 8,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "App", "kappa" -> 2|>,
+          "kappa" -> 3,
+          "vectors" -> {
+            <|
+              "components" -> {<|"m" -> 5, "q" -> {1, 1}|>, <|"m" -> -5, "q" -> {-1, 1}|>},
+              "factor" -> Exp[2 Pi I/4],
+              "mu" -> 1
+            |>
+          }
+        |>,
+        <|
+          "J" -> 8,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1p", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -4|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> 4|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 8,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1p", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 6|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> -6|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 8,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1pp", "kappa" -> 1|>,
+          "kappa" -> 3,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 1|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> -1|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 8,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2p", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 2|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> -2|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 8,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2p", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -8|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> 8|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 8,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2pp", "kappa" -> 1|>,
+          "kappa" -> 3,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -3|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> 3|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 8,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2pp", "kappa" -> 2|>,
+          "kappa" -> 4,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 7|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> -7|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 9,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "Ap", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|
+              "components" -> {<|"m" -> 5, "q" -> {1, 1}|>, <|"m" -> -5, "q" -> {1, 1}|>},
+              "factor" -> Exp[2 Pi I/4],
+              "mu" -> 1
+            |>
+          }
+        |>,
+        <|
+          "J" -> 9,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "Ap", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 5|>, <|"e" -> -1, "m" -> -5|>}, "mu" -> 1|>
+          }
+        |>,
+        <|
+          "J" -> 9,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "App", "kappa" -> 1|>,
+          "kappa" -> 3,
+          "vectors" -> {<|"components" -> {<|"e" -> Exp[2 Pi I/4], "m" -> 0|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 9,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1p", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 1|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> -1|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 9,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1p", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -9|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> 9|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 9,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1pp", "kappa" -> 1|>,
+          "kappa" -> 3,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -4|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> 4|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 9,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1pp", "kappa" -> 2|>,
+          "kappa" -> 4,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 6|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> -6|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 9,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2p", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -3|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> 3|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 9,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2p", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 7|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> -7|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 9,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2pp", "kappa" -> 1|>,
+          "kappa" -> 3,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 2|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> -2|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 9,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2pp", "kappa" -> 2|>,
+          "kappa" -> 4,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -8|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> -1, "m" -> 8|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "Ap", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> 0|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "Ap", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 10|>, <|"e" -> 1, "m" -> -10|>}, "mu" -> 1|>
+          }
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "Ap", "kappa" -> 3|>,
+          "kappa" -> 3,
+          "vectors" -> {
+            <|
+              "components" -> {<|"m" -> 10, "q" -> {1, 1}|>, <|"m" -> -10, "q" -> {-1, 1}|>},
+              "factor" -> Exp[2 Pi I/4],
+              "mu" -> 1
+            |>
+          }
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "App", "kappa" -> 1|>,
+          "kappa" -> 4,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 5|>, <|"e" -> 1, "m" -> -5|>}, "mu" -> 1|>
+          }
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "A",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "App", "kappa" -> 2|>,
+          "kappa" -> 5,
+          "vectors" -> {
+            <|
+              "components" -> {<|"m" -> 5, "q" -> {1, 1}|>, <|"m" -> -5, "q" -> {-1, 1}|>},
+              "factor" -> Exp[2 Pi I/4],
+              "mu" -> 1
+            |>
+          }
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1p", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -4|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> 4|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1p", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 6|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> -6|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1pp", "kappa" -> 1|>,
+          "kappa" -> 3,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 1|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> -1|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "1E1",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E1pp", "kappa" -> 2|>,
+          "kappa" -> 4,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -9|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> 9|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2p", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 2|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> -2|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2p", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -8|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> 8|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2pp", "kappa" -> 1|>,
+          "kappa" -> 3,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> -3|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> 3|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "J" -> 10,
+          "corepresentation" -> "1E2",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "1E2pp", "kappa" -> 2|>,
+          "kappa" -> 4,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> 1, "m" -> 7|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> 1, "m" -> -7|>}, "mu" -> 2|>
+          }
+        |>
+      },
+      "vector_count" -> 121
+    |>,
+    "from" -> "rotation/C5h#/subduction_basis",
+    "status" -> "split"
+  |>,
   "subduction_corepresentations" -> <|
     "J_max" -> 6,
     "g" -> {

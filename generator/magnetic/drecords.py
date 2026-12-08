@@ -7,7 +7,7 @@ the case, indicator, partner and N of each spinor corepresentation, the merged c
 corepresentation table, the derived values of the antiunitary classes under the law of section 40.2, the signs of 2G's
 classes (magnetic type III), the decompositions of the symmetrized powers and of the products with a spinor factor, their
 Clebsch-Gordan coefficients where they are not volume II's blocks times 1 or i, the multiplicities in D^(J,p) of
-Pin^-(3)1' for half-integer J <= TWOJ_MAX/2, the splitting table of the spinor corepresentations of 2G1', the operators
+Pin^-(3)1' for half-integer J <= TWOJ_MAX/2, the splitting table of the spinor corepresentations of 2G1' with its matrices and the bases adapted to a, the operators
 inside each spinor level of dimension 2 or more (magnetic type III) and its subgroup lattice.  It names every other value by a pointer: volume III's record M that it covers, 2G and 2H of volume II, the
 spinor irreps of 2H, M's corepresentations (those on which E-bar acts as +1), M's products, the grey N (2G's block).
 
@@ -24,6 +24,7 @@ from . import pointer
 from . import clebsch_gordan as CGM
 from . import dclebsch_gordan as DCG
 from . import dcoreps as DC
+from . import bw_bases as BWB
 from . import dlattice as DL
 from . import dpoint as DP
 from . import level_couplings as LC
@@ -180,6 +181,10 @@ def record(stem):
     doc["fusion"], doc["clebsch_gordan"] = DCG.tables(M, coreps, n_matrices)
     doc["subduction_corepresentations"] = subduction_corepresentations(M, coreps)
     doc["subgroup_lattice"] = DL.subgroup_lattice(M)
+    if not M.grey:
+        # the bases at half-integer J adapted to the representative (section 42.4): splitting[].blocks and
+        # subduction_basis
+        BWB.add_to_record(names.CATALOGUE, stem, doc)
     # the couplings of the spinor levels (section 45.2): level_couplings and vector_series, and the record's file of
     # tensors
     LC.add_to_record(names.CATALOGUE, stem, doc)

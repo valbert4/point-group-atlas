@@ -16,6 +16,7 @@ from fractions import Fraction as F
 from .. import names, serialize
 from . import hasse
 from . import latex as L
+from . import bw_bases as BB
 from . import magnetic_latex as ML
 from .angular import SUBDUCTION_RULE
 from .double_latex import follow, record_of, target
@@ -1385,7 +1386,7 @@ PARTS = (
                          ("fusion", section_fusion), ("clebsch_gordan", section_clebsch_gordan))),
     ("Subgroups", (("subgroups", section_subgroups), ("subduction", section_subduction),
                    ("level_operators", section_level_operators))),
-    ("Angular momentum", (("subduction_o3", section_subduction_parent),)),
+    ("Angular momentum", (("subduction_o3", section_subduction_parent), ("bases", BB.section_bases))),
     ("Tensors", (("time_odd", ML.section_time_odd), ("multipoles", section_multipoles),
                  ("level_couplings", section_level_couplings), ("invariants", ML.section_invariants))),
 )

@@ -373,6 +373,46 @@ Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../..
 \leavevmode\label{n:index.J}\label{n:index.parity}The irrep $\irrJp{J}{p}$ of $\grp{O(3)1'}$ has angular momentum $J$ and parity $p$ ($\ptag{g}$ for $p = +1$, $\ptag{u}$ for $p = -1$), and time reversal acts on it as on its kets (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.31.1}{31.1}). A corepresentation occurs in its restriction to $\grp{O(3)}(\grp{SO(3)})$ as often as its first irrep occurs in the restriction to $\grp{SO(3)}$ (the section Subduction from $\grp{O(3)}$ of the document of \href{../../../rotation/data/pdf/SO3.pdf}{$\grp{SO(3)}$}). For every $J$,
 \begin{equation}\label{e:o3rule}\restr{\irrJp{J}{p}}{\grp{O(3)}(\grp{SO(3)})} = \irrJ{J}\quad\text{for both } p.\end{equation}
 The record also holds the restrictions for $J \le 6$ (\texttt{subduction\symbol{95}corepresentations}).
+\needspace{103pt}
+\section{Symmetry-adapted bases}\label{s:bases}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../rotation/CONVENTIONS.pdf\#conv.14}{14}, \href{../../CONVENTIONS.pdf\#conv.32.4}{32.4} and \href{../../CONVENTIONS.pdf\#conv.37.4}{37.4}.
+\leavevmode\label{n:index.m}The kets $\jm{J}{m}$ are the spherical harmonics, and a vector is listed by its coefficients $e_m$ as in the bases of \href{../../../rotation/data/pdf/O3.pdf}{$\grp{O(3)}$} (the section Symmetry-adapted bases of its document).
+The amplitude of $\jm{J}{m}$ is $e_m\sqrt{F_m/\mathrm{tot}}$, with $F_m = (J+m)!\,(J-m)!$ and $\mathrm{tot} = \sum_m |e_m|^2F_m$.
+A block is a copy of a corepresentation of $\grp{O(3)}(\grp{SO(3)})$: its partners obey the partner law of the corepresentation on the elements of $\grp{SO(3)}$, and the inverse of the representative acts on them by the complex conjugate of the unitary part of the matrix of the representative (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.32.4}{32.4}). The copies are the blocks of $\grp{O(3)}$, adapted to time reversal, times the splitting matrices of the field \texttt{splitting} at the index of each family, each multiplied by the sign that puts the first nonzero coefficient of its partner 1 in the phase form, in the order of its components. \label{n:index.copy}\label{n:head.from}The index $\mult$ numbers the copies of a corepresentation at one $J$ in the irrep order of $\grp{O(3)}$, then by the copy index of the block of $\grp{O(3)}$ that they come from (from).
+\leavevmode\label{n:matrix.intertwiner}\label{n:head.case}The table gives the splitting matrix $S$ of each family of \href{../../../rotation/data/pdf/O3.pdf}{$\grp{O(3)}$} over $\mathbb{R}$ (irrep) and each corepresentation of its restriction (corep), by the case of the index, as the multiple of the identity.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{@{}llll@{}}\toprule
+irrep & corep & case & $S$\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irrJp{J}{+}$ & $\irrJ{J}$ & $J$ even & $1$\\*
+$\irrJp{J}{+}$ & $\irrJ{J}$ & $J$ odd & $\iunit{}$\\*
+$\irrJp{J}{-}$ & $\irrJ{J}$ & $J$ even & $\iunit{}$\\*
+$\irrJp{J}{-}$ & $\irrJ{J}$ & $J$ odd & $1$\\
+\bottomrule\end{longtable}}
+The bases have 5 blocks and 25 vectors at $J = 0, 1, \dots, 4$. \label{n:head.vector}A row gives a vector of a block at $J$: its corepresentation and copy index $\mult$, the irrep and the copy index of the block of $\grp{O(3)}$ it comes from, the partner index $\intx$ and the vector.
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}rlrlr@{\hspace{4pt}}l@{\hspace{18pt}}rlrlr@{\hspace{4pt}}l@{}}\toprule
+$J$ & corep & $\mult$ & from & $\intx$ & vector & $J$ & corep & $\mult$ & from & $\intx$ & vector\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+0 & $\irrJ{0}$ & 1 & $\irrJp{0}{+}, 1$ & 1 & $\jm{0}{0}$ & 3 & $\irrJ{3}$ & 1 & $\irrJp{3}{-}, 1$ & 1 & $\jm{3}{3}$\\*\noalign{\vskip 1.5pt}\multispan{6}\leaders\hrule height\cmidrulewidth\hfill\kern0pt\hskip18pt & \multispan{6}\\*\noalign{\vskip 1.5pt}
+1 & $\irrJ{1}$ & 1 & $\irrJp{1}{-}, 1$ & 1 & $\jm{1}{1}$ & 3 & $\irrJ{3}$ & 1 & $\irrJp{3}{-}, 1$ & 2 & $\jm{3}{2}$\\*
+1 & $\irrJ{1}$ & 1 & $\irrJp{1}{-}, 1$ & 2 & $\jm{1}{0}$ & 3 & $\irrJ{3}$ & 1 & $\irrJp{3}{-}, 1$ & 3 & $\jm{3}{1}$\\*
+1 & $\irrJ{1}$ & 1 & $\irrJp{1}{-}, 1$ & 3 & $\jm{1}{-1}$ & 3 & $\irrJ{3}$ & 1 & $\irrJp{3}{-}, 1$ & 4 & $\jm{3}{0}$\\*\noalign{\vskip 1.5pt}\multispan{6}\leaders\hrule height\cmidrulewidth\hfill\kern0pt\hskip18pt & \multispan{6}\\*\noalign{\vskip 1.5pt}
+2 & $\irrJ{2}$ & 1 & $\irrJp{2}{+}, 1$ & 1 & $\jm{2}{2}$ & 3 & $\irrJ{3}$ & 1 & $\irrJp{3}{-}, 1$ & 5 & $\jm{3}{-1}$\\*
+2 & $\irrJ{2}$ & 1 & $\irrJp{2}{+}, 1$ & 2 & $\jm{2}{1}$ & 3 & $\irrJ{3}$ & 1 & $\irrJp{3}{-}, 1$ & 6 & $\jm{3}{-2}$\\*
+2 & $\irrJ{2}$ & 1 & $\irrJp{2}{+}, 1$ & 3 & $\jm{2}{0}$ & 3 & $\irrJ{3}$ & 1 & $\irrJp{3}{-}, 1$ & 7 & $\jm{3}{-3}$\\*
+2 & $\irrJ{2}$ & 1 & $\irrJp{2}{+}, 1$ & 4 & $\jm{2}{-1}$ &  &  &  &  &  & \\*
+2 & $\irrJ{2}$ & 1 & $\irrJp{2}{+}, 1$ & 5 & $\jm{2}{-2}$ &  &  &  &  &  & \\
+\grouprule{0pt}{\heavyrulewidth}
+4 & $\irrJ{4}$ & 1 & $\irrJp{4}{+}, 1$ & 1 & $\jm{4}{4}$ &  &  &  &  &  & \\*
+4 & $\irrJ{4}$ & 1 & $\irrJp{4}{+}, 1$ & 2 & $\jm{4}{3}$ &  &  &  &  &  & \\*
+4 & $\irrJ{4}$ & 1 & $\irrJp{4}{+}, 1$ & 3 & $\jm{4}{2}$ &  &  &  &  &  & \\*
+4 & $\irrJ{4}$ & 1 & $\irrJp{4}{+}, 1$ & 4 & $\jm{4}{1}$ &  &  &  &  &  & \\*
+4 & $\irrJ{4}$ & 1 & $\irrJp{4}{+}, 1$ & 5 & $\jm{4}{0}$ &  &  &  &  &  & \\*
+4 & $\irrJ{4}$ & 1 & $\irrJp{4}{+}, 1$ & 6 & $\jm{4}{-1}$ &  &  &  &  &  & \\*
+4 & $\irrJ{4}$ & 1 & $\irrJp{4}{+}, 1$ & 7 & $\jm{4}{-2}$ &  &  &  &  &  & \\*
+4 & $\irrJ{4}$ & 1 & $\irrJp{4}{+}, 1$ & 8 & $\jm{4}{-3}$ &  &  &  &  &  & \\*
+4 & $\irrJ{4}$ & 1 & $\irrJp{4}{+}, 1$ & 9 & $\jm{4}{-4}$ &  &  &  &  &  & \\
+\bottomrule\end{longtable}}
+The closed form of the bases of $\grp{O(3)}$ times the splitting matrices gives every larger $J$.
 \needspace{171pt}
 \partbox{Tensors}
 \section{Tensors odd under time reversal}\label{s:time_odd}

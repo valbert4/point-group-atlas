@@ -19,7 +19,7 @@ SECTIONS = tuple("conventions|conv:%d|" % n for n in range(30, 40))
 # Rotation's registry gives another meaning hold too.
 PARTS = ("identification", "elements", "class_space", "irreps", "families", "character_table",
          "corep_matrices", "symmetrized_powers", "fusion", "clebsch_gordan", "subgroups",
-         "subduction", "level_operators", "subduction_o3", "time_odd", "multipoles", "level_couplings",
+         "subduction", "level_operators", "subduction_o3", "bases", "time_odd", "multipoles", "level_couplings",
          "invariants")
 DOCUMENTS = tuple("*|%s|" % k for k in ("title",) + PARTS)
 LOCAL = SECTIONS + DOCUMENTS
@@ -84,8 +84,8 @@ MAGNETIC = (
     S("set.quaternion", "set", r"\mathbb{H}", "the quaternions", r"\mathbb{H}",
       defined="standard"),
     S("matrix.corep", "matrix", r"\mathcal{D}",
-      r"a corepresentation, in the order of operators", r"\mathcal{D}", r"\mathcal{D}(.)",
-      scope=LOCAL, defined="conv:32.2", index=True),
+      r"a corepresentation, in the order of operators, with $\mathcal{D}'$ its conjugate", r"\mathcal{D}",
+      r"\mathcal{D}(.)", r"\mathcal{D}'", scope=LOCAL, defined="conv:32.2", index=True),
     S("operator.conjugation", "operator", "K", "the complex conjugation", "K",
       scope=LOCAL, defined="conv:32.2", index=True),
     # the heads of the tables of the documents
@@ -95,6 +95,9 @@ MAGNETIC = (
     H("head.corep", "head", "corep",
       r"a corepresentation, named by its irreps, or the one that contains an irrep", "corep",
       defined=("part:irreps", "part:families", "part:corep_matrices", "conv:32.3")),
+    H("head.from", "head", "from",
+      r"the block of $\grp{G}$ that a copy of a corepresentation comes from, by its irrep and its copy index",
+      "from", defined=("part:bases", "conv:32.4")),
     H("head.magnetic.type", "head", "type",
       r"the magnetic type of a subgroup, I, II or III", "type",
       defined=("part:subgroups", "conv:36")),
@@ -186,13 +189,19 @@ MAGNETIC = (
     S("local.coupling.partners", "local", r"A_{\mu}, B_{\mu}",
       r"the partners of a copy of a corepresentation in the operators on a level and in a quantity", r"A_{*}",
       r"B_{*}", r"B_{*}^{\dagger}", scope=("conventions|conv:35|",), defined="conv:35.2"),
+    S("local.coupling.bar", "local", "Z",
+      r"the matrix that carries the complex conjugate of the matrices of a corepresentation onto those of its "
+      r"conjugate", "Z", "Z^{-#}", scope=("conventions|conv:35|",), defined="conv:35.2"),
+    S("local.splitting.reversal", "local", "W",
+      r"the matrix of time reversal on a copy of a corepresentation of $\grp{G1'}$", "W",
+      scope=("conventions|conv:33|",), defined="conv:33.1"),
     S("local.coupling.rank", "local", "k",
       r"the rank of a unit tensor operator on the space of a restriction", "k", scope=("conventions|conv:35|",),
       defined="conv:35.2"),
     S("matrix.corep.n", "matrix", "N",
       r"the unitary matrix of the representative in the cases (a) and (b), with "
       r"$D^{\Lambda}(\elt{h})^{\top} N = N\, D^{\Lambda^{\elt{a}}}(\elt{h})^{\top}$",
-      "N", "N^{*}", "N_{*}", "N^{-#}", scope=SECTIONS + ("*|corep_matrices|",),
+      "N", "N^{*}", "N_{*}", "N^{-#}", "N^{*}_{*}", scope=SECTIONS + ("*|corep_matrices|",),
       defined="conv:32.2", index=True),
     # the invariants in two vectors (section 35.1, which writes the degrees as field names): the first and the second
     # vector of a pair, the polar vector even under time reversal and the axial vector odd under it in two_vectors
@@ -241,6 +250,7 @@ MAGNETIC = (
     S("matrix.corep.unitary", "matrix", "U",
       r"the unitary part of the matrix of the representative in a corepresentation, "
       r"$\mathcal{D}(\elt{a}) = UK$, with $U_1$ and $U_2$ those of two factors", "U", "U_{#}", "U^{*}", r"U^{\top}",
+      "U^{*}_{*}",
       scope=SECTIONS, index=True, defined="conv:38"),
     S("matrix.cg.first", "matrix", r"C_{\Lambda}",
       r"the first $d_{\Lambda}$ columns of a Clebsch–Gordan block $C$ of a corepresentation, "
@@ -295,6 +305,14 @@ REPLACE = {"function.timereversal": {"glyph": r"\varTheta", "forms": (r"\varThet
                                                 "of a corepresentation in a product"},
            # a power of an element of the unitary half too (section 34)
            "element.power": {"forms": ("g^{#}", "g^{k}", "h^{#}")},
+           # the common factor of a vector of the bases adapted to the representative too (section 32.4)
+           "index.factor.c": {"scope": ("exceptional|multiplicities|", "exceptional|bases|", "*|bases|")},
+           # the splitting matrices of the corepresentations of G1' too (sections 32.4 and 33.1)
+           "matrix.intertwiner": {"meaning": r"an intertwiner: from a parent block to an irrep of a derived record, "
+                                             r"or the splitting matrix of a corepresentation of $\grp{G1'}$ into "
+                                             r"the copies of the terms of its restriction",
+                                  "forms": ("S", "S_{*}", "S^{\\dagger}", "S^{*}"),
+                                  "defined": ("part:bases", "conv:14", "conv:33.1")},
            # the polynomial of an invariant in two vectors too (section 35.1)
            "head.polynomial": {"meaning": r"the polynomial in $x$, $y$, $z$ of a function or of an "
                                           r"invariant, or in the components of two vectors",
@@ -345,8 +363,11 @@ USED = (
     "local.dummy.h", "local.dummy.n", "head.class", "head.irrep", "head.bilbao", "head.reality",
     "head.conjugate", "head.subgroup", "head.order", "head.conjugates", "head.normal",
     "head.index.family", "head.parity", "head.polynomial", "head.component", "head.element",
-    "head.family.irreps", "set.cell", "operator.real", "operator.imaginary", "index.partner.summed",
+    "head.family.irreps", "set.cell", "index.partner.summed",
     "matrix.operator", "matrix.rotation", "index.ketweight",
+    # the bases adapted to the representative (section 32.4)
+    "index.ketcoefficient", "index.total", "index.factor.c", "index.multiplicity.copies", "head.vector", "head.case",
+    "matrix.intertwiner", "arithmetic.factorial", "delimiter.bar", "vector.basis.symmetry",
 )
 
 

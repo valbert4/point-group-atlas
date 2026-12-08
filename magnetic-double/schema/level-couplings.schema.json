@@ -173,6 +173,10 @@
                             "description": "See CONVENTIONS.md section 45.2.",
                             "type": "integer"
                           },
+                          "unit": {
+                            "description": "See CONVENTIONS.md section 45.2.",
+                            "type": "string"
+                          },
                           "via": {
                             "anyOf": [
                               {
@@ -205,7 +209,11 @@
                         },
                         "required": [
                           "c",
-                          "copy"
+                          "copy",
+                          "kappa_op",
+                          "kappa_q",
+                          "via",
+                          "xi"
                         ],
                         "type": "object"
                       },
@@ -270,6 +278,10 @@
                             "description": "See CONVENTIONS.md section 45.2.",
                             "type": "integer"
                           },
+                          "unit": {
+                            "description": "See CONVENTIONS.md section 45.2.",
+                            "type": "string"
+                          },
                           "via": {
                             "anyOf": [
                               {
@@ -302,7 +314,11 @@
                         },
                         "required": [
                           "c",
-                          "copy"
+                          "copy",
+                          "kappa_op",
+                          "kappa_q",
+                          "via",
+                          "xi"
                         ],
                         "type": "object"
                       },
@@ -367,6 +383,10 @@
                             "description": "See CONVENTIONS.md section 45.2.",
                             "type": "integer"
                           },
+                          "unit": {
+                            "description": "See CONVENTIONS.md section 45.2.",
+                            "type": "string"
+                          },
                           "via": {
                             "anyOf": [
                               {
@@ -399,7 +419,11 @@
                         },
                         "required": [
                           "c",
-                          "copy"
+                          "copy",
+                          "kappa_op",
+                          "kappa_q",
+                          "via",
+                          "xi"
                         ],
                         "type": "object"
                       },
@@ -464,6 +488,10 @@
                             "description": "See CONVENTIONS.md section 45.2.",
                             "type": "integer"
                           },
+                          "unit": {
+                            "description": "See CONVENTIONS.md section 45.2.",
+                            "type": "string"
+                          },
                           "via": {
                             "anyOf": [
                               {
@@ -496,7 +524,11 @@
                         },
                         "required": [
                           "c",
-                          "copy"
+                          "copy",
+                          "kappa_op",
+                          "kappa_q",
+                          "via",
+                          "xi"
                         ],
                         "type": "object"
                       },

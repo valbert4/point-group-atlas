@@ -1132,6 +1132,10 @@ def record(stem):
                          "multipoles": poles, "every_rank": rules,
                          "bases": rot(g, "/subduction_basis"), "two_vectors": two_vectors(M),
                          "vector_pairs": vector_pairs(M)}
+    if not M.grey:
+        # the bases adapted to the representative (sections 32.4 and 37.4): splitting[].blocks and subduction_basis
+        from . import bw_continuous as BC
+        BC.add_to_record("magnetic", stem, doc)
     # the couplings of the levels (section 37.8): level_couplings and vector_series, and the record's file of tensors
     from . import lc_continuous as LCC
     LCC.add_to_record("magnetic", stem, doc)

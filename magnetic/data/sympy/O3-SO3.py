@@ -4457,16 +4457,131 @@ o3m = {
     'signs': [{'component': 'Cphi', 'sign': 1}, {'component': 'iCphi', 'sign': -1}],
     'splitting': [
         {
+            'blocks': [
+                {
+                    'cases': [
+                        {'N': Rational(1,1), 'condition': 'J even', 'diagonal': Rational(1,1)},
+                        {
+                            'N': Rational(1,1),
+                            'condition': 'J odd',
+                            'diagonal': (Rational(1,1)*exp(2*pi*I*Rational(1,4)))
+                        }
+                    ],
+                    'copy': 1,
+                    'corepresentation': 'D',
+                    'index': 'J'
+                }
+            ],
             'index': 'J',
             'irrep': 'Dg',
             'terms': [{'corepresentation': 'D', 'index': 'J', 'multiplicity': 1}]
         },
         {
+            'blocks': [
+                {
+                    'cases': [
+                        {
+                            'N': Rational(1,1),
+                            'condition': 'J even',
+                            'diagonal': (Rational(1,1)*exp(2*pi*I*Rational(1,4)))
+                        },
+                        {'N': Rational(1,1), 'condition': 'J odd', 'diagonal': Rational(1,1)}
+                    ],
+                    'copy': 1,
+                    'corepresentation': 'D',
+                    'index': 'J'
+                }
+            ],
             'index': 'J',
             'irrep': 'Du',
             'terms': [{'corepresentation': 'D', 'index': 'J', 'multiplicity': 1}]
         }
     ],
+    'subduction_basis': {
+        'enumerated': {
+            'J_max': 4,
+            'J_min': 0,
+            'block_count': 5,
+            'blocks': [
+                {
+                    'J': 0,
+                    'corepresentation': 'D',
+                    'dim': 1,
+                    'from': {'index': '0', 'irrep': 'Dg', 'kappa': 1},
+                    'index': '0',
+                    'kappa': 1,
+                    'vectors': [{'components': [{'e': Rational(1,1), 'm': 0}], 'mu': 1}]
+                },
+                {
+                    'J': 1,
+                    'corepresentation': 'D',
+                    'dim': 3,
+                    'from': {'index': '1', 'irrep': 'Du', 'kappa': 1},
+                    'index': '1',
+                    'kappa': 1,
+                    'vectors': [
+                        {'components': [{'e': Rational(1,1), 'm': 1}], 'mu': 1},
+                        {'components': [{'e': Rational(1,1), 'm': 0}], 'mu': 2},
+                        {'components': [{'e': Rational(1,1), 'm': -1}], 'mu': 3}
+                    ]
+                },
+                {
+                    'J': 2,
+                    'corepresentation': 'D',
+                    'dim': 5,
+                    'from': {'index': '2', 'irrep': 'Dg', 'kappa': 1},
+                    'index': '2',
+                    'kappa': 1,
+                    'vectors': [
+                        {'components': [{'e': Rational(1,1), 'm': 2}], 'mu': 1},
+                        {'components': [{'e': Rational(1,1), 'm': 1}], 'mu': 2},
+                        {'components': [{'e': Rational(1,1), 'm': 0}], 'mu': 3},
+                        {'components': [{'e': Rational(1,1), 'm': -1}], 'mu': 4},
+                        {'components': [{'e': Rational(1,1), 'm': -2}], 'mu': 5}
+                    ]
+                },
+                {
+                    'J': 3,
+                    'corepresentation': 'D',
+                    'dim': 7,
+                    'from': {'index': '3', 'irrep': 'Du', 'kappa': 1},
+                    'index': '3',
+                    'kappa': 1,
+                    'vectors': [
+                        {'components': [{'e': Rational(1,1), 'm': 3}], 'mu': 1},
+                        {'components': [{'e': Rational(1,1), 'm': 2}], 'mu': 2},
+                        {'components': [{'e': Rational(1,1), 'm': 1}], 'mu': 3},
+                        {'components': [{'e': Rational(1,1), 'm': 0}], 'mu': 4},
+                        {'components': [{'e': Rational(1,1), 'm': -1}], 'mu': 5},
+                        {'components': [{'e': Rational(1,1), 'm': -2}], 'mu': 6},
+                        {'components': [{'e': Rational(1,1), 'm': -3}], 'mu': 7}
+                    ]
+                },
+                {
+                    'J': 4,
+                    'corepresentation': 'D',
+                    'dim': 9,
+                    'from': {'index': '4', 'irrep': 'Dg', 'kappa': 1},
+                    'index': '4',
+                    'kappa': 1,
+                    'vectors': [
+                        {'components': [{'e': Rational(1,1), 'm': 4}], 'mu': 1},
+                        {'components': [{'e': Rational(1,1), 'm': 3}], 'mu': 2},
+                        {'components': [{'e': Rational(1,1), 'm': 2}], 'mu': 3},
+                        {'components': [{'e': Rational(1,1), 'm': 1}], 'mu': 4},
+                        {'components': [{'e': Rational(1,1), 'm': 0}], 'mu': 5},
+                        {'components': [{'e': Rational(1,1), 'm': -1}], 'mu': 6},
+                        {'components': [{'e': Rational(1,1), 'm': -2}], 'mu': 7},
+                        {'components': [{'e': Rational(1,1), 'm': -3}], 'mu': 8},
+                        {'components': [{'e': Rational(1,1), 'm': -4}], 'mu': 9}
+                    ]
+                }
+            ],
+            'vector_count': 25
+        },
+        'from': 'rotation/O3#/subduction_basis',
+        'status': 'split'
+    },
     'subduction_corepresentations': {
         'J_max': 6,
         'g': [

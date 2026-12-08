@@ -634,7 +634,9 @@ def _real_cost(terms):
 
 
 def _paired_terms(x):
-    """The terms of the form-8 sum of a real x, each paired with its conjugate: a cosine each."""
+    """The terms of the form-8 sum of a real x, each paired with its conjugate: a cosine each.
+    When 4 | M, 2cos(2 pi (M/2 - k)/M) = -2cos(2 pi k/M) and both are written with one angle, so
+    the terms of one angle are added into one."""
     M = x.M
     D, a = _scaled(x)
     sym = {}
@@ -642,7 +644,7 @@ def _paired_terms(x):
         n, k = root or (1, 0)
         for kk in (k * M // n, -k * M // n):
             sym[kk % M] = sym.get(kk % M, F(0)) + c / 2
-    rat, terms = F(0), []
+    rat, trig = F(0), {}
     for k in sorted(sym):
         if k == 0 or 2 * k == M:
             rat += sym[k] if k == 0 else -sym[k]
@@ -652,7 +654,8 @@ def _paired_terms(x):
                 rat += sym[k] * _cos_rational(k, M)
             else:
                 c, f = _trig(sym[k], k, M)
-                terms.append((c, None, f))
+                trig[f] = trig.get(f, F(0)) + c
+    terms = [(c, None, f) for f, c in trig.items() if c]
     return ([(rat, None, None)] if rat else []) + terms
 
 

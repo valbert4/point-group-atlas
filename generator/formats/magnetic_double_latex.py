@@ -32,6 +32,7 @@ from ..tables import irrep_symbols
 from . import group as GR
 from . import hasse
 from . import latex as L
+from . import bw_bases as BB
 from . import magnetic_latex as ML
 from . import representations as R
 from .double_latex import follow, half_frac, record_of, target
@@ -1339,7 +1340,7 @@ PARTS = (
                          ("fusion", section_fusion), ("clebsch_gordan", section_clebsch_gordan))),
     ("Subgroups", (("subgroups", section_subgroups), ("subduction", section_splitting),
                    ("level_operators", section_level_operators))),
-    ("Angular momentum", (("subduction_parent", section_subduction_parent),)),
+    ("Angular momentum", (("subduction_parent", section_subduction_parent), ("bases", BB.section_bases))),
     ("Spinors and tensors", (("level_couplings", section_level_couplings),)),
 )
 # The parts of a section's document (section 47): the sections of volume II's section documents that volume III's document

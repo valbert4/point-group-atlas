@@ -1874,30 +1874,1637 @@ o3md = <|
   },
   "splitting" -> {
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "E1h",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> -1 Exp[2 Pi I 5/16], "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> -1 Exp[2 Pi I 5/16], "i" -> 2|>}|>
+          }
+        |>
+      },
       "irrep" -> "E1hg",
       "terms" -> {<|"corepresentation" -> "E1h", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "E5h",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I/16], "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/16], "i" -> 2|>}|>
+          }
+        |>
+      },
       "irrep" -> "E5hg",
       "terms" -> {<|"corepresentation" -> "E5h", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "G3h",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> -1 Exp[2 Pi I 7/16], "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> -1 Exp[2 Pi I 7/16], "i" -> 2|>}|>,
+            <|"mu" -> 3, "terms" -> {<|"e" -> -1 Exp[2 Pi I 7/16], "i" -> 3|>}|>,
+            <|"mu" -> 4, "terms" -> {<|"e" -> -1 Exp[2 Pi I 7/16], "i" -> 4|>}|>
+          }
+        |>
+      },
       "irrep" -> "G3hg",
       "terms" -> {<|"corepresentation" -> "G3h", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "E5h",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> -1 Exp[2 Pi I 5/16], "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> -1 Exp[2 Pi I 5/16], "i" -> 2|>}|>
+          }
+        |>
+      },
       "irrep" -> "E1hu",
       "terms" -> {<|"corepresentation" -> "E5h", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "E1h",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I/16], "i" -> 1|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> Exp[2 Pi I/16], "i" -> 2|>}|>
+          }
+        |>
+      },
       "irrep" -> "E5hu",
       "terms" -> {<|"corepresentation" -> "E1h", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "N" -> 1,
+          "copy" -> 1,
+          "corepresentation" -> "G3h",
+          "partners" -> {
+            <|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I 3/16], "i" -> 3|>}|>,
+            <|"mu" -> 2, "terms" -> {<|"e" -> -1 Exp[2 Pi I 3/16], "i" -> 4|>}|>,
+            <|"mu" -> 3, "terms" -> {<|"e" -> -1 Exp[2 Pi I 3/16], "i" -> 1|>}|>,
+            <|"mu" -> 4, "terms" -> {<|"e" -> Exp[2 Pi I 3/16], "i" -> 2|>}|>
+          }
+        |>
+      },
       "irrep" -> "G3hu",
       "terms" -> {<|"corepresentation" -> "G3h", "multiplicity" -> 1|>}
     |>
   },
+  "subduction_basis" -> <|
+    "enumerated" -> <|
+      "block_count" -> 44,
+      "blocks" -> {
+        <|
+          "corepresentation" -> "E1h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E1hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 1,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> Exp[2 Pi I/16], "twoM" -> 1|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> Exp[2 Pi I/16], "twoM" -> -1|>}, "mu" -> 2|>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 3,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> Exp[2 Pi I 3/16], "twoM" -> 3|>}, "mu" -> 1|>,
+            <|"components" -> {<|"e" -> Exp[2 Pi I 3/16], "twoM" -> 1|>}, "mu" -> 2|>,
+            <|"components" -> {<|"e" -> Exp[2 Pi I 3/16], "twoM" -> -1|>}, "mu" -> 3|>,
+            <|"components" -> {<|"e" -> Exp[2 Pi I 3/16], "twoM" -> -3|>}, "mu" -> 4|>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E5h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E5hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 5,
+          "vectors" -> {
+            <|
+              "components" -> {<|"q" -> {5, 1}, "twoM" -> -3|>, <|"q" -> {-1, 1}, "twoM" -> 5|>},
+              "factor" -> -1 Exp[2 Pi I 5/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {<|"q" -> {1, 1}, "twoM" -> -5|>, <|"q" -> {-5, 1}, "twoM" -> 3|>},
+              "factor" -> Exp[2 Pi I 5/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 5,
+          "vectors" -> {
+            <|
+              "components" -> {<|"q" -> {1, 1}, "twoM" -> -5|>, <|"q" -> {1, 1}, "twoM" -> 3|>},
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|"components" -> {<|"e" -> -1 Exp[2 Pi I 3/16], "twoM" -> 1|>}, "mu" -> 2|>,
+            <|"components" -> {<|"e" -> Exp[2 Pi I 3/16], "twoM" -> -1|>}, "mu" -> 3|>,
+            <|
+              "components" -> {<|"q" -> {1, 1}, "twoM" -> -3|>, <|"q" -> {1, 1}, "twoM" -> 5|>},
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E1h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E1hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 7,
+          "vectors" -> {
+            <|
+              "components" -> {<|"q" -> {1, 1}, "twoM" -> -7|>, <|"q" -> {7, 1}, "twoM" -> 1|>},
+              "factor" -> Exp[2 Pi I/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {<|"q" -> {7, 1}, "twoM" -> -1|>, <|"q" -> {1, 1}, "twoM" -> 7|>},
+              "factor" -> -1 Exp[2 Pi I/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E5h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E5hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 7,
+          "vectors" -> {
+            <|
+              "components" -> {<|"q" -> {1, 1}, "twoM" -> -3|>, <|"q" -> {-1, 1}, "twoM" -> 5|>},
+              "factor" -> -1 Exp[2 Pi I 5/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {<|"q" -> {1, 1}, "twoM" -> -5|>, <|"q" -> {-1, 1}, "twoM" -> 3|>},
+              "factor" -> -1 Exp[2 Pi I 5/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 7,
+          "vectors" -> {
+            <|
+              "components" -> {<|"q" -> {1, 1}, "twoM" -> -5|>, <|"q" -> {3, 1}, "twoM" -> 3|>},
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {<|"q" -> {1, 1}, "twoM" -> -7|>, <|"q" -> {-5, 1}, "twoM" -> 1|>},
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {<|"q" -> {5, 1}, "twoM" -> -1|>, <|"q" -> {-1, 1}, "twoM" -> 7|>},
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {<|"q" -> {3, 1}, "twoM" -> -3|>, <|"q" -> {1, 1}, "twoM" -> 5|>},
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E1h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E1hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 9,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -7|>,
+                <|"q" -> {14, 1}, "twoM" -> 1|>,
+                <|"q" -> {1, 1}, "twoM" -> 9|>
+              },
+              "factor" -> Exp[2 Pi I/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -9|>,
+                <|"q" -> {14, 1}, "twoM" -> -1|>,
+                <|"q" -> {1, 1}, "twoM" -> 7|>
+              },
+              "factor" -> Exp[2 Pi I/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 9,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> Exp[2 Pi I 3/16], "twoM" -> -5|>}, "mu" -> 1|>,
+            <|
+              "components" -> {
+                <|"q" -> {5, 1}, "twoM" -> -7|>,
+                <|"q" -> {-14, 1}, "twoM" -> 1|>,
+                <|"q" -> {1, 1}, "twoM" -> 9|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -9|>,
+                <|"q" -> {-14, 1}, "twoM" -> -1|>,
+                <|"q" -> {5, 1}, "twoM" -> 7|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|"components" -> {<|"e" -> -1 Exp[2 Pi I 3/16], "twoM" -> 5|>}, "mu" -> 4|>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "twoJ" -> 9,
+          "vectors" -> {
+            <|"components" -> {<|"e" -> Exp[2 Pi I 3/16], "twoM" -> 3|>}, "mu" -> 1|>,
+            <|
+              "components" -> {
+                <|"q" -> {3, 1}, "twoM" -> -7|>,
+                <|"q" -> {6, 1}, "twoM" -> 1|>,
+                <|"q" -> {-1, 1}, "twoM" -> 9|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -9|>,
+                <|"q" -> {-6, 1}, "twoM" -> -1|>,
+                <|"q" -> {-3, 1}, "twoM" -> 7|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|"components" -> {<|"e" -> -1 Exp[2 Pi I 3/16], "twoM" -> -3|>}, "mu" -> 4|>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E1h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E1hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 11,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {5, 1}, "twoM" -> -7|>,
+                <|"q" -> {-6, 1}, "twoM" -> 1|>,
+                <|"q" -> {1, 1}, "twoM" -> 9|>
+              },
+              "factor" -> Exp[2 Pi I/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -9|>,
+                <|"q" -> {-6, 1}, "twoM" -> -1|>,
+                <|"q" -> {5, 1}, "twoM" -> 7|>
+              },
+              "factor" -> -1 Exp[2 Pi I/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E5h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E5hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 11,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -11|>,
+                <|"q" -> {-22, 1}, "twoM" -> -3|>,
+                <|"q" -> {-11, 1}, "twoM" -> 5|>
+              },
+              "factor" -> -1 Exp[2 Pi I 5/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {11, 1}, "twoM" -> -5|>,
+                <|"q" -> {22, 1}, "twoM" -> 3|>,
+                <|"q" -> {-1, 1}, "twoM" -> 11|>
+              },
+              "factor" -> -1 Exp[2 Pi I 5/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 11,
+          "vectors" -> {
+            <|
+              "components" -> {<|"q" -> {15, 1}, "twoM" -> -5|>, <|"q" -> {1, 1}, "twoM" -> 11|>},
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {5, 1}, "twoM" -> -7|>,
+                <|"q" -> {21, 1}, "twoM" -> 1|>,
+                <|"q" -> {-2, 1}, "twoM" -> 9|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {2, 1}, "twoM" -> -9|>,
+                <|"q" -> {-21, 1}, "twoM" -> -1|>,
+                <|"q" -> {-5, 1}, "twoM" -> 7|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {<|"q" -> {1, 1}, "twoM" -> -11|>, <|"q" -> {15, 1}, "twoM" -> 5|>},
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "twoJ" -> 11,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {11, 1}, "twoM" -> -5|>,
+                <|"q" -> {-26, 1}, "twoM" -> 3|>,
+                <|"q" -> {-1, 1}, "twoM" -> 11|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -7|>,
+                <|"q" -> {-14, 1}, "twoM" -> 1|>,
+                <|"q" -> {-3, 1}, "twoM" -> 9|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {3, 1}, "twoM" -> -9|>,
+                <|"q" -> {14, 1}, "twoM" -> -1|>,
+                <|"q" -> {-1, 1}, "twoM" -> 7|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -11|>,
+                <|"q" -> {26, 1}, "twoM" -> -3|>,
+                <|"q" -> {-11, 1}, "twoM" -> 5|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E1h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E1hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 13,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -7|>,
+                <|"q" -> {-2, 1}, "twoM" -> 1|>,
+                <|"q" -> {1, 1}, "twoM" -> 9|>
+              },
+              "factor" -> Exp[2 Pi I/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -9|>,
+                <|"q" -> {-2, 1}, "twoM" -> -1|>,
+                <|"q" -> {1, 1}, "twoM" -> 7|>
+              },
+              "factor" -> Exp[2 Pi I/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E5h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E5hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 13,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {13, 1}, "twoM" -> -11|>,
+                <|"q" -> {-143, 1}, "twoM" -> 5|>,
+                <|"q" -> {2, 1}, "twoM" -> 13|>
+              },
+              "factor" -> -1 Exp[2 Pi I 5/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {2, 1}, "twoM" -> -13|>,
+                <|"q" -> {-143, 1}, "twoM" -> -5|>,
+                <|"q" -> {13, 1}, "twoM" -> 11|>
+              },
+              "factor" -> -1 Exp[2 Pi I 5/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E5h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E5hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "twoJ" -> 13,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {3, 1}, "twoM" -> -11|>,
+                <|"q" -> {57, 1}, "twoM" -> -3|>,
+                <|"q" -> {5, 1}, "twoM" -> 5|>,
+                <|"q" -> {-1, 1}, "twoM" -> 13|>
+              },
+              "factor" -> -1 Exp[2 Pi I 5/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -13|>,
+                <|"q" -> {-5, 1}, "twoM" -> -5|>,
+                <|"q" -> {-57, 1}, "twoM" -> 3|>,
+                <|"q" -> {-3, 1}, "twoM" -> 11|>
+              },
+              "factor" -> Exp[2 Pi I 5/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 13,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -13|>,
+                <|"q" -> {33, 1}, "twoM" -> 3|>,
+                <|"q" -> {-2, 1}, "twoM" -> 11|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {11, 1}, "twoM" -> -7|>,
+                <|"q" -> {22, 1}, "twoM" -> 1|>,
+                <|"q" -> {-1, 1}, "twoM" -> 9|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -9|>,
+                <|"q" -> {-22, 1}, "twoM" -> -1|>,
+                <|"q" -> {-11, 1}, "twoM" -> 7|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {2, 1}, "twoM" -> -11|>,
+                <|"q" -> {-33, 1}, "twoM" -> -3|>,
+                <|"q" -> {-1, 1}, "twoM" -> 13|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "twoJ" -> 13,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -13|>,
+                <|"q" -> {35, 1}, "twoM" -> -5|>,
+                <|"q" -> {-9, 1}, "twoM" -> 3|>,
+                <|"q" -> {5, 1}, "twoM" -> 11|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {5, 1}, "twoM" -> -7|>,
+                <|"q" -> {-18, 1}, "twoM" -> 1|>,
+                <|"q" -> {-3, 1}, "twoM" -> 9|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {3, 1}, "twoM" -> -9|>,
+                <|"q" -> {18, 1}, "twoM" -> -1|>,
+                <|"q" -> {-5, 1}, "twoM" -> 7|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {5, 1}, "twoM" -> -11|>,
+                <|"q" -> {-9, 1}, "twoM" -> -3|>,
+                <|"q" -> {35, 1}, "twoM" -> 5|>,
+                <|"q" -> {1, 1}, "twoM" -> 13|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E1h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E1hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 15,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -15|>,
+                <|"q" -> {21, 1}, "twoM" -> -7|>,
+                <|"q" -> {99, 1}, "twoM" -> 1|>,
+                <|"q" -> {7, 1}, "twoM" -> 9|>
+              },
+              "factor" -> Exp[2 Pi I/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {7, 1}, "twoM" -> -9|>,
+                <|"q" -> {99, 1}, "twoM" -> -1|>,
+                <|"q" -> {21, 1}, "twoM" -> 7|>,
+                <|"q" -> {1, 1}, "twoM" -> 15|>
+              },
+              "factor" -> -1 Exp[2 Pi I/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E5h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E5hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 15,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -11|>,
+                <|"q" -> {13, 1}, "twoM" -> -3|>,
+                <|"q" -> {-13, 1}, "twoM" -> 5|>,
+                <|"q" -> {-1, 1}, "twoM" -> 13|>
+              },
+              "factor" -> -1 Exp[2 Pi I 5/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -13|>,
+                <|"q" -> {13, 1}, "twoM" -> -5|>,
+                <|"q" -> {-13, 1}, "twoM" -> 3|>,
+                <|"q" -> {-1, 1}, "twoM" -> 11|>
+              },
+              "factor" -> -1 Exp[2 Pi I 5/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 15,
+          "vectors" -> {
+            <|
+              "components" -> {<|"q" -> {1, 1}, "twoM" -> -13|>, <|"q" -> {7, 1}, "twoM" -> 11|>},
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -15|>,
+                <|"q" -> {273, 1}, "twoM" -> -7|>,
+                <|"q" -> {-429, 1}, "twoM" -> 1|>,
+                <|"q" -> {91, 1}, "twoM" -> 9|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {91, 1}, "twoM" -> -9|>,
+                <|"q" -> {-429, 1}, "twoM" -> -1|>,
+                <|"q" -> {273, 1}, "twoM" -> 7|>,
+                <|"q" -> {1, 1}, "twoM" -> 15|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {<|"q" -> {7, 1}, "twoM" -> -11|>, <|"q" -> {1, 1}, "twoM" -> 13|>},
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "twoJ" -> 15,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {5, 1}, "twoM" -> -13|>,
+                <|"q" -> {-88, 1}, "twoM" -> -5|>,
+                <|"q" -> {-5, 1}, "twoM" -> 11|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {11, 1}, "twoM" -> -15|>,
+                <|"q" -> {-645, 1}, "twoM" -> -7|>,
+                <|"q" -> {-495, 1}, "twoM" -> 1|>,
+                <|"q" -> {425, 1}, "twoM" -> 9|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {425, 1}, "twoM" -> -9|>,
+                <|"q" -> {-495, 1}, "twoM" -> -1|>,
+                <|"q" -> {-645, 1}, "twoM" -> 7|>,
+                <|"q" -> {11, 1}, "twoM" -> 15|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {5, 1}, "twoM" -> -11|>,
+                <|"q" -> {88, 1}, "twoM" -> 5|>,
+                <|"q" -> {-5, 1}, "twoM" -> 13|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 3|>,
+          "kappa" -> 3,
+          "twoJ" -> 15,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -13|>,
+                <|"q" -> {13, 1}, "twoM" -> -5|>,
+                <|"q" -> {51, 1}, "twoM" -> 3|>,
+                <|"q" -> {-1, 1}, "twoM" -> 11|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -15|>,
+                <|"q" -> {-3, 1}, "twoM" -> -7|>,
+                <|"q" -> {-45, 1}, "twoM" -> 1|>,
+                <|"q" -> {-17, 1}, "twoM" -> 9|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {17, 1}, "twoM" -> -9|>,
+                <|"q" -> {45, 1}, "twoM" -> -1|>,
+                <|"q" -> {3, 1}, "twoM" -> 7|>,
+                <|"q" -> {-1, 1}, "twoM" -> 15|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -11|>,
+                <|"q" -> {-51, 1}, "twoM" -> -3|>,
+                <|"q" -> {-13, 1}, "twoM" -> 5|>,
+                <|"q" -> {-1, 1}, "twoM" -> 13|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E1h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E1hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 17,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {51, 1}, "twoM" -> -15|>,
+                <|"q" -> {4862, 1}, "twoM" -> 1|>,
+                <|"q" -> {952, 1}, "twoM" -> 9|>,
+                <|"q" -> {23, 1}, "twoM" -> 17|>
+              },
+              "factor" -> Exp[2 Pi I/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {23, 1}, "twoM" -> -17|>,
+                <|"q" -> {952, 1}, "twoM" -> -9|>,
+                <|"q" -> {4862, 1}, "twoM" -> -1|>,
+                <|"q" -> {51, 1}, "twoM" -> 15|>
+              },
+              "factor" -> Exp[2 Pi I/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E1h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E1hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "twoJ" -> 17,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {7, 1}, "twoM" -> -15|>,
+                <|"q" -> {-212, 1}, "twoM" -> -7|>,
+                <|"q" -> {-110, 1}, "twoM" -> 1|>,
+                <|"q" -> {60, 1}, "twoM" -> 9|>,
+                <|"q" -> {-1, 1}, "twoM" -> 17|>
+              },
+              "factor" -> Exp[2 Pi I/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -17|>,
+                <|"q" -> {-60, 1}, "twoM" -> -9|>,
+                <|"q" -> {110, 1}, "twoM" -> -1|>,
+                <|"q" -> {212, 1}, "twoM" -> 7|>,
+                <|"q" -> {-7, 1}, "twoM" -> 15|>
+              },
+              "factor" -> -1 Exp[2 Pi I/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E5h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E5hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 17,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {5, 1}, "twoM" -> -11|>,
+                <|"q" -> {-11, 1}, "twoM" -> -3|>,
+                <|"q" -> {7, 1}, "twoM" -> 5|>,
+                <|"q" -> {-1, 1}, "twoM" -> 13|>
+              },
+              "factor" -> -1 Exp[2 Pi I 5/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -13|>,
+                <|"q" -> {-7, 1}, "twoM" -> -5|>,
+                <|"q" -> {11, 1}, "twoM" -> 3|>,
+                <|"q" -> {-5, 1}, "twoM" -> 11|>
+              },
+              "factor" -> Exp[2 Pi I 5/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 17,
+          "vectors" -> {
+            <|
+              "components" -> {<|"q" -> {1, 1}, "twoM" -> -13|>, <|"q" -> {1, 1}, "twoM" -> 11|>},
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -15|>,
+                <|"q" -> {364, 1}, "twoM" -> -7|>,
+                <|"q" -> {-858, 1}, "twoM" -> 1|>,
+                <|"q" -> {364, 1}, "twoM" -> 9|>,
+                <|"q" -> {1, 1}, "twoM" -> 17|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -17|>,
+                <|"q" -> {364, 1}, "twoM" -> -9|>,
+                <|"q" -> {-858, 1}, "twoM" -> -1|>,
+                <|"q" -> {364, 1}, "twoM" -> 7|>,
+                <|"q" -> {1, 1}, "twoM" -> 15|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {<|"q" -> {1, 1}, "twoM" -> -11|>, <|"q" -> {1, 1}, "twoM" -> 13|>},
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "twoJ" -> 17,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -13|>,
+                <|"q" -> {78, 1}, "twoM" -> -5|>,
+                <|"q" -> {-5, 1}, "twoM" -> 11|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {229, 1}, "twoM" -> -15|>,
+                <|"q" -> {988, 1}, "twoM" -> -7|>,
+                <|"q" -> {-4290, 1}, "twoM" -> 1|>,
+                <|"q" -> {-1700, 1}, "twoM" -> 9|>,
+                <|"q" -> {37, 1}, "twoM" -> 17|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {37, 1}, "twoM" -> -17|>,
+                <|"q" -> {-1700, 1}, "twoM" -> -9|>,
+                <|"q" -> {-4290, 1}, "twoM" -> -1|>,
+                <|"q" -> {988, 1}, "twoM" -> 7|>,
+                <|"q" -> {229, 1}, "twoM" -> 15|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {5, 1}, "twoM" -> -11|>,
+                <|"q" -> {-78, 1}, "twoM" -> 5|>,
+                <|"q" -> {-1, 1}, "twoM" -> 13|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 3|>,
+          "kappa" -> 3,
+          "twoJ" -> 17,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -13|>,
+                <|"q" -> {-7, 1}, "twoM" -> -5|>,
+                <|"q" -> {-85, 1}, "twoM" -> 3|>,
+                <|"q" -> {-5, 1}, "twoM" -> 11|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {3, 1}, "twoM" -> -15|>,
+                <|"q" -> {56, 1}, "twoM" -> -7|>,
+                <|"q" -> {70, 1}, "twoM" -> 1|>,
+                <|"q" -> {-1, 1}, "twoM" -> 17|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -17|>,
+                <|"q" -> {-70, 1}, "twoM" -> -1|>,
+                <|"q" -> {-56, 1}, "twoM" -> 7|>,
+                <|"q" -> {-3, 1}, "twoM" -> 15|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {5, 1}, "twoM" -> -11|>,
+                <|"q" -> {85, 1}, "twoM" -> -3|>,
+                <|"q" -> {7, 1}, "twoM" -> 5|>,
+                <|"q" -> {-1, 1}, "twoM" -> 13|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E1h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E1hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 19,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {39, 1}, "twoM" -> -15|>,
+                <|"q" -> {-442, 1}, "twoM" -> 1|>,
+                <|"q" -> {408, 1}, "twoM" -> 9|>,
+                <|"q" -> {-5, 1}, "twoM" -> 17|>
+              },
+              "factor" -> Exp[2 Pi I/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {5, 1}, "twoM" -> -17|>,
+                <|"q" -> {-408, 1}, "twoM" -> -9|>,
+                <|"q" -> {442, 1}, "twoM" -> -1|>,
+                <|"q" -> {-39, 1}, "twoM" -> 15|>
+              },
+              "factor" -> Exp[2 Pi I/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E1h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E1hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "twoJ" -> 19,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {15, 1}, "twoM" -> -15|>,
+                <|"q" -> {348, 1}, "twoM" -> -7|>,
+                <|"q" -> {-286, 1}, "twoM" -> 1|>,
+                <|"q" -> {-84, 1}, "twoM" -> 9|>,
+                <|"q" -> {7, 1}, "twoM" -> 17|>
+              },
+              "factor" -> Exp[2 Pi I/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {7, 1}, "twoM" -> -17|>,
+                <|"q" -> {-84, 1}, "twoM" -> -9|>,
+                <|"q" -> {-286, 1}, "twoM" -> -1|>,
+                <|"q" -> {348, 1}, "twoM" -> 7|>,
+                <|"q" -> {15, 1}, "twoM" -> 15|>
+              },
+              "factor" -> -1 Exp[2 Pi I/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E5h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E5hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 19,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -19|>,
+                <|"q" -> {-342, 1}, "twoM" -> -3|>,
+                <|"q" -> {-152, 1}, "twoM" -> 5|>,
+                <|"q" -> {-19, 1}, "twoM" -> 13|>
+              },
+              "factor" -> -1 Exp[2 Pi I 5/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {19, 1}, "twoM" -> -13|>,
+                <|"q" -> {152, 1}, "twoM" -> -5|>,
+                <|"q" -> {342, 1}, "twoM" -> 3|>,
+                <|"q" -> {-1, 1}, "twoM" -> 19|>
+              },
+              "factor" -> -1 Exp[2 Pi I 5/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E5h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E5hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "twoJ" -> 19,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -19|>,
+                <|"q" -> {-140, 1}, "twoM" -> -11|>,
+                <|"q" -> {78, 1}, "twoM" -> -3|>,
+                <|"q" -> {-572, 1}, "twoM" -> 5|>,
+                <|"q" -> {121, 1}, "twoM" -> 13|>
+              },
+              "factor" -> -1 Exp[2 Pi I 5/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {121, 1}, "twoM" -> -13|>,
+                <|"q" -> {-572, 1}, "twoM" -> -5|>,
+                <|"q" -> {78, 1}, "twoM" -> 3|>,
+                <|"q" -> {-140, 1}, "twoM" -> 11|>,
+                <|"q" -> {1, 1}, "twoM" -> 19|>
+              },
+              "factor" -> Exp[2 Pi I 5/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 19,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {51, 1}, "twoM" -> -13|>,
+                <|"q" -> {204, 1}, "twoM" -> 11|>,
+                <|"q" -> {1, 1}, "twoM" -> 19|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {225, 1}, "twoM" -> -15|>,
+                <|"q" -> {-1428, 1}, "twoM" -> -7|>,
+                <|"q" -> {4862, 1}, "twoM" -> 1|>,
+                <|"q" -> {-612, 1}, "twoM" -> 9|>,
+                <|"q" -> {25, 1}, "twoM" -> 17|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {25, 1}, "twoM" -> -17|>,
+                <|"q" -> {-612, 1}, "twoM" -> -9|>,
+                <|"q" -> {4862, 1}, "twoM" -> -1|>,
+                <|"q" -> {-1428, 1}, "twoM" -> 7|>,
+                <|"q" -> {225, 1}, "twoM" -> 15|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -19|>,
+                <|"q" -> {204, 1}, "twoM" -> -11|>,
+                <|"q" -> {51, 1}, "twoM" -> 13|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "twoJ" -> 19,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {115, 1}, "twoM" -> -13|>,
+                <|"q" -> {3562, 1}, "twoM" -> -5|>,
+                <|"q" -> {-362, 1}, "twoM" -> 11|>,
+                <|"q" -> {13, 1}, "twoM" -> 19|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {2, 1}, "twoM" -> -15|>,
+                <|"q" -> {665, 1}, "twoM" -> -7|>,
+                <|"q" -> {1001, 1}, "twoM" -> 1|>,
+                <|"q" -> {11, 1}, "twoM" -> 9|>,
+                <|"q" -> {-15, 1}, "twoM" -> 17|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {15, 1}, "twoM" -> -17|>,
+                <|"q" -> {-11, 1}, "twoM" -> -9|>,
+                <|"q" -> {-1001, 1}, "twoM" -> -1|>,
+                <|"q" -> {-665, 1}, "twoM" -> 7|>,
+                <|"q" -> {-2, 1}, "twoM" -> 15|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {13, 1}, "twoM" -> -19|>,
+                <|"q" -> {-362, 1}, "twoM" -> -11|>,
+                <|"q" -> {3562, 1}, "twoM" -> 5|>,
+                <|"q" -> {115, 1}, "twoM" -> 13|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 3|>,
+          "kappa" -> 3,
+          "twoJ" -> 19,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {23, 1}, "twoM" -> -13|>,
+                <|"q" -> {140, 1}, "twoM" -> -5|>,
+                <|"q" -> {-414, 1}, "twoM" -> 3|>,
+                <|"q" -> {-4, 1}, "twoM" -> 11|>,
+                <|"q" -> {-1, 1}, "twoM" -> 19|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {5, 1}, "twoM" -> -15|>,
+                <|"q" -> {-28, 1}, "twoM" -> -7|>,
+                <|"q" -> {-154, 1}, "twoM" -> 1|>,
+                <|"q" -> {-76, 1}, "twoM" -> 9|>,
+                <|"q" -> {-3, 1}, "twoM" -> 17|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {3, 1}, "twoM" -> -17|>,
+                <|"q" -> {76, 1}, "twoM" -> -9|>,
+                <|"q" -> {154, 1}, "twoM" -> -1|>,
+                <|"q" -> {28, 1}, "twoM" -> 7|>,
+                <|"q" -> {-5, 1}, "twoM" -> 15|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -19|>,
+                <|"q" -> {4, 1}, "twoM" -> -11|>,
+                <|"q" -> {414, 1}, "twoM" -> -3|>,
+                <|"q" -> {-140, 1}, "twoM" -> 5|>,
+                <|"q" -> {-23, 1}, "twoM" -> 13|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E1h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E1hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 21,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -15|>,
+                <|"q" -> {12, 1}, "twoM" -> -7|>,
+                <|"q" -> {-26, 1}, "twoM" -> 1|>,
+                <|"q" -> {12, 1}, "twoM" -> 9|>,
+                <|"q" -> {1, 1}, "twoM" -> 17|>
+              },
+              "factor" -> Exp[2 Pi I/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -17|>,
+                <|"q" -> {12, 1}, "twoM" -> -9|>,
+                <|"q" -> {-26, 1}, "twoM" -> -1|>,
+                <|"q" -> {12, 1}, "twoM" -> 7|>,
+                <|"q" -> {1, 1}, "twoM" -> 15|>
+              },
+              "factor" -> Exp[2 Pi I/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E5h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E5hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 21,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {39, 1}, "twoM" -> -19|>,
+                <|"q" -> {-8398, 1}, "twoM" -> -3|>,
+                <|"q" -> {-11628, 1}, "twoM" -> 5|>,
+                <|"q" -> {-513, 1}, "twoM" -> 13|>,
+                <|"q" -> {20, 1}, "twoM" -> 21|>
+              },
+              "factor" -> -1 Exp[2 Pi I 5/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {20, 1}, "twoM" -> -21|>,
+                <|"q" -> {-513, 1}, "twoM" -> -13|>,
+                <|"q" -> {-11628, 1}, "twoM" -> -5|>,
+                <|"q" -> {-8398, 1}, "twoM" -> 3|>,
+                <|"q" -> {39, 1}, "twoM" -> 19|>
+              },
+              "factor" -> -1 Exp[2 Pi I 5/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "E5h",
+          "dim" -> 2,
+          "from" -> <|"irrep" -> "E5hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "twoJ" -> 21,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {11, 1}, "twoM" -> -19|>,
+                <|"q" -> {259, 1}, "twoM" -> -11|>,
+                <|"q" -> {1430, 1}, "twoM" -> -3|>,
+                <|"q" -> {-610, 1}, "twoM" -> 5|>,
+                <|"q" -> {-65, 1}, "twoM" -> 13|>,
+                <|"q" -> {-1, 1}, "twoM" -> 21|>
+              },
+              "factor" -> -1 Exp[2 Pi I 5/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -21|>,
+                <|"q" -> {65, 1}, "twoM" -> -13|>,
+                <|"q" -> {610, 1}, "twoM" -> -5|>,
+                <|"q" -> {-1430, 1}, "twoM" -> 3|>,
+                <|"q" -> {-259, 1}, "twoM" -> 11|>,
+                <|"q" -> {-11, 1}, "twoM" -> 19|>
+              },
+              "factor" -> Exp[2 Pi I 5/16],
+              "mu" -> 2
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "twoJ" -> 21,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {13, 1}, "twoM" -> -21|>,
+                <|"q" -> {6783, 1}, "twoM" -> 11|>,
+                <|"q" -> {-140, 1}, "twoM" -> 19|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {4655, 1}, "twoM" -> -15|>,
+                <|"q" -> {-77520, 1}, "twoM" -> -7|>,
+                <|"q" -> {-58786, 1}, "twoM" -> 1|>,
+                <|"q" -> {54264, 1}, "twoM" -> 9|>,
+                <|"q" -> {-2485, 1}, "twoM" -> 17|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {2485, 1}, "twoM" -> -17|>,
+                <|"q" -> {-54264, 1}, "twoM" -> -9|>,
+                <|"q" -> {58786, 1}, "twoM" -> -1|>,
+                <|"q" -> {77520, 1}, "twoM" -> 7|>,
+                <|"q" -> {-4655, 1}, "twoM" -> 15|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {140, 1}, "twoM" -> -19|>,
+                <|"q" -> {-6783, 1}, "twoM" -> -11|>,
+                <|"q" -> {-13, 1}, "twoM" -> 21|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 2|>,
+          "kappa" -> 2,
+          "twoJ" -> 21,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {64, 1}, "twoM" -> -21|>,
+                <|"q" -> {25225, 1}, "twoM" -> -13|>,
+                <|"q" -> {7004, 1}, "twoM" -> 11|>,
+                <|"q" -> {475, 1}, "twoM" -> 19|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {37235, 1}, "twoM" -> -15|>,
+                <|"q" -> {-410040, 1}, "twoM" -> -7|>,
+                <|"q" -> {803998, 1}, "twoM" -> 1|>,
+                <|"q" -> {-56032, 1}, "twoM" -> 9|>,
+                <|"q" -> {18055, 1}, "twoM" -> 17|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {18055, 1}, "twoM" -> -17|>,
+                <|"q" -> {-56032, 1}, "twoM" -> -9|>,
+                <|"q" -> {803998, 1}, "twoM" -> -1|>,
+                <|"q" -> {-410040, 1}, "twoM" -> 7|>,
+                <|"q" -> {37235, 1}, "twoM" -> 15|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {475, 1}, "twoM" -> -19|>,
+                <|"q" -> {7004, 1}, "twoM" -> -11|>,
+                <|"q" -> {25225, 1}, "twoM" -> 13|>,
+                <|"q" -> {64, 1}, "twoM" -> 21|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 3|>,
+          "kappa" -> 3,
+          "twoJ" -> 21,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {57, 1}, "twoM" -> -21|>,
+                <|"q" -> {-2042, 1}, "twoM" -> -13|>,
+                <|"q" -> {29318, 1}, "twoM" -> -5|>,
+                <|"q" -> {1657, 1}, "twoM" -> 11|>,
+                <|"q" -> {194, 1}, "twoM" -> 19|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {1073, 1}, "twoM" -> -15|>,
+                <|"q" -> {-2092, 1}, "twoM" -> -7|>,
+                <|"q" -> {-19474, 1}, "twoM" -> 1|>,
+                <|"q" -> {-8668, 1}, "twoM" -> 9|>,
+                <|"q" -> {-23, 1}, "twoM" -> 17|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {23, 1}, "twoM" -> -17|>,
+                <|"q" -> {8668, 1}, "twoM" -> -9|>,
+                <|"q" -> {19474, 1}, "twoM" -> -1|>,
+                <|"q" -> {2092, 1}, "twoM" -> 7|>,
+                <|"q" -> {-1073, 1}, "twoM" -> 15|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {194, 1}, "twoM" -> -19|>,
+                <|"q" -> {1657, 1}, "twoM" -> -11|>,
+                <|"q" -> {29318, 1}, "twoM" -> 5|>,
+                <|"q" -> {-2042, 1}, "twoM" -> 13|>,
+                <|"q" -> {57, 1}, "twoM" -> 21|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>,
+        <|
+          "corepresentation" -> "G3h",
+          "dim" -> 4,
+          "from" -> <|"irrep" -> "G3hg", "kappa" -> 4|>,
+          "kappa" -> 4,
+          "twoJ" -> 21,
+          "vectors" -> {
+            <|
+              "components" -> {
+                <|"q" -> {1, 1}, "twoM" -> -21|>,
+                <|"q" -> {9, 1}, "twoM" -> -13|>,
+                <|"q" -> {-126, 1}, "twoM" -> -5|>,
+                <|"q" -> {730, 1}, "twoM" -> 3|>,
+                <|"q" -> {-99, 1}, "twoM" -> 11|>,
+                <|"q" -> {-3, 1}, "twoM" -> 19|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 1
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {13, 1}, "twoM" -> -15|>,
+                <|"q" -> {108, 1}, "twoM" -> -7|>,
+                <|"q" -> {126, 1}, "twoM" -> 1|>,
+                <|"q" -> {12, 1}, "twoM" -> 9|>,
+                <|"q" -> {-3, 1}, "twoM" -> 17|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 2
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {3, 1}, "twoM" -> -17|>,
+                <|"q" -> {-12, 1}, "twoM" -> -9|>,
+                <|"q" -> {-126, 1}, "twoM" -> -1|>,
+                <|"q" -> {-108, 1}, "twoM" -> 7|>,
+                <|"q" -> {-13, 1}, "twoM" -> 15|>
+              },
+              "factor" -> -1 Exp[2 Pi I 3/16],
+              "mu" -> 3
+            |>,
+            <|
+              "components" -> {
+                <|"q" -> {3, 1}, "twoM" -> -19|>,
+                <|"q" -> {99, 1}, "twoM" -> -11|>,
+                <|"q" -> {-730, 1}, "twoM" -> -3|>,
+                <|"q" -> {126, 1}, "twoM" -> 5|>,
+                <|"q" -> {-9, 1}, "twoM" -> 13|>,
+                <|"q" -> {-1, 1}, "twoM" -> 21|>
+              },
+              "factor" -> Exp[2 Pi I 3/16],
+              "mu" -> 4
+            |>
+          }
+        |>
+      },
+      "twoJ_max" -> 21,
+      "twoJ_min" -> 1,
+      "vector_count" -> 132
+    |>,
+    "from" -> "double/2Oh#/subduction_basis",
+    "full_set" -> "double/2Oh#/subduction_basis/full_set",
+    "status" -> "split"
+  |>,
   "subduction_corepresentations" -> <|
     "g" -> {
       <|"E1h" -> 1, "E5h" -> 0, "G3h" -> 0|>,

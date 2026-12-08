@@ -7802,17 +7802,6376 @@ o3m = {
         }
     ],
     'splitting': [
-        {'irrep': 'A1g', 'terms': [{'corepresentation': 'A1', 'multiplicity': 1}]},
-        {'irrep': 'T1g', 'terms': [{'corepresentation': 'T1', 'multiplicity': 1}]},
-        {'irrep': 'T2g', 'terms': [{'corepresentation': 'T2', 'multiplicity': 1}]},
-        {'irrep': 'Gg', 'terms': [{'corepresentation': 'G', 'multiplicity': 1}]},
-        {'irrep': 'Hg', 'terms': [{'corepresentation': 'H', 'multiplicity': 1}]},
-        {'irrep': 'A1u', 'terms': [{'corepresentation': 'A1', 'multiplicity': 1}]},
-        {'irrep': 'T1u', 'terms': [{'corepresentation': 'T1', 'multiplicity': 1}]},
-        {'irrep': 'T2u', 'terms': [{'corepresentation': 'T2', 'multiplicity': 1}]},
-        {'irrep': 'Gu', 'terms': [{'corepresentation': 'G', 'multiplicity': 1}]},
-        {'irrep': 'Hu', 'terms': [{'corepresentation': 'H', 'multiplicity': 1}]}
+        {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': 'A1',
+                    'partners': [{'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 1}]}]
+                }
+            ],
+            'irrep': 'A1g',
+            'terms': [{'corepresentation': 'A1', 'multiplicity': 1}]
+        },
+        {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': 'T1',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 1}]},
+                        {'mu': 2, 'terms': [{'e': Rational(1,1), 'i': 2}]},
+                        {'mu': 3, 'terms': [{'e': Rational(1,1), 'i': 3}]}
+                    ]
+                }
+            ],
+            'irrep': 'T1g',
+            'terms': [{'corepresentation': 'T1', 'multiplicity': 1}]
+        },
+        {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': 'T2',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 1}]},
+                        {'mu': 2, 'terms': [{'e': Rational(1,1), 'i': 2}]},
+                        {'mu': 3, 'terms': [{'e': Rational(1,1), 'i': 3}]}
+                    ]
+                }
+            ],
+            'irrep': 'T2g',
+            'terms': [{'corepresentation': 'T2', 'multiplicity': 1}]
+        },
+        {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': 'G',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 1}]},
+                        {'mu': 2, 'terms': [{'e': Rational(1,1), 'i': 2}]},
+                        {'mu': 3, 'terms': [{'e': Rational(1,1), 'i': 3}]},
+                        {'mu': 4, 'terms': [{'e': Rational(1,1), 'i': 4}]}
+                    ]
+                }
+            ],
+            'irrep': 'Gg',
+            'terms': [{'corepresentation': 'G', 'multiplicity': 1}]
+        },
+        {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': 'H',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': Rational(1,1), 'i': 1}]},
+                        {'mu': 2, 'terms': [{'e': Rational(1,1), 'i': 2}]},
+                        {'mu': 3, 'terms': [{'e': Rational(1,1), 'i': 3}]},
+                        {'mu': 4, 'terms': [{'e': Rational(1,1), 'i': 4}]},
+                        {'mu': 5, 'terms': [{'e': Rational(1,1), 'i': 5}]}
+                    ]
+                }
+            ],
+            'irrep': 'Hg',
+            'terms': [{'corepresentation': 'H', 'multiplicity': 1}]
+        },
+        {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': 'A1',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 1}]}
+                    ]
+                }
+            ],
+            'irrep': 'A1u',
+            'terms': [{'corepresentation': 'A1', 'multiplicity': 1}]
+        },
+        {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': 'T1',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 1}]},
+                        {'mu': 2, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 2}]},
+                        {'mu': 3, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 3}]}
+                    ]
+                }
+            ],
+            'irrep': 'T1u',
+            'terms': [{'corepresentation': 'T1', 'multiplicity': 1}]
+        },
+        {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': 'T2',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 1}]},
+                        {'mu': 2, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 2}]},
+                        {'mu': 3, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 3}]}
+                    ]
+                }
+            ],
+            'irrep': 'T2u',
+            'terms': [{'corepresentation': 'T2', 'multiplicity': 1}]
+        },
+        {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': 'G',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 1}]},
+                        {'mu': 2, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 2}]},
+                        {'mu': 3, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 3}]},
+                        {'mu': 4, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 4}]}
+                    ]
+                }
+            ],
+            'irrep': 'Gu',
+            'terms': [{'corepresentation': 'G', 'multiplicity': 1}]
+        },
+        {
+            'blocks': [
+                {
+                    'N': Rational(1,1),
+                    'copy': 1,
+                    'corepresentation': 'H',
+                    'partners': [
+                        {'mu': 1, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 1}]},
+                        {'mu': 2, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 2}]},
+                        {'mu': 3, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 3}]},
+                        {'mu': 4, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 4}]},
+                        {'mu': 5, 'terms': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'i': 5}]}
+                    ]
+                }
+            ],
+            'irrep': 'Hu',
+            'terms': [{'corepresentation': 'H', 'multiplicity': 1}]
+        }
     ],
+    'subduction_basis': {
+        'enumerated': {
+            'J_max': 10,
+            'J_min': 0,
+            'block_count': 33,
+            'blocks': [
+                {
+                    'J': 0,
+                    'corepresentation': 'A1',
+                    'dim': 1,
+                    'from': {'irrep': 'A1g', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [{'components': [{'e': Rational(1,1), 'm': 0}], 'mu': 1}]
+                },
+                {
+                    'J': 1,
+                    'corepresentation': 'T1',
+                    'dim': 3,
+                    'from': {'irrep': 'T1u', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [{'m': -1, 'q': [1, 1]}, {'m': 1, 'q': [-1, 1]}],
+                            'factor': (Rational(1,1)*exp(2*pi*I*Rational(1,4))),
+                            'mu': 1
+                        },
+                        {
+                            'components': [{'e': Rational(-1,1), 'm': -1}, {'e': Rational(-1,1), 'm': 1}],
+                            'mu': 2
+                        },
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'm': 0}],
+                            'mu': 3
+                        }
+                    ]
+                },
+                {
+                    'J': 2,
+                    'corepresentation': 'H',
+                    'dim': 5,
+                    'from': {'irrep': 'Hg', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(2,1) + Rational(-6,1)*exp(2*pi*I*Rational(1,60)) + Rational(2,1)*exp(2*pi*I*Rational(2,60)) + Rational(-4,1)*exp(2*pi*I*Rational(4,60)) + Rational(9,1)*exp(2*pi*I*Rational(5,60)) + Rational(-4,1)*exp(2*pi*I*Rational(6,60)) + Rational(6,1)*exp(2*pi*I*Rational(7,60)) + Rational(-2,1)*exp(2*pi*I*Rational(8,60)) + Rational(6,1)*exp(2*pi*I*Rational(9,60)) + Rational(-2,1)*exp(2*pi*I*Rational(10,60)) + Rational(6,1)*exp(2*pi*I*Rational(11,60)) + Rational(-6,1)*exp(2*pi*I*Rational(13,60)) + Rational(4,1)*exp(2*pi*I*Rational(14,60)) + Rational(-6,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-8,1) + Rational(4,1)*exp(2*pi*I*Rational(1,60)) + Rational(-8,1)*exp(2*pi*I*Rational(2,60)) + Rational(16,1)*exp(2*pi*I*Rational(4,60)) + Rational(4,1)*exp(2*pi*I*Rational(5,60)) + Rational(16,1)*exp(2*pi*I*Rational(6,60)) + Rational(4,1)*exp(2*pi*I*Rational(7,60)) + Rational(8,1)*exp(2*pi*I*Rational(8,60)) + Rational(-4,1)*exp(2*pi*I*Rational(9,60)) + Rational(8,1)*exp(2*pi*I*Rational(10,60)) + Rational(-4,1)*exp(2*pi*I*Rational(11,60)) + Rational(-4,1)*exp(2*pi*I*Rational(13,60)) + Rational(-16,1)*exp(2*pi*I*Rational(14,60)) + Rational(-4,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(18,1)*exp(2*pi*I*Rational(1,12))), 'm': 0},
+                                {
+                                    'e': (Rational(-8,1) + Rational(-4,1)*exp(2*pi*I*Rational(1,60)) + Rational(-8,1)*exp(2*pi*I*Rational(2,60)) + Rational(16,1)*exp(2*pi*I*Rational(4,60)) + Rational(-4,1)*exp(2*pi*I*Rational(5,60)) + Rational(16,1)*exp(2*pi*I*Rational(6,60)) + Rational(-4,1)*exp(2*pi*I*Rational(7,60)) + Rational(8,1)*exp(2*pi*I*Rational(8,60)) + Rational(4,1)*exp(2*pi*I*Rational(9,60)) + Rational(8,1)*exp(2*pi*I*Rational(10,60)) + Rational(4,1)*exp(2*pi*I*Rational(11,60)) + Rational(4,1)*exp(2*pi*I*Rational(13,60)) + Rational(-16,1)*exp(2*pi*I*Rational(14,60)) + Rational(4,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-2,1) + Rational(-6,1)*exp(2*pi*I*Rational(1,60)) + Rational(-2,1)*exp(2*pi*I*Rational(2,60)) + Rational(4,1)*exp(2*pi*I*Rational(4,60)) + Rational(9,1)*exp(2*pi*I*Rational(5,60)) + Rational(4,1)*exp(2*pi*I*Rational(6,60)) + Rational(6,1)*exp(2*pi*I*Rational(7,60)) + Rational(2,1)*exp(2*pi*I*Rational(8,60)) + Rational(6,1)*exp(2*pi*I*Rational(9,60)) + Rational(2,1)*exp(2*pi*I*Rational(10,60)) + Rational(6,1)*exp(2*pi*I*Rational(11,60)) + Rational(-6,1)*exp(2*pi*I*Rational(13,60)) + Rational(-4,1)*exp(2*pi*I*Rational(14,60)) + Rational(-6,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-2,1)*exp(2*pi*I*Rational(1,60)) + Rational(1,1)*exp(2*pi*I*Rational(7,60)) + Rational(2,1)*exp(2*pi*I*Rational(9,60)) + Rational(2,1)*exp(2*pi*I*Rational(10,60)) + Rational(2,1)*exp(2*pi*I*Rational(11,60)) + Rational(-1,1)*exp(2*pi*I*Rational(13,60)) + Rational(-2,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(4,1)*exp(2*pi*I*Rational(1,12)) + Rational(-4,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(4,1)*exp(2*pi*I*Rational(1,60)) + Rational(-4,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2,1)*exp(2*pi*I*Rational(7,60)) + Rational(-4,1)*exp(2*pi*I*Rational(9,60)) + Rational(-4,1)*exp(2*pi*I*Rational(11,60)) + Rational(2,1)*exp(2*pi*I*Rational(13,60))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-4,1)*exp(2*pi*I*Rational(1,12)) + Rational(4,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-2,1)*exp(2*pi*I*Rational(1,60)) + Rational(1,1)*exp(2*pi*I*Rational(7,60)) + Rational(2,1)*exp(2*pi*I*Rational(9,60)) + Rational(-2,1)*exp(2*pi*I*Rational(10,60)) + Rational(2,1)*exp(2*pi*I*Rational(11,60)) + Rational(-1,1)*exp(2*pi*I*Rational(13,60)) + Rational(-2,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,8)) + Rational(-1,1)*exp(2*pi*I*Rational(3,8))),
+                                    'm': -2
+                                },
+                                {'e': (Rational(-4,1)*exp(2*pi*I*Rational(3,8))), 'm': -1},
+                                {'e': (Rational(-4,1)*exp(2*pi*I*Rational(1,8))), 'm': 1},
+                                {
+                                    'e': (Rational(1,1)*exp(2*pi*I*Rational(1,8)) + Rational(1,1)*exp(2*pi*I*Rational(3,8))),
+                                    'm': 2
+                                }
+                            ],
+                            'mu': 3
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-2,1) + Rational(1,1)*exp(2*pi*I*Rational(1,60)) + Rational(1,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1,1)*exp(2*pi*I*Rational(9,60)) + Rational(2,1)*exp(2*pi*I*Rational(10,60)) + Rational(-1,1)*exp(2*pi*I*Rational(11,60)) + Rational(-1,1)*exp(2*pi*I*Rational(13,60)) + Rational(1,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {'e': (Rational(4,1)*exp(2*pi*I*Rational(1,12))), 'm': -1},
+                                {
+                                    'e': (Rational(-2,1)*exp(2*pi*I*Rational(1,60)) + Rational(-4,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2,1)*exp(2*pi*I*Rational(7,60)) + Rational(2,1)*exp(2*pi*I*Rational(9,60)) + Rational(2,1)*exp(2*pi*I*Rational(11,60)) + Rational(2,1)*exp(2*pi*I*Rational(13,60)) + Rational(6,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {'e': (Rational(-4,1)*exp(2*pi*I*Rational(1,12))), 'm': 1},
+                                {
+                                    'e': (Rational(2,1) + Rational(1,1)*exp(2*pi*I*Rational(1,60)) + Rational(1,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1,1)*exp(2*pi*I*Rational(9,60)) + Rational(-2,1)*exp(2*pi*I*Rational(10,60)) + Rational(-1,1)*exp(2*pi*I*Rational(11,60)) + Rational(-1,1)*exp(2*pi*I*Rational(13,60)) + Rational(1,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                }
+                            ],
+                            'mu': 4
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(2,1) + Rational(2,1)*exp(2*pi*I*Rational(2,60)) + Rational(2,1)*exp(2*pi*I*Rational(4,60)) + Rational(9,1)*exp(2*pi*I*Rational(5,60)) + Rational(2,1)*exp(2*pi*I*Rational(6,60)) + Rational(6,1)*exp(2*pi*I*Rational(7,60)) + Rational(-2,1)*exp(2*pi*I*Rational(8,60)) + Rational(-2,1)*exp(2*pi*I*Rational(10,60)) + Rational(-6,1)*exp(2*pi*I*Rational(13,60)) + Rational(-2,1)*exp(2*pi*I*Rational(14,60)) + Rational(-9,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-8,1) + Rational(-8,1)*exp(2*pi*I*Rational(1,60)) + Rational(-8,1)*exp(2*pi*I*Rational(2,60)) + Rational(-8,1)*exp(2*pi*I*Rational(4,60)) + Rational(4,1)*exp(2*pi*I*Rational(5,60)) + Rational(-8,1)*exp(2*pi*I*Rational(6,60)) + Rational(4,1)*exp(2*pi*I*Rational(7,60)) + Rational(8,1)*exp(2*pi*I*Rational(8,60)) + Rational(8,1)*exp(2*pi*I*Rational(9,60)) + Rational(8,1)*exp(2*pi*I*Rational(10,60)) + Rational(8,1)*exp(2*pi*I*Rational(11,60)) + Rational(-4,1)*exp(2*pi*I*Rational(13,60)) + Rational(8,1)*exp(2*pi*I*Rational(14,60)) + Rational(-4,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(18,1)*exp(2*pi*I*Rational(1,12)) + Rational(-18,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-8,1) + Rational(8,1)*exp(2*pi*I*Rational(1,60)) + Rational(-8,1)*exp(2*pi*I*Rational(2,60)) + Rational(-8,1)*exp(2*pi*I*Rational(4,60)) + Rational(-4,1)*exp(2*pi*I*Rational(5,60)) + Rational(-8,1)*exp(2*pi*I*Rational(6,60)) + Rational(-4,1)*exp(2*pi*I*Rational(7,60)) + Rational(8,1)*exp(2*pi*I*Rational(8,60)) + Rational(-8,1)*exp(2*pi*I*Rational(9,60)) + Rational(8,1)*exp(2*pi*I*Rational(10,60)) + Rational(-8,1)*exp(2*pi*I*Rational(11,60)) + Rational(4,1)*exp(2*pi*I*Rational(13,60)) + Rational(8,1)*exp(2*pi*I*Rational(14,60)) + Rational(4,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-2,1) + Rational(-2,1)*exp(2*pi*I*Rational(2,60)) + Rational(-2,1)*exp(2*pi*I*Rational(4,60)) + Rational(9,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2,1)*exp(2*pi*I*Rational(6,60)) + Rational(6,1)*exp(2*pi*I*Rational(7,60)) + Rational(2,1)*exp(2*pi*I*Rational(8,60)) + Rational(2,1)*exp(2*pi*I*Rational(10,60)) + Rational(-6,1)*exp(2*pi*I*Rational(13,60)) + Rational(2,1)*exp(2*pi*I*Rational(14,60)) + Rational(-9,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                }
+                            ],
+                            'mu': 5
+                        }
+                    ]
+                },
+                {
+                    'J': 3,
+                    'corepresentation': 'T2',
+                    'dim': 3,
+                    'from': {'irrep': 'T2u', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'm': -3},
+                                {
+                                    'e': (Rational(-12,1)*exp(2*pi*I*Rational(3,20)) + Rational(21,1)*exp(2*pi*I*Rational(5,20)) + Rational(-12,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(12,1)*exp(2*pi*I*Rational(3,20)) + Rational(-21,1)*exp(2*pi*I*Rational(5,20)) + Rational(12,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,4))), 'm': 3}
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {'e': Rational(-1,1), 'm': -3},
+                                {
+                                    'e': (Rational(9,1) + Rational(-12,1)*exp(2*pi*I*Rational(2,5)) + Rational(-12,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(9,1) + Rational(-12,1)*exp(2*pi*I*Rational(2,5)) + Rational(-12,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 1
+                                },
+                                {'e': Rational(-1,1), 'm': 3}
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {'e': (Rational(-3,1)*exp(2*pi*I*Rational(1,4))), 'm': -2},
+                                {
+                                    'e': (Rational(4,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2,1)*exp(2*pi*I*Rational(5,20)) + Rational(4,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 0
+                                },
+                                {'e': (Rational(-3,1)*exp(2*pi*I*Rational(1,4))), 'm': 2}
+                            ],
+                            'mu': 3
+                        }
+                    ]
+                },
+                {
+                    'J': 3,
+                    'corepresentation': 'G',
+                    'dim': 4,
+                    'from': {'irrep': 'Gu', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(3,1) + Rational(7,1)*exp(2*pi*I*Rational(1,20)) + Rational(1,1)*exp(2*pi*I*Rational(2,20)) + Rational(1,1)*exp(2*pi*I*Rational(3,20)) + Rational(3,1)*exp(2*pi*I*Rational(4,20)) + Rational(6,1)*exp(2*pi*I*Rational(5,20)) + Rational(-3,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(4,1) + Rational(-16,1)*exp(2*pi*I*Rational(1,20)) + Rational(-2,1)*exp(2*pi*I*Rational(2,20)) + Rational(-8,1)*exp(2*pi*I*Rational(3,20)) + Rational(4,1)*exp(2*pi*I*Rational(4,20)) + Rational(-8,1)*exp(2*pi*I*Rational(5,20)) + Rational(4,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-25,1) + Rational(5,1)*exp(2*pi*I*Rational(1,20)) + Rational(-15,1)*exp(2*pi*I*Rational(2,20)) + Rational(-5,1)*exp(2*pi*I*Rational(3,20)) + Rational(-25,1)*exp(2*pi*I*Rational(4,20)) + Rational(10,1)*exp(2*pi*I*Rational(5,20)) + Rational(-5,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(-20,1)*exp(2*pi*I*Rational(3,5))), 'm': 0},
+                                {
+                                    'e': (Rational(25,1) + Rational(5,1)*exp(2*pi*I*Rational(1,20)) + Rational(15,1)*exp(2*pi*I*Rational(2,20)) + Rational(-5,1)*exp(2*pi*I*Rational(3,20)) + Rational(25,1)*exp(2*pi*I*Rational(4,20)) + Rational(10,1)*exp(2*pi*I*Rational(5,20)) + Rational(-5,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(4,1) + Rational(16,1)*exp(2*pi*I*Rational(1,20)) + Rational(-2,1)*exp(2*pi*I*Rational(2,20)) + Rational(8,1)*exp(2*pi*I*Rational(3,20)) + Rational(4,1)*exp(2*pi*I*Rational(4,20)) + Rational(8,1)*exp(2*pi*I*Rational(5,20)) + Rational(-4,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-3,1) + Rational(7,1)*exp(2*pi*I*Rational(1,20)) + Rational(-1,1)*exp(2*pi*I*Rational(2,20)) + Rational(1,1)*exp(2*pi*I*Rational(3,20)) + Rational(-3,1)*exp(2*pi*I*Rational(4,20)) + Rational(6,1)*exp(2*pi*I*Rational(5,20)) + Rational(-3,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,20)) + Rational(7,1)*exp(2*pi*I*Rational(2,20)) + Rational(2,1)*exp(2*pi*I*Rational(3,20)) + Rational(-11,1)*exp(2*pi*I*Rational(4,20)) + Rational(2,1)*exp(2*pi*I*Rational(5,20)) + Rational(7,1)*exp(2*pi*I*Rational(6,20)) + Rational(-1,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(12,1)*exp(2*pi*I*Rational(1,20)) + Rational(-4,1)*exp(2*pi*I*Rational(2,20)) + Rational(-4,1)*exp(2*pi*I*Rational(3,20)) + Rational(2,1)*exp(2*pi*I*Rational(4,20)) + Rational(-4,1)*exp(2*pi*I*Rational(5,20)) + Rational(-4,1)*exp(2*pi*I*Rational(6,20)) + Rational(12,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-15,1)*exp(2*pi*I*Rational(1,20)) + Rational(-5,1)*exp(2*pi*I*Rational(2,20)) + Rational(10,1)*exp(2*pi*I*Rational(3,20)) + Rational(5,1)*exp(2*pi*I*Rational(4,20)) + Rational(10,1)*exp(2*pi*I*Rational(5,20)) + Rational(-5,1)*exp(2*pi*I*Rational(6,20)) + Rational(-15,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(-20,1)*exp(2*pi*I*Rational(1,5))), 'm': 0},
+                                {
+                                    'e': (Rational(-15,1)*exp(2*pi*I*Rational(1,20)) + Rational(5,1)*exp(2*pi*I*Rational(2,20)) + Rational(10,1)*exp(2*pi*I*Rational(3,20)) + Rational(-5,1)*exp(2*pi*I*Rational(4,20)) + Rational(10,1)*exp(2*pi*I*Rational(5,20)) + Rational(5,1)*exp(2*pi*I*Rational(6,20)) + Rational(-15,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-12,1)*exp(2*pi*I*Rational(1,20)) + Rational(-4,1)*exp(2*pi*I*Rational(2,20)) + Rational(4,1)*exp(2*pi*I*Rational(3,20)) + Rational(2,1)*exp(2*pi*I*Rational(4,20)) + Rational(4,1)*exp(2*pi*I*Rational(5,20)) + Rational(-4,1)*exp(2*pi*I*Rational(6,20)) + Rational(-12,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,20)) + Rational(-7,1)*exp(2*pi*I*Rational(2,20)) + Rational(2,1)*exp(2*pi*I*Rational(3,20)) + Rational(11,1)*exp(2*pi*I*Rational(4,20)) + Rational(2,1)*exp(2*pi*I*Rational(5,20)) + Rational(-7,1)*exp(2*pi*I*Rational(6,20)) + Rational(-1,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-7,1) + Rational(-1,1)*exp(2*pi*I*Rational(1,20)) + Rational(7,1)*exp(2*pi*I*Rational(2,20)) + Rational(2,1)*exp(2*pi*I*Rational(3,20)) + Rational(-3,1)*exp(2*pi*I*Rational(5,20)) + Rational(-4,1)*exp(2*pi*I*Rational(6,20)) + Rational(-1,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(4,1) + Rational(12,1)*exp(2*pi*I*Rational(1,20)) + Rational(-4,1)*exp(2*pi*I*Rational(2,20)) + Rational(-24,1)*exp(2*pi*I*Rational(3,20)) + Rational(16,1)*exp(2*pi*I*Rational(5,20)) + Rational(-2,1)*exp(2*pi*I*Rational(6,20)) + Rational(-8,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(5,1) + Rational(-15,1)*exp(2*pi*I*Rational(1,20)) + Rational(-5,1)*exp(2*pi*I*Rational(2,20)) + Rational(30,1)*exp(2*pi*I*Rational(3,20)) + Rational(-25,1)*exp(2*pi*I*Rational(5,20)) + Rational(5,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-20,1) + Rational(-20,1)*exp(2*pi*I*Rational(1,5)) + Rational(-20,1)*exp(2*pi*I*Rational(2,5)) + Rational(-20,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-5,1) + Rational(-15,1)*exp(2*pi*I*Rational(1,20)) + Rational(5,1)*exp(2*pi*I*Rational(2,20)) + Rational(30,1)*exp(2*pi*I*Rational(3,20)) + Rational(-25,1)*exp(2*pi*I*Rational(5,20)) + Rational(5,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(4,1) + Rational(-12,1)*exp(2*pi*I*Rational(1,20)) + Rational(-4,1)*exp(2*pi*I*Rational(2,20)) + Rational(24,1)*exp(2*pi*I*Rational(3,20)) + Rational(-16,1)*exp(2*pi*I*Rational(5,20)) + Rational(-2,1)*exp(2*pi*I*Rational(6,20)) + Rational(8,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(7,1) + Rational(-1,1)*exp(2*pi*I*Rational(1,20)) + Rational(-7,1)*exp(2*pi*I*Rational(2,20)) + Rational(2,1)*exp(2*pi*I*Rational(3,20)) + Rational(-3,1)*exp(2*pi*I*Rational(5,20)) + Rational(4,1)*exp(2*pi*I*Rational(6,20)) + Rational(-1,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                }
+                            ],
+                            'mu': 3
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-4,1) + Rational(7,1)*exp(2*pi*I*Rational(1,20)) + Rational(1,1)*exp(2*pi*I*Rational(2,20)) + Rational(-4,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1,1)*exp(2*pi*I*Rational(4,20)) + Rational(1,1)*exp(2*pi*I*Rational(5,20)) + Rational(4,1)*exp(2*pi*I*Rational(6,20)) + Rational(-8,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-2,1) + Rational(-16,1)*exp(2*pi*I*Rational(1,20)) + Rational(-2,1)*exp(2*pi*I*Rational(2,20)) + Rational(12,1)*exp(2*pi*I*Rational(3,20)) + Rational(2,1)*exp(2*pi*I*Rational(4,20)) + Rational(-8,1)*exp(2*pi*I*Rational(5,20)) + Rational(2,1)*exp(2*pi*I*Rational(6,20)) + Rational(24,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(40,1) + Rational(5,1)*exp(2*pi*I*Rational(1,20)) + Rational(-15,1)*exp(2*pi*I*Rational(2,20)) + Rational(15,1)*exp(2*pi*I*Rational(4,20)) + Rational(-5,1)*exp(2*pi*I*Rational(5,20)) + Rational(-40,1)*exp(2*pi*I*Rational(6,20))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(20,1)*exp(2*pi*I*Rational(2,5))), 'm': 0},
+                                {
+                                    'e': (Rational(-40,1) + Rational(5,1)*exp(2*pi*I*Rational(1,20)) + Rational(15,1)*exp(2*pi*I*Rational(2,20)) + Rational(-15,1)*exp(2*pi*I*Rational(4,20)) + Rational(-5,1)*exp(2*pi*I*Rational(5,20)) + Rational(40,1)*exp(2*pi*I*Rational(6,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-2,1) + Rational(16,1)*exp(2*pi*I*Rational(1,20)) + Rational(-2,1)*exp(2*pi*I*Rational(2,20)) + Rational(-12,1)*exp(2*pi*I*Rational(3,20)) + Rational(2,1)*exp(2*pi*I*Rational(4,20)) + Rational(8,1)*exp(2*pi*I*Rational(5,20)) + Rational(2,1)*exp(2*pi*I*Rational(6,20)) + Rational(-24,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(4,1) + Rational(7,1)*exp(2*pi*I*Rational(1,20)) + Rational(-1,1)*exp(2*pi*I*Rational(2,20)) + Rational(-4,1)*exp(2*pi*I*Rational(3,20)) + Rational(1,1)*exp(2*pi*I*Rational(4,20)) + Rational(1,1)*exp(2*pi*I*Rational(5,20)) + Rational(-4,1)*exp(2*pi*I*Rational(6,20)) + Rational(-8,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                }
+                            ],
+                            'mu': 4
+                        }
+                    ]
+                },
+                {
+                    'J': 4,
+                    'corepresentation': 'G',
+                    'dim': 4,
+                    'from': {'irrep': 'Gg', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(2,1)*exp(2*pi*I*Rational(1,20)) + Rational(5,1)*exp(2*pi*I*Rational(2,20)) + Rational(-4,1)*exp(2*pi*I*Rational(3,20)) + Rational(6,1)*exp(2*pi*I*Rational(5,20)) + Rational(-3,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(14,1) + Rational(-18,1)*exp(2*pi*I*Rational(1,20)) + Rational(-12,1)*exp(2*pi*I*Rational(2,20)) + Rational(-2,1)*exp(2*pi*I*Rational(3,20)) + Rational(14,1)*exp(2*pi*I*Rational(4,20)) + Rational(-16,1)*exp(2*pi*I*Rational(5,20)) + Rational(8,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-28,1)*exp(2*pi*I*Rational(3,20)) + Rational(28,1)*exp(2*pi*I*Rational(5,20)) + Rational(-14,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(14,1) + Rational(-14,1)*exp(2*pi*I*Rational(1,20)) + Rational(28,1)*exp(2*pi*I*Rational(2,20)) + Rational(-14,1)*exp(2*pi*I*Rational(3,20)) + Rational(14,1)*exp(2*pi*I*Rational(4,20))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(-70,1)*exp(2*pi*I*Rational(3,5))), 'm': 0},
+                                {
+                                    'e': (Rational(-14,1) + Rational(-14,1)*exp(2*pi*I*Rational(1,20)) + Rational(-28,1)*exp(2*pi*I*Rational(2,20)) + Rational(-14,1)*exp(2*pi*I*Rational(3,20)) + Rational(-14,1)*exp(2*pi*I*Rational(4,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(28,1)*exp(2*pi*I*Rational(3,20)) + Rational(-28,1)*exp(2*pi*I*Rational(5,20)) + Rational(14,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-14,1) + Rational(-18,1)*exp(2*pi*I*Rational(1,20)) + Rational(12,1)*exp(2*pi*I*Rational(2,20)) + Rational(-2,1)*exp(2*pi*I*Rational(3,20)) + Rational(-14,1)*exp(2*pi*I*Rational(4,20)) + Rational(-16,1)*exp(2*pi*I*Rational(5,20)) + Rational(8,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-2,1)*exp(2*pi*I*Rational(1,20)) + Rational(5,1)*exp(2*pi*I*Rational(2,20)) + Rational(4,1)*exp(2*pi*I*Rational(3,20)) + Rational(-6,1)*exp(2*pi*I*Rational(5,20)) + Rational(3,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-3,1)*exp(2*pi*I*Rational(1,20)) + Rational(-2,1)*exp(2*pi*I*Rational(2,20)) + Rational(1,1)*exp(2*pi*I*Rational(3,20)) + Rational(1,1)*exp(2*pi*I*Rational(4,20)) + Rational(1,1)*exp(2*pi*I*Rational(5,20)) + Rational(-2,1)*exp(2*pi*I*Rational(6,20)) + Rational(-3,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-10,1)*exp(2*pi*I*Rational(1,20)) + Rational(-10,1)*exp(2*pi*I*Rational(2,20)) + Rational(8,1)*exp(2*pi*I*Rational(3,20)) + Rational(14,1)*exp(2*pi*I*Rational(4,20)) + Rational(8,1)*exp(2*pi*I*Rational(5,20)) + Rational(-10,1)*exp(2*pi*I*Rational(6,20)) + Rational(-10,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {'e': (Rational(14,1)*exp(2*pi*I*Rational(1,5))), 'm': -2},
+                                {
+                                    'e': (Rational(14,1)*exp(2*pi*I*Rational(1,20)) + Rational(42,1)*exp(2*pi*I*Rational(2,20)) + Rational(-70,1)*exp(2*pi*I*Rational(4,20)) + Rational(42,1)*exp(2*pi*I*Rational(6,20)) + Rational(14,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-42,1)*exp(2*pi*I*Rational(1,20)) + Rational(14,1)*exp(2*pi*I*Rational(3,20)) + Rational(14,1)*exp(2*pi*I*Rational(5,20)) + Rational(-42,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-14,1)*exp(2*pi*I*Rational(1,20)) + Rational(42,1)*exp(2*pi*I*Rational(2,20)) + Rational(-70,1)*exp(2*pi*I*Rational(4,20)) + Rational(42,1)*exp(2*pi*I*Rational(6,20)) + Rational(-14,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {'e': (Rational(-14,1)*exp(2*pi*I*Rational(1,5))), 'm': 2},
+                                {
+                                    'e': (Rational(10,1)*exp(2*pi*I*Rational(1,20)) + Rational(-10,1)*exp(2*pi*I*Rational(2,20)) + Rational(-8,1)*exp(2*pi*I*Rational(3,20)) + Rational(14,1)*exp(2*pi*I*Rational(4,20)) + Rational(-8,1)*exp(2*pi*I*Rational(5,20)) + Rational(-10,1)*exp(2*pi*I*Rational(6,20)) + Rational(10,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-3,1)*exp(2*pi*I*Rational(1,20)) + Rational(2,1)*exp(2*pi*I*Rational(2,20)) + Rational(1,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1,1)*exp(2*pi*I*Rational(4,20)) + Rational(1,1)*exp(2*pi*I*Rational(5,20)) + Rational(2,1)*exp(2*pi*I*Rational(6,20)) + Rational(-3,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(2,1) + Rational(-3,1)*exp(2*pi*I*Rational(1,20)) + Rational(-2,1)*exp(2*pi*I*Rational(2,20)) + Rational(6,1)*exp(2*pi*I*Rational(3,20)) + Rational(-4,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1,1)*exp(2*pi*I*Rational(6,20)) + Rational(2,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(10,1) + Rational(-10,1)*exp(2*pi*I*Rational(1,20)) + Rational(-10,1)*exp(2*pi*I*Rational(2,20)) + Rational(20,1)*exp(2*pi*I*Rational(3,20)) + Rational(-18,1)*exp(2*pi*I*Rational(5,20)) + Rational(4,1)*exp(2*pi*I*Rational(6,20)) + Rational(2,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(14,1) + Rational(14,1)*exp(2*pi*I*Rational(1,5)) + Rational(14,1)*exp(2*pi*I*Rational(2,5)) + Rational(14,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-42,1) + Rational(14,1)*exp(2*pi*I*Rational(1,20)) + Rational(42,1)*exp(2*pi*I*Rational(2,20)) + Rational(-28,1)*exp(2*pi*I*Rational(3,20)) + Rational(14,1)*exp(2*pi*I*Rational(5,20)) + Rational(-28,1)*exp(2*pi*I*Rational(6,20)) + Rational(-14,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-42,1)*exp(2*pi*I*Rational(1,20)) + Rational(84,1)*exp(2*pi*I*Rational(3,20)) + Rational(-56,1)*exp(2*pi*I*Rational(5,20)) + Rational(28,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-42,1) + Rational(-14,1)*exp(2*pi*I*Rational(1,20)) + Rational(42,1)*exp(2*pi*I*Rational(2,20)) + Rational(28,1)*exp(2*pi*I*Rational(3,20)) + Rational(-14,1)*exp(2*pi*I*Rational(5,20)) + Rational(-28,1)*exp(2*pi*I*Rational(6,20)) + Rational(14,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-14,1) + Rational(-14,1)*exp(2*pi*I*Rational(1,5)) + Rational(-14,1)*exp(2*pi*I*Rational(2,5)) + Rational(-14,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(10,1) + Rational(10,1)*exp(2*pi*I*Rational(1,20)) + Rational(-10,1)*exp(2*pi*I*Rational(2,20)) + Rational(-20,1)*exp(2*pi*I*Rational(3,20)) + Rational(18,1)*exp(2*pi*I*Rational(5,20)) + Rational(4,1)*exp(2*pi*I*Rational(6,20)) + Rational(-2,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-2,1) + Rational(-3,1)*exp(2*pi*I*Rational(1,20)) + Rational(2,1)*exp(2*pi*I*Rational(2,20)) + Rational(6,1)*exp(2*pi*I*Rational(3,20)) + Rational(-4,1)*exp(2*pi*I*Rational(5,20)) + Rational(1,1)*exp(2*pi*I*Rational(6,20)) + Rational(2,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                }
+                            ],
+                            'mu': 3
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(5,1) + Rational(-2,1)*exp(2*pi*I*Rational(1,20)) + Rational(-5,1)*exp(2*pi*I*Rational(2,20)) + Rational(-1,1)*exp(2*pi*I*Rational(3,20)) + Rational(5,1)*exp(2*pi*I*Rational(4,20)) + Rational(4,1)*exp(2*pi*I*Rational(5,20)) + Rational(-5,1)*exp(2*pi*I*Rational(6,20)) + Rational(-2,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(2,1) + Rational(18,1)*exp(2*pi*I*Rational(1,20)) + Rational(12,1)*exp(2*pi*I*Rational(2,20)) + Rational(-10,1)*exp(2*pi*I*Rational(3,20)) + Rational(-12,1)*exp(2*pi*I*Rational(4,20)) + Rational(2,1)*exp(2*pi*I*Rational(5,20)) + Rational(-2,1)*exp(2*pi*I*Rational(6,20)) + Rational(-20,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-14,1)*exp(2*pi*I*Rational(3,20)) + Rational(28,1)*exp(2*pi*I*Rational(5,20)) + Rational(-28,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(42,1) + Rational(14,1)*exp(2*pi*I*Rational(1,20)) + Rational(-28,1)*exp(2*pi*I*Rational(2,20)) + Rational(-14,1)*exp(2*pi*I*Rational(3,20)) + Rational(28,1)*exp(2*pi*I*Rational(4,20)) + Rational(14,1)*exp(2*pi*I*Rational(5,20)) + Rational(-42,1)*exp(2*pi*I*Rational(6,20)) + Rational(-28,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(-70,1)*exp(2*pi*I*Rational(2,5))), 'm': 0},
+                                {
+                                    'e': (Rational(-42,1) + Rational(14,1)*exp(2*pi*I*Rational(1,20)) + Rational(28,1)*exp(2*pi*I*Rational(2,20)) + Rational(-14,1)*exp(2*pi*I*Rational(3,20)) + Rational(-28,1)*exp(2*pi*I*Rational(4,20)) + Rational(14,1)*exp(2*pi*I*Rational(5,20)) + Rational(42,1)*exp(2*pi*I*Rational(6,20)) + Rational(-28,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(14,1)*exp(2*pi*I*Rational(3,20)) + Rational(-28,1)*exp(2*pi*I*Rational(5,20)) + Rational(28,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-2,1) + Rational(18,1)*exp(2*pi*I*Rational(1,20)) + Rational(-12,1)*exp(2*pi*I*Rational(2,20)) + Rational(-10,1)*exp(2*pi*I*Rational(3,20)) + Rational(12,1)*exp(2*pi*I*Rational(4,20)) + Rational(2,1)*exp(2*pi*I*Rational(5,20)) + Rational(2,1)*exp(2*pi*I*Rational(6,20)) + Rational(-20,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(5,1) + Rational(2,1)*exp(2*pi*I*Rational(1,20)) + Rational(-5,1)*exp(2*pi*I*Rational(2,20)) + Rational(1,1)*exp(2*pi*I*Rational(3,20)) + Rational(5,1)*exp(2*pi*I*Rational(4,20)) + Rational(-4,1)*exp(2*pi*I*Rational(5,20)) + Rational(-5,1)*exp(2*pi*I*Rational(6,20)) + Rational(2,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                }
+                            ],
+                            'mu': 4
+                        }
+                    ]
+                },
+                {
+                    'J': 4,
+                    'corepresentation': 'H',
+                    'dim': 5,
+                    'from': {'irrep': 'Hg', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(24,1) + Rational(4,1)*exp(2*pi*I*Rational(2,60)) + Rational(-8,1)*exp(2*pi*I*Rational(4,60)) + Rational(57,1)*exp(2*pi*I*Rational(5,60)) + Rational(-8,1)*exp(2*pi*I*Rational(6,60)) + Rational(-4,1)*exp(2*pi*I*Rational(8,60)) + Rational(16,1)*exp(2*pi*I*Rational(10,60)) + Rational(8,1)*exp(2*pi*I*Rational(14,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(176,1) + Rational(32,1)*exp(2*pi*I*Rational(1,60)) + Rational(80,1)*exp(2*pi*I*Rational(2,60)) + Rational(-160,1)*exp(2*pi*I*Rational(4,60)) + Rational(24,1)*exp(2*pi*I*Rational(5,60)) + Rational(-160,1)*exp(2*pi*I*Rational(6,60)) + Rational(32,1)*exp(2*pi*I*Rational(7,60)) + Rational(-80,1)*exp(2*pi*I*Rational(8,60)) + Rational(-32,1)*exp(2*pi*I*Rational(9,60)) + Rational(16,1)*exp(2*pi*I*Rational(10,60)) + Rational(-32,1)*exp(2*pi*I*Rational(11,60)) + Rational(-32,1)*exp(2*pi*I*Rational(13,60)) + Rational(160,1)*exp(2*pi*I*Rational(14,60)) + Rational(-16,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-128,1) + Rational(216,1)*exp(2*pi*I*Rational(1,60)) + Rational(-72,1)*exp(2*pi*I*Rational(2,60)) + Rational(144,1)*exp(2*pi*I*Rational(4,60)) + Rational(180,1)*exp(2*pi*I*Rational(5,60)) + Rational(144,1)*exp(2*pi*I*Rational(6,60)) + Rational(-216,1)*exp(2*pi*I*Rational(7,60)) + Rational(72,1)*exp(2*pi*I*Rational(8,60)) + Rational(-216,1)*exp(2*pi*I*Rational(9,60)) + Rational(16,1)*exp(2*pi*I*Rational(10,60)) + Rational(-216,1)*exp(2*pi*I*Rational(11,60)) + Rational(216,1)*exp(2*pi*I*Rational(13,60)) + Rational(-144,1)*exp(2*pi*I*Rational(14,60)) + Rational(216,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(208,1) + Rational(64,1)*exp(2*pi*I*Rational(1,60)) + Rational(-16,1)*exp(2*pi*I*Rational(2,60)) + Rational(32,1)*exp(2*pi*I*Rational(4,60)) + Rational(-104,1)*exp(2*pi*I*Rational(5,60)) + Rational(32,1)*exp(2*pi*I*Rational(6,60)) + Rational(64,1)*exp(2*pi*I*Rational(7,60)) + Rational(16,1)*exp(2*pi*I*Rational(8,60)) + Rational(-64,1)*exp(2*pi*I*Rational(9,60)) + Rational(240,1)*exp(2*pi*I*Rational(10,60)) + Rational(-64,1)*exp(2*pi*I*Rational(11,60)) + Rational(-64,1)*exp(2*pi*I*Rational(13,60)) + Rational(-32,1)*exp(2*pi*I*Rational(14,60)) + Rational(272,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(-570,1)*exp(2*pi*I*Rational(1,12))), 'm': 0},
+                                {
+                                    'e': (Rational(208,1) + Rational(-64,1)*exp(2*pi*I*Rational(1,60)) + Rational(-16,1)*exp(2*pi*I*Rational(2,60)) + Rational(32,1)*exp(2*pi*I*Rational(4,60)) + Rational(104,1)*exp(2*pi*I*Rational(5,60)) + Rational(32,1)*exp(2*pi*I*Rational(6,60)) + Rational(-64,1)*exp(2*pi*I*Rational(7,60)) + Rational(16,1)*exp(2*pi*I*Rational(8,60)) + Rational(64,1)*exp(2*pi*I*Rational(9,60)) + Rational(240,1)*exp(2*pi*I*Rational(10,60)) + Rational(64,1)*exp(2*pi*I*Rational(11,60)) + Rational(64,1)*exp(2*pi*I*Rational(13,60)) + Rational(-32,1)*exp(2*pi*I*Rational(14,60)) + Rational(-272,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(128,1) + Rational(216,1)*exp(2*pi*I*Rational(1,60)) + Rational(72,1)*exp(2*pi*I*Rational(2,60)) + Rational(-144,1)*exp(2*pi*I*Rational(4,60)) + Rational(180,1)*exp(2*pi*I*Rational(5,60)) + Rational(-144,1)*exp(2*pi*I*Rational(6,60)) + Rational(-216,1)*exp(2*pi*I*Rational(7,60)) + Rational(-72,1)*exp(2*pi*I*Rational(8,60)) + Rational(-216,1)*exp(2*pi*I*Rational(9,60)) + Rational(-16,1)*exp(2*pi*I*Rational(10,60)) + Rational(-216,1)*exp(2*pi*I*Rational(11,60)) + Rational(216,1)*exp(2*pi*I*Rational(13,60)) + Rational(144,1)*exp(2*pi*I*Rational(14,60)) + Rational(216,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(176,1) + Rational(-32,1)*exp(2*pi*I*Rational(1,60)) + Rational(80,1)*exp(2*pi*I*Rational(2,60)) + Rational(-160,1)*exp(2*pi*I*Rational(4,60)) + Rational(-24,1)*exp(2*pi*I*Rational(5,60)) + Rational(-160,1)*exp(2*pi*I*Rational(6,60)) + Rational(-32,1)*exp(2*pi*I*Rational(7,60)) + Rational(-80,1)*exp(2*pi*I*Rational(8,60)) + Rational(32,1)*exp(2*pi*I*Rational(9,60)) + Rational(16,1)*exp(2*pi*I*Rational(10,60)) + Rational(32,1)*exp(2*pi*I*Rational(11,60)) + Rational(32,1)*exp(2*pi*I*Rational(13,60)) + Rational(160,1)*exp(2*pi*I*Rational(14,60)) + Rational(16,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-24,1) + Rational(-4,1)*exp(2*pi*I*Rational(2,60)) + Rational(8,1)*exp(2*pi*I*Rational(4,60)) + Rational(57,1)*exp(2*pi*I*Rational(5,60)) + Rational(8,1)*exp(2*pi*I*Rational(6,60)) + Rational(4,1)*exp(2*pi*I*Rational(8,60)) + Rational(-16,1)*exp(2*pi*I*Rational(10,60)) + Rational(-8,1)*exp(2*pi*I*Rational(14,60))),
+                                    'm': 4
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(4,1) + Rational(4,1)*exp(2*pi*I*Rational(1,60)) + Rational(4,1)*exp(2*pi*I*Rational(2,60)) + Rational(-4,1)*exp(2*pi*I*Rational(4,60)) + Rational(1,1)*exp(2*pi*I*Rational(5,60)) + Rational(-4,1)*exp(2*pi*I*Rational(6,60)) + Rational(-2,1)*exp(2*pi*I*Rational(7,60)) + Rational(-4,1)*exp(2*pi*I*Rational(8,60)) + Rational(-4,1)*exp(2*pi*I*Rational(9,60)) + Rational(-4,1)*exp(2*pi*I*Rational(11,60)) + Rational(2,1)*exp(2*pi*I*Rational(13,60)) + Rational(4,1)*exp(2*pi*I*Rational(14,60)) + Rational(5,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(8,1)*exp(2*pi*I*Rational(1,12)) + Rational(-8,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-8,1) + Rational(-32,1)*exp(2*pi*I*Rational(1,60)) + Rational(-8,1)*exp(2*pi*I*Rational(2,60)) + Rational(8,1)*exp(2*pi*I*Rational(4,60)) + Rational(4,1)*exp(2*pi*I*Rational(5,60)) + Rational(8,1)*exp(2*pi*I*Rational(6,60)) + Rational(16,1)*exp(2*pi*I*Rational(7,60)) + Rational(8,1)*exp(2*pi*I*Rational(8,60)) + Rational(32,1)*exp(2*pi*I*Rational(9,60)) + Rational(-16,1)*exp(2*pi*I*Rational(10,60)) + Rational(32,1)*exp(2*pi*I*Rational(11,60)) + Rational(-16,1)*exp(2*pi*I*Rational(13,60)) + Rational(-8,1)*exp(2*pi*I*Rational(14,60)) + Rational(-28,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(8,1)*exp(2*pi*I*Rational(5,60)) + Rational(-32,1)*exp(2*pi*I*Rational(7,60)) + Rational(32,1)*exp(2*pi*I*Rational(13,60)) + Rational(-8,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-40,1)*exp(2*pi*I*Rational(1,60)) + Rational(-10,1)*exp(2*pi*I*Rational(5,60)) + Rational(20,1)*exp(2*pi*I*Rational(7,60)) + Rational(40,1)*exp(2*pi*I*Rational(9,60)) + Rational(40,1)*exp(2*pi*I*Rational(11,60)) + Rational(-20,1)*exp(2*pi*I*Rational(13,60)) + Rational(-50,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-8,1)*exp(2*pi*I*Rational(5,60)) + Rational(32,1)*exp(2*pi*I*Rational(7,60)) + Rational(-32,1)*exp(2*pi*I*Rational(13,60)) + Rational(8,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(8,1) + Rational(-32,1)*exp(2*pi*I*Rational(1,60)) + Rational(8,1)*exp(2*pi*I*Rational(2,60)) + Rational(-8,1)*exp(2*pi*I*Rational(4,60)) + Rational(4,1)*exp(2*pi*I*Rational(5,60)) + Rational(-8,1)*exp(2*pi*I*Rational(6,60)) + Rational(16,1)*exp(2*pi*I*Rational(7,60)) + Rational(-8,1)*exp(2*pi*I*Rational(8,60)) + Rational(32,1)*exp(2*pi*I*Rational(9,60)) + Rational(16,1)*exp(2*pi*I*Rational(10,60)) + Rational(32,1)*exp(2*pi*I*Rational(11,60)) + Rational(-16,1)*exp(2*pi*I*Rational(13,60)) + Rational(8,1)*exp(2*pi*I*Rational(14,60)) + Rational(-28,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-8,1)*exp(2*pi*I*Rational(1,12)) + Rational(8,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-4,1) + Rational(4,1)*exp(2*pi*I*Rational(1,60)) + Rational(-4,1)*exp(2*pi*I*Rational(2,60)) + Rational(4,1)*exp(2*pi*I*Rational(4,60)) + Rational(1,1)*exp(2*pi*I*Rational(5,60)) + Rational(4,1)*exp(2*pi*I*Rational(6,60)) + Rational(-2,1)*exp(2*pi*I*Rational(7,60)) + Rational(4,1)*exp(2*pi*I*Rational(8,60)) + Rational(-4,1)*exp(2*pi*I*Rational(9,60)) + Rational(-4,1)*exp(2*pi*I*Rational(11,60)) + Rational(2,1)*exp(2*pi*I*Rational(13,60)) + Rational(-4,1)*exp(2*pi*I*Rational(14,60)) + Rational(5,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'm': -4},
+                                {
+                                    'e': (Rational(2,1) + Rational(2,1)*exp(2*pi*I*Rational(3,20)) + Rational(2,1)*exp(2*pi*I*Rational(4,20)) + Rational(-2,1)*exp(2*pi*I*Rational(5,20)) + Rational(-2,1)*exp(2*pi*I*Rational(6,20)) + Rational(2,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(4,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2,1)*exp(2*pi*I*Rational(5,20)) + Rational(4,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-6,1) + Rational(-2,1)*exp(2*pi*I*Rational(3,20)) + Rational(2,1)*exp(2*pi*I*Rational(4,20)) + Rational(-6,1)*exp(2*pi*I*Rational(5,20)) + Rational(-2,1)*exp(2*pi*I*Rational(6,20)) + Rational(-2,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(6,1) + Rational(-2,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2,1)*exp(2*pi*I*Rational(4,20)) + Rational(-6,1)*exp(2*pi*I*Rational(5,20)) + Rational(2,1)*exp(2*pi*I*Rational(6,20)) + Rational(-2,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-4,1)*exp(2*pi*I*Rational(3,20)) + Rational(2,1)*exp(2*pi*I*Rational(5,20)) + Rational(-4,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-2,1) + Rational(2,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2,1)*exp(2*pi*I*Rational(4,20)) + Rational(-2,1)*exp(2*pi*I*Rational(5,20)) + Rational(2,1)*exp(2*pi*I*Rational(6,20)) + Rational(2,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,4))), 'm': 4}
+                            ],
+                            'mu': 3
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-2,1)*exp(2*pi*I*Rational(1,60)) + Rational(4,1)*exp(2*pi*I*Rational(2,60)) + Rational(1,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2,1)*exp(2*pi*I*Rational(7,60)) + Rational(-4,1)*exp(2*pi*I*Rational(8,60)) + Rational(2,1)*exp(2*pi*I*Rational(9,60)) + Rational(2,1)*exp(2*pi*I*Rational(11,60)) + Rational(2,1)*exp(2*pi*I*Rational(13,60)) + Rational(-4,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {'e': (Rational(8,1)*exp(2*pi*I*Rational(1,12))), 'm': -3},
+                                {
+                                    'e': (Rational(16,1) + Rational(16,1)*exp(2*pi*I*Rational(1,60)) + Rational(-8,1)*exp(2*pi*I*Rational(2,60)) + Rational(4,1)*exp(2*pi*I*Rational(5,60)) + Rational(16,1)*exp(2*pi*I*Rational(7,60)) + Rational(8,1)*exp(2*pi*I*Rational(8,60)) + Rational(-16,1)*exp(2*pi*I*Rational(9,60)) + Rational(-16,1)*exp(2*pi*I*Rational(10,60)) + Rational(-16,1)*exp(2*pi*I*Rational(11,60)) + Rational(-16,1)*exp(2*pi*I*Rational(13,60)) + Rational(8,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(32,1)*exp(2*pi*I*Rational(1,60)) + Rational(8,1)*exp(2*pi*I*Rational(5,60)) + Rational(-32,1)*exp(2*pi*I*Rational(7,60)) + Rational(-32,1)*exp(2*pi*I*Rational(9,60)) + Rational(-32,1)*exp(2*pi*I*Rational(11,60)) + Rational(32,1)*exp(2*pi*I*Rational(13,60)) + Rational(32,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(20,1)*exp(2*pi*I*Rational(1,60)) + Rational(-10,1)*exp(2*pi*I*Rational(5,60)) + Rational(20,1)*exp(2*pi*I*Rational(7,60)) + Rational(-20,1)*exp(2*pi*I*Rational(9,60)) + Rational(-20,1)*exp(2*pi*I*Rational(11,60)) + Rational(-20,1)*exp(2*pi*I*Rational(13,60)) + Rational(40,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-32,1)*exp(2*pi*I*Rational(1,60)) + Rational(-8,1)*exp(2*pi*I*Rational(5,60)) + Rational(32,1)*exp(2*pi*I*Rational(7,60)) + Rational(32,1)*exp(2*pi*I*Rational(9,60)) + Rational(32,1)*exp(2*pi*I*Rational(11,60)) + Rational(-32,1)*exp(2*pi*I*Rational(13,60)) + Rational(-32,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-16,1) + Rational(16,1)*exp(2*pi*I*Rational(1,60)) + Rational(8,1)*exp(2*pi*I*Rational(2,60)) + Rational(4,1)*exp(2*pi*I*Rational(5,60)) + Rational(16,1)*exp(2*pi*I*Rational(7,60)) + Rational(-8,1)*exp(2*pi*I*Rational(8,60)) + Rational(-16,1)*exp(2*pi*I*Rational(9,60)) + Rational(16,1)*exp(2*pi*I*Rational(10,60)) + Rational(-16,1)*exp(2*pi*I*Rational(11,60)) + Rational(-16,1)*exp(2*pi*I*Rational(13,60)) + Rational(8,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {'e': (Rational(-8,1)*exp(2*pi*I*Rational(1,12))), 'm': 3},
+                                {
+                                    'e': (Rational(-2,1)*exp(2*pi*I*Rational(1,60)) + Rational(-4,1)*exp(2*pi*I*Rational(2,60)) + Rational(1,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2,1)*exp(2*pi*I*Rational(7,60)) + Rational(4,1)*exp(2*pi*I*Rational(8,60)) + Rational(2,1)*exp(2*pi*I*Rational(9,60)) + Rational(2,1)*exp(2*pi*I*Rational(11,60)) + Rational(2,1)*exp(2*pi*I*Rational(13,60)) + Rational(-4,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                }
+                            ],
+                            'mu': 4
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-36,1) + Rational(4,1)*exp(2*pi*I*Rational(2,60)) + Rational(4,1)*exp(2*pi*I*Rational(4,60)) + Rational(57,1)*exp(2*pi*I*Rational(5,60)) + Rational(4,1)*exp(2*pi*I*Rational(6,60)) + Rational(-4,1)*exp(2*pi*I*Rational(8,60)) + Rational(16,1)*exp(2*pi*I*Rational(10,60)) + Rational(-4,1)*exp(2*pi*I*Rational(14,60)) + Rational(-57,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-112,1) + Rational(-64,1)*exp(2*pi*I*Rational(1,60)) + Rational(80,1)*exp(2*pi*I*Rational(2,60)) + Rational(80,1)*exp(2*pi*I*Rational(4,60)) + Rational(24,1)*exp(2*pi*I*Rational(5,60)) + Rational(80,1)*exp(2*pi*I*Rational(6,60)) + Rational(32,1)*exp(2*pi*I*Rational(7,60)) + Rational(-80,1)*exp(2*pi*I*Rational(8,60)) + Rational(64,1)*exp(2*pi*I*Rational(9,60)) + Rational(16,1)*exp(2*pi*I*Rational(10,60)) + Rational(64,1)*exp(2*pi*I*Rational(11,60)) + Rational(-32,1)*exp(2*pi*I*Rational(13,60)) + Rational(-80,1)*exp(2*pi*I*Rational(14,60)) + Rational(-40,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(40,1) + Rational(-72,1)*exp(2*pi*I*Rational(2,60)) + Rational(-72,1)*exp(2*pi*I*Rational(4,60)) + Rational(180,1)*exp(2*pi*I*Rational(5,60)) + Rational(-72,1)*exp(2*pi*I*Rational(6,60)) + Rational(-216,1)*exp(2*pi*I*Rational(7,60)) + Rational(72,1)*exp(2*pi*I*Rational(8,60)) + Rational(16,1)*exp(2*pi*I*Rational(10,60)) + Rational(216,1)*exp(2*pi*I*Rational(13,60)) + Rational(72,1)*exp(2*pi*I*Rational(14,60)) + Rational(-180,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-464,1) + Rational(-128,1)*exp(2*pi*I*Rational(1,60)) + Rational(-16,1)*exp(2*pi*I*Rational(2,60)) + Rational(-16,1)*exp(2*pi*I*Rational(4,60)) + Rational(-104,1)*exp(2*pi*I*Rational(5,60)) + Rational(-16,1)*exp(2*pi*I*Rational(6,60)) + Rational(64,1)*exp(2*pi*I*Rational(7,60)) + Rational(16,1)*exp(2*pi*I*Rational(8,60)) + Rational(128,1)*exp(2*pi*I*Rational(9,60)) + Rational(240,1)*exp(2*pi*I*Rational(10,60)) + Rational(128,1)*exp(2*pi*I*Rational(11,60)) + Rational(-64,1)*exp(2*pi*I*Rational(13,60)) + Rational(16,1)*exp(2*pi*I*Rational(14,60)) + Rational(-232,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-570,1)*exp(2*pi*I*Rational(1,12)) + Rational(570,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-464,1) + Rational(128,1)*exp(2*pi*I*Rational(1,60)) + Rational(-16,1)*exp(2*pi*I*Rational(2,60)) + Rational(-16,1)*exp(2*pi*I*Rational(4,60)) + Rational(104,1)*exp(2*pi*I*Rational(5,60)) + Rational(-16,1)*exp(2*pi*I*Rational(6,60)) + Rational(-64,1)*exp(2*pi*I*Rational(7,60)) + Rational(16,1)*exp(2*pi*I*Rational(8,60)) + Rational(-128,1)*exp(2*pi*I*Rational(9,60)) + Rational(240,1)*exp(2*pi*I*Rational(10,60)) + Rational(-128,1)*exp(2*pi*I*Rational(11,60)) + Rational(64,1)*exp(2*pi*I*Rational(13,60)) + Rational(16,1)*exp(2*pi*I*Rational(14,60)) + Rational(232,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-40,1) + Rational(72,1)*exp(2*pi*I*Rational(2,60)) + Rational(72,1)*exp(2*pi*I*Rational(4,60)) + Rational(180,1)*exp(2*pi*I*Rational(5,60)) + Rational(72,1)*exp(2*pi*I*Rational(6,60)) + Rational(-216,1)*exp(2*pi*I*Rational(7,60)) + Rational(-72,1)*exp(2*pi*I*Rational(8,60)) + Rational(-16,1)*exp(2*pi*I*Rational(10,60)) + Rational(216,1)*exp(2*pi*I*Rational(13,60)) + Rational(-72,1)*exp(2*pi*I*Rational(14,60)) + Rational(-180,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-112,1) + Rational(64,1)*exp(2*pi*I*Rational(1,60)) + Rational(80,1)*exp(2*pi*I*Rational(2,60)) + Rational(80,1)*exp(2*pi*I*Rational(4,60)) + Rational(-24,1)*exp(2*pi*I*Rational(5,60)) + Rational(80,1)*exp(2*pi*I*Rational(6,60)) + Rational(-32,1)*exp(2*pi*I*Rational(7,60)) + Rational(-80,1)*exp(2*pi*I*Rational(8,60)) + Rational(-64,1)*exp(2*pi*I*Rational(9,60)) + Rational(16,1)*exp(2*pi*I*Rational(10,60)) + Rational(-64,1)*exp(2*pi*I*Rational(11,60)) + Rational(32,1)*exp(2*pi*I*Rational(13,60)) + Rational(-80,1)*exp(2*pi*I*Rational(14,60)) + Rational(40,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(36,1) + Rational(-4,1)*exp(2*pi*I*Rational(2,60)) + Rational(-4,1)*exp(2*pi*I*Rational(4,60)) + Rational(57,1)*exp(2*pi*I*Rational(5,60)) + Rational(-4,1)*exp(2*pi*I*Rational(6,60)) + Rational(4,1)*exp(2*pi*I*Rational(8,60)) + Rational(-16,1)*exp(2*pi*I*Rational(10,60)) + Rational(4,1)*exp(2*pi*I*Rational(14,60)) + Rational(-57,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                }
+                            ],
+                            'mu': 5
+                        }
+                    ]
+                },
+                {
+                    'J': 5,
+                    'corepresentation': 'T1',
+                    'dim': 3,
+                    'from': {'irrep': 'T1u', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {'e': (Rational(11,1)*exp(2*pi*I*Rational(1,4))), 'm': -5},
+                                {
+                                    'e': (Rational(72,1)*exp(2*pi*I*Rational(3,20)) + Rational(9,1)*exp(2*pi*I*Rational(5,20)) + Rational(72,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(24,1)*exp(2*pi*I*Rational(3,20)) + Rational(-162,1)*exp(2*pi*I*Rational(5,20)) + Rational(24,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-24,1)*exp(2*pi*I*Rational(3,20)) + Rational(162,1)*exp(2*pi*I*Rational(5,20)) + Rational(-24,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-72,1)*exp(2*pi*I*Rational(3,20)) + Rational(-9,1)*exp(2*pi*I*Rational(5,20)) + Rational(-72,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {'e': (Rational(-11,1)*exp(2*pi*I*Rational(1,4))), 'm': 5}
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(1,1) + Rational(-8,1)*exp(2*pi*I*Rational(2,5)) + Rational(-8,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -5
+                                },
+                                {'e': Rational(45,1), 'm': -3},
+                                {
+                                    'e': (Rational(-30,1) + Rational(120,1)*exp(2*pi*I*Rational(2,5)) + Rational(120,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-30,1) + Rational(120,1)*exp(2*pi*I*Rational(2,5)) + Rational(120,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 1
+                                },
+                                {'e': Rational(45,1), 'm': 3},
+                                {
+                                    'e': (Rational(1,1) + Rational(-8,1)*exp(2*pi*I*Rational(2,5)) + Rational(-8,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 5
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {'e': (Rational(5,1)*exp(2*pi*I*Rational(1,4))), 'm': -4},
+                                {
+                                    'e': (Rational(-24,1)*exp(2*pi*I*Rational(3,20)) + Rational(12,1)*exp(2*pi*I*Rational(5,20)) + Rational(-24,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {'e': (Rational(-18,1)*exp(2*pi*I*Rational(1,4))), 'm': 0},
+                                {
+                                    'e': (Rational(-24,1)*exp(2*pi*I*Rational(3,20)) + Rational(12,1)*exp(2*pi*I*Rational(5,20)) + Rational(-24,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {'e': (Rational(5,1)*exp(2*pi*I*Rational(1,4))), 'm': 4}
+                            ],
+                            'mu': 3
+                        }
+                    ]
+                },
+                {
+                    'J': 5,
+                    'corepresentation': 'T2',
+                    'dim': 3,
+                    'from': {'irrep': 'T2u', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'm': -5},
+                                {
+                                    'e': (Rational(8,1)*exp(2*pi*I*Rational(3,20)) + Rational(11,1)*exp(2*pi*I*Rational(5,20)) + Rational(8,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(56,1)*exp(2*pi*I*Rational(3,20)) + Rational(42,1)*exp(2*pi*I*Rational(5,20)) + Rational(56,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-56,1)*exp(2*pi*I*Rational(3,20)) + Rational(-42,1)*exp(2*pi*I*Rational(5,20)) + Rational(-56,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-8,1)*exp(2*pi*I*Rational(3,20)) + Rational(-11,1)*exp(2*pi*I*Rational(5,20)) + Rational(-8,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,4))), 'm': 5}
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {'e': Rational(-1,1), 'm': -5},
+                                {
+                                    'e': (Rational(19,1) + Rational(8,1)*exp(2*pi*I*Rational(2,5)) + Rational(8,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-98,1) + Rational(-56,1)*exp(2*pi*I*Rational(2,5)) + Rational(-56,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-98,1) + Rational(-56,1)*exp(2*pi*I*Rational(2,5)) + Rational(-56,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(19,1) + Rational(8,1)*exp(2*pi*I*Rational(2,5)) + Rational(8,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 3
+                                },
+                                {'e': Rational(-1,1), 'm': 5}
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {'e': (Rational(5,1)*exp(2*pi*I*Rational(1,4))), 'm': -4},
+                                {
+                                    'e': (Rational(8,1)*exp(2*pi*I*Rational(3,20)) + Rational(-4,1)*exp(2*pi*I*Rational(5,20)) + Rational(8,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {'e': (Rational(14,1)*exp(2*pi*I*Rational(1,4))), 'm': 0},
+                                {
+                                    'e': (Rational(8,1)*exp(2*pi*I*Rational(3,20)) + Rational(-4,1)*exp(2*pi*I*Rational(5,20)) + Rational(8,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {'e': (Rational(5,1)*exp(2*pi*I*Rational(1,4))), 'm': 4}
+                            ],
+                            'mu': 3
+                        }
+                    ]
+                },
+                {
+                    'J': 5,
+                    'corepresentation': 'H',
+                    'dim': 5,
+                    'from': {'irrep': 'Hu', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-2,1) + Rational(-2,1)*exp(2*pi*I*Rational(1,60)) + Rational(1,1)*exp(2*pi*I*Rational(2,60)) + Rational(6,1)*exp(2*pi*I*Rational(5,60)) + Rational(2,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1,1)*exp(2*pi*I*Rational(8,60)) + Rational(2,1)*exp(2*pi*I*Rational(9,60)) + Rational(2,1)*exp(2*pi*I*Rational(10,60)) + Rational(2,1)*exp(2*pi*I*Rational(11,60)) + Rational(-2,1)*exp(2*pi*I*Rational(13,60)) + Rational(-2,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-16,1) + Rational(-8,1)*exp(2*pi*I*Rational(2,60)) + Rational(16,1)*exp(2*pi*I*Rational(4,60)) + Rational(2,1)*exp(2*pi*I*Rational(5,60)) + Rational(16,1)*exp(2*pi*I*Rational(6,60)) + Rational(8,1)*exp(2*pi*I*Rational(8,60)) + Rational(-16,1)*exp(2*pi*I*Rational(14,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-18,1) + Rational(-6,1)*exp(2*pi*I*Rational(1,60)) + Rational(-3,1)*exp(2*pi*I*Rational(2,60)) + Rational(-30,1)*exp(2*pi*I*Rational(5,60)) + Rational(6,1)*exp(2*pi*I*Rational(7,60)) + Rational(3,1)*exp(2*pi*I*Rational(8,60)) + Rational(6,1)*exp(2*pi*I*Rational(9,60)) + Rational(18,1)*exp(2*pi*I*Rational(10,60)) + Rational(6,1)*exp(2*pi*I*Rational(11,60)) + Rational(-6,1)*exp(2*pi*I*Rational(13,60)) + Rational(-6,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-64,1) + Rational(-16,1)*exp(2*pi*I*Rational(1,60)) + Rational(-48,1)*exp(2*pi*I*Rational(2,60)) + Rational(96,1)*exp(2*pi*I*Rational(4,60)) + Rational(8,1)*exp(2*pi*I*Rational(5,60)) + Rational(96,1)*exp(2*pi*I*Rational(6,60)) + Rational(16,1)*exp(2*pi*I*Rational(7,60)) + Rational(48,1)*exp(2*pi*I*Rational(8,60)) + Rational(16,1)*exp(2*pi*I*Rational(9,60)) + Rational(32,1)*exp(2*pi*I*Rational(10,60)) + Rational(16,1)*exp(2*pi*I*Rational(11,60)) + Rational(-16,1)*exp(2*pi*I*Rational(13,60)) + Rational(-96,1)*exp(2*pi*I*Rational(14,60)) + Rational(-16,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-28,1) + Rational(28,1)*exp(2*pi*I*Rational(1,60)) + Rational(-14,1)*exp(2*pi*I*Rational(2,60)) + Rational(28,1)*exp(2*pi*I*Rational(5,60)) + Rational(-28,1)*exp(2*pi*I*Rational(7,60)) + Rational(14,1)*exp(2*pi*I*Rational(8,60)) + Rational(-28,1)*exp(2*pi*I*Rational(9,60)) + Rational(28,1)*exp(2*pi*I*Rational(10,60)) + Rational(-28,1)*exp(2*pi*I*Rational(11,60)) + Rational(28,1)*exp(2*pi*I*Rational(13,60)) + Rational(28,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(-84,1)*exp(2*pi*I*Rational(1,12))), 'm': 0},
+                                {
+                                    'e': (Rational(-28,1) + Rational(-28,1)*exp(2*pi*I*Rational(1,60)) + Rational(-14,1)*exp(2*pi*I*Rational(2,60)) + Rational(-28,1)*exp(2*pi*I*Rational(5,60)) + Rational(28,1)*exp(2*pi*I*Rational(7,60)) + Rational(14,1)*exp(2*pi*I*Rational(8,60)) + Rational(28,1)*exp(2*pi*I*Rational(9,60)) + Rational(28,1)*exp(2*pi*I*Rational(10,60)) + Rational(28,1)*exp(2*pi*I*Rational(11,60)) + Rational(-28,1)*exp(2*pi*I*Rational(13,60)) + Rational(-28,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(64,1) + Rational(-16,1)*exp(2*pi*I*Rational(1,60)) + Rational(48,1)*exp(2*pi*I*Rational(2,60)) + Rational(-96,1)*exp(2*pi*I*Rational(4,60)) + Rational(8,1)*exp(2*pi*I*Rational(5,60)) + Rational(-96,1)*exp(2*pi*I*Rational(6,60)) + Rational(16,1)*exp(2*pi*I*Rational(7,60)) + Rational(-48,1)*exp(2*pi*I*Rational(8,60)) + Rational(16,1)*exp(2*pi*I*Rational(9,60)) + Rational(-32,1)*exp(2*pi*I*Rational(10,60)) + Rational(16,1)*exp(2*pi*I*Rational(11,60)) + Rational(-16,1)*exp(2*pi*I*Rational(13,60)) + Rational(96,1)*exp(2*pi*I*Rational(14,60)) + Rational(-16,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-18,1) + Rational(6,1)*exp(2*pi*I*Rational(1,60)) + Rational(-3,1)*exp(2*pi*I*Rational(2,60)) + Rational(30,1)*exp(2*pi*I*Rational(5,60)) + Rational(-6,1)*exp(2*pi*I*Rational(7,60)) + Rational(3,1)*exp(2*pi*I*Rational(8,60)) + Rational(-6,1)*exp(2*pi*I*Rational(9,60)) + Rational(18,1)*exp(2*pi*I*Rational(10,60)) + Rational(-6,1)*exp(2*pi*I*Rational(11,60)) + Rational(6,1)*exp(2*pi*I*Rational(13,60)) + Rational(6,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(16,1) + Rational(8,1)*exp(2*pi*I*Rational(2,60)) + Rational(-16,1)*exp(2*pi*I*Rational(4,60)) + Rational(2,1)*exp(2*pi*I*Rational(5,60)) + Rational(-16,1)*exp(2*pi*I*Rational(6,60)) + Rational(-8,1)*exp(2*pi*I*Rational(8,60)) + Rational(16,1)*exp(2*pi*I*Rational(14,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-2,1) + Rational(2,1)*exp(2*pi*I*Rational(1,60)) + Rational(1,1)*exp(2*pi*I*Rational(2,60)) + Rational(-6,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1,1)*exp(2*pi*I*Rational(8,60)) + Rational(-2,1)*exp(2*pi*I*Rational(9,60)) + Rational(2,1)*exp(2*pi*I*Rational(10,60)) + Rational(-2,1)*exp(2*pi*I*Rational(11,60)) + Rational(2,1)*exp(2*pi*I*Rational(13,60)) + Rational(2,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-15,1)*exp(2*pi*I*Rational(1,12)) + Rational(15,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(6,1) + Rational(-128,1)*exp(2*pi*I*Rational(1,60)) + Rational(6,1)*exp(2*pi*I*Rational(2,60)) + Rational(-6,1)*exp(2*pi*I*Rational(4,60)) + Rational(72,1)*exp(2*pi*I*Rational(5,60)) + Rational(-6,1)*exp(2*pi*I*Rational(6,60)) + Rational(64,1)*exp(2*pi*I*Rational(7,60)) + Rational(-6,1)*exp(2*pi*I*Rational(8,60)) + Rational(128,1)*exp(2*pi*I*Rational(9,60)) + Rational(-18,1)*exp(2*pi*I*Rational(10,60)) + Rational(128,1)*exp(2*pi*I*Rational(11,60)) + Rational(-64,1)*exp(2*pi*I*Rational(13,60)) + Rational(6,1)*exp(2*pi*I*Rational(14,60)) + Rational(-56,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-171,1)*exp(2*pi*I*Rational(5,60)) + Rational(-72,1)*exp(2*pi*I*Rational(7,60)) + Rational(72,1)*exp(2*pi*I*Rational(13,60)) + Rational(171,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(120,1) + Rational(192,1)*exp(2*pi*I*Rational(1,60)) + Rational(120,1)*exp(2*pi*I*Rational(2,60)) + Rational(-120,1)*exp(2*pi*I*Rational(4,60)) + Rational(-48,1)*exp(2*pi*I*Rational(5,60)) + Rational(-120,1)*exp(2*pi*I*Rational(6,60)) + Rational(-96,1)*exp(2*pi*I*Rational(7,60)) + Rational(-120,1)*exp(2*pi*I*Rational(8,60)) + Rational(-192,1)*exp(2*pi*I*Rational(9,60)) + Rational(-120,1)*exp(2*pi*I*Rational(10,60)) + Rational(-192,1)*exp(2*pi*I*Rational(11,60)) + Rational(96,1)*exp(2*pi*I*Rational(13,60)) + Rational(120,1)*exp(2*pi*I*Rational(14,60)) + Rational(144,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-294,1)*exp(2*pi*I*Rational(5,60)) + Rational(-168,1)*exp(2*pi*I*Rational(7,60)) + Rational(168,1)*exp(2*pi*I*Rational(13,60)) + Rational(294,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(504,1) + Rational(252,1)*exp(2*pi*I*Rational(1,15)) + Rational(252,1)*exp(2*pi*I*Rational(4,15)) + Rational(504,1)*exp(2*pi*I*Rational(5,15))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-294,1)*exp(2*pi*I*Rational(5,60)) + Rational(-168,1)*exp(2*pi*I*Rational(7,60)) + Rational(168,1)*exp(2*pi*I*Rational(13,60)) + Rational(294,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(120,1) + Rational(-192,1)*exp(2*pi*I*Rational(1,60)) + Rational(120,1)*exp(2*pi*I*Rational(2,60)) + Rational(-120,1)*exp(2*pi*I*Rational(4,60)) + Rational(48,1)*exp(2*pi*I*Rational(5,60)) + Rational(-120,1)*exp(2*pi*I*Rational(6,60)) + Rational(96,1)*exp(2*pi*I*Rational(7,60)) + Rational(-120,1)*exp(2*pi*I*Rational(8,60)) + Rational(192,1)*exp(2*pi*I*Rational(9,60)) + Rational(-120,1)*exp(2*pi*I*Rational(10,60)) + Rational(192,1)*exp(2*pi*I*Rational(11,60)) + Rational(-96,1)*exp(2*pi*I*Rational(13,60)) + Rational(120,1)*exp(2*pi*I*Rational(14,60)) + Rational(-144,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-171,1)*exp(2*pi*I*Rational(5,60)) + Rational(-72,1)*exp(2*pi*I*Rational(7,60)) + Rational(72,1)*exp(2*pi*I*Rational(13,60)) + Rational(171,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(6,1) + Rational(128,1)*exp(2*pi*I*Rational(1,60)) + Rational(6,1)*exp(2*pi*I*Rational(2,60)) + Rational(-6,1)*exp(2*pi*I*Rational(4,60)) + Rational(-72,1)*exp(2*pi*I*Rational(5,60)) + Rational(-6,1)*exp(2*pi*I*Rational(6,60)) + Rational(-64,1)*exp(2*pi*I*Rational(7,60)) + Rational(-6,1)*exp(2*pi*I*Rational(8,60)) + Rational(-128,1)*exp(2*pi*I*Rational(9,60)) + Rational(-18,1)*exp(2*pi*I*Rational(10,60)) + Rational(-128,1)*exp(2*pi*I*Rational(11,60)) + Rational(64,1)*exp(2*pi*I*Rational(13,60)) + Rational(6,1)*exp(2*pi*I*Rational(14,60)) + Rational(56,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-15,1)*exp(2*pi*I*Rational(1,12)) + Rational(15,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 5
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-2,1) + Rational(-1,1)*exp(2*pi*I*Rational(3,20)) + Rational(1,1)*exp(2*pi*I*Rational(4,20)) + Rational(-2,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1,1)*exp(2*pi*I*Rational(6,20)) + Rational(-1,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {'e': (Rational(2,1)*exp(2*pi*I*Rational(1,4))), 'm': -4},
+                                {
+                                    'e': (Rational(-18,1) + Rational(-3,1)*exp(2*pi*I*Rational(3,20)) + Rational(-3,1)*exp(2*pi*I*Rational(4,20)) + Rational(18,1)*exp(2*pi*I*Rational(5,20)) + Rational(3,1)*exp(2*pi*I*Rational(6,20)) + Rational(-3,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(16,1)*exp(2*pi*I*Rational(3,20)) + Rational(-8,1)*exp(2*pi*I*Rational(5,20)) + Rational(16,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-28,1) + Rational(14,1)*exp(2*pi*I*Rational(3,20)) + Rational(-14,1)*exp(2*pi*I*Rational(4,20)) + Rational(-28,1)*exp(2*pi*I*Rational(5,20)) + Rational(14,1)*exp(2*pi*I*Rational(6,20)) + Rational(14,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(-84,1)*exp(2*pi*I*Rational(1,4))), 'm': 0},
+                                {
+                                    'e': (Rational(-28,1) + Rational(-14,1)*exp(2*pi*I*Rational(3,20)) + Rational(-14,1)*exp(2*pi*I*Rational(4,20)) + Rational(28,1)*exp(2*pi*I*Rational(5,20)) + Rational(14,1)*exp(2*pi*I*Rational(6,20)) + Rational(-14,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(16,1)*exp(2*pi*I*Rational(3,20)) + Rational(-8,1)*exp(2*pi*I*Rational(5,20)) + Rational(16,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-18,1) + Rational(3,1)*exp(2*pi*I*Rational(3,20)) + Rational(-3,1)*exp(2*pi*I*Rational(4,20)) + Rational(-18,1)*exp(2*pi*I*Rational(5,20)) + Rational(3,1)*exp(2*pi*I*Rational(6,20)) + Rational(3,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {'e': (Rational(2,1)*exp(2*pi*I*Rational(1,4))), 'm': 4},
+                                {
+                                    'e': (Rational(-2,1) + Rational(1,1)*exp(2*pi*I*Rational(3,20)) + Rational(1,1)*exp(2*pi*I*Rational(4,20)) + Rational(2,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1,1)*exp(2*pi*I*Rational(6,20)) + Rational(1,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                }
+                            ],
+                            'mu': 3
+                        },
+                        {
+                            'components': [
+                                {'e': (Rational(-15,1)*exp(2*pi*I*Rational(1,12))), 'm': -5},
+                                {
+                                    'e': (Rational(18,1) + Rational(64,1)*exp(2*pi*I*Rational(1,60)) + Rational(6,1)*exp(2*pi*I*Rational(2,60)) + Rational(72,1)*exp(2*pi*I*Rational(5,60)) + Rational(64,1)*exp(2*pi*I*Rational(7,60)) + Rational(-6,1)*exp(2*pi*I*Rational(8,60)) + Rational(-64,1)*exp(2*pi*I*Rational(9,60)) + Rational(-18,1)*exp(2*pi*I*Rational(10,60)) + Rational(-64,1)*exp(2*pi*I*Rational(11,60)) + Rational(-64,1)*exp(2*pi*I*Rational(13,60)) + Rational(-80,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(72,1)*exp(2*pi*I*Rational(1,60)) + Rational(-171,1)*exp(2*pi*I*Rational(5,60)) + Rational(-72,1)*exp(2*pi*I*Rational(7,60)) + Rational(-72,1)*exp(2*pi*I*Rational(9,60)) + Rational(-72,1)*exp(2*pi*I*Rational(11,60)) + Rational(72,1)*exp(2*pi*I*Rational(13,60)) + Rational(72,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(120,1) + Rational(-96,1)*exp(2*pi*I*Rational(1,60)) + Rational(120,1)*exp(2*pi*I*Rational(2,60)) + Rational(-48,1)*exp(2*pi*I*Rational(5,60)) + Rational(-96,1)*exp(2*pi*I*Rational(7,60)) + Rational(-120,1)*exp(2*pi*I*Rational(8,60)) + Rational(96,1)*exp(2*pi*I*Rational(9,60)) + Rational(-120,1)*exp(2*pi*I*Rational(10,60)) + Rational(96,1)*exp(2*pi*I*Rational(11,60)) + Rational(96,1)*exp(2*pi*I*Rational(13,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(168,1)*exp(2*pi*I*Rational(1,60)) + Rational(-294,1)*exp(2*pi*I*Rational(5,60)) + Rational(-168,1)*exp(2*pi*I*Rational(7,60)) + Rational(-168,1)*exp(2*pi*I*Rational(9,60)) + Rational(-168,1)*exp(2*pi*I*Rational(11,60)) + Rational(168,1)*exp(2*pi*I*Rational(13,60)) + Rational(168,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-252,1) + Rational(252,1)*exp(2*pi*I*Rational(1,15)) + Rational(252,1)*exp(2*pi*I*Rational(2,15)) + Rational(-252,1)*exp(2*pi*I*Rational(3,15)) + Rational(252,1)*exp(2*pi*I*Rational(4,15)) + Rational(504,1)*exp(2*pi*I*Rational(5,15)) + Rational(252,1)*exp(2*pi*I*Rational(7,15))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(168,1)*exp(2*pi*I*Rational(1,60)) + Rational(-294,1)*exp(2*pi*I*Rational(5,60)) + Rational(-168,1)*exp(2*pi*I*Rational(7,60)) + Rational(-168,1)*exp(2*pi*I*Rational(9,60)) + Rational(-168,1)*exp(2*pi*I*Rational(11,60)) + Rational(168,1)*exp(2*pi*I*Rational(13,60)) + Rational(168,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(120,1) + Rational(96,1)*exp(2*pi*I*Rational(1,60)) + Rational(120,1)*exp(2*pi*I*Rational(2,60)) + Rational(48,1)*exp(2*pi*I*Rational(5,60)) + Rational(96,1)*exp(2*pi*I*Rational(7,60)) + Rational(-120,1)*exp(2*pi*I*Rational(8,60)) + Rational(-96,1)*exp(2*pi*I*Rational(9,60)) + Rational(-120,1)*exp(2*pi*I*Rational(10,60)) + Rational(-96,1)*exp(2*pi*I*Rational(11,60)) + Rational(-96,1)*exp(2*pi*I*Rational(13,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(72,1)*exp(2*pi*I*Rational(1,60)) + Rational(-171,1)*exp(2*pi*I*Rational(5,60)) + Rational(-72,1)*exp(2*pi*I*Rational(7,60)) + Rational(-72,1)*exp(2*pi*I*Rational(9,60)) + Rational(-72,1)*exp(2*pi*I*Rational(11,60)) + Rational(72,1)*exp(2*pi*I*Rational(13,60)) + Rational(72,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(18,1) + Rational(-64,1)*exp(2*pi*I*Rational(1,60)) + Rational(6,1)*exp(2*pi*I*Rational(2,60)) + Rational(-72,1)*exp(2*pi*I*Rational(5,60)) + Rational(-64,1)*exp(2*pi*I*Rational(7,60)) + Rational(-6,1)*exp(2*pi*I*Rational(8,60)) + Rational(64,1)*exp(2*pi*I*Rational(9,60)) + Rational(-18,1)*exp(2*pi*I*Rational(10,60)) + Rational(64,1)*exp(2*pi*I*Rational(11,60)) + Rational(64,1)*exp(2*pi*I*Rational(13,60)) + Rational(80,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {'e': (Rational(-15,1)*exp(2*pi*I*Rational(1,12))), 'm': 5}
+                            ],
+                            'mu': 4
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-1,1) + Rational(-1,1)*exp(2*pi*I*Rational(2,60)) + Rational(1,1)*exp(2*pi*I*Rational(4,60)) + Rational(-6,1)*exp(2*pi*I*Rational(5,60)) + Rational(1,1)*exp(2*pi*I*Rational(6,60)) + Rational(-2,1)*exp(2*pi*I*Rational(7,60)) + Rational(1,1)*exp(2*pi*I*Rational(8,60)) + Rational(-2,1)*exp(2*pi*I*Rational(10,60)) + Rational(2,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1,1)*exp(2*pi*I*Rational(14,60)) + Rational(6,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-8,1) + Rational(8,1)*exp(2*pi*I*Rational(2,60)) + Rational(8,1)*exp(2*pi*I*Rational(4,60)) + Rational(-2,1)*exp(2*pi*I*Rational(5,60)) + Rational(8,1)*exp(2*pi*I*Rational(6,60)) + Rational(-8,1)*exp(2*pi*I*Rational(8,60)) + Rational(-8,1)*exp(2*pi*I*Rational(14,60)) + Rational(2,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(3,1) + Rational(3,1)*exp(2*pi*I*Rational(2,60)) + Rational(-3,1)*exp(2*pi*I*Rational(4,60)) + Rational(30,1)*exp(2*pi*I*Rational(5,60)) + Rational(-3,1)*exp(2*pi*I*Rational(6,60)) + Rational(-6,1)*exp(2*pi*I*Rational(7,60)) + Rational(-3,1)*exp(2*pi*I*Rational(8,60)) + Rational(-18,1)*exp(2*pi*I*Rational(10,60)) + Rational(6,1)*exp(2*pi*I*Rational(13,60)) + Rational(3,1)*exp(2*pi*I*Rational(14,60)) + Rational(-30,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(16,1) + Rational(48,1)*exp(2*pi*I*Rational(2,60)) + Rational(48,1)*exp(2*pi*I*Rational(4,60)) + Rational(-8,1)*exp(2*pi*I*Rational(5,60)) + Rational(48,1)*exp(2*pi*I*Rational(6,60)) + Rational(-16,1)*exp(2*pi*I*Rational(7,60)) + Rational(-48,1)*exp(2*pi*I*Rational(8,60)) + Rational(-32,1)*exp(2*pi*I*Rational(10,60)) + Rational(16,1)*exp(2*pi*I*Rational(13,60)) + Rational(-48,1)*exp(2*pi*I*Rational(14,60)) + Rational(8,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(14,1) + Rational(14,1)*exp(2*pi*I*Rational(2,60)) + Rational(-14,1)*exp(2*pi*I*Rational(4,60)) + Rational(-28,1)*exp(2*pi*I*Rational(5,60)) + Rational(-14,1)*exp(2*pi*I*Rational(6,60)) + Rational(28,1)*exp(2*pi*I*Rational(7,60)) + Rational(-14,1)*exp(2*pi*I*Rational(8,60)) + Rational(-28,1)*exp(2*pi*I*Rational(10,60)) + Rational(-28,1)*exp(2*pi*I*Rational(13,60)) + Rational(14,1)*exp(2*pi*I*Rational(14,60)) + Rational(28,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(84,1)*exp(2*pi*I*Rational(1,12)) + Rational(-84,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(14,1) + Rational(14,1)*exp(2*pi*I*Rational(2,60)) + Rational(-14,1)*exp(2*pi*I*Rational(4,60)) + Rational(28,1)*exp(2*pi*I*Rational(5,60)) + Rational(-14,1)*exp(2*pi*I*Rational(6,60)) + Rational(-28,1)*exp(2*pi*I*Rational(7,60)) + Rational(-14,1)*exp(2*pi*I*Rational(8,60)) + Rational(-28,1)*exp(2*pi*I*Rational(10,60)) + Rational(28,1)*exp(2*pi*I*Rational(13,60)) + Rational(14,1)*exp(2*pi*I*Rational(14,60)) + Rational(-28,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-16,1) + Rational(-48,1)*exp(2*pi*I*Rational(2,60)) + Rational(-48,1)*exp(2*pi*I*Rational(4,60)) + Rational(-8,1)*exp(2*pi*I*Rational(5,60)) + Rational(-48,1)*exp(2*pi*I*Rational(6,60)) + Rational(-16,1)*exp(2*pi*I*Rational(7,60)) + Rational(48,1)*exp(2*pi*I*Rational(8,60)) + Rational(32,1)*exp(2*pi*I*Rational(10,60)) + Rational(16,1)*exp(2*pi*I*Rational(13,60)) + Rational(48,1)*exp(2*pi*I*Rational(14,60)) + Rational(8,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(3,1) + Rational(3,1)*exp(2*pi*I*Rational(2,60)) + Rational(-3,1)*exp(2*pi*I*Rational(4,60)) + Rational(-30,1)*exp(2*pi*I*Rational(5,60)) + Rational(-3,1)*exp(2*pi*I*Rational(6,60)) + Rational(6,1)*exp(2*pi*I*Rational(7,60)) + Rational(-3,1)*exp(2*pi*I*Rational(8,60)) + Rational(-18,1)*exp(2*pi*I*Rational(10,60)) + Rational(-6,1)*exp(2*pi*I*Rational(13,60)) + Rational(3,1)*exp(2*pi*I*Rational(14,60)) + Rational(30,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(8,1) + Rational(-8,1)*exp(2*pi*I*Rational(2,60)) + Rational(-8,1)*exp(2*pi*I*Rational(4,60)) + Rational(-2,1)*exp(2*pi*I*Rational(5,60)) + Rational(-8,1)*exp(2*pi*I*Rational(6,60)) + Rational(8,1)*exp(2*pi*I*Rational(8,60)) + Rational(8,1)*exp(2*pi*I*Rational(14,60)) + Rational(2,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-1,1) + Rational(-1,1)*exp(2*pi*I*Rational(2,60)) + Rational(1,1)*exp(2*pi*I*Rational(4,60)) + Rational(6,1)*exp(2*pi*I*Rational(5,60)) + Rational(1,1)*exp(2*pi*I*Rational(6,60)) + Rational(2,1)*exp(2*pi*I*Rational(7,60)) + Rational(1,1)*exp(2*pi*I*Rational(8,60)) + Rational(-2,1)*exp(2*pi*I*Rational(10,60)) + Rational(-2,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1,1)*exp(2*pi*I*Rational(14,60)) + Rational(-6,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                }
+                            ],
+                            'mu': 5
+                        }
+                    ]
+                },
+                {
+                    'J': 6,
+                    'corepresentation': 'A1',
+                    'dim': 1,
+                    'from': {'irrep': 'A1g', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {'e': Rational(5,1), 'm': -6},
+                                {
+                                    'e': (Rational(-22,1) + Rational(-44,1)*exp(2*pi*I*Rational(2,5)) + Rational(-44,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -4
+                                },
+                                {'e': Rational(-165,1), 'm': -2},
+                                {
+                                    'e': (Rational(44,1) + Rational(88,1)*exp(2*pi*I*Rational(2,5)) + Rational(88,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 0
+                                },
+                                {'e': Rational(-165,1), 'm': 2},
+                                {
+                                    'e': (Rational(-22,1) + Rational(-44,1)*exp(2*pi*I*Rational(2,5)) + Rational(-44,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 4
+                                },
+                                {'e': Rational(5,1), 'm': 6}
+                            ],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'J': 6,
+                    'corepresentation': 'T1',
+                    'dim': 3,
+                    'from': {'irrep': 'T1g', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(4,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1,1)*exp(2*pi*I*Rational(5,20)) + Rational(4,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(44,1)*exp(2*pi*I*Rational(3,20)) + Rational(-77,1)*exp(2*pi*I*Rational(5,20)) + Rational(44,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {'e': (Rational(-66,1)*exp(2*pi*I*Rational(1,4))), 'm': -1},
+                                {'e': (Rational(-66,1)*exp(2*pi*I*Rational(1,4))), 'm': 1},
+                                {
+                                    'e': (Rational(44,1)*exp(2*pi*I*Rational(3,20)) + Rational(-77,1)*exp(2*pi*I*Rational(5,20)) + Rational(44,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(4,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1,1)*exp(2*pi*I*Rational(5,20)) + Rational(4,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(3,1) + Rational(4,1)*exp(2*pi*I*Rational(2,5)) + Rational(4,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(33,1) + Rational(-44,1)*exp(2*pi*I*Rational(2,5)) + Rational(-44,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -3
+                                },
+                                {'e': Rational(-66,1), 'm': -1},
+                                {'e': Rational(66,1), 'm': 1},
+                                {
+                                    'e': (Rational(-33,1) + Rational(44,1)*exp(2*pi*I*Rational(2,5)) + Rational(44,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-3,1) + Rational(-4,1)*exp(2*pi*I*Rational(2,5)) + Rational(-4,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 5
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {'e': (Rational(-15,1)*exp(2*pi*I*Rational(1,4))), 'm': -6},
+                                {
+                                    'e': (Rational(-88,1)*exp(2*pi*I*Rational(3,20)) + Rational(44,1)*exp(2*pi*I*Rational(5,20)) + Rational(-88,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {'e': (Rational(165,1)*exp(2*pi*I*Rational(1,4))), 'm': -2},
+                                {'e': (Rational(-165,1)*exp(2*pi*I*Rational(1,4))), 'm': 2},
+                                {
+                                    'e': (Rational(88,1)*exp(2*pi*I*Rational(3,20)) + Rational(-44,1)*exp(2*pi*I*Rational(5,20)) + Rational(88,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {'e': (Rational(15,1)*exp(2*pi*I*Rational(1,4))), 'm': 6}
+                            ],
+                            'mu': 3
+                        }
+                    ]
+                },
+                {
+                    'J': 6,
+                    'corepresentation': 'G',
+                    'dim': 4,
+                    'from': {'irrep': 'Gg', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(10,1) + Rational(-5,1)*exp(2*pi*I*Rational(2,20)) + Rational(-20,1)*exp(2*pi*I*Rational(3,20)) + Rational(10,1)*exp(2*pi*I*Rational(4,20)) + Rational(20,1)*exp(2*pi*I*Rational(5,20)) + Rational(-10,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-60,1) + Rational(-84,1)*exp(2*pi*I*Rational(1,20)) + Rational(60,1)*exp(2*pi*I*Rational(2,20)) + Rational(-12,1)*exp(2*pi*I*Rational(3,20)) + Rational(-60,1)*exp(2*pi*I*Rational(4,20)) + Rational(-72,1)*exp(2*pi*I*Rational(5,20)) + Rational(36,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(48,1)*exp(2*pi*I*Rational(1,20)) + Rational(-210,1)*exp(2*pi*I*Rational(2,20)) + Rational(-96,1)*exp(2*pi*I*Rational(3,20)) + Rational(144,1)*exp(2*pi*I*Rational(5,20)) + Rational(-72,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-20,1) + Rational(-100,1)*exp(2*pi*I*Rational(1,20)) + Rational(-140,1)*exp(2*pi*I*Rational(2,20)) + Rational(-60,1)*exp(2*pi*I*Rational(3,20)) + Rational(-20,1)*exp(2*pi*I*Rational(4,20)) + Rational(-40,1)*exp(2*pi*I*Rational(5,20)) + Rational(20,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-330,1) + Rational(165,1)*exp(2*pi*I*Rational(2,20)) + Rational(-420,1)*exp(2*pi*I*Rational(3,20)) + Rational(-330,1)*exp(2*pi*I*Rational(4,20)) + Rational(420,1)*exp(2*pi*I*Rational(5,20)) + Rational(-210,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-600,1) + Rational(-456,1)*exp(2*pi*I*Rational(1,20)) + Rational(120,1)*exp(2*pi*I*Rational(2,20)) + Rational(72,1)*exp(2*pi*I*Rational(3,20)) + Rational(-600,1)*exp(2*pi*I*Rational(4,20)) + Rational(-528,1)*exp(2*pi*I*Rational(5,20)) + Rational(264,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(-420,1)*exp(2*pi*I*Rational(3,5))), 'm': 0},
+                                {
+                                    'e': (Rational(600,1) + Rational(-456,1)*exp(2*pi*I*Rational(1,20)) + Rational(-120,1)*exp(2*pi*I*Rational(2,20)) + Rational(72,1)*exp(2*pi*I*Rational(3,20)) + Rational(600,1)*exp(2*pi*I*Rational(4,20)) + Rational(-528,1)*exp(2*pi*I*Rational(5,20)) + Rational(264,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-330,1) + Rational(165,1)*exp(2*pi*I*Rational(2,20)) + Rational(420,1)*exp(2*pi*I*Rational(3,20)) + Rational(-330,1)*exp(2*pi*I*Rational(4,20)) + Rational(-420,1)*exp(2*pi*I*Rational(5,20)) + Rational(210,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(20,1) + Rational(-100,1)*exp(2*pi*I*Rational(1,20)) + Rational(140,1)*exp(2*pi*I*Rational(2,20)) + Rational(-60,1)*exp(2*pi*I*Rational(3,20)) + Rational(20,1)*exp(2*pi*I*Rational(4,20)) + Rational(-40,1)*exp(2*pi*I*Rational(5,20)) + Rational(20,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-48,1)*exp(2*pi*I*Rational(1,20)) + Rational(-210,1)*exp(2*pi*I*Rational(2,20)) + Rational(96,1)*exp(2*pi*I*Rational(3,20)) + Rational(-144,1)*exp(2*pi*I*Rational(5,20)) + Rational(72,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(60,1) + Rational(-84,1)*exp(2*pi*I*Rational(1,20)) + Rational(-60,1)*exp(2*pi*I*Rational(2,20)) + Rational(-12,1)*exp(2*pi*I*Rational(3,20)) + Rational(60,1)*exp(2*pi*I*Rational(4,20)) + Rational(-72,1)*exp(2*pi*I*Rational(5,20)) + Rational(36,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(10,1) + Rational(-5,1)*exp(2*pi*I*Rational(2,20)) + Rational(20,1)*exp(2*pi*I*Rational(3,20)) + Rational(10,1)*exp(2*pi*I*Rational(4,20)) + Rational(-20,1)*exp(2*pi*I*Rational(5,20)) + Rational(10,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(10,1)*exp(2*pi*I*Rational(1,20)) + Rational(-10,1)*exp(2*pi*I*Rational(2,20)) + Rational(10,1)*exp(2*pi*I*Rational(3,20)) + Rational(5,1)*exp(2*pi*I*Rational(4,20)) + Rational(10,1)*exp(2*pi*I*Rational(5,20)) + Rational(-10,1)*exp(2*pi*I*Rational(6,20)) + Rational(10,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(12,1)*exp(2*pi*I*Rational(1,20)) + Rational(-60,1)*exp(2*pi*I*Rational(2,20)) + Rational(-24,1)*exp(2*pi*I*Rational(3,20)) + Rational(60,1)*exp(2*pi*I*Rational(4,20)) + Rational(-24,1)*exp(2*pi*I*Rational(5,20)) + Rational(-60,1)*exp(2*pi*I*Rational(6,20)) + Rational(12,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-24,1)*exp(2*pi*I*Rational(1,20)) + Rational(-72,1)*exp(2*pi*I*Rational(3,20)) + Rational(210,1)*exp(2*pi*I*Rational(4,20)) + Rational(-72,1)*exp(2*pi*I*Rational(5,20)) + Rational(-24,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-100,1)*exp(2*pi*I*Rational(1,20)) + Rational(-20,1)*exp(2*pi*I*Rational(2,20)) + Rational(40,1)*exp(2*pi*I*Rational(3,20)) + Rational(-140,1)*exp(2*pi*I*Rational(4,20)) + Rational(40,1)*exp(2*pi*I*Rational(5,20)) + Rational(-20,1)*exp(2*pi*I*Rational(6,20)) + Rational(-100,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(210,1)*exp(2*pi*I*Rational(1,20)) + Rational(330,1)*exp(2*pi*I*Rational(2,20)) + Rational(210,1)*exp(2*pi*I*Rational(3,20)) + Rational(-165,1)*exp(2*pi*I*Rational(4,20)) + Rational(210,1)*exp(2*pi*I*Rational(5,20)) + Rational(330,1)*exp(2*pi*I*Rational(6,20)) + Rational(210,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(408,1)*exp(2*pi*I*Rational(1,20)) + Rational(-600,1)*exp(2*pi*I*Rational(2,20)) + Rational(-336,1)*exp(2*pi*I*Rational(3,20)) + Rational(120,1)*exp(2*pi*I*Rational(4,20)) + Rational(-336,1)*exp(2*pi*I*Rational(5,20)) + Rational(-600,1)*exp(2*pi*I*Rational(6,20)) + Rational(408,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(-420,1)*exp(2*pi*I*Rational(1,5))), 'm': 0},
+                                {
+                                    'e': (Rational(408,1)*exp(2*pi*I*Rational(1,20)) + Rational(600,1)*exp(2*pi*I*Rational(2,20)) + Rational(-336,1)*exp(2*pi*I*Rational(3,20)) + Rational(-120,1)*exp(2*pi*I*Rational(4,20)) + Rational(-336,1)*exp(2*pi*I*Rational(5,20)) + Rational(600,1)*exp(2*pi*I*Rational(6,20)) + Rational(408,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-210,1)*exp(2*pi*I*Rational(1,20)) + Rational(330,1)*exp(2*pi*I*Rational(2,20)) + Rational(-210,1)*exp(2*pi*I*Rational(3,20)) + Rational(-165,1)*exp(2*pi*I*Rational(4,20)) + Rational(-210,1)*exp(2*pi*I*Rational(5,20)) + Rational(330,1)*exp(2*pi*I*Rational(6,20)) + Rational(-210,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-100,1)*exp(2*pi*I*Rational(1,20)) + Rational(20,1)*exp(2*pi*I*Rational(2,20)) + Rational(40,1)*exp(2*pi*I*Rational(3,20)) + Rational(140,1)*exp(2*pi*I*Rational(4,20)) + Rational(40,1)*exp(2*pi*I*Rational(5,20)) + Rational(20,1)*exp(2*pi*I*Rational(6,20)) + Rational(-100,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(24,1)*exp(2*pi*I*Rational(1,20)) + Rational(72,1)*exp(2*pi*I*Rational(3,20)) + Rational(210,1)*exp(2*pi*I*Rational(4,20)) + Rational(72,1)*exp(2*pi*I*Rational(5,20)) + Rational(24,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(12,1)*exp(2*pi*I*Rational(1,20)) + Rational(60,1)*exp(2*pi*I*Rational(2,20)) + Rational(-24,1)*exp(2*pi*I*Rational(3,20)) + Rational(-60,1)*exp(2*pi*I*Rational(4,20)) + Rational(-24,1)*exp(2*pi*I*Rational(5,20)) + Rational(60,1)*exp(2*pi*I*Rational(6,20)) + Rational(12,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-10,1)*exp(2*pi*I*Rational(1,20)) + Rational(-10,1)*exp(2*pi*I*Rational(2,20)) + Rational(-10,1)*exp(2*pi*I*Rational(3,20)) + Rational(5,1)*exp(2*pi*I*Rational(4,20)) + Rational(-10,1)*exp(2*pi*I*Rational(5,20)) + Rational(-10,1)*exp(2*pi*I*Rational(6,20)) + Rational(-10,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-10,1) + Rational(-10,1)*exp(2*pi*I*Rational(1,20)) + Rational(10,1)*exp(2*pi*I*Rational(2,20)) + Rational(20,1)*exp(2*pi*I*Rational(3,20)) + Rational(5,1)*exp(2*pi*I*Rational(6,20)) + Rational(20,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-60,1) + Rational(-12,1)*exp(2*pi*I*Rational(1,20)) + Rational(60,1)*exp(2*pi*I*Rational(2,20)) + Rational(24,1)*exp(2*pi*I*Rational(3,20)) + Rational(-36,1)*exp(2*pi*I*Rational(5,20)) + Rational(-12,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(24,1)*exp(2*pi*I*Rational(1,20)) + Rational(-48,1)*exp(2*pi*I*Rational(3,20)) + Rational(-48,1)*exp(2*pi*I*Rational(5,20)) + Rational(-210,1)*exp(2*pi*I*Rational(6,20)) + Rational(-96,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-20,1) + Rational(100,1)*exp(2*pi*I*Rational(1,20)) + Rational(20,1)*exp(2*pi*I*Rational(2,20)) + Rational(-200,1)*exp(2*pi*I*Rational(3,20)) + Rational(140,1)*exp(2*pi*I*Rational(5,20)) + Rational(160,1)*exp(2*pi*I*Rational(6,20)) + Rational(-60,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(330,1) + Rational(-210,1)*exp(2*pi*I*Rational(1,20)) + Rational(-330,1)*exp(2*pi*I*Rational(2,20)) + Rational(420,1)*exp(2*pi*I*Rational(3,20)) + Rational(-165,1)*exp(2*pi*I*Rational(6,20)) + Rational(420,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-600,1) + Rational(-408,1)*exp(2*pi*I*Rational(1,20)) + Rational(600,1)*exp(2*pi*I*Rational(2,20)) + Rational(816,1)*exp(2*pi*I*Rational(3,20)) + Rational(-744,1)*exp(2*pi*I*Rational(5,20)) + Rational(480,1)*exp(2*pi*I*Rational(6,20)) + Rational(72,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(420,1) + Rational(420,1)*exp(2*pi*I*Rational(1,5)) + Rational(420,1)*exp(2*pi*I*Rational(2,5)) + Rational(420,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(600,1) + Rational(-408,1)*exp(2*pi*I*Rational(1,20)) + Rational(-600,1)*exp(2*pi*I*Rational(2,20)) + Rational(816,1)*exp(2*pi*I*Rational(3,20)) + Rational(-744,1)*exp(2*pi*I*Rational(5,20)) + Rational(-480,1)*exp(2*pi*I*Rational(6,20)) + Rational(72,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(330,1) + Rational(210,1)*exp(2*pi*I*Rational(1,20)) + Rational(-330,1)*exp(2*pi*I*Rational(2,20)) + Rational(-420,1)*exp(2*pi*I*Rational(3,20)) + Rational(-165,1)*exp(2*pi*I*Rational(6,20)) + Rational(-420,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(20,1) + Rational(100,1)*exp(2*pi*I*Rational(1,20)) + Rational(-20,1)*exp(2*pi*I*Rational(2,20)) + Rational(-200,1)*exp(2*pi*I*Rational(3,20)) + Rational(140,1)*exp(2*pi*I*Rational(5,20)) + Rational(-160,1)*exp(2*pi*I*Rational(6,20)) + Rational(-60,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-24,1)*exp(2*pi*I*Rational(1,20)) + Rational(48,1)*exp(2*pi*I*Rational(3,20)) + Rational(48,1)*exp(2*pi*I*Rational(5,20)) + Rational(-210,1)*exp(2*pi*I*Rational(6,20)) + Rational(96,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(60,1) + Rational(-12,1)*exp(2*pi*I*Rational(1,20)) + Rational(-60,1)*exp(2*pi*I*Rational(2,20)) + Rational(24,1)*exp(2*pi*I*Rational(3,20)) + Rational(-36,1)*exp(2*pi*I*Rational(5,20)) + Rational(-12,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-10,1) + Rational(10,1)*exp(2*pi*I*Rational(1,20)) + Rational(10,1)*exp(2*pi*I*Rational(2,20)) + Rational(-20,1)*exp(2*pi*I*Rational(3,20)) + Rational(5,1)*exp(2*pi*I*Rational(6,20)) + Rational(-20,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                }
+                            ],
+                            'mu': 3
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(5,1) + Rational(5,1)*exp(2*pi*I*Rational(2,20)) + Rational(-10,1)*exp(2*pi*I*Rational(3,20)) + Rational(-5,1)*exp(2*pi*I*Rational(4,20)) + Rational(20,1)*exp(2*pi*I*Rational(5,20)) + Rational(-5,1)*exp(2*pi*I*Rational(6,20)) + Rational(-20,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(84,1)*exp(2*pi*I*Rational(1,20)) + Rational(-60,1)*exp(2*pi*I*Rational(2,20)) + Rational(-48,1)*exp(2*pi*I*Rational(3,20)) + Rational(60,1)*exp(2*pi*I*Rational(4,20)) + Rational(12,1)*exp(2*pi*I*Rational(5,20)) + Rational(-96,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-210,1) + Rational(-48,1)*exp(2*pi*I*Rational(1,20)) + Rational(210,1)*exp(2*pi*I*Rational(2,20)) + Rational(-24,1)*exp(2*pi*I*Rational(3,20)) + Rational(-210,1)*exp(2*pi*I*Rational(4,20)) + Rational(96,1)*exp(2*pi*I*Rational(5,20)) + Rational(210,1)*exp(2*pi*I*Rational(6,20)) + Rational(-48,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-160,1) + Rational(100,1)*exp(2*pi*I*Rational(1,20)) + Rational(140,1)*exp(2*pi*I*Rational(2,20)) + Rational(-80,1)*exp(2*pi*I*Rational(3,20)) + Rational(-140,1)*exp(2*pi*I*Rational(4,20)) + Rational(60,1)*exp(2*pi*I*Rational(5,20)) + Rational(160,1)*exp(2*pi*I*Rational(6,20)) + Rational(-160,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-165,1) + Rational(-165,1)*exp(2*pi*I*Rational(2,20)) + Rational(-210,1)*exp(2*pi*I*Rational(3,20)) + Rational(165,1)*exp(2*pi*I*Rational(4,20)) + Rational(420,1)*exp(2*pi*I*Rational(5,20)) + Rational(165,1)*exp(2*pi*I*Rational(6,20)) + Rational(-420,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-480,1) + Rational(456,1)*exp(2*pi*I*Rational(1,20)) + Rational(-120,1)*exp(2*pi*I*Rational(2,20)) + Rational(-192,1)*exp(2*pi*I*Rational(3,20)) + Rational(120,1)*exp(2*pi*I*Rational(4,20)) + Rational(-72,1)*exp(2*pi*I*Rational(5,20)) + Rational(480,1)*exp(2*pi*I*Rational(6,20)) + Rational(-384,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(-420,1)*exp(2*pi*I*Rational(2,5))), 'm': 0},
+                                {
+                                    'e': (Rational(480,1) + Rational(456,1)*exp(2*pi*I*Rational(1,20)) + Rational(120,1)*exp(2*pi*I*Rational(2,20)) + Rational(-192,1)*exp(2*pi*I*Rational(3,20)) + Rational(-120,1)*exp(2*pi*I*Rational(4,20)) + Rational(-72,1)*exp(2*pi*I*Rational(5,20)) + Rational(-480,1)*exp(2*pi*I*Rational(6,20)) + Rational(-384,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-165,1) + Rational(-165,1)*exp(2*pi*I*Rational(2,20)) + Rational(210,1)*exp(2*pi*I*Rational(3,20)) + Rational(165,1)*exp(2*pi*I*Rational(4,20)) + Rational(-420,1)*exp(2*pi*I*Rational(5,20)) + Rational(165,1)*exp(2*pi*I*Rational(6,20)) + Rational(420,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(160,1) + Rational(100,1)*exp(2*pi*I*Rational(1,20)) + Rational(-140,1)*exp(2*pi*I*Rational(2,20)) + Rational(-80,1)*exp(2*pi*I*Rational(3,20)) + Rational(140,1)*exp(2*pi*I*Rational(4,20)) + Rational(60,1)*exp(2*pi*I*Rational(5,20)) + Rational(-160,1)*exp(2*pi*I*Rational(6,20)) + Rational(-160,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-210,1) + Rational(48,1)*exp(2*pi*I*Rational(1,20)) + Rational(210,1)*exp(2*pi*I*Rational(2,20)) + Rational(24,1)*exp(2*pi*I*Rational(3,20)) + Rational(-210,1)*exp(2*pi*I*Rational(4,20)) + Rational(-96,1)*exp(2*pi*I*Rational(5,20)) + Rational(210,1)*exp(2*pi*I*Rational(6,20)) + Rational(48,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(84,1)*exp(2*pi*I*Rational(1,20)) + Rational(60,1)*exp(2*pi*I*Rational(2,20)) + Rational(-48,1)*exp(2*pi*I*Rational(3,20)) + Rational(-60,1)*exp(2*pi*I*Rational(4,20)) + Rational(12,1)*exp(2*pi*I*Rational(5,20)) + Rational(-96,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(5,1) + Rational(5,1)*exp(2*pi*I*Rational(2,20)) + Rational(10,1)*exp(2*pi*I*Rational(3,20)) + Rational(-5,1)*exp(2*pi*I*Rational(4,20)) + Rational(-20,1)*exp(2*pi*I*Rational(5,20)) + Rational(-5,1)*exp(2*pi*I*Rational(6,20)) + Rational(20,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                }
+                            ],
+                            'mu': 4
+                        }
+                    ]
+                },
+                {
+                    'J': 6,
+                    'corepresentation': 'H',
+                    'dim': 5,
+                    'from': {'irrep': 'Hg', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-3,1) + Rational(18,1)*exp(2*pi*I*Rational(1,60)) + Rational(-1,1)*exp(2*pi*I*Rational(2,60)) + Rational(2,1)*exp(2*pi*I*Rational(4,60)) + Rational(15,1)*exp(2*pi*I*Rational(5,60)) + Rational(2,1)*exp(2*pi*I*Rational(6,60)) + Rational(-18,1)*exp(2*pi*I*Rational(7,60)) + Rational(1,1)*exp(2*pi*I*Rational(8,60)) + Rational(-18,1)*exp(2*pi*I*Rational(9,60)) + Rational(-1,1)*exp(2*pi*I*Rational(10,60)) + Rational(-18,1)*exp(2*pi*I*Rational(11,60)) + Rational(18,1)*exp(2*pi*I*Rational(13,60)) + Rational(-2,1)*exp(2*pi*I*Rational(14,60)) + Rational(18,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-96,1) + Rational(-36,1)*exp(2*pi*I*Rational(2,60)) + Rational(72,1)*exp(2*pi*I*Rational(4,60)) + Rational(-6,1)*exp(2*pi*I*Rational(5,60)) + Rational(72,1)*exp(2*pi*I*Rational(6,60)) + Rational(36,1)*exp(2*pi*I*Rational(8,60)) + Rational(-24,1)*exp(2*pi*I*Rational(10,60)) + Rational(-72,1)*exp(2*pi*I*Rational(14,60)) + Rational(12,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-84,1) + Rational(-36,1)*exp(2*pi*I*Rational(2,60)) + Rational(72,1)*exp(2*pi*I*Rational(4,60)) + Rational(-18,1)*exp(2*pi*I*Rational(5,60)) + Rational(72,1)*exp(2*pi*I*Rational(6,60)) + Rational(36,1)*exp(2*pi*I*Rational(8,60)) + Rational(-12,1)*exp(2*pi*I*Rational(10,60)) + Rational(-72,1)*exp(2*pi*I*Rational(14,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(80,1)*exp(2*pi*I*Rational(1,60)) + Rational(-20,1)*exp(2*pi*I*Rational(2,60)) + Rational(40,1)*exp(2*pi*I*Rational(4,60)) + Rational(-50,1)*exp(2*pi*I*Rational(5,60)) + Rational(40,1)*exp(2*pi*I*Rational(6,60)) + Rational(80,1)*exp(2*pi*I*Rational(7,60)) + Rational(20,1)*exp(2*pi*I*Rational(8,60)) + Rational(-80,1)*exp(2*pi*I*Rational(9,60)) + Rational(40,1)*exp(2*pi*I*Rational(10,60)) + Rational(-80,1)*exp(2*pi*I*Rational(11,60)) + Rational(-80,1)*exp(2*pi*I*Rational(13,60)) + Rational(-40,1)*exp(2*pi*I*Rational(14,60)) + Rational(180,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(225,1) + Rational(270,1)*exp(2*pi*I*Rational(1,60)) + Rational(75,1)*exp(2*pi*I*Rational(2,60)) + Rational(-150,1)*exp(2*pi*I*Rational(4,60)) + Rational(225,1)*exp(2*pi*I*Rational(5,60)) + Rational(-150,1)*exp(2*pi*I*Rational(6,60)) + Rational(-270,1)*exp(2*pi*I*Rational(7,60)) + Rational(-75,1)*exp(2*pi*I*Rational(8,60)) + Rational(-270,1)*exp(2*pi*I*Rational(9,60)) + Rational(75,1)*exp(2*pi*I*Rational(10,60)) + Rational(-270,1)*exp(2*pi*I*Rational(11,60)) + Rational(270,1)*exp(2*pi*I*Rational(13,60)) + Rational(150,1)*exp(2*pi*I*Rational(14,60)) + Rational(270,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(288,1) + Rational(48,1)*exp(2*pi*I*Rational(1,60)) + Rational(120,1)*exp(2*pi*I*Rational(2,60)) + Rational(-240,1)*exp(2*pi*I*Rational(4,60)) + Rational(-12,1)*exp(2*pi*I*Rational(5,60)) + Rational(-240,1)*exp(2*pi*I*Rational(6,60)) + Rational(48,1)*exp(2*pi*I*Rational(7,60)) + Rational(-120,1)*exp(2*pi*I*Rational(8,60)) + Rational(-48,1)*exp(2*pi*I*Rational(9,60)) + Rational(48,1)*exp(2*pi*I*Rational(10,60)) + Rational(-48,1)*exp(2*pi*I*Rational(11,60)) + Rational(-48,1)*exp(2*pi*I*Rational(13,60)) + Rational(240,1)*exp(2*pi*I*Rational(14,60)) + Rational(72,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(-252,1)*exp(2*pi*I*Rational(1,12))), 'm': 0},
+                                {
+                                    'e': (Rational(288,1) + Rational(-48,1)*exp(2*pi*I*Rational(1,60)) + Rational(120,1)*exp(2*pi*I*Rational(2,60)) + Rational(-240,1)*exp(2*pi*I*Rational(4,60)) + Rational(12,1)*exp(2*pi*I*Rational(5,60)) + Rational(-240,1)*exp(2*pi*I*Rational(6,60)) + Rational(-48,1)*exp(2*pi*I*Rational(7,60)) + Rational(-120,1)*exp(2*pi*I*Rational(8,60)) + Rational(48,1)*exp(2*pi*I*Rational(9,60)) + Rational(48,1)*exp(2*pi*I*Rational(10,60)) + Rational(48,1)*exp(2*pi*I*Rational(11,60)) + Rational(48,1)*exp(2*pi*I*Rational(13,60)) + Rational(240,1)*exp(2*pi*I*Rational(14,60)) + Rational(-72,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-225,1) + Rational(270,1)*exp(2*pi*I*Rational(1,60)) + Rational(-75,1)*exp(2*pi*I*Rational(2,60)) + Rational(150,1)*exp(2*pi*I*Rational(4,60)) + Rational(225,1)*exp(2*pi*I*Rational(5,60)) + Rational(150,1)*exp(2*pi*I*Rational(6,60)) + Rational(-270,1)*exp(2*pi*I*Rational(7,60)) + Rational(75,1)*exp(2*pi*I*Rational(8,60)) + Rational(-270,1)*exp(2*pi*I*Rational(9,60)) + Rational(-75,1)*exp(2*pi*I*Rational(10,60)) + Rational(-270,1)*exp(2*pi*I*Rational(11,60)) + Rational(270,1)*exp(2*pi*I*Rational(13,60)) + Rational(-150,1)*exp(2*pi*I*Rational(14,60)) + Rational(270,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-80,1)*exp(2*pi*I*Rational(1,60)) + Rational(-20,1)*exp(2*pi*I*Rational(2,60)) + Rational(40,1)*exp(2*pi*I*Rational(4,60)) + Rational(50,1)*exp(2*pi*I*Rational(5,60)) + Rational(40,1)*exp(2*pi*I*Rational(6,60)) + Rational(-80,1)*exp(2*pi*I*Rational(7,60)) + Rational(20,1)*exp(2*pi*I*Rational(8,60)) + Rational(80,1)*exp(2*pi*I*Rational(9,60)) + Rational(40,1)*exp(2*pi*I*Rational(10,60)) + Rational(80,1)*exp(2*pi*I*Rational(11,60)) + Rational(80,1)*exp(2*pi*I*Rational(13,60)) + Rational(-40,1)*exp(2*pi*I*Rational(14,60)) + Rational(-180,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(84,1) + Rational(36,1)*exp(2*pi*I*Rational(2,60)) + Rational(-72,1)*exp(2*pi*I*Rational(4,60)) + Rational(-18,1)*exp(2*pi*I*Rational(5,60)) + Rational(-72,1)*exp(2*pi*I*Rational(6,60)) + Rational(-36,1)*exp(2*pi*I*Rational(8,60)) + Rational(12,1)*exp(2*pi*I*Rational(10,60)) + Rational(72,1)*exp(2*pi*I*Rational(14,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-96,1) + Rational(-36,1)*exp(2*pi*I*Rational(2,60)) + Rational(72,1)*exp(2*pi*I*Rational(4,60)) + Rational(6,1)*exp(2*pi*I*Rational(5,60)) + Rational(72,1)*exp(2*pi*I*Rational(6,60)) + Rational(36,1)*exp(2*pi*I*Rational(8,60)) + Rational(-24,1)*exp(2*pi*I*Rational(10,60)) + Rational(-72,1)*exp(2*pi*I*Rational(14,60)) + Rational(-12,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(3,1) + Rational(18,1)*exp(2*pi*I*Rational(1,60)) + Rational(1,1)*exp(2*pi*I*Rational(2,60)) + Rational(-2,1)*exp(2*pi*I*Rational(4,60)) + Rational(15,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2,1)*exp(2*pi*I*Rational(6,60)) + Rational(-18,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1,1)*exp(2*pi*I*Rational(8,60)) + Rational(-18,1)*exp(2*pi*I*Rational(9,60)) + Rational(1,1)*exp(2*pi*I*Rational(10,60)) + Rational(-18,1)*exp(2*pi*I*Rational(11,60)) + Rational(18,1)*exp(2*pi*I*Rational(13,60)) + Rational(2,1)*exp(2*pi*I*Rational(14,60)) + Rational(18,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(1,1) + Rational(1,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1,1)*exp(2*pi*I*Rational(6,60)) + Rational(-1,1)*exp(2*pi*I*Rational(8,60)) + Rational(1,1)*exp(2*pi*I*Rational(10,60)) + Rational(1,1)*exp(2*pi*I*Rational(14,60)) + Rational(-1,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-6,1)*exp(2*pi*I*Rational(1,12)) + Rational(6,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(36,1) + Rational(-24,1)*exp(2*pi*I*Rational(1,60)) + Rational(36,1)*exp(2*pi*I*Rational(2,60)) + Rational(-36,1)*exp(2*pi*I*Rational(4,60)) + Rational(-10,1)*exp(2*pi*I*Rational(5,60)) + Rational(-36,1)*exp(2*pi*I*Rational(6,60)) + Rational(12,1)*exp(2*pi*I*Rational(7,60)) + Rational(-36,1)*exp(2*pi*I*Rational(8,60)) + Rational(24,1)*exp(2*pi*I*Rational(9,60)) + Rational(12,1)*exp(2*pi*I*Rational(10,60)) + Rational(24,1)*exp(2*pi*I*Rational(11,60)) + Rational(-12,1)*exp(2*pi*I*Rational(13,60)) + Rational(36,1)*exp(2*pi*I*Rational(14,60)) + Rational(-34,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-50,1)*exp(2*pi*I*Rational(5,60)) + Rational(80,1)*exp(2*pi*I*Rational(7,60)) + Rational(-80,1)*exp(2*pi*I*Rational(13,60)) + Rational(50,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-75,1) + Rational(-75,1)*exp(2*pi*I*Rational(2,60)) + Rational(75,1)*exp(2*pi*I*Rational(4,60)) + Rational(-15,1)*exp(2*pi*I*Rational(5,60)) + Rational(75,1)*exp(2*pi*I*Rational(6,60)) + Rational(75,1)*exp(2*pi*I*Rational(8,60)) + Rational(-75,1)*exp(2*pi*I*Rational(10,60)) + Rational(-75,1)*exp(2*pi*I*Rational(14,60)) + Rational(-15,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-12,1)*exp(2*pi*I*Rational(5,60)) + Rational(48,1)*exp(2*pi*I*Rational(7,60)) + Rational(-48,1)*exp(2*pi*I*Rational(13,60)) + Rational(12,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-336,1)*exp(2*pi*I*Rational(1,60)) + Rational(-140,1)*exp(2*pi*I*Rational(5,60)) + Rational(168,1)*exp(2*pi*I*Rational(7,60)) + Rational(336,1)*exp(2*pi*I*Rational(9,60)) + Rational(336,1)*exp(2*pi*I*Rational(11,60)) + Rational(-168,1)*exp(2*pi*I*Rational(13,60)) + Rational(-476,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(12,1)*exp(2*pi*I*Rational(5,60)) + Rational(-48,1)*exp(2*pi*I*Rational(7,60)) + Rational(48,1)*exp(2*pi*I*Rational(13,60)) + Rational(-12,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(75,1) + Rational(75,1)*exp(2*pi*I*Rational(2,60)) + Rational(-75,1)*exp(2*pi*I*Rational(4,60)) + Rational(-15,1)*exp(2*pi*I*Rational(5,60)) + Rational(-75,1)*exp(2*pi*I*Rational(6,60)) + Rational(-75,1)*exp(2*pi*I*Rational(8,60)) + Rational(75,1)*exp(2*pi*I*Rational(10,60)) + Rational(75,1)*exp(2*pi*I*Rational(14,60)) + Rational(-15,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(50,1)*exp(2*pi*I*Rational(5,60)) + Rational(-80,1)*exp(2*pi*I*Rational(7,60)) + Rational(80,1)*exp(2*pi*I*Rational(13,60)) + Rational(-50,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-36,1) + Rational(-24,1)*exp(2*pi*I*Rational(1,60)) + Rational(-36,1)*exp(2*pi*I*Rational(2,60)) + Rational(36,1)*exp(2*pi*I*Rational(4,60)) + Rational(-10,1)*exp(2*pi*I*Rational(5,60)) + Rational(36,1)*exp(2*pi*I*Rational(6,60)) + Rational(12,1)*exp(2*pi*I*Rational(7,60)) + Rational(36,1)*exp(2*pi*I*Rational(8,60)) + Rational(24,1)*exp(2*pi*I*Rational(9,60)) + Rational(-12,1)*exp(2*pi*I*Rational(10,60)) + Rational(24,1)*exp(2*pi*I*Rational(11,60)) + Rational(-12,1)*exp(2*pi*I*Rational(13,60)) + Rational(-36,1)*exp(2*pi*I*Rational(14,60)) + Rational(-34,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(6,1)*exp(2*pi*I*Rational(1,12)) + Rational(-6,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-1,1) + Rational(-1,1)*exp(2*pi*I*Rational(2,60)) + Rational(1,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1,1)*exp(2*pi*I*Rational(5,60)) + Rational(1,1)*exp(2*pi*I*Rational(6,60)) + Rational(1,1)*exp(2*pi*I*Rational(8,60)) + Rational(-1,1)*exp(2*pi*I*Rational(10,60)) + Rational(-1,1)*exp(2*pi*I*Rational(14,60)) + Rational(-1,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,4))), 'm': -6},
+                                {
+                                    'e': (Rational(-12,1) + Rational(-6,1)*exp(2*pi*I*Rational(3,20)) + Rational(-6,1)*exp(2*pi*I*Rational(4,20)) + Rational(12,1)*exp(2*pi*I*Rational(5,20)) + Rational(6,1)*exp(2*pi*I*Rational(6,20)) + Rational(-6,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(24,1)*exp(2*pi*I*Rational(3,20)) + Rational(-12,1)*exp(2*pi*I*Rational(5,20)) + Rational(24,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-20,1) + Rational(-30,1)*exp(2*pi*I*Rational(3,20)) + Rational(30,1)*exp(2*pi*I*Rational(4,20)) + Rational(-20,1)*exp(2*pi*I*Rational(5,20)) + Rational(-30,1)*exp(2*pi*I*Rational(6,20)) + Rational(-30,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {'e': (Rational(75,1)*exp(2*pi*I*Rational(1,4))), 'm': -2},
+                                {
+                                    'e': (Rational(24,1) + Rational(36,1)*exp(2*pi*I*Rational(3,20)) + Rational(36,1)*exp(2*pi*I*Rational(4,20)) + Rational(-24,1)*exp(2*pi*I*Rational(5,20)) + Rational(-36,1)*exp(2*pi*I*Rational(6,20)) + Rational(36,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-24,1) + Rational(36,1)*exp(2*pi*I*Rational(3,20)) + Rational(-36,1)*exp(2*pi*I*Rational(4,20)) + Rational(-24,1)*exp(2*pi*I*Rational(5,20)) + Rational(36,1)*exp(2*pi*I*Rational(6,20)) + Rational(36,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {'e': (Rational(-75,1)*exp(2*pi*I*Rational(1,4))), 'm': 2},
+                                {
+                                    'e': (Rational(20,1) + Rational(-30,1)*exp(2*pi*I*Rational(3,20)) + Rational(-30,1)*exp(2*pi*I*Rational(4,20)) + Rational(-20,1)*exp(2*pi*I*Rational(5,20)) + Rational(30,1)*exp(2*pi*I*Rational(6,20)) + Rational(-30,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-24,1)*exp(2*pi*I*Rational(3,20)) + Rational(12,1)*exp(2*pi*I*Rational(5,20)) + Rational(-24,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(12,1) + Rational(-6,1)*exp(2*pi*I*Rational(3,20)) + Rational(6,1)*exp(2*pi*I*Rational(4,20)) + Rational(12,1)*exp(2*pi*I*Rational(5,20)) + Rational(-6,1)*exp(2*pi*I*Rational(6,20)) + Rational(-6,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'm': 6}
+                            ],
+                            'mu': 3
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-1,1) + Rational(1,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1,1)*exp(2*pi*I*Rational(8,60)) + Rational(1,1)*exp(2*pi*I*Rational(10,60)) + Rational(2,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {'e': (Rational(-6,1)*exp(2*pi*I*Rational(1,12))), 'm': -5},
+                                {
+                                    'e': (Rational(-12,1) + Rational(12,1)*exp(2*pi*I*Rational(1,60)) + Rational(36,1)*exp(2*pi*I*Rational(2,60)) + Rational(-10,1)*exp(2*pi*I*Rational(5,60)) + Rational(12,1)*exp(2*pi*I*Rational(7,60)) + Rational(-36,1)*exp(2*pi*I*Rational(8,60)) + Rational(-12,1)*exp(2*pi*I*Rational(9,60)) + Rational(12,1)*exp(2*pi*I*Rational(10,60)) + Rational(-12,1)*exp(2*pi*I*Rational(11,60)) + Rational(-12,1)*exp(2*pi*I*Rational(13,60)) + Rational(32,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-80,1)*exp(2*pi*I*Rational(1,60)) + Rational(-50,1)*exp(2*pi*I*Rational(5,60)) + Rational(80,1)*exp(2*pi*I*Rational(7,60)) + Rational(80,1)*exp(2*pi*I*Rational(9,60)) + Rational(80,1)*exp(2*pi*I*Rational(11,60)) + Rational(-80,1)*exp(2*pi*I*Rational(13,60)) + Rational(-80,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(75,1) + Rational(-75,1)*exp(2*pi*I*Rational(2,60)) + Rational(-15,1)*exp(2*pi*I*Rational(5,60)) + Rational(75,1)*exp(2*pi*I*Rational(8,60)) + Rational(-75,1)*exp(2*pi*I*Rational(10,60)) + Rational(30,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-48,1)*exp(2*pi*I*Rational(1,60)) + Rational(-12,1)*exp(2*pi*I*Rational(5,60)) + Rational(48,1)*exp(2*pi*I*Rational(7,60)) + Rational(48,1)*exp(2*pi*I*Rational(9,60)) + Rational(48,1)*exp(2*pi*I*Rational(11,60)) + Rational(-48,1)*exp(2*pi*I*Rational(13,60)) + Rational(-48,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(168,1)*exp(2*pi*I*Rational(1,60)) + Rational(-140,1)*exp(2*pi*I*Rational(5,60)) + Rational(168,1)*exp(2*pi*I*Rational(7,60)) + Rational(-168,1)*exp(2*pi*I*Rational(9,60)) + Rational(-168,1)*exp(2*pi*I*Rational(11,60)) + Rational(-168,1)*exp(2*pi*I*Rational(13,60)) + Rational(448,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(48,1)*exp(2*pi*I*Rational(1,60)) + Rational(12,1)*exp(2*pi*I*Rational(5,60)) + Rational(-48,1)*exp(2*pi*I*Rational(7,60)) + Rational(-48,1)*exp(2*pi*I*Rational(9,60)) + Rational(-48,1)*exp(2*pi*I*Rational(11,60)) + Rational(48,1)*exp(2*pi*I*Rational(13,60)) + Rational(48,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-75,1) + Rational(75,1)*exp(2*pi*I*Rational(2,60)) + Rational(-15,1)*exp(2*pi*I*Rational(5,60)) + Rational(-75,1)*exp(2*pi*I*Rational(8,60)) + Rational(75,1)*exp(2*pi*I*Rational(10,60)) + Rational(30,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(80,1)*exp(2*pi*I*Rational(1,60)) + Rational(50,1)*exp(2*pi*I*Rational(5,60)) + Rational(-80,1)*exp(2*pi*I*Rational(7,60)) + Rational(-80,1)*exp(2*pi*I*Rational(9,60)) + Rational(-80,1)*exp(2*pi*I*Rational(11,60)) + Rational(80,1)*exp(2*pi*I*Rational(13,60)) + Rational(80,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(12,1) + Rational(12,1)*exp(2*pi*I*Rational(1,60)) + Rational(-36,1)*exp(2*pi*I*Rational(2,60)) + Rational(-10,1)*exp(2*pi*I*Rational(5,60)) + Rational(12,1)*exp(2*pi*I*Rational(7,60)) + Rational(36,1)*exp(2*pi*I*Rational(8,60)) + Rational(-12,1)*exp(2*pi*I*Rational(9,60)) + Rational(-12,1)*exp(2*pi*I*Rational(10,60)) + Rational(-12,1)*exp(2*pi*I*Rational(11,60)) + Rational(-12,1)*exp(2*pi*I*Rational(13,60)) + Rational(32,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {'e': (Rational(6,1)*exp(2*pi*I*Rational(1,12))), 'm': 5},
+                                {
+                                    'e': (Rational(1,1) + Rational(-1,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1,1)*exp(2*pi*I*Rational(5,60)) + Rational(1,1)*exp(2*pi*I*Rational(8,60)) + Rational(-1,1)*exp(2*pi*I*Rational(10,60)) + Rational(2,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                }
+                            ],
+                            'mu': 4
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(3,1) + Rational(-1,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1,1)*exp(2*pi*I*Rational(4,60)) + Rational(15,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1,1)*exp(2*pi*I*Rational(6,60)) + Rational(-18,1)*exp(2*pi*I*Rational(7,60)) + Rational(1,1)*exp(2*pi*I*Rational(8,60)) + Rational(-1,1)*exp(2*pi*I*Rational(10,60)) + Rational(18,1)*exp(2*pi*I*Rational(13,60)) + Rational(1,1)*exp(2*pi*I*Rational(14,60)) + Rational(-15,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(84,1) + Rational(-36,1)*exp(2*pi*I*Rational(2,60)) + Rational(-36,1)*exp(2*pi*I*Rational(4,60)) + Rational(-6,1)*exp(2*pi*I*Rational(5,60)) + Rational(-36,1)*exp(2*pi*I*Rational(6,60)) + Rational(36,1)*exp(2*pi*I*Rational(8,60)) + Rational(-24,1)*exp(2*pi*I*Rational(10,60)) + Rational(36,1)*exp(2*pi*I*Rational(14,60)) + Rational(-6,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(60,1) + Rational(-36,1)*exp(2*pi*I*Rational(2,60)) + Rational(-36,1)*exp(2*pi*I*Rational(4,60)) + Rational(-18,1)*exp(2*pi*I*Rational(5,60)) + Rational(-36,1)*exp(2*pi*I*Rational(6,60)) + Rational(36,1)*exp(2*pi*I*Rational(8,60)) + Rational(-12,1)*exp(2*pi*I*Rational(10,60)) + Rational(36,1)*exp(2*pi*I*Rational(14,60)) + Rational(18,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-60,1) + Rational(-160,1)*exp(2*pi*I*Rational(1,60)) + Rational(-20,1)*exp(2*pi*I*Rational(2,60)) + Rational(-20,1)*exp(2*pi*I*Rational(4,60)) + Rational(-50,1)*exp(2*pi*I*Rational(5,60)) + Rational(-20,1)*exp(2*pi*I*Rational(6,60)) + Rational(80,1)*exp(2*pi*I*Rational(7,60)) + Rational(20,1)*exp(2*pi*I*Rational(8,60)) + Rational(160,1)*exp(2*pi*I*Rational(9,60)) + Rational(40,1)*exp(2*pi*I*Rational(10,60)) + Rational(160,1)*exp(2*pi*I*Rational(11,60)) + Rational(-80,1)*exp(2*pi*I*Rational(13,60)) + Rational(20,1)*exp(2*pi*I*Rational(14,60)) + Rational(-210,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-225,1) + Rational(75,1)*exp(2*pi*I*Rational(2,60)) + Rational(75,1)*exp(2*pi*I*Rational(4,60)) + Rational(225,1)*exp(2*pi*I*Rational(5,60)) + Rational(75,1)*exp(2*pi*I*Rational(6,60)) + Rational(-270,1)*exp(2*pi*I*Rational(7,60)) + Rational(-75,1)*exp(2*pi*I*Rational(8,60)) + Rational(75,1)*exp(2*pi*I*Rational(10,60)) + Rational(270,1)*exp(2*pi*I*Rational(13,60)) + Rational(-75,1)*exp(2*pi*I*Rational(14,60)) + Rational(-225,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-216,1) + Rational(-96,1)*exp(2*pi*I*Rational(1,60)) + Rational(120,1)*exp(2*pi*I*Rational(2,60)) + Rational(120,1)*exp(2*pi*I*Rational(4,60)) + Rational(-12,1)*exp(2*pi*I*Rational(5,60)) + Rational(120,1)*exp(2*pi*I*Rational(6,60)) + Rational(48,1)*exp(2*pi*I*Rational(7,60)) + Rational(-120,1)*exp(2*pi*I*Rational(8,60)) + Rational(96,1)*exp(2*pi*I*Rational(9,60)) + Rational(48,1)*exp(2*pi*I*Rational(10,60)) + Rational(96,1)*exp(2*pi*I*Rational(11,60)) + Rational(-48,1)*exp(2*pi*I*Rational(13,60)) + Rational(-120,1)*exp(2*pi*I*Rational(14,60)) + Rational(-108,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-252,1)*exp(2*pi*I*Rational(1,12)) + Rational(252,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-216,1) + Rational(96,1)*exp(2*pi*I*Rational(1,60)) + Rational(120,1)*exp(2*pi*I*Rational(2,60)) + Rational(120,1)*exp(2*pi*I*Rational(4,60)) + Rational(12,1)*exp(2*pi*I*Rational(5,60)) + Rational(120,1)*exp(2*pi*I*Rational(6,60)) + Rational(-48,1)*exp(2*pi*I*Rational(7,60)) + Rational(-120,1)*exp(2*pi*I*Rational(8,60)) + Rational(-96,1)*exp(2*pi*I*Rational(9,60)) + Rational(48,1)*exp(2*pi*I*Rational(10,60)) + Rational(-96,1)*exp(2*pi*I*Rational(11,60)) + Rational(48,1)*exp(2*pi*I*Rational(13,60)) + Rational(-120,1)*exp(2*pi*I*Rational(14,60)) + Rational(108,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(225,1) + Rational(-75,1)*exp(2*pi*I*Rational(2,60)) + Rational(-75,1)*exp(2*pi*I*Rational(4,60)) + Rational(225,1)*exp(2*pi*I*Rational(5,60)) + Rational(-75,1)*exp(2*pi*I*Rational(6,60)) + Rational(-270,1)*exp(2*pi*I*Rational(7,60)) + Rational(75,1)*exp(2*pi*I*Rational(8,60)) + Rational(-75,1)*exp(2*pi*I*Rational(10,60)) + Rational(270,1)*exp(2*pi*I*Rational(13,60)) + Rational(75,1)*exp(2*pi*I*Rational(14,60)) + Rational(-225,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-60,1) + Rational(160,1)*exp(2*pi*I*Rational(1,60)) + Rational(-20,1)*exp(2*pi*I*Rational(2,60)) + Rational(-20,1)*exp(2*pi*I*Rational(4,60)) + Rational(50,1)*exp(2*pi*I*Rational(5,60)) + Rational(-20,1)*exp(2*pi*I*Rational(6,60)) + Rational(-80,1)*exp(2*pi*I*Rational(7,60)) + Rational(20,1)*exp(2*pi*I*Rational(8,60)) + Rational(-160,1)*exp(2*pi*I*Rational(9,60)) + Rational(40,1)*exp(2*pi*I*Rational(10,60)) + Rational(-160,1)*exp(2*pi*I*Rational(11,60)) + Rational(80,1)*exp(2*pi*I*Rational(13,60)) + Rational(20,1)*exp(2*pi*I*Rational(14,60)) + Rational(210,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-60,1) + Rational(36,1)*exp(2*pi*I*Rational(2,60)) + Rational(36,1)*exp(2*pi*I*Rational(4,60)) + Rational(-18,1)*exp(2*pi*I*Rational(5,60)) + Rational(36,1)*exp(2*pi*I*Rational(6,60)) + Rational(-36,1)*exp(2*pi*I*Rational(8,60)) + Rational(12,1)*exp(2*pi*I*Rational(10,60)) + Rational(-36,1)*exp(2*pi*I*Rational(14,60)) + Rational(18,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(84,1) + Rational(-36,1)*exp(2*pi*I*Rational(2,60)) + Rational(-36,1)*exp(2*pi*I*Rational(4,60)) + Rational(6,1)*exp(2*pi*I*Rational(5,60)) + Rational(-36,1)*exp(2*pi*I*Rational(6,60)) + Rational(36,1)*exp(2*pi*I*Rational(8,60)) + Rational(-24,1)*exp(2*pi*I*Rational(10,60)) + Rational(36,1)*exp(2*pi*I*Rational(14,60)) + Rational(6,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-3,1) + Rational(1,1)*exp(2*pi*I*Rational(2,60)) + Rational(1,1)*exp(2*pi*I*Rational(4,60)) + Rational(15,1)*exp(2*pi*I*Rational(5,60)) + Rational(1,1)*exp(2*pi*I*Rational(6,60)) + Rational(-18,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1,1)*exp(2*pi*I*Rational(8,60)) + Rational(1,1)*exp(2*pi*I*Rational(10,60)) + Rational(18,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1,1)*exp(2*pi*I*Rational(14,60)) + Rational(-15,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                }
+                            ],
+                            'mu': 5
+                        }
+                    ]
+                },
+                {
+                    'J': 7,
+                    'corepresentation': 'T1',
+                    'dim': 3,
+                    'from': {'irrep': 'T1u', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {'e': (Rational(5,1)*exp(2*pi*I*Rational(1,4))), 'm': -7},
+                                {
+                                    'e': (Rational(44,1)*exp(2*pi*I*Rational(3,20)) + Rational(-27,1)*exp(2*pi*I*Rational(5,20)) + Rational(44,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-44,1)*exp(2*pi*I*Rational(3,20)) + Rational(-143,1)*exp(2*pi*I*Rational(5,20)) + Rational(-44,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-88,1)*exp(2*pi*I*Rational(3,20)) + Rational(209,1)*exp(2*pi*I*Rational(5,20)) + Rational(-88,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(88,1)*exp(2*pi*I*Rational(3,20)) + Rational(-209,1)*exp(2*pi*I*Rational(5,20)) + Rational(88,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(44,1)*exp(2*pi*I*Rational(3,20)) + Rational(143,1)*exp(2*pi*I*Rational(5,20)) + Rational(44,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-44,1)*exp(2*pi*I*Rational(3,20)) + Rational(27,1)*exp(2*pi*I*Rational(5,20)) + Rational(-44,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {'e': (Rational(-5,1)*exp(2*pi*I*Rational(1,4))), 'm': 7}
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {'e': Rational(-5,1), 'm': -7},
+                                {
+                                    'e': (Rational(17,1) + Rational(44,1)*exp(2*pi*I*Rational(2,5)) + Rational(44,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(187,1) + Rational(44,1)*exp(2*pi*I*Rational(2,5)) + Rational(44,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(121,1) + Rational(-88,1)*exp(2*pi*I*Rational(2,5)) + Rational(-88,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(121,1) + Rational(-88,1)*exp(2*pi*I*Rational(2,5)) + Rational(-88,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(187,1) + Rational(44,1)*exp(2*pi*I*Rational(2,5)) + Rational(44,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(17,1) + Rational(44,1)*exp(2*pi*I*Rational(2,5)) + Rational(44,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 5
+                                },
+                                {'e': Rational(-5,1), 'm': 7}
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(2,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1,1)*exp(2*pi*I*Rational(5,20)) + Rational(2,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {'e': (Rational(22,1)*exp(2*pi*I*Rational(1,4))), 'm': -4},
+                                {
+                                    'e': (Rational(-66,1)*exp(2*pi*I*Rational(3,20)) + Rational(33,1)*exp(2*pi*I*Rational(5,20)) + Rational(-66,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {'e': (Rational(-44,1)*exp(2*pi*I*Rational(1,4))), 'm': 0},
+                                {
+                                    'e': (Rational(-66,1)*exp(2*pi*I*Rational(3,20)) + Rational(33,1)*exp(2*pi*I*Rational(5,20)) + Rational(-66,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {'e': (Rational(22,1)*exp(2*pi*I*Rational(1,4))), 'm': 4},
+                                {
+                                    'e': (Rational(2,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1,1)*exp(2*pi*I*Rational(5,20)) + Rational(2,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                }
+                            ],
+                            'mu': 3
+                        }
+                    ]
+                },
+                {
+                    'J': 7,
+                    'corepresentation': 'T2',
+                    'dim': 3,
+                    'from': {'irrep': 'T2u', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {'e': (Rational(5,1)*exp(2*pi*I*Rational(1,4))), 'm': -7},
+                                {
+                                    'e': (Rational(-28,1)*exp(2*pi*I*Rational(3,20)) + Rational(-35,1)*exp(2*pi*I*Rational(5,20)) + Rational(-28,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-196,1)*exp(2*pi*I*Rational(3,20)) + Rational(217,1)*exp(2*pi*I*Rational(5,20)) + Rational(-196,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-168,1)*exp(2*pi*I*Rational(3,20)) + Rational(-63,1)*exp(2*pi*I*Rational(5,20)) + Rational(-168,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(168,1)*exp(2*pi*I*Rational(3,20)) + Rational(63,1)*exp(2*pi*I*Rational(5,20)) + Rational(168,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(196,1)*exp(2*pi*I*Rational(3,20)) + Rational(-217,1)*exp(2*pi*I*Rational(5,20)) + Rational(196,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(28,1)*exp(2*pi*I*Rational(3,20)) + Rational(35,1)*exp(2*pi*I*Rational(5,20)) + Rational(28,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {'e': (Rational(-5,1)*exp(2*pi*I*Rational(1,4))), 'm': 7}
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {'e': Rational(5,1), 'm': -7},
+                                {
+                                    'e': (Rational(63,1) + Rational(28,1)*exp(2*pi*I*Rational(2,5)) + Rational(28,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(21,1) + Rational(-196,1)*exp(2*pi*I*Rational(2,5)) + Rational(-196,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(231,1) + Rational(168,1)*exp(2*pi*I*Rational(2,5)) + Rational(168,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(231,1) + Rational(168,1)*exp(2*pi*I*Rational(2,5)) + Rational(168,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(21,1) + Rational(-196,1)*exp(2*pi*I*Rational(2,5)) + Rational(-196,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(63,1) + Rational(28,1)*exp(2*pi*I*Rational(2,5)) + Rational(28,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 5
+                                },
+                                {'e': Rational(5,1), 'm': 7}
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(14,1)*exp(2*pi*I*Rational(3,20)) + Rational(-7,1)*exp(2*pi*I*Rational(5,20)) + Rational(14,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {'e': (Rational(-14,1)*exp(2*pi*I*Rational(1,4))), 'm': -4},
+                                {
+                                    'e': (Rational(-14,1)*exp(2*pi*I*Rational(3,20)) + Rational(7,1)*exp(2*pi*I*Rational(5,20)) + Rational(-14,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {'e': (Rational(348,1)*exp(2*pi*I*Rational(1,4))), 'm': 0},
+                                {
+                                    'e': (Rational(-14,1)*exp(2*pi*I*Rational(3,20)) + Rational(7,1)*exp(2*pi*I*Rational(5,20)) + Rational(-14,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {'e': (Rational(-14,1)*exp(2*pi*I*Rational(1,4))), 'm': 4},
+                                {
+                                    'e': (Rational(14,1)*exp(2*pi*I*Rational(3,20)) + Rational(-7,1)*exp(2*pi*I*Rational(5,20)) + Rational(14,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                }
+                            ],
+                            'mu': 3
+                        }
+                    ]
+                },
+                {
+                    'J': 7,
+                    'corepresentation': 'G',
+                    'dim': 4,
+                    'from': {'irrep': 'Gu', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(12,1) + Rational(-12,1)*exp(2*pi*I*Rational(1,20)) + Rational(9,1)*exp(2*pi*I*Rational(2,20)) + Rational(-6,1)*exp(2*pi*I*Rational(3,20)) + Rational(12,1)*exp(2*pi*I*Rational(4,20)) + Rational(-6,1)*exp(2*pi*I*Rational(5,20)) + Rational(3,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-20,1) + Rational(-64,1)*exp(2*pi*I*Rational(1,20)) + Rational(10,1)*exp(2*pi*I*Rational(2,20)) + Rational(-32,1)*exp(2*pi*I*Rational(3,20)) + Rational(-20,1)*exp(2*pi*I*Rational(4,20)) + Rational(-32,1)*exp(2*pi*I*Rational(5,20)) + Rational(16,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-104,1) + Rational(208,1)*exp(2*pi*I*Rational(1,20)) + Rational(-39,1)*exp(2*pi*I*Rational(2,20)) + Rational(26,1)*exp(2*pi*I*Rational(3,20)) + Rational(-104,1)*exp(2*pi*I*Rational(4,20)) + Rational(182,1)*exp(2*pi*I*Rational(5,20)) + Rational(-91,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {'e': (Rational(156,1)*exp(2*pi*I*Rational(3,5))), 'm': -4},
+                                {
+                                    'e': (Rational(208,1) + Rational(104,1)*exp(2*pi*I*Rational(1,20)) + Rational(117,1)*exp(2*pi*I*Rational(2,20)) + Rational(-26,1)*exp(2*pi*I*Rational(3,20)) + Rational(208,1)*exp(2*pi*I*Rational(4,20)) + Rational(130,1)*exp(2*pi*I*Rational(5,20)) + Rational(-65,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-364,1) + Rational(-832,1)*exp(2*pi*I*Rational(1,20)) + Rational(182,1)*exp(2*pi*I*Rational(2,20)) + Rational(-416,1)*exp(2*pi*I*Rational(3,20)) + Rational(-364,1)*exp(2*pi*I*Rational(4,20)) + Rational(-416,1)*exp(2*pi*I*Rational(5,20)) + Rational(208,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(1092,1) + Rational(468,1)*exp(2*pi*I*Rational(1,20)) + Rational(741,1)*exp(2*pi*I*Rational(2,20)) + Rational(390,1)*exp(2*pi*I*Rational(3,20)) + Rational(1092,1)*exp(2*pi*I*Rational(4,20)) + Rational(78,1)*exp(2*pi*I*Rational(5,20)) + Rational(-39,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(-312,1)*exp(2*pi*I*Rational(3,5))), 'm': 0},
+                                {
+                                    'e': (Rational(-1092,1) + Rational(468,1)*exp(2*pi*I*Rational(1,20)) + Rational(-741,1)*exp(2*pi*I*Rational(2,20)) + Rational(390,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1092,1)*exp(2*pi*I*Rational(4,20)) + Rational(78,1)*exp(2*pi*I*Rational(5,20)) + Rational(-39,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-364,1) + Rational(832,1)*exp(2*pi*I*Rational(1,20)) + Rational(182,1)*exp(2*pi*I*Rational(2,20)) + Rational(416,1)*exp(2*pi*I*Rational(3,20)) + Rational(-364,1)*exp(2*pi*I*Rational(4,20)) + Rational(416,1)*exp(2*pi*I*Rational(5,20)) + Rational(-208,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-208,1) + Rational(104,1)*exp(2*pi*I*Rational(1,20)) + Rational(-117,1)*exp(2*pi*I*Rational(2,20)) + Rational(-26,1)*exp(2*pi*I*Rational(3,20)) + Rational(-208,1)*exp(2*pi*I*Rational(4,20)) + Rational(130,1)*exp(2*pi*I*Rational(5,20)) + Rational(-65,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {'e': (Rational(156,1)*exp(2*pi*I*Rational(3,5))), 'm': 4},
+                                {
+                                    'e': (Rational(104,1) + Rational(208,1)*exp(2*pi*I*Rational(1,20)) + Rational(39,1)*exp(2*pi*I*Rational(2,20)) + Rational(26,1)*exp(2*pi*I*Rational(3,20)) + Rational(104,1)*exp(2*pi*I*Rational(4,20)) + Rational(182,1)*exp(2*pi*I*Rational(5,20)) + Rational(-91,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-20,1) + Rational(64,1)*exp(2*pi*I*Rational(1,20)) + Rational(10,1)*exp(2*pi*I*Rational(2,20)) + Rational(32,1)*exp(2*pi*I*Rational(3,20)) + Rational(-20,1)*exp(2*pi*I*Rational(4,20)) + Rational(32,1)*exp(2*pi*I*Rational(5,20)) + Rational(-16,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(-12,1) + Rational(-12,1)*exp(2*pi*I*Rational(1,20)) + Rational(-9,1)*exp(2*pi*I*Rational(2,20)) + Rational(-6,1)*exp(2*pi*I*Rational(3,20)) + Rational(-12,1)*exp(2*pi*I*Rational(4,20)) + Rational(-6,1)*exp(2*pi*I*Rational(5,20)) + Rational(3,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-9,1)*exp(2*pi*I*Rational(1,20)) + Rational(-12,1)*exp(2*pi*I*Rational(2,20)) + Rational(3,1)*exp(2*pi*I*Rational(3,20)) + Rational(21,1)*exp(2*pi*I*Rational(4,20)) + Rational(3,1)*exp(2*pi*I*Rational(5,20)) + Rational(-12,1)*exp(2*pi*I*Rational(6,20)) + Rational(-9,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(48,1)*exp(2*pi*I*Rational(1,20)) + Rational(20,1)*exp(2*pi*I*Rational(2,20)) + Rational(-16,1)*exp(2*pi*I*Rational(3,20)) + Rational(-10,1)*exp(2*pi*I*Rational(4,20)) + Rational(-16,1)*exp(2*pi*I*Rational(5,20)) + Rational(20,1)*exp(2*pi*I*Rational(6,20)) + Rational(48,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-39,1)*exp(2*pi*I*Rational(1,20)) + Rational(-208,1)*exp(2*pi*I*Rational(2,20)) + Rational(65,1)*exp(2*pi*I*Rational(3,20)) + Rational(325,1)*exp(2*pi*I*Rational(4,20)) + Rational(65,1)*exp(2*pi*I*Rational(5,20)) + Rational(-208,1)*exp(2*pi*I*Rational(6,20)) + Rational(-39,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {'e': (Rational(156,1)*exp(2*pi*I*Rational(1,5))), 'm': -4},
+                                {
+                                    'e': (Rational(-117,1)*exp(2*pi*I*Rational(1,20)) + Rational(104,1)*exp(2*pi*I*Rational(2,20)) + Rational(91,1)*exp(2*pi*I*Rational(3,20)) + Rational(-143,1)*exp(2*pi*I*Rational(4,20)) + Rational(91,1)*exp(2*pi*I*Rational(5,20)) + Rational(104,1)*exp(2*pi*I*Rational(6,20)) + Rational(-117,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(624,1)*exp(2*pi*I*Rational(1,20)) + Rational(364,1)*exp(2*pi*I*Rational(2,20)) + Rational(-208,1)*exp(2*pi*I*Rational(3,20)) + Rational(-182,1)*exp(2*pi*I*Rational(4,20)) + Rational(-208,1)*exp(2*pi*I*Rational(5,20)) + Rational(364,1)*exp(2*pi*I*Rational(6,20)) + Rational(624,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(741,1)*exp(2*pi*I*Rational(1,20)) + Rational(-468,1)*exp(2*pi*I*Rational(2,20)) + Rational(-351,1)*exp(2*pi*I*Rational(3,20)) + Rational(897,1)*exp(2*pi*I*Rational(4,20)) + Rational(-351,1)*exp(2*pi*I*Rational(5,20)) + Rational(-468,1)*exp(2*pi*I*Rational(6,20)) + Rational(741,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(-312,1)*exp(2*pi*I*Rational(1,5))), 'm': 0},
+                                {
+                                    'e': (Rational(741,1)*exp(2*pi*I*Rational(1,20)) + Rational(468,1)*exp(2*pi*I*Rational(2,20)) + Rational(-351,1)*exp(2*pi*I*Rational(3,20)) + Rational(-897,1)*exp(2*pi*I*Rational(4,20)) + Rational(-351,1)*exp(2*pi*I*Rational(5,20)) + Rational(468,1)*exp(2*pi*I*Rational(6,20)) + Rational(741,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-624,1)*exp(2*pi*I*Rational(1,20)) + Rational(364,1)*exp(2*pi*I*Rational(2,20)) + Rational(208,1)*exp(2*pi*I*Rational(3,20)) + Rational(-182,1)*exp(2*pi*I*Rational(4,20)) + Rational(208,1)*exp(2*pi*I*Rational(5,20)) + Rational(364,1)*exp(2*pi*I*Rational(6,20)) + Rational(-624,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-117,1)*exp(2*pi*I*Rational(1,20)) + Rational(-104,1)*exp(2*pi*I*Rational(2,20)) + Rational(91,1)*exp(2*pi*I*Rational(3,20)) + Rational(143,1)*exp(2*pi*I*Rational(4,20)) + Rational(91,1)*exp(2*pi*I*Rational(5,20)) + Rational(-104,1)*exp(2*pi*I*Rational(6,20)) + Rational(-117,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {'e': (Rational(156,1)*exp(2*pi*I*Rational(1,5))), 'm': 4},
+                                {
+                                    'e': (Rational(-39,1)*exp(2*pi*I*Rational(1,20)) + Rational(208,1)*exp(2*pi*I*Rational(2,20)) + Rational(65,1)*exp(2*pi*I*Rational(3,20)) + Rational(-325,1)*exp(2*pi*I*Rational(4,20)) + Rational(65,1)*exp(2*pi*I*Rational(5,20)) + Rational(208,1)*exp(2*pi*I*Rational(6,20)) + Rational(-39,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-48,1)*exp(2*pi*I*Rational(1,20)) + Rational(20,1)*exp(2*pi*I*Rational(2,20)) + Rational(16,1)*exp(2*pi*I*Rational(3,20)) + Rational(-10,1)*exp(2*pi*I*Rational(4,20)) + Rational(16,1)*exp(2*pi*I*Rational(5,20)) + Rational(20,1)*exp(2*pi*I*Rational(6,20)) + Rational(-48,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(-9,1)*exp(2*pi*I*Rational(1,20)) + Rational(12,1)*exp(2*pi*I*Rational(2,20)) + Rational(3,1)*exp(2*pi*I*Rational(3,20)) + Rational(-21,1)*exp(2*pi*I*Rational(4,20)) + Rational(3,1)*exp(2*pi*I*Rational(5,20)) + Rational(12,1)*exp(2*pi*I*Rational(6,20)) + Rational(-9,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(12,1) + Rational(-9,1)*exp(2*pi*I*Rational(1,20)) + Rational(-12,1)*exp(2*pi*I*Rational(2,20)) + Rational(18,1)*exp(2*pi*I*Rational(3,20)) + Rational(-12,1)*exp(2*pi*I*Rational(5,20)) + Rational(9,1)*exp(2*pi*I*Rational(6,20)) + Rational(6,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-20,1) + Rational(48,1)*exp(2*pi*I*Rational(1,20)) + Rational(20,1)*exp(2*pi*I*Rational(2,20)) + Rational(-96,1)*exp(2*pi*I*Rational(3,20)) + Rational(64,1)*exp(2*pi*I*Rational(5,20)) + Rational(10,1)*exp(2*pi*I*Rational(6,20)) + Rational(-32,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(208,1) + Rational(-39,1)*exp(2*pi*I*Rational(1,20)) + Rational(-208,1)*exp(2*pi*I*Rational(2,20)) + Rational(78,1)*exp(2*pi*I*Rational(3,20)) + Rational(-104,1)*exp(2*pi*I*Rational(5,20)) + Rational(117,1)*exp(2*pi*I*Rational(6,20)) + Rational(-26,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(156,1) + Rational(156,1)*exp(2*pi*I*Rational(1,5)) + Rational(156,1)*exp(2*pi*I*Rational(2,5)) + Rational(156,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-104,1) + Rational(-117,1)*exp(2*pi*I*Rational(1,20)) + Rational(104,1)*exp(2*pi*I*Rational(2,20)) + Rational(234,1)*exp(2*pi*I*Rational(3,20)) + Rational(-208,1)*exp(2*pi*I*Rational(5,20)) + Rational(-39,1)*exp(2*pi*I*Rational(6,20)) + Rational(26,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-364,1) + Rational(624,1)*exp(2*pi*I*Rational(1,20)) + Rational(364,1)*exp(2*pi*I*Rational(2,20)) + Rational(-1248,1)*exp(2*pi*I*Rational(3,20)) + Rational(832,1)*exp(2*pi*I*Rational(5,20)) + Rational(182,1)*exp(2*pi*I*Rational(6,20)) + Rational(-416,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(468,1) + Rational(741,1)*exp(2*pi*I*Rational(1,20)) + Rational(-468,1)*exp(2*pi*I*Rational(2,20)) + Rational(-1482,1)*exp(2*pi*I*Rational(3,20)) + Rational(1092,1)*exp(2*pi*I*Rational(5,20)) + Rational(429,1)*exp(2*pi*I*Rational(6,20)) + Rational(-390,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-312,1) + Rational(-312,1)*exp(2*pi*I*Rational(1,5)) + Rational(-312,1)*exp(2*pi*I*Rational(2,5)) + Rational(-312,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-468,1) + Rational(741,1)*exp(2*pi*I*Rational(1,20)) + Rational(468,1)*exp(2*pi*I*Rational(2,20)) + Rational(-1482,1)*exp(2*pi*I*Rational(3,20)) + Rational(1092,1)*exp(2*pi*I*Rational(5,20)) + Rational(-429,1)*exp(2*pi*I*Rational(6,20)) + Rational(-390,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-364,1) + Rational(-624,1)*exp(2*pi*I*Rational(1,20)) + Rational(364,1)*exp(2*pi*I*Rational(2,20)) + Rational(1248,1)*exp(2*pi*I*Rational(3,20)) + Rational(-832,1)*exp(2*pi*I*Rational(5,20)) + Rational(182,1)*exp(2*pi*I*Rational(6,20)) + Rational(416,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(104,1) + Rational(-117,1)*exp(2*pi*I*Rational(1,20)) + Rational(-104,1)*exp(2*pi*I*Rational(2,20)) + Rational(234,1)*exp(2*pi*I*Rational(3,20)) + Rational(-208,1)*exp(2*pi*I*Rational(5,20)) + Rational(39,1)*exp(2*pi*I*Rational(6,20)) + Rational(26,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(156,1) + Rational(156,1)*exp(2*pi*I*Rational(1,5)) + Rational(156,1)*exp(2*pi*I*Rational(2,5)) + Rational(156,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-208,1) + Rational(-39,1)*exp(2*pi*I*Rational(1,20)) + Rational(208,1)*exp(2*pi*I*Rational(2,20)) + Rational(78,1)*exp(2*pi*I*Rational(3,20)) + Rational(-104,1)*exp(2*pi*I*Rational(5,20)) + Rational(-117,1)*exp(2*pi*I*Rational(6,20)) + Rational(-26,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-20,1) + Rational(-48,1)*exp(2*pi*I*Rational(1,20)) + Rational(20,1)*exp(2*pi*I*Rational(2,20)) + Rational(96,1)*exp(2*pi*I*Rational(3,20)) + Rational(-64,1)*exp(2*pi*I*Rational(5,20)) + Rational(10,1)*exp(2*pi*I*Rational(6,20)) + Rational(32,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(-12,1) + Rational(-9,1)*exp(2*pi*I*Rational(1,20)) + Rational(12,1)*exp(2*pi*I*Rational(2,20)) + Rational(18,1)*exp(2*pi*I*Rational(3,20)) + Rational(-12,1)*exp(2*pi*I*Rational(5,20)) + Rational(-9,1)*exp(2*pi*I*Rational(6,20)) + Rational(6,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                }
+                            ],
+                            'mu': 3
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-21,1) + Rational(-12,1)*exp(2*pi*I*Rational(1,20)) + Rational(9,1)*exp(2*pi*I*Rational(2,20)) + Rational(9,1)*exp(2*pi*I*Rational(3,20)) + Rational(-9,1)*exp(2*pi*I*Rational(4,20)) + Rational(-6,1)*exp(2*pi*I*Rational(5,20)) + Rational(21,1)*exp(2*pi*I*Rational(6,20)) + Rational(18,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(10,1) + Rational(-64,1)*exp(2*pi*I*Rational(1,20)) + Rational(10,1)*exp(2*pi*I*Rational(2,20)) + Rational(48,1)*exp(2*pi*I*Rational(3,20)) + Rational(-10,1)*exp(2*pi*I*Rational(4,20)) + Rational(-32,1)*exp(2*pi*I*Rational(5,20)) + Rational(-10,1)*exp(2*pi*I*Rational(6,20)) + Rational(96,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(143,1) + Rational(208,1)*exp(2*pi*I*Rational(1,20)) + Rational(-39,1)*exp(2*pi*I*Rational(2,20)) + Rational(-117,1)*exp(2*pi*I*Rational(3,20)) + Rational(39,1)*exp(2*pi*I*Rational(4,20)) + Rational(26,1)*exp(2*pi*I*Rational(5,20)) + Rational(-143,1)*exp(2*pi*I*Rational(6,20)) + Rational(-234,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {'e': (Rational(-156,1)*exp(2*pi*I*Rational(2,5))), 'm': -4},
+                                {
+                                    'e': (Rational(-325,1) + Rational(104,1)*exp(2*pi*I*Rational(1,20)) + Rational(117,1)*exp(2*pi*I*Rational(2,20)) + Rational(-39,1)*exp(2*pi*I*Rational(3,20)) + Rational(-117,1)*exp(2*pi*I*Rational(4,20)) + Rational(-26,1)*exp(2*pi*I*Rational(5,20)) + Rational(325,1)*exp(2*pi*I*Rational(6,20)) + Rational(-78,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(182,1) + Rational(-832,1)*exp(2*pi*I*Rational(1,20)) + Rational(182,1)*exp(2*pi*I*Rational(2,20)) + Rational(624,1)*exp(2*pi*I*Rational(3,20)) + Rational(-182,1)*exp(2*pi*I*Rational(4,20)) + Rational(-416,1)*exp(2*pi*I*Rational(5,20)) + Rational(-182,1)*exp(2*pi*I*Rational(6,20)) + Rational(1248,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-1833,1) + Rational(468,1)*exp(2*pi*I*Rational(1,20)) + Rational(741,1)*exp(2*pi*I*Rational(2,20)) + Rational(-429,1)*exp(2*pi*I*Rational(3,20)) + Rational(-741,1)*exp(2*pi*I*Rational(4,20)) + Rational(390,1)*exp(2*pi*I*Rational(5,20)) + Rational(1833,1)*exp(2*pi*I*Rational(6,20)) + Rational(-858,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(312,1)*exp(2*pi*I*Rational(2,5))), 'm': 0},
+                                {
+                                    'e': (Rational(1833,1) + Rational(468,1)*exp(2*pi*I*Rational(1,20)) + Rational(-741,1)*exp(2*pi*I*Rational(2,20)) + Rational(-429,1)*exp(2*pi*I*Rational(3,20)) + Rational(741,1)*exp(2*pi*I*Rational(4,20)) + Rational(390,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1833,1)*exp(2*pi*I*Rational(6,20)) + Rational(-858,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(182,1) + Rational(832,1)*exp(2*pi*I*Rational(1,20)) + Rational(182,1)*exp(2*pi*I*Rational(2,20)) + Rational(-624,1)*exp(2*pi*I*Rational(3,20)) + Rational(-182,1)*exp(2*pi*I*Rational(4,20)) + Rational(416,1)*exp(2*pi*I*Rational(5,20)) + Rational(-182,1)*exp(2*pi*I*Rational(6,20)) + Rational(-1248,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(325,1) + Rational(104,1)*exp(2*pi*I*Rational(1,20)) + Rational(-117,1)*exp(2*pi*I*Rational(2,20)) + Rational(-39,1)*exp(2*pi*I*Rational(3,20)) + Rational(117,1)*exp(2*pi*I*Rational(4,20)) + Rational(-26,1)*exp(2*pi*I*Rational(5,20)) + Rational(-325,1)*exp(2*pi*I*Rational(6,20)) + Rational(-78,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {'e': (Rational(-156,1)*exp(2*pi*I*Rational(2,5))), 'm': 4},
+                                {
+                                    'e': (Rational(-143,1) + Rational(208,1)*exp(2*pi*I*Rational(1,20)) + Rational(39,1)*exp(2*pi*I*Rational(2,20)) + Rational(-117,1)*exp(2*pi*I*Rational(3,20)) + Rational(-39,1)*exp(2*pi*I*Rational(4,20)) + Rational(26,1)*exp(2*pi*I*Rational(5,20)) + Rational(143,1)*exp(2*pi*I*Rational(6,20)) + Rational(-234,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(10,1) + Rational(64,1)*exp(2*pi*I*Rational(1,20)) + Rational(10,1)*exp(2*pi*I*Rational(2,20)) + Rational(-48,1)*exp(2*pi*I*Rational(3,20)) + Rational(-10,1)*exp(2*pi*I*Rational(4,20)) + Rational(32,1)*exp(2*pi*I*Rational(5,20)) + Rational(-10,1)*exp(2*pi*I*Rational(6,20)) + Rational(-96,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(21,1) + Rational(-12,1)*exp(2*pi*I*Rational(1,20)) + Rational(-9,1)*exp(2*pi*I*Rational(2,20)) + Rational(9,1)*exp(2*pi*I*Rational(3,20)) + Rational(9,1)*exp(2*pi*I*Rational(4,20)) + Rational(-6,1)*exp(2*pi*I*Rational(5,20)) + Rational(-21,1)*exp(2*pi*I*Rational(6,20)) + Rational(18,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                }
+                            ],
+                            'mu': 4
+                        }
+                    ]
+                },
+                {
+                    'J': 7,
+                    'corepresentation': 'H',
+                    'dim': 5,
+                    'from': {'irrep': 'Hu', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(60,1) + Rational(75,1)*exp(2*pi*I*Rational(1,12)) + Rational(-30,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-202,1) + Rational(-124,1)*exp(2*pi*I*Rational(1,60)) + Rational(-68,1)*exp(2*pi*I*Rational(2,60)) + Rational(136,1)*exp(2*pi*I*Rational(4,60)) + Rational(-88,1)*exp(2*pi*I*Rational(5,60)) + Rational(136,1)*exp(2*pi*I*Rational(6,60)) + Rational(124,1)*exp(2*pi*I*Rational(7,60)) + Rational(68,1)*exp(2*pi*I*Rational(8,60)) + Rational(124,1)*exp(2*pi*I*Rational(9,60)) + Rational(-66,1)*exp(2*pi*I*Rational(10,60)) + Rational(124,1)*exp(2*pi*I*Rational(11,60)) + Rational(-124,1)*exp(2*pi*I*Rational(13,60)) + Rational(-136,1)*exp(2*pi*I*Rational(14,60)) + Rational(-124,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-88,1) + Rational(-132,1)*exp(2*pi*I*Rational(1,60)) + Rational(176,1)*exp(2*pi*I*Rational(4,60)) + Rational(245,1)*exp(2*pi*I*Rational(5,60)) + Rational(176,1)*exp(2*pi*I*Rational(6,60)) + Rational(220,1)*exp(2*pi*I*Rational(7,60)) + Rational(132,1)*exp(2*pi*I*Rational(9,60)) + Rational(180,1)*exp(2*pi*I*Rational(10,60)) + Rational(132,1)*exp(2*pi*I*Rational(11,60)) + Rational(-220,1)*exp(2*pi*I*Rational(13,60)) + Rational(-176,1)*exp(2*pi*I*Rational(14,60)) + Rational(-86,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(756,1) + Rational(-144,1)*exp(2*pi*I*Rational(1,60)) + Rational(-96,1)*exp(2*pi*I*Rational(2,60)) + Rational(192,1)*exp(2*pi*I*Rational(4,60)) + Rational(1272,1)*exp(2*pi*I*Rational(5,60)) + Rational(192,1)*exp(2*pi*I*Rational(6,60)) + Rational(144,1)*exp(2*pi*I*Rational(7,60)) + Rational(96,1)*exp(2*pi*I*Rational(8,60)) + Rational(144,1)*exp(2*pi*I*Rational(9,60)) + Rational(948,1)*exp(2*pi*I*Rational(10,60)) + Rational(144,1)*exp(2*pi*I*Rational(11,60)) + Rational(-144,1)*exp(2*pi*I*Rational(13,60)) + Rational(-192,1)*exp(2*pi*I*Rational(14,60)) + Rational(-144,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-572,1) + Rational(-1540,1)*exp(2*pi*I*Rational(1,60)) + Rational(-1232,1)*exp(2*pi*I*Rational(2,60)) + Rational(1232,1)*exp(2*pi*I*Rational(4,60)) + Rational(1287,1)*exp(2*pi*I*Rational(5,60)) + Rational(1232,1)*exp(2*pi*I*Rational(6,60)) + Rational(924,1)*exp(2*pi*I*Rational(7,60)) + Rational(1232,1)*exp(2*pi*I*Rational(8,60)) + Rational(1540,1)*exp(2*pi*I*Rational(9,60)) + Rational(616,1)*exp(2*pi*I*Rational(10,60)) + Rational(1540,1)*exp(2*pi*I*Rational(11,60)) + Rational(-924,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1232,1)*exp(2*pi*I*Rational(14,60)) + Rational(-1562,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(1562,1) + Rational(484,1)*exp(2*pi*I*Rational(1,60)) + Rational(308,1)*exp(2*pi*I*Rational(2,60)) + Rational(-616,1)*exp(2*pi*I*Rational(4,60)) + Rational(1408,1)*exp(2*pi*I*Rational(5,60)) + Rational(-616,1)*exp(2*pi*I*Rational(6,60)) + Rational(-484,1)*exp(2*pi*I*Rational(7,60)) + Rational(-308,1)*exp(2*pi*I*Rational(8,60)) + Rational(-484,1)*exp(2*pi*I*Rational(9,60)) + Rational(946,1)*exp(2*pi*I*Rational(10,60)) + Rational(-484,1)*exp(2*pi*I*Rational(11,60)) + Rational(484,1)*exp(2*pi*I*Rational(13,60)) + Rational(616,1)*exp(2*pi*I*Rational(14,60)) + Rational(484,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-528,1) + Rational(-792,1)*exp(2*pi*I*Rational(1,60)) + Rational(1056,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1815,1)*exp(2*pi*I*Rational(5,60)) + Rational(1056,1)*exp(2*pi*I*Rational(6,60)) + Rational(1320,1)*exp(2*pi*I*Rational(7,60)) + Rational(792,1)*exp(2*pi*I*Rational(9,60)) + Rational(-3300,1)*exp(2*pi*I*Rational(10,60)) + Rational(792,1)*exp(2*pi*I*Rational(11,60)) + Rational(-1320,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1056,1)*exp(2*pi*I*Rational(14,60)) + Rational(-2706,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-1320,1) + Rational(-2640,1)*exp(2*pi*I*Rational(1,12)) + Rational(-1320,1)*exp(2*pi*I*Rational(2,12))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(4356,1) + Rational(1320,1)*exp(2*pi*I*Rational(1,60)) + Rational(1056,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1056,1)*exp(2*pi*I*Rational(4,60)) + Rational(3729,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1056,1)*exp(2*pi*I*Rational(6,60)) + Rational(-792,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1056,1)*exp(2*pi*I*Rational(8,60)) + Rational(-1320,1)*exp(2*pi*I*Rational(9,60)) + Rational(-528,1)*exp(2*pi*I*Rational(10,60)) + Rational(-1320,1)*exp(2*pi*I*Rational(11,60)) + Rational(792,1)*exp(2*pi*I*Rational(13,60)) + Rational(1056,1)*exp(2*pi*I*Rational(14,60)) + Rational(-594,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-1430,1) + Rational(-308,1)*exp(2*pi*I*Rational(1,60)) + Rational(-220,1)*exp(2*pi*I*Rational(2,60)) + Rational(440,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1496,1)*exp(2*pi*I*Rational(5,60)) + Rational(440,1)*exp(2*pi*I*Rational(6,60)) + Rational(308,1)*exp(2*pi*I*Rational(7,60)) + Rational(220,1)*exp(2*pi*I*Rational(8,60)) + Rational(308,1)*exp(2*pi*I*Rational(9,60)) + Rational(-990,1)*exp(2*pi*I*Rational(10,60)) + Rational(308,1)*exp(2*pi*I*Rational(11,60)) + Rational(-308,1)*exp(2*pi*I*Rational(13,60)) + Rational(-440,1)*exp(2*pi*I*Rational(14,60)) + Rational(-308,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(616,1) + Rational(924,1)*exp(2*pi*I*Rational(1,60)) + Rational(-1232,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1265,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1232,1)*exp(2*pi*I*Rational(6,60)) + Rational(-1540,1)*exp(2*pi*I*Rational(7,60)) + Rational(-924,1)*exp(2*pi*I*Rational(9,60)) + Rational(-660,1)*exp(2*pi*I*Rational(10,60)) + Rational(-924,1)*exp(2*pi*I*Rational(11,60)) + Rational(1540,1)*exp(2*pi*I*Rational(13,60)) + Rational(1232,1)*exp(2*pi*I*Rational(14,60)) + Rational(902,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-1356,1) + Rational(144,1)*exp(2*pi*I*Rational(1,60)) + Rational(96,1)*exp(2*pi*I*Rational(2,60)) + Rational(-192,1)*exp(2*pi*I*Rational(4,60)) + Rational(-2472,1)*exp(2*pi*I*Rational(5,60)) + Rational(-192,1)*exp(2*pi*I*Rational(6,60)) + Rational(-144,1)*exp(2*pi*I*Rational(7,60)) + Rational(-96,1)*exp(2*pi*I*Rational(8,60)) + Rational(-144,1)*exp(2*pi*I*Rational(9,60)) + Rational(-1548,1)*exp(2*pi*I*Rational(10,60)) + Rational(-144,1)*exp(2*pi*I*Rational(11,60)) + Rational(144,1)*exp(2*pi*I*Rational(13,60)) + Rational(192,1)*exp(2*pi*I*Rational(14,60)) + Rational(144,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-4,1) + Rational(220,1)*exp(2*pi*I*Rational(1,60)) + Rational(176,1)*exp(2*pi*I*Rational(2,60)) + Rational(-176,1)*exp(2*pi*I*Rational(4,60)) + Rational(-291,1)*exp(2*pi*I*Rational(5,60)) + Rational(-176,1)*exp(2*pi*I*Rational(6,60)) + Rational(-132,1)*exp(2*pi*I*Rational(7,60)) + Rational(-176,1)*exp(2*pi*I*Rational(8,60)) + Rational(-220,1)*exp(2*pi*I*Rational(9,60)) + Rational(-88,1)*exp(2*pi*I*Rational(10,60)) + Rational(-220,1)*exp(2*pi*I*Rational(11,60)) + Rational(132,1)*exp(2*pi*I*Rational(13,60)) + Rational(176,1)*exp(2*pi*I*Rational(14,60)) + Rational(266,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(70,1) + Rational(-52,1)*exp(2*pi*I*Rational(1,60)) + Rational(-20,1)*exp(2*pi*I*Rational(2,60)) + Rational(40,1)*exp(2*pi*I*Rational(4,60)) + Rational(176,1)*exp(2*pi*I*Rational(5,60)) + Rational(40,1)*exp(2*pi*I*Rational(6,60)) + Rational(52,1)*exp(2*pi*I*Rational(7,60)) + Rational(20,1)*exp(2*pi*I*Rational(8,60)) + Rational(52,1)*exp(2*pi*I*Rational(9,60)) + Rational(110,1)*exp(2*pi*I*Rational(10,60)) + Rational(52,1)*exp(2*pi*I*Rational(11,60)) + Rational(-52,1)*exp(2*pi*I*Rational(13,60)) + Rational(-40,1)*exp(2*pi*I*Rational(14,60)) + Rational(-52,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(-45,1)*exp(2*pi*I*Rational(1,12)) + Rational(-60,1)*exp(2*pi*I*Rational(2,12)) + Rational(-30,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 7
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(15,1)*exp(2*pi*I*Rational(1,12)) + Rational(-15,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(44,1) + Rational(8,1)*exp(2*pi*I*Rational(1,60)) + Rational(44,1)*exp(2*pi*I*Rational(2,60)) + Rational(-44,1)*exp(2*pi*I*Rational(4,60)) + Rational(-52,1)*exp(2*pi*I*Rational(5,60)) + Rational(-44,1)*exp(2*pi*I*Rational(6,60)) + Rational(-4,1)*exp(2*pi*I*Rational(7,60)) + Rational(-44,1)*exp(2*pi*I*Rational(8,60)) + Rational(-8,1)*exp(2*pi*I*Rational(9,60)) + Rational(-22,1)*exp(2*pi*I*Rational(10,60)) + Rational(-8,1)*exp(2*pi*I*Rational(11,60)) + Rational(4,1)*exp(2*pi*I*Rational(13,60)) + Rational(44,1)*exp(2*pi*I*Rational(14,60)) + Rational(-44,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-23,1)*exp(2*pi*I*Rational(5,60)) + Rational(44,1)*exp(2*pi*I*Rational(7,60)) + Rational(-44,1)*exp(2*pi*I*Rational(13,60)) + Rational(23,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-96,1)*exp(2*pi*I*Rational(1,60)) + Rational(-176,1)*exp(2*pi*I*Rational(5,60)) + Rational(48,1)*exp(2*pi*I*Rational(7,60)) + Rational(96,1)*exp(2*pi*I*Rational(9,60)) + Rational(300,1)*exp(2*pi*I*Rational(10,60)) + Rational(96,1)*exp(2*pi*I*Rational(11,60)) + Rational(-48,1)*exp(2*pi*I*Rational(13,60)) + Rational(-272,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(11,1)*exp(2*pi*I*Rational(5,60)) + Rational(-308,1)*exp(2*pi*I*Rational(7,60)) + Rational(308,1)*exp(2*pi*I*Rational(13,60)) + Rational(-11,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-44,1) + Rational(-88,1)*exp(2*pi*I*Rational(1,60)) + Rational(-44,1)*exp(2*pi*I*Rational(2,60)) + Rational(44,1)*exp(2*pi*I*Rational(4,60)) + Rational(572,1)*exp(2*pi*I*Rational(5,60)) + Rational(44,1)*exp(2*pi*I*Rational(6,60)) + Rational(44,1)*exp(2*pi*I*Rational(7,60)) + Rational(44,1)*exp(2*pi*I*Rational(8,60)) + Rational(88,1)*exp(2*pi*I*Rational(9,60)) + Rational(22,1)*exp(2*pi*I*Rational(10,60)) + Rational(88,1)*exp(2*pi*I*Rational(11,60)) + Rational(-44,1)*exp(2*pi*I*Rational(13,60)) + Rational(-44,1)*exp(2*pi*I*Rational(14,60)) + Rational(484,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(957,1)*exp(2*pi*I*Rational(5,60)) + Rational(264,1)*exp(2*pi*I*Rational(7,60)) + Rational(-264,1)*exp(2*pi*I*Rational(13,60)) + Rational(-957,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(1320,1) + Rational(1320,1)*exp(2*pi*I*Rational(1,3))), 'm': 0},
+                                {
+                                    'e': (Rational(957,1)*exp(2*pi*I*Rational(5,60)) + Rational(264,1)*exp(2*pi*I*Rational(7,60)) + Rational(-264,1)*exp(2*pi*I*Rational(13,60)) + Rational(-957,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-44,1) + Rational(88,1)*exp(2*pi*I*Rational(1,60)) + Rational(-44,1)*exp(2*pi*I*Rational(2,60)) + Rational(44,1)*exp(2*pi*I*Rational(4,60)) + Rational(-572,1)*exp(2*pi*I*Rational(5,60)) + Rational(44,1)*exp(2*pi*I*Rational(6,60)) + Rational(-44,1)*exp(2*pi*I*Rational(7,60)) + Rational(44,1)*exp(2*pi*I*Rational(8,60)) + Rational(-88,1)*exp(2*pi*I*Rational(9,60)) + Rational(22,1)*exp(2*pi*I*Rational(10,60)) + Rational(-88,1)*exp(2*pi*I*Rational(11,60)) + Rational(44,1)*exp(2*pi*I*Rational(13,60)) + Rational(-44,1)*exp(2*pi*I*Rational(14,60)) + Rational(-484,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(11,1)*exp(2*pi*I*Rational(5,60)) + Rational(-308,1)*exp(2*pi*I*Rational(7,60)) + Rational(308,1)*exp(2*pi*I*Rational(13,60)) + Rational(-11,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(96,1)*exp(2*pi*I*Rational(1,60)) + Rational(176,1)*exp(2*pi*I*Rational(5,60)) + Rational(-48,1)*exp(2*pi*I*Rational(7,60)) + Rational(-96,1)*exp(2*pi*I*Rational(9,60)) + Rational(300,1)*exp(2*pi*I*Rational(10,60)) + Rational(-96,1)*exp(2*pi*I*Rational(11,60)) + Rational(48,1)*exp(2*pi*I*Rational(13,60)) + Rational(272,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-23,1)*exp(2*pi*I*Rational(5,60)) + Rational(44,1)*exp(2*pi*I*Rational(7,60)) + Rational(-44,1)*exp(2*pi*I*Rational(13,60)) + Rational(23,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(44,1) + Rational(-8,1)*exp(2*pi*I*Rational(1,60)) + Rational(44,1)*exp(2*pi*I*Rational(2,60)) + Rational(-44,1)*exp(2*pi*I*Rational(4,60)) + Rational(52,1)*exp(2*pi*I*Rational(5,60)) + Rational(-44,1)*exp(2*pi*I*Rational(6,60)) + Rational(4,1)*exp(2*pi*I*Rational(7,60)) + Rational(-44,1)*exp(2*pi*I*Rational(8,60)) + Rational(8,1)*exp(2*pi*I*Rational(9,60)) + Rational(-22,1)*exp(2*pi*I*Rational(10,60)) + Rational(8,1)*exp(2*pi*I*Rational(11,60)) + Rational(-4,1)*exp(2*pi*I*Rational(13,60)) + Rational(44,1)*exp(2*pi*I*Rational(14,60)) + Rational(44,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(15,1)*exp(2*pi*I*Rational(1,12)) + Rational(-15,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 7
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(3,1) + Rational(-6,1)*exp(2*pi*I*Rational(3,20)) + Rational(6,1)*exp(2*pi*I*Rational(4,20)) + Rational(3,1)*exp(2*pi*I*Rational(5,20)) + Rational(-6,1)*exp(2*pi*I*Rational(6,20)) + Rational(-6,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {'e': (Rational(22,1)*exp(2*pi*I*Rational(1,4))), 'm': -6},
+                                {
+                                    'e': (Rational(13,1) + Rational(-18,1)*exp(2*pi*I*Rational(3,20)) + Rational(-18,1)*exp(2*pi*I*Rational(4,20)) + Rational(-13,1)*exp(2*pi*I*Rational(5,20)) + Rational(18,1)*exp(2*pi*I*Rational(6,20)) + Rational(-18,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-120,1)*exp(2*pi*I*Rational(3,20)) + Rational(60,1)*exp(2*pi*I*Rational(5,20)) + Rational(-120,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-121,1) + Rational(-66,1)*exp(2*pi*I*Rational(3,20)) + Rational(66,1)*exp(2*pi*I*Rational(4,20)) + Rational(-121,1)*exp(2*pi*I*Rational(5,20)) + Rational(-66,1)*exp(2*pi*I*Rational(6,20)) + Rational(-66,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {'e': (Rational(-22,1)*exp(2*pi*I*Rational(1,4))), 'm': -2},
+                                {
+                                    'e': (Rational(297,1) + Rational(330,1)*exp(2*pi*I*Rational(3,20)) + Rational(330,1)*exp(2*pi*I*Rational(4,20)) + Rational(-297,1)*exp(2*pi*I*Rational(5,20)) + Rational(-330,1)*exp(2*pi*I*Rational(6,20)) + Rational(330,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-528,1)*exp(2*pi*I*Rational(3,20)) + Rational(264,1)*exp(2*pi*I*Rational(5,20)) + Rational(-528,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(297,1) + Rational(-330,1)*exp(2*pi*I*Rational(3,20)) + Rational(330,1)*exp(2*pi*I*Rational(4,20)) + Rational(297,1)*exp(2*pi*I*Rational(5,20)) + Rational(-330,1)*exp(2*pi*I*Rational(6,20)) + Rational(-330,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {'e': (Rational(-22,1)*exp(2*pi*I*Rational(1,4))), 'm': 2},
+                                {
+                                    'e': (Rational(-121,1) + Rational(66,1)*exp(2*pi*I*Rational(3,20)) + Rational(66,1)*exp(2*pi*I*Rational(4,20)) + Rational(121,1)*exp(2*pi*I*Rational(5,20)) + Rational(-66,1)*exp(2*pi*I*Rational(6,20)) + Rational(66,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-120,1)*exp(2*pi*I*Rational(3,20)) + Rational(60,1)*exp(2*pi*I*Rational(5,20)) + Rational(-120,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(13,1) + Rational(18,1)*exp(2*pi*I*Rational(3,20)) + Rational(-18,1)*exp(2*pi*I*Rational(4,20)) + Rational(13,1)*exp(2*pi*I*Rational(5,20)) + Rational(18,1)*exp(2*pi*I*Rational(6,20)) + Rational(18,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {'e': (Rational(22,1)*exp(2*pi*I*Rational(1,4))), 'm': 6},
+                                {
+                                    'e': (Rational(3,1) + Rational(6,1)*exp(2*pi*I*Rational(3,20)) + Rational(6,1)*exp(2*pi*I*Rational(4,20)) + Rational(-3,1)*exp(2*pi*I*Rational(5,20)) + Rational(-6,1)*exp(2*pi*I*Rational(6,20)) + Rational(6,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                }
+                            ],
+                            'mu': 3
+                        },
+                        {
+                            'components': [
+                                {'e': (Rational(15,1)*exp(2*pi*I*Rational(1,12))), 'm': -7},
+                                {
+                                    'e': (Rational(22,1) + Rational(-4,1)*exp(2*pi*I*Rational(1,60)) + Rational(44,1)*exp(2*pi*I*Rational(2,60)) + Rational(-52,1)*exp(2*pi*I*Rational(5,60)) + Rational(-4,1)*exp(2*pi*I*Rational(7,60)) + Rational(-44,1)*exp(2*pi*I*Rational(8,60)) + Rational(4,1)*exp(2*pi*I*Rational(9,60)) + Rational(-22,1)*exp(2*pi*I*Rational(10,60)) + Rational(4,1)*exp(2*pi*I*Rational(11,60)) + Rational(4,1)*exp(2*pi*I*Rational(13,60)) + Rational(100,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-44,1)*exp(2*pi*I*Rational(1,60)) + Rational(-23,1)*exp(2*pi*I*Rational(5,60)) + Rational(44,1)*exp(2*pi*I*Rational(7,60)) + Rational(44,1)*exp(2*pi*I*Rational(9,60)) + Rational(44,1)*exp(2*pi*I*Rational(11,60)) + Rational(-44,1)*exp(2*pi*I*Rational(13,60)) + Rational(-44,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-300,1) + Rational(48,1)*exp(2*pi*I*Rational(1,60)) + Rational(-176,1)*exp(2*pi*I*Rational(5,60)) + Rational(48,1)*exp(2*pi*I*Rational(7,60)) + Rational(-48,1)*exp(2*pi*I*Rational(9,60)) + Rational(300,1)*exp(2*pi*I*Rational(10,60)) + Rational(-48,1)*exp(2*pi*I*Rational(11,60)) + Rational(-48,1)*exp(2*pi*I*Rational(13,60)) + Rational(400,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(308,1)*exp(2*pi*I*Rational(1,60)) + Rational(11,1)*exp(2*pi*I*Rational(5,60)) + Rational(-308,1)*exp(2*pi*I*Rational(7,60)) + Rational(-308,1)*exp(2*pi*I*Rational(9,60)) + Rational(-308,1)*exp(2*pi*I*Rational(11,60)) + Rational(308,1)*exp(2*pi*I*Rational(13,60)) + Rational(308,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-22,1) + Rational(44,1)*exp(2*pi*I*Rational(1,60)) + Rational(-44,1)*exp(2*pi*I*Rational(2,60)) + Rational(572,1)*exp(2*pi*I*Rational(5,60)) + Rational(44,1)*exp(2*pi*I*Rational(7,60)) + Rational(44,1)*exp(2*pi*I*Rational(8,60)) + Rational(-44,1)*exp(2*pi*I*Rational(9,60)) + Rational(22,1)*exp(2*pi*I*Rational(10,60)) + Rational(-44,1)*exp(2*pi*I*Rational(11,60)) + Rational(-44,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1100,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-264,1)*exp(2*pi*I*Rational(1,60)) + Rational(957,1)*exp(2*pi*I*Rational(5,60)) + Rational(264,1)*exp(2*pi*I*Rational(7,60)) + Rational(264,1)*exp(2*pi*I*Rational(9,60)) + Rational(264,1)*exp(2*pi*I*Rational(11,60)) + Rational(-264,1)*exp(2*pi*I*Rational(13,60)) + Rational(-264,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(1320,1)*exp(2*pi*I*Rational(1,3))), 'm': 0},
+                                {
+                                    'e': (Rational(-264,1)*exp(2*pi*I*Rational(1,60)) + Rational(957,1)*exp(2*pi*I*Rational(5,60)) + Rational(264,1)*exp(2*pi*I*Rational(7,60)) + Rational(264,1)*exp(2*pi*I*Rational(9,60)) + Rational(264,1)*exp(2*pi*I*Rational(11,60)) + Rational(-264,1)*exp(2*pi*I*Rational(13,60)) + Rational(-264,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-22,1) + Rational(-44,1)*exp(2*pi*I*Rational(1,60)) + Rational(-44,1)*exp(2*pi*I*Rational(2,60)) + Rational(-572,1)*exp(2*pi*I*Rational(5,60)) + Rational(-44,1)*exp(2*pi*I*Rational(7,60)) + Rational(44,1)*exp(2*pi*I*Rational(8,60)) + Rational(44,1)*exp(2*pi*I*Rational(9,60)) + Rational(22,1)*exp(2*pi*I*Rational(10,60)) + Rational(44,1)*exp(2*pi*I*Rational(11,60)) + Rational(44,1)*exp(2*pi*I*Rational(13,60)) + Rational(1100,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(308,1)*exp(2*pi*I*Rational(1,60)) + Rational(11,1)*exp(2*pi*I*Rational(5,60)) + Rational(-308,1)*exp(2*pi*I*Rational(7,60)) + Rational(-308,1)*exp(2*pi*I*Rational(9,60)) + Rational(-308,1)*exp(2*pi*I*Rational(11,60)) + Rational(308,1)*exp(2*pi*I*Rational(13,60)) + Rational(308,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-300,1) + Rational(-48,1)*exp(2*pi*I*Rational(1,60)) + Rational(176,1)*exp(2*pi*I*Rational(5,60)) + Rational(-48,1)*exp(2*pi*I*Rational(7,60)) + Rational(48,1)*exp(2*pi*I*Rational(9,60)) + Rational(300,1)*exp(2*pi*I*Rational(10,60)) + Rational(48,1)*exp(2*pi*I*Rational(11,60)) + Rational(48,1)*exp(2*pi*I*Rational(13,60)) + Rational(-400,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-44,1)*exp(2*pi*I*Rational(1,60)) + Rational(-23,1)*exp(2*pi*I*Rational(5,60)) + Rational(44,1)*exp(2*pi*I*Rational(7,60)) + Rational(44,1)*exp(2*pi*I*Rational(9,60)) + Rational(44,1)*exp(2*pi*I*Rational(11,60)) + Rational(-44,1)*exp(2*pi*I*Rational(13,60)) + Rational(-44,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(22,1) + Rational(4,1)*exp(2*pi*I*Rational(1,60)) + Rational(44,1)*exp(2*pi*I*Rational(2,60)) + Rational(52,1)*exp(2*pi*I*Rational(5,60)) + Rational(4,1)*exp(2*pi*I*Rational(7,60)) + Rational(-44,1)*exp(2*pi*I*Rational(8,60)) + Rational(-4,1)*exp(2*pi*I*Rational(9,60)) + Rational(-22,1)*exp(2*pi*I*Rational(10,60)) + Rational(-4,1)*exp(2*pi*I*Rational(11,60)) + Rational(-4,1)*exp(2*pi*I*Rational(13,60)) + Rational(-100,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {'e': (Rational(15,1)*exp(2*pi*I*Rational(1,12))), 'm': 7}
+                            ],
+                            'mu': 4
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-60,1) + Rational(-45,1)*exp(2*pi*I*Rational(1,12)) + Rational(60,1)*exp(2*pi*I*Rational(2,12)) + Rational(75,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-200,1) + Rational(-20,1)*exp(2*pi*I*Rational(2,60)) + Rational(-20,1)*exp(2*pi*I*Rational(4,60)) + Rational(-176,1)*exp(2*pi*I*Rational(5,60)) + Rational(-20,1)*exp(2*pi*I*Rational(6,60)) + Rational(-52,1)*exp(2*pi*I*Rational(7,60)) + Rational(20,1)*exp(2*pi*I*Rational(8,60)) + Rational(110,1)*exp(2*pi*I*Rational(10,60)) + Rational(52,1)*exp(2*pi*I*Rational(13,60)) + Rational(20,1)*exp(2*pi*I*Rational(14,60)) + Rational(176,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-268,1) + Rational(-88,1)*exp(2*pi*I*Rational(1,60)) + Rational(-176,1)*exp(2*pi*I*Rational(2,60)) + Rational(-291,1)*exp(2*pi*I*Rational(5,60)) + Rational(-132,1)*exp(2*pi*I*Rational(7,60)) + Rational(176,1)*exp(2*pi*I*Rational(8,60)) + Rational(88,1)*exp(2*pi*I*Rational(9,60)) + Rational(88,1)*exp(2*pi*I*Rational(10,60)) + Rational(88,1)*exp(2*pi*I*Rational(11,60)) + Rational(132,1)*exp(2*pi*I*Rational(13,60)) + Rational(157,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(3000,1) + Rational(96,1)*exp(2*pi*I*Rational(2,60)) + Rational(96,1)*exp(2*pi*I*Rational(4,60)) + Rational(2472,1)*exp(2*pi*I*Rational(5,60)) + Rational(96,1)*exp(2*pi*I*Rational(6,60)) + Rational(144,1)*exp(2*pi*I*Rational(7,60)) + Rational(-96,1)*exp(2*pi*I*Rational(8,60)) + Rational(-1548,1)*exp(2*pi*I*Rational(10,60)) + Rational(-144,1)*exp(2*pi*I*Rational(13,60)) + Rational(-96,1)*exp(2*pi*I*Rational(14,60)) + Rational(-2472,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-44,1) + Rational(616,1)*exp(2*pi*I*Rational(1,60)) + Rational(-1232,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1265,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1232,1)*exp(2*pi*I*Rational(6,60)) + Rational(-1540,1)*exp(2*pi*I*Rational(7,60)) + Rational(-616,1)*exp(2*pi*I*Rational(9,60)) + Rational(660,1)*exp(2*pi*I*Rational(10,60)) + Rational(-616,1)*exp(2*pi*I*Rational(11,60)) + Rational(1540,1)*exp(2*pi*I*Rational(13,60)) + Rational(1232,1)*exp(2*pi*I*Rational(14,60)) + Rational(1903,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(2200,1) + Rational(-220,1)*exp(2*pi*I*Rational(2,60)) + Rational(-220,1)*exp(2*pi*I*Rational(4,60)) + Rational(1496,1)*exp(2*pi*I*Rational(5,60)) + Rational(-220,1)*exp(2*pi*I*Rational(6,60)) + Rational(-308,1)*exp(2*pi*I*Rational(7,60)) + Rational(220,1)*exp(2*pi*I*Rational(8,60)) + Rational(-990,1)*exp(2*pi*I*Rational(10,60)) + Rational(308,1)*exp(2*pi*I*Rational(13,60)) + Rational(220,1)*exp(2*pi*I*Rational(14,60)) + Rational(-1496,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(2772,1) + Rational(-528,1)*exp(2*pi*I*Rational(1,60)) + Rational(-1056,1)*exp(2*pi*I*Rational(2,60)) + Rational(3729,1)*exp(2*pi*I*Rational(5,60)) + Rational(-792,1)*exp(2*pi*I*Rational(7,60)) + Rational(1056,1)*exp(2*pi*I*Rational(8,60)) + Rational(528,1)*exp(2*pi*I*Rational(9,60)) + Rational(528,1)*exp(2*pi*I*Rational(10,60)) + Rational(528,1)*exp(2*pi*I*Rational(11,60)) + Rational(792,1)*exp(2*pi*I*Rational(13,60)) + Rational(-2343,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(2640,1) + Rational(2640,1)*exp(2*pi*I*Rational(1,12)) + Rational(-1320,1)*exp(2*pi*I*Rational(2,12)) + Rational(-2640,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-3828,1) + Rational(-528,1)*exp(2*pi*I*Rational(1,60)) + Rational(1056,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1815,1)*exp(2*pi*I*Rational(5,60)) + Rational(1056,1)*exp(2*pi*I*Rational(6,60)) + Rational(1320,1)*exp(2*pi*I*Rational(7,60)) + Rational(528,1)*exp(2*pi*I*Rational(9,60)) + Rational(3300,1)*exp(2*pi*I*Rational(10,60)) + Rational(528,1)*exp(2*pi*I*Rational(11,60)) + Rational(-1320,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1056,1)*exp(2*pi*I*Rational(14,60)) + Rational(3201,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-2200,1) + Rational(308,1)*exp(2*pi*I*Rational(2,60)) + Rational(308,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1408,1)*exp(2*pi*I*Rational(5,60)) + Rational(308,1)*exp(2*pi*I*Rational(6,60)) + Rational(484,1)*exp(2*pi*I*Rational(7,60)) + Rational(-308,1)*exp(2*pi*I*Rational(8,60)) + Rational(946,1)*exp(2*pi*I*Rational(10,60)) + Rational(-484,1)*exp(2*pi*I*Rational(13,60)) + Rational(-308,1)*exp(2*pi*I*Rational(14,60)) + Rational(1408,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(1276,1) + Rational(616,1)*exp(2*pi*I*Rational(1,60)) + Rational(1232,1)*exp(2*pi*I*Rational(2,60)) + Rational(1287,1)*exp(2*pi*I*Rational(5,60)) + Rational(924,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1232,1)*exp(2*pi*I*Rational(8,60)) + Rational(-616,1)*exp(2*pi*I*Rational(9,60)) + Rational(-616,1)*exp(2*pi*I*Rational(10,60)) + Rational(-616,1)*exp(2*pi*I*Rational(11,60)) + Rational(-924,1)*exp(2*pi*I*Rational(13,60)) + Rational(-649,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-1800,1) + Rational(-96,1)*exp(2*pi*I*Rational(2,60)) + Rational(-96,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1272,1)*exp(2*pi*I*Rational(5,60)) + Rational(-96,1)*exp(2*pi*I*Rational(6,60)) + Rational(-144,1)*exp(2*pi*I*Rational(7,60)) + Rational(96,1)*exp(2*pi*I*Rational(8,60)) + Rational(948,1)*exp(2*pi*I*Rational(10,60)) + Rational(144,1)*exp(2*pi*I*Rational(13,60)) + Rational(96,1)*exp(2*pi*I*Rational(14,60)) + Rational(1272,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(92,1) + Rational(-88,1)*exp(2*pi*I*Rational(1,60)) + Rational(176,1)*exp(2*pi*I*Rational(4,60)) + Rational(245,1)*exp(2*pi*I*Rational(5,60)) + Rational(176,1)*exp(2*pi*I*Rational(6,60)) + Rational(220,1)*exp(2*pi*I*Rational(7,60)) + Rational(88,1)*exp(2*pi*I*Rational(9,60)) + Rational(-180,1)*exp(2*pi*I*Rational(10,60)) + Rational(88,1)*exp(2*pi*I*Rational(11,60)) + Rational(-220,1)*exp(2*pi*I*Rational(13,60)) + Rational(-176,1)*exp(2*pi*I*Rational(14,60)) + Rational(-379,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(200,1) + Rational(-68,1)*exp(2*pi*I*Rational(2,60)) + Rational(-68,1)*exp(2*pi*I*Rational(4,60)) + Rational(88,1)*exp(2*pi*I*Rational(5,60)) + Rational(-68,1)*exp(2*pi*I*Rational(6,60)) + Rational(-124,1)*exp(2*pi*I*Rational(7,60)) + Rational(68,1)*exp(2*pi*I*Rational(8,60)) + Rational(-66,1)*exp(2*pi*I*Rational(10,60)) + Rational(124,1)*exp(2*pi*I*Rational(13,60)) + Rational(68,1)*exp(2*pi*I*Rational(14,60)) + Rational(-88,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(60,1) + Rational(75,1)*exp(2*pi*I*Rational(1,12)) + Rational(-45,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 7
+                                }
+                            ],
+                            'mu': 5
+                        }
+                    ]
+                },
+                {
+                    'J': 8,
+                    'corepresentation': 'T2',
+                    'dim': 3,
+                    'from': {'irrep': 'T2g', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(20,1)*exp(2*pi*I*Rational(3,20)) + Rational(9,1)*exp(2*pi*I*Rational(5,20)) + Rational(20,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-216,1)*exp(2*pi*I*Rational(3,20)) + Rational(-117,1)*exp(2*pi*I*Rational(5,20)) + Rational(-216,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {'e': (Rational(-39,1)*exp(2*pi*I*Rational(1,4))), 'm': -3},
+                                {
+                                    'e': (Rational(-572,1)*exp(2*pi*I*Rational(3,20)) + Rational(-429,1)*exp(2*pi*I*Rational(5,20)) + Rational(-572,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-572,1)*exp(2*pi*I*Rational(3,20)) + Rational(-429,1)*exp(2*pi*I*Rational(5,20)) + Rational(-572,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {'e': (Rational(-39,1)*exp(2*pi*I*Rational(1,4))), 'm': 3},
+                                {
+                                    'e': (Rational(-216,1)*exp(2*pi*I*Rational(3,20)) + Rational(-117,1)*exp(2*pi*I*Rational(5,20)) + Rational(-216,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(20,1)*exp(2*pi*I*Rational(3,20)) + Rational(9,1)*exp(2*pi*I*Rational(5,20)) + Rational(20,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(7,1) + Rational(24,1)*exp(2*pi*I*Rational(2,5)) + Rational(24,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(135,1) + Rational(180,1)*exp(2*pi*I*Rational(2,5)) + Rational(180,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-117,1) + Rational(156,1)*exp(2*pi*I*Rational(2,5)) + Rational(156,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -3
+                                },
+                                {'e': Rational(715,1), 'm': -1},
+                                {'e': Rational(-715,1), 'm': 1},
+                                {
+                                    'e': (Rational(117,1) + Rational(-156,1)*exp(2*pi*I*Rational(2,5)) + Rational(-156,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-135,1) + Rational(-180,1)*exp(2*pi*I*Rational(2,5)) + Rational(-180,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-7,1) + Rational(-24,1)*exp(2*pi*I*Rational(2,5)) + Rational(-24,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 7
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(6,1)*exp(2*pi*I*Rational(3,20)) + Rational(-3,1)*exp(2*pi*I*Rational(5,20)) + Rational(6,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -8
+                                },
+                                {'e': (Rational(-30,1)*exp(2*pi*I*Rational(1,4))), 'm': -6},
+                                {
+                                    'e': (Rational(52,1)*exp(2*pi*I*Rational(3,20)) + Rational(-26,1)*exp(2*pi*I*Rational(5,20)) + Rational(52,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {'e': (Rational(858,1)*exp(2*pi*I*Rational(1,4))), 'm': -2},
+                                {'e': (Rational(-858,1)*exp(2*pi*I*Rational(1,4))), 'm': 2},
+                                {
+                                    'e': (Rational(-52,1)*exp(2*pi*I*Rational(3,20)) + Rational(26,1)*exp(2*pi*I*Rational(5,20)) + Rational(-52,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {'e': (Rational(30,1)*exp(2*pi*I*Rational(1,4))), 'm': 6},
+                                {
+                                    'e': (Rational(-6,1)*exp(2*pi*I*Rational(3,20)) + Rational(3,1)*exp(2*pi*I*Rational(5,20)) + Rational(-6,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 8
+                                }
+                            ],
+                            'mu': 3
+                        }
+                    ]
+                },
+                {
+                    'J': 8,
+                    'corepresentation': 'G',
+                    'dim': 4,
+                    'from': {'irrep': 'Gg', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-2,1) + Rational(8,1)*exp(2*pi*I*Rational(1,20)) + Rational(1,1)*exp(2*pi*I*Rational(2,20)) + Rational(4,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2,1)*exp(2*pi*I*Rational(4,20)) + Rational(4,1)*exp(2*pi*I*Rational(5,20)) + Rational(-2,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(36,1) + Rational(28,1)*exp(2*pi*I*Rational(1,20)) + Rational(26,1)*exp(2*pi*I*Rational(2,20)) + Rational(16,1)*exp(2*pi*I*Rational(3,20)) + Rational(36,1)*exp(2*pi*I*Rational(4,20)) + Rational(12,1)*exp(2*pi*I*Rational(5,20)) + Rational(-6,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {'e': (Rational(30,1)*exp(2*pi*I*Rational(3,5))), 'm': -6},
+                                {
+                                    'e': (Rational(-28,1) + Rational(-252,1)*exp(2*pi*I*Rational(1,20)) + Rational(14,1)*exp(2*pi*I*Rational(2,20)) + Rational(-56,1)*exp(2*pi*I*Rational(3,20)) + Rational(-28,1)*exp(2*pi*I*Rational(4,20)) + Rational(-196,1)*exp(2*pi*I*Rational(5,20)) + Rational(98,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-252,1) + Rational(224,1)*exp(2*pi*I*Rational(1,20)) + Rational(126,1)*exp(2*pi*I*Rational(2,20)) + Rational(112,1)*exp(2*pi*I*Rational(3,20)) + Rational(-252,1)*exp(2*pi*I*Rational(4,20)) + Rational(112,1)*exp(2*pi*I*Rational(5,20)) + Rational(-56,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-420,1) + Rational(-252,1)*exp(2*pi*I*Rational(1,20)) + Rational(-294,1)*exp(2*pi*I*Rational(2,20)) + Rational(-168,1)*exp(2*pi*I*Rational(3,20)) + Rational(-420,1)*exp(2*pi*I*Rational(4,20)) + Rational(-84,1)*exp(2*pi*I*Rational(5,20)) + Rational(42,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {'e': (Rational(-154,1)*exp(2*pi*I*Rational(3,5))), 'm': -2},
+                                {
+                                    'e': (Rational(924,1) + Rational(-484,1)*exp(2*pi*I*Rational(1,20)) + Rational(638,1)*exp(2*pi*I*Rational(2,20)) + Rational(-352,1)*exp(2*pi*I*Rational(3,20)) + Rational(924,1)*exp(2*pi*I*Rational(4,20)) + Rational(-132,1)*exp(2*pi*I*Rational(5,20)) + Rational(66,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(1584,1)*exp(2*pi*I*Rational(1,20)) + Rational(792,1)*exp(2*pi*I*Rational(3,20)) + Rational(792,1)*exp(2*pi*I*Rational(5,20)) + Rational(-396,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(924,1) + Rational(484,1)*exp(2*pi*I*Rational(1,20)) + Rational(638,1)*exp(2*pi*I*Rational(2,20)) + Rational(352,1)*exp(2*pi*I*Rational(3,20)) + Rational(924,1)*exp(2*pi*I*Rational(4,20)) + Rational(132,1)*exp(2*pi*I*Rational(5,20)) + Rational(-66,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {'e': (Rational(154,1)*exp(2*pi*I*Rational(3,5))), 'm': 2},
+                                {
+                                    'e': (Rational(-420,1) + Rational(252,1)*exp(2*pi*I*Rational(1,20)) + Rational(-294,1)*exp(2*pi*I*Rational(2,20)) + Rational(168,1)*exp(2*pi*I*Rational(3,20)) + Rational(-420,1)*exp(2*pi*I*Rational(4,20)) + Rational(84,1)*exp(2*pi*I*Rational(5,20)) + Rational(-42,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(252,1) + Rational(224,1)*exp(2*pi*I*Rational(1,20)) + Rational(-126,1)*exp(2*pi*I*Rational(2,20)) + Rational(112,1)*exp(2*pi*I*Rational(3,20)) + Rational(252,1)*exp(2*pi*I*Rational(4,20)) + Rational(112,1)*exp(2*pi*I*Rational(5,20)) + Rational(-56,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-28,1) + Rational(252,1)*exp(2*pi*I*Rational(1,20)) + Rational(14,1)*exp(2*pi*I*Rational(2,20)) + Rational(56,1)*exp(2*pi*I*Rational(3,20)) + Rational(-28,1)*exp(2*pi*I*Rational(4,20)) + Rational(196,1)*exp(2*pi*I*Rational(5,20)) + Rational(-98,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {'e': (Rational(-30,1)*exp(2*pi*I*Rational(3,5))), 'm': 6},
+                                {
+                                    'e': (Rational(36,1) + Rational(-28,1)*exp(2*pi*I*Rational(1,20)) + Rational(26,1)*exp(2*pi*I*Rational(2,20)) + Rational(-16,1)*exp(2*pi*I*Rational(3,20)) + Rational(36,1)*exp(2*pi*I*Rational(4,20)) + Rational(-12,1)*exp(2*pi*I*Rational(5,20)) + Rational(6,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(2,1) + Rational(8,1)*exp(2*pi*I*Rational(1,20)) + Rational(-1,1)*exp(2*pi*I*Rational(2,20)) + Rational(4,1)*exp(2*pi*I*Rational(3,20)) + Rational(2,1)*exp(2*pi*I*Rational(4,20)) + Rational(4,1)*exp(2*pi*I*Rational(5,20)) + Rational(-2,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 8
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-6,1)*exp(2*pi*I*Rational(1,20)) + Rational(2,1)*exp(2*pi*I*Rational(2,20)) + Rational(2,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1,1)*exp(2*pi*I*Rational(4,20)) + Rational(2,1)*exp(2*pi*I*Rational(5,20)) + Rational(2,1)*exp(2*pi*I*Rational(6,20)) + Rational(-6,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(26,1)*exp(2*pi*I*Rational(1,20)) + Rational(-28,1)*exp(2*pi*I*Rational(2,20)) + Rational(-10,1)*exp(2*pi*I*Rational(3,20)) + Rational(50,1)*exp(2*pi*I*Rational(4,20)) + Rational(-10,1)*exp(2*pi*I*Rational(5,20)) + Rational(-28,1)*exp(2*pi*I*Rational(6,20)) + Rational(26,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {'e': (Rational(30,1)*exp(2*pi*I*Rational(1,5))), 'm': -6},
+                                {
+                                    'e': (Rational(-14,1)*exp(2*pi*I*Rational(1,20)) + Rational(-252,1)*exp(2*pi*I*Rational(2,20)) + Rational(-42,1)*exp(2*pi*I*Rational(3,20)) + Rational(406,1)*exp(2*pi*I*Rational(4,20)) + Rational(-42,1)*exp(2*pi*I*Rational(5,20)) + Rational(-252,1)*exp(2*pi*I*Rational(6,20)) + Rational(-14,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-168,1)*exp(2*pi*I*Rational(1,20)) + Rational(252,1)*exp(2*pi*I*Rational(2,20)) + Rational(56,1)*exp(2*pi*I*Rational(3,20)) + Rational(-126,1)*exp(2*pi*I*Rational(4,20)) + Rational(56,1)*exp(2*pi*I*Rational(5,20)) + Rational(252,1)*exp(2*pi*I*Rational(6,20)) + Rational(-168,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-294,1)*exp(2*pi*I*Rational(1,20)) + Rational(252,1)*exp(2*pi*I*Rational(2,20)) + Rational(126,1)*exp(2*pi*I*Rational(3,20)) + Rational(-462,1)*exp(2*pi*I*Rational(4,20)) + Rational(126,1)*exp(2*pi*I*Rational(5,20)) + Rational(252,1)*exp(2*pi*I*Rational(6,20)) + Rational(-294,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {'e': (Rational(-154,1)*exp(2*pi*I*Rational(1,5))), 'm': -2},
+                                {
+                                    'e': (Rational(-638,1)*exp(2*pi*I*Rational(1,20)) + Rational(-484,1)*exp(2*pi*I*Rational(2,20)) + Rational(286,1)*exp(2*pi*I*Rational(3,20)) + Rational(902,1)*exp(2*pi*I*Rational(4,20)) + Rational(286,1)*exp(2*pi*I*Rational(5,20)) + Rational(-484,1)*exp(2*pi*I*Rational(6,20)) + Rational(-638,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-1188,1)*exp(2*pi*I*Rational(1,20)) + Rational(396,1)*exp(2*pi*I*Rational(3,20)) + Rational(396,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1188,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(638,1)*exp(2*pi*I*Rational(1,20)) + Rational(-484,1)*exp(2*pi*I*Rational(2,20)) + Rational(-286,1)*exp(2*pi*I*Rational(3,20)) + Rational(902,1)*exp(2*pi*I*Rational(4,20)) + Rational(-286,1)*exp(2*pi*I*Rational(5,20)) + Rational(-484,1)*exp(2*pi*I*Rational(6,20)) + Rational(638,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {'e': (Rational(154,1)*exp(2*pi*I*Rational(1,5))), 'm': 2},
+                                {
+                                    'e': (Rational(294,1)*exp(2*pi*I*Rational(1,20)) + Rational(252,1)*exp(2*pi*I*Rational(2,20)) + Rational(-126,1)*exp(2*pi*I*Rational(3,20)) + Rational(-462,1)*exp(2*pi*I*Rational(4,20)) + Rational(-126,1)*exp(2*pi*I*Rational(5,20)) + Rational(252,1)*exp(2*pi*I*Rational(6,20)) + Rational(294,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-168,1)*exp(2*pi*I*Rational(1,20)) + Rational(-252,1)*exp(2*pi*I*Rational(2,20)) + Rational(56,1)*exp(2*pi*I*Rational(3,20)) + Rational(126,1)*exp(2*pi*I*Rational(4,20)) + Rational(56,1)*exp(2*pi*I*Rational(5,20)) + Rational(-252,1)*exp(2*pi*I*Rational(6,20)) + Rational(-168,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(14,1)*exp(2*pi*I*Rational(1,20)) + Rational(-252,1)*exp(2*pi*I*Rational(2,20)) + Rational(42,1)*exp(2*pi*I*Rational(3,20)) + Rational(406,1)*exp(2*pi*I*Rational(4,20)) + Rational(42,1)*exp(2*pi*I*Rational(5,20)) + Rational(-252,1)*exp(2*pi*I*Rational(6,20)) + Rational(14,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {'e': (Rational(-30,1)*exp(2*pi*I*Rational(1,5))), 'm': 6},
+                                {
+                                    'e': (Rational(-26,1)*exp(2*pi*I*Rational(1,20)) + Rational(-28,1)*exp(2*pi*I*Rational(2,20)) + Rational(10,1)*exp(2*pi*I*Rational(3,20)) + Rational(50,1)*exp(2*pi*I*Rational(4,20)) + Rational(10,1)*exp(2*pi*I*Rational(5,20)) + Rational(-28,1)*exp(2*pi*I*Rational(6,20)) + Rational(-26,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-6,1)*exp(2*pi*I*Rational(1,20)) + Rational(-2,1)*exp(2*pi*I*Rational(2,20)) + Rational(2,1)*exp(2*pi*I*Rational(3,20)) + Rational(1,1)*exp(2*pi*I*Rational(4,20)) + Rational(2,1)*exp(2*pi*I*Rational(5,20)) + Rational(-2,1)*exp(2*pi*I*Rational(6,20)) + Rational(-6,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 8
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-2,1) + Rational(-6,1)*exp(2*pi*I*Rational(1,20)) + Rational(2,1)*exp(2*pi*I*Rational(2,20)) + Rational(12,1)*exp(2*pi*I*Rational(3,20)) + Rational(-8,1)*exp(2*pi*I*Rational(5,20)) + Rational(1,1)*exp(2*pi*I*Rational(6,20)) + Rational(4,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(28,1) + Rational(26,1)*exp(2*pi*I*Rational(1,20)) + Rational(-28,1)*exp(2*pi*I*Rational(2,20)) + Rational(-52,1)*exp(2*pi*I*Rational(3,20)) + Rational(36,1)*exp(2*pi*I*Rational(5,20)) + Rational(22,1)*exp(2*pi*I*Rational(6,20)) + Rational(-16,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(30,1) + Rational(30,1)*exp(2*pi*I*Rational(1,5)) + Rational(30,1)*exp(2*pi*I*Rational(2,5)) + Rational(30,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(252,1) + Rational(-14,1)*exp(2*pi*I*Rational(1,20)) + Rational(-252,1)*exp(2*pi*I*Rational(2,20)) + Rational(28,1)*exp(2*pi*I*Rational(3,20)) + Rational(28,1)*exp(2*pi*I*Rational(5,20)) + Rational(154,1)*exp(2*pi*I*Rational(6,20)) + Rational(56,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-252,1) + Rational(-168,1)*exp(2*pi*I*Rational(1,20)) + Rational(252,1)*exp(2*pi*I*Rational(2,20)) + Rational(336,1)*exp(2*pi*I*Rational(3,20)) + Rational(-224,1)*exp(2*pi*I*Rational(5,20)) + Rational(126,1)*exp(2*pi*I*Rational(6,20)) + Rational(112,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-252,1) + Rational(-294,1)*exp(2*pi*I*Rational(1,20)) + Rational(252,1)*exp(2*pi*I*Rational(2,20)) + Rational(588,1)*exp(2*pi*I*Rational(3,20)) + Rational(-420,1)*exp(2*pi*I*Rational(5,20)) + Rational(-210,1)*exp(2*pi*I*Rational(6,20)) + Rational(168,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-154,1) + Rational(-154,1)*exp(2*pi*I*Rational(1,5)) + Rational(-154,1)*exp(2*pi*I*Rational(2,5)) + Rational(-154,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(484,1) + Rational(-638,1)*exp(2*pi*I*Rational(1,20)) + Rational(-484,1)*exp(2*pi*I*Rational(2,20)) + Rational(1276,1)*exp(2*pi*I*Rational(3,20)) + Rational(-924,1)*exp(2*pi*I*Rational(5,20)) + Rational(418,1)*exp(2*pi*I*Rational(6,20)) + Rational(352,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-1188,1)*exp(2*pi*I*Rational(1,20)) + Rational(2376,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1584,1)*exp(2*pi*I*Rational(5,20)) + Rational(792,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(484,1) + Rational(638,1)*exp(2*pi*I*Rational(1,20)) + Rational(-484,1)*exp(2*pi*I*Rational(2,20)) + Rational(-1276,1)*exp(2*pi*I*Rational(3,20)) + Rational(924,1)*exp(2*pi*I*Rational(5,20)) + Rational(418,1)*exp(2*pi*I*Rational(6,20)) + Rational(-352,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(154,1) + Rational(154,1)*exp(2*pi*I*Rational(1,5)) + Rational(154,1)*exp(2*pi*I*Rational(2,5)) + Rational(154,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-252,1) + Rational(294,1)*exp(2*pi*I*Rational(1,20)) + Rational(252,1)*exp(2*pi*I*Rational(2,20)) + Rational(-588,1)*exp(2*pi*I*Rational(3,20)) + Rational(420,1)*exp(2*pi*I*Rational(5,20)) + Rational(-210,1)*exp(2*pi*I*Rational(6,20)) + Rational(-168,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(252,1) + Rational(-168,1)*exp(2*pi*I*Rational(1,20)) + Rational(-252,1)*exp(2*pi*I*Rational(2,20)) + Rational(336,1)*exp(2*pi*I*Rational(3,20)) + Rational(-224,1)*exp(2*pi*I*Rational(5,20)) + Rational(-126,1)*exp(2*pi*I*Rational(6,20)) + Rational(112,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(252,1) + Rational(14,1)*exp(2*pi*I*Rational(1,20)) + Rational(-252,1)*exp(2*pi*I*Rational(2,20)) + Rational(-28,1)*exp(2*pi*I*Rational(3,20)) + Rational(-28,1)*exp(2*pi*I*Rational(5,20)) + Rational(154,1)*exp(2*pi*I*Rational(6,20)) + Rational(-56,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-30,1) + Rational(-30,1)*exp(2*pi*I*Rational(1,5)) + Rational(-30,1)*exp(2*pi*I*Rational(2,5)) + Rational(-30,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(28,1) + Rational(-26,1)*exp(2*pi*I*Rational(1,20)) + Rational(-28,1)*exp(2*pi*I*Rational(2,20)) + Rational(52,1)*exp(2*pi*I*Rational(3,20)) + Rational(-36,1)*exp(2*pi*I*Rational(5,20)) + Rational(22,1)*exp(2*pi*I*Rational(6,20)) + Rational(16,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(2,1) + Rational(-6,1)*exp(2*pi*I*Rational(1,20)) + Rational(-2,1)*exp(2*pi*I*Rational(2,20)) + Rational(12,1)*exp(2*pi*I*Rational(3,20)) + Rational(-8,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1,1)*exp(2*pi*I*Rational(6,20)) + Rational(4,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 8
+                                }
+                            ],
+                            'mu': 3
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(1,1) + Rational(8,1)*exp(2*pi*I*Rational(1,20)) + Rational(1,1)*exp(2*pi*I*Rational(2,20)) + Rational(-6,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1,1)*exp(2*pi*I*Rational(4,20)) + Rational(4,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1,1)*exp(2*pi*I*Rational(6,20)) + Rational(-12,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(-62,1) + Rational(28,1)*exp(2*pi*I*Rational(1,20)) + Rational(26,1)*exp(2*pi*I*Rational(2,20)) + Rational(-22,1)*exp(2*pi*I*Rational(3,20)) + Rational(-26,1)*exp(2*pi*I*Rational(4,20)) + Rational(16,1)*exp(2*pi*I*Rational(5,20)) + Rational(62,1)*exp(2*pi*I*Rational(6,20)) + Rational(-44,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {'e': (Rational(-30,1)*exp(2*pi*I*Rational(2,5))), 'm': -6},
+                                {
+                                    'e': (Rational(14,1) + Rational(-252,1)*exp(2*pi*I*Rational(1,20)) + Rational(14,1)*exp(2*pi*I*Rational(2,20)) + Rational(154,1)*exp(2*pi*I*Rational(3,20)) + Rational(-14,1)*exp(2*pi*I*Rational(4,20)) + Rational(-56,1)*exp(2*pi*I*Rational(5,20)) + Rational(-14,1)*exp(2*pi*I*Rational(6,20)) + Rational(308,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(126,1) + Rational(224,1)*exp(2*pi*I*Rational(1,20)) + Rational(126,1)*exp(2*pi*I*Rational(2,20)) + Rational(-168,1)*exp(2*pi*I*Rational(3,20)) + Rational(-126,1)*exp(2*pi*I*Rational(4,20)) + Rational(112,1)*exp(2*pi*I*Rational(5,20)) + Rational(-126,1)*exp(2*pi*I*Rational(6,20)) + Rational(-336,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(714,1) + Rational(-252,1)*exp(2*pi*I*Rational(1,20)) + Rational(-294,1)*exp(2*pi*I*Rational(2,20)) + Rational(210,1)*exp(2*pi*I*Rational(3,20)) + Rational(294,1)*exp(2*pi*I*Rational(4,20)) + Rational(-168,1)*exp(2*pi*I*Rational(5,20)) + Rational(-714,1)*exp(2*pi*I*Rational(6,20)) + Rational(420,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {'e': (Rational(154,1)*exp(2*pi*I*Rational(2,5))), 'm': -2},
+                                {
+                                    'e': (Rational(-1562,1) + Rational(-484,1)*exp(2*pi*I*Rational(1,20)) + Rational(638,1)*exp(2*pi*I*Rational(2,20)) + Rational(418,1)*exp(2*pi*I*Rational(3,20)) + Rational(-638,1)*exp(2*pi*I*Rational(4,20)) + Rational(-352,1)*exp(2*pi*I*Rational(5,20)) + Rational(1562,1)*exp(2*pi*I*Rational(6,20)) + Rational(836,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(1584,1)*exp(2*pi*I*Rational(1,20)) + Rational(-1188,1)*exp(2*pi*I*Rational(3,20)) + Rational(792,1)*exp(2*pi*I*Rational(5,20)) + Rational(-2376,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-1562,1) + Rational(484,1)*exp(2*pi*I*Rational(1,20)) + Rational(638,1)*exp(2*pi*I*Rational(2,20)) + Rational(-418,1)*exp(2*pi*I*Rational(3,20)) + Rational(-638,1)*exp(2*pi*I*Rational(4,20)) + Rational(352,1)*exp(2*pi*I*Rational(5,20)) + Rational(1562,1)*exp(2*pi*I*Rational(6,20)) + Rational(-836,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {'e': (Rational(-154,1)*exp(2*pi*I*Rational(2,5))), 'm': 2},
+                                {
+                                    'e': (Rational(714,1) + Rational(252,1)*exp(2*pi*I*Rational(1,20)) + Rational(-294,1)*exp(2*pi*I*Rational(2,20)) + Rational(-210,1)*exp(2*pi*I*Rational(3,20)) + Rational(294,1)*exp(2*pi*I*Rational(4,20)) + Rational(168,1)*exp(2*pi*I*Rational(5,20)) + Rational(-714,1)*exp(2*pi*I*Rational(6,20)) + Rational(-420,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-126,1) + Rational(224,1)*exp(2*pi*I*Rational(1,20)) + Rational(-126,1)*exp(2*pi*I*Rational(2,20)) + Rational(-168,1)*exp(2*pi*I*Rational(3,20)) + Rational(126,1)*exp(2*pi*I*Rational(4,20)) + Rational(112,1)*exp(2*pi*I*Rational(5,20)) + Rational(126,1)*exp(2*pi*I*Rational(6,20)) + Rational(-336,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(14,1) + Rational(252,1)*exp(2*pi*I*Rational(1,20)) + Rational(14,1)*exp(2*pi*I*Rational(2,20)) + Rational(-154,1)*exp(2*pi*I*Rational(3,20)) + Rational(-14,1)*exp(2*pi*I*Rational(4,20)) + Rational(56,1)*exp(2*pi*I*Rational(5,20)) + Rational(-14,1)*exp(2*pi*I*Rational(6,20)) + Rational(-308,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {'e': (Rational(30,1)*exp(2*pi*I*Rational(2,5))), 'm': 6},
+                                {
+                                    'e': (Rational(-62,1) + Rational(-28,1)*exp(2*pi*I*Rational(1,20)) + Rational(26,1)*exp(2*pi*I*Rational(2,20)) + Rational(22,1)*exp(2*pi*I*Rational(3,20)) + Rational(-26,1)*exp(2*pi*I*Rational(4,20)) + Rational(-16,1)*exp(2*pi*I*Rational(5,20)) + Rational(62,1)*exp(2*pi*I*Rational(6,20)) + Rational(44,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-1,1) + Rational(8,1)*exp(2*pi*I*Rational(1,20)) + Rational(-1,1)*exp(2*pi*I*Rational(2,20)) + Rational(-6,1)*exp(2*pi*I*Rational(3,20)) + Rational(1,1)*exp(2*pi*I*Rational(4,20)) + Rational(4,1)*exp(2*pi*I*Rational(5,20)) + Rational(1,1)*exp(2*pi*I*Rational(6,20)) + Rational(-12,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 8
+                                }
+                            ],
+                            'mu': 4
+                        }
+                    ]
+                },
+                {
+                    'J': 8,
+                    'corepresentation': 'H',
+                    'dim': 5,
+                    'from': {'irrep': 'Hg', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(40,1) + Rational(86,1)*exp(2*pi*I*Rational(1,60)) + Rational(-55,1)*exp(2*pi*I*Rational(2,60)) + Rational(110,1)*exp(2*pi*I*Rational(4,60)) + Rational(-188,1)*exp(2*pi*I*Rational(5,60)) + Rational(110,1)*exp(2*pi*I*Rational(6,60)) + Rational(-86,1)*exp(2*pi*I*Rational(7,60)) + Rational(55,1)*exp(2*pi*I*Rational(8,60)) + Rational(-86,1)*exp(2*pi*I*Rational(9,60)) + Rational(150,1)*exp(2*pi*I*Rational(10,60)) + Rational(-86,1)*exp(2*pi*I*Rational(11,60)) + Rational(86,1)*exp(2*pi*I*Rational(13,60)) + Rational(-110,1)*exp(2*pi*I*Rational(14,60)) + Rational(86,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {'e': (Rational(640,1)*exp(2*pi*I*Rational(1,4))), 'm': -7},
+                                {
+                                    'e': (Rational(-2064,1) + Rational(3568,1)*exp(2*pi*I*Rational(1,60)) + Rational(-936,1)*exp(2*pi*I*Rational(2,60)) + Rational(1872,1)*exp(2*pi*I*Rational(4,60)) + Rational(-4672,1)*exp(2*pi*I*Rational(5,60)) + Rational(1872,1)*exp(2*pi*I*Rational(6,60)) + Rational(-3568,1)*exp(2*pi*I*Rational(7,60)) + Rational(936,1)*exp(2*pi*I*Rational(8,60)) + Rational(-3568,1)*exp(2*pi*I*Rational(9,60)) + Rational(-192,1)*exp(2*pi*I*Rational(10,60)) + Rational(-3568,1)*exp(2*pi*I*Rational(11,60)) + Rational(3568,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1872,1)*exp(2*pi*I*Rational(14,60)) + Rational(3568,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(4480,1) + Rational(-3072,1)*exp(2*pi*I*Rational(1,60)) + Rational(3200,1)*exp(2*pi*I*Rational(2,60)) + Rational(-5120,1)*exp(2*pi*I*Rational(4,60)) + Rational(896,1)*exp(2*pi*I*Rational(5,60)) + Rational(-5120,1)*exp(2*pi*I*Rational(6,60)) + Rational(-3200,1)*exp(2*pi*I*Rational(8,60)) + Rational(3072,1)*exp(2*pi*I*Rational(9,60)) + Rational(-1408,1)*exp(2*pi*I*Rational(10,60)) + Rational(3072,1)*exp(2*pi*I*Rational(11,60)) + Rational(5120,1)*exp(2*pi*I*Rational(14,60)) + Rational(-2432,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(1248,1) + Rational(-1144,1)*exp(2*pi*I*Rational(1,60)) + Rational(2204,1)*exp(2*pi*I*Rational(2,60)) + Rational(-4408,1)*exp(2*pi*I*Rational(4,60)) + Rational(1584,1)*exp(2*pi*I*Rational(5,60)) + Rational(-4408,1)*exp(2*pi*I*Rational(6,60)) + Rational(1144,1)*exp(2*pi*I*Rational(7,60)) + Rational(-2204,1)*exp(2*pi*I*Rational(8,60)) + Rational(1144,1)*exp(2*pi*I*Rational(9,60)) + Rational(-3160,1)*exp(2*pi*I*Rational(10,60)) + Rational(1144,1)*exp(2*pi*I*Rational(11,60)) + Rational(-1144,1)*exp(2*pi*I*Rational(13,60)) + Rational(4408,1)*exp(2*pi*I*Rational(14,60)) + Rational(-1144,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(12416,1) + Rational(384,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1024,1)*exp(2*pi*I*Rational(4,60)) + Rational(2560,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1024,1)*exp(2*pi*I*Rational(6,60)) + Rational(5120,1)*exp(2*pi*I*Rational(7,60)) + Rational(-384,1)*exp(2*pi*I*Rational(8,60)) + Rational(19328,1)*exp(2*pi*I*Rational(10,60)) + Rational(-5120,1)*exp(2*pi*I*Rational(13,60)) + Rational(1024,1)*exp(2*pi*I*Rational(14,60)) + Rational(-8064,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(5136,1) + Rational(-28464,1)*exp(2*pi*I*Rational(1,60)) + Rational(5992,1)*exp(2*pi*I*Rational(2,60)) + Rational(-11984,1)*exp(2*pi*I*Rational(4,60)) + Rational(-10816,1)*exp(2*pi*I*Rational(5,60)) + Rational(-11984,1)*exp(2*pi*I*Rational(6,60)) + Rational(28464,1)*exp(2*pi*I*Rational(7,60)) + Rational(-5992,1)*exp(2*pi*I*Rational(8,60)) + Rational(28464,1)*exp(2*pi*I*Rational(9,60)) + Rational(-6848,1)*exp(2*pi*I*Rational(10,60)) + Rational(28464,1)*exp(2*pi*I*Rational(11,60)) + Rational(-28464,1)*exp(2*pi*I*Rational(13,60)) + Rational(11984,1)*exp(2*pi*I*Rational(14,60)) + Rational(-28464,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-12544,1) + Rational(-14080,1)*exp(2*pi*I*Rational(2,60)) + Rational(22528,1)*exp(2*pi*I*Rational(4,60)) + Rational(-16512,1)*exp(2*pi*I*Rational(5,60)) + Rational(22528,1)*exp(2*pi*I*Rational(6,60)) + Rational(14080,1)*exp(2*pi*I*Rational(8,60)) + Rational(10496,1)*exp(2*pi*I*Rational(10,60)) + Rational(-22528,1)*exp(2*pi*I*Rational(14,60)) + Rational(16512,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-8784,1) + Rational(-10908,1)*exp(2*pi*I*Rational(1,60)) + Rational(-1290,1)*exp(2*pi*I*Rational(2,60)) + Rational(2580,1)*exp(2*pi*I*Rational(4,60)) + Rational(19800,1)*exp(2*pi*I*Rational(5,60)) + Rational(2580,1)*exp(2*pi*I*Rational(6,60)) + Rational(10908,1)*exp(2*pi*I*Rational(7,60)) + Rational(1290,1)*exp(2*pi*I*Rational(8,60)) + Rational(10908,1)*exp(2*pi*I*Rational(9,60)) + Rational(-6204,1)*exp(2*pi*I*Rational(10,60)) + Rational(10908,1)*exp(2*pi*I*Rational(11,60)) + Rational(-10908,1)*exp(2*pi*I*Rational(13,60)) + Rational(-2580,1)*exp(2*pi*I*Rational(14,60)) + Rational(-10908,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-12032,1) + Rational(-8448,1)*exp(2*pi*I*Rational(2,60)) + Rational(22528,1)*exp(2*pi*I*Rational(4,60)) + Rational(22528,1)*exp(2*pi*I*Rational(6,60)) + Rational(8448,1)*exp(2*pi*I*Rational(8,60)) + Rational(9984,1)*exp(2*pi*I*Rational(10,60)) + Rational(-22528,1)*exp(2*pi*I*Rational(14,60)) + Rational(-16512,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(5776,1) + Rational(-26352,1)*exp(2*pi*I*Rational(1,60)) + Rational(1768,1)*exp(2*pi*I*Rational(2,60)) + Rational(-3536,1)*exp(2*pi*I*Rational(4,60)) + Rational(-8384,1)*exp(2*pi*I*Rational(5,60)) + Rational(-3536,1)*exp(2*pi*I*Rational(6,60)) + Rational(26352,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1768,1)*exp(2*pi*I*Rational(8,60)) + Rational(26352,1)*exp(2*pi*I*Rational(9,60)) + Rational(2240,1)*exp(2*pi*I*Rational(10,60)) + Rational(26352,1)*exp(2*pi*I*Rational(11,60)) + Rational(-26352,1)*exp(2*pi*I*Rational(13,60)) + Rational(3536,1)*exp(2*pi*I*Rational(14,60)) + Rational(-26352,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(20352,1) + Rational(-5120,1)*exp(2*pi*I*Rational(1,60)) + Rational(640,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1024,1)*exp(2*pi*I*Rational(4,60)) + Rational(-5504,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1024,1)*exp(2*pi*I*Rational(6,60)) + Rational(-640,1)*exp(2*pi*I*Rational(8,60)) + Rational(5120,1)*exp(2*pi*I*Rational(9,60)) + Rational(11392,1)*exp(2*pi*I*Rational(10,60)) + Rational(5120,1)*exp(2*pi*I*Rational(11,60)) + Rational(1024,1)*exp(2*pi*I*Rational(14,60)) + Rational(2944,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(6496,1) + Rational(-1208,1)*exp(2*pi*I*Rational(1,60)) + Rational(2076,1)*exp(2*pi*I*Rational(2,60)) + Rational(-4152,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1104,1)*exp(2*pi*I*Rational(5,60)) + Rational(-4152,1)*exp(2*pi*I*Rational(6,60)) + Rational(1208,1)*exp(2*pi*I*Rational(7,60)) + Rational(-2076,1)*exp(2*pi*I*Rational(8,60)) + Rational(1208,1)*exp(2*pi*I*Rational(9,60)) + Rational(2344,1)*exp(2*pi*I*Rational(10,60)) + Rational(1208,1)*exp(2*pi*I*Rational(11,60)) + Rational(-1208,1)*exp(2*pi*I*Rational(13,60)) + Rational(4152,1)*exp(2*pi*I*Rational(14,60)) + Rational(-1208,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(3712,1) + Rational(1920,1)*exp(2*pi*I*Rational(2,60)) + Rational(-5120,1)*exp(2*pi*I*Rational(4,60)) + Rational(1536,1)*exp(2*pi*I*Rational(5,60)) + Rational(-5120,1)*exp(2*pi*I*Rational(6,60)) + Rational(3072,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1920,1)*exp(2*pi*I*Rational(8,60)) + Rational(-640,1)*exp(2*pi*I*Rational(10,60)) + Rational(-3072,1)*exp(2*pi*I*Rational(13,60)) + Rational(5120,1)*exp(2*pi*I*Rational(14,60)) + Rational(-640,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(1136,1) + Rational(2864,1)*exp(2*pi*I*Rational(1,60)) + Rational(472,1)*exp(2*pi*I*Rational(2,60)) + Rational(-944,1)*exp(2*pi*I*Rational(4,60)) + Rational(-3776,1)*exp(2*pi*I*Rational(5,60)) + Rational(-944,1)*exp(2*pi*I*Rational(6,60)) + Rational(-2864,1)*exp(2*pi*I*Rational(7,60)) + Rational(-472,1)*exp(2*pi*I*Rational(8,60)) + Rational(-2864,1)*exp(2*pi*I*Rational(9,60)) + Rational(192,1)*exp(2*pi*I*Rational(10,60)) + Rational(-2864,1)*exp(2*pi*I*Rational(11,60)) + Rational(2864,1)*exp(2*pi*I*Rational(13,60)) + Rational(944,1)*exp(2*pi*I*Rational(14,60)) + Rational(2864,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(640,1)*exp(2*pi*I*Rational(1,12)) + Rational(-640,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-24,1) + Rational(118,1)*exp(2*pi*I*Rational(1,60)) + Rational(9,1)*exp(2*pi*I*Rational(2,60)) + Rational(-18,1)*exp(2*pi*I*Rational(4,60)) + Rational(-124,1)*exp(2*pi*I*Rational(5,60)) + Rational(-18,1)*exp(2*pi*I*Rational(6,60)) + Rational(-118,1)*exp(2*pi*I*Rational(7,60)) + Rational(-9,1)*exp(2*pi*I*Rational(8,60)) + Rational(-118,1)*exp(2*pi*I*Rational(9,60)) + Rational(-42,1)*exp(2*pi*I*Rational(10,60)) + Rational(-118,1)*exp(2*pi*I*Rational(11,60)) + Rational(118,1)*exp(2*pi*I*Rational(13,60)) + Rational(18,1)*exp(2*pi*I*Rational(14,60)) + Rational(118,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(39,1) + Rational(284,1)*exp(2*pi*I*Rational(1,60)) + Rational(39,1)*exp(2*pi*I*Rational(2,60)) + Rational(-39,1)*exp(2*pi*I*Rational(4,60)) + Rational(104,1)*exp(2*pi*I*Rational(5,60)) + Rational(-39,1)*exp(2*pi*I*Rational(6,60)) + Rational(-142,1)*exp(2*pi*I*Rational(7,60)) + Rational(-39,1)*exp(2*pi*I*Rational(8,60)) + Rational(-284,1)*exp(2*pi*I*Rational(9,60)) + Rational(-252,1)*exp(2*pi*I*Rational(10,60)) + Rational(-284,1)*exp(2*pi*I*Rational(11,60)) + Rational(142,1)*exp(2*pi*I*Rational(13,60)) + Rational(39,1)*exp(2*pi*I*Rational(14,60)) + Rational(388,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(-960,1)*exp(2*pi*I*Rational(1,12)) + Rational(960,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(2952,1) + Rational(-416,1)*exp(2*pi*I*Rational(1,60)) + Rational(2952,1)*exp(2*pi*I*Rational(2,60)) + Rational(-2952,1)*exp(2*pi*I*Rational(4,60)) + Rational(-32,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2952,1)*exp(2*pi*I*Rational(6,60)) + Rational(208,1)*exp(2*pi*I*Rational(7,60)) + Rational(-2952,1)*exp(2*pi*I*Rational(8,60)) + Rational(416,1)*exp(2*pi*I*Rational(9,60)) + Rational(912,1)*exp(2*pi*I*Rational(10,60)) + Rational(416,1)*exp(2*pi*I*Rational(11,60)) + Rational(-208,1)*exp(2*pi*I*Rational(13,60)) + Rational(2952,1)*exp(2*pi*I*Rational(14,60)) + Rational(-448,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(128,1) + Rational(640,1)*exp(2*pi*I*Rational(2,60)) + Rational(640,1)*exp(2*pi*I*Rational(4,60)) + Rational(-960,1)*exp(2*pi*I*Rational(5,60)) + Rational(640,1)*exp(2*pi*I*Rational(6,60)) + Rational(-4608,1)*exp(2*pi*I*Rational(7,60)) + Rational(-640,1)*exp(2*pi*I*Rational(8,60)) + Rational(-384,1)*exp(2*pi*I*Rational(10,60)) + Rational(4608,1)*exp(2*pi*I*Rational(13,60)) + Rational(-640,1)*exp(2*pi*I*Rational(14,60)) + Rational(960,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(2340,1) + Rational(-17968,1)*exp(2*pi*I*Rational(1,60)) + Rational(2340,1)*exp(2*pi*I*Rational(2,60)) + Rational(-2340,1)*exp(2*pi*I*Rational(4,60)) + Rational(5664,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2340,1)*exp(2*pi*I*Rational(6,60)) + Rational(8984,1)*exp(2*pi*I*Rational(7,60)) + Rational(-2340,1)*exp(2*pi*I*Rational(8,60)) + Rational(17968,1)*exp(2*pi*I*Rational(9,60)) + Rational(7536,1)*exp(2*pi*I*Rational(10,60)) + Rational(17968,1)*exp(2*pi*I*Rational(11,60)) + Rational(-8984,1)*exp(2*pi*I*Rational(13,60)) + Rational(2340,1)*exp(2*pi*I*Rational(14,60)) + Rational(-12304,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-7808,1) + Rational(-128,1)*exp(2*pi*I*Rational(2,60)) + Rational(-128,1)*exp(2*pi*I*Rational(4,60)) + Rational(12096,1)*exp(2*pi*I*Rational(5,60)) + Rational(-128,1)*exp(2*pi*I*Rational(6,60)) + Rational(7680,1)*exp(2*pi*I*Rational(7,60)) + Rational(128,1)*exp(2*pi*I*Rational(8,60)) + Rational(3968,1)*exp(2*pi*I*Rational(10,60)) + Rational(-7680,1)*exp(2*pi*I*Rational(13,60)) + Rational(128,1)*exp(2*pi*I*Rational(14,60)) + Rational(-12096,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-11592,1) + Rational(14880,1)*exp(2*pi*I*Rational(1,60)) + Rational(-11592,1)*exp(2*pi*I*Rational(2,60)) + Rational(11592,1)*exp(2*pi*I*Rational(4,60)) + Rational(-8288,1)*exp(2*pi*I*Rational(5,60)) + Rational(11592,1)*exp(2*pi*I*Rational(6,60)) + Rational(-7440,1)*exp(2*pi*I*Rational(7,60)) + Rational(11592,1)*exp(2*pi*I*Rational(8,60)) + Rational(-14880,1)*exp(2*pi*I*Rational(9,60)) + Rational(23664,1)*exp(2*pi*I*Rational(10,60)) + Rational(-14880,1)*exp(2*pi*I*Rational(11,60)) + Rational(7440,1)*exp(2*pi*I*Rational(13,60)) + Rational(-11592,1)*exp(2*pi*I*Rational(14,60)) + Rational(6592,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(2304,1) + Rational(-2816,1)*exp(2*pi*I*Rational(2,60)) + Rational(-2816,1)*exp(2*pi*I*Rational(4,60)) + Rational(-24768,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2816,1)*exp(2*pi*I*Rational(6,60)) + Rational(2816,1)*exp(2*pi*I*Rational(8,60)) + Rational(256,1)*exp(2*pi*I*Rational(10,60)) + Rational(2816,1)*exp(2*pi*I*Rational(14,60)) + Rational(24768,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(2346,1) + Rational(3048,1)*exp(2*pi*I*Rational(1,60)) + Rational(2346,1)*exp(2*pi*I*Rational(2,60)) + Rational(-2346,1)*exp(2*pi*I*Rational(4,60)) + Rational(-23376,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2346,1)*exp(2*pi*I*Rational(6,60)) + Rational(-1524,1)*exp(2*pi*I*Rational(7,60)) + Rational(-2346,1)*exp(2*pi*I*Rational(8,60)) + Rational(-3048,1)*exp(2*pi*I*Rational(9,60)) + Rational(-3240,1)*exp(2*pi*I*Rational(10,60)) + Rational(-3048,1)*exp(2*pi*I*Rational(11,60)) + Rational(1524,1)*exp(2*pi*I*Rational(13,60)) + Rational(2346,1)*exp(2*pi*I*Rational(14,60)) + Rational(-20328,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-2304,1) + Rational(2816,1)*exp(2*pi*I*Rational(2,60)) + Rational(2816,1)*exp(2*pi*I*Rational(4,60)) + Rational(24768,1)*exp(2*pi*I*Rational(5,60)) + Rational(2816,1)*exp(2*pi*I*Rational(6,60)) + Rational(-2816,1)*exp(2*pi*I*Rational(8,60)) + Rational(-256,1)*exp(2*pi*I*Rational(10,60)) + Rational(-2816,1)*exp(2*pi*I*Rational(14,60)) + Rational(-24768,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(1080,1) + Rational(10656,1)*exp(2*pi*I*Rational(1,60)) + Rational(1080,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1080,1)*exp(2*pi*I*Rational(4,60)) + Rational(-10720,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1080,1)*exp(2*pi*I*Rational(6,60)) + Rational(-5328,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1080,1)*exp(2*pi*I*Rational(8,60)) + Rational(-10656,1)*exp(2*pi*I*Rational(9,60)) + Rational(-3600,1)*exp(2*pi*I*Rational(10,60)) + Rational(-10656,1)*exp(2*pi*I*Rational(11,60)) + Rational(5328,1)*exp(2*pi*I*Rational(13,60)) + Rational(1080,1)*exp(2*pi*I*Rational(14,60)) + Rational(-64,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(7808,1) + Rational(128,1)*exp(2*pi*I*Rational(2,60)) + Rational(128,1)*exp(2*pi*I*Rational(4,60)) + Rational(-12096,1)*exp(2*pi*I*Rational(5,60)) + Rational(128,1)*exp(2*pi*I*Rational(6,60)) + Rational(-7680,1)*exp(2*pi*I*Rational(7,60)) + Rational(-128,1)*exp(2*pi*I*Rational(8,60)) + Rational(-3968,1)*exp(2*pi*I*Rational(10,60)) + Rational(7680,1)*exp(2*pi*I*Rational(13,60)) + Rational(-128,1)*exp(2*pi*I*Rational(14,60)) + Rational(12096,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(2724,1) + Rational(-17840,1)*exp(2*pi*I*Rational(1,60)) + Rational(2724,1)*exp(2*pi*I*Rational(2,60)) + Rational(-2724,1)*exp(2*pi*I*Rational(4,60)) + Rational(8352,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2724,1)*exp(2*pi*I*Rational(6,60)) + Rational(8920,1)*exp(2*pi*I*Rational(7,60)) + Rational(-2724,1)*exp(2*pi*I*Rational(8,60)) + Rational(17840,1)*exp(2*pi*I*Rational(9,60)) + Rational(-8976,1)*exp(2*pi*I*Rational(10,60)) + Rational(17840,1)*exp(2*pi*I*Rational(11,60)) + Rational(-8920,1)*exp(2*pi*I*Rational(13,60)) + Rational(2724,1)*exp(2*pi*I*Rational(14,60)) + Rational(-9488,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-128,1) + Rational(-640,1)*exp(2*pi*I*Rational(2,60)) + Rational(-640,1)*exp(2*pi*I*Rational(4,60)) + Rational(960,1)*exp(2*pi*I*Rational(5,60)) + Rational(-640,1)*exp(2*pi*I*Rational(6,60)) + Rational(4608,1)*exp(2*pi*I*Rational(7,60)) + Rational(640,1)*exp(2*pi*I*Rational(8,60)) + Rational(384,1)*exp(2*pi*I*Rational(10,60)) + Rational(-4608,1)*exp(2*pi*I*Rational(13,60)) + Rational(640,1)*exp(2*pi*I*Rational(14,60)) + Rational(-960,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-1272,1) + Rational(992,1)*exp(2*pi*I*Rational(1,60)) + Rational(-1272,1)*exp(2*pi*I*Rational(2,60)) + Rational(1272,1)*exp(2*pi*I*Rational(4,60)) + Rational(-928,1)*exp(2*pi*I*Rational(5,60)) + Rational(1272,1)*exp(2*pi*I*Rational(6,60)) + Rational(-496,1)*exp(2*pi*I*Rational(7,60)) + Rational(1272,1)*exp(2*pi*I*Rational(8,60)) + Rational(-992,1)*exp(2*pi*I*Rational(9,60)) + Rational(-240,1)*exp(2*pi*I*Rational(10,60)) + Rational(-992,1)*exp(2*pi*I*Rational(11,60)) + Rational(496,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1272,1)*exp(2*pi*I*Rational(14,60)) + Rational(64,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(960,1)*exp(2*pi*I*Rational(1,12)) + Rational(-960,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-153,1) + Rational(220,1)*exp(2*pi*I*Rational(1,60)) + Rational(-153,1)*exp(2*pi*I*Rational(2,60)) + Rational(153,1)*exp(2*pi*I*Rational(4,60)) + Rational(40,1)*exp(2*pi*I*Rational(5,60)) + Rational(153,1)*exp(2*pi*I*Rational(6,60)) + Rational(-110,1)*exp(2*pi*I*Rational(7,60)) + Rational(153,1)*exp(2*pi*I*Rational(8,60)) + Rational(-220,1)*exp(2*pi*I*Rational(9,60)) + Rational(324,1)*exp(2*pi*I*Rational(10,60)) + Rational(-220,1)*exp(2*pi*I*Rational(11,60)) + Rational(110,1)*exp(2*pi*I*Rational(13,60)) + Rational(-153,1)*exp(2*pi*I*Rational(14,60)) + Rational(260,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {'e': (Rational(305,1)*exp(2*pi*I*Rational(1,4))), 'm': -8},
+                                {
+                                    'e': (Rational(-3940,1) + Rational(-1470,1)*exp(2*pi*I*Rational(1,60)) + Rational(-640,1)*exp(2*pi*I*Rational(2,60)) + Rational(2240,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1320,1)*exp(2*pi*I*Rational(5,60)) + Rational(2240,1)*exp(2*pi*I*Rational(6,60)) + Rational(1960,1)*exp(2*pi*I*Rational(7,60)) + Rational(640,1)*exp(2*pi*I*Rational(8,60)) + Rational(1470,1)*exp(2*pi*I*Rational(9,60)) + Rational(-680,1)*exp(2*pi*I*Rational(10,60)) + Rational(1470,1)*exp(2*pi*I*Rational(11,60)) + Rational(-1960,1)*exp(2*pi*I*Rational(13,60)) + Rational(-2240,1)*exp(2*pi*I*Rational(14,60)) + Rational(-1140,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-840,1) + Rational(-9432,1)*exp(2*pi*I*Rational(1,60)) + Rational(-7280,1)*exp(2*pi*I*Rational(2,60)) + Rational(3640,1)*exp(2*pi*I*Rational(4,60)) + Rational(3640,1)*exp(2*pi*I*Rational(6,60)) + Rational(7280,1)*exp(2*pi*I*Rational(8,60)) + Rational(9432,1)*exp(2*pi*I*Rational(9,60)) + Rational(-5600,1)*exp(2*pi*I*Rational(10,60)) + Rational(9432,1)*exp(2*pi*I*Rational(11,60)) + Rational(-3640,1)*exp(2*pi*I*Rational(14,60)) + Rational(-14726,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(20572,1) + Rational(-5674,1)*exp(2*pi*I*Rational(1,60)) + Rational(-6080,1)*exp(2*pi*I*Rational(2,60)) + Rational(-11944,1)*exp(2*pi*I*Rational(4,60)) + Rational(7160,1)*exp(2*pi*I*Rational(5,60)) + Rational(-11944,1)*exp(2*pi*I*Rational(6,60)) + Rational(-10040,1)*exp(2*pi*I*Rational(7,60)) + Rational(6080,1)*exp(2*pi*I*Rational(8,60)) + Rational(5674,1)*exp(2*pi*I*Rational(9,60)) + Rational(-5240,1)*exp(2*pi*I*Rational(10,60)) + Rational(5674,1)*exp(2*pi*I*Rational(11,60)) + Rational(10040,1)*exp(2*pi*I*Rational(13,60)) + Rational(11944,1)*exp(2*pi*I*Rational(14,60)) + Rational(-12572,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-2720,1) + Rational(-11440,1)*exp(2*pi*I*Rational(1,60)) + Rational(-10560,1)*exp(2*pi*I*Rational(2,60)) + Rational(5280,1)*exp(2*pi*I*Rational(4,60)) + Rational(5280,1)*exp(2*pi*I*Rational(6,60)) + Rational(10560,1)*exp(2*pi*I*Rational(8,60)) + Rational(11440,1)*exp(2*pi*I*Rational(9,60)) + Rational(-5120,1)*exp(2*pi*I*Rational(10,60)) + Rational(11440,1)*exp(2*pi*I*Rational(11,60)) + Rational(-5280,1)*exp(2*pi*I*Rational(14,60)) + Rational(-25730,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-22012,1) + Rational(-48614,1)*exp(2*pi*I*Rational(1,60)) + Rational(-36160,1)*exp(2*pi*I*Rational(2,60)) + Rational(37064,1)*exp(2*pi*I*Rational(4,60)) + Rational(-15400,1)*exp(2*pi*I*Rational(5,60)) + Rational(37064,1)*exp(2*pi*I*Rational(6,60)) + Rational(16360,1)*exp(2*pi*I*Rational(7,60)) + Rational(36160,1)*exp(2*pi*I*Rational(8,60)) + Rational(48614,1)*exp(2*pi*I*Rational(9,60)) + Rational(-25000,1)*exp(2*pi*I*Rational(10,60)) + Rational(48614,1)*exp(2*pi*I*Rational(11,60)) + Rational(-16360,1)*exp(2*pi*I*Rational(13,60)) + Rational(-37064,1)*exp(2*pi*I*Rational(14,60)) + Rational(-85972,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-2280,1) + Rational(-10264,1)*exp(2*pi*I*Rational(1,60)) + Rational(-19760,1)*exp(2*pi*I*Rational(2,60)) + Rational(9880,1)*exp(2*pi*I*Rational(4,60)) + Rational(9880,1)*exp(2*pi*I*Rational(6,60)) + Rational(19760,1)*exp(2*pi*I*Rational(8,60)) + Rational(10264,1)*exp(2*pi*I*Rational(9,60)) + Rational(-15200,1)*exp(2*pi*I*Rational(10,60)) + Rational(10264,1)*exp(2*pi*I*Rational(11,60)) + Rational(-9880,1)*exp(2*pi*I*Rational(14,60)) + Rational(-32302,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-74444,1) + Rational(37438,1)*exp(2*pi*I*Rational(1,60)) + Rational(42880,1)*exp(2*pi*I*Rational(2,60)) + Rational(14448,1)*exp(2*pi*I*Rational(4,60)) + Rational(-23880,1)*exp(2*pi*I*Rational(5,60)) + Rational(14448,1)*exp(2*pi*I*Rational(6,60)) + Rational(28360,1)*exp(2*pi*I*Rational(7,60)) + Rational(-42880,1)*exp(2*pi*I*Rational(8,60)) + Rational(-37438,1)*exp(2*pi*I*Rational(9,60)) + Rational(30920,1)*exp(2*pi*I*Rational(10,60)) + Rational(-37438,1)*exp(2*pi*I*Rational(11,60)) + Rational(-28360,1)*exp(2*pi*I*Rational(13,60)) + Rational(-14448,1)*exp(2*pi*I*Rational(14,60)) + Rational(59044,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(86404,1) + Rational(65798,1)*exp(2*pi*I*Rational(1,60)) + Rational(42880,1)*exp(2*pi*I*Rational(2,60)) + Rational(-57328,1)*exp(2*pi*I*Rational(4,60)) + Rational(23880,1)*exp(2*pi*I*Rational(5,60)) + Rational(-57328,1)*exp(2*pi*I*Rational(6,60)) + Rational(-28360,1)*exp(2*pi*I*Rational(7,60)) + Rational(-42880,1)*exp(2*pi*I*Rational(8,60)) + Rational(-65798,1)*exp(2*pi*I*Rational(9,60)) + Rational(30920,1)*exp(2*pi*I*Rational(10,60)) + Rational(-65798,1)*exp(2*pi*I*Rational(11,60)) + Rational(28360,1)*exp(2*pi*I*Rational(13,60)) + Rational(57328,1)*exp(2*pi*I*Rational(14,60)) + Rational(63524,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(2280,1) + Rational(10264,1)*exp(2*pi*I*Rational(1,60)) + Rational(19760,1)*exp(2*pi*I*Rational(2,60)) + Rational(-9880,1)*exp(2*pi*I*Rational(4,60)) + Rational(-9880,1)*exp(2*pi*I*Rational(6,60)) + Rational(-19760,1)*exp(2*pi*I*Rational(8,60)) + Rational(-10264,1)*exp(2*pi*I*Rational(9,60)) + Rational(15200,1)*exp(2*pi*I*Rational(10,60)) + Rational(-10264,1)*exp(2*pi*I*Rational(11,60)) + Rational(9880,1)*exp(2*pi*I*Rational(14,60)) + Rational(32302,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(10852,1) + Rational(-32254,1)*exp(2*pi*I*Rational(1,60)) + Rational(-36160,1)*exp(2*pi*I*Rational(2,60)) + Rational(-904,1)*exp(2*pi*I*Rational(4,60)) + Rational(15400,1)*exp(2*pi*I*Rational(5,60)) + Rational(-904,1)*exp(2*pi*I*Rational(6,60)) + Rational(-16360,1)*exp(2*pi*I*Rational(7,60)) + Rational(36160,1)*exp(2*pi*I*Rational(8,60)) + Rational(32254,1)*exp(2*pi*I*Rational(9,60)) + Rational(-25000,1)*exp(2*pi*I*Rational(10,60)) + Rational(32254,1)*exp(2*pi*I*Rational(11,60)) + Rational(16360,1)*exp(2*pi*I*Rational(13,60)) + Rational(904,1)*exp(2*pi*I*Rational(14,60)) + Rational(-85012,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(2720,1) + Rational(11440,1)*exp(2*pi*I*Rational(1,60)) + Rational(10560,1)*exp(2*pi*I*Rational(2,60)) + Rational(-5280,1)*exp(2*pi*I*Rational(4,60)) + Rational(-5280,1)*exp(2*pi*I*Rational(6,60)) + Rational(-10560,1)*exp(2*pi*I*Rational(8,60)) + Rational(-11440,1)*exp(2*pi*I*Rational(9,60)) + Rational(5120,1)*exp(2*pi*I*Rational(10,60)) + Rational(-11440,1)*exp(2*pi*I*Rational(11,60)) + Rational(5280,1)*exp(2*pi*I*Rational(14,60)) + Rational(25730,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-21412,1) + Rational(-15714,1)*exp(2*pi*I*Rational(1,60)) + Rational(-6080,1)*exp(2*pi*I*Rational(2,60)) + Rational(18024,1)*exp(2*pi*I*Rational(4,60)) + Rational(-7160,1)*exp(2*pi*I*Rational(5,60)) + Rational(18024,1)*exp(2*pi*I*Rational(6,60)) + Rational(10040,1)*exp(2*pi*I*Rational(7,60)) + Rational(6080,1)*exp(2*pi*I*Rational(8,60)) + Rational(15714,1)*exp(2*pi*I*Rational(9,60)) + Rational(-5240,1)*exp(2*pi*I*Rational(10,60)) + Rational(15714,1)*exp(2*pi*I*Rational(11,60)) + Rational(-10040,1)*exp(2*pi*I*Rational(13,60)) + Rational(-18024,1)*exp(2*pi*I*Rational(14,60)) + Rational(-15452,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(840,1) + Rational(9432,1)*exp(2*pi*I*Rational(1,60)) + Rational(7280,1)*exp(2*pi*I*Rational(2,60)) + Rational(-3640,1)*exp(2*pi*I*Rational(4,60)) + Rational(-3640,1)*exp(2*pi*I*Rational(6,60)) + Rational(-7280,1)*exp(2*pi*I*Rational(8,60)) + Rational(-9432,1)*exp(2*pi*I*Rational(9,60)) + Rational(5600,1)*exp(2*pi*I*Rational(10,60)) + Rational(-9432,1)*exp(2*pi*I*Rational(11,60)) + Rational(3640,1)*exp(2*pi*I*Rational(14,60)) + Rational(14726,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(3980,1) + Rational(490,1)*exp(2*pi*I*Rational(1,60)) + Rational(-640,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1600,1)*exp(2*pi*I*Rational(4,60)) + Rational(1320,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1600,1)*exp(2*pi*I*Rational(6,60)) + Rational(-1960,1)*exp(2*pi*I*Rational(7,60)) + Rational(640,1)*exp(2*pi*I*Rational(8,60)) + Rational(-490,1)*exp(2*pi*I*Rational(9,60)) + Rational(-680,1)*exp(2*pi*I*Rational(10,60)) + Rational(-490,1)*exp(2*pi*I*Rational(11,60)) + Rational(1960,1)*exp(2*pi*I*Rational(13,60)) + Rational(1600,1)*exp(2*pi*I*Rational(14,60)) + Rational(-500,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {'e': (Rational(-305,1)*exp(2*pi*I*Rational(1,4))), 'm': 8}
+                            ],
+                            'mu': 3
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(324,1) + Rational(-110,1)*exp(2*pi*I*Rational(1,60)) + Rational(153,1)*exp(2*pi*I*Rational(2,60)) + Rational(40,1)*exp(2*pi*I*Rational(5,60)) + Rational(-110,1)*exp(2*pi*I*Rational(7,60)) + Rational(-153,1)*exp(2*pi*I*Rational(8,60)) + Rational(110,1)*exp(2*pi*I*Rational(9,60)) + Rational(-324,1)*exp(2*pi*I*Rational(10,60)) + Rational(110,1)*exp(2*pi*I*Rational(11,60)) + Rational(110,1)*exp(2*pi*I*Rational(13,60)) + Rational(-190,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {'e': (Rational(-960,1)*exp(2*pi*I*Rational(1,12))), 'm': -7},
+                                {
+                                    'e': (Rational(-240,1) + Rational(-496,1)*exp(2*pi*I*Rational(1,60)) + Rational(1272,1)*exp(2*pi*I*Rational(2,60)) + Rational(-928,1)*exp(2*pi*I*Rational(5,60)) + Rational(-496,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1272,1)*exp(2*pi*I*Rational(8,60)) + Rational(496,1)*exp(2*pi*I*Rational(9,60)) + Rational(240,1)*exp(2*pi*I*Rational(10,60)) + Rational(496,1)*exp(2*pi*I*Rational(11,60)) + Rational(496,1)*exp(2*pi*I*Rational(13,60)) + Rational(1360,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-896,1) + Rational(4608,1)*exp(2*pi*I*Rational(1,60)) + Rational(-640,1)*exp(2*pi*I*Rational(2,60)) + Rational(1280,1)*exp(2*pi*I*Rational(4,60)) + Rational(-960,1)*exp(2*pi*I*Rational(5,60)) + Rational(1280,1)*exp(2*pi*I*Rational(6,60)) + Rational(-4608,1)*exp(2*pi*I*Rational(7,60)) + Rational(640,1)*exp(2*pi*I*Rational(8,60)) + Rational(-4608,1)*exp(2*pi*I*Rational(9,60)) + Rational(384,1)*exp(2*pi*I*Rational(10,60)) + Rational(-4608,1)*exp(2*pi*I*Rational(11,60)) + Rational(4608,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1280,1)*exp(2*pi*I*Rational(14,60)) + Rational(4608,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-8976,1) + Rational(8920,1)*exp(2*pi*I*Rational(1,60)) + Rational(-2724,1)*exp(2*pi*I*Rational(2,60)) + Rational(8352,1)*exp(2*pi*I*Rational(5,60)) + Rational(8920,1)*exp(2*pi*I*Rational(7,60)) + Rational(2724,1)*exp(2*pi*I*Rational(8,60)) + Rational(-8920,1)*exp(2*pi*I*Rational(9,60)) + Rational(8976,1)*exp(2*pi*I*Rational(10,60)) + Rational(-8920,1)*exp(2*pi*I*Rational(11,60)) + Rational(-8920,1)*exp(2*pi*I*Rational(13,60)) + Rational(-7784,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-3712,1) + Rational(-7680,1)*exp(2*pi*I*Rational(1,60)) + Rational(128,1)*exp(2*pi*I*Rational(2,60)) + Rational(-256,1)*exp(2*pi*I*Rational(4,60)) + Rational(12096,1)*exp(2*pi*I*Rational(5,60)) + Rational(-256,1)*exp(2*pi*I*Rational(6,60)) + Rational(7680,1)*exp(2*pi*I*Rational(7,60)) + Rational(-128,1)*exp(2*pi*I*Rational(8,60)) + Rational(7680,1)*exp(2*pi*I*Rational(9,60)) + Rational(-3968,1)*exp(2*pi*I*Rational(10,60)) + Rational(7680,1)*exp(2*pi*I*Rational(11,60)) + Rational(-7680,1)*exp(2*pi*I*Rational(13,60)) + Rational(256,1)*exp(2*pi*I*Rational(14,60)) + Rational(-7680,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-3600,1) + Rational(-5328,1)*exp(2*pi*I*Rational(1,60)) + Rational(-1080,1)*exp(2*pi*I*Rational(2,60)) + Rational(-10720,1)*exp(2*pi*I*Rational(5,60)) + Rational(-5328,1)*exp(2*pi*I*Rational(7,60)) + Rational(1080,1)*exp(2*pi*I*Rational(8,60)) + Rational(5328,1)*exp(2*pi*I*Rational(9,60)) + Rational(3600,1)*exp(2*pi*I*Rational(10,60)) + Rational(5328,1)*exp(2*pi*I*Rational(11,60)) + Rational(5328,1)*exp(2*pi*I*Rational(13,60)) + Rational(16112,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(5376,1) + Rational(2816,1)*exp(2*pi*I*Rational(2,60)) + Rational(-5632,1)*exp(2*pi*I*Rational(4,60)) + Rational(-24768,1)*exp(2*pi*I*Rational(5,60)) + Rational(-5632,1)*exp(2*pi*I*Rational(6,60)) + Rational(-2816,1)*exp(2*pi*I*Rational(8,60)) + Rational(-256,1)*exp(2*pi*I*Rational(10,60)) + Rational(5632,1)*exp(2*pi*I*Rational(14,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-3240,1) + Rational(-1524,1)*exp(2*pi*I*Rational(1,60)) + Rational(-2346,1)*exp(2*pi*I*Rational(2,60)) + Rational(-23376,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1524,1)*exp(2*pi*I*Rational(7,60)) + Rational(2346,1)*exp(2*pi*I*Rational(8,60)) + Rational(1524,1)*exp(2*pi*I*Rational(9,60)) + Rational(3240,1)*exp(2*pi*I*Rational(10,60)) + Rational(1524,1)*exp(2*pi*I*Rational(11,60)) + Rational(1524,1)*exp(2*pi*I*Rational(13,60)) + Rational(45228,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-5376,1) + Rational(-2816,1)*exp(2*pi*I*Rational(2,60)) + Rational(5632,1)*exp(2*pi*I*Rational(4,60)) + Rational(24768,1)*exp(2*pi*I*Rational(5,60)) + Rational(5632,1)*exp(2*pi*I*Rational(6,60)) + Rational(2816,1)*exp(2*pi*I*Rational(8,60)) + Rational(256,1)*exp(2*pi*I*Rational(10,60)) + Rational(-5632,1)*exp(2*pi*I*Rational(14,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(23664,1) + Rational(-7440,1)*exp(2*pi*I*Rational(1,60)) + Rational(11592,1)*exp(2*pi*I*Rational(2,60)) + Rational(-8288,1)*exp(2*pi*I*Rational(5,60)) + Rational(-7440,1)*exp(2*pi*I*Rational(7,60)) + Rational(-11592,1)*exp(2*pi*I*Rational(8,60)) + Rational(7440,1)*exp(2*pi*I*Rational(9,60)) + Rational(-23664,1)*exp(2*pi*I*Rational(10,60)) + Rational(7440,1)*exp(2*pi*I*Rational(11,60)) + Rational(7440,1)*exp(2*pi*I*Rational(13,60)) + Rational(9136,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(3712,1) + Rational(7680,1)*exp(2*pi*I*Rational(1,60)) + Rational(-128,1)*exp(2*pi*I*Rational(2,60)) + Rational(256,1)*exp(2*pi*I*Rational(4,60)) + Rational(-12096,1)*exp(2*pi*I*Rational(5,60)) + Rational(256,1)*exp(2*pi*I*Rational(6,60)) + Rational(-7680,1)*exp(2*pi*I*Rational(7,60)) + Rational(128,1)*exp(2*pi*I*Rational(8,60)) + Rational(-7680,1)*exp(2*pi*I*Rational(9,60)) + Rational(3968,1)*exp(2*pi*I*Rational(10,60)) + Rational(-7680,1)*exp(2*pi*I*Rational(11,60)) + Rational(7680,1)*exp(2*pi*I*Rational(13,60)) + Rational(-256,1)*exp(2*pi*I*Rational(14,60)) + Rational(7680,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(7536,1) + Rational(8984,1)*exp(2*pi*I*Rational(1,60)) + Rational(-2340,1)*exp(2*pi*I*Rational(2,60)) + Rational(5664,1)*exp(2*pi*I*Rational(5,60)) + Rational(8984,1)*exp(2*pi*I*Rational(7,60)) + Rational(2340,1)*exp(2*pi*I*Rational(8,60)) + Rational(-8984,1)*exp(2*pi*I*Rational(9,60)) + Rational(-7536,1)*exp(2*pi*I*Rational(10,60)) + Rational(-8984,1)*exp(2*pi*I*Rational(11,60)) + Rational(-8984,1)*exp(2*pi*I*Rational(13,60)) + Rational(-2344,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(896,1) + Rational(-4608,1)*exp(2*pi*I*Rational(1,60)) + Rational(640,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1280,1)*exp(2*pi*I*Rational(4,60)) + Rational(960,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1280,1)*exp(2*pi*I*Rational(6,60)) + Rational(4608,1)*exp(2*pi*I*Rational(7,60)) + Rational(-640,1)*exp(2*pi*I*Rational(8,60)) + Rational(4608,1)*exp(2*pi*I*Rational(9,60)) + Rational(-384,1)*exp(2*pi*I*Rational(10,60)) + Rational(4608,1)*exp(2*pi*I*Rational(11,60)) + Rational(-4608,1)*exp(2*pi*I*Rational(13,60)) + Rational(1280,1)*exp(2*pi*I*Rational(14,60)) + Rational(-4608,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(912,1) + Rational(208,1)*exp(2*pi*I*Rational(1,60)) + Rational(-2952,1)*exp(2*pi*I*Rational(2,60)) + Rational(-32,1)*exp(2*pi*I*Rational(5,60)) + Rational(208,1)*exp(2*pi*I*Rational(7,60)) + Rational(2952,1)*exp(2*pi*I*Rational(8,60)) + Rational(-208,1)*exp(2*pi*I*Rational(9,60)) + Rational(-912,1)*exp(2*pi*I*Rational(10,60)) + Rational(-208,1)*exp(2*pi*I*Rational(11,60)) + Rational(-208,1)*exp(2*pi*I*Rational(13,60)) + Rational(272,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {'e': (Rational(960,1)*exp(2*pi*I*Rational(1,12))), 'm': 7},
+                                {
+                                    'e': (Rational(-252,1) + Rational(-142,1)*exp(2*pi*I*Rational(1,60)) + Rational(-39,1)*exp(2*pi*I*Rational(2,60)) + Rational(104,1)*exp(2*pi*I*Rational(5,60)) + Rational(-142,1)*exp(2*pi*I*Rational(7,60)) + Rational(39,1)*exp(2*pi*I*Rational(8,60)) + Rational(142,1)*exp(2*pi*I*Rational(9,60)) + Rational(252,1)*exp(2*pi*I*Rational(10,60)) + Rational(142,1)*exp(2*pi*I*Rational(11,60)) + Rational(142,1)*exp(2*pi*I*Rational(13,60)) + Rational(-350,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                }
+                            ],
+                            'mu': 4
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-75,1) + Rational(-9,1)*exp(2*pi*I*Rational(2,60)) + Rational(-9,1)*exp(2*pi*I*Rational(4,60)) + Rational(-124,1)*exp(2*pi*I*Rational(5,60)) + Rational(-9,1)*exp(2*pi*I*Rational(6,60)) + Rational(-118,1)*exp(2*pi*I*Rational(7,60)) + Rational(9,1)*exp(2*pi*I*Rational(8,60)) + Rational(42,1)*exp(2*pi*I*Rational(10,60)) + Rational(118,1)*exp(2*pi*I*Rational(13,60)) + Rational(9,1)*exp(2*pi*I*Rational(14,60)) + Rational(124,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {'e': (Rational(-640,1)*exp(2*pi*I*Rational(1,12))), 'm': -7},
+                                {
+                                    'e': (Rational(856,1) + Rational(-472,1)*exp(2*pi*I*Rational(2,60)) + Rational(-472,1)*exp(2*pi*I*Rational(4,60)) + Rational(-3776,1)*exp(2*pi*I*Rational(5,60)) + Rational(-472,1)*exp(2*pi*I*Rational(6,60)) + Rational(-2864,1)*exp(2*pi*I*Rational(7,60)) + Rational(472,1)*exp(2*pi*I*Rational(8,60)) + Rational(-192,1)*exp(2*pi*I*Rational(10,60)) + Rational(2864,1)*exp(2*pi*I*Rational(13,60)) + Rational(472,1)*exp(2*pi*I*Rational(14,60)) + Rational(3776,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-1152,1) + Rational(3072,1)*exp(2*pi*I*Rational(1,60)) + Rational(1920,1)*exp(2*pi*I*Rational(2,60)) + Rational(3200,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1536,1)*exp(2*pi*I*Rational(5,60)) + Rational(3200,1)*exp(2*pi*I*Rational(6,60)) + Rational(-3072,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1920,1)*exp(2*pi*I*Rational(8,60)) + Rational(-3072,1)*exp(2*pi*I*Rational(9,60)) + Rational(-640,1)*exp(2*pi*I*Rational(10,60)) + Rational(-3072,1)*exp(2*pi*I*Rational(11,60)) + Rational(3072,1)*exp(2*pi*I*Rational(13,60)) + Rational(-3200,1)*exp(2*pi*I*Rational(14,60)) + Rational(3968,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(6764,1) + Rational(-2076,1)*exp(2*pi*I*Rational(2,60)) + Rational(-2076,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1104,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2076,1)*exp(2*pi*I*Rational(6,60)) + Rational(1208,1)*exp(2*pi*I*Rational(7,60)) + Rational(2076,1)*exp(2*pi*I*Rational(8,60)) + Rational(-2344,1)*exp(2*pi*I*Rational(10,60)) + Rational(-1208,1)*exp(2*pi*I*Rational(13,60)) + Rational(2076,1)*exp(2*pi*I*Rational(14,60)) + Rational(1104,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-31104,1) + Rational(-5120,1)*exp(2*pi*I*Rational(1,60)) + Rational(640,1)*exp(2*pi*I*Rational(2,60)) + Rational(384,1)*exp(2*pi*I*Rational(4,60)) + Rational(5504,1)*exp(2*pi*I*Rational(5,60)) + Rational(384,1)*exp(2*pi*I*Rational(6,60)) + Rational(-640,1)*exp(2*pi*I*Rational(8,60)) + Rational(5120,1)*exp(2*pi*I*Rational(9,60)) + Rational(11392,1)*exp(2*pi*I*Rational(10,60)) + Rational(5120,1)*exp(2*pi*I*Rational(11,60)) + Rational(-384,1)*exp(2*pi*I*Rational(14,60)) + Rational(-2560,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(6248,1) + Rational(-1768,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1768,1)*exp(2*pi*I*Rational(4,60)) + Rational(-8384,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1768,1)*exp(2*pi*I*Rational(6,60)) + Rational(26352,1)*exp(2*pi*I*Rational(7,60)) + Rational(1768,1)*exp(2*pi*I*Rational(8,60)) + Rational(-2240,1)*exp(2*pi*I*Rational(10,60)) + Rational(-26352,1)*exp(2*pi*I*Rational(13,60)) + Rational(1768,1)*exp(2*pi*I*Rational(14,60)) + Rational(8384,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-6400,1) + Rational(-8448,1)*exp(2*pi*I*Rational(2,60)) + Rational(-14080,1)*exp(2*pi*I*Rational(4,60)) + Rational(-14080,1)*exp(2*pi*I*Rational(6,60)) + Rational(8448,1)*exp(2*pi*I*Rational(8,60)) + Rational(9984,1)*exp(2*pi*I*Rational(10,60)) + Rational(14080,1)*exp(2*pi*I*Rational(14,60)) + Rational(-16512,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-13698,1) + Rational(1290,1)*exp(2*pi*I*Rational(2,60)) + Rational(1290,1)*exp(2*pi*I*Rational(4,60)) + Rational(19800,1)*exp(2*pi*I*Rational(5,60)) + Rational(1290,1)*exp(2*pi*I*Rational(6,60)) + Rational(10908,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1290,1)*exp(2*pi*I*Rational(8,60)) + Rational(6204,1)*exp(2*pi*I*Rational(10,60)) + Rational(-10908,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1290,1)*exp(2*pi*I*Rational(14,60)) + Rational(-19800,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-12032,1) + Rational(-14080,1)*exp(2*pi*I*Rational(2,60)) + Rational(-8448,1)*exp(2*pi*I*Rational(4,60)) + Rational(16512,1)*exp(2*pi*I*Rational(5,60)) + Rational(-8448,1)*exp(2*pi*I*Rational(6,60)) + Rational(14080,1)*exp(2*pi*I*Rational(8,60)) + Rational(10496,1)*exp(2*pi*I*Rational(10,60)) + Rational(8448,1)*exp(2*pi*I*Rational(14,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-7704,1) + Rational(-5992,1)*exp(2*pi*I*Rational(2,60)) + Rational(-5992,1)*exp(2*pi*I*Rational(4,60)) + Rational(-10816,1)*exp(2*pi*I*Rational(5,60)) + Rational(-5992,1)*exp(2*pi*I*Rational(6,60)) + Rational(28464,1)*exp(2*pi*I*Rational(7,60)) + Rational(5992,1)*exp(2*pi*I*Rational(8,60)) + Rational(6848,1)*exp(2*pi*I*Rational(10,60)) + Rational(-28464,1)*exp(2*pi*I*Rational(13,60)) + Rational(5992,1)*exp(2*pi*I*Rational(14,60)) + Rational(10816,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-31360,1) + Rational(5120,1)*exp(2*pi*I*Rational(1,60)) + Rational(384,1)*exp(2*pi*I*Rational(2,60)) + Rational(640,1)*exp(2*pi*I*Rational(4,60)) + Rational(-2560,1)*exp(2*pi*I*Rational(5,60)) + Rational(640,1)*exp(2*pi*I*Rational(6,60)) + Rational(-5120,1)*exp(2*pi*I*Rational(7,60)) + Rational(-384,1)*exp(2*pi*I*Rational(8,60)) + Rational(-5120,1)*exp(2*pi*I*Rational(9,60)) + Rational(19328,1)*exp(2*pi*I*Rational(10,60)) + Rational(-5120,1)*exp(2*pi*I*Rational(11,60)) + Rational(5120,1)*exp(2*pi*I*Rational(13,60)) + Rational(-640,1)*exp(2*pi*I*Rational(14,60)) + Rational(-384,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-4116,1) + Rational(-2204,1)*exp(2*pi*I*Rational(2,60)) + Rational(-2204,1)*exp(2*pi*I*Rational(4,60)) + Rational(1584,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2204,1)*exp(2*pi*I*Rational(6,60)) + Rational(1144,1)*exp(2*pi*I*Rational(7,60)) + Rational(2204,1)*exp(2*pi*I*Rational(8,60)) + Rational(3160,1)*exp(2*pi*I*Rational(10,60)) + Rational(-1144,1)*exp(2*pi*I*Rational(13,60)) + Rational(2204,1)*exp(2*pi*I*Rational(14,60)) + Rational(-1584,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(128,1) + Rational(-3072,1)*exp(2*pi*I*Rational(1,60)) + Rational(3200,1)*exp(2*pi*I*Rational(2,60)) + Rational(1920,1)*exp(2*pi*I*Rational(4,60)) + Rational(-896,1)*exp(2*pi*I*Rational(5,60)) + Rational(1920,1)*exp(2*pi*I*Rational(6,60)) + Rational(-3200,1)*exp(2*pi*I*Rational(8,60)) + Rational(3072,1)*exp(2*pi*I*Rational(9,60)) + Rational(-1408,1)*exp(2*pi*I*Rational(10,60)) + Rational(3072,1)*exp(2*pi*I*Rational(11,60)) + Rational(-1920,1)*exp(2*pi*I*Rational(14,60)) + Rational(-1536,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-1320,1) + Rational(936,1)*exp(2*pi*I*Rational(2,60)) + Rational(936,1)*exp(2*pi*I*Rational(4,60)) + Rational(-4672,1)*exp(2*pi*I*Rational(5,60)) + Rational(936,1)*exp(2*pi*I*Rational(6,60)) + Rational(-3568,1)*exp(2*pi*I*Rational(7,60)) + Rational(-936,1)*exp(2*pi*I*Rational(8,60)) + Rational(192,1)*exp(2*pi*I*Rational(10,60)) + Rational(3568,1)*exp(2*pi*I*Rational(13,60)) + Rational(-936,1)*exp(2*pi*I*Rational(14,60)) + Rational(4672,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {'e': (Rational(640,1)*exp(2*pi*I*Rational(1,4))), 'm': 7},
+                                {
+                                    'e': (Rational(245,1) + Rational(55,1)*exp(2*pi*I*Rational(2,60)) + Rational(55,1)*exp(2*pi*I*Rational(4,60)) + Rational(-188,1)*exp(2*pi*I*Rational(5,60)) + Rational(55,1)*exp(2*pi*I*Rational(6,60)) + Rational(-86,1)*exp(2*pi*I*Rational(7,60)) + Rational(-55,1)*exp(2*pi*I*Rational(8,60)) + Rational(-150,1)*exp(2*pi*I*Rational(10,60)) + Rational(86,1)*exp(2*pi*I*Rational(13,60)) + Rational(-55,1)*exp(2*pi*I*Rational(14,60)) + Rational(188,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                }
+                            ],
+                            'mu': 5
+                        }
+                    ]
+                },
+                {
+                    'J': 8,
+                    'corepresentation': 'H',
+                    'dim': 5,
+                    'from': {'irrep': 'Hg', 'kappa': 2},
+                    'kappa': 2,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(19540780917,1) + Rational(-38876410233,1)*exp(2*pi*I*Rational(1,60)) + Rational(7584880162,1)*exp(2*pi*I*Rational(2,60)) + Rational(-15169760324,1)*exp(2*pi*I*Rational(4,60)) + Rational(50585400120,1)*exp(2*pi*I*Rational(5,60)) + Rational(-15169760324,1)*exp(2*pi*I*Rational(6,60)) + Rational(38876410233,1)*exp(2*pi*I*Rational(7,60)) + Rational(-7584880162,1)*exp(2*pi*I*Rational(8,60)) + Rational(38876410233,1)*exp(2*pi*I*Rational(9,60)) + Rational(4371020593,1)*exp(2*pi*I*Rational(10,60)) + Rational(38876410233,1)*exp(2*pi*I*Rational(11,60)) + Rational(-38876410233,1)*exp(2*pi*I*Rational(13,60)) + Rational(15169760324,1)*exp(2*pi*I*Rational(14,60)) + Rational(-38876410233,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(-141733070348,1) + Rational(-12386800256,1)*exp(2*pi*I*Rational(1,60)) + Rational(-107675065196,1)*exp(2*pi*I*Rational(2,60)) + Rational(276326220832,1)*exp(2*pi*I*Rational(4,60)) + Rational(-89633657940,1)*exp(2*pi*I*Rational(5,60)) + Rational(276326220832,1)*exp(2*pi*I*Rational(6,60)) + Rational(-55745974256,1)*exp(2*pi*I*Rational(7,60)) + Rational(107675065196,1)*exp(2*pi*I*Rational(8,60)) + Rational(12386800256,1)*exp(2*pi*I*Rational(9,60)) + Rational(71541296444,1)*exp(2*pi*I*Rational(10,60)) + Rational(12386800256,1)*exp(2*pi*I*Rational(11,60)) + Rational(55745974256,1)*exp(2*pi*I*Rational(13,60)) + Rational(-276326220832,1)*exp(2*pi*I*Rational(14,60)) + Rational(41733864664,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(152967026460,1) + Rational(364254993900,1)*exp(2*pi*I*Rational(1,60)) + Rational(82699689240,1)*exp(2*pi*I*Rational(2,60)) + Rational(-165399378480,1)*exp(2*pi*I*Rational(4,60)) + Rational(-335766757140,1)*exp(2*pi*I*Rational(5,60)) + Rational(-165399378480,1)*exp(2*pi*I*Rational(6,60)) + Rational(-364254993900,1)*exp(2*pi*I*Rational(7,60)) + Rational(-82699689240,1)*exp(2*pi*I*Rational(8,60)) + Rational(-364254993900,1)*exp(2*pi*I*Rational(9,60)) + Rational(-12432352020,1)*exp(2*pi*I*Rational(10,60)) + Rational(-364254993900,1)*exp(2*pi*I*Rational(11,60)) + Rational(364254993900,1)*exp(2*pi*I*Rational(13,60)) + Rational(165399378480,1)*exp(2*pi*I*Rational(14,60)) + Rational(364254993900,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(147944474020,1) + Rational(267974210560,1)*exp(2*pi*I*Rational(1,60)) + Rational(-375928664860,1)*exp(2*pi*I*Rational(2,60)) + Rational(607191122720,1)*exp(2*pi*I*Rational(4,60)) + Rational(212374571500,1)*exp(2*pi*I*Rational(5,60)) + Rational(607191122720,1)*exp(2*pi*I*Rational(6,60)) + Rational(-77640941840,1)*exp(2*pi*I*Rational(7,60)) + Rational(375928664860,1)*exp(2*pi*I*Rational(8,60)) + Rational(-267974210560,1)*exp(2*pi*I*Rational(9,60)) + Rational(636292837740,1)*exp(2*pi*I*Rational(10,60)) + Rational(-267974210560,1)*exp(2*pi*I*Rational(11,60)) + Rational(77640941840,1)*exp(2*pi*I*Rational(13,60)) + Rational(-607191122720,1)*exp(2*pi*I*Rational(14,60)) + Rational(-150881584840,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-809831950200,1) + Rational(-350879747400,1)*exp(2*pi*I*Rational(1,60)) + Rational(-584449866000,1)*exp(2*pi*I*Rational(2,60)) + Rational(1168899732000,1)*exp(2*pi*I*Rational(4,60)) + Rational(-3004059736860,1)*exp(2*pi*I*Rational(5,60)) + Rational(1168899732000,1)*exp(2*pi*I*Rational(6,60)) + Rational(350879747400,1)*exp(2*pi*I*Rational(7,60)) + Rational(584449866000,1)*exp(2*pi*I*Rational(8,60)) + Rational(350879747400,1)*exp(2*pi*I*Rational(9,60)) + Rational(359067781800,1)*exp(2*pi*I*Rational(10,60)) + Rational(350879747400,1)*exp(2*pi*I*Rational(11,60)) + Rational(-350879747400,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1168899732000,1)*exp(2*pi*I*Rational(14,60)) + Rational(-350879747400,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(558877677540,1) + Rational(363193194000,1)*exp(2*pi*I*Rational(1,60)) + Rational(-837346922412,1)*exp(2*pi*I*Rational(2,60)) + Rational(1460157744864,1)*exp(2*pi*I*Rational(4,60)) + Rational(-2069870551476,1)*exp(2*pi*I*Rational(5,60)) + Rational(1460157744864,1)*exp(2*pi*I*Rational(6,60)) + Rational(-3015185540640,1)*exp(2*pi*I*Rational(7,60)) + Rational(837346922412,1)*exp(2*pi*I*Rational(8,60)) + Rational(-363193194000,1)*exp(2*pi*I*Rational(9,60)) + Rational(1732135365324,1)*exp(2*pi*I*Rational(10,60)) + Rational(-363193194000,1)*exp(2*pi*I*Rational(11,60)) + Rational(3015185540640,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1460157744864,1)*exp(2*pi*I*Rational(14,60)) + Rational(1802808250152,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-84272643364,1) + Rational(2942557152444,1)*exp(2*pi*I*Rational(1,60)) + Rational(151160451624,1)*exp(2*pi*I*Rational(2,60)) + Rational(-302320903248,1)*exp(2*pi*I*Rational(4,60)) + Rational(-4330833811668,1)*exp(2*pi*I*Rational(5,60)) + Rational(-302320903248,1)*exp(2*pi*I*Rational(6,60)) + Rational(-2942557152444,1)*exp(2*pi*I*Rational(7,60)) + Rational(-151160451624,1)*exp(2*pi*I*Rational(8,60)) + Rational(-2942557152444,1)*exp(2*pi*I*Rational(9,60)) + Rational(-386593546612,1)*exp(2*pi*I*Rational(10,60)) + Rational(-2942557152444,1)*exp(2*pi*I*Rational(11,60)) + Rational(2942557152444,1)*exp(2*pi*I*Rational(13,60)) + Rational(302320903248,1)*exp(2*pi*I*Rational(14,60)) + Rational(2942557152444,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(5902335018580,1) + Rational(-227781932560,1)*exp(2*pi*I*Rational(1,60)) + Rational(3884897120260,1)*exp(2*pi*I*Rational(2,60)) + Rational(-5442193970720,1)*exp(2*pi*I*Rational(4,60)) + Rational(-2464062786900,1)*exp(2*pi*I*Rational(5,60)) + Rational(-5442193970720,1)*exp(2*pi*I*Rational(6,60)) + Rational(-1133417016160,1)*exp(2*pi*I*Rational(7,60)) + Rational(-3884897120260,1)*exp(2*pi*I*Rational(8,60)) + Rational(227781932560,1)*exp(2*pi*I*Rational(9,60)) + Rational(-1648274838340,1)*exp(2*pi*I*Rational(10,60)) + Rational(227781932560,1)*exp(2*pi*I*Rational(11,60)) + Rational(1133417016160,1)*exp(2*pi*I*Rational(13,60)) + Rational(5442193970720,1)*exp(2*pi*I*Rational(14,60)) + Rational(3765109523240,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(899399363850,1) + Rational(6591313973790,1)*exp(2*pi*I*Rational(1,60)) + Rational(385148754900,1)*exp(2*pi*I*Rational(2,60)) + Rational(-770297509800,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1488141221580,1)*exp(2*pi*I*Rational(5,60)) + Rational(-770297509800,1)*exp(2*pi*I*Rational(6,60)) + Rational(-6591313973790,1)*exp(2*pi*I*Rational(7,60)) + Rational(-385148754900,1)*exp(2*pi*I*Rational(8,60)) + Rational(-6591313973790,1)*exp(2*pi*I*Rational(9,60)) + Rational(129101854050,1)*exp(2*pi*I*Rational(10,60)) + Rational(-6591313973790,1)*exp(2*pi*I*Rational(11,60)) + Rational(6591313973790,1)*exp(2*pi*I*Rational(13,60)) + Rational(770297509800,1)*exp(2*pi*I*Rational(14,60)) + Rational(6591313973790,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(3793919132380,1) + Rational(1133417016160,1)*exp(2*pi*I*Rational(1,60)) + Rational(1557296850460,1)*exp(2*pi*I*Rational(2,60)) + Rational(-5442193970720,1)*exp(2*pi*I*Rational(4,60)) + Rational(1528828668900,1)*exp(2*pi*I*Rational(5,60)) + Rational(-5442193970720,1)*exp(2*pi*I*Rational(6,60)) + Rational(227781932560,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1557296850460,1)*exp(2*pi*I*Rational(8,60)) + Rational(-1133417016160,1)*exp(2*pi*I*Rational(9,60)) + Rational(460141047860,1)*exp(2*pi*I*Rational(10,60)) + Rational(-1133417016160,1)*exp(2*pi*I*Rational(11,60)) + Rational(-227781932560,1)*exp(2*pi*I*Rational(13,60)) + Rational(5442193970720,1)*exp(2*pi*I*Rational(14,60)) + Rational(-2859474439640,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-3308004455756,1) + Rational(3716983863684,1)*exp(2*pi*I*Rational(1,60)) + Rational(-2005517516184,1)*exp(2*pi*I*Rational(2,60)) + Rational(4011035032368,1)*exp(2*pi*I*Rational(4,60)) + Rational(-5961084335388,1)*exp(2*pi*I*Rational(5,60)) + Rational(4011035032368,1)*exp(2*pi*I*Rational(6,60)) + Rational(-3716983863684,1)*exp(2*pi*I*Rational(7,60)) + Rational(2005517516184,1)*exp(2*pi*I*Rational(8,60)) + Rational(-3716983863684,1)*exp(2*pi*I*Rational(9,60)) + Rational(703030576612,1)*exp(2*pi*I*Rational(10,60)) + Rational(-3716983863684,1)*exp(2*pi*I*Rational(11,60)) + Rational(3716983863684,1)*exp(2*pi*I*Rational(13,60)) + Rational(-4011035032368,1)*exp(2*pi*I*Rational(14,60)) + Rational(3716983863684,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(271977620460,1) + Rational(3015185540640,1)*exp(2*pi*I*Rational(1,60)) + Rational(-622810822452,1)*exp(2*pi*I*Rational(2,60)) + Rational(1460157744864,1)*exp(2*pi*I*Rational(4,60)) + Rational(-630255495324,1)*exp(2*pi*I*Rational(5,60)) + Rational(1460157744864,1)*exp(2*pi*I*Rational(6,60)) + Rational(-363193194000,1)*exp(2*pi*I*Rational(7,60)) + Rational(622810822452,1)*exp(2*pi*I*Rational(8,60)) + Rational(-3015185540640,1)*exp(2*pi*I*Rational(9,60)) + Rational(2019035422404,1)*exp(2*pi*I*Rational(10,60)) + Rational(-3015185540640,1)*exp(2*pi*I*Rational(11,60)) + Rational(363193194000,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1460157744864,1)*exp(2*pi*I*Rational(14,60)) + Rational(1575570484488,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {'e': (Rational(-3037220883060,1)*exp(2*pi*I*Rational(1,12))), 'm': 4},
+                                {
+                                    'e': (Rational(29101715020,1) + Rational(77640941840,1)*exp(2*pi*I*Rational(1,60)) + Rational(-231262457860,1)*exp(2*pi*I*Rational(2,60)) + Rational(607191122720,1)*exp(2*pi*I*Rational(4,60)) + Rational(-206481223900,1)*exp(2*pi*I*Rational(5,60)) + Rational(607191122720,1)*exp(2*pi*I*Rational(6,60)) + Rational(-267974210560,1)*exp(2*pi*I*Rational(7,60)) + Rational(231262457860,1)*exp(2*pi*I*Rational(8,60)) + Rational(-77640941840,1)*exp(2*pi*I*Rational(9,60)) + Rational(755135596740,1)*exp(2*pi*I*Rational(10,60)) + Rational(-77640941840,1)*exp(2*pi*I*Rational(11,60)) + Rational(267974210560,1)*exp(2*pi*I*Rational(13,60)) + Rational(-607191122720,1)*exp(2*pi*I*Rational(14,60)) + Rational(496496737240,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-134609737260,1) + Rational(546943036500,1)*exp(2*pi*I*Rational(1,60)) + Rational(-298652374440,1)*exp(2*pi*I*Rational(2,60)) + Rational(597304748880,1)*exp(2*pi*I*Rational(4,60)) + Rational(-462350873340,1)*exp(2*pi*I*Rational(5,60)) + Rational(597304748880,1)*exp(2*pi*I*Rational(6,60)) + Rational(-546943036500,1)*exp(2*pi*I*Rational(7,60)) + Rational(298652374440,1)*exp(2*pi*I*Rational(8,60)) + Rational(-546943036500,1)*exp(2*pi*I*Rational(9,60)) + Rational(462695011620,1)*exp(2*pi*I*Rational(10,60)) + Rational(-546943036500,1)*exp(2*pi*I*Rational(11,60)) + Rational(546943036500,1)*exp(2*pi*I*Rational(13,60)) + Rational(-597304748880,1)*exp(2*pi*I*Rational(14,60)) + Rational(546943036500,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(-204784924388,1) + Rational(55745974256,1)*exp(2*pi*I*Rational(1,60)) + Rational(-168651155636,1)*exp(2*pi*I*Rational(2,60)) + Rational(276326220832,1)*exp(2*pi*I*Rational(4,60)) + Rational(-35512993020,1)*exp(2*pi*I*Rational(5,60)) + Rational(276326220832,1)*exp(2*pi*I*Rational(6,60)) + Rational(12386800256,1)*exp(2*pi*I*Rational(7,60)) + Rational(168651155636,1)*exp(2*pi*I*Rational(8,60)) + Rational(-55745974256,1)*exp(2*pi*I*Rational(9,60)) + Rational(134593150484,1)*exp(2*pi*I*Rational(10,60)) + Rational(-55745974256,1)*exp(2*pi*I*Rational(11,60)) + Rational(-12386800256,1)*exp(2*pi*I*Rational(13,60)) + Rational(-276326220832,1)*exp(2*pi*I*Rational(14,60)) + Rational(1625309336,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-20918741127,1) + Rational(-57130270173,1)*exp(2*pi*I*Rational(1,60)) + Rational(-4518709222,1)*exp(2*pi*I*Rational(2,60)) + Rational(9037418444,1)*exp(2*pi*I*Rational(4,60)) + Rational(65251858980,1)*exp(2*pi*I*Rational(5,60)) + Rational(9037418444,1)*exp(2*pi*I*Rational(6,60)) + Rational(57130270173,1)*exp(2*pi*I*Rational(7,60)) + Rational(4518709222,1)*exp(2*pi*I*Rational(8,60)) + Rational(57130270173,1)*exp(2*pi*I*Rational(9,60)) + Rational(-11881322683,1)*exp(2*pi*I*Rational(10,60)) + Rational(57130270173,1)*exp(2*pi*I*Rational(11,60)) + Rational(-57130270173,1)*exp(2*pi*I*Rational(13,60)) + Rational(-9037418444,1)*exp(2*pi*I*Rational(14,60)) + Rational(-57130270173,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(24108579,1) + Rational(-55525976,1)*exp(2*pi*I*Rational(1,60)) + Rational(24108579,1)*exp(2*pi*I*Rational(2,60)) + Rational(-24108579,1)*exp(2*pi*I*Rational(4,60)) + Rational(-17444119,1)*exp(2*pi*I*Rational(5,60)) + Rational(-24108579,1)*exp(2*pi*I*Rational(6,60)) + Rational(27762988,1)*exp(2*pi*I*Rational(7,60)) + Rational(-24108579,1)*exp(2*pi*I*Rational(8,60)) + Rational(55525976,1)*exp(2*pi*I*Rational(9,60)) + Rational(82928604,1)*exp(2*pi*I*Rational(10,60)) + Rational(55525976,1)*exp(2*pi*I*Rational(11,60)) + Rational(-27762988,1)*exp(2*pi*I*Rational(13,60)) + Rational(24108579,1)*exp(2*pi*I*Rational(14,60)) + Rational(-72970095,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(434939192,1) + Rational(-243340640,1)*exp(2*pi*I*Rational(2,60)) + Rational(-243340640,1)*exp(2*pi*I*Rational(4,60)) + Rational(-213193260,1)*exp(2*pi*I*Rational(5,60)) + Rational(-243340640,1)*exp(2*pi*I*Rational(6,60)) + Rational(401144940,1)*exp(2*pi*I*Rational(7,60)) + Rational(243340640,1)*exp(2*pi*I*Rational(8,60)) + Rational(-95799276,1)*exp(2*pi*I*Rational(10,60)) + Rational(-401144940,1)*exp(2*pi*I*Rational(13,60)) + Rational(243340640,1)*exp(2*pi*I*Rational(14,60)) + Rational(213193260,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-1684939860,1) + Rational(1770114240,1)*exp(2*pi*I*Rational(1,60)) + Rational(-1684939860,1)*exp(2*pi*I*Rational(2,60)) + Rational(1684939860,1)*exp(2*pi*I*Rational(4,60)) + Rational(1026359340,1)*exp(2*pi*I*Rational(5,60)) + Rational(1684939860,1)*exp(2*pi*I*Rational(6,60)) + Rational(-885057120,1)*exp(2*pi*I*Rational(7,60)) + Rational(1684939860,1)*exp(2*pi*I*Rational(8,60)) + Rational(-1770114240,1)*exp(2*pi*I*Rational(9,60)) + Rational(-1183392900,1)*exp(2*pi*I*Rational(10,60)) + Rational(-1770114240,1)*exp(2*pi*I*Rational(11,60)) + Rational(885057120,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1684939860,1)*exp(2*pi*I*Rational(14,60)) + Rational(2796473580,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-257888120,1) + Rational(452258800,1)*exp(2*pi*I*Rational(2,60)) + Rational(452258800,1)*exp(2*pi*I*Rational(4,60)) + Rational(425999700,1)*exp(2*pi*I*Rational(5,60)) + Rational(452258800,1)*exp(2*pi*I*Rational(6,60)) + Rational(-337472100,1)*exp(2*pi*I*Rational(7,60)) + Rational(-452258800,1)*exp(2*pi*I*Rational(8,60)) + Rational(-97185340,1)*exp(2*pi*I*Rational(10,60)) + Rational(337472100,1)*exp(2*pi*I*Rational(13,60)) + Rational(-452258800,1)*exp(2*pi*I*Rational(14,60)) + Rational(-425999700,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-2542012200,1) + Rational(3965270400,1)*exp(2*pi*I*Rational(1,60)) + Rational(-2542012200,1)*exp(2*pi*I*Rational(2,60)) + Rational(2542012200,1)*exp(2*pi*I*Rational(4,60)) + Rational(162325800,1)*exp(2*pi*I*Rational(5,60)) + Rational(2542012200,1)*exp(2*pi*I*Rational(6,60)) + Rational(-1982635200,1)*exp(2*pi*I*Rational(7,60)) + Rational(2542012200,1)*exp(2*pi*I*Rational(8,60)) + Rational(-3965270400,1)*exp(2*pi*I*Rational(9,60)) + Rational(-1608685260,1)*exp(2*pi*I*Rational(10,60)) + Rational(-3965270400,1)*exp(2*pi*I*Rational(11,60)) + Rational(1982635200,1)*exp(2*pi*I*Rational(13,60)) + Rational(-2542012200,1)*exp(2*pi*I*Rational(14,60)) + Rational(4127596200,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(13503866376,1) + Rational(-7937193264,1)*exp(2*pi*I*Rational(2,60)) + Rational(-7937193264,1)*exp(2*pi*I*Rational(4,60)) + Rational(-8579991420,1)*exp(2*pi*I*Rational(5,60)) + Rational(-7937193264,1)*exp(2*pi*I*Rational(6,60)) + Rational(12227555340,1)*exp(2*pi*I*Rational(7,60)) + Rational(7937193264,1)*exp(2*pi*I*Rational(8,60)) + Rational(-2783336556,1)*exp(2*pi*I*Rational(10,60)) + Rational(-12227555340,1)*exp(2*pi*I*Rational(13,60)) + Rational(7937193264,1)*exp(2*pi*I*Rational(14,60)) + Rational(8579991420,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(4510806300,1) + Rational(-10346752416,1)*exp(2*pi*I*Rational(1,60)) + Rational(4510806300,1)*exp(2*pi*I*Rational(2,60)) + Rational(-4510806300,1)*exp(2*pi*I*Rational(4,60)) + Rational(-831666836,1)*exp(2*pi*I*Rational(5,60)) + Rational(-4510806300,1)*exp(2*pi*I*Rational(6,60)) + Rational(5173376208,1)*exp(2*pi*I*Rational(7,60)) + Rational(-4510806300,1)*exp(2*pi*I*Rational(8,60)) + Rational(10346752416,1)*exp(2*pi*I*Rational(9,60)) + Rational(10022680668,1)*exp(2*pi*I*Rational(10,60)) + Rational(10346752416,1)*exp(2*pi*I*Rational(11,60)) + Rational(-5173376208,1)*exp(2*pi*I*Rational(13,60)) + Rational(4510806300,1)*exp(2*pi*I*Rational(14,60)) + Rational(-11178419252,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-7972644680,1) + Rational(946774400,1)*exp(2*pi*I*Rational(2,60)) + Rational(946774400,1)*exp(2*pi*I*Rational(4,60)) + Rational(3222519300,1)*exp(2*pi*I*Rational(5,60)) + Rational(946774400,1)*exp(2*pi*I*Rational(6,60)) + Rational(-4094590500,1)*exp(2*pi*I*Rational(7,60)) + Rational(-946774400,1)*exp(2*pi*I*Rational(8,60)) + Rational(3512935140,1)*exp(2*pi*I*Rational(10,60)) + Rational(4094590500,1)*exp(2*pi*I*Rational(13,60)) + Rational(-946774400,1)*exp(2*pi*I*Rational(14,60)) + Rational(-3222519300,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(16735234230,1) + Rational(-16205389200,1)*exp(2*pi*I*Rational(1,60)) + Rational(16735234230,1)*exp(2*pi*I*Rational(2,60)) + Rational(-16735234230,1)*exp(2*pi*I*Rational(4,60)) + Rational(-4287833550,1)*exp(2*pi*I*Rational(5,60)) + Rational(-16735234230,1)*exp(2*pi*I*Rational(6,60)) + Rational(8102694600,1)*exp(2*pi*I*Rational(7,60)) + Rational(-16735234230,1)*exp(2*pi*I*Rational(8,60)) + Rational(16205389200,1)*exp(2*pi*I*Rational(9,60)) + Rational(2625093900,1)*exp(2*pi*I*Rational(10,60)) + Rational(16205389200,1)*exp(2*pi*I*Rational(11,60)) + Rational(-8102694600,1)*exp(2*pi*I*Rational(13,60)) + Rational(16735234230,1)*exp(2*pi*I*Rational(14,60)) + Rational(-20493222750,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(7972644680,1) + Rational(-946774400,1)*exp(2*pi*I*Rational(2,60)) + Rational(-946774400,1)*exp(2*pi*I*Rational(4,60)) + Rational(-3222519300,1)*exp(2*pi*I*Rational(5,60)) + Rational(-946774400,1)*exp(2*pi*I*Rational(6,60)) + Rational(4094590500,1)*exp(2*pi*I*Rational(7,60)) + Rational(946774400,1)*exp(2*pi*I*Rational(8,60)) + Rational(-3512935140,1)*exp(2*pi*I*Rational(10,60)) + Rational(-4094590500,1)*exp(2*pi*I*Rational(13,60)) + Rational(946774400,1)*exp(2*pi*I*Rational(14,60)) + Rational(3222519300,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-18243405180,1) + Rational(16791430656,1)*exp(2*pi*I*Rational(1,60)) + Rational(-18243405180,1)*exp(2*pi*I*Rational(2,60)) + Rational(18243405180,1)*exp(2*pi*I*Rational(4,60)) + Rational(4701212516,1)*exp(2*pi*I*Rational(5,60)) + Rational(18243405180,1)*exp(2*pi*I*Rational(6,60)) + Rational(-8395715328,1)*exp(2*pi*I*Rational(7,60)) + Rational(18243405180,1)*exp(2*pi*I*Rational(8,60)) + Rational(-16791430656,1)*exp(2*pi*I*Rational(9,60)) + Rational(-2885774892,1)*exp(2*pi*I*Rational(10,60)) + Rational(-16791430656,1)*exp(2*pi*I*Rational(11,60)) + Rational(8395715328,1)*exp(2*pi*I*Rational(13,60)) + Rational(-18243405180,1)*exp(2*pi*I*Rational(14,60)) + Rational(21492643172,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-13503866376,1) + Rational(7937193264,1)*exp(2*pi*I*Rational(2,60)) + Rational(7937193264,1)*exp(2*pi*I*Rational(4,60)) + Rational(8579991420,1)*exp(2*pi*I*Rational(5,60)) + Rational(7937193264,1)*exp(2*pi*I*Rational(6,60)) + Rational(-12227555340,1)*exp(2*pi*I*Rational(7,60)) + Rational(-7937193264,1)*exp(2*pi*I*Rational(8,60)) + Rational(2783336556,1)*exp(2*pi*I*Rational(10,60)) + Rational(12227555340,1)*exp(2*pi*I*Rational(13,60)) + Rational(-7937193264,1)*exp(2*pi*I*Rational(14,60)) + Rational(-8579991420,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(838978140,1) + Rational(838978140,1)*exp(2*pi*I*Rational(1,3))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(257888120,1) + Rational(-452258800,1)*exp(2*pi*I*Rational(2,60)) + Rational(-452258800,1)*exp(2*pi*I*Rational(4,60)) + Rational(-425999700,1)*exp(2*pi*I*Rational(5,60)) + Rational(-452258800,1)*exp(2*pi*I*Rational(6,60)) + Rational(337472100,1)*exp(2*pi*I*Rational(7,60)) + Rational(452258800,1)*exp(2*pi*I*Rational(8,60)) + Rational(97185340,1)*exp(2*pi*I*Rational(10,60)) + Rational(-337472100,1)*exp(2*pi*I*Rational(13,60)) + Rational(452258800,1)*exp(2*pi*I*Rational(14,60)) + Rational(425999700,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-3997203660,1) + Rational(5350952160,1)*exp(2*pi*I*Rational(1,60)) + Rational(-3997203660,1)*exp(2*pi*I*Rational(2,60)) + Rational(3997203660,1)*exp(2*pi*I*Rational(4,60)) + Rational(1202857860,1)*exp(2*pi*I*Rational(5,60)) + Rational(3997203660,1)*exp(2*pi*I*Rational(6,60)) + Rational(-2675476080,1)*exp(2*pi*I*Rational(7,60)) + Rational(3997203660,1)*exp(2*pi*I*Rational(8,60)) + Rational(-5350952160,1)*exp(2*pi*I*Rational(9,60)) + Rational(-2801270700,1)*exp(2*pi*I*Rational(10,60)) + Rational(-5350952160,1)*exp(2*pi*I*Rational(11,60)) + Rational(2675476080,1)*exp(2*pi*I*Rational(13,60)) + Rational(-3997203660,1)*exp(2*pi*I*Rational(14,60)) + Rational(6553810020,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(-434939192,1) + Rational(243340640,1)*exp(2*pi*I*Rational(2,60)) + Rational(243340640,1)*exp(2*pi*I*Rational(4,60)) + Rational(213193260,1)*exp(2*pi*I*Rational(5,60)) + Rational(243340640,1)*exp(2*pi*I*Rational(6,60)) + Rational(-401144940,1)*exp(2*pi*I*Rational(7,60)) + Rational(-243340640,1)*exp(2*pi*I*Rational(8,60)) + Rational(95799276,1)*exp(2*pi*I*Rational(10,60)) + Rational(401144940,1)*exp(2*pi*I*Rational(13,60)) + Rational(-243340640,1)*exp(2*pi*I*Rational(14,60)) + Rational(-213193260,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-242465841,1) + Rational(243835496,1)*exp(2*pi*I*Rational(1,60)) + Rational(-242465841,1)*exp(2*pi*I*Rational(2,60)) + Rational(242465841,1)*exp(2*pi*I*Rational(4,60)) + Rational(80913469,1)*exp(2*pi*I*Rational(5,60)) + Rational(242465841,1)*exp(2*pi*I*Rational(6,60)) + Rational(-121917748,1)*exp(2*pi*I*Rational(7,60)) + Rational(242465841,1)*exp(2*pi*I*Rational(8,60)) + Rational(-243835496,1)*exp(2*pi*I*Rational(9,60)) + Rational(-111473016,1)*exp(2*pi*I*Rational(10,60)) + Rational(-243835496,1)*exp(2*pi*I*Rational(11,60)) + Rational(121917748,1)*exp(2*pi*I*Rational(13,60)) + Rational(-242465841,1)*exp(2*pi*I*Rational(14,60)) + Rational(324748965,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(768,1) + Rational(-1664,1)*exp(2*pi*I*Rational(1,60)) + Rational(1024,1)*exp(2*pi*I*Rational(2,60)) + Rational(-512,1)*exp(2*pi*I*Rational(4,60)) + Rational(-512,1)*exp(2*pi*I*Rational(6,60)) + Rational(-1024,1)*exp(2*pi*I*Rational(8,60)) + Rational(1664,1)*exp(2*pi*I*Rational(9,60)) + Rational(-512,1)*exp(2*pi*I*Rational(10,60)) + Rational(1664,1)*exp(2*pi*I*Rational(11,60)) + Rational(512,1)*exp(2*pi*I*Rational(14,60)) + Rational(-1995,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(-9258,1) + Rational(448,1)*exp(2*pi*I*Rational(1,60)) + Rational(-128,1)*exp(2*pi*I*Rational(2,60)) + Rational(96,1)*exp(2*pi*I*Rational(4,60)) + Rational(5376,1)*exp(2*pi*I*Rational(5,60)) + Rational(96,1)*exp(2*pi*I*Rational(6,60)) + Rational(-128,1)*exp(2*pi*I*Rational(7,60)) + Rational(128,1)*exp(2*pi*I*Rational(8,60)) + Rational(-448,1)*exp(2*pi*I*Rational(9,60)) + Rational(5504,1)*exp(2*pi*I*Rational(10,60)) + Rational(-448,1)*exp(2*pi*I*Rational(11,60)) + Rational(128,1)*exp(2*pi*I*Rational(13,60)) + Rational(-96,1)*exp(2*pi*I*Rational(14,60)) + Rational(-13686,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-9600,1) + Rational(11220,1)*exp(2*pi*I*Rational(1,60)) + Rational(-11220,1)*exp(2*pi*I*Rational(9,60)) + Rational(19200,1)*exp(2*pi*I*Rational(10,60)) + Rational(-11220,1)*exp(2*pi*I*Rational(11,60)) + Rational(-25590,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-490,1) + Rational(26600,1)*exp(2*pi*I*Rational(1,60)) + Rational(-4480,1)*exp(2*pi*I*Rational(2,60)) + Rational(16520,1)*exp(2*pi*I*Rational(4,60)) + Rational(-8960,1)*exp(2*pi*I*Rational(5,60)) + Rational(16520,1)*exp(2*pi*I*Rational(6,60)) + Rational(4480,1)*exp(2*pi*I*Rational(7,60)) + Rational(4480,1)*exp(2*pi*I*Rational(8,60)) + Rational(-26600,1)*exp(2*pi*I*Rational(9,60)) + Rational(13440,1)*exp(2*pi*I*Rational(10,60)) + Rational(-26600,1)*exp(2*pi*I*Rational(11,60)) + Rational(-4480,1)*exp(2*pi*I*Rational(13,60)) + Rational(-16520,1)*exp(2*pi*I*Rational(14,60)) + Rational(-4130,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {'e': (Rational(40950,1)*exp(2*pi*I*Rational(1,4))), 'm': -4},
+                                {
+                                    'e': (Rational(-306306,1) + Rational(98280,1)*exp(2*pi*I*Rational(1,60)) + Rational(-34944,1)*exp(2*pi*I*Rational(2,60)) + Rational(50232,1)*exp(2*pi*I*Rational(4,60)) + Rational(69888,1)*exp(2*pi*I*Rational(5,60)) + Rational(50232,1)*exp(2*pi*I*Rational(6,60)) + Rational(-34944,1)*exp(2*pi*I*Rational(7,60)) + Rational(34944,1)*exp(2*pi*I*Rational(8,60)) + Rational(-98280,1)*exp(2*pi*I*Rational(9,60)) + Rational(104832,1)*exp(2*pi*I*Rational(10,60)) + Rational(-98280,1)*exp(2*pi*I*Rational(11,60)) + Rational(34944,1)*exp(2*pi*I*Rational(13,60)) + Rational(-50232,1)*exp(2*pi*I*Rational(14,60)) + Rational(-40950,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-58240,1) + Rational(-28028,1)*exp(2*pi*I*Rational(1,60)) + Rational(28028,1)*exp(2*pi*I*Rational(9,60)) + Rational(116480,1)*exp(2*pi*I*Rational(10,60)) + Rational(28028,1)*exp(2*pi*I*Rational(11,60)) + Rational(-203294,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-12610,1) + Rational(57200,1)*exp(2*pi*I*Rational(1,60)) + Rational(-91520,1)*exp(2*pi*I*Rational(2,60)) + Rational(-148720,1)*exp(2*pi*I*Rational(4,60)) + Rational(149760,1)*exp(2*pi*I*Rational(5,60)) + Rational(-148720,1)*exp(2*pi*I*Rational(6,60)) + Rational(91520,1)*exp(2*pi*I*Rational(7,60)) + Rational(91520,1)*exp(2*pi*I*Rational(8,60)) + Rational(-57200,1)*exp(2*pi*I*Rational(9,60)) + Rational(-58240,1)*exp(2*pi*I*Rational(10,60)) + Rational(-57200,1)*exp(2*pi*I*Rational(11,60)) + Rational(-91520,1)*exp(2*pi*I*Rational(13,60)) + Rational(148720,1)*exp(2*pi*I*Rational(14,60)) + Rational(175630,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-20670,1) + Rational(148720,1)*exp(2*pi*I*Rational(1,60)) + Rational(-91520,1)*exp(2*pi*I*Rational(2,60)) + Rational(240240,1)*exp(2*pi*I*Rational(4,60)) + Rational(-149760,1)*exp(2*pi*I*Rational(5,60)) + Rational(240240,1)*exp(2*pi*I*Rational(6,60)) + Rational(-91520,1)*exp(2*pi*I*Rational(7,60)) + Rational(91520,1)*exp(2*pi*I*Rational(8,60)) + Rational(-148720,1)*exp(2*pi*I*Rational(9,60)) + Rational(-58240,1)*exp(2*pi*I*Rational(10,60)) + Rational(-148720,1)*exp(2*pi*I*Rational(11,60)) + Rational(91520,1)*exp(2*pi*I*Rational(13,60)) + Rational(-240240,1)*exp(2*pi*I*Rational(14,60)) + Rational(416910,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(58240,1) + Rational(28028,1)*exp(2*pi*I*Rational(1,60)) + Rational(-28028,1)*exp(2*pi*I*Rational(9,60)) + Rational(-116480,1)*exp(2*pi*I*Rational(10,60)) + Rational(-28028,1)*exp(2*pi*I*Rational(11,60)) + Rational(203294,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(166530,1) + Rational(63336,1)*exp(2*pi*I*Rational(1,60)) + Rational(-34944,1)*exp(2*pi*I*Rational(2,60)) + Rational(-15288,1)*exp(2*pi*I*Rational(4,60)) + Rational(-69888,1)*exp(2*pi*I*Rational(5,60)) + Rational(-15288,1)*exp(2*pi*I*Rational(6,60)) + Rational(34944,1)*exp(2*pi*I*Rational(7,60)) + Rational(34944,1)*exp(2*pi*I*Rational(8,60)) + Rational(-63336,1)*exp(2*pi*I*Rational(9,60)) + Rational(104832,1)*exp(2*pi*I*Rational(10,60)) + Rational(-63336,1)*exp(2*pi*I*Rational(11,60)) + Rational(-34944,1)*exp(2*pi*I*Rational(13,60)) + Rational(15288,1)*exp(2*pi*I*Rational(14,60)) + Rational(-6006,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {'e': (Rational(-40950,1)*exp(2*pi*I*Rational(1,4))), 'm': 4},
+                                {
+                                    'e': (Rational(-17430,1) + Rational(31080,1)*exp(2*pi*I*Rational(1,60)) + Rational(-4480,1)*exp(2*pi*I*Rational(2,60)) + Rational(-12040,1)*exp(2*pi*I*Rational(4,60)) + Rational(8960,1)*exp(2*pi*I*Rational(5,60)) + Rational(-12040,1)*exp(2*pi*I*Rational(6,60)) + Rational(-4480,1)*exp(2*pi*I*Rational(7,60)) + Rational(4480,1)*exp(2*pi*I*Rational(8,60)) + Rational(-31080,1)*exp(2*pi*I*Rational(9,60)) + Rational(13440,1)*exp(2*pi*I*Rational(10,60)) + Rational(-31080,1)*exp(2*pi*I*Rational(11,60)) + Rational(4480,1)*exp(2*pi*I*Rational(13,60)) + Rational(12040,1)*exp(2*pi*I*Rational(14,60)) + Rational(-8610,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(9600,1) + Rational(-11220,1)*exp(2*pi*I*Rational(1,60)) + Rational(11220,1)*exp(2*pi*I*Rational(9,60)) + Rational(-19200,1)*exp(2*pi*I*Rational(10,60)) + Rational(11220,1)*exp(2*pi*I*Rational(11,60)) + Rational(25590,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(3626,1) + Rational(320,1)*exp(2*pi*I*Rational(1,60)) + Rational(-128,1)*exp(2*pi*I*Rational(2,60)) + Rational(32,1)*exp(2*pi*I*Rational(4,60)) + Rational(-5376,1)*exp(2*pi*I*Rational(5,60)) + Rational(32,1)*exp(2*pi*I*Rational(6,60)) + Rational(128,1)*exp(2*pi*I*Rational(7,60)) + Rational(128,1)*exp(2*pi*I*Rational(8,60)) + Rational(-320,1)*exp(2*pi*I*Rational(9,60)) + Rational(5504,1)*exp(2*pi*I*Rational(10,60)) + Rational(-320,1)*exp(2*pi*I*Rational(11,60)) + Rational(-128,1)*exp(2*pi*I*Rational(13,60)) + Rational(-32,1)*exp(2*pi*I*Rational(14,60)) + Rational(-8438,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-768,1) + Rational(1664,1)*exp(2*pi*I*Rational(1,60)) + Rational(-1024,1)*exp(2*pi*I*Rational(2,60)) + Rational(512,1)*exp(2*pi*I*Rational(4,60)) + Rational(512,1)*exp(2*pi*I*Rational(6,60)) + Rational(1024,1)*exp(2*pi*I*Rational(8,60)) + Rational(-1664,1)*exp(2*pi*I*Rational(9,60)) + Rational(512,1)*exp(2*pi*I*Rational(10,60)) + Rational(-1664,1)*exp(2*pi*I*Rational(11,60)) + Rational(-512,1)*exp(2*pi*I*Rational(14,60)) + Rational(1995,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                }
+                            ],
+                            'mu': 3
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-111473016,1) + Rational(-121917748,1)*exp(2*pi*I*Rational(1,60)) + Rational(242465841,1)*exp(2*pi*I*Rational(2,60)) + Rational(80913469,1)*exp(2*pi*I*Rational(5,60)) + Rational(-121917748,1)*exp(2*pi*I*Rational(7,60)) + Rational(-242465841,1)*exp(2*pi*I*Rational(8,60)) + Rational(121917748,1)*exp(2*pi*I*Rational(9,60)) + Rational(111473016,1)*exp(2*pi*I*Rational(10,60)) + Rational(121917748,1)*exp(2*pi*I*Rational(11,60)) + Rational(121917748,1)*exp(2*pi*I*Rational(13,60)) + Rational(-283744686,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(582480556,1) + Rational(-401144940,1)*exp(2*pi*I*Rational(1,60)) + Rational(243340640,1)*exp(2*pi*I*Rational(2,60)) + Rational(-486681280,1)*exp(2*pi*I*Rational(4,60)) + Rational(-213193260,1)*exp(2*pi*I*Rational(5,60)) + Rational(-486681280,1)*exp(2*pi*I*Rational(6,60)) + Rational(401144940,1)*exp(2*pi*I*Rational(7,60)) + Rational(-243340640,1)*exp(2*pi*I*Rational(8,60)) + Rational(401144940,1)*exp(2*pi*I*Rational(9,60)) + Rational(95799276,1)*exp(2*pi*I*Rational(10,60)) + Rational(401144940,1)*exp(2*pi*I*Rational(11,60)) + Rational(-401144940,1)*exp(2*pi*I*Rational(13,60)) + Rational(486681280,1)*exp(2*pi*I*Rational(14,60)) + Rational(-401144940,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-2801270700,1) + Rational(-2675476080,1)*exp(2*pi*I*Rational(1,60)) + Rational(3997203660,1)*exp(2*pi*I*Rational(2,60)) + Rational(1202857860,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2675476080,1)*exp(2*pi*I*Rational(7,60)) + Rational(-3997203660,1)*exp(2*pi*I*Rational(8,60)) + Rational(2675476080,1)*exp(2*pi*I*Rational(9,60)) + Rational(2801270700,1)*exp(2*pi*I*Rational(10,60)) + Rational(2675476080,1)*exp(2*pi*I*Rational(11,60)) + Rational(2675476080,1)*exp(2*pi*I*Rational(13,60)) + Rational(-5081191800,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-807332260,1) + Rational(337472100,1)*exp(2*pi*I*Rational(1,60)) + Rational(-452258800,1)*exp(2*pi*I*Rational(2,60)) + Rational(904517600,1)*exp(2*pi*I*Rational(4,60)) + Rational(425999700,1)*exp(2*pi*I*Rational(5,60)) + Rational(904517600,1)*exp(2*pi*I*Rational(6,60)) + Rational(-337472100,1)*exp(2*pi*I*Rational(7,60)) + Rational(452258800,1)*exp(2*pi*I*Rational(8,60)) + Rational(-337472100,1)*exp(2*pi*I*Rational(9,60)) + Rational(97185340,1)*exp(2*pi*I*Rational(10,60)) + Rational(-337472100,1)*exp(2*pi*I*Rational(11,60)) + Rational(337472100,1)*exp(2*pi*I*Rational(13,60)) + Rational(-904517600,1)*exp(2*pi*I*Rational(14,60)) + Rational(337472100,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {'e': (Rational(-838978140,1)*exp(2*pi*I*Rational(1,3))), 'm': -4},
+                                {
+                                    'e': (Rational(18657723084,1) + Rational(-12227555340,1)*exp(2*pi*I*Rational(1,60)) + Rational(7937193264,1)*exp(2*pi*I*Rational(2,60)) + Rational(-15874386528,1)*exp(2*pi*I*Rational(4,60)) + Rational(-8579991420,1)*exp(2*pi*I*Rational(5,60)) + Rational(-15874386528,1)*exp(2*pi*I*Rational(6,60)) + Rational(12227555340,1)*exp(2*pi*I*Rational(7,60)) + Rational(-7937193264,1)*exp(2*pi*I*Rational(8,60)) + Rational(12227555340,1)*exp(2*pi*I*Rational(9,60)) + Rational(2783336556,1)*exp(2*pi*I*Rational(10,60)) + Rational(12227555340,1)*exp(2*pi*I*Rational(11,60)) + Rational(-12227555340,1)*exp(2*pi*I*Rational(13,60)) + Rational(15874386528,1)*exp(2*pi*I*Rational(14,60)) + Rational(-12227555340,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-2885774892,1) + Rational(-8395715328,1)*exp(2*pi*I*Rational(1,60)) + Rational(18243405180,1)*exp(2*pi*I*Rational(2,60)) + Rational(4701212516,1)*exp(2*pi*I*Rational(5,60)) + Rational(-8395715328,1)*exp(2*pi*I*Rational(7,60)) + Rational(-18243405180,1)*exp(2*pi*I*Rational(8,60)) + Rational(8395715328,1)*exp(2*pi*I*Rational(9,60)) + Rational(2885774892,1)*exp(2*pi*I*Rational(10,60)) + Rational(8395715328,1)*exp(2*pi*I*Rational(11,60)) + Rational(8395715328,1)*exp(2*pi*I*Rational(13,60)) + Rational(-17798140360,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-5406483940,1) + Rational(4094590500,1)*exp(2*pi*I*Rational(1,60)) + Rational(-946774400,1)*exp(2*pi*I*Rational(2,60)) + Rational(1893548800,1)*exp(2*pi*I*Rational(4,60)) + Rational(3222519300,1)*exp(2*pi*I*Rational(5,60)) + Rational(1893548800,1)*exp(2*pi*I*Rational(6,60)) + Rational(-4094590500,1)*exp(2*pi*I*Rational(7,60)) + Rational(946774400,1)*exp(2*pi*I*Rational(8,60)) + Rational(-4094590500,1)*exp(2*pi*I*Rational(9,60)) + Rational(-3512935140,1)*exp(2*pi*I*Rational(10,60)) + Rational(-4094590500,1)*exp(2*pi*I*Rational(11,60)) + Rational(4094590500,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1893548800,1)*exp(2*pi*I*Rational(14,60)) + Rational(4094590500,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(2625093900,1) + Rational(8102694600,1)*exp(2*pi*I*Rational(1,60)) + Rational(-16735234230,1)*exp(2*pi*I*Rational(2,60)) + Rational(-4287833550,1)*exp(2*pi*I*Rational(5,60)) + Rational(8102694600,1)*exp(2*pi*I*Rational(7,60)) + Rational(16735234230,1)*exp(2*pi*I*Rational(8,60)) + Rational(-8102694600,1)*exp(2*pi*I*Rational(9,60)) + Rational(-2625093900,1)*exp(2*pi*I*Rational(10,60)) + Rational(-8102694600,1)*exp(2*pi*I*Rational(11,60)) + Rational(-8102694600,1)*exp(2*pi*I*Rational(13,60)) + Rational(16678361700,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(5406483940,1) + Rational(-4094590500,1)*exp(2*pi*I*Rational(1,60)) + Rational(946774400,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1893548800,1)*exp(2*pi*I*Rational(4,60)) + Rational(-3222519300,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1893548800,1)*exp(2*pi*I*Rational(6,60)) + Rational(4094590500,1)*exp(2*pi*I*Rational(7,60)) + Rational(-946774400,1)*exp(2*pi*I*Rational(8,60)) + Rational(4094590500,1)*exp(2*pi*I*Rational(9,60)) + Rational(3512935140,1)*exp(2*pi*I*Rational(10,60)) + Rational(4094590500,1)*exp(2*pi*I*Rational(11,60)) + Rational(-4094590500,1)*exp(2*pi*I*Rational(13,60)) + Rational(1893548800,1)*exp(2*pi*I*Rational(14,60)) + Rational(-4094590500,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(10022680668,1) + Rational(5173376208,1)*exp(2*pi*I*Rational(1,60)) + Rational(-4510806300,1)*exp(2*pi*I*Rational(2,60)) + Rational(-831666836,1)*exp(2*pi*I*Rational(5,60)) + Rational(5173376208,1)*exp(2*pi*I*Rational(7,60)) + Rational(4510806300,1)*exp(2*pi*I*Rational(8,60)) + Rational(-5173376208,1)*exp(2*pi*I*Rational(9,60)) + Rational(-10022680668,1)*exp(2*pi*I*Rational(10,60)) + Rational(-5173376208,1)*exp(2*pi*I*Rational(11,60)) + Rational(-5173376208,1)*exp(2*pi*I*Rational(13,60)) + Rational(6836709880,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-18657723084,1) + Rational(12227555340,1)*exp(2*pi*I*Rational(1,60)) + Rational(-7937193264,1)*exp(2*pi*I*Rational(2,60)) + Rational(15874386528,1)*exp(2*pi*I*Rational(4,60)) + Rational(8579991420,1)*exp(2*pi*I*Rational(5,60)) + Rational(15874386528,1)*exp(2*pi*I*Rational(6,60)) + Rational(-12227555340,1)*exp(2*pi*I*Rational(7,60)) + Rational(7937193264,1)*exp(2*pi*I*Rational(8,60)) + Rational(-12227555340,1)*exp(2*pi*I*Rational(9,60)) + Rational(-2783336556,1)*exp(2*pi*I*Rational(10,60)) + Rational(-12227555340,1)*exp(2*pi*I*Rational(11,60)) + Rational(12227555340,1)*exp(2*pi*I*Rational(13,60)) + Rational(-15874386528,1)*exp(2*pi*I*Rational(14,60)) + Rational(12227555340,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-1608685260,1) + Rational(-1982635200,1)*exp(2*pi*I*Rational(1,60)) + Rational(2542012200,1)*exp(2*pi*I*Rational(2,60)) + Rational(162325800,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1982635200,1)*exp(2*pi*I*Rational(7,60)) + Rational(-2542012200,1)*exp(2*pi*I*Rational(8,60)) + Rational(1982635200,1)*exp(2*pi*I*Rational(9,60)) + Rational(1608685260,1)*exp(2*pi*I*Rational(10,60)) + Rational(1982635200,1)*exp(2*pi*I*Rational(11,60)) + Rational(1982635200,1)*exp(2*pi*I*Rational(13,60)) + Rational(-2307286800,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(807332260,1) + Rational(-337472100,1)*exp(2*pi*I*Rational(1,60)) + Rational(452258800,1)*exp(2*pi*I*Rational(2,60)) + Rational(-904517600,1)*exp(2*pi*I*Rational(4,60)) + Rational(-425999700,1)*exp(2*pi*I*Rational(5,60)) + Rational(-904517600,1)*exp(2*pi*I*Rational(6,60)) + Rational(337472100,1)*exp(2*pi*I*Rational(7,60)) + Rational(-452258800,1)*exp(2*pi*I*Rational(8,60)) + Rational(337472100,1)*exp(2*pi*I*Rational(9,60)) + Rational(-97185340,1)*exp(2*pi*I*Rational(10,60)) + Rational(337472100,1)*exp(2*pi*I*Rational(11,60)) + Rational(-337472100,1)*exp(2*pi*I*Rational(13,60)) + Rational(904517600,1)*exp(2*pi*I*Rational(14,60)) + Rational(-337472100,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-1183392900,1) + Rational(-885057120,1)*exp(2*pi*I*Rational(1,60)) + Rational(1684939860,1)*exp(2*pi*I*Rational(2,60)) + Rational(1026359340,1)*exp(2*pi*I*Rational(5,60)) + Rational(-885057120,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1684939860,1)*exp(2*pi*I*Rational(8,60)) + Rational(885057120,1)*exp(2*pi*I*Rational(9,60)) + Rational(1183392900,1)*exp(2*pi*I*Rational(10,60)) + Rational(885057120,1)*exp(2*pi*I*Rational(11,60)) + Rational(885057120,1)*exp(2*pi*I*Rational(13,60)) + Rational(-2937775800,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(-582480556,1) + Rational(401144940,1)*exp(2*pi*I*Rational(1,60)) + Rational(-243340640,1)*exp(2*pi*I*Rational(2,60)) + Rational(486681280,1)*exp(2*pi*I*Rational(4,60)) + Rational(213193260,1)*exp(2*pi*I*Rational(5,60)) + Rational(486681280,1)*exp(2*pi*I*Rational(6,60)) + Rational(-401144940,1)*exp(2*pi*I*Rational(7,60)) + Rational(243340640,1)*exp(2*pi*I*Rational(8,60)) + Rational(-401144940,1)*exp(2*pi*I*Rational(9,60)) + Rational(-95799276,1)*exp(2*pi*I*Rational(10,60)) + Rational(-401144940,1)*exp(2*pi*I*Rational(11,60)) + Rational(401144940,1)*exp(2*pi*I*Rational(13,60)) + Rational(-486681280,1)*exp(2*pi*I*Rational(14,60)) + Rational(401144940,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(82928604,1) + Rational(27762988,1)*exp(2*pi*I*Rational(1,60)) + Rational(-24108579,1)*exp(2*pi*I*Rational(2,60)) + Rational(-17444119,1)*exp(2*pi*I*Rational(5,60)) + Rational(27762988,1)*exp(2*pi*I*Rational(7,60)) + Rational(24108579,1)*exp(2*pi*I*Rational(8,60)) + Rational(-27762988,1)*exp(2*pi*I*Rational(9,60)) + Rational(-82928604,1)*exp(2*pi*I*Rational(10,60)) + Rational(-27762988,1)*exp(2*pi*I*Rational(11,60)) + Rational(-27762988,1)*exp(2*pi*I*Rational(13,60)) + Rational(62651226,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                }
+                            ],
+                            'mu': 4
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-28281354588,1) + Rational(4518709222,1)*exp(2*pi*I*Rational(2,60)) + Rational(4518709222,1)*exp(2*pi*I*Rational(4,60)) + Rational(65251858980,1)*exp(2*pi*I*Rational(5,60)) + Rational(4518709222,1)*exp(2*pi*I*Rational(6,60)) + Rational(57130270173,1)*exp(2*pi*I*Rational(7,60)) + Rational(-4518709222,1)*exp(2*pi*I*Rational(8,60)) + Rational(11881322683,1)*exp(2*pi*I*Rational(10,60)) + Rational(-57130270173,1)*exp(2*pi*I*Rational(13,60)) + Rational(-4518709222,1)*exp(2*pi*I*Rational(14,60)) + Rational(-65251858980,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(-98459381732,1) + Rational(68132774512,1)*exp(2*pi*I*Rational(1,60)) + Rational(-168651155636,1)*exp(2*pi*I*Rational(2,60)) + Rational(-107675065196,1)*exp(2*pi*I*Rational(4,60)) + Rational(35512993020,1)*exp(2*pi*I*Rational(5,60)) + Rational(-107675065196,1)*exp(2*pi*I*Rational(6,60)) + Rational(-12386800256,1)*exp(2*pi*I*Rational(7,60)) + Rational(168651155636,1)*exp(2*pi*I*Rational(8,60)) + Rational(-68132774512,1)*exp(2*pi*I*Rational(9,60)) + Rational(134593150484,1)*exp(2*pi*I*Rational(10,60)) + Rational(-68132774512,1)*exp(2*pi*I*Rational(11,60)) + Rational(12386800256,1)*exp(2*pi*I*Rational(13,60)) + Rational(107675065196,1)*exp(2*pi*I*Rational(14,60)) + Rational(-21500883428,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(626737648800,1) + Rational(298652374440,1)*exp(2*pi*I*Rational(2,60)) + Rational(298652374440,1)*exp(2*pi*I*Rational(4,60)) + Rational(-462350873340,1)*exp(2*pi*I*Rational(5,60)) + Rational(298652374440,1)*exp(2*pi*I*Rational(6,60)) + Rational(-546943036500,1)*exp(2*pi*I*Rational(7,60)) + Rational(-298652374440,1)*exp(2*pi*I*Rational(8,60)) + Rational(-462695011620,1)*exp(2*pi*I*Rational(10,60)) + Rational(546943036500,1)*exp(2*pi*I*Rational(13,60)) + Rational(-298652374440,1)*exp(2*pi*I*Rational(14,60)) + Rational(462350873340,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-1015499769620,1) + Rational(-190333268720,1)*exp(2*pi*I*Rational(1,60)) + Rational(-231262457860,1)*exp(2*pi*I*Rational(2,60)) + Rational(-375928664860,1)*exp(2*pi*I*Rational(4,60)) + Rational(206481223900,1)*exp(2*pi*I*Rational(5,60)) + Rational(-375928664860,1)*exp(2*pi*I*Rational(6,60)) + Rational(267974210560,1)*exp(2*pi*I*Rational(7,60)) + Rational(231262457860,1)*exp(2*pi*I*Rational(8,60)) + Rational(190333268720,1)*exp(2*pi*I*Rational(9,60)) + Rational(755135596740,1)*exp(2*pi*I*Rational(10,60)) + Rational(190333268720,1)*exp(2*pi*I*Rational(11,60)) + Rational(-267974210560,1)*exp(2*pi*I*Rational(13,60)) + Rational(375928664860,1)*exp(2*pi*I*Rational(14,60)) + Rational(22041302780,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-3037220883060,1)*exp(2*pi*I*Rational(1,12)) + Rational(3037220883060,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-2913823865316,1) + Rational(2651992346640,1)*exp(2*pi*I*Rational(1,60)) + Rational(-622810822452,1)*exp(2*pi*I*Rational(2,60)) + Rational(-837346922412,1)*exp(2*pi*I*Rational(4,60)) + Rational(630255495324,1)*exp(2*pi*I*Rational(5,60)) + Rational(-837346922412,1)*exp(2*pi*I*Rational(6,60)) + Rational(363193194000,1)*exp(2*pi*I*Rational(7,60)) + Rational(622810822452,1)*exp(2*pi*I*Rational(8,60)) + Rational(-2651992346640,1)*exp(2*pi*I*Rational(9,60)) + Rational(2019035422404,1)*exp(2*pi*I*Rational(10,60)) + Rational(-2651992346640,1)*exp(2*pi*I*Rational(11,60)) + Rational(-363193194000,1)*exp(2*pi*I*Rational(13,60)) + Rational(837346922412,1)*exp(2*pi*I*Rational(14,60)) + Rational(582121795164,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-599456362960,1) + Rational(2005517516184,1)*exp(2*pi*I*Rational(2,60)) + Rational(2005517516184,1)*exp(2*pi*I*Rational(4,60)) + Rational(-5961084335388,1)*exp(2*pi*I*Rational(5,60)) + Rational(2005517516184,1)*exp(2*pi*I*Rational(6,60)) + Rational(-3716983863684,1)*exp(2*pi*I*Rational(7,60)) + Rational(-2005517516184,1)*exp(2*pi*I*Rational(8,60)) + Rational(-703030576612,1)*exp(2*pi*I*Rational(10,60)) + Rational(3716983863684,1)*exp(2*pi*I*Rational(13,60)) + Rational(-2005517516184,1)*exp(2*pi*I*Rational(14,60)) + Rational(5961084335388,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-2696763329780,1) + Rational(1361198948720,1)*exp(2*pi*I*Rational(1,60)) + Rational(1557296850460,1)*exp(2*pi*I*Rational(2,60)) + Rational(3884897120260,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1528828668900,1)*exp(2*pi*I*Rational(5,60)) + Rational(3884897120260,1)*exp(2*pi*I*Rational(6,60)) + Rational(-227781932560,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1557296850460,1)*exp(2*pi*I*Rational(8,60)) + Rational(-1361198948720,1)*exp(2*pi*I*Rational(9,60)) + Rational(460141047860,1)*exp(2*pi*I*Rational(10,60)) + Rational(-1361198948720,1)*exp(2*pi*I*Rational(11,60)) + Rational(227781932560,1)*exp(2*pi*I*Rational(13,60)) + Rational(-3884897120260,1)*exp(2*pi*I*Rational(14,60)) + Rational(-1102863838180,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(643352463000,1) + Rational(-385148754900,1)*exp(2*pi*I*Rational(2,60)) + Rational(-385148754900,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1488141221580,1)*exp(2*pi*I*Rational(5,60)) + Rational(-385148754900,1)*exp(2*pi*I*Rational(6,60)) + Rational(-6591313973790,1)*exp(2*pi*I*Rational(7,60)) + Rational(385148754900,1)*exp(2*pi*I*Rational(8,60)) + Rational(-129101854050,1)*exp(2*pi*I*Rational(10,60)) + Rational(6591313973790,1)*exp(2*pi*I*Rational(13,60)) + Rational(385148754900,1)*exp(2*pi*I*Rational(14,60)) + Rational(1488141221580,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-369163059980,1) + Rational(-1361198948720,1)*exp(2*pi*I*Rational(1,60)) + Rational(3884897120260,1)*exp(2*pi*I*Rational(2,60)) + Rational(1557296850460,1)*exp(2*pi*I*Rational(4,60)) + Rational(2464062786900,1)*exp(2*pi*I*Rational(5,60)) + Rational(1557296850460,1)*exp(2*pi*I*Rational(6,60)) + Rational(1133417016160,1)*exp(2*pi*I*Rational(7,60)) + Rational(-3884897120260,1)*exp(2*pi*I*Rational(8,60)) + Rational(1361198948720,1)*exp(2*pi*I*Rational(9,60)) + Rational(-1648274838340,1)*exp(2*pi*I*Rational(10,60)) + Rational(1361198948720,1)*exp(2*pi*I*Rational(11,60)) + Rational(-1133417016160,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1557296850460,1)*exp(2*pi*I*Rational(14,60)) + Rational(167629720180,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-622026641600,1) + Rational(-151160451624,1)*exp(2*pi*I*Rational(2,60)) + Rational(-151160451624,1)*exp(2*pi*I*Rational(4,60)) + Rational(-4330833811668,1)*exp(2*pi*I*Rational(5,60)) + Rational(-151160451624,1)*exp(2*pi*I*Rational(6,60)) + Rational(-2942557152444,1)*exp(2*pi*I*Rational(7,60)) + Rational(151160451624,1)*exp(2*pi*I*Rational(8,60)) + Rational(386593546612,1)*exp(2*pi*I*Rational(10,60)) + Rational(2942557152444,1)*exp(2*pi*I*Rational(13,60)) + Rational(151160451624,1)*exp(2*pi*I*Rational(14,60)) + Rational(4330833811668,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-3128359965276,1) + Rational(-2651992346640,1)*exp(2*pi*I*Rational(1,60)) + Rational(-837346922412,1)*exp(2*pi*I*Rational(2,60)) + Rational(-622810822452,1)*exp(2*pi*I*Rational(4,60)) + Rational(2069870551476,1)*exp(2*pi*I*Rational(5,60)) + Rational(-622810822452,1)*exp(2*pi*I*Rational(6,60)) + Rational(3015185540640,1)*exp(2*pi*I*Rational(7,60)) + Rational(837346922412,1)*exp(2*pi*I*Rational(8,60)) + Rational(2651992346640,1)*exp(2*pi*I*Rational(9,60)) + Rational(1732135365324,1)*exp(2*pi*I*Rational(10,60)) + Rational(2651992346640,1)*exp(2*pi*I*Rational(11,60)) + Rational(-3015185540640,1)*exp(2*pi*I*Rational(13,60)) + Rational(622810822452,1)*exp(2*pi*I*Rational(14,60)) + Rational(-3282247841964,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(133685697600,1) + Rational(584449866000,1)*exp(2*pi*I*Rational(2,60)) + Rational(584449866000,1)*exp(2*pi*I*Rational(4,60)) + Rational(-3004059736860,1)*exp(2*pi*I*Rational(5,60)) + Rational(584449866000,1)*exp(2*pi*I*Rational(6,60)) + Rational(350879747400,1)*exp(2*pi*I*Rational(7,60)) + Rational(-584449866000,1)*exp(2*pi*I*Rational(8,60)) + Rational(-359067781800,1)*exp(2*pi*I*Rational(10,60)) + Rational(-350879747400,1)*exp(2*pi*I*Rational(13,60)) + Rational(-584449866000,1)*exp(2*pi*I*Rational(14,60)) + Rational(3004059736860,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-1160165976620,1) + Rational(190333268720,1)*exp(2*pi*I*Rational(1,60)) + Rational(-375928664860,1)*exp(2*pi*I*Rational(2,60)) + Rational(-231262457860,1)*exp(2*pi*I*Rational(4,60)) + Rational(-212374571500,1)*exp(2*pi*I*Rational(5,60)) + Rational(-231262457860,1)*exp(2*pi*I*Rational(6,60)) + Rational(77640941840,1)*exp(2*pi*I*Rational(7,60)) + Rational(375928664860,1)*exp(2*pi*I*Rational(8,60)) + Rational(-190333268720,1)*exp(2*pi*I*Rational(9,60)) + Rational(636292837740,1)*exp(2*pi*I*Rational(10,60)) + Rational(-190333268720,1)*exp(2*pi*I*Rational(11,60)) + Rational(-77640941840,1)*exp(2*pi*I*Rational(13,60)) + Rational(231262457860,1)*exp(2*pi*I*Rational(14,60)) + Rational(-16147955180,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(57834985200,1) + Rational(-82699689240,1)*exp(2*pi*I*Rational(2,60)) + Rational(-82699689240,1)*exp(2*pi*I*Rational(4,60)) + Rational(-335766757140,1)*exp(2*pi*I*Rational(5,60)) + Rational(-82699689240,1)*exp(2*pi*I*Rational(6,60)) + Rational(-364254993900,1)*exp(2*pi*I*Rational(7,60)) + Rational(82699689240,1)*exp(2*pi*I*Rational(8,60)) + Rational(12432352020,1)*exp(2*pi*I*Rational(10,60)) + Rational(364254993900,1)*exp(2*pi*I*Rational(13,60)) + Rational(82699689240,1)*exp(2*pi*I*Rational(14,60)) + Rational(335766757140,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(-37483291292,1) + Rational(-68132774512,1)*exp(2*pi*I*Rational(1,60)) + Rational(-107675065196,1)*exp(2*pi*I*Rational(2,60)) + Rational(-168651155636,1)*exp(2*pi*I*Rational(4,60)) + Rational(89633657940,1)*exp(2*pi*I*Rational(5,60)) + Rational(-168651155636,1)*exp(2*pi*I*Rational(6,60)) + Rational(55745974256,1)*exp(2*pi*I*Rational(7,60)) + Rational(107675065196,1)*exp(2*pi*I*Rational(8,60)) + Rational(68132774512,1)*exp(2*pi*I*Rational(9,60)) + Rational(71541296444,1)*exp(2*pi*I*Rational(10,60)) + Rational(68132774512,1)*exp(2*pi*I*Rational(11,60)) + Rational(-55745974256,1)*exp(2*pi*I*Rational(13,60)) + Rational(168651155636,1)*exp(2*pi*I*Rational(14,60)) + Rational(-103645767532,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(16326921348,1) + Rational(-7584880162,1)*exp(2*pi*I*Rational(2,60)) + Rational(-7584880162,1)*exp(2*pi*I*Rational(4,60)) + Rational(50585400120,1)*exp(2*pi*I*Rational(5,60)) + Rational(-7584880162,1)*exp(2*pi*I*Rational(6,60)) + Rational(38876410233,1)*exp(2*pi*I*Rational(7,60)) + Rational(7584880162,1)*exp(2*pi*I*Rational(8,60)) + Rational(-4371020593,1)*exp(2*pi*I*Rational(10,60)) + Rational(-38876410233,1)*exp(2*pi*I*Rational(13,60)) + Rational(7584880162,1)*exp(2*pi*I*Rational(14,60)) + Rational(-50585400120,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                }
+                            ],
+                            'mu': 5
+                        }
+                    ]
+                },
+                {
+                    'J': 9,
+                    'corepresentation': 'T1',
+                    'dim': 3,
+                    'from': {'irrep': 'T1u', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(8,1)*exp(2*pi*I*Rational(3,20)) + Rational(1,1)*exp(2*pi*I*Rational(5,20)) + Rational(8,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(-72,1)*exp(2*pi*I*Rational(3,20)) + Rational(-153,1)*exp(2*pi*I*Rational(5,20)) + Rational(-72,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {'e': (Rational(180,1)*exp(2*pi*I*Rational(1,4))), 'm': -5},
+                                {'e': (Rational(-1092,1)*exp(2*pi*I*Rational(1,4))), 'm': -3},
+                                {
+                                    'e': (Rational(-1872,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1170,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1872,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(1872,1)*exp(2*pi*I*Rational(3,20)) + Rational(1170,1)*exp(2*pi*I*Rational(5,20)) + Rational(1872,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {'e': (Rational(1092,1)*exp(2*pi*I*Rational(1,4))), 'm': 3},
+                                {'e': (Rational(-180,1)*exp(2*pi*I*Rational(1,4))), 'm': 5},
+                                {
+                                    'e': (Rational(72,1)*exp(2*pi*I*Rational(3,20)) + Rational(153,1)*exp(2*pi*I*Rational(5,20)) + Rational(72,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-8,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1,1)*exp(2*pi*I*Rational(5,20)) + Rational(-8,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-9,1) + Rational(-8,1)*exp(2*pi*I*Rational(2,5)) + Rational(-8,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(-225,1) + Rational(-72,1)*exp(2*pi*I*Rational(2,5)) + Rational(-72,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -7
+                                },
+                                {'e': Rational(-180,1), 'm': -5},
+                                {'e': Rational(-1092,1), 'm': -3},
+                                {
+                                    'e': (Rational(3042,1) + Rational(1872,1)*exp(2*pi*I*Rational(2,5)) + Rational(1872,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(3042,1) + Rational(1872,1)*exp(2*pi*I*Rational(2,5)) + Rational(1872,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 1
+                                },
+                                {'e': Rational(-1092,1), 'm': 3},
+                                {'e': Rational(-180,1), 'm': 5},
+                                {
+                                    'e': (Rational(-225,1) + Rational(-72,1)*exp(2*pi*I*Rational(2,5)) + Rational(-72,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-9,1) + Rational(-8,1)*exp(2*pi*I*Rational(2,5)) + Rational(-8,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-18,1)*exp(2*pi*I*Rational(3,20)) + Rational(9,1)*exp(2*pi*I*Rational(5,20)) + Rational(-18,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -8
+                                },
+                                {'e': (Rational(-24,1)*exp(2*pi*I*Rational(1,4))), 'm': -6},
+                                {
+                                    'e': (Rational(-504,1)*exp(2*pi*I*Rational(3,20)) + Rational(252,1)*exp(2*pi*I*Rational(5,20)) + Rational(-504,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {'e': (Rational(-936,1)*exp(2*pi*I*Rational(1,4))), 'm': -2},
+                                {
+                                    'e': (Rational(1300,1)*exp(2*pi*I*Rational(3,20)) + Rational(-650,1)*exp(2*pi*I*Rational(5,20)) + Rational(1300,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 0
+                                },
+                                {'e': (Rational(-936,1)*exp(2*pi*I*Rational(1,4))), 'm': 2},
+                                {
+                                    'e': (Rational(-504,1)*exp(2*pi*I*Rational(3,20)) + Rational(252,1)*exp(2*pi*I*Rational(5,20)) + Rational(-504,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {'e': (Rational(-24,1)*exp(2*pi*I*Rational(1,4))), 'm': 6},
+                                {
+                                    'e': (Rational(-18,1)*exp(2*pi*I*Rational(3,20)) + Rational(9,1)*exp(2*pi*I*Rational(5,20)) + Rational(-18,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 8
+                                }
+                            ],
+                            'mu': 3
+                        }
+                    ]
+                },
+                {
+                    'J': 9,
+                    'corepresentation': 'T2',
+                    'dim': 3,
+                    'from': {'irrep': 'T2u', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(4,1)*exp(2*pi*I*Rational(3,20)) + Rational(3,1)*exp(2*pi*I*Rational(5,20)) + Rational(4,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(44,1)*exp(2*pi*I*Rational(3,20)) + Rational(37,1)*exp(2*pi*I*Rational(5,20)) + Rational(44,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {'e': (Rational(-180,1)*exp(2*pi*I*Rational(1,4))), 'm': -5},
+                                {
+                                    'e': (Rational(-224,1)*exp(2*pi*I*Rational(3,20)) + Rational(-476,1)*exp(2*pi*I*Rational(5,20)) + Rational(-224,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-440,1)*exp(2*pi*I*Rational(3,20)) + Rational(506,1)*exp(2*pi*I*Rational(5,20)) + Rational(-440,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(440,1)*exp(2*pi*I*Rational(3,20)) + Rational(-506,1)*exp(2*pi*I*Rational(5,20)) + Rational(440,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(224,1)*exp(2*pi*I*Rational(3,20)) + Rational(476,1)*exp(2*pi*I*Rational(5,20)) + Rational(224,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {'e': (Rational(180,1)*exp(2*pi*I*Rational(1,4))), 'm': 5},
+                                {
+                                    'e': (Rational(-44,1)*exp(2*pi*I*Rational(3,20)) + Rational(-37,1)*exp(2*pi*I*Rational(5,20)) + Rational(-44,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-4,1)*exp(2*pi*I*Rational(3,20)) + Rational(-3,1)*exp(2*pi*I*Rational(5,20)) + Rational(-4,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-7,1) + Rational(-4,1)*exp(2*pi*I*Rational(2,5)) + Rational(-4,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(81,1) + Rational(44,1)*exp(2*pi*I*Rational(2,5)) + Rational(44,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -7
+                                },
+                                {'e': Rational(180,1), 'm': -5},
+                                {
+                                    'e': (Rational(-700,1) + Rational(-224,1)*exp(2*pi*I*Rational(2,5)) + Rational(-224,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-66,1) + Rational(440,1)*exp(2*pi*I*Rational(2,5)) + Rational(440,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-66,1) + Rational(440,1)*exp(2*pi*I*Rational(2,5)) + Rational(440,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-700,1) + Rational(-224,1)*exp(2*pi*I*Rational(2,5)) + Rational(-224,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 3
+                                },
+                                {'e': Rational(180,1), 'm': 5},
+                                {
+                                    'e': (Rational(81,1) + Rational(44,1)*exp(2*pi*I*Rational(2,5)) + Rational(44,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-7,1) + Rational(-4,1)*exp(2*pi*I*Rational(2,5)) + Rational(-4,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {'e': (Rational(-15,1)*exp(2*pi*I*Rational(1,4))), 'm': -8},
+                                {
+                                    'e': (Rational(-112,1)*exp(2*pi*I*Rational(3,20)) + Rational(56,1)*exp(2*pi*I*Rational(5,20)) + Rational(-112,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {'e': (Rational(700,1)*exp(2*pi*I*Rational(1,4))), 'm': -4},
+                                {
+                                    'e': (Rational(-528,1)*exp(2*pi*I*Rational(3,20)) + Rational(264,1)*exp(2*pi*I*Rational(5,20)) + Rational(-528,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {'e': (Rational(550,1)*exp(2*pi*I*Rational(1,4))), 'm': 0},
+                                {
+                                    'e': (Rational(-528,1)*exp(2*pi*I*Rational(3,20)) + Rational(264,1)*exp(2*pi*I*Rational(5,20)) + Rational(-528,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {'e': (Rational(700,1)*exp(2*pi*I*Rational(1,4))), 'm': 4},
+                                {
+                                    'e': (Rational(-112,1)*exp(2*pi*I*Rational(3,20)) + Rational(56,1)*exp(2*pi*I*Rational(5,20)) + Rational(-112,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                },
+                                {'e': (Rational(-15,1)*exp(2*pi*I*Rational(1,4))), 'm': 8}
+                            ],
+                            'mu': 3
+                        }
+                    ]
+                },
+                {
+                    'J': 9,
+                    'corepresentation': 'G',
+                    'dim': 4,
+                    'from': {'irrep': 'Gu', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(145,1) + Rational(63,1)*exp(2*pi*I*Rational(1,20)) + Rational(80,1)*exp(2*pi*I*Rational(2,20)) + Rational(19,1)*exp(2*pi*I*Rational(3,20)) + Rational(145,1)*exp(2*pi*I*Rational(4,20)) + Rational(44,1)*exp(2*pi*I*Rational(5,20)) + Rational(-22,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(447,1) + Rational(471,1)*exp(2*pi*I*Rational(1,20)) + Rational(234,1)*exp(2*pi*I*Rational(2,20)) + Rational(327,1)*exp(2*pi*I*Rational(3,20)) + Rational(447,1)*exp(2*pi*I*Rational(4,20)) + Rational(144,1)*exp(2*pi*I*Rational(5,20)) + Rational(-72,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-1000,1) + Rational(-4096,1)*exp(2*pi*I*Rational(1,20)) + Rational(500,1)*exp(2*pi*I*Rational(2,20)) + Rational(-496,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1000,1)*exp(2*pi*I*Rational(4,20)) + Rational(-3600,1)*exp(2*pi*I*Rational(5,20)) + Rational(1800,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-1440,1) + Rational(-10512,1)*exp(2*pi*I*Rational(1,20)) + Rational(3540,1)*exp(2*pi*I*Rational(2,20)) + Rational(-1896,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1440,1)*exp(2*pi*I*Rational(4,20)) + Rational(-8616,1)*exp(2*pi*I*Rational(5,20)) + Rational(4308,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(480,1)*exp(2*pi*I*Rational(1,20)) + Rational(10020,1)*exp(2*pi*I*Rational(2,20)) + Rational(-960,1)*exp(2*pi*I*Rational(3,20)) + Rational(1440,1)*exp(2*pi*I*Rational(5,20)) + Rational(-720,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(11536,1) + Rational(13952,1)*exp(2*pi*I*Rational(1,20)) + Rational(17972,1)*exp(2*pi*I*Rational(2,20)) + Rational(-2152,1)*exp(2*pi*I*Rational(3,20)) + Rational(11536,1)*exp(2*pi*I*Rational(4,20)) + Rational(16104,1)*exp(2*pi*I*Rational(5,20)) + Rational(-8052,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-5256,1) + Rational(12288,1)*exp(2*pi*I*Rational(1,20)) + Rational(2628,1)*exp(2*pi*I*Rational(2,20)) + Rational(-8208,1)*exp(2*pi*I*Rational(3,20)) + Rational(-5256,1)*exp(2*pi*I*Rational(4,20)) + Rational(20496,1)*exp(2*pi*I*Rational(5,20)) + Rational(-10248,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(1914,1) + Rational(-29898,1)*exp(2*pi*I*Rational(1,20)) + Rational(6468,1)*exp(2*pi*I*Rational(2,20)) + Rational(-6138,1)*exp(2*pi*I*Rational(3,20)) + Rational(1914,1)*exp(2*pi*I*Rational(4,20)) + Rational(-23760,1)*exp(2*pi*I*Rational(5,20)) + Rational(11880,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-9152,1)*exp(2*pi*I*Rational(1,20)) + Rational(4180,1)*exp(2*pi*I*Rational(2,20)) + Rational(18304,1)*exp(2*pi*I*Rational(3,20)) + Rational(-27456,1)*exp(2*pi*I*Rational(5,20)) + Rational(13728,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-8778,1) + Rational(-16170,1)*exp(2*pi*I*Rational(1,20)) + Rational(5544,1)*exp(2*pi*I*Rational(2,20)) + Rational(-2706,1)*exp(2*pi*I*Rational(3,20)) + Rational(-8778,1)*exp(2*pi*I*Rational(4,20)) + Rational(-13464,1)*exp(2*pi*I*Rational(5,20)) + Rational(6732,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-13368,1) + Rational(-12288,1)*exp(2*pi*I*Rational(1,20)) + Rational(6684,1)*exp(2*pi*I*Rational(2,20)) + Rational(-20496,1)*exp(2*pi*I*Rational(3,20)) + Rational(-13368,1)*exp(2*pi*I*Rational(4,20)) + Rational(8208,1)*exp(2*pi*I*Rational(5,20)) + Rational(-4104,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-25368,1) + Rational(-5496,1)*exp(2*pi*I*Rational(1,20)) + Rational(-4036,1)*exp(2*pi*I*Rational(2,20)) + Rational(-4960,1)*exp(2*pi*I*Rational(3,20)) + Rational(-25368,1)*exp(2*pi*I*Rational(4,20)) + Rational(-536,1)*exp(2*pi*I*Rational(5,20)) + Rational(268,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(480,1)*exp(2*pi*I*Rational(1,20)) + Rational(-8340,1)*exp(2*pi*I*Rational(2,20)) + Rational(-960,1)*exp(2*pi*I*Rational(3,20)) + Rational(1440,1)*exp(2*pi*I*Rational(5,20)) + Rational(-720,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-4440,1) + Rational(-1608,1)*exp(2*pi*I*Rational(1,20)) + Rational(3180,1)*exp(2*pi*I*Rational(2,20)) + Rational(-384,1)*exp(2*pi*I*Rational(3,20)) + Rational(-4440,1)*exp(2*pi*I*Rational(4,20)) + Rational(-1224,1)*exp(2*pi*I*Rational(5,20)) + Rational(612,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(1704,1) + Rational(4096,1)*exp(2*pi*I*Rational(1,20)) + Rational(-852,1)*exp(2*pi*I*Rational(2,20)) + Rational(3600,1)*exp(2*pi*I*Rational(3,20)) + Rational(1704,1)*exp(2*pi*I*Rational(4,20)) + Rational(496,1)*exp(2*pi*I*Rational(5,20)) + Rational(-248,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(429,1) + Rational(531,1)*exp(2*pi*I*Rational(1,20)) + Rational(348,1)*exp(2*pi*I*Rational(2,20)) + Rational(-81,1)*exp(2*pi*I*Rational(3,20)) + Rational(429,1)*exp(2*pi*I*Rational(4,20)) + Rational(612,1)*exp(2*pi*I*Rational(5,20)) + Rational(-306,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {'e': (Rational(-540,1)*exp(2*pi*I*Rational(3,5))), 'm': 8},
+                                {
+                                    'e': (Rational(-45,1) + Rational(27,1)*exp(2*pi*I*Rational(1,20)) + Rational(-50,1)*exp(2*pi*I*Rational(2,20)) + Rational(51,1)*exp(2*pi*I*Rational(3,20)) + Rational(-45,1)*exp(2*pi*I*Rational(4,20)) + Rational(-24,1)*exp(2*pi*I*Rational(5,20)) + Rational(12,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(117,1)*exp(2*pi*I*Rational(1,20)) + Rational(10,1)*exp(2*pi*I*Rational(2,20)) + Rational(-44,1)*exp(2*pi*I*Rational(3,20)) + Rational(75,1)*exp(2*pi*I*Rational(4,20)) + Rational(-44,1)*exp(2*pi*I*Rational(5,20)) + Rational(10,1)*exp(2*pi*I*Rational(6,20)) + Rational(117,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -9
+                                },
+                                {'e': (Rational(-540,1)*exp(2*pi*I*Rational(1,5))), 'm': -8},
+                                {
+                                    'e': (Rational(-723,1)*exp(2*pi*I*Rational(1,20)) + Rational(480,1)*exp(2*pi*I*Rational(2,20)) + Rational(714,1)*exp(2*pi*I*Rational(3,20)) + Rational(-165,1)*exp(2*pi*I*Rational(4,20)) + Rational(714,1)*exp(2*pi*I*Rational(5,20)) + Rational(480,1)*exp(2*pi*I*Rational(6,20)) + Rational(-723,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(2048,1)*exp(2*pi*I*Rational(1,20)) + Rational(-1204,1)*exp(2*pi*I*Rational(2,20)) + Rational(248,1)*exp(2*pi*I*Rational(3,20)) + Rational(1852,1)*exp(2*pi*I*Rational(4,20)) + Rational(248,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1204,1)*exp(2*pi*I*Rational(6,20)) + Rational(2048,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-2568,1)*exp(2*pi*I*Rational(1,20)) + Rational(5820,1)*exp(2*pi*I*Rational(2,20)) + Rational(-2124,1)*exp(2*pi*I*Rational(3,20)) + Rational(-9900,1)*exp(2*pi*I*Rational(4,20)) + Rational(-2124,1)*exp(2*pi*I*Rational(5,20)) + Rational(5820,1)*exp(2*pi*I*Rational(6,20)) + Rational(-2568,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-480,1)*exp(2*pi*I*Rational(1,20)) + Rational(-10020,1)*exp(2*pi*I*Rational(2,20)) + Rational(-240,1)*exp(2*pi*I*Rational(3,20)) + Rational(8340,1)*exp(2*pi*I*Rational(4,20)) + Rational(-240,1)*exp(2*pi*I*Rational(5,20)) + Rational(-10020,1)*exp(2*pi*I*Rational(6,20)) + Rational(-480,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(552,1)*exp(2*pi*I*Rational(1,20)) + Rational(10860,1)*exp(2*pi*I*Rational(2,20)) + Rational(2540,1)*exp(2*pi*I*Rational(3,20)) + Rational(-14220,1)*exp(2*pi*I*Rational(4,20)) + Rational(2540,1)*exp(2*pi*I*Rational(5,20)) + Rational(10860,1)*exp(2*pi*I*Rational(6,20)) + Rational(552,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-6144,1)*exp(2*pi*I*Rational(1,20)) + Rational(15996,1)*exp(2*pi*I*Rational(2,20)) + Rational(4104,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1428,1)*exp(2*pi*I*Rational(4,20)) + Rational(4104,1)*exp(2*pi*I*Rational(5,20)) + Rational(15996,1)*exp(2*pi*I*Rational(6,20)) + Rational(-6144,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-4422,1)*exp(2*pi*I*Rational(1,20)) + Rational(15312,1)*exp(2*pi*I*Rational(2,20)) + Rational(-10164,1)*exp(2*pi*I*Rational(3,20)) + Rational(-23166,1)*exp(2*pi*I*Rational(4,20)) + Rational(-10164,1)*exp(2*pi*I*Rational(5,20)) + Rational(15312,1)*exp(2*pi*I*Rational(6,20)) + Rational(-4422,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(9152,1)*exp(2*pi*I*Rational(1,20)) + Rational(-4180,1)*exp(2*pi*I*Rational(2,20)) + Rational(4576,1)*exp(2*pi*I*Rational(3,20)) + Rational(-4180,1)*exp(2*pi*I*Rational(4,20)) + Rational(4576,1)*exp(2*pi*I*Rational(5,20)) + Rational(-4180,1)*exp(2*pi*I*Rational(6,20)) + Rational(9152,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-4422,1)*exp(2*pi*I*Rational(1,20)) + Rational(-3300,1)*exp(2*pi*I*Rational(2,20)) + Rational(-8448,1)*exp(2*pi*I*Rational(3,20)) + Rational(4290,1)*exp(2*pi*I*Rational(4,20)) + Rational(-8448,1)*exp(2*pi*I*Rational(5,20)) + Rational(-3300,1)*exp(2*pi*I*Rational(6,20)) + Rational(-4422,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(6144,1)*exp(2*pi*I*Rational(1,20)) + Rational(11940,1)*exp(2*pi*I*Rational(2,20)) + Rational(10248,1)*exp(2*pi*I*Rational(3,20)) + Rational(10740,1)*exp(2*pi*I*Rational(4,20)) + Rational(10248,1)*exp(2*pi*I*Rational(5,20)) + Rational(11940,1)*exp(2*pi*I*Rational(6,20)) + Rational(6144,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-7664,1)*exp(2*pi*I*Rational(1,20)) + Rational(3076,1)*exp(2*pi*I*Rational(2,20)) + Rational(5244,1)*exp(2*pi*I*Rational(3,20)) + Rational(-13548,1)*exp(2*pi*I*Rational(4,20)) + Rational(5244,1)*exp(2*pi*I*Rational(5,20)) + Rational(3076,1)*exp(2*pi*I*Rational(6,20)) + Rational(-7664,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-480,1)*exp(2*pi*I*Rational(1,20)) + Rational(8340,1)*exp(2*pi*I*Rational(2,20)) + Rational(-240,1)*exp(2*pi*I*Rational(3,20)) + Rational(-10020,1)*exp(2*pi*I*Rational(4,20)) + Rational(-240,1)*exp(2*pi*I*Rational(5,20)) + Rational(8340,1)*exp(2*pi*I*Rational(6,20)) + Rational(-480,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(288,1)*exp(2*pi*I*Rational(1,20)) + Rational(900,1)*exp(2*pi*I*Rational(2,20)) + Rational(-2796,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2700,1)*exp(2*pi*I*Rational(4,20)) + Rational(-2796,1)*exp(2*pi*I*Rational(5,20)) + Rational(900,1)*exp(2*pi*I*Rational(6,20)) + Rational(288,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-2048,1)*exp(2*pi*I*Rational(1,20)) + Rational(148,1)*exp(2*pi*I*Rational(2,20)) + Rational(-1800,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2204,1)*exp(2*pi*I*Rational(4,20)) + Rational(-1800,1)*exp(2*pi*I*Rational(5,20)) + Rational(148,1)*exp(2*pi*I*Rational(6,20)) + Rational(-2048,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(969,1)*exp(2*pi*I*Rational(1,20)) + Rational(102,1)*exp(2*pi*I*Rational(2,20)) + Rational(-336,1)*exp(2*pi*I*Rational(3,20)) + Rational(459,1)*exp(2*pi*I*Rational(4,20)) + Rational(-336,1)*exp(2*pi*I*Rational(5,20)) + Rational(102,1)*exp(2*pi*I*Rational(6,20)) + Rational(969,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-540,1) + Rational(-540,1)*exp(2*pi*I*Rational(1,5)) + Rational(-540,1)*exp(2*pi*I*Rational(2,5))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(-47,1)*exp(2*pi*I*Rational(1,20)) + Rational(20,1)*exp(2*pi*I*Rational(2,20)) + Rational(54,1)*exp(2*pi*I*Rational(3,20)) + Rational(-5,1)*exp(2*pi*I*Rational(4,20)) + Rational(54,1)*exp(2*pi*I*Rational(5,20)) + Rational(20,1)*exp(2*pi*I*Rational(6,20)) + Rational(-47,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(20,1) + Rational(-47,1)*exp(2*pi*I*Rational(1,20)) + Rational(-20,1)*exp(2*pi*I*Rational(2,20)) + Rational(94,1)*exp(2*pi*I*Rational(3,20)) + Rational(-101,1)*exp(2*pi*I*Rational(5,20)) + Rational(-15,1)*exp(2*pi*I*Rational(6,20)) + Rational(-7,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(-540,1)*exp(2*pi*I*Rational(1,5)) + Rational(-540,1)*exp(2*pi*I*Rational(2,5))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(102,1) + Rational(969,1)*exp(2*pi*I*Rational(1,20)) + Rational(-102,1)*exp(2*pi*I*Rational(2,20)) + Rational(-1938,1)*exp(2*pi*I*Rational(3,20)) + Rational(1305,1)*exp(2*pi*I*Rational(5,20)) + Rational(-561,1)*exp(2*pi*I*Rational(6,20)) + Rational(-633,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-148,1) + Rational(2048,1)*exp(2*pi*I*Rational(1,20)) + Rational(148,1)*exp(2*pi*I*Rational(2,20)) + Rational(-4096,1)*exp(2*pi*I*Rational(3,20)) + Rational(248,1)*exp(2*pi*I*Rational(5,20)) + Rational(-2056,1)*exp(2*pi*I*Rational(6,20)) + Rational(-3848,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(900,1) + Rational(288,1)*exp(2*pi*I*Rational(1,20)) + Rational(-900,1)*exp(2*pi*I*Rational(2,20)) + Rational(-576,1)*exp(2*pi*I*Rational(3,20)) + Rational(3084,1)*exp(2*pi*I*Rational(5,20)) + Rational(1800,1)*exp(2*pi*I*Rational(6,20)) + Rational(2508,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-8340,1) + Rational(480,1)*exp(2*pi*I*Rational(1,20)) + Rational(8340,1)*exp(2*pi*I*Rational(2,20)) + Rational(-960,1)*exp(2*pi*I*Rational(3,20)) + Rational(240,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1680,1)*exp(2*pi*I*Rational(6,20)) + Rational(-720,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(3076,1) + Rational(-7664,1)*exp(2*pi*I*Rational(1,20)) + Rational(-3076,1)*exp(2*pi*I*Rational(2,20)) + Rational(15328,1)*exp(2*pi*I*Rational(3,20)) + Rational(-12908,1)*exp(2*pi*I*Rational(5,20)) + Rational(10472,1)*exp(2*pi*I*Rational(6,20)) + Rational(2420,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-11940,1) + Rational(-6144,1)*exp(2*pi*I*Rational(1,20)) + Rational(11940,1)*exp(2*pi*I*Rational(2,20)) + Rational(12288,1)*exp(2*pi*I*Rational(3,20)) + Rational(4104,1)*exp(2*pi*I*Rational(5,20)) + Rational(22680,1)*exp(2*pi*I*Rational(6,20)) + Rational(16392,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-3300,1) + Rational(-4422,1)*exp(2*pi*I*Rational(1,20)) + Rational(3300,1)*exp(2*pi*I*Rational(2,20)) + Rational(8844,1)*exp(2*pi*I*Rational(3,20)) + Rational(4026,1)*exp(2*pi*I*Rational(5,20)) + Rational(-990,1)*exp(2*pi*I*Rational(6,20)) + Rational(12870,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(4180,1) + Rational(-9152,1)*exp(2*pi*I*Rational(1,20)) + Rational(-4180,1)*exp(2*pi*I*Rational(2,20)) + Rational(18304,1)*exp(2*pi*I*Rational(3,20)) + Rational(-4576,1)*exp(2*pi*I*Rational(5,20)) + Rational(-8360,1)*exp(2*pi*I*Rational(6,20)) + Rational(13728,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(15312,1) + Rational(-4422,1)*exp(2*pi*I*Rational(1,20)) + Rational(-15312,1)*exp(2*pi*I*Rational(2,20)) + Rational(8844,1)*exp(2*pi*I*Rational(3,20)) + Rational(5742,1)*exp(2*pi*I*Rational(5,20)) + Rational(7854,1)*exp(2*pi*I*Rational(6,20)) + Rational(14586,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-15996,1) + Rational(6144,1)*exp(2*pi*I*Rational(1,20)) + Rational(15996,1)*exp(2*pi*I*Rational(2,20)) + Rational(-12288,1)*exp(2*pi*I*Rational(3,20)) + Rational(10248,1)*exp(2*pi*I*Rational(5,20)) + Rational(14568,1)*exp(2*pi*I*Rational(6,20)) + Rational(-2040,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(10860,1) + Rational(552,1)*exp(2*pi*I*Rational(1,20)) + Rational(-10860,1)*exp(2*pi*I*Rational(2,20)) + Rational(-1104,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1988,1)*exp(2*pi*I*Rational(5,20)) + Rational(3360,1)*exp(2*pi*I*Rational(6,20)) + Rational(-3092,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(10020,1) + Rational(480,1)*exp(2*pi*I*Rational(1,20)) + Rational(-10020,1)*exp(2*pi*I*Rational(2,20)) + Rational(-960,1)*exp(2*pi*I*Rational(3,20)) + Rational(240,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1680,1)*exp(2*pi*I*Rational(6,20)) + Rational(-720,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(5820,1) + Rational(-2568,1)*exp(2*pi*I*Rational(1,20)) + Rational(-5820,1)*exp(2*pi*I*Rational(2,20)) + Rational(5136,1)*exp(2*pi*I*Rational(3,20)) + Rational(-444,1)*exp(2*pi*I*Rational(5,20)) + Rational(4080,1)*exp(2*pi*I*Rational(6,20)) + Rational(4692,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(1204,1) + Rational(-2048,1)*exp(2*pi*I*Rational(1,20)) + Rational(-1204,1)*exp(2*pi*I*Rational(2,20)) + Rational(4096,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1800,1)*exp(2*pi*I*Rational(5,20)) + Rational(648,1)*exp(2*pi*I*Rational(6,20)) + Rational(2296,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(480,1) + Rational(-723,1)*exp(2*pi*I*Rational(1,20)) + Rational(-480,1)*exp(2*pi*I*Rational(2,20)) + Rational(1446,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1437,1)*exp(2*pi*I*Rational(5,20)) + Rational(-315,1)*exp(2*pi*I*Rational(6,20)) + Rational(9,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-540,1) + Rational(-540,1)*exp(2*pi*I*Rational(1,5)) + Rational(-540,1)*exp(2*pi*I*Rational(2,5)) + Rational(-540,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(10,1) + Rational(117,1)*exp(2*pi*I*Rational(1,20)) + Rational(-10,1)*exp(2*pi*I*Rational(2,20)) + Rational(-234,1)*exp(2*pi*I*Rational(3,20)) + Rational(161,1)*exp(2*pi*I*Rational(5,20)) + Rational(-85,1)*exp(2*pi*I*Rational(6,20)) + Rational(-73,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 3
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-95,1) + Rational(27,1)*exp(2*pi*I*Rational(1,20)) + Rational(50,1)*exp(2*pi*I*Rational(2,20)) + Rational(-39,1)*exp(2*pi*I*Rational(3,20)) + Rational(-50,1)*exp(2*pi*I*Rational(4,20)) + Rational(51,1)*exp(2*pi*I*Rational(5,20)) + Rational(95,1)*exp(2*pi*I*Rational(6,20)) + Rational(-78,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -9
+                                },
+                                {'e': (Rational(540,1)*exp(2*pi*I*Rational(2,5))), 'm': -8},
+                                {
+                                    'e': (Rational(777,1) + Rational(531,1)*exp(2*pi*I*Rational(1,20)) + Rational(-348,1)*exp(2*pi*I*Rational(2,20)) + Rational(-225,1)*exp(2*pi*I*Rational(3,20)) + Rational(348,1)*exp(2*pi*I*Rational(4,20)) + Rational(-81,1)*exp(2*pi*I*Rational(5,20)) + Rational(-777,1)*exp(2*pi*I*Rational(6,20)) + Rational(-450,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-852,1) + Rational(-4096,1)*exp(2*pi*I*Rational(1,20)) + Rational(-852,1)*exp(2*pi*I*Rational(2,20)) + Rational(3848,1)*exp(2*pi*I*Rational(3,20)) + Rational(852,1)*exp(2*pi*I*Rational(4,20)) + Rational(-3600,1)*exp(2*pi*I*Rational(5,20)) + Rational(852,1)*exp(2*pi*I*Rational(6,20)) + Rational(7696,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-1260,1) + Rational(-1608,1)*exp(2*pi*I*Rational(1,20)) + Rational(-3180,1)*exp(2*pi*I*Rational(2,20)) + Rational(996,1)*exp(2*pi*I*Rational(3,20)) + Rational(3180,1)*exp(2*pi*I*Rational(4,20)) + Rational(-384,1)*exp(2*pi*I*Rational(5,20)) + Rational(1260,1)*exp(2*pi*I*Rational(6,20)) + Rational(1992,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(8340,1) + Rational(-480,1)*exp(2*pi*I*Rational(1,20)) + Rational(-8340,1)*exp(2*pi*I*Rational(2,20)) + Rational(-240,1)*exp(2*pi*I*Rational(3,20)) + Rational(8340,1)*exp(2*pi*I*Rational(4,20)) + Rational(960,1)*exp(2*pi*I*Rational(5,20)) + Rational(-8340,1)*exp(2*pi*I*Rational(6,20)) + Rational(-480,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-29404,1) + Rational(-5496,1)*exp(2*pi*I*Rational(1,20)) + Rational(4036,1)*exp(2*pi*I*Rational(2,20)) + Rational(5228,1)*exp(2*pi*I*Rational(3,20)) + Rational(-4036,1)*exp(2*pi*I*Rational(4,20)) + Rational(-4960,1)*exp(2*pi*I*Rational(5,20)) + Rational(29404,1)*exp(2*pi*I*Rational(6,20)) + Rational(10456,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(6684,1) + Rational(12288,1)*exp(2*pi*I*Rational(1,20)) + Rational(6684,1)*exp(2*pi*I*Rational(2,20)) + Rational(-16392,1)*exp(2*pi*I*Rational(3,20)) + Rational(-6684,1)*exp(2*pi*I*Rational(4,20)) + Rational(20496,1)*exp(2*pi*I*Rational(5,20)) + Rational(-6684,1)*exp(2*pi*I*Rational(6,20)) + Rational(-32784,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-3234,1) + Rational(-16170,1)*exp(2*pi*I*Rational(1,20)) + Rational(-5544,1)*exp(2*pi*I*Rational(2,20)) + Rational(9438,1)*exp(2*pi*I*Rational(3,20)) + Rational(5544,1)*exp(2*pi*I*Rational(4,20)) + Rational(-2706,1)*exp(2*pi*I*Rational(5,20)) + Rational(3234,1)*exp(2*pi*I*Rational(6,20)) + Rational(18876,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-4180,1) + Rational(9152,1)*exp(2*pi*I*Rational(1,20)) + Rational(4180,1)*exp(2*pi*I*Rational(2,20)) + Rational(4576,1)*exp(2*pi*I*Rational(3,20)) + Rational(-4180,1)*exp(2*pi*I*Rational(4,20)) + Rational(-18304,1)*exp(2*pi*I*Rational(5,20)) + Rational(4180,1)*exp(2*pi*I*Rational(6,20)) + Rational(9152,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(8382,1) + Rational(-29898,1)*exp(2*pi*I*Rational(1,20)) + Rational(-6468,1)*exp(2*pi*I*Rational(2,20)) + Rational(18018,1)*exp(2*pi*I*Rational(3,20)) + Rational(6468,1)*exp(2*pi*I*Rational(4,20)) + Rational(-6138,1)*exp(2*pi*I*Rational(5,20)) + Rational(-8382,1)*exp(2*pi*I*Rational(6,20)) + Rational(36036,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(2628,1) + Rational(-12288,1)*exp(2*pi*I*Rational(1,20)) + Rational(2628,1)*exp(2*pi*I*Rational(2,20)) + Rational(2040,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2628,1)*exp(2*pi*I*Rational(4,20)) + Rational(8208,1)*exp(2*pi*I*Rational(5,20)) + Rational(-2628,1)*exp(2*pi*I*Rational(6,20)) + Rational(4080,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(29508,1) + Rational(13952,1)*exp(2*pi*I*Rational(1,20)) + Rational(-17972,1)*exp(2*pi*I*Rational(2,20)) + Rational(-5900,1)*exp(2*pi*I*Rational(3,20)) + Rational(17972,1)*exp(2*pi*I*Rational(4,20)) + Rational(-2152,1)*exp(2*pi*I*Rational(5,20)) + Rational(-29508,1)*exp(2*pi*I*Rational(6,20)) + Rational(-11800,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-10020,1) + Rational(-480,1)*exp(2*pi*I*Rational(1,20)) + Rational(10020,1)*exp(2*pi*I*Rational(2,20)) + Rational(-240,1)*exp(2*pi*I*Rational(3,20)) + Rational(-10020,1)*exp(2*pi*I*Rational(4,20)) + Rational(960,1)*exp(2*pi*I*Rational(5,20)) + Rational(10020,1)*exp(2*pi*I*Rational(6,20)) + Rational(-480,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(2100,1) + Rational(-10512,1)*exp(2*pi*I*Rational(1,20)) + Rational(-3540,1)*exp(2*pi*I*Rational(2,20)) + Rational(6204,1)*exp(2*pi*I*Rational(3,20)) + Rational(3540,1)*exp(2*pi*I*Rational(4,20)) + Rational(-1896,1)*exp(2*pi*I*Rational(5,20)) + Rational(-2100,1)*exp(2*pi*I*Rational(6,20)) + Rational(12408,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(500,1) + Rational(4096,1)*exp(2*pi*I*Rational(1,20)) + Rational(500,1)*exp(2*pi*I*Rational(2,20)) + Rational(-2296,1)*exp(2*pi*I*Rational(3,20)) + Rational(-500,1)*exp(2*pi*I*Rational(4,20)) + Rational(496,1)*exp(2*pi*I*Rational(5,20)) + Rational(-500,1)*exp(2*pi*I*Rational(6,20)) + Rational(-4592,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(681,1) + Rational(471,1)*exp(2*pi*I*Rational(1,20)) + Rational(-234,1)*exp(2*pi*I*Rational(2,20)) + Rational(-399,1)*exp(2*pi*I*Rational(3,20)) + Rational(234,1)*exp(2*pi*I*Rational(4,20)) + Rational(327,1)*exp(2*pi*I*Rational(5,20)) + Rational(-681,1)*exp(2*pi*I*Rational(6,20)) + Rational(-798,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(225,1) + Rational(63,1)*exp(2*pi*I*Rational(1,20)) + Rational(-80,1)*exp(2*pi*I*Rational(2,20)) + Rational(-41,1)*exp(2*pi*I*Rational(3,20)) + Rational(80,1)*exp(2*pi*I*Rational(4,20)) + Rational(19,1)*exp(2*pi*I*Rational(5,20)) + Rational(-225,1)*exp(2*pi*I*Rational(6,20)) + Rational(-82,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 4
+                        }
+                    ]
+                },
+                {
+                    'J': 9,
+                    'corepresentation': 'G',
+                    'dim': 4,
+                    'from': {'irrep': 'Gu', 'kappa': 2},
+                    'kappa': 2,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(2005492995,1) + Rational(-2438355495,1)*exp(2*pi*I*Rational(1,20)) + Rational(642919005,1)*exp(2*pi*I*Rational(2,20)) + Rational(2594333175,1)*exp(2*pi*I*Rational(3,20)) + Rational(2005492995,1)*exp(2*pi*I*Rational(4,20)) + Rational(-5032688670,1)*exp(2*pi*I*Rational(5,20)) + Rational(2516344335,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(-36036116480,1) + Rational(-6467697600,1)*exp(2*pi*I*Rational(1,20)) + Rational(18421310630,1)*exp(2*pi*I*Rational(2,20)) + Rational(-10854072320,1)*exp(2*pi*I*Rational(3,20)) + Rational(-36036116480,1)*exp(2*pi*I*Rational(4,20)) + Rational(4386374720,1)*exp(2*pi*I*Rational(5,20)) + Rational(-2193187360,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(44986348821,1) + Rational(5565729297,1)*exp(2*pi*I*Rational(1,20)) + Rational(28050602667,1)*exp(2*pi*I*Rational(2,20)) + Rational(-2855083649,1)*exp(2*pi*I*Rational(3,20)) + Rational(44986348821,1)*exp(2*pi*I*Rational(4,20)) + Rational(8420812946,1)*exp(2*pi*I*Rational(5,20)) + Rational(-4210406473,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-5409521312,1) + Rational(164024658304,1)*exp(2*pi*I*Rational(1,20)) + Rational(12336258896,1)*exp(2*pi*I*Rational(2,20)) + Rational(-105080499008,1)*exp(2*pi*I*Rational(3,20)) + Rational(-5409521312,1)*exp(2*pi*I*Rational(4,20)) + Rational(269105157312,1)*exp(2*pi*I*Rational(5,20)) + Rational(-134552578656,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(30990730380,1) + Rational(-452031559580,1)*exp(2*pi*I*Rational(1,20)) + Rational(-222847128540,1)*exp(2*pi*I*Rational(2,20)) + Rational(22278928060,1)*exp(2*pi*I*Rational(3,20)) + Rational(30990730380,1)*exp(2*pi*I*Rational(4,20)) + Rational(-474310487640,1)*exp(2*pi*I*Rational(5,20)) + Rational(237155243820,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(580677959680,1) + Rational(121661601600,1)*exp(2*pi*I*Rational(1,20)) + Rational(148464014440,1)*exp(2*pi*I*Rational(2,20)) + Rational(204172165120,1)*exp(2*pi*I*Rational(3,20)) + Rational(580677959680,1)*exp(2*pi*I*Rational(4,20)) + Rational(-82510563520,1)*exp(2*pi*I*Rational(5,20)) + Rational(41255281760,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-513913331932,1) + Rational(412362175316,1)*exp(2*pi*I*Rational(1,20)) + Rational(-545258485044,1)*exp(2*pi*I*Rational(2,20)) + Rational(-228628029812,1)*exp(2*pi*I*Rational(3,20)) + Rational(-513913331932,1)*exp(2*pi*I*Rational(4,20)) + Rational(640990205128,1)*exp(2*pi*I*Rational(5,20)) + Rational(-320495102564,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-233748263008,1) + Rational(-633740957824,1)*exp(2*pi*I*Rational(1,20)) + Rational(533056239664,1)*exp(2*pi*I*Rational(2,20)) + Rational(405998810048,1)*exp(2*pi*I*Rational(3,20)) + Rational(-233748263008,1)*exp(2*pi*I*Rational(4,20)) + Rational(-1039739767872,1)*exp(2*pi*I*Rational(5,20)) + Rational(519869883936,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(489871330234,1) + Rational(-400650615794,1)*exp(2*pi*I*Rational(1,20)) + Rational(-325629586282,1)*exp(2*pi*I*Rational(2,20)) + Rational(221037600498,1)*exp(2*pi*I*Rational(3,20)) + Rational(489871330234,1)*exp(2*pi*I*Rational(4,20)) + Rational(-621688216292,1)*exp(2*pi*I*Rational(5,20)) + Rational(310844108146,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-738837299200,1) + Rational(-465176712000,1)*exp(2*pi*I*Rational(1,20)) + Rational(888127683300,1)*exp(2*pi*I*Rational(2,20)) + Rational(-780658278400,1)*exp(2*pi*I*Rational(3,20)) + Rational(-738837299200,1)*exp(2*pi*I*Rational(4,20)) + Rational(315481566400,1)*exp(2*pi*I*Rational(5,20)) + Rational(-157740783200,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(661319190246,1) + Rational(1563263111982,1)*exp(2*pi*I*Rational(1,20)) + Rational(478542986922,1)*exp(2*pi*I*Rational(2,20)) + Rational(580881532946,1)*exp(2*pi*I*Rational(3,20)) + Rational(661319190246,1)*exp(2*pi*I*Rational(4,20)) + Rational(982381579036,1)*exp(2*pi*I*Rational(5,20)) + Rational(-491190789518,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-233748263008,1) + Rational(86217213056,1)*exp(2*pi*I*Rational(1,20)) + Rational(533056239664,1)*exp(2*pi*I*Rational(2,20)) + Rational(-55234059712,1)*exp(2*pi*I*Rational(3,20)) + Rational(-233748263008,1)*exp(2*pi*I*Rational(4,20)) + Rational(141451272768,1)*exp(2*pi*I*Rational(5,20)) + Rational(-70725636384,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(68373866652,1) + Rational(-563785517932,1)*exp(2*pi*I*Rational(1,20)) + Rational(-15294118476,1)*exp(2*pi*I*Rational(2,20)) + Rational(-525041447476,1)*exp(2*pi*I*Rational(3,20)) + Rational(68373866652,1)*exp(2*pi*I*Rational(4,20)) + Rational(-38744070456,1)*exp(2*pi*I*Rational(5,20)) + Rational(19372035228,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-644550000640,1) + Rational(-98240116800,1)*exp(2*pi*I*Rational(1,20)) + Rational(-71685909400,1)*exp(2*pi*I*Rational(2,20)) + Rational(-164866293760,1)*exp(2*pi*I*Rational(3,20)) + Rational(-644550000640,1)*exp(2*pi*I*Rational(4,20)) + Rational(66626176960,1)*exp(2*pi*I*Rational(5,20)) + Rational(-33313088480,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(189356333620,1) + Rational(684837282340,1)*exp(2*pi*I*Rational(1,20)) + Rational(32373634140,1)*exp(2*pi*I*Rational(2,20)) + Rational(282107793020,1)*exp(2*pi*I*Rational(3,20)) + Rational(189356333620,1)*exp(2*pi*I*Rational(4,20)) + Rational(402729489320,1)*exp(2*pi*I*Rational(5,20)) + Rational(-201364744660,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-5409521312,1) + Rational(-75961398656,1)*exp(2*pi*I*Rational(1,20)) + Rational(12336258896,1)*exp(2*pi*I*Rational(2,20)) + Rational(48663790912,1)*exp(2*pi*I*Rational(3,20)) + Rational(-5409521312,1)*exp(2*pi*I*Rational(4,20)) + Rational(-124625189568,1)*exp(2*pi*I*Rational(5,20)) + Rational(62312594784,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(44215146779,1) + Rational(-2183567839,1)*exp(2*pi*I*Rational(1,20)) + Rational(25504290613,1)*exp(2*pi*I*Rational(2,20)) + Rational(5503824783,1)*exp(2*pi*I*Rational(3,20)) + Rational(44215146779,1)*exp(2*pi*I*Rational(4,20)) + Rational(-7687392622,1)*exp(2*pi*I*Rational(5,20)) + Rational(3843696311,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {'e': (Rational(-24896308390,1)*exp(2*pi*I*Rational(3,5))), 'm': 8},
+                                {
+                                    'e': (Rational(6874293165,1) + Rational(1474161225,1)*exp(2*pi*I*Rational(1,20)) + Rational(3781283715,1)*exp(2*pi*I*Rational(2,20)) + Rational(2550436455,1)*exp(2*pi*I*Rational(3,20)) + Rational(6874293165,1)*exp(2*pi*I*Rational(4,20)) + Rational(-1076275230,1)*exp(2*pi*I*Rational(5,20)) + Rational(538137615,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-13393707645,1)*exp(2*pi*I*Rational(1,20)) + Rational(-15435980895,1)*exp(2*pi*I*Rational(2,20)) + Rational(16816814430,1)*exp(2*pi*I*Rational(3,20)) + Rational(19061622015,1)*exp(2*pi*I*Rational(4,20)) + Rational(16816814430,1)*exp(2*pi*I*Rational(5,20)) + Rational(-15435980895,1)*exp(2*pi*I*Rational(6,20)) + Rational(-13393707645,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(-93521170960,1)*exp(2*pi*I*Rational(1,20)) + Rational(-90186566400,1)*exp(2*pi*I*Rational(2,20)) + Rational(112578660880,1)*exp(2*pi*I*Rational(3,20)) + Rational(178697674630,1)*exp(2*pi*I*Rational(4,20)) + Rational(112578660880,1)*exp(2*pi*I*Rational(5,20)) + Rational(-90186566400,1)*exp(2*pi*I*Rational(6,20)) + Rational(-93521170960,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(-629428637269,1)*exp(2*pi*I*Rational(1,20)) + Rational(-577304557353,1)*exp(2*pi*I*Rational(2,20)) + Rational(490511454558,1)*exp(2*pi*I*Rational(3,20)) + Rational(882089292089,1)*exp(2*pi*I*Rational(4,20)) + Rational(490511454558,1)*exp(2*pi*I*Rational(5,20)) + Rational(-577304557353,1)*exp(2*pi*I*Rational(6,20)) + Rational(-629428637269,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-3266906032224,1)*exp(2*pi*I*Rational(1,20)) + Rational(-3380789500064,1)*exp(2*pi*I*Rational(2,20)) + Rational(2130711356448,1)*exp(2*pi*I*Rational(3,20)) + Rational(4691663704912,1)*exp(2*pi*I*Rational(4,20)) + Rational(2130711356448,1)*exp(2*pi*I*Rational(5,20)) + Rational(-3380789500064,1)*exp(2*pi*I*Rational(6,20)) + Rational(-3266906032224,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-6473706919460,1)*exp(2*pi*I*Rational(1,20)) + Rational(-7646560604540,1)*exp(2*pi*I*Rational(2,20)) + Rational(4019073298120,1)*exp(2*pi*I*Rational(3,20)) + Rational(12391695169420,1)*exp(2*pi*I*Rational(4,20)) + Rational(4019073298120,1)*exp(2*pi*I*Rational(5,20)) + Rational(-7646560604540,1)*exp(2*pi*I*Rational(6,20)) + Rational(-6473706919460,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(31559694880,1)*exp(2*pi*I*Rational(1,20)) + Rational(-2597387143680,1)*exp(2*pi*I*Rational(2,20)) + Rational(-991515673120,1)*exp(2*pi*I*Rational(3,20)) + Rational(4160458650600,1)*exp(2*pi*I*Rational(4,20)) + Rational(-991515673120,1)*exp(2*pi*I*Rational(5,20)) + Rational(-2597387143680,1)*exp(2*pi*I*Rational(6,20)) + Rational(31559694880,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(12845020456268,1)*exp(2*pi*I*Rational(1,20)) + Rational(9775650280396,1)*exp(2*pi*I*Rational(2,20)) + Rational(-8761063727416,1)*exp(2*pi*I*Rational(3,20)) + Rational(-15449224043708,1)*exp(2*pi*I*Rational(4,20)) + Rational(-8761063727416,1)*exp(2*pi*I*Rational(5,20)) + Rational(9775650280396,1)*exp(2*pi*I*Rational(6,20)) + Rational(12845020456268,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(5481725562144,1)*exp(2*pi*I*Rational(1,20)) + Rational(5700264081824,1)*exp(2*pi*I*Rational(2,20)) + Rational(-4697848123488,1)*exp(2*pi*I*Rational(3,20)) + Rational(-4920751690192,1)*exp(2*pi*I*Rational(4,20)) + Rational(-4697848123488,1)*exp(2*pi*I*Rational(5,20)) + Rational(5700264081824,1)*exp(2*pi*I*Rational(6,20)) + Rational(5481725562144,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-21443349966038,1)*exp(2*pi*I*Rational(1,20)) + Rational(-32029777175682,1)*exp(2*pi*I*Rational(2,20)) + Rational(13950674476596,1)*exp(2*pi*I*Rational(3,20)) + Rational(52607228682866,1)*exp(2*pi*I*Rational(4,20)) + Rational(13950674476596,1)*exp(2*pi*I*Rational(5,20)) + Rational(-32029777175682,1)*exp(2*pi*I*Rational(6,20)) + Rational(-21443349966038,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(7542731524900,1)*exp(2*pi*I*Rational(1,5))), 'm': 0},
+                                {
+                                    'e': (Rational(13652672018986,1)*exp(2*pi*I*Rational(1,20)) + Rational(31645154857602,1)*exp(2*pi*I*Rational(2,20)) + Rational(-7712501265612,1)*exp(2*pi*I*Rational(3,20)) + Rational(-49110929476466,1)*exp(2*pi*I*Rational(4,20)) + Rational(-7712501265612,1)*exp(2*pi*I*Rational(5,20)) + Rational(31645154857602,1)*exp(2*pi*I*Rational(6,20)) + Rational(13652672018986,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-15762144411936,1)*exp(2*pi*I*Rational(1,20)) + Rational(-14419428820576,1)*exp(2*pi*I*Rational(2,20)) + Rational(8730725938272,1)*exp(2*pi*I*Rational(3,20)) + Rational(25783272642608,1)*exp(2*pi*I*Rational(4,20)) + Rational(8730725938272,1)*exp(2*pi*I*Rational(5,20)) + Rational(-14419428820576,1)*exp(2*pi*I*Rational(6,20)) + Rational(-15762144411936,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(15767936216396,1)*exp(2*pi*I*Rational(1,20)) + Rational(19447198531124,1)*exp(2*pi*I*Rational(2,20)) + Rational(-10087128563512,1)*exp(2*pi*I*Rational(3,20)) + Rational(-32056176706372,1)*exp(2*pi*I*Rational(4,20)) + Rational(-10087128563512,1)*exp(2*pi*I*Rational(5,20)) + Rational(19447198531124,1)*exp(2*pi*I*Rational(6,20)) + Rational(15767936216396,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-682903167520,1)*exp(2*pi*I*Rational(1,20)) + Rational(1425580853760,1)*exp(2*pi*I*Rational(2,20)) + Rational(1578307148320,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2751976183320,1)*exp(2*pi*I*Rational(4,20)) + Rational(1578307148320,1)*exp(2*pi*I*Rational(5,20)) + Rational(1425580853760,1)*exp(2*pi*I*Rational(6,20)) + Rational(-682903167520,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(3555097325020,1)*exp(2*pi*I*Rational(1,20)) + Rational(8842146178940,1)*exp(2*pi*I*Rational(2,20)) + Rational(-2192633482040,1)*exp(2*pi*I*Rational(3,20)) + Rational(-13504164289420,1)*exp(2*pi*I*Rational(4,20)) + Rational(-2192633482040,1)*exp(2*pi*I*Rational(5,20)) + Rational(8842146178940,1)*exp(2*pi*I*Rational(6,20)) + Rational(3555097325020,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(3814383959136,1)*exp(2*pi*I*Rational(1,20)) + Rational(3325774800736,1)*exp(2*pi*I*Rational(2,20)) + Rational(-2345479997472,1)*exp(2*pi*I*Rational(3,20)) + Rational(-5543011072688,1)*exp(2*pi*I*Rational(4,20)) + Rational(-2345479997472,1)*exp(2*pi*I*Rational(5,20)) + Rational(3325774800736,1)*exp(2*pi*I*Rational(6,20)) + Rational(3814383959136,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(684037126187,1)*exp(2*pi*I*Rational(1,20)) + Rational(513369455913,1)*exp(2*pi*I*Rational(2,20)) + Rational(-321514096674,1)*exp(2*pi*I*Rational(3,20)) + Rational(-886245114809,1)*exp(2*pi*I*Rational(4,20)) + Rational(-321514096674,1)*exp(2*pi*I*Rational(5,20)) + Rational(513369455913,1)*exp(2*pi*I*Rational(6,20)) + Rational(684037126187,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-72507557360,1)*exp(2*pi*I*Rational(1,20)) + Rational(-208509154560,1)*exp(2*pi*I*Rational(2,20)) + Rational(36995636720,1)*exp(2*pi*I*Rational(3,20)) + Rational(382004581510,1)*exp(2*pi*I*Rational(4,20)) + Rational(36995636720,1)*exp(2*pi*I*Rational(5,20)) + Rational(-208509154560,1)*exp(2*pi*I*Rational(6,20)) + Rational(-72507557360,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(-141949148925,1)*exp(2*pi*I*Rational(1,20)) + Rational(-125991418785,1)*exp(2*pi*I*Rational(2,20)) + Rational(98507755230,1)*exp(2*pi*I*Rational(3,20)) + Rational(199159773825,1)*exp(2*pi*I*Rational(4,20)) + Rational(98507755230,1)*exp(2*pi*I*Rational(5,20)) + Rational(-125991418785,1)*exp(2*pi*I*Rational(6,20)) + Rational(-141949148925,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-125991418785,1) + Rational(-141949148925,1)*exp(2*pi*I*Rational(1,20)) + Rational(125991418785,1)*exp(2*pi*I*Rational(2,20)) + Rational(283898297850,1)*exp(2*pi*I*Rational(3,20)) + Rational(-240456904155,1)*exp(2*pi*I*Rational(5,20)) + Rational(-73168355040,1)*exp(2*pi*I*Rational(6,20)) + Rational(43441393695,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(208509154560,1) + Rational(72507557360,1)*exp(2*pi*I*Rational(1,20)) + Rational(-208509154560,1)*exp(2*pi*I*Rational(2,20)) + Rational(-145015114720,1)*exp(2*pi*I*Rational(3,20)) + Rational(109503194080,1)*exp(2*pi*I*Rational(5,20)) + Rational(173495426950,1)*exp(2*pi*I*Rational(6,20)) + Rational(-35511920640,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(513369455913,1) + Rational(684037126187,1)*exp(2*pi*I*Rational(1,20)) + Rational(-513369455913,1)*exp(2*pi*I*Rational(2,20)) + Rational(-1368074252374,1)*exp(2*pi*I*Rational(3,20)) + Rational(1005551222861,1)*exp(2*pi*I*Rational(5,20)) + Rational(372875658896,1)*exp(2*pi*I*Rational(6,20)) + Rational(-362523029513,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-3325774800736,1) + Rational(-3814383959136,1)*exp(2*pi*I*Rational(1,20)) + Rational(3325774800736,1)*exp(2*pi*I*Rational(2,20)) + Rational(7628767918272,1)*exp(2*pi*I*Rational(3,20)) + Rational(-6159863956608,1)*exp(2*pi*I*Rational(5,20)) + Rational(-2217236271952,1)*exp(2*pi*I*Rational(6,20)) + Rational(1468903961664,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(8842146178940,1) + Rational(3555097325020,1)*exp(2*pi*I*Rational(1,20)) + Rational(-8842146178940,1)*exp(2*pi*I*Rational(2,20)) + Rational(-7110194650040,1)*exp(2*pi*I*Rational(3,20)) + Rational(5747730807060,1)*exp(2*pi*I*Rational(5,20)) + Rational(4662018110480,1)*exp(2*pi*I*Rational(6,20)) + Rational(-1362463842980,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-1425580853760,1) + Rational(682903167520,1)*exp(2*pi*I*Rational(1,20)) + Rational(1425580853760,1)*exp(2*pi*I*Rational(2,20)) + Rational(-1365806335040,1)*exp(2*pi*I*Rational(3,20)) + Rational(2261210315840,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1326395329560,1)*exp(2*pi*I*Rational(6,20)) + Rational(895403980800,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(19447198531124,1) + Rational(15767936216396,1)*exp(2*pi*I*Rational(1,20)) + Rational(-19447198531124,1)*exp(2*pi*I*Rational(2,20)) + Rational(-31535872432792,1)*exp(2*pi*I*Rational(3,20)) + Rational(25855064779908,1)*exp(2*pi*I*Rational(5,20)) + Rational(12608978175248,1)*exp(2*pi*I*Rational(6,20)) + Rational(-5680807652884,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(14419428820576,1) + Rational(15762144411936,1)*exp(2*pi*I*Rational(1,20)) + Rational(-14419428820576,1)*exp(2*pi*I*Rational(2,20)) + Rational(-31524288823872,1)*exp(2*pi*I*Rational(3,20)) + Rational(24492870350208,1)*exp(2*pi*I*Rational(5,20)) + Rational(11363843822032,1)*exp(2*pi*I*Rational(6,20)) + Rational(-7031418473664,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(31645154857602,1) + Rational(13652672018986,1)*exp(2*pi*I*Rational(1,20)) + Rational(-31645154857602,1)*exp(2*pi*I*Rational(2,20)) + Rational(-27305344037972,1)*exp(2*pi*I*Rational(3,20)) + Rational(21365173284598,1)*exp(2*pi*I*Rational(5,20)) + Rational(17465774618864,1)*exp(2*pi*I*Rational(6,20)) + Rational(-5940170753374,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(7542731524900,1) + Rational(7542731524900,1)*exp(2*pi*I*Rational(1,5)) + Rational(7542731524900,1)*exp(2*pi*I*Rational(2,5)) + Rational(7542731524900,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-32029777175682,1) + Rational(-21443349966038,1)*exp(2*pi*I*Rational(1,20)) + Rational(32029777175682,1)*exp(2*pi*I*Rational(2,20)) + Rational(42886699932076,1)*exp(2*pi*I*Rational(3,20)) + Rational(-35394024442634,1)*exp(2*pi*I*Rational(5,20)) + Rational(-20577451507184,1)*exp(2*pi*I*Rational(6,20)) + Rational(7492675489442,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-5700264081824,1) + Rational(-5481725562144,1)*exp(2*pi*I*Rational(1,20)) + Rational(5700264081824,1)*exp(2*pi*I*Rational(2,20)) + Rational(10963451124288,1)*exp(2*pi*I*Rational(3,20)) + Rational(-10179573685632,1)*exp(2*pi*I*Rational(5,20)) + Rational(779512391632,1)*exp(2*pi*I*Rational(6,20)) + Rational(783877438656,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(9775650280396,1) + Rational(12845020456268,1)*exp(2*pi*I*Rational(1,20)) + Rational(-9775650280396,1)*exp(2*pi*I*Rational(2,20)) + Rational(-25690040912536,1)*exp(2*pi*I*Rational(3,20)) + Rational(21606084183684,1)*exp(2*pi*I*Rational(5,20)) + Rational(5673573763312,1)*exp(2*pi*I*Rational(6,20)) + Rational(-4083956728852,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(2597387143680,1) + Rational(-31559694880,1)*exp(2*pi*I*Rational(1,20)) + Rational(-2597387143680,1)*exp(2*pi*I*Rational(2,20)) + Rational(63119389760,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1023075368000,1)*exp(2*pi*I*Rational(5,20)) + Rational(1563071506920,1)*exp(2*pi*I*Rational(6,20)) + Rational(-959955978240,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-7646560604540,1) + Rational(-6473706919460,1)*exp(2*pi*I*Rational(1,20)) + Rational(7646560604540,1)*exp(2*pi*I*Rational(2,20)) + Rational(12947413838920,1)*exp(2*pi*I*Rational(3,20)) + Rational(-10492780217580,1)*exp(2*pi*I*Rational(5,20)) + Rational(-4745134564880,1)*exp(2*pi*I*Rational(6,20)) + Rational(2454633621340,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(3380789500064,1) + Rational(3266906032224,1)*exp(2*pi*I*Rational(1,20)) + Rational(-3380789500064,1)*exp(2*pi*I*Rational(2,20)) + Rational(-6533812064448,1)*exp(2*pi*I*Rational(3,20)) + Rational(5397617388672,1)*exp(2*pi*I*Rational(5,20)) + Rational(1310874204848,1)*exp(2*pi*I*Rational(6,20)) + Rational(-1136194675776,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(-577304557353,1) + Rational(-629428637269,1)*exp(2*pi*I*Rational(1,20)) + Rational(577304557353,1)*exp(2*pi*I*Rational(2,20)) + Rational(1258857274538,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1119940091827,1)*exp(2*pi*I*Rational(5,20)) + Rational(-304784734736,1)*exp(2*pi*I*Rational(6,20)) + Rational(138917182711,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(90186566400,1) + Rational(93521170960,1)*exp(2*pi*I*Rational(1,20)) + Rational(-90186566400,1)*exp(2*pi*I*Rational(2,20)) + Rational(-187042341920,1)*exp(2*pi*I*Rational(3,20)) + Rational(206099831840,1)*exp(2*pi*I*Rational(5,20)) + Rational(88511108230,1)*exp(2*pi*I*Rational(6,20)) + Rational(19057489920,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(-15435980895,1) + Rational(-13393707645,1)*exp(2*pi*I*Rational(1,20)) + Rational(15435980895,1)*exp(2*pi*I*Rational(2,20)) + Rational(26787415290,1)*exp(2*pi*I*Rational(3,20)) + Rational(-30210522075,1)*exp(2*pi*I*Rational(5,20)) + Rational(-3625641120,1)*exp(2*pi*I*Rational(6,20)) + Rational(-3423106785,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 3
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(10655576880,1) + Rational(1474161225,1)*exp(2*pi*I*Rational(1,20)) + Rational(-3781283715,1)*exp(2*pi*I*Rational(2,20)) + Rational(-2012298840,1)*exp(2*pi*I*Rational(3,20)) + Rational(3781283715,1)*exp(2*pi*I*Rational(4,20)) + Rational(2550436455,1)*exp(2*pi*I*Rational(5,20)) + Rational(-10655576880,1)*exp(2*pi*I*Rational(6,20)) + Rational(-4024597680,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -9
+                                },
+                                {'e': (Rational(24896308390,1)*exp(2*pi*I*Rational(2,5))), 'm': -8},
+                                {
+                                    'e': (Rational(69719437392,1) + Rational(-2183567839,1)*exp(2*pi*I*Rational(1,20)) + Rational(-25504290613,1)*exp(2*pi*I*Rational(2,20)) + Rational(-1660128472,1)*exp(2*pi*I*Rational(3,20)) + Rational(25504290613,1)*exp(2*pi*I*Rational(4,20)) + Rational(5503824783,1)*exp(2*pi*I*Rational(5,20)) + Rational(-69719437392,1)*exp(2*pi*I*Rational(6,20)) + Rational(-3320256944,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-6926737584,1) + Rational(75961398656,1)*exp(2*pi*I*Rational(1,20)) + Rational(12336258896,1)*exp(2*pi*I*Rational(2,20)) + Rational(-13648803872,1)*exp(2*pi*I*Rational(3,20)) + Rational(-12336258896,1)*exp(2*pi*I*Rational(4,20)) + Rational(-48663790912,1)*exp(2*pi*I*Rational(5,20)) + Rational(6926737584,1)*exp(2*pi*I*Rational(6,20)) + Rational(-27297607744,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(221729967760,1) + Rational(684837282340,1)*exp(2*pi*I*Rational(1,20)) + Rational(-32373634140,1)*exp(2*pi*I*Rational(2,20)) + Rational(-483472537680,1)*exp(2*pi*I*Rational(3,20)) + Rational(32373634140,1)*exp(2*pi*I*Rational(4,20)) + Rational(282107793020,1)*exp(2*pi*I*Rational(5,20)) + Rational(-221729967760,1)*exp(2*pi*I*Rational(6,20)) + Rational(-966945075360,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(716235910040,1) + Rational(98240116800,1)*exp(2*pi*I*Rational(1,20)) + Rational(-71685909400,1)*exp(2*pi*I*Rational(2,20)) + Rational(-131553205280,1)*exp(2*pi*I*Rational(3,20)) + Rational(71685909400,1)*exp(2*pi*I*Rational(4,20)) + Rational(164866293760,1)*exp(2*pi*I*Rational(5,20)) + Rational(-716235910040,1)*exp(2*pi*I*Rational(6,20)) + Rational(-263106410560,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(53079748176,1) + Rational(-563785517932,1)*exp(2*pi*I*Rational(1,20)) + Rational(15294118476,1)*exp(2*pi*I*Rational(2,20)) + Rational(544413482704,1)*exp(2*pi*I*Rational(3,20)) + Rational(-15294118476,1)*exp(2*pi*I*Rational(4,20)) + Rational(-525041447476,1)*exp(2*pi*I*Rational(5,20)) + Rational(-53079748176,1)*exp(2*pi*I*Rational(6,20)) + Rational(1088826965408,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-299307976656,1) + Rational(-86217213056,1)*exp(2*pi*I*Rational(1,20)) + Rational(533056239664,1)*exp(2*pi*I*Rational(2,20)) + Rational(15491576672,1)*exp(2*pi*I*Rational(3,20)) + Rational(-533056239664,1)*exp(2*pi*I*Rational(4,20)) + Rational(55234059712,1)*exp(2*pi*I*Rational(5,20)) + Rational(299307976656,1)*exp(2*pi*I*Rational(6,20)) + Rational(30983153344,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(1139862177168,1) + Rational(1563263111982,1)*exp(2*pi*I*Rational(1,20)) + Rational(-478542986922,1)*exp(2*pi*I*Rational(2,20)) + Rational(-1072072322464,1)*exp(2*pi*I*Rational(3,20)) + Rational(478542986922,1)*exp(2*pi*I*Rational(4,20)) + Rational(580881532946,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1139862177168,1)*exp(2*pi*I*Rational(6,20)) + Rational(-2144144644928,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-149290384100,1) + Rational(465176712000,1)*exp(2*pi*I*Rational(1,20)) + Rational(888127683300,1)*exp(2*pi*I*Rational(2,20)) + Rational(-622917495200,1)*exp(2*pi*I*Rational(3,20)) + Rational(-888127683300,1)*exp(2*pi*I*Rational(4,20)) + Rational(780658278400,1)*exp(2*pi*I*Rational(5,20)) + Rational(149290384100,1)*exp(2*pi*I*Rational(6,20)) + Rational(-1245834990400,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(164241743952,1) + Rational(-400650615794,1)*exp(2*pi*I*Rational(1,20)) + Rational(325629586282,1)*exp(2*pi*I*Rational(2,20)) + Rational(89806507648,1)*exp(2*pi*I*Rational(3,20)) + Rational(-325629586282,1)*exp(2*pi*I*Rational(4,20)) + Rational(221037600498,1)*exp(2*pi*I*Rational(5,20)) + Rational(-164241743952,1)*exp(2*pi*I*Rational(6,20)) + Rational(179613015296,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-299307976656,1) + Rational(633740957824,1)*exp(2*pi*I*Rational(1,20)) + Rational(533056239664,1)*exp(2*pi*I*Rational(2,20)) + Rational(-113871073888,1)*exp(2*pi*I*Rational(3,20)) + Rational(-533056239664,1)*exp(2*pi*I*Rational(4,20)) + Rational(-405998810048,1)*exp(2*pi*I*Rational(5,20)) + Rational(299307976656,1)*exp(2*pi*I*Rational(6,20)) + Rational(-227742147776,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-1059171816976,1) + Rational(412362175316,1)*exp(2*pi*I*Rational(1,20)) + Rational(545258485044,1)*exp(2*pi*I*Rational(2,20)) + Rational(-91867072752,1)*exp(2*pi*I*Rational(3,20)) + Rational(-545258485044,1)*exp(2*pi*I*Rational(4,20)) + Rational(-228628029812,1)*exp(2*pi*I*Rational(5,20)) + Rational(1059171816976,1)*exp(2*pi*I*Rational(6,20)) + Rational(-183734145504,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-729141974120,1) + Rational(-121661601600,1)*exp(2*pi*I*Rational(1,20)) + Rational(148464014440,1)*exp(2*pi*I*Rational(2,20)) + Rational(162916883360,1)*exp(2*pi*I*Rational(3,20)) + Rational(-148464014440,1)*exp(2*pi*I*Rational(4,20)) + Rational(-204172165120,1)*exp(2*pi*I*Rational(5,20)) + Rational(729141974120,1)*exp(2*pi*I*Rational(6,20)) + Rational(325833766720,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-191856398160,1) + Rational(-452031559580,1)*exp(2*pi*I*Rational(1,20)) + Rational(222847128540,1)*exp(2*pi*I*Rational(2,20)) + Rational(214876315760,1)*exp(2*pi*I*Rational(3,20)) + Rational(-222847128540,1)*exp(2*pi*I*Rational(4,20)) + Rational(22278928060,1)*exp(2*pi*I*Rational(5,20)) + Rational(191856398160,1)*exp(2*pi*I*Rational(6,20)) + Rational(429752631520,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-6926737584,1) + Rational(-164024658304,1)*exp(2*pi*I*Rational(1,20)) + Rational(12336258896,1)*exp(2*pi*I*Rational(2,20)) + Rational(29472079648,1)*exp(2*pi*I*Rational(3,20)) + Rational(-12336258896,1)*exp(2*pi*I*Rational(4,20)) + Rational(105080499008,1)*exp(2*pi*I*Rational(5,20)) + Rational(6926737584,1)*exp(2*pi*I*Rational(6,20)) + Rational(58944159296,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(73036951488,1) + Rational(5565729297,1)*exp(2*pi*I*Rational(1,20)) + Rational(-28050602667,1)*exp(2*pi*I*Rational(2,20)) + Rational(-1355322824,1)*exp(2*pi*I*Rational(3,20)) + Rational(28050602667,1)*exp(2*pi*I*Rational(4,20)) + Rational(-2855083649,1)*exp(2*pi*I*Rational(5,20)) + Rational(-73036951488,1)*exp(2*pi*I*Rational(6,20)) + Rational(-2710645648,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(17614805850,1) + Rational(6467697600,1)*exp(2*pi*I*Rational(1,20)) + Rational(18421310630,1)*exp(2*pi*I*Rational(2,20)) + Rational(-8660884960,1)*exp(2*pi*I*Rational(3,20)) + Rational(-18421310630,1)*exp(2*pi*I*Rational(4,20)) + Rational(10854072320,1)*exp(2*pi*I*Rational(5,20)) + Rational(-17614805850,1)*exp(2*pi*I*Rational(6,20)) + Rational(-17321769920,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(2648412000,1) + Rational(-2438355495,1)*exp(2*pi*I*Rational(1,20)) + Rational(-642919005,1)*exp(2*pi*I*Rational(2,20)) + Rational(-77988840,1)*exp(2*pi*I*Rational(3,20)) + Rational(642919005,1)*exp(2*pi*I*Rational(4,20)) + Rational(2594333175,1)*exp(2*pi*I*Rational(5,20)) + Rational(-2648412000,1)*exp(2*pi*I*Rational(6,20)) + Rational(-155977680,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 4
+                        }
+                    ]
+                },
+                {
+                    'J': 9,
+                    'corepresentation': 'H',
+                    'dim': 5,
+                    'from': {'irrep': 'Hu', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-9,1) + Rational(6,1)*exp(2*pi*I*Rational(1,60)) + Rational(-3,1)*exp(2*pi*I*Rational(2,60)) + Rational(12,1)*exp(2*pi*I*Rational(5,60)) + Rational(-6,1)*exp(2*pi*I*Rational(7,60)) + Rational(3,1)*exp(2*pi*I*Rational(8,60)) + Rational(-6,1)*exp(2*pi*I*Rational(9,60)) + Rational(9,1)*exp(2*pi*I*Rational(10,60)) + Rational(-6,1)*exp(2*pi*I*Rational(11,60)) + Rational(6,1)*exp(2*pi*I*Rational(13,60)) + Rational(6,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(96,1) + Rational(16,1)*exp(2*pi*I*Rational(2,60)) + Rational(-32,1)*exp(2*pi*I*Rational(4,60)) + Rational(14,1)*exp(2*pi*I*Rational(5,60)) + Rational(-32,1)*exp(2*pi*I*Rational(6,60)) + Rational(-16,1)*exp(2*pi*I*Rational(8,60)) + Rational(64,1)*exp(2*pi*I*Rational(10,60)) + Rational(32,1)*exp(2*pi*I*Rational(14,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(31,1) + Rational(170,1)*exp(2*pi*I*Rational(1,60)) + Rational(85,1)*exp(2*pi*I*Rational(2,60)) + Rational(-108,1)*exp(2*pi*I*Rational(5,60)) + Rational(-170,1)*exp(2*pi*I*Rational(7,60)) + Rational(-85,1)*exp(2*pi*I*Rational(8,60)) + Rational(-170,1)*exp(2*pi*I*Rational(9,60)) + Rational(-31,1)*exp(2*pi*I*Rational(10,60)) + Rational(-170,1)*exp(2*pi*I*Rational(11,60)) + Rational(170,1)*exp(2*pi*I*Rational(13,60)) + Rational(170,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(352,1)*exp(2*pi*I*Rational(1,60)) + Rational(96,1)*exp(2*pi*I*Rational(2,60)) + Rational(-192,1)*exp(2*pi*I*Rational(4,60)) + Rational(-176,1)*exp(2*pi*I*Rational(5,60)) + Rational(-192,1)*exp(2*pi*I*Rational(6,60)) + Rational(-352,1)*exp(2*pi*I*Rational(7,60)) + Rational(-96,1)*exp(2*pi*I*Rational(8,60)) + Rational(-352,1)*exp(2*pi*I*Rational(9,60)) + Rational(-192,1)*exp(2*pi*I*Rational(10,60)) + Rational(-352,1)*exp(2*pi*I*Rational(11,60)) + Rational(352,1)*exp(2*pi*I*Rational(13,60)) + Rational(192,1)*exp(2*pi*I*Rational(14,60)) + Rational(352,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-180,1) + Rational(760,1)*exp(2*pi*I*Rational(1,60)) + Rational(-380,1)*exp(2*pi*I*Rational(2,60)) + Rational(-400,1)*exp(2*pi*I*Rational(5,60)) + Rational(-760,1)*exp(2*pi*I*Rational(7,60)) + Rational(380,1)*exp(2*pi*I*Rational(8,60)) + Rational(-760,1)*exp(2*pi*I*Rational(9,60)) + Rational(180,1)*exp(2*pi*I*Rational(10,60)) + Rational(-760,1)*exp(2*pi*I*Rational(11,60)) + Rational(760,1)*exp(2*pi*I*Rational(13,60)) + Rational(760,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(1344,1) + Rational(224,1)*exp(2*pi*I*Rational(2,60)) + Rational(-448,1)*exp(2*pi*I*Rational(4,60)) + Rational(-504,1)*exp(2*pi*I*Rational(5,60)) + Rational(-448,1)*exp(2*pi*I*Rational(6,60)) + Rational(-224,1)*exp(2*pi*I*Rational(8,60)) + Rational(896,1)*exp(2*pi*I*Rational(10,60)) + Rational(448,1)*exp(2*pi*I*Rational(14,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-1092,1) + Rational(-728,1)*exp(2*pi*I*Rational(1,60)) + Rational(-364,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1456,1)*exp(2*pi*I*Rational(5,60)) + Rational(728,1)*exp(2*pi*I*Rational(7,60)) + Rational(364,1)*exp(2*pi*I*Rational(8,60)) + Rational(728,1)*exp(2*pi*I*Rational(9,60)) + Rational(1092,1)*exp(2*pi*I*Rational(10,60)) + Rational(728,1)*exp(2*pi*I*Rational(11,60)) + Rational(-728,1)*exp(2*pi*I*Rational(13,60)) + Rational(-728,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(416,1)*exp(2*pi*I*Rational(1,60)) + Rational(1248,1)*exp(2*pi*I*Rational(2,60)) + Rational(-2496,1)*exp(2*pi*I*Rational(4,60)) + Rational(-208,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2496,1)*exp(2*pi*I*Rational(6,60)) + Rational(-416,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1248,1)*exp(2*pi*I*Rational(8,60)) + Rational(-416,1)*exp(2*pi*I*Rational(9,60)) + Rational(-2496,1)*exp(2*pi*I*Rational(10,60)) + Rational(-416,1)*exp(2*pi*I*Rational(11,60)) + Rational(416,1)*exp(2*pi*I*Rational(13,60)) + Rational(2496,1)*exp(2*pi*I*Rational(14,60)) + Rational(416,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-286,1) + Rational(-2860,1)*exp(2*pi*I*Rational(1,60)) + Rational(1430,1)*exp(2*pi*I*Rational(2,60)) + Rational(3432,1)*exp(2*pi*I*Rational(5,60)) + Rational(2860,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1430,1)*exp(2*pi*I*Rational(8,60)) + Rational(2860,1)*exp(2*pi*I*Rational(9,60)) + Rational(286,1)*exp(2*pi*I*Rational(10,60)) + Rational(2860,1)*exp(2*pi*I*Rational(11,60)) + Rational(-2860,1)*exp(2*pi*I*Rational(13,60)) + Rational(-2860,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(-2860,1)*exp(2*pi*I*Rational(1,12))), 'm': 0},
+                                {
+                                    'e': (Rational(-286,1) + Rational(2860,1)*exp(2*pi*I*Rational(1,60)) + Rational(1430,1)*exp(2*pi*I*Rational(2,60)) + Rational(-3432,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2860,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1430,1)*exp(2*pi*I*Rational(8,60)) + Rational(-2860,1)*exp(2*pi*I*Rational(9,60)) + Rational(286,1)*exp(2*pi*I*Rational(10,60)) + Rational(-2860,1)*exp(2*pi*I*Rational(11,60)) + Rational(2860,1)*exp(2*pi*I*Rational(13,60)) + Rational(2860,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(416,1)*exp(2*pi*I*Rational(1,60)) + Rational(-1248,1)*exp(2*pi*I*Rational(2,60)) + Rational(2496,1)*exp(2*pi*I*Rational(4,60)) + Rational(-208,1)*exp(2*pi*I*Rational(5,60)) + Rational(2496,1)*exp(2*pi*I*Rational(6,60)) + Rational(-416,1)*exp(2*pi*I*Rational(7,60)) + Rational(1248,1)*exp(2*pi*I*Rational(8,60)) + Rational(-416,1)*exp(2*pi*I*Rational(9,60)) + Rational(2496,1)*exp(2*pi*I*Rational(10,60)) + Rational(-416,1)*exp(2*pi*I*Rational(11,60)) + Rational(416,1)*exp(2*pi*I*Rational(13,60)) + Rational(-2496,1)*exp(2*pi*I*Rational(14,60)) + Rational(416,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-1092,1) + Rational(728,1)*exp(2*pi*I*Rational(1,60)) + Rational(-364,1)*exp(2*pi*I*Rational(2,60)) + Rational(1456,1)*exp(2*pi*I*Rational(5,60)) + Rational(-728,1)*exp(2*pi*I*Rational(7,60)) + Rational(364,1)*exp(2*pi*I*Rational(8,60)) + Rational(-728,1)*exp(2*pi*I*Rational(9,60)) + Rational(1092,1)*exp(2*pi*I*Rational(10,60)) + Rational(-728,1)*exp(2*pi*I*Rational(11,60)) + Rational(728,1)*exp(2*pi*I*Rational(13,60)) + Rational(728,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-1344,1) + Rational(-224,1)*exp(2*pi*I*Rational(2,60)) + Rational(448,1)*exp(2*pi*I*Rational(4,60)) + Rational(-504,1)*exp(2*pi*I*Rational(5,60)) + Rational(448,1)*exp(2*pi*I*Rational(6,60)) + Rational(224,1)*exp(2*pi*I*Rational(8,60)) + Rational(-896,1)*exp(2*pi*I*Rational(10,60)) + Rational(-448,1)*exp(2*pi*I*Rational(14,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-180,1) + Rational(-760,1)*exp(2*pi*I*Rational(1,60)) + Rational(-380,1)*exp(2*pi*I*Rational(2,60)) + Rational(400,1)*exp(2*pi*I*Rational(5,60)) + Rational(760,1)*exp(2*pi*I*Rational(7,60)) + Rational(380,1)*exp(2*pi*I*Rational(8,60)) + Rational(760,1)*exp(2*pi*I*Rational(9,60)) + Rational(180,1)*exp(2*pi*I*Rational(10,60)) + Rational(760,1)*exp(2*pi*I*Rational(11,60)) + Rational(-760,1)*exp(2*pi*I*Rational(13,60)) + Rational(-760,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(352,1)*exp(2*pi*I*Rational(1,60)) + Rational(-96,1)*exp(2*pi*I*Rational(2,60)) + Rational(192,1)*exp(2*pi*I*Rational(4,60)) + Rational(-176,1)*exp(2*pi*I*Rational(5,60)) + Rational(192,1)*exp(2*pi*I*Rational(6,60)) + Rational(-352,1)*exp(2*pi*I*Rational(7,60)) + Rational(96,1)*exp(2*pi*I*Rational(8,60)) + Rational(-352,1)*exp(2*pi*I*Rational(9,60)) + Rational(192,1)*exp(2*pi*I*Rational(10,60)) + Rational(-352,1)*exp(2*pi*I*Rational(11,60)) + Rational(352,1)*exp(2*pi*I*Rational(13,60)) + Rational(-192,1)*exp(2*pi*I*Rational(14,60)) + Rational(352,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(31,1) + Rational(-170,1)*exp(2*pi*I*Rational(1,60)) + Rational(85,1)*exp(2*pi*I*Rational(2,60)) + Rational(108,1)*exp(2*pi*I*Rational(5,60)) + Rational(170,1)*exp(2*pi*I*Rational(7,60)) + Rational(-85,1)*exp(2*pi*I*Rational(8,60)) + Rational(170,1)*exp(2*pi*I*Rational(9,60)) + Rational(-31,1)*exp(2*pi*I*Rational(10,60)) + Rational(170,1)*exp(2*pi*I*Rational(11,60)) + Rational(-170,1)*exp(2*pi*I*Rational(13,60)) + Rational(-170,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-96,1) + Rational(-16,1)*exp(2*pi*I*Rational(2,60)) + Rational(32,1)*exp(2*pi*I*Rational(4,60)) + Rational(14,1)*exp(2*pi*I*Rational(5,60)) + Rational(32,1)*exp(2*pi*I*Rational(6,60)) + Rational(16,1)*exp(2*pi*I*Rational(8,60)) + Rational(-64,1)*exp(2*pi*I*Rational(10,60)) + Rational(-32,1)*exp(2*pi*I*Rational(14,60))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(-9,1) + Rational(-6,1)*exp(2*pi*I*Rational(1,60)) + Rational(-3,1)*exp(2*pi*I*Rational(2,60)) + Rational(-12,1)*exp(2*pi*I*Rational(5,60)) + Rational(6,1)*exp(2*pi*I*Rational(7,60)) + Rational(3,1)*exp(2*pi*I*Rational(8,60)) + Rational(6,1)*exp(2*pi*I*Rational(9,60)) + Rational(9,1)*exp(2*pi*I*Rational(10,60)) + Rational(6,1)*exp(2*pi*I*Rational(11,60)) + Rational(-6,1)*exp(2*pi*I*Rational(13,60)) + Rational(-6,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-9,1)*exp(2*pi*I*Rational(5,60)) + Rational(-3,1)*exp(2*pi*I*Rational(7,60)) + Rational(3,1)*exp(2*pi*I*Rational(13,60)) + Rational(9,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(32,1)*exp(2*pi*I*Rational(1,60)) + Rational(-32,1)*exp(2*pi*I*Rational(5,60)) + Rational(-16,1)*exp(2*pi*I*Rational(7,60)) + Rational(-32,1)*exp(2*pi*I*Rational(9,60)) + Rational(-14,1)*exp(2*pi*I*Rational(10,60)) + Rational(-32,1)*exp(2*pi*I*Rational(11,60)) + Rational(16,1)*exp(2*pi*I*Rational(13,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(31,1)*exp(2*pi*I*Rational(5,60)) + Rational(85,1)*exp(2*pi*I*Rational(7,60)) + Rational(-85,1)*exp(2*pi*I*Rational(13,60)) + Rational(-31,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-352,1) + Rational(-64,1)*exp(2*pi*I*Rational(1,60)) + Rational(-352,1)*exp(2*pi*I*Rational(2,60)) + Rational(352,1)*exp(2*pi*I*Rational(4,60)) + Rational(-128,1)*exp(2*pi*I*Rational(5,60)) + Rational(352,1)*exp(2*pi*I*Rational(6,60)) + Rational(32,1)*exp(2*pi*I*Rational(7,60)) + Rational(352,1)*exp(2*pi*I*Rational(8,60)) + Rational(64,1)*exp(2*pi*I*Rational(9,60)) + Rational(176,1)*exp(2*pi*I*Rational(10,60)) + Rational(64,1)*exp(2*pi*I*Rational(11,60)) + Rational(-32,1)*exp(2*pi*I*Rational(13,60)) + Rational(-352,1)*exp(2*pi*I*Rational(14,60)) + Rational(-192,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-180,1)*exp(2*pi*I*Rational(5,60)) + Rational(-380,1)*exp(2*pi*I*Rational(7,60)) + Rational(380,1)*exp(2*pi*I*Rational(13,60)) + Rational(180,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(448,1)*exp(2*pi*I*Rational(1,60)) + Rational(-448,1)*exp(2*pi*I*Rational(5,60)) + Rational(-224,1)*exp(2*pi*I*Rational(7,60)) + Rational(-448,1)*exp(2*pi*I*Rational(9,60)) + Rational(504,1)*exp(2*pi*I*Rational(10,60)) + Rational(-448,1)*exp(2*pi*I*Rational(11,60)) + Rational(224,1)*exp(2*pi*I*Rational(13,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-1092,1)*exp(2*pi*I*Rational(5,60)) + Rational(-364,1)*exp(2*pi*I*Rational(7,60)) + Rational(364,1)*exp(2*pi*I*Rational(13,60)) + Rational(1092,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-416,1) + Rational(-832,1)*exp(2*pi*I*Rational(1,60)) + Rational(-416,1)*exp(2*pi*I*Rational(2,60)) + Rational(416,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1664,1)*exp(2*pi*I*Rational(5,60)) + Rational(416,1)*exp(2*pi*I*Rational(6,60)) + Rational(416,1)*exp(2*pi*I*Rational(7,60)) + Rational(416,1)*exp(2*pi*I*Rational(8,60)) + Rational(832,1)*exp(2*pi*I*Rational(9,60)) + Rational(208,1)*exp(2*pi*I*Rational(10,60)) + Rational(832,1)*exp(2*pi*I*Rational(11,60)) + Rational(-416,1)*exp(2*pi*I*Rational(13,60)) + Rational(-416,1)*exp(2*pi*I*Rational(14,60)) + Rational(-2496,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-286,1)*exp(2*pi*I*Rational(5,60)) + Rational(1430,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1430,1)*exp(2*pi*I*Rational(13,60)) + Rational(286,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(2860,1) + Rational(2860,1)*exp(2*pi*I*Rational(1,3))), 'm': 0},
+                                {
+                                    'e': (Rational(-286,1)*exp(2*pi*I*Rational(5,60)) + Rational(1430,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1430,1)*exp(2*pi*I*Rational(13,60)) + Rational(286,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-416,1) + Rational(832,1)*exp(2*pi*I*Rational(1,60)) + Rational(-416,1)*exp(2*pi*I*Rational(2,60)) + Rational(416,1)*exp(2*pi*I*Rational(4,60)) + Rational(1664,1)*exp(2*pi*I*Rational(5,60)) + Rational(416,1)*exp(2*pi*I*Rational(6,60)) + Rational(-416,1)*exp(2*pi*I*Rational(7,60)) + Rational(416,1)*exp(2*pi*I*Rational(8,60)) + Rational(-832,1)*exp(2*pi*I*Rational(9,60)) + Rational(208,1)*exp(2*pi*I*Rational(10,60)) + Rational(-832,1)*exp(2*pi*I*Rational(11,60)) + Rational(416,1)*exp(2*pi*I*Rational(13,60)) + Rational(-416,1)*exp(2*pi*I*Rational(14,60)) + Rational(2496,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-1092,1)*exp(2*pi*I*Rational(5,60)) + Rational(-364,1)*exp(2*pi*I*Rational(7,60)) + Rational(364,1)*exp(2*pi*I*Rational(13,60)) + Rational(1092,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-448,1)*exp(2*pi*I*Rational(1,60)) + Rational(448,1)*exp(2*pi*I*Rational(5,60)) + Rational(224,1)*exp(2*pi*I*Rational(7,60)) + Rational(448,1)*exp(2*pi*I*Rational(9,60)) + Rational(504,1)*exp(2*pi*I*Rational(10,60)) + Rational(448,1)*exp(2*pi*I*Rational(11,60)) + Rational(-224,1)*exp(2*pi*I*Rational(13,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-180,1)*exp(2*pi*I*Rational(5,60)) + Rational(-380,1)*exp(2*pi*I*Rational(7,60)) + Rational(380,1)*exp(2*pi*I*Rational(13,60)) + Rational(180,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-352,1) + Rational(64,1)*exp(2*pi*I*Rational(1,60)) + Rational(-352,1)*exp(2*pi*I*Rational(2,60)) + Rational(352,1)*exp(2*pi*I*Rational(4,60)) + Rational(128,1)*exp(2*pi*I*Rational(5,60)) + Rational(352,1)*exp(2*pi*I*Rational(6,60)) + Rational(-32,1)*exp(2*pi*I*Rational(7,60)) + Rational(352,1)*exp(2*pi*I*Rational(8,60)) + Rational(-64,1)*exp(2*pi*I*Rational(9,60)) + Rational(176,1)*exp(2*pi*I*Rational(10,60)) + Rational(-64,1)*exp(2*pi*I*Rational(11,60)) + Rational(32,1)*exp(2*pi*I*Rational(13,60)) + Rational(-352,1)*exp(2*pi*I*Rational(14,60)) + Rational(192,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(31,1)*exp(2*pi*I*Rational(5,60)) + Rational(85,1)*exp(2*pi*I*Rational(7,60)) + Rational(-85,1)*exp(2*pi*I*Rational(13,60)) + Rational(-31,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-32,1)*exp(2*pi*I*Rational(1,60)) + Rational(32,1)*exp(2*pi*I*Rational(5,60)) + Rational(16,1)*exp(2*pi*I*Rational(7,60)) + Rational(32,1)*exp(2*pi*I*Rational(9,60)) + Rational(-14,1)*exp(2*pi*I*Rational(10,60)) + Rational(32,1)*exp(2*pi*I*Rational(11,60)) + Rational(-16,1)*exp(2*pi*I*Rational(13,60))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(-9,1)*exp(2*pi*I*Rational(5,60)) + Rational(-3,1)*exp(2*pi*I*Rational(7,60)) + Rational(3,1)*exp(2*pi*I*Rational(13,60)) + Rational(9,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-15,1) + Rational(-15,1)*exp(2*pi*I*Rational(3,20)) + Rational(-15,1)*exp(2*pi*I*Rational(4,20)) + Rational(15,1)*exp(2*pi*I*Rational(5,20)) + Rational(15,1)*exp(2*pi*I*Rational(6,20)) + Rational(-15,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(28,1)*exp(2*pi*I*Rational(3,20)) + Rational(-14,1)*exp(2*pi*I*Rational(5,20)) + Rational(28,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(201,1) + Rational(23,1)*exp(2*pi*I*Rational(3,20)) + Rational(-23,1)*exp(2*pi*I*Rational(4,20)) + Rational(201,1)*exp(2*pi*I*Rational(5,20)) + Rational(23,1)*exp(2*pi*I*Rational(6,20)) + Rational(23,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {'e': (Rational(-880,1)*exp(2*pi*I*Rational(1,4))), 'm': -6},
+                                {
+                                    'e': (Rational(-940,1) + Rational(20,1)*exp(2*pi*I*Rational(3,20)) + Rational(20,1)*exp(2*pi*I*Rational(4,20)) + Rational(940,1)*exp(2*pi*I*Rational(5,20)) + Rational(-20,1)*exp(2*pi*I*Rational(6,20)) + Rational(20,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-1008,1)*exp(2*pi*I*Rational(3,20)) + Rational(504,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1008,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-1820,1) + Rational(1820,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1820,1)*exp(2*pi*I*Rational(4,20)) + Rational(-1820,1)*exp(2*pi*I*Rational(5,20)) + Rational(1820,1)*exp(2*pi*I*Rational(6,20)) + Rational(1820,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {'e': (Rational(-1040,1)*exp(2*pi*I*Rational(1,4))), 'm': -2},
+                                {
+                                    'e': (Rational(2574,1) + Rational(-2002,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2002,1)*exp(2*pi*I*Rational(4,20)) + Rational(-2574,1)*exp(2*pi*I*Rational(5,20)) + Rational(2002,1)*exp(2*pi*I*Rational(6,20)) + Rational(-2002,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-5720,1)*exp(2*pi*I*Rational(3,20)) + Rational(2860,1)*exp(2*pi*I*Rational(5,20)) + Rational(-5720,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(2574,1) + Rational(2002,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2002,1)*exp(2*pi*I*Rational(4,20)) + Rational(2574,1)*exp(2*pi*I*Rational(5,20)) + Rational(2002,1)*exp(2*pi*I*Rational(6,20)) + Rational(2002,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {'e': (Rational(-1040,1)*exp(2*pi*I*Rational(1,4))), 'm': 2},
+                                {
+                                    'e': (Rational(-1820,1) + Rational(-1820,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1820,1)*exp(2*pi*I*Rational(4,20)) + Rational(1820,1)*exp(2*pi*I*Rational(5,20)) + Rational(1820,1)*exp(2*pi*I*Rational(6,20)) + Rational(-1820,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-1008,1)*exp(2*pi*I*Rational(3,20)) + Rational(504,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1008,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-940,1) + Rational(-20,1)*exp(2*pi*I*Rational(3,20)) + Rational(20,1)*exp(2*pi*I*Rational(4,20)) + Rational(-940,1)*exp(2*pi*I*Rational(5,20)) + Rational(-20,1)*exp(2*pi*I*Rational(6,20)) + Rational(-20,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {'e': (Rational(-880,1)*exp(2*pi*I*Rational(1,4))), 'm': 6},
+                                {
+                                    'e': (Rational(201,1) + Rational(-23,1)*exp(2*pi*I*Rational(3,20)) + Rational(-23,1)*exp(2*pi*I*Rational(4,20)) + Rational(-201,1)*exp(2*pi*I*Rational(5,20)) + Rational(23,1)*exp(2*pi*I*Rational(6,20)) + Rational(-23,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(28,1)*exp(2*pi*I*Rational(3,20)) + Rational(-14,1)*exp(2*pi*I*Rational(5,20)) + Rational(28,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(-15,1) + Rational(15,1)*exp(2*pi*I*Rational(3,20)) + Rational(-15,1)*exp(2*pi*I*Rational(4,20)) + Rational(-15,1)*exp(2*pi*I*Rational(5,20)) + Rational(15,1)*exp(2*pi*I*Rational(6,20)) + Rational(15,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 3
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(3,1)*exp(2*pi*I*Rational(1,60)) + Rational(-9,1)*exp(2*pi*I*Rational(5,60)) + Rational(-3,1)*exp(2*pi*I*Rational(7,60)) + Rational(-3,1)*exp(2*pi*I*Rational(9,60)) + Rational(-3,1)*exp(2*pi*I*Rational(11,60)) + Rational(3,1)*exp(2*pi*I*Rational(13,60)) + Rational(3,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(14,1) + Rational(-16,1)*exp(2*pi*I*Rational(1,60)) + Rational(-32,1)*exp(2*pi*I*Rational(5,60)) + Rational(-16,1)*exp(2*pi*I*Rational(7,60)) + Rational(16,1)*exp(2*pi*I*Rational(9,60)) + Rational(-14,1)*exp(2*pi*I*Rational(10,60)) + Rational(16,1)*exp(2*pi*I*Rational(11,60)) + Rational(16,1)*exp(2*pi*I*Rational(13,60)) + Rational(48,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(-85,1)*exp(2*pi*I*Rational(1,60)) + Rational(31,1)*exp(2*pi*I*Rational(5,60)) + Rational(85,1)*exp(2*pi*I*Rational(7,60)) + Rational(85,1)*exp(2*pi*I*Rational(9,60)) + Rational(85,1)*exp(2*pi*I*Rational(11,60)) + Rational(-85,1)*exp(2*pi*I*Rational(13,60)) + Rational(-85,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-176,1) + Rational(32,1)*exp(2*pi*I*Rational(1,60)) + Rational(-352,1)*exp(2*pi*I*Rational(2,60)) + Rational(-128,1)*exp(2*pi*I*Rational(5,60)) + Rational(32,1)*exp(2*pi*I*Rational(7,60)) + Rational(352,1)*exp(2*pi*I*Rational(8,60)) + Rational(-32,1)*exp(2*pi*I*Rational(9,60)) + Rational(176,1)*exp(2*pi*I*Rational(10,60)) + Rational(-32,1)*exp(2*pi*I*Rational(11,60)) + Rational(-32,1)*exp(2*pi*I*Rational(13,60)) + Rational(288,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(380,1)*exp(2*pi*I*Rational(1,60)) + Rational(-180,1)*exp(2*pi*I*Rational(5,60)) + Rational(-380,1)*exp(2*pi*I*Rational(7,60)) + Rational(-380,1)*exp(2*pi*I*Rational(9,60)) + Rational(-380,1)*exp(2*pi*I*Rational(11,60)) + Rational(380,1)*exp(2*pi*I*Rational(13,60)) + Rational(380,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-504,1) + Rational(-224,1)*exp(2*pi*I*Rational(1,60)) + Rational(-448,1)*exp(2*pi*I*Rational(5,60)) + Rational(-224,1)*exp(2*pi*I*Rational(7,60)) + Rational(224,1)*exp(2*pi*I*Rational(9,60)) + Rational(504,1)*exp(2*pi*I*Rational(10,60)) + Rational(224,1)*exp(2*pi*I*Rational(11,60)) + Rational(224,1)*exp(2*pi*I*Rational(13,60)) + Rational(672,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(364,1)*exp(2*pi*I*Rational(1,60)) + Rational(-1092,1)*exp(2*pi*I*Rational(5,60)) + Rational(-364,1)*exp(2*pi*I*Rational(7,60)) + Rational(-364,1)*exp(2*pi*I*Rational(9,60)) + Rational(-364,1)*exp(2*pi*I*Rational(11,60)) + Rational(364,1)*exp(2*pi*I*Rational(13,60)) + Rational(364,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-208,1) + Rational(416,1)*exp(2*pi*I*Rational(1,60)) + Rational(-416,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1664,1)*exp(2*pi*I*Rational(5,60)) + Rational(416,1)*exp(2*pi*I*Rational(7,60)) + Rational(416,1)*exp(2*pi*I*Rational(8,60)) + Rational(-416,1)*exp(2*pi*I*Rational(9,60)) + Rational(208,1)*exp(2*pi*I*Rational(10,60)) + Rational(-416,1)*exp(2*pi*I*Rational(11,60)) + Rational(-416,1)*exp(2*pi*I*Rational(13,60)) + Rational(3744,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-1430,1)*exp(2*pi*I*Rational(1,60)) + Rational(-286,1)*exp(2*pi*I*Rational(5,60)) + Rational(1430,1)*exp(2*pi*I*Rational(7,60)) + Rational(1430,1)*exp(2*pi*I*Rational(9,60)) + Rational(1430,1)*exp(2*pi*I*Rational(11,60)) + Rational(-1430,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1430,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(2860,1)*exp(2*pi*I*Rational(1,3))), 'm': 0},
+                                {
+                                    'e': (Rational(-1430,1)*exp(2*pi*I*Rational(1,60)) + Rational(-286,1)*exp(2*pi*I*Rational(5,60)) + Rational(1430,1)*exp(2*pi*I*Rational(7,60)) + Rational(1430,1)*exp(2*pi*I*Rational(9,60)) + Rational(1430,1)*exp(2*pi*I*Rational(11,60)) + Rational(-1430,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1430,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-208,1) + Rational(-416,1)*exp(2*pi*I*Rational(1,60)) + Rational(-416,1)*exp(2*pi*I*Rational(2,60)) + Rational(1664,1)*exp(2*pi*I*Rational(5,60)) + Rational(-416,1)*exp(2*pi*I*Rational(7,60)) + Rational(416,1)*exp(2*pi*I*Rational(8,60)) + Rational(416,1)*exp(2*pi*I*Rational(9,60)) + Rational(208,1)*exp(2*pi*I*Rational(10,60)) + Rational(416,1)*exp(2*pi*I*Rational(11,60)) + Rational(416,1)*exp(2*pi*I*Rational(13,60)) + Rational(-3744,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(364,1)*exp(2*pi*I*Rational(1,60)) + Rational(-1092,1)*exp(2*pi*I*Rational(5,60)) + Rational(-364,1)*exp(2*pi*I*Rational(7,60)) + Rational(-364,1)*exp(2*pi*I*Rational(9,60)) + Rational(-364,1)*exp(2*pi*I*Rational(11,60)) + Rational(364,1)*exp(2*pi*I*Rational(13,60)) + Rational(364,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-504,1) + Rational(224,1)*exp(2*pi*I*Rational(1,60)) + Rational(448,1)*exp(2*pi*I*Rational(5,60)) + Rational(224,1)*exp(2*pi*I*Rational(7,60)) + Rational(-224,1)*exp(2*pi*I*Rational(9,60)) + Rational(504,1)*exp(2*pi*I*Rational(10,60)) + Rational(-224,1)*exp(2*pi*I*Rational(11,60)) + Rational(-224,1)*exp(2*pi*I*Rational(13,60)) + Rational(-672,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(380,1)*exp(2*pi*I*Rational(1,60)) + Rational(-180,1)*exp(2*pi*I*Rational(5,60)) + Rational(-380,1)*exp(2*pi*I*Rational(7,60)) + Rational(-380,1)*exp(2*pi*I*Rational(9,60)) + Rational(-380,1)*exp(2*pi*I*Rational(11,60)) + Rational(380,1)*exp(2*pi*I*Rational(13,60)) + Rational(380,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-176,1) + Rational(-32,1)*exp(2*pi*I*Rational(1,60)) + Rational(-352,1)*exp(2*pi*I*Rational(2,60)) + Rational(128,1)*exp(2*pi*I*Rational(5,60)) + Rational(-32,1)*exp(2*pi*I*Rational(7,60)) + Rational(352,1)*exp(2*pi*I*Rational(8,60)) + Rational(32,1)*exp(2*pi*I*Rational(9,60)) + Rational(176,1)*exp(2*pi*I*Rational(10,60)) + Rational(32,1)*exp(2*pi*I*Rational(11,60)) + Rational(32,1)*exp(2*pi*I*Rational(13,60)) + Rational(-288,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(-85,1)*exp(2*pi*I*Rational(1,60)) + Rational(31,1)*exp(2*pi*I*Rational(5,60)) + Rational(85,1)*exp(2*pi*I*Rational(7,60)) + Rational(85,1)*exp(2*pi*I*Rational(9,60)) + Rational(85,1)*exp(2*pi*I*Rational(11,60)) + Rational(-85,1)*exp(2*pi*I*Rational(13,60)) + Rational(-85,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(14,1) + Rational(16,1)*exp(2*pi*I*Rational(1,60)) + Rational(32,1)*exp(2*pi*I*Rational(5,60)) + Rational(16,1)*exp(2*pi*I*Rational(7,60)) + Rational(-16,1)*exp(2*pi*I*Rational(9,60)) + Rational(-14,1)*exp(2*pi*I*Rational(10,60)) + Rational(-16,1)*exp(2*pi*I*Rational(11,60)) + Rational(-16,1)*exp(2*pi*I*Rational(13,60)) + Rational(-48,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(3,1)*exp(2*pi*I*Rational(1,60)) + Rational(-9,1)*exp(2*pi*I*Rational(5,60)) + Rational(-3,1)*exp(2*pi*I*Rational(7,60)) + Rational(-3,1)*exp(2*pi*I*Rational(9,60)) + Rational(-3,1)*exp(2*pi*I*Rational(11,60)) + Rational(3,1)*exp(2*pi*I*Rational(13,60)) + Rational(3,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 4
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(3,1) + Rational(3,1)*exp(2*pi*I*Rational(2,60)) + Rational(-3,1)*exp(2*pi*I*Rational(4,60)) + Rational(-12,1)*exp(2*pi*I*Rational(5,60)) + Rational(-3,1)*exp(2*pi*I*Rational(6,60)) + Rational(6,1)*exp(2*pi*I*Rational(7,60)) + Rational(-3,1)*exp(2*pi*I*Rational(8,60)) + Rational(-9,1)*exp(2*pi*I*Rational(10,60)) + Rational(-6,1)*exp(2*pi*I*Rational(13,60)) + Rational(3,1)*exp(2*pi*I*Rational(14,60)) + Rational(12,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(144,1) + Rational(-16,1)*exp(2*pi*I*Rational(2,60)) + Rational(-16,1)*exp(2*pi*I*Rational(4,60)) + Rational(-14,1)*exp(2*pi*I*Rational(5,60)) + Rational(-16,1)*exp(2*pi*I*Rational(6,60)) + Rational(16,1)*exp(2*pi*I*Rational(8,60)) + Rational(-64,1)*exp(2*pi*I*Rational(10,60)) + Rational(16,1)*exp(2*pi*I*Rational(14,60)) + Rational(14,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(-85,1) + Rational(-85,1)*exp(2*pi*I*Rational(2,60)) + Rational(85,1)*exp(2*pi*I*Rational(4,60)) + Rational(108,1)*exp(2*pi*I*Rational(5,60)) + Rational(85,1)*exp(2*pi*I*Rational(6,60)) + Rational(170,1)*exp(2*pi*I*Rational(7,60)) + Rational(85,1)*exp(2*pi*I*Rational(8,60)) + Rational(31,1)*exp(2*pi*I*Rational(10,60)) + Rational(-170,1)*exp(2*pi*I*Rational(13,60)) + Rational(-85,1)*exp(2*pi*I*Rational(14,60)) + Rational(-108,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-288,1) + Rational(-96,1)*exp(2*pi*I*Rational(2,60)) + Rational(-96,1)*exp(2*pi*I*Rational(4,60)) + Rational(176,1)*exp(2*pi*I*Rational(5,60)) + Rational(-96,1)*exp(2*pi*I*Rational(6,60)) + Rational(352,1)*exp(2*pi*I*Rational(7,60)) + Rational(96,1)*exp(2*pi*I*Rational(8,60)) + Rational(192,1)*exp(2*pi*I*Rational(10,60)) + Rational(-352,1)*exp(2*pi*I*Rational(13,60)) + Rational(96,1)*exp(2*pi*I*Rational(14,60)) + Rational(-176,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(380,1) + Rational(380,1)*exp(2*pi*I*Rational(2,60)) + Rational(-380,1)*exp(2*pi*I*Rational(4,60)) + Rational(400,1)*exp(2*pi*I*Rational(5,60)) + Rational(-380,1)*exp(2*pi*I*Rational(6,60)) + Rational(760,1)*exp(2*pi*I*Rational(7,60)) + Rational(-380,1)*exp(2*pi*I*Rational(8,60)) + Rational(-180,1)*exp(2*pi*I*Rational(10,60)) + Rational(-760,1)*exp(2*pi*I*Rational(13,60)) + Rational(380,1)*exp(2*pi*I*Rational(14,60)) + Rational(-400,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(2016,1) + Rational(-224,1)*exp(2*pi*I*Rational(2,60)) + Rational(-224,1)*exp(2*pi*I*Rational(4,60)) + Rational(504,1)*exp(2*pi*I*Rational(5,60)) + Rational(-224,1)*exp(2*pi*I*Rational(6,60)) + Rational(224,1)*exp(2*pi*I*Rational(8,60)) + Rational(-896,1)*exp(2*pi*I*Rational(10,60)) + Rational(224,1)*exp(2*pi*I*Rational(14,60)) + Rational(-504,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(364,1) + Rational(364,1)*exp(2*pi*I*Rational(2,60)) + Rational(-364,1)*exp(2*pi*I*Rational(4,60)) + Rational(1456,1)*exp(2*pi*I*Rational(5,60)) + Rational(-364,1)*exp(2*pi*I*Rational(6,60)) + Rational(-728,1)*exp(2*pi*I*Rational(7,60)) + Rational(-364,1)*exp(2*pi*I*Rational(8,60)) + Rational(-1092,1)*exp(2*pi*I*Rational(10,60)) + Rational(728,1)*exp(2*pi*I*Rational(13,60)) + Rational(364,1)*exp(2*pi*I*Rational(14,60)) + Rational(-1456,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-3744,1) + Rational(-1248,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1248,1)*exp(2*pi*I*Rational(4,60)) + Rational(208,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1248,1)*exp(2*pi*I*Rational(6,60)) + Rational(416,1)*exp(2*pi*I*Rational(7,60)) + Rational(1248,1)*exp(2*pi*I*Rational(8,60)) + Rational(2496,1)*exp(2*pi*I*Rational(10,60)) + Rational(-416,1)*exp(2*pi*I*Rational(13,60)) + Rational(1248,1)*exp(2*pi*I*Rational(14,60)) + Rational(-208,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-1430,1) + Rational(-1430,1)*exp(2*pi*I*Rational(2,60)) + Rational(1430,1)*exp(2*pi*I*Rational(4,60)) + Rational(-3432,1)*exp(2*pi*I*Rational(5,60)) + Rational(1430,1)*exp(2*pi*I*Rational(6,60)) + Rational(-2860,1)*exp(2*pi*I*Rational(7,60)) + Rational(1430,1)*exp(2*pi*I*Rational(8,60)) + Rational(-286,1)*exp(2*pi*I*Rational(10,60)) + Rational(2860,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1430,1)*exp(2*pi*I*Rational(14,60)) + Rational(3432,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(2860,1)*exp(2*pi*I*Rational(1,12)) + Rational(-2860,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-1430,1) + Rational(-1430,1)*exp(2*pi*I*Rational(2,60)) + Rational(1430,1)*exp(2*pi*I*Rational(4,60)) + Rational(3432,1)*exp(2*pi*I*Rational(5,60)) + Rational(1430,1)*exp(2*pi*I*Rational(6,60)) + Rational(2860,1)*exp(2*pi*I*Rational(7,60)) + Rational(1430,1)*exp(2*pi*I*Rational(8,60)) + Rational(-286,1)*exp(2*pi*I*Rational(10,60)) + Rational(-2860,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1430,1)*exp(2*pi*I*Rational(14,60)) + Rational(-3432,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(3744,1) + Rational(1248,1)*exp(2*pi*I*Rational(2,60)) + Rational(1248,1)*exp(2*pi*I*Rational(4,60)) + Rational(208,1)*exp(2*pi*I*Rational(5,60)) + Rational(1248,1)*exp(2*pi*I*Rational(6,60)) + Rational(416,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1248,1)*exp(2*pi*I*Rational(8,60)) + Rational(-2496,1)*exp(2*pi*I*Rational(10,60)) + Rational(-416,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1248,1)*exp(2*pi*I*Rational(14,60)) + Rational(-208,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(364,1) + Rational(364,1)*exp(2*pi*I*Rational(2,60)) + Rational(-364,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1456,1)*exp(2*pi*I*Rational(5,60)) + Rational(-364,1)*exp(2*pi*I*Rational(6,60)) + Rational(728,1)*exp(2*pi*I*Rational(7,60)) + Rational(-364,1)*exp(2*pi*I*Rational(8,60)) + Rational(-1092,1)*exp(2*pi*I*Rational(10,60)) + Rational(-728,1)*exp(2*pi*I*Rational(13,60)) + Rational(364,1)*exp(2*pi*I*Rational(14,60)) + Rational(1456,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-2016,1) + Rational(224,1)*exp(2*pi*I*Rational(2,60)) + Rational(224,1)*exp(2*pi*I*Rational(4,60)) + Rational(504,1)*exp(2*pi*I*Rational(5,60)) + Rational(224,1)*exp(2*pi*I*Rational(6,60)) + Rational(-224,1)*exp(2*pi*I*Rational(8,60)) + Rational(896,1)*exp(2*pi*I*Rational(10,60)) + Rational(-224,1)*exp(2*pi*I*Rational(14,60)) + Rational(-504,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(380,1) + Rational(380,1)*exp(2*pi*I*Rational(2,60)) + Rational(-380,1)*exp(2*pi*I*Rational(4,60)) + Rational(-400,1)*exp(2*pi*I*Rational(5,60)) + Rational(-380,1)*exp(2*pi*I*Rational(6,60)) + Rational(-760,1)*exp(2*pi*I*Rational(7,60)) + Rational(-380,1)*exp(2*pi*I*Rational(8,60)) + Rational(-180,1)*exp(2*pi*I*Rational(10,60)) + Rational(760,1)*exp(2*pi*I*Rational(13,60)) + Rational(380,1)*exp(2*pi*I*Rational(14,60)) + Rational(400,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(288,1) + Rational(96,1)*exp(2*pi*I*Rational(2,60)) + Rational(96,1)*exp(2*pi*I*Rational(4,60)) + Rational(176,1)*exp(2*pi*I*Rational(5,60)) + Rational(96,1)*exp(2*pi*I*Rational(6,60)) + Rational(352,1)*exp(2*pi*I*Rational(7,60)) + Rational(-96,1)*exp(2*pi*I*Rational(8,60)) + Rational(-192,1)*exp(2*pi*I*Rational(10,60)) + Rational(-352,1)*exp(2*pi*I*Rational(13,60)) + Rational(-96,1)*exp(2*pi*I*Rational(14,60)) + Rational(-176,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(-85,1) + Rational(-85,1)*exp(2*pi*I*Rational(2,60)) + Rational(85,1)*exp(2*pi*I*Rational(4,60)) + Rational(-108,1)*exp(2*pi*I*Rational(5,60)) + Rational(85,1)*exp(2*pi*I*Rational(6,60)) + Rational(-170,1)*exp(2*pi*I*Rational(7,60)) + Rational(85,1)*exp(2*pi*I*Rational(8,60)) + Rational(31,1)*exp(2*pi*I*Rational(10,60)) + Rational(170,1)*exp(2*pi*I*Rational(13,60)) + Rational(-85,1)*exp(2*pi*I*Rational(14,60)) + Rational(108,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-144,1) + Rational(16,1)*exp(2*pi*I*Rational(2,60)) + Rational(16,1)*exp(2*pi*I*Rational(4,60)) + Rational(-14,1)*exp(2*pi*I*Rational(5,60)) + Rational(16,1)*exp(2*pi*I*Rational(6,60)) + Rational(-16,1)*exp(2*pi*I*Rational(8,60)) + Rational(64,1)*exp(2*pi*I*Rational(10,60)) + Rational(-16,1)*exp(2*pi*I*Rational(14,60)) + Rational(14,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(3,1) + Rational(3,1)*exp(2*pi*I*Rational(2,60)) + Rational(-3,1)*exp(2*pi*I*Rational(4,60)) + Rational(12,1)*exp(2*pi*I*Rational(5,60)) + Rational(-3,1)*exp(2*pi*I*Rational(6,60)) + Rational(-6,1)*exp(2*pi*I*Rational(7,60)) + Rational(-3,1)*exp(2*pi*I*Rational(8,60)) + Rational(-9,1)*exp(2*pi*I*Rational(10,60)) + Rational(6,1)*exp(2*pi*I*Rational(13,60)) + Rational(3,1)*exp(2*pi*I*Rational(14,60)) + Rational(-12,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 5
+                        }
+                    ]
+                },
+                {
+                    'J': 10,
+                    'corepresentation': 'A1',
+                    'dim': 1,
+                    'from': {'irrep': 'A1g', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {'e': Rational(3,1), 'm': -10},
+                                {
+                                    'e': (Rational(38,1) + Rational(76,1)*exp(2*pi*I*Rational(2,5)) + Rational(76,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -8
+                                },
+                                {'e': Rational(-57,1), 'm': -6},
+                                {
+                                    'e': (Rational(456,1) + Rational(912,1)*exp(2*pi*I*Rational(2,5)) + Rational(912,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -4
+                                },
+                                {'e': Rational(-1482,1), 'm': -2},
+                                {
+                                    'e': (Rational(-988,1) + Rational(-1976,1)*exp(2*pi*I*Rational(2,5)) + Rational(-1976,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 0
+                                },
+                                {'e': Rational(-1482,1), 'm': 2},
+                                {
+                                    'e': (Rational(456,1) + Rational(912,1)*exp(2*pi*I*Rational(2,5)) + Rational(912,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 4
+                                },
+                                {'e': Rational(-57,1), 'm': 6},
+                                {
+                                    'e': (Rational(38,1) + Rational(76,1)*exp(2*pi*I*Rational(2,5)) + Rational(76,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 8
+                                },
+                                {'e': Rational(3,1), 'm': 10}
+                            ],
+                            'mu': 1
+                        }
+                    ]
+                },
+                {
+                    'J': 10,
+                    'corepresentation': 'T1',
+                    'dim': 3,
+                    'from': {'irrep': 'T1g', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-32,1)*exp(2*pi*I*Rational(3,20)) + Rational(91,1)*exp(2*pi*I*Rational(5,20)) + Rational(-32,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -9
+                                },
+                                {'e': (Rational(627,1)*exp(2*pi*I*Rational(1,4))), 'm': -7},
+                                {'e': (Rational(2508,1)*exp(2*pi*I*Rational(1,4))), 'm': -5},
+                                {
+                                    'e': (Rational(3648,1)*exp(2*pi*I*Rational(3,20)) + Rational(3420,1)*exp(2*pi*I*Rational(5,20)) + Rational(3648,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(7904,1)*exp(2*pi*I*Rational(3,20)) + Rational(-14326,1)*exp(2*pi*I*Rational(5,20)) + Rational(7904,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(7904,1)*exp(2*pi*I*Rational(3,20)) + Rational(-14326,1)*exp(2*pi*I*Rational(5,20)) + Rational(7904,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(3648,1)*exp(2*pi*I*Rational(3,20)) + Rational(3420,1)*exp(2*pi*I*Rational(5,20)) + Rational(3648,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {'e': (Rational(2508,1)*exp(2*pi*I*Rational(1,4))), 'm': 5},
+                                {'e': (Rational(627,1)*exp(2*pi*I*Rational(1,4))), 'm': 7},
+                                {
+                                    'e': (Rational(-32,1)*exp(2*pi*I*Rational(3,20)) + Rational(91,1)*exp(2*pi*I*Rational(5,20)) + Rational(-32,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-59,1) + Rational(32,1)*exp(2*pi*I*Rational(2,5)) + Rational(32,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -9
+                                },
+                                {'e': Rational(627,1), 'm': -7},
+                                {'e': Rational(-2508,1), 'm': -5},
+                                {
+                                    'e': (Rational(7068,1) + Rational(3648,1)*exp(2*pi*I*Rational(2,5)) + Rational(3648,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(6422,1) + Rational(-7904,1)*exp(2*pi*I*Rational(2,5)) + Rational(-7904,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-6422,1) + Rational(7904,1)*exp(2*pi*I*Rational(2,5)) + Rational(7904,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-7068,1) + Rational(-3648,1)*exp(2*pi*I*Rational(2,5)) + Rational(-3648,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 3
+                                },
+                                {'e': Rational(2508,1), 'm': 5},
+                                {'e': Rational(-627,1), 'm': 7},
+                                {
+                                    'e': (Rational(59,1) + Rational(-32,1)*exp(2*pi*I*Rational(2,5)) + Rational(-32,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {'e': (Rational(15,1)*exp(2*pi*I*Rational(1,4))), 'm': -10},
+                                {
+                                    'e': (Rational(-304,1)*exp(2*pi*I*Rational(3,20)) + Rational(152,1)*exp(2*pi*I*Rational(5,20)) + Rational(-304,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -8
+                                },
+                                {'e': (Rational(-171,1)*exp(2*pi*I*Rational(1,4))), 'm': -6},
+                                {
+                                    'e': (Rational(-1824,1)*exp(2*pi*I*Rational(3,20)) + Rational(912,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1824,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {'e': (Rational(-1482,1)*exp(2*pi*I*Rational(1,4))), 'm': -2},
+                                {'e': (Rational(1482,1)*exp(2*pi*I*Rational(1,4))), 'm': 2},
+                                {
+                                    'e': (Rational(1824,1)*exp(2*pi*I*Rational(3,20)) + Rational(-912,1)*exp(2*pi*I*Rational(5,20)) + Rational(1824,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {'e': (Rational(171,1)*exp(2*pi*I*Rational(1,4))), 'm': 6},
+                                {
+                                    'e': (Rational(304,1)*exp(2*pi*I*Rational(3,20)) + Rational(-152,1)*exp(2*pi*I*Rational(5,20)) + Rational(304,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 8
+                                },
+                                {'e': (Rational(-15,1)*exp(2*pi*I*Rational(1,4))), 'm': 10}
+                            ],
+                            'mu': 3
+                        }
+                    ]
+                },
+                {
+                    'J': 10,
+                    'corepresentation': 'T2',
+                    'dim': 3,
+                    'from': {'irrep': 'T2g', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(364,1)*exp(2*pi*I*Rational(3,20)) + Rational(-577,1)*exp(2*pi*I*Rational(5,20)) + Rational(364,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(1628,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2361,1)*exp(2*pi*I*Rational(5,20)) + Rational(1628,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {'e': (Rational(1292,1)*exp(2*pi*I*Rational(1,4))), 'm': -5},
+                                {
+                                    'e': (Rational(-1632,1)*exp(2*pi*I*Rational(3,20)) + Rational(-68,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1632,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(26520,1)*exp(2*pi*I*Rational(3,20)) + Rational(-36686,1)*exp(2*pi*I*Rational(5,20)) + Rational(26520,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(26520,1)*exp(2*pi*I*Rational(3,20)) + Rational(-36686,1)*exp(2*pi*I*Rational(5,20)) + Rational(26520,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-1632,1)*exp(2*pi*I*Rational(3,20)) + Rational(-68,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1632,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {'e': (Rational(1292,1)*exp(2*pi*I*Rational(1,4))), 'm': 5},
+                                {
+                                    'e': (Rational(1628,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2361,1)*exp(2*pi*I*Rational(5,20)) + Rational(1628,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(364,1)*exp(2*pi*I*Rational(3,20)) + Rational(-577,1)*exp(2*pi*I*Rational(5,20)) + Rational(364,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(471,1) + Rational(-748,1)*exp(2*pi*I*Rational(2,5)) + Rational(-748,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(-2095,1) + Rational(3068,1)*exp(2*pi*I*Rational(2,5)) + Rational(3068,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-68,1) + Rational(1632,1)*exp(2*pi*I*Rational(2,5)) + Rational(1632,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -5
+                                },
+                                {'e': Rational(1972,1), 'm': -3},
+                                {
+                                    'e': (Rational(34034,1) + Rational(-47736,1)*exp(2*pi*I*Rational(2,5)) + Rational(-47736,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-34034,1) + Rational(47736,1)*exp(2*pi*I*Rational(2,5)) + Rational(47736,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 1
+                                },
+                                {'e': Rational(-1972,1), 'm': 3},
+                                {
+                                    'e': (Rational(68,1) + Rational(-1632,1)*exp(2*pi*I*Rational(2,5)) + Rational(-1632,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(2095,1) + Rational(-3068,1)*exp(2*pi*I*Rational(2,5)) + Rational(-3068,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-471,1) + Rational(748,1)*exp(2*pi*I*Rational(2,5)) + Rational(748,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 9
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {'e': (Rational(15,1)*exp(2*pi*I*Rational(1,4))), 'm': -10},
+                                {
+                                    'e': (Rational(-16,1)*exp(2*pi*I*Rational(3,20)) + Rational(8,1)*exp(2*pi*I*Rational(5,20)) + Rational(-16,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -8
+                                },
+                                {'e': (Rational(1717,1)*exp(2*pi*I*Rational(1,4))), 'm': -6},
+                                {
+                                    'e': (Rational(2720,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1360,1)*exp(2*pi*I*Rational(5,20)) + Rational(2720,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {'e': (Rational(3094,1)*exp(2*pi*I*Rational(1,4))), 'm': -2},
+                                {'e': (Rational(-3094,1)*exp(2*pi*I*Rational(1,4))), 'm': 2},
+                                {
+                                    'e': (Rational(-2720,1)*exp(2*pi*I*Rational(3,20)) + Rational(1360,1)*exp(2*pi*I*Rational(5,20)) + Rational(-2720,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {'e': (Rational(-1717,1)*exp(2*pi*I*Rational(1,4))), 'm': 6},
+                                {
+                                    'e': (Rational(16,1)*exp(2*pi*I*Rational(3,20)) + Rational(-8,1)*exp(2*pi*I*Rational(5,20)) + Rational(16,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 8
+                                },
+                                {'e': (Rational(-15,1)*exp(2*pi*I*Rational(1,4))), 'm': 10}
+                            ],
+                            'mu': 3
+                        }
+                    ]
+                },
+                {
+                    'J': 10,
+                    'corepresentation': 'G',
+                    'dim': 4,
+                    'from': {'irrep': 'Gg', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(10,1) + Rational(-5,1)*exp(2*pi*I*Rational(2,20)) + Rational(10,1)*exp(2*pi*I*Rational(3,20)) + Rational(10,1)*exp(2*pi*I*Rational(4,20)) + Rational(-10,1)*exp(2*pi*I*Rational(5,20)) + Rational(5,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -10
+                                },
+                                {
+                                    'e': (Rational(-10,1) + Rational(-38,1)*exp(2*pi*I*Rational(1,20)) + Rational(40,1)*exp(2*pi*I*Rational(2,20)) + Rational(-14,1)*exp(2*pi*I*Rational(3,20)) + Rational(-10,1)*exp(2*pi*I*Rational(4,20)) + Rational(-24,1)*exp(2*pi*I*Rational(5,20)) + Rational(12,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(16,1)*exp(2*pi*I*Rational(1,20)) + Rational(110,1)*exp(2*pi*I*Rational(2,20)) + Rational(-32,1)*exp(2*pi*I*Rational(3,20)) + Rational(48,1)*exp(2*pi*I*Rational(5,20)) + Rational(-24,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(378,1) + Rational(-438,1)*exp(2*pi*I*Rational(1,20)) + Rational(-264,1)*exp(2*pi*I*Rational(2,20)) + Rational(-30,1)*exp(2*pi*I*Rational(3,20)) + Rational(378,1)*exp(2*pi*I*Rational(4,20)) + Rational(-408,1)*exp(2*pi*I*Rational(5,20)) + Rational(204,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-190,1) + Rational(95,1)*exp(2*pi*I*Rational(2,20)) + Rational(-946,1)*exp(2*pi*I*Rational(3,20)) + Rational(-190,1)*exp(2*pi*I*Rational(4,20)) + Rational(946,1)*exp(2*pi*I*Rational(5,20)) + Rational(-473,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(568,1) + Rational(904,1)*exp(2*pi*I*Rational(1,20)) + Rational(-704,1)*exp(2*pi*I*Rational(2,20)) + Rational(168,1)*exp(2*pi*I*Rational(3,20)) + Rational(568,1)*exp(2*pi*I*Rational(4,20)) + Rational(736,1)*exp(2*pi*I*Rational(5,20)) + Rational(-368,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(864,1)*exp(2*pi*I*Rational(1,20)) + Rational(1320,1)*exp(2*pi*I*Rational(2,20)) + Rational(-1728,1)*exp(2*pi*I*Rational(3,20)) + Rational(2592,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1296,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-3224,1) + Rational(1832,1)*exp(2*pi*I*Rational(1,20)) + Rational(-128,1)*exp(2*pi*I*Rational(2,20)) + Rational(-696,1)*exp(2*pi*I*Rational(3,20)) + Rational(-3224,1)*exp(2*pi*I*Rational(4,20)) + Rational(2528,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1264,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-4940,1) + Rational(2470,1)*exp(2*pi*I*Rational(2,20)) + Rational(1508,1)*exp(2*pi*I*Rational(3,20)) + Rational(-4940,1)*exp(2*pi*I*Rational(4,20)) + Rational(-1508,1)*exp(2*pi*I*Rational(5,20)) + Rational(754,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(1716,1) + Rational(2860,1)*exp(2*pi*I*Rational(1,20)) + Rational(-2288,1)*exp(2*pi*I*Rational(2,20)) + Rational(572,1)*exp(2*pi*I*Rational(3,20)) + Rational(1716,1)*exp(2*pi*I*Rational(4,20)) + Rational(2288,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1144,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(2860,1)*exp(2*pi*I*Rational(3,5))), 'm': 0},
+                                {
+                                    'e': (Rational(-1716,1) + Rational(2860,1)*exp(2*pi*I*Rational(1,20)) + Rational(2288,1)*exp(2*pi*I*Rational(2,20)) + Rational(572,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1716,1)*exp(2*pi*I*Rational(4,20)) + Rational(2288,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1144,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-4940,1) + Rational(2470,1)*exp(2*pi*I*Rational(2,20)) + Rational(-1508,1)*exp(2*pi*I*Rational(3,20)) + Rational(-4940,1)*exp(2*pi*I*Rational(4,20)) + Rational(1508,1)*exp(2*pi*I*Rational(5,20)) + Rational(-754,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(3224,1) + Rational(1832,1)*exp(2*pi*I*Rational(1,20)) + Rational(128,1)*exp(2*pi*I*Rational(2,20)) + Rational(-696,1)*exp(2*pi*I*Rational(3,20)) + Rational(3224,1)*exp(2*pi*I*Rational(4,20)) + Rational(2528,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1264,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-864,1)*exp(2*pi*I*Rational(1,20)) + Rational(1320,1)*exp(2*pi*I*Rational(2,20)) + Rational(1728,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2592,1)*exp(2*pi*I*Rational(5,20)) + Rational(1296,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-568,1) + Rational(904,1)*exp(2*pi*I*Rational(1,20)) + Rational(704,1)*exp(2*pi*I*Rational(2,20)) + Rational(168,1)*exp(2*pi*I*Rational(3,20)) + Rational(-568,1)*exp(2*pi*I*Rational(4,20)) + Rational(736,1)*exp(2*pi*I*Rational(5,20)) + Rational(-368,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-190,1) + Rational(95,1)*exp(2*pi*I*Rational(2,20)) + Rational(946,1)*exp(2*pi*I*Rational(3,20)) + Rational(-190,1)*exp(2*pi*I*Rational(4,20)) + Rational(-946,1)*exp(2*pi*I*Rational(5,20)) + Rational(473,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(-378,1) + Rational(-438,1)*exp(2*pi*I*Rational(1,20)) + Rational(264,1)*exp(2*pi*I*Rational(2,20)) + Rational(-30,1)*exp(2*pi*I*Rational(3,20)) + Rational(-378,1)*exp(2*pi*I*Rational(4,20)) + Rational(-408,1)*exp(2*pi*I*Rational(5,20)) + Rational(204,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-16,1)*exp(2*pi*I*Rational(1,20)) + Rational(110,1)*exp(2*pi*I*Rational(2,20)) + Rational(32,1)*exp(2*pi*I*Rational(3,20)) + Rational(-48,1)*exp(2*pi*I*Rational(5,20)) + Rational(24,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(10,1) + Rational(-38,1)*exp(2*pi*I*Rational(1,20)) + Rational(-40,1)*exp(2*pi*I*Rational(2,20)) + Rational(-14,1)*exp(2*pi*I*Rational(3,20)) + Rational(10,1)*exp(2*pi*I*Rational(4,20)) + Rational(-24,1)*exp(2*pi*I*Rational(5,20)) + Rational(12,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 9
+                                },
+                                {
+                                    'e': (Rational(10,1) + Rational(-5,1)*exp(2*pi*I*Rational(2,20)) + Rational(-10,1)*exp(2*pi*I*Rational(3,20)) + Rational(10,1)*exp(2*pi*I*Rational(4,20)) + Rational(10,1)*exp(2*pi*I*Rational(5,20)) + Rational(-5,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 10
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-5,1)*exp(2*pi*I*Rational(1,20)) + Rational(-10,1)*exp(2*pi*I*Rational(2,20)) + Rational(-5,1)*exp(2*pi*I*Rational(3,20)) + Rational(5,1)*exp(2*pi*I*Rational(4,20)) + Rational(-5,1)*exp(2*pi*I*Rational(5,20)) + Rational(-10,1)*exp(2*pi*I*Rational(6,20)) + Rational(-5,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -10
+                                },
+                                {
+                                    'e': (Rational(-16,1)*exp(2*pi*I*Rational(1,20)) + Rational(-10,1)*exp(2*pi*I*Rational(2,20)) + Rational(2,1)*exp(2*pi*I*Rational(3,20)) + Rational(40,1)*exp(2*pi*I*Rational(4,20)) + Rational(2,1)*exp(2*pi*I*Rational(5,20)) + Rational(-10,1)*exp(2*pi*I*Rational(6,20)) + Rational(-16,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(-8,1)*exp(2*pi*I*Rational(1,20)) + Rational(-24,1)*exp(2*pi*I*Rational(3,20)) + Rational(-110,1)*exp(2*pi*I*Rational(4,20)) + Rational(-24,1)*exp(2*pi*I*Rational(5,20)) + Rational(-8,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(144,1)*exp(2*pi*I*Rational(1,20)) + Rational(378,1)*exp(2*pi*I*Rational(2,20)) + Rational(-174,1)*exp(2*pi*I*Rational(3,20)) + Rational(-264,1)*exp(2*pi*I*Rational(4,20)) + Rational(-174,1)*exp(2*pi*I*Rational(5,20)) + Rational(378,1)*exp(2*pi*I*Rational(6,20)) + Rational(144,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(473,1)*exp(2*pi*I*Rational(1,20)) + Rational(190,1)*exp(2*pi*I*Rational(2,20)) + Rational(473,1)*exp(2*pi*I*Rational(3,20)) + Rational(-95,1)*exp(2*pi*I*Rational(4,20)) + Rational(473,1)*exp(2*pi*I*Rational(5,20)) + Rational(190,1)*exp(2*pi*I*Rational(6,20)) + Rational(473,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-32,1)*exp(2*pi*I*Rational(1,20)) + Rational(568,1)*exp(2*pi*I*Rational(2,20)) + Rational(200,1)*exp(2*pi*I*Rational(3,20)) + Rational(-704,1)*exp(2*pi*I*Rational(4,20)) + Rational(200,1)*exp(2*pi*I*Rational(5,20)) + Rational(568,1)*exp(2*pi*I*Rational(6,20)) + Rational(-32,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-432,1)*exp(2*pi*I*Rational(1,20)) + Rational(-1296,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1320,1)*exp(2*pi*I*Rational(4,20)) + Rational(-1296,1)*exp(2*pi*I*Rational(5,20)) + Rational(-432,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-2656,1)*exp(2*pi*I*Rational(1,20)) + Rational(-3224,1)*exp(2*pi*I*Rational(2,20)) + Rational(1960,1)*exp(2*pi*I*Rational(3,20)) + Rational(-128,1)*exp(2*pi*I*Rational(4,20)) + Rational(1960,1)*exp(2*pi*I*Rational(5,20)) + Rational(-3224,1)*exp(2*pi*I*Rational(6,20)) + Rational(-2656,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-754,1)*exp(2*pi*I*Rational(1,20)) + Rational(4940,1)*exp(2*pi*I*Rational(2,20)) + Rational(-754,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2470,1)*exp(2*pi*I*Rational(4,20)) + Rational(-754,1)*exp(2*pi*I*Rational(5,20)) + Rational(4940,1)*exp(2*pi*I*Rational(6,20)) + Rational(-754,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(1716,1)*exp(2*pi*I*Rational(2,20)) + Rational(572,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2288,1)*exp(2*pi*I*Rational(4,20)) + Rational(572,1)*exp(2*pi*I*Rational(5,20)) + Rational(1716,1)*exp(2*pi*I*Rational(6,20))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(2860,1)*exp(2*pi*I*Rational(1,5))), 'm': 0},
+                                {
+                                    'e': (Rational(-1716,1)*exp(2*pi*I*Rational(2,20)) + Rational(572,1)*exp(2*pi*I*Rational(3,20)) + Rational(2288,1)*exp(2*pi*I*Rational(4,20)) + Rational(572,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1716,1)*exp(2*pi*I*Rational(6,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(754,1)*exp(2*pi*I*Rational(1,20)) + Rational(4940,1)*exp(2*pi*I*Rational(2,20)) + Rational(754,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2470,1)*exp(2*pi*I*Rational(4,20)) + Rational(754,1)*exp(2*pi*I*Rational(5,20)) + Rational(4940,1)*exp(2*pi*I*Rational(6,20)) + Rational(754,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-2656,1)*exp(2*pi*I*Rational(1,20)) + Rational(3224,1)*exp(2*pi*I*Rational(2,20)) + Rational(1960,1)*exp(2*pi*I*Rational(3,20)) + Rational(128,1)*exp(2*pi*I*Rational(4,20)) + Rational(1960,1)*exp(2*pi*I*Rational(5,20)) + Rational(3224,1)*exp(2*pi*I*Rational(6,20)) + Rational(-2656,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(432,1)*exp(2*pi*I*Rational(1,20)) + Rational(1296,1)*exp(2*pi*I*Rational(3,20)) + Rational(-1320,1)*exp(2*pi*I*Rational(4,20)) + Rational(1296,1)*exp(2*pi*I*Rational(5,20)) + Rational(432,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-32,1)*exp(2*pi*I*Rational(1,20)) + Rational(-568,1)*exp(2*pi*I*Rational(2,20)) + Rational(200,1)*exp(2*pi*I*Rational(3,20)) + Rational(704,1)*exp(2*pi*I*Rational(4,20)) + Rational(200,1)*exp(2*pi*I*Rational(5,20)) + Rational(-568,1)*exp(2*pi*I*Rational(6,20)) + Rational(-32,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-473,1)*exp(2*pi*I*Rational(1,20)) + Rational(190,1)*exp(2*pi*I*Rational(2,20)) + Rational(-473,1)*exp(2*pi*I*Rational(3,20)) + Rational(-95,1)*exp(2*pi*I*Rational(4,20)) + Rational(-473,1)*exp(2*pi*I*Rational(5,20)) + Rational(190,1)*exp(2*pi*I*Rational(6,20)) + Rational(-473,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(144,1)*exp(2*pi*I*Rational(1,20)) + Rational(-378,1)*exp(2*pi*I*Rational(2,20)) + Rational(-174,1)*exp(2*pi*I*Rational(3,20)) + Rational(264,1)*exp(2*pi*I*Rational(4,20)) + Rational(-174,1)*exp(2*pi*I*Rational(5,20)) + Rational(-378,1)*exp(2*pi*I*Rational(6,20)) + Rational(144,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(8,1)*exp(2*pi*I*Rational(1,20)) + Rational(24,1)*exp(2*pi*I*Rational(3,20)) + Rational(-110,1)*exp(2*pi*I*Rational(4,20)) + Rational(24,1)*exp(2*pi*I*Rational(5,20)) + Rational(8,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(-16,1)*exp(2*pi*I*Rational(1,20)) + Rational(10,1)*exp(2*pi*I*Rational(2,20)) + Rational(2,1)*exp(2*pi*I*Rational(3,20)) + Rational(-40,1)*exp(2*pi*I*Rational(4,20)) + Rational(2,1)*exp(2*pi*I*Rational(5,20)) + Rational(10,1)*exp(2*pi*I*Rational(6,20)) + Rational(-16,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 9
+                                },
+                                {
+                                    'e': (Rational(5,1)*exp(2*pi*I*Rational(1,20)) + Rational(-10,1)*exp(2*pi*I*Rational(2,20)) + Rational(5,1)*exp(2*pi*I*Rational(3,20)) + Rational(5,1)*exp(2*pi*I*Rational(4,20)) + Rational(5,1)*exp(2*pi*I*Rational(5,20)) + Rational(-10,1)*exp(2*pi*I*Rational(6,20)) + Rational(5,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 10
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-10,1) + Rational(5,1)*exp(2*pi*I*Rational(1,20)) + Rational(10,1)*exp(2*pi*I*Rational(2,20)) + Rational(-10,1)*exp(2*pi*I*Rational(3,20)) + Rational(5,1)*exp(2*pi*I*Rational(6,20)) + Rational(-10,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -10
+                                },
+                                {
+                                    'e': (Rational(-10,1) + Rational(16,1)*exp(2*pi*I*Rational(1,20)) + Rational(10,1)*exp(2*pi*I*Rational(2,20)) + Rational(-32,1)*exp(2*pi*I*Rational(3,20)) + Rational(18,1)*exp(2*pi*I*Rational(5,20)) + Rational(-30,1)*exp(2*pi*I*Rational(6,20)) + Rational(-14,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(8,1)*exp(2*pi*I*Rational(1,20)) + Rational(-16,1)*exp(2*pi*I*Rational(3,20)) + Rational(-16,1)*exp(2*pi*I*Rational(5,20)) + Rational(110,1)*exp(2*pi*I*Rational(6,20)) + Rational(-32,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(378,1) + Rational(-144,1)*exp(2*pi*I*Rational(1,20)) + Rational(-378,1)*exp(2*pi*I*Rational(2,20)) + Rational(288,1)*exp(2*pi*I*Rational(3,20)) + Rational(-318,1)*exp(2*pi*I*Rational(5,20)) + Rational(-114,1)*exp(2*pi*I*Rational(6,20)) + Rational(-30,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(190,1) + Rational(-473,1)*exp(2*pi*I*Rational(1,20)) + Rational(-190,1)*exp(2*pi*I*Rational(2,20)) + Rational(946,1)*exp(2*pi*I*Rational(3,20)) + Rational(-95,1)*exp(2*pi*I*Rational(6,20)) + Rational(946,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(568,1) + Rational(32,1)*exp(2*pi*I*Rational(1,20)) + Rational(-568,1)*exp(2*pi*I*Rational(2,20)) + Rational(-64,1)*exp(2*pi*I*Rational(3,20)) + Rational(232,1)*exp(2*pi*I*Rational(5,20)) + Rational(136,1)*exp(2*pi*I*Rational(6,20)) + Rational(168,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(432,1)*exp(2*pi*I*Rational(1,20)) + Rational(-864,1)*exp(2*pi*I*Rational(3,20)) + Rational(-864,1)*exp(2*pi*I*Rational(5,20)) + Rational(1320,1)*exp(2*pi*I*Rational(6,20)) + Rational(-1728,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-3224,1) + Rational(2656,1)*exp(2*pi*I*Rational(1,20)) + Rational(3224,1)*exp(2*pi*I*Rational(2,20)) + Rational(-5312,1)*exp(2*pi*I*Rational(3,20)) + Rational(4616,1)*exp(2*pi*I*Rational(5,20)) + Rational(3352,1)*exp(2*pi*I*Rational(6,20)) + Rational(-696,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(4940,1) + Rational(754,1)*exp(2*pi*I*Rational(1,20)) + Rational(-4940,1)*exp(2*pi*I*Rational(2,20)) + Rational(-1508,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2470,1)*exp(2*pi*I*Rational(6,20)) + Rational(-1508,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(1716,1) + Rational(-1716,1)*exp(2*pi*I*Rational(2,20)) + Rational(572,1)*exp(2*pi*I*Rational(5,20)) + Rational(572,1)*exp(2*pi*I*Rational(6,20)) + Rational(572,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-2860,1) + Rational(-2860,1)*exp(2*pi*I*Rational(1,5)) + Rational(-2860,1)*exp(2*pi*I*Rational(2,5)) + Rational(-2860,1)*exp(2*pi*I*Rational(3,5))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-1716,1) + Rational(1716,1)*exp(2*pi*I*Rational(2,20)) + Rational(572,1)*exp(2*pi*I*Rational(5,20)) + Rational(-572,1)*exp(2*pi*I*Rational(6,20)) + Rational(572,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(4940,1) + Rational(-754,1)*exp(2*pi*I*Rational(1,20)) + Rational(-4940,1)*exp(2*pi*I*Rational(2,20)) + Rational(1508,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2470,1)*exp(2*pi*I*Rational(6,20)) + Rational(1508,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(3224,1) + Rational(2656,1)*exp(2*pi*I*Rational(1,20)) + Rational(-3224,1)*exp(2*pi*I*Rational(2,20)) + Rational(-5312,1)*exp(2*pi*I*Rational(3,20)) + Rational(4616,1)*exp(2*pi*I*Rational(5,20)) + Rational(-3352,1)*exp(2*pi*I*Rational(6,20)) + Rational(-696,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-432,1)*exp(2*pi*I*Rational(1,20)) + Rational(864,1)*exp(2*pi*I*Rational(3,20)) + Rational(864,1)*exp(2*pi*I*Rational(5,20)) + Rational(1320,1)*exp(2*pi*I*Rational(6,20)) + Rational(1728,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-568,1) + Rational(32,1)*exp(2*pi*I*Rational(1,20)) + Rational(568,1)*exp(2*pi*I*Rational(2,20)) + Rational(-64,1)*exp(2*pi*I*Rational(3,20)) + Rational(232,1)*exp(2*pi*I*Rational(5,20)) + Rational(-136,1)*exp(2*pi*I*Rational(6,20)) + Rational(168,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(190,1) + Rational(473,1)*exp(2*pi*I*Rational(1,20)) + Rational(-190,1)*exp(2*pi*I*Rational(2,20)) + Rational(-946,1)*exp(2*pi*I*Rational(3,20)) + Rational(-95,1)*exp(2*pi*I*Rational(6,20)) + Rational(-946,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(-378,1) + Rational(-144,1)*exp(2*pi*I*Rational(1,20)) + Rational(378,1)*exp(2*pi*I*Rational(2,20)) + Rational(288,1)*exp(2*pi*I*Rational(3,20)) + Rational(-318,1)*exp(2*pi*I*Rational(5,20)) + Rational(114,1)*exp(2*pi*I*Rational(6,20)) + Rational(-30,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-8,1)*exp(2*pi*I*Rational(1,20)) + Rational(16,1)*exp(2*pi*I*Rational(3,20)) + Rational(16,1)*exp(2*pi*I*Rational(5,20)) + Rational(110,1)*exp(2*pi*I*Rational(6,20)) + Rational(32,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(10,1) + Rational(16,1)*exp(2*pi*I*Rational(1,20)) + Rational(-10,1)*exp(2*pi*I*Rational(2,20)) + Rational(-32,1)*exp(2*pi*I*Rational(3,20)) + Rational(18,1)*exp(2*pi*I*Rational(5,20)) + Rational(30,1)*exp(2*pi*I*Rational(6,20)) + Rational(-14,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 9
+                                },
+                                {
+                                    'e': (Rational(-10,1) + Rational(-5,1)*exp(2*pi*I*Rational(1,20)) + Rational(10,1)*exp(2*pi*I*Rational(2,20)) + Rational(10,1)*exp(2*pi*I*Rational(3,20)) + Rational(5,1)*exp(2*pi*I*Rational(6,20)) + Rational(10,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 10
+                                }
+                            ],
+                            'mu': 3
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(5,1) + Rational(5,1)*exp(2*pi*I*Rational(2,20)) + Rational(5,1)*exp(2*pi*I*Rational(3,20)) + Rational(-5,1)*exp(2*pi*I*Rational(4,20)) + Rational(-10,1)*exp(2*pi*I*Rational(5,20)) + Rational(-5,1)*exp(2*pi*I*Rational(6,20)) + Rational(10,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -10
+                                },
+                                {
+                                    'e': (Rational(30,1) + Rational(38,1)*exp(2*pi*I*Rational(1,20)) + Rational(-40,1)*exp(2*pi*I*Rational(2,20)) + Rational(-26,1)*exp(2*pi*I*Rational(3,20)) + Rational(40,1)*exp(2*pi*I*Rational(4,20)) + Rational(14,1)*exp(2*pi*I*Rational(5,20)) + Rational(-30,1)*exp(2*pi*I*Rational(6,20)) + Rational(-52,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(110,1) + Rational(-16,1)*exp(2*pi*I*Rational(1,20)) + Rational(-110,1)*exp(2*pi*I*Rational(2,20)) + Rational(-8,1)*exp(2*pi*I*Rational(3,20)) + Rational(110,1)*exp(2*pi*I*Rational(4,20)) + Rational(32,1)*exp(2*pi*I*Rational(5,20)) + Rational(-110,1)*exp(2*pi*I*Rational(6,20)) + Rational(-16,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(114,1) + Rational(438,1)*exp(2*pi*I*Rational(1,20)) + Rational(264,1)*exp(2*pi*I*Rational(2,20)) + Rational(-234,1)*exp(2*pi*I*Rational(3,20)) + Rational(-264,1)*exp(2*pi*I*Rational(4,20)) + Rational(30,1)*exp(2*pi*I*Rational(5,20)) + Rational(-114,1)*exp(2*pi*I*Rational(6,20)) + Rational(-468,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-95,1) + Rational(-95,1)*exp(2*pi*I*Rational(2,20)) + Rational(-473,1)*exp(2*pi*I*Rational(3,20)) + Rational(95,1)*exp(2*pi*I*Rational(4,20)) + Rational(946,1)*exp(2*pi*I*Rational(5,20)) + Rational(95,1)*exp(2*pi*I*Rational(6,20)) + Rational(-946,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-136,1) + Rational(-904,1)*exp(2*pi*I*Rational(1,20)) + Rational(704,1)*exp(2*pi*I*Rational(2,20)) + Rational(536,1)*exp(2*pi*I*Rational(3,20)) + Rational(-704,1)*exp(2*pi*I*Rational(4,20)) + Rational(-168,1)*exp(2*pi*I*Rational(5,20)) + Rational(136,1)*exp(2*pi*I*Rational(6,20)) + Rational(1072,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(1320,1) + Rational(-864,1)*exp(2*pi*I*Rational(1,20)) + Rational(-1320,1)*exp(2*pi*I*Rational(2,20)) + Rational(-432,1)*exp(2*pi*I*Rational(3,20)) + Rational(1320,1)*exp(2*pi*I*Rational(4,20)) + Rational(1728,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1320,1)*exp(2*pi*I*Rational(6,20)) + Rational(-864,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-3352,1) + Rational(-1832,1)*exp(2*pi*I*Rational(1,20)) + Rational(128,1)*exp(2*pi*I*Rational(2,20)) + Rational(568,1)*exp(2*pi*I*Rational(3,20)) + Rational(-128,1)*exp(2*pi*I*Rational(4,20)) + Rational(696,1)*exp(2*pi*I*Rational(5,20)) + Rational(3352,1)*exp(2*pi*I*Rational(6,20)) + Rational(1136,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-2470,1) + Rational(-2470,1)*exp(2*pi*I*Rational(2,20)) + Rational(754,1)*exp(2*pi*I*Rational(3,20)) + Rational(2470,1)*exp(2*pi*I*Rational(4,20)) + Rational(-1508,1)*exp(2*pi*I*Rational(5,20)) + Rational(2470,1)*exp(2*pi*I*Rational(6,20)) + Rational(1508,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-572,1) + Rational(-2860,1)*exp(2*pi*I*Rational(1,20)) + Rational(2288,1)*exp(2*pi*I*Rational(2,20)) + Rational(1716,1)*exp(2*pi*I*Rational(3,20)) + Rational(-2288,1)*exp(2*pi*I*Rational(4,20)) + Rational(-572,1)*exp(2*pi*I*Rational(5,20)) + Rational(572,1)*exp(2*pi*I*Rational(6,20)) + Rational(3432,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(2860,1)*exp(2*pi*I*Rational(2,5))), 'm': 0},
+                                {
+                                    'e': (Rational(572,1) + Rational(-2860,1)*exp(2*pi*I*Rational(1,20)) + Rational(-2288,1)*exp(2*pi*I*Rational(2,20)) + Rational(1716,1)*exp(2*pi*I*Rational(3,20)) + Rational(2288,1)*exp(2*pi*I*Rational(4,20)) + Rational(-572,1)*exp(2*pi*I*Rational(5,20)) + Rational(-572,1)*exp(2*pi*I*Rational(6,20)) + Rational(3432,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-2470,1) + Rational(-2470,1)*exp(2*pi*I*Rational(2,20)) + Rational(-754,1)*exp(2*pi*I*Rational(3,20)) + Rational(2470,1)*exp(2*pi*I*Rational(4,20)) + Rational(1508,1)*exp(2*pi*I*Rational(5,20)) + Rational(2470,1)*exp(2*pi*I*Rational(6,20)) + Rational(-1508,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(3352,1) + Rational(-1832,1)*exp(2*pi*I*Rational(1,20)) + Rational(-128,1)*exp(2*pi*I*Rational(2,20)) + Rational(568,1)*exp(2*pi*I*Rational(3,20)) + Rational(128,1)*exp(2*pi*I*Rational(4,20)) + Rational(696,1)*exp(2*pi*I*Rational(5,20)) + Rational(-3352,1)*exp(2*pi*I*Rational(6,20)) + Rational(1136,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(1320,1) + Rational(864,1)*exp(2*pi*I*Rational(1,20)) + Rational(-1320,1)*exp(2*pi*I*Rational(2,20)) + Rational(432,1)*exp(2*pi*I*Rational(3,20)) + Rational(1320,1)*exp(2*pi*I*Rational(4,20)) + Rational(-1728,1)*exp(2*pi*I*Rational(5,20)) + Rational(-1320,1)*exp(2*pi*I*Rational(6,20)) + Rational(864,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(136,1) + Rational(-904,1)*exp(2*pi*I*Rational(1,20)) + Rational(-704,1)*exp(2*pi*I*Rational(2,20)) + Rational(536,1)*exp(2*pi*I*Rational(3,20)) + Rational(704,1)*exp(2*pi*I*Rational(4,20)) + Rational(-168,1)*exp(2*pi*I*Rational(5,20)) + Rational(-136,1)*exp(2*pi*I*Rational(6,20)) + Rational(1072,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-95,1) + Rational(-95,1)*exp(2*pi*I*Rational(2,20)) + Rational(473,1)*exp(2*pi*I*Rational(3,20)) + Rational(95,1)*exp(2*pi*I*Rational(4,20)) + Rational(-946,1)*exp(2*pi*I*Rational(5,20)) + Rational(95,1)*exp(2*pi*I*Rational(6,20)) + Rational(946,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(-114,1) + Rational(438,1)*exp(2*pi*I*Rational(1,20)) + Rational(-264,1)*exp(2*pi*I*Rational(2,20)) + Rational(-234,1)*exp(2*pi*I*Rational(3,20)) + Rational(264,1)*exp(2*pi*I*Rational(4,20)) + Rational(30,1)*exp(2*pi*I*Rational(5,20)) + Rational(114,1)*exp(2*pi*I*Rational(6,20)) + Rational(-468,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(110,1) + Rational(16,1)*exp(2*pi*I*Rational(1,20)) + Rational(-110,1)*exp(2*pi*I*Rational(2,20)) + Rational(8,1)*exp(2*pi*I*Rational(3,20)) + Rational(110,1)*exp(2*pi*I*Rational(4,20)) + Rational(-32,1)*exp(2*pi*I*Rational(5,20)) + Rational(-110,1)*exp(2*pi*I*Rational(6,20)) + Rational(16,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(-30,1) + Rational(38,1)*exp(2*pi*I*Rational(1,20)) + Rational(40,1)*exp(2*pi*I*Rational(2,20)) + Rational(-26,1)*exp(2*pi*I*Rational(3,20)) + Rational(-40,1)*exp(2*pi*I*Rational(4,20)) + Rational(14,1)*exp(2*pi*I*Rational(5,20)) + Rational(30,1)*exp(2*pi*I*Rational(6,20)) + Rational(-52,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 9
+                                },
+                                {
+                                    'e': (Rational(5,1) + Rational(5,1)*exp(2*pi*I*Rational(2,20)) + Rational(-5,1)*exp(2*pi*I*Rational(3,20)) + Rational(-5,1)*exp(2*pi*I*Rational(4,20)) + Rational(10,1)*exp(2*pi*I*Rational(5,20)) + Rational(-5,1)*exp(2*pi*I*Rational(6,20)) + Rational(-10,1)*exp(2*pi*I*Rational(7,20))),
+                                    'm': 10
+                                }
+                            ],
+                            'mu': 4
+                        }
+                    ]
+                },
+                {
+                    'J': 10,
+                    'corepresentation': 'H',
+                    'dim': 5,
+                    'from': {'irrep': 'Hg', 'kappa': 1},
+                    'kappa': 1,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-260,1) + Rational(-376,1)*exp(2*pi*I*Rational(1,60)) + Rational(-205,1)*exp(2*pi*I*Rational(2,60)) + Rational(410,1)*exp(2*pi*I*Rational(4,60)) + Rational(718,1)*exp(2*pi*I*Rational(5,60)) + Rational(410,1)*exp(2*pi*I*Rational(6,60)) + Rational(376,1)*exp(2*pi*I*Rational(7,60)) + Rational(205,1)*exp(2*pi*I*Rational(8,60)) + Rational(376,1)*exp(2*pi*I*Rational(9,60)) + Rational(150,1)*exp(2*pi*I*Rational(10,60)) + Rational(376,1)*exp(2*pi*I*Rational(11,60)) + Rational(-376,1)*exp(2*pi*I*Rational(13,60)) + Rational(-410,1)*exp(2*pi*I*Rational(14,60)) + Rational(-376,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -10
+                                },
+                                {'e': (Rational(-1600,1)*exp(2*pi*I*Rational(1,4))), 'm': -9},
+                                {
+                                    'e': (Rational(100,1) + Rational(-840,1)*exp(2*pi*I*Rational(1,60)) + Rational(-1550,1)*exp(2*pi*I*Rational(2,60)) + Rational(3100,1)*exp(2*pi*I*Rational(4,60)) + Rational(8780,1)*exp(2*pi*I*Rational(5,60)) + Rational(3100,1)*exp(2*pi*I*Rational(6,60)) + Rational(840,1)*exp(2*pi*I*Rational(7,60)) + Rational(1550,1)*exp(2*pi*I*Rational(8,60)) + Rational(840,1)*exp(2*pi*I*Rational(9,60)) + Rational(3200,1)*exp(2*pi*I*Rational(10,60)) + Rational(840,1)*exp(2*pi*I*Rational(11,60)) + Rational(-840,1)*exp(2*pi*I*Rational(13,60)) + Rational(-3100,1)*exp(2*pi*I*Rational(14,60)) + Rational(-840,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(-4800,1) + Rational(3840,1)*exp(2*pi*I*Rational(1,60)) + Rational(10560,1)*exp(2*pi*I*Rational(5,60)) + Rational(-3840,1)*exp(2*pi*I*Rational(9,60)) + Rational(-2880,1)*exp(2*pi*I*Rational(10,60)) + Rational(-3840,1)*exp(2*pi*I*Rational(11,60)) + Rational(-8640,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(13100,1) + Rational(31400,1)*exp(2*pi*I*Rational(1,60)) + Rational(2455,1)*exp(2*pi*I*Rational(2,60)) + Rational(-4910,1)*exp(2*pi*I*Rational(4,60)) + Rational(-26170,1)*exp(2*pi*I*Rational(5,60)) + Rational(-4910,1)*exp(2*pi*I*Rational(6,60)) + Rational(-31400,1)*exp(2*pi*I*Rational(7,60)) + Rational(-2455,1)*exp(2*pi*I*Rational(8,60)) + Rational(-31400,1)*exp(2*pi*I*Rational(9,60)) + Rational(8190,1)*exp(2*pi*I*Rational(10,60)) + Rational(-31400,1)*exp(2*pi*I*Rational(11,60)) + Rational(31400,1)*exp(2*pi*I*Rational(13,60)) + Rational(4910,1)*exp(2*pi*I*Rational(14,60)) + Rational(31400,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(33344,1) + Rational(-5376,1)*exp(2*pi*I*Rational(2,60)) + Rational(14336,1)*exp(2*pi*I*Rational(4,60)) + Rational(-9856,1)*exp(2*pi*I*Rational(5,60)) + Rational(14336,1)*exp(2*pi*I*Rational(6,60)) + Rational(-19712,1)*exp(2*pi*I*Rational(7,60)) + Rational(5376,1)*exp(2*pi*I*Rational(8,60)) + Rational(74688,1)*exp(2*pi*I*Rational(10,60)) + Rational(19712,1)*exp(2*pi*I*Rational(13,60)) + Rational(-14336,1)*exp(2*pi*I*Rational(14,60)) + Rational(42496,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-4560,1) + Rational(63840,1)*exp(2*pi*I*Rational(1,60)) + Rational(11160,1)*exp(2*pi*I*Rational(2,60)) + Rational(-22320,1)*exp(2*pi*I*Rational(4,60)) + Rational(-120240,1)*exp(2*pi*I*Rational(5,60)) + Rational(-22320,1)*exp(2*pi*I*Rational(6,60)) + Rational(-63840,1)*exp(2*pi*I*Rational(7,60)) + Rational(-11160,1)*exp(2*pi*I*Rational(8,60)) + Rational(-63840,1)*exp(2*pi*I*Rational(9,60)) + Rational(-26880,1)*exp(2*pi*I*Rational(10,60)) + Rational(-63840,1)*exp(2*pi*I*Rational(11,60)) + Rational(63840,1)*exp(2*pi*I*Rational(13,60)) + Rational(22320,1)*exp(2*pi*I*Rational(14,60)) + Rational(63840,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-30400,1) + Rational(44800,1)*exp(2*pi*I*Rational(1,60)) + Rational(32000,1)*exp(2*pi*I*Rational(2,60)) + Rational(-51200,1)*exp(2*pi*I*Rational(4,60)) + Rational(28800,1)*exp(2*pi*I*Rational(5,60)) + Rational(-51200,1)*exp(2*pi*I*Rational(6,60)) + Rational(-32000,1)*exp(2*pi*I*Rational(8,60)) + Rational(-44800,1)*exp(2*pi*I*Rational(9,60)) + Rational(-59200,1)*exp(2*pi*I*Rational(10,60)) + Rational(-44800,1)*exp(2*pi*I*Rational(11,60)) + Rational(51200,1)*exp(2*pi*I*Rational(14,60)) + Rational(-6400,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-100040,1) + Rational(-109360,1)*exp(2*pi*I*Rational(1,60)) + Rational(-18890,1)*exp(2*pi*I*Rational(2,60)) + Rational(37780,1)*exp(2*pi*I*Rational(4,60)) + Rational(237500,1)*exp(2*pi*I*Rational(5,60)) + Rational(37780,1)*exp(2*pi*I*Rational(6,60)) + Rational(109360,1)*exp(2*pi*I*Rational(7,60)) + Rational(18890,1)*exp(2*pi*I*Rational(8,60)) + Rational(109360,1)*exp(2*pi*I*Rational(9,60)) + Rational(-62260,1)*exp(2*pi*I*Rational(10,60)) + Rational(109360,1)*exp(2*pi*I*Rational(11,60)) + Rational(-109360,1)*exp(2*pi*I*Rational(13,60)) + Rational(-37780,1)*exp(2*pi*I*Rational(14,60)) + Rational(-109360,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(96320,1) + Rational(84480,1)*exp(2*pi*I*Rational(2,60)) + Rational(-225280,1)*exp(2*pi*I*Rational(4,60)) + Rational(-31360,1)*exp(2*pi*I*Rational(5,60)) + Rational(-225280,1)*exp(2*pi*I*Rational(6,60)) + Rational(-62720,1)*exp(2*pi*I*Rational(7,60)) + Rational(-84480,1)*exp(2*pi*I*Rational(8,60)) + Rational(-139840,1)*exp(2*pi*I*Rational(10,60)) + Rational(62720,1)*exp(2*pi*I*Rational(13,60)) + Rational(225280,1)*exp(2*pi*I*Rational(14,60)) + Rational(42880,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(57816,1) + Rational(186384,1)*exp(2*pi*I*Rational(1,60)) + Rational(-3476,1)*exp(2*pi*I*Rational(2,60)) + Rational(6952,1)*exp(2*pi*I*Rational(4,60)) + Rational(131208,1)*exp(2*pi*I*Rational(5,60)) + Rational(6952,1)*exp(2*pi*I*Rational(6,60)) + Rational(-186384,1)*exp(2*pi*I*Rational(7,60)) + Rational(3476,1)*exp(2*pi*I*Rational(8,60)) + Rational(-186384,1)*exp(2*pi*I*Rational(9,60)) + Rational(64768,1)*exp(2*pi*I*Rational(10,60)) + Rational(-186384,1)*exp(2*pi*I*Rational(11,60)) + Rational(186384,1)*exp(2*pi*I*Rational(13,60)) + Rational(-6952,1)*exp(2*pi*I*Rational(14,60)) + Rational(186384,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(85440,1) + Rational(62720,1)*exp(2*pi*I*Rational(1,60)) + Rational(140800,1)*exp(2*pi*I*Rational(2,60)) + Rational(-225280,1)*exp(2*pi*I*Rational(4,60)) + Rational(11520,1)*exp(2*pi*I*Rational(5,60)) + Rational(-225280,1)*exp(2*pi*I*Rational(6,60)) + Rational(-140800,1)*exp(2*pi*I*Rational(8,60)) + Rational(-62720,1)*exp(2*pi*I*Rational(9,60)) + Rational(-128960,1)*exp(2*pi*I*Rational(10,60)) + Rational(-62720,1)*exp(2*pi*I*Rational(11,60)) + Rational(225280,1)*exp(2*pi*I*Rational(14,60)) + Rational(19840,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-3080,1) + Rational(-113840,1)*exp(2*pi*I*Rational(1,60)) + Rational(-27850,1)*exp(2*pi*I*Rational(2,60)) + Rational(55700,1)*exp(2*pi*I*Rational(4,60)) + Rational(184540,1)*exp(2*pi*I*Rational(5,60)) + Rational(55700,1)*exp(2*pi*I*Rational(6,60)) + Rational(113840,1)*exp(2*pi*I*Rational(7,60)) + Rational(27850,1)*exp(2*pi*I*Rational(8,60)) + Rational(113840,1)*exp(2*pi*I*Rational(9,60)) + Rational(52620,1)*exp(2*pi*I*Rational(10,60)) + Rational(113840,1)*exp(2*pi*I*Rational(11,60)) + Rational(-113840,1)*exp(2*pi*I*Rational(13,60)) + Rational(-55700,1)*exp(2*pi*I*Rational(14,60)) + Rational(-113840,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-8000,1) + Rational(19200,1)*exp(2*pi*I*Rational(2,60)) + Rational(-51200,1)*exp(2*pi*I*Rational(4,60)) + Rational(-22400,1)*exp(2*pi*I*Rational(5,60)) + Rational(-51200,1)*exp(2*pi*I*Rational(6,60)) + Rational(-44800,1)*exp(2*pi*I*Rational(7,60)) + Rational(-19200,1)*exp(2*pi*I*Rational(8,60)) + Rational(-81600,1)*exp(2*pi*I*Rational(10,60)) + Rational(44800,1)*exp(2*pi*I*Rational(13,60)) + Rational(51200,1)*exp(2*pi*I*Rational(14,60)) + Rational(51200,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(49200,1) + Rational(65760,1)*exp(2*pi*I*Rational(1,60)) + Rational(7320,1)*exp(2*pi*I*Rational(2,60)) + Rational(-14640,1)*exp(2*pi*I*Rational(4,60)) + Rational(-91440,1)*exp(2*pi*I*Rational(5,60)) + Rational(-14640,1)*exp(2*pi*I*Rational(6,60)) + Rational(-65760,1)*exp(2*pi*I*Rational(7,60)) + Rational(-7320,1)*exp(2*pi*I*Rational(8,60)) + Rational(-65760,1)*exp(2*pi*I*Rational(9,60)) + Rational(34560,1)*exp(2*pi*I*Rational(10,60)) + Rational(-65760,1)*exp(2*pi*I*Rational(11,60)) + Rational(65760,1)*exp(2*pi*I*Rational(13,60)) + Rational(14640,1)*exp(2*pi*I*Rational(14,60)) + Rational(65760,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(60352,1) + Rational(19712,1)*exp(2*pi*I*Rational(1,60)) + Rational(-8960,1)*exp(2*pi*I*Rational(2,60)) + Rational(14336,1)*exp(2*pi*I*Rational(4,60)) + Rational(32640,1)*exp(2*pi*I*Rational(5,60)) + Rational(14336,1)*exp(2*pi*I*Rational(6,60)) + Rational(8960,1)*exp(2*pi*I*Rational(8,60)) + Rational(-19712,1)*exp(2*pi*I*Rational(9,60)) + Rational(47680,1)*exp(2*pi*I*Rational(10,60)) + Rational(-19712,1)*exp(2*pi*I*Rational(11,60)) + Rational(-14336,1)*exp(2*pi*I*Rational(14,60)) + Rational(-22784,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(14540,1) + Rational(32680,1)*exp(2*pi*I*Rational(1,60)) + Rational(5015,1)*exp(2*pi*I*Rational(2,60)) + Rational(-10030,1)*exp(2*pi*I*Rational(4,60)) + Rational(-25610,1)*exp(2*pi*I*Rational(5,60)) + Rational(-10030,1)*exp(2*pi*I*Rational(6,60)) + Rational(-32680,1)*exp(2*pi*I*Rational(7,60)) + Rational(-5015,1)*exp(2*pi*I*Rational(8,60)) + Rational(-32680,1)*exp(2*pi*I*Rational(9,60)) + Rational(4510,1)*exp(2*pi*I*Rational(10,60)) + Rational(-32680,1)*exp(2*pi*I*Rational(11,60)) + Rational(32680,1)*exp(2*pi*I*Rational(13,60)) + Rational(10030,1)*exp(2*pi*I*Rational(14,60)) + Rational(32680,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(-2880,1) + Rational(-1920,1)*exp(2*pi*I*Rational(5,60)) + Rational(-3840,1)*exp(2*pi*I*Rational(7,60)) + Rational(-4800,1)*exp(2*pi*I*Rational(10,60)) + Rational(3840,1)*exp(2*pi*I*Rational(13,60)) + Rational(12480,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-1180,1) + Rational(-1800,1)*exp(2*pi*I*Rational(1,60)) + Rational(370,1)*exp(2*pi*I*Rational(2,60)) + Rational(-740,1)*exp(2*pi*I*Rational(4,60)) + Rational(7180,1)*exp(2*pi*I*Rational(5,60)) + Rational(-740,1)*exp(2*pi*I*Rational(6,60)) + Rational(1800,1)*exp(2*pi*I*Rational(7,60)) + Rational(-370,1)*exp(2*pi*I*Rational(8,60)) + Rational(1800,1)*exp(2*pi*I*Rational(9,60)) + Rational(-1920,1)*exp(2*pi*I*Rational(10,60)) + Rational(1800,1)*exp(2*pi*I*Rational(11,60)) + Rational(-1800,1)*exp(2*pi*I*Rational(13,60)) + Rational(740,1)*exp(2*pi*I*Rational(14,60)) + Rational(-1800,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(-1600,1)*exp(2*pi*I*Rational(1,12)) + Rational(1600,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 9
+                                },
+                                {
+                                    'e': (Rational(-36,1) + Rational(-248,1)*exp(2*pi*I*Rational(1,60)) + Rational(51,1)*exp(2*pi*I*Rational(2,60)) + Rational(-102,1)*exp(2*pi*I*Rational(4,60)) + Rational(734,1)*exp(2*pi*I*Rational(5,60)) + Rational(-102,1)*exp(2*pi*I*Rational(6,60)) + Rational(248,1)*exp(2*pi*I*Rational(7,60)) + Rational(-51,1)*exp(2*pi*I*Rational(8,60)) + Rational(248,1)*exp(2*pi*I*Rational(9,60)) + Rational(-138,1)*exp(2*pi*I*Rational(10,60)) + Rational(248,1)*exp(2*pi*I*Rational(11,60)) + Rational(-248,1)*exp(2*pi*I*Rational(13,60)) + Rational(102,1)*exp(2*pi*I*Rational(14,60)) + Rational(-248,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 10
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(411,1) + Rational(536,1)*exp(2*pi*I*Rational(1,60)) + Rational(411,1)*exp(2*pi*I*Rational(2,60)) + Rational(-411,1)*exp(2*pi*I*Rational(4,60)) + Rational(-34,1)*exp(2*pi*I*Rational(5,60)) + Rational(-411,1)*exp(2*pi*I*Rational(6,60)) + Rational(-268,1)*exp(2*pi*I*Rational(7,60)) + Rational(-411,1)*exp(2*pi*I*Rational(8,60)) + Rational(-536,1)*exp(2*pi*I*Rational(9,60)) + Rational(-288,1)*exp(2*pi*I*Rational(10,60)) + Rational(-536,1)*exp(2*pi*I*Rational(11,60)) + Rational(268,1)*exp(2*pi*I*Rational(13,60)) + Rational(411,1)*exp(2*pi*I*Rational(14,60)) + Rational(502,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -10
+                                },
+                                {
+                                    'e': (Rational(2400,1)*exp(2*pi*I*Rational(1,12)) + Rational(-2400,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(1850,1) + Rational(-6560,1)*exp(2*pi*I*Rational(1,60)) + Rational(1850,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1850,1)*exp(2*pi*I*Rational(4,60)) + Rational(1660,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1850,1)*exp(2*pi*I*Rational(6,60)) + Rational(3280,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1850,1)*exp(2*pi*I*Rational(8,60)) + Rational(6560,1)*exp(2*pi*I*Rational(9,60)) + Rational(-9260,1)*exp(2*pi*I*Rational(10,60)) + Rational(6560,1)*exp(2*pi*I*Rational(11,60)) + Rational(-3280,1)*exp(2*pi*I*Rational(13,60)) + Rational(1850,1)*exp(2*pi*I*Rational(14,60)) + Rational(-4900,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(-1920,1) + Rational(18720,1)*exp(2*pi*I*Rational(5,60)) + Rational(5760,1)*exp(2*pi*I*Rational(7,60)) + Rational(960,1)*exp(2*pi*I*Rational(10,60)) + Rational(-5760,1)*exp(2*pi*I*Rational(13,60)) + Rational(-18720,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-3105,1) + Rational(-7240,1)*exp(2*pi*I*Rational(1,60)) + Rational(-3105,1)*exp(2*pi*I*Rational(2,60)) + Rational(3105,1)*exp(2*pi*I*Rational(4,60)) + Rational(31990,1)*exp(2*pi*I*Rational(5,60)) + Rational(3105,1)*exp(2*pi*I*Rational(6,60)) + Rational(3620,1)*exp(2*pi*I*Rational(7,60)) + Rational(3105,1)*exp(2*pi*I*Rational(8,60)) + Rational(7240,1)*exp(2*pi*I*Rational(9,60)) + Rational(2880,1)*exp(2*pi*I*Rational(10,60)) + Rational(7240,1)*exp(2*pi*I*Rational(11,60)) + Rational(-3620,1)*exp(2*pi*I*Rational(13,60)) + Rational(-3105,1)*exp(2*pi*I*Rational(14,60)) + Rational(24750,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-28800,1) + Rational(1792,1)*exp(2*pi*I*Rational(2,60)) + Rational(1792,1)*exp(2*pi*I*Rational(4,60)) + Rational(-63744,1)*exp(2*pi*I*Rational(5,60)) + Rational(1792,1)*exp(2*pi*I*Rational(6,60)) + Rational(-29568,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1792,1)*exp(2*pi*I*Rational(8,60)) + Rational(13504,1)*exp(2*pi*I*Rational(10,60)) + Rational(29568,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1792,1)*exp(2*pi*I*Rational(14,60)) + Rational(63744,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(25080,1) + Rational(119040,1)*exp(2*pi*I*Rational(1,60)) + Rational(25080,1)*exp(2*pi*I*Rational(2,60)) + Rational(-25080,1)*exp(2*pi*I*Rational(4,60)) + Rational(-73200,1)*exp(2*pi*I*Rational(5,60)) + Rational(-25080,1)*exp(2*pi*I*Rational(6,60)) + Rational(-59520,1)*exp(2*pi*I*Rational(7,60)) + Rational(-25080,1)*exp(2*pi*I*Rational(8,60)) + Rational(-119040,1)*exp(2*pi*I*Rational(9,60)) + Rational(109680,1)*exp(2*pi*I*Rational(10,60)) + Rational(-119040,1)*exp(2*pi*I*Rational(11,60)) + Rational(59520,1)*exp(2*pi*I*Rational(13,60)) + Rational(25080,1)*exp(2*pi*I*Rational(14,60)) + Rational(45840,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-28800,1) + Rational(6400,1)*exp(2*pi*I*Rational(2,60)) + Rational(6400,1)*exp(2*pi*I*Rational(4,60)) + Rational(76800,1)*exp(2*pi*I*Rational(5,60)) + Rational(6400,1)*exp(2*pi*I*Rational(6,60)) + Rational(67200,1)*exp(2*pi*I*Rational(7,60)) + Rational(-6400,1)*exp(2*pi*I*Rational(8,60)) + Rational(11200,1)*exp(2*pi*I*Rational(10,60)) + Rational(-67200,1)*exp(2*pi*I*Rational(13,60)) + Rational(-6400,1)*exp(2*pi*I*Rational(14,60)) + Rational(-76800,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(390,1) + Rational(108080,1)*exp(2*pi*I*Rational(1,60)) + Rational(390,1)*exp(2*pi*I*Rational(2,60)) + Rational(-390,1)*exp(2*pi*I*Rational(4,60)) + Rational(-68900,1)*exp(2*pi*I*Rational(5,60)) + Rational(-390,1)*exp(2*pi*I*Rational(6,60)) + Rational(-54040,1)*exp(2*pi*I*Rational(7,60)) + Rational(-390,1)*exp(2*pi*I*Rational(8,60)) + Rational(-108080,1)*exp(2*pi*I*Rational(9,60)) + Rational(200640,1)*exp(2*pi*I*Rational(10,60)) + Rational(-108080,1)*exp(2*pi*I*Rational(11,60)) + Rational(54040,1)*exp(2*pi*I*Rational(13,60)) + Rational(390,1)*exp(2*pi*I*Rational(14,60)) + Rational(39180,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(39040,1) + Rational(-28160,1)*exp(2*pi*I*Rational(2,60)) + Rational(-28160,1)*exp(2*pi*I*Rational(4,60)) + Rational(-64320,1)*exp(2*pi*I*Rational(5,60)) + Rational(-28160,1)*exp(2*pi*I*Rational(6,60)) + Rational(-94080,1)*exp(2*pi*I*Rational(7,60)) + Rational(28160,1)*exp(2*pi*I*Rational(8,60)) + Rational(-5440,1)*exp(2*pi*I*Rational(10,60)) + Rational(94080,1)*exp(2*pi*I*Rational(13,60)) + Rational(28160,1)*exp(2*pi*I*Rational(14,60)) + Rational(64320,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(58652,1) + Rational(96448,1)*exp(2*pi*I*Rational(1,60)) + Rational(58652,1)*exp(2*pi*I*Rational(2,60)) + Rational(-58652,1)*exp(2*pi*I*Rational(4,60)) + Rational(-201432,1)*exp(2*pi*I*Rational(5,60)) + Rational(-58652,1)*exp(2*pi*I*Rational(6,60)) + Rational(-48224,1)*exp(2*pi*I*Rational(7,60)) + Rational(-58652,1)*exp(2*pi*I*Rational(8,60)) + Rational(-96448,1)*exp(2*pi*I*Rational(9,60)) + Rational(-41096,1)*exp(2*pi*I*Rational(10,60)) + Rational(-96448,1)*exp(2*pi*I*Rational(11,60)) + Rational(48224,1)*exp(2*pi*I*Rational(13,60)) + Rational(58652,1)*exp(2*pi*I*Rational(14,60)) + Rational(-104984,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-39040,1) + Rational(28160,1)*exp(2*pi*I*Rational(2,60)) + Rational(28160,1)*exp(2*pi*I*Rational(4,60)) + Rational(64320,1)*exp(2*pi*I*Rational(5,60)) + Rational(28160,1)*exp(2*pi*I*Rational(6,60)) + Rational(94080,1)*exp(2*pi*I*Rational(7,60)) + Rational(-28160,1)*exp(2*pi*I*Rational(8,60)) + Rational(5440,1)*exp(2*pi*I*Rational(10,60)) + Rational(-94080,1)*exp(2*pi*I*Rational(13,60)) + Rational(-28160,1)*exp(2*pi*I*Rational(14,60)) + Rational(-64320,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(27270,1) + Rational(117040,1)*exp(2*pi*I*Rational(1,60)) + Rational(27270,1)*exp(2*pi*I*Rational(2,60)) + Rational(-27270,1)*exp(2*pi*I*Rational(4,60)) + Rational(-15940,1)*exp(2*pi*I*Rational(5,60)) + Rational(-27270,1)*exp(2*pi*I*Rational(6,60)) + Rational(-58520,1)*exp(2*pi*I*Rational(7,60)) + Rational(-27270,1)*exp(2*pi*I*Rational(8,60)) + Rational(-117040,1)*exp(2*pi*I*Rational(9,60)) + Rational(-144000,1)*exp(2*pi*I*Rational(10,60)) + Rational(-117040,1)*exp(2*pi*I*Rational(11,60)) + Rational(58520,1)*exp(2*pi*I*Rational(13,60)) + Rational(27270,1)*exp(2*pi*I*Rational(14,60)) + Rational(101100,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(28800,1) + Rational(-6400,1)*exp(2*pi*I*Rational(2,60)) + Rational(-6400,1)*exp(2*pi*I*Rational(4,60)) + Rational(-76800,1)*exp(2*pi*I*Rational(5,60)) + Rational(-6400,1)*exp(2*pi*I*Rational(6,60)) + Rational(-67200,1)*exp(2*pi*I*Rational(7,60)) + Rational(6400,1)*exp(2*pi*I*Rational(8,60)) + Rational(-11200,1)*exp(2*pi*I*Rational(10,60)) + Rational(67200,1)*exp(2*pi*I*Rational(13,60)) + Rational(6400,1)*exp(2*pi*I*Rational(14,60)) + Rational(76800,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(36600,1) + Rational(115200,1)*exp(2*pi*I*Rational(1,60)) + Rational(36600,1)*exp(2*pi*I*Rational(2,60)) + Rational(-36600,1)*exp(2*pi*I*Rational(4,60)) + Rational(-102000,1)*exp(2*pi*I*Rational(5,60)) + Rational(-36600,1)*exp(2*pi*I*Rational(6,60)) + Rational(-57600,1)*exp(2*pi*I*Rational(7,60)) + Rational(-36600,1)*exp(2*pi*I*Rational(8,60)) + Rational(-115200,1)*exp(2*pi*I*Rational(9,60)) + Rational(-74640,1)*exp(2*pi*I*Rational(10,60)) + Rational(-115200,1)*exp(2*pi*I*Rational(11,60)) + Rational(57600,1)*exp(2*pi*I*Rational(13,60)) + Rational(36600,1)*exp(2*pi*I*Rational(14,60)) + Rational(13200,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(28800,1) + Rational(-1792,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1792,1)*exp(2*pi*I*Rational(4,60)) + Rational(63744,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1792,1)*exp(2*pi*I*Rational(6,60)) + Rational(29568,1)*exp(2*pi*I*Rational(7,60)) + Rational(1792,1)*exp(2*pi*I*Rational(8,60)) + Rational(-13504,1)*exp(2*pi*I*Rational(10,60)) + Rational(-29568,1)*exp(2*pi*I*Rational(13,60)) + Rational(1792,1)*exp(2*pi*I*Rational(14,60)) + Rational(-63744,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-10785,1) + Rational(-9800,1)*exp(2*pi*I*Rational(1,60)) + Rational(-10785,1)*exp(2*pi*I*Rational(2,60)) + Rational(10785,1)*exp(2*pi*I*Rational(4,60)) + Rational(31430,1)*exp(2*pi*I*Rational(5,60)) + Rational(10785,1)*exp(2*pi*I*Rational(6,60)) + Rational(4900,1)*exp(2*pi*I*Rational(7,60)) + Rational(10785,1)*exp(2*pi*I*Rational(8,60)) + Rational(9800,1)*exp(2*pi*I*Rational(9,60)) + Rational(13920,1)*exp(2*pi*I*Rational(10,60)) + Rational(9800,1)*exp(2*pi*I*Rational(11,60)) + Rational(-4900,1)*exp(2*pi*I*Rational(13,60)) + Rational(-10785,1)*exp(2*pi*I*Rational(14,60)) + Rational(21630,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(1920,1) + Rational(-18720,1)*exp(2*pi*I*Rational(5,60)) + Rational(-5760,1)*exp(2*pi*I*Rational(7,60)) + Rational(-960,1)*exp(2*pi*I*Rational(10,60)) + Rational(5760,1)*exp(2*pi*I*Rational(13,60)) + Rational(18720,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-3910,1) + Rational(-4640,1)*exp(2*pi*I*Rational(1,60)) + Rational(-3910,1)*exp(2*pi*I*Rational(2,60)) + Rational(3910,1)*exp(2*pi*I*Rational(4,60)) + Rational(3260,1)*exp(2*pi*I*Rational(5,60)) + Rational(3910,1)*exp(2*pi*I*Rational(6,60)) + Rational(2320,1)*exp(2*pi*I*Rational(7,60)) + Rational(3910,1)*exp(2*pi*I*Rational(8,60)) + Rational(4640,1)*exp(2*pi*I*Rational(9,60)) + Rational(6100,1)*exp(2*pi*I*Rational(10,60)) + Rational(4640,1)*exp(2*pi*I*Rational(11,60)) + Rational(-2320,1)*exp(2*pi*I*Rational(13,60)) + Rational(-3910,1)*exp(2*pi*I*Rational(14,60)) + Rational(-1380,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(-2400,1)*exp(2*pi*I*Rational(1,12)) + Rational(2400,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 9
+                                },
+                                {
+                                    'e': (Rational(-357,1) + Rational(280,1)*exp(2*pi*I*Rational(1,60)) + Rational(-357,1)*exp(2*pi*I*Rational(2,60)) + Rational(357,1)*exp(2*pi*I*Rational(4,60)) + Rational(-50,1)*exp(2*pi*I*Rational(5,60)) + Rational(357,1)*exp(2*pi*I*Rational(6,60)) + Rational(-140,1)*exp(2*pi*I*Rational(7,60)) + Rational(357,1)*exp(2*pi*I*Rational(8,60)) + Rational(-280,1)*exp(2*pi*I*Rational(9,60)) + Rational(576,1)*exp(2*pi*I*Rational(10,60)) + Rational(-280,1)*exp(2*pi*I*Rational(11,60)) + Rational(140,1)*exp(2*pi*I*Rational(13,60)) + Rational(-357,1)*exp(2*pi*I*Rational(14,60)) + Rational(230,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 10
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {'e': (Rational(719,1)*exp(2*pi*I*Rational(1,4))), 'm': -10},
+                                {
+                                    'e': (Rational(165220,1) + Rational(-86640,1)*exp(2*pi*I*Rational(1,60)) + Rational(32320,1)*exp(2*pi*I*Rational(2,60)) + Rational(-113120,1)*exp(2*pi*I*Rational(4,60)) + Rational(-71640,1)*exp(2*pi*I*Rational(5,60)) + Rational(-113120,1)*exp(2*pi*I*Rational(6,60)) + Rational(115520,1)*exp(2*pi*I*Rational(7,60)) + Rational(-32320,1)*exp(2*pi*I*Rational(8,60)) + Rational(86640,1)*exp(2*pi*I*Rational(9,60)) + Rational(20840,1)*exp(2*pi*I*Rational(10,60)) + Rational(86640,1)*exp(2*pi*I*Rational(11,60)) + Rational(-115520,1)*exp(2*pi*I*Rational(13,60)) + Rational(113120,1)*exp(2*pi*I*Rational(14,60)) + Rational(-68730,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(-3240,1) + Rational(4988,1)*exp(2*pi*I*Rational(1,60)) + Rational(-16640,1)*exp(2*pi*I*Rational(2,60)) + Rational(8320,1)*exp(2*pi*I*Rational(4,60)) + Rational(8320,1)*exp(2*pi*I*Rational(6,60)) + Rational(16640,1)*exp(2*pi*I*Rational(8,60)) + Rational(-4988,1)*exp(2*pi*I*Rational(9,60)) + Rational(-10160,1)*exp(2*pi*I*Rational(10,60)) + Rational(-4988,1)*exp(2*pi*I*Rational(11,60)) + Rational(-8320,1)*exp(2*pi*I*Rational(14,60)) + Rational(18224,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(632124,1) + Rational(236232,1)*exp(2*pi*I*Rational(1,60)) + Rational(-579360,1)*exp(2*pi*I*Rational(2,60)) + Rational(-153168,1)*exp(2*pi*I*Rational(4,60)) + Rational(-331560,1)*exp(2*pi*I*Rational(5,60)) + Rational(-153168,1)*exp(2*pi*I*Rational(6,60)) + Rational(529440,1)*exp(2*pi*I*Rational(7,60)) + Rational(579360,1)*exp(2*pi*I*Rational(8,60)) + Rational(-236232,1)*exp(2*pi*I*Rational(9,60)) + Rational(-362040,1)*exp(2*pi*I*Rational(10,60)) + Rational(-236232,1)*exp(2*pi*I*Rational(11,60)) + Rational(-529440,1)*exp(2*pi*I*Rational(13,60)) + Rational(153168,1)*exp(2*pi*I*Rational(14,60)) + Rational(718086,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-13840,1) + Rational(62920,1)*exp(2*pi*I*Rational(1,60)) + Rational(-73920,1)*exp(2*pi*I*Rational(2,60)) + Rational(36960,1)*exp(2*pi*I*Rational(4,60)) + Rational(36960,1)*exp(2*pi*I*Rational(6,60)) + Rational(73920,1)*exp(2*pi*I*Rational(8,60)) + Rational(-62920,1)*exp(2*pi*I*Rational(9,60)) + Rational(-46240,1)*exp(2*pi*I*Rational(10,60)) + Rational(-62920,1)*exp(2*pi*I*Rational(11,60)) + Rational(-36960,1)*exp(2*pi*I*Rational(14,60)) + Rational(110325,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(1310584,1) + Rational(-2289016,1)*exp(2*pi*I*Rational(1,60)) + Rational(2463840,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1806064,1)*exp(2*pi*I*Rational(4,60)) + Rational(-368800,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1806064,1)*exp(2*pi*I*Rational(6,60)) + Rational(566880,1)*exp(2*pi*I*Rational(7,60)) + Rational(-2463840,1)*exp(2*pi*I*Rational(8,60)) + Rational(2289016,1)*exp(2*pi*I*Rational(9,60)) + Rational(1527040,1)*exp(2*pi*I*Rational(10,60)) + Rational(2289016,1)*exp(2*pi*I*Rational(11,60)) + Rational(-566880,1)*exp(2*pi*I*Rational(13,60)) + Rational(1806064,1)*exp(2*pi*I*Rational(14,60)) + Rational(-3450160,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(524880,1) + Rational(-2188536,1)*exp(2*pi*I*Rational(1,60)) + Rational(2695680,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1347840,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1347840,1)*exp(2*pi*I*Rational(6,60)) + Rational(-2695680,1)*exp(2*pi*I*Rational(8,60)) + Rational(2188536,1)*exp(2*pi*I*Rational(9,60)) + Rational(1645920,1)*exp(2*pi*I*Rational(10,60)) + Rational(2188536,1)*exp(2*pi*I*Rational(11,60)) + Rational(1347840,1)*exp(2*pi*I*Rational(14,60)) + Rational(-3642528,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-263080,1) + Rational(3034360,1)*exp(2*pi*I*Rational(1,60)) + Rational(-3706080,1)*exp(2*pi*I*Rational(2,60)) + Rational(1658480,1)*exp(2*pi*I*Rational(4,60)) + Rational(-158560,1)*exp(2*pi*I*Rational(5,60)) + Rational(1658480,1)*exp(2*pi*I*Rational(6,60)) + Rational(211680,1)*exp(2*pi*I*Rational(7,60)) + Rational(3706080,1)*exp(2*pi*I*Rational(8,60)) + Rational(-3034360,1)*exp(2*pi*I*Rational(9,60)) + Rational(-2292160,1)*exp(2*pi*I*Rational(10,60)) + Rational(-3034360,1)*exp(2*pi*I*Rational(11,60)) + Rational(-211680,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1658480,1)*exp(2*pi*I*Rational(14,60)) + Rational(5193440,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(1813040,1) + Rational(-8242520,1)*exp(2*pi*I*Rational(1,60)) + Rational(9683520,1)*exp(2*pi*I*Rational(2,60)) + Rational(-4841760,1)*exp(2*pi*I*Rational(4,60)) + Rational(-4841760,1)*exp(2*pi*I*Rational(6,60)) + Rational(-9683520,1)*exp(2*pi*I*Rational(8,60)) + Rational(8242520,1)*exp(2*pi*I*Rational(9,60)) + Rational(6057440,1)*exp(2*pi*I*Rational(10,60)) + Rational(8242520,1)*exp(2*pi*I*Rational(11,60)) + Rational(4841760,1)*exp(2*pi*I*Rational(14,60)) + Rational(-13535850,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(156352,1) + Rational(-1636056,1)*exp(2*pi*I*Rational(1,60)) + Rational(1789280,1)*exp(2*pi*I*Rational(2,60)) + Rational(-860944,1)*exp(2*pi*I*Rational(4,60)) + Rational(-49680,1)*exp(2*pi*I*Rational(5,60)) + Rational(-860944,1)*exp(2*pi*I*Rational(6,60)) + Rational(58720,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1789280,1)*exp(2*pi*I*Rational(8,60)) + Rational(1636056,1)*exp(2*pi*I*Rational(9,60)) + Rational(1106320,1)*exp(2*pi*I*Rational(10,60)) + Rational(1636056,1)*exp(2*pi*I*Rational(11,60)) + Rational(-58720,1)*exp(2*pi*I*Rational(13,60)) + Rational(860944,1)*exp(2*pi*I*Rational(14,60)) + Rational(-2275508,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(526608,1) + Rational(-1577336,1)*exp(2*pi*I*Rational(1,60)) + Rational(1789280,1)*exp(2*pi*I*Rational(2,60)) + Rational(-928336,1)*exp(2*pi*I*Rational(4,60)) + Rational(49680,1)*exp(2*pi*I*Rational(5,60)) + Rational(-928336,1)*exp(2*pi*I*Rational(6,60)) + Rational(-58720,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1789280,1)*exp(2*pi*I*Rational(8,60)) + Rational(1577336,1)*exp(2*pi*I*Rational(9,60)) + Rational(1106320,1)*exp(2*pi*I*Rational(10,60)) + Rational(1577336,1)*exp(2*pi*I*Rational(11,60)) + Rational(58720,1)*exp(2*pi*I*Rational(13,60)) + Rational(928336,1)*exp(2*pi*I*Rational(14,60)) + Rational(-2266468,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-1813040,1) + Rational(8242520,1)*exp(2*pi*I*Rational(1,60)) + Rational(-9683520,1)*exp(2*pi*I*Rational(2,60)) + Rational(4841760,1)*exp(2*pi*I*Rational(4,60)) + Rational(4841760,1)*exp(2*pi*I*Rational(6,60)) + Rational(9683520,1)*exp(2*pi*I*Rational(8,60)) + Rational(-8242520,1)*exp(2*pi*I*Rational(9,60)) + Rational(-6057440,1)*exp(2*pi*I*Rational(10,60)) + Rational(-8242520,1)*exp(2*pi*I*Rational(11,60)) + Rational(-4841760,1)*exp(2*pi*I*Rational(14,60)) + Rational(13535850,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-1150840,1) + Rational(3246040,1)*exp(2*pi*I*Rational(1,60)) + Rational(-3706080,1)*exp(2*pi*I*Rational(2,60)) + Rational(2047600,1)*exp(2*pi*I*Rational(4,60)) + Rational(158560,1)*exp(2*pi*I*Rational(5,60)) + Rational(2047600,1)*exp(2*pi*I*Rational(6,60)) + Rational(-211680,1)*exp(2*pi*I*Rational(7,60)) + Rational(3706080,1)*exp(2*pi*I*Rational(8,60)) + Rational(-3246040,1)*exp(2*pi*I*Rational(9,60)) + Rational(-2292160,1)*exp(2*pi*I*Rational(10,60)) + Rational(-3246040,1)*exp(2*pi*I*Rational(11,60)) + Rational(211680,1)*exp(2*pi*I*Rational(13,60)) + Rational(-2047600,1)*exp(2*pi*I*Rational(14,60)) + Rational(5246560,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-524880,1) + Rational(2188536,1)*exp(2*pi*I*Rational(1,60)) + Rational(-2695680,1)*exp(2*pi*I*Rational(2,60)) + Rational(1347840,1)*exp(2*pi*I*Rational(4,60)) + Rational(1347840,1)*exp(2*pi*I*Rational(6,60)) + Rational(2695680,1)*exp(2*pi*I*Rational(8,60)) + Rational(-2188536,1)*exp(2*pi*I*Rational(9,60)) + Rational(-1645920,1)*exp(2*pi*I*Rational(10,60)) + Rational(-2188536,1)*exp(2*pi*I*Rational(11,60)) + Rational(-1347840,1)*exp(2*pi*I*Rational(14,60)) + Rational(3642528,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-373784,1) + Rational(-1722136,1)*exp(2*pi*I*Rational(1,60)) + Rational(2463840,1)*exp(2*pi*I*Rational(2,60)) + Rational(-657776,1)*exp(2*pi*I*Rational(4,60)) + Rational(368800,1)*exp(2*pi*I*Rational(5,60)) + Rational(-657776,1)*exp(2*pi*I*Rational(6,60)) + Rational(-566880,1)*exp(2*pi*I*Rational(7,60)) + Rational(-2463840,1)*exp(2*pi*I*Rational(8,60)) + Rational(1722136,1)*exp(2*pi*I*Rational(9,60)) + Rational(1527040,1)*exp(2*pi*I*Rational(10,60)) + Rational(1722136,1)*exp(2*pi*I*Rational(11,60)) + Rational(566880,1)*exp(2*pi*I*Rational(13,60)) + Rational(657776,1)*exp(2*pi*I*Rational(14,60)) + Rational(-3252080,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(13840,1) + Rational(-62920,1)*exp(2*pi*I*Rational(1,60)) + Rational(73920,1)*exp(2*pi*I*Rational(2,60)) + Rational(-36960,1)*exp(2*pi*I*Rational(4,60)) + Rational(-36960,1)*exp(2*pi*I*Rational(6,60)) + Rational(-73920,1)*exp(2*pi*I*Rational(8,60)) + Rational(62920,1)*exp(2*pi*I*Rational(9,60)) + Rational(46240,1)*exp(2*pi*I*Rational(10,60)) + Rational(62920,1)*exp(2*pi*I*Rational(11,60)) + Rational(36960,1)*exp(2*pi*I*Rational(14,60)) + Rational(-110325,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(-849444,1) + Rational(765672,1)*exp(2*pi*I*Rational(1,60)) + Rational(-579360,1)*exp(2*pi*I*Rational(2,60)) + Rational(732528,1)*exp(2*pi*I*Rational(4,60)) + Rational(331560,1)*exp(2*pi*I*Rational(5,60)) + Rational(732528,1)*exp(2*pi*I*Rational(6,60)) + Rational(-529440,1)*exp(2*pi*I*Rational(7,60)) + Rational(579360,1)*exp(2*pi*I*Rational(8,60)) + Rational(-765672,1)*exp(2*pi*I*Rational(9,60)) + Rational(-362040,1)*exp(2*pi*I*Rational(10,60)) + Rational(-765672,1)*exp(2*pi*I*Rational(11,60)) + Rational(529440,1)*exp(2*pi*I*Rational(13,60)) + Rational(-732528,1)*exp(2*pi*I*Rational(14,60)) + Rational(915966,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(3240,1) + Rational(-4988,1)*exp(2*pi*I*Rational(1,60)) + Rational(16640,1)*exp(2*pi*I*Rational(2,60)) + Rational(-8320,1)*exp(2*pi*I*Rational(4,60)) + Rational(-8320,1)*exp(2*pi*I*Rational(6,60)) + Rational(-16640,1)*exp(2*pi*I*Rational(8,60)) + Rational(4988,1)*exp(2*pi*I*Rational(9,60)) + Rational(10160,1)*exp(2*pi*I*Rational(10,60)) + Rational(4988,1)*exp(2*pi*I*Rational(11,60)) + Rational(8320,1)*exp(2*pi*I*Rational(14,60)) + Rational(-18224,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(-153740,1) + Rational(28880,1)*exp(2*pi*I*Rational(1,60)) + Rational(32320,1)*exp(2*pi*I*Rational(2,60)) + Rational(80800,1)*exp(2*pi*I*Rational(4,60)) + Rational(71640,1)*exp(2*pi*I*Rational(5,60)) + Rational(80800,1)*exp(2*pi*I*Rational(6,60)) + Rational(-115520,1)*exp(2*pi*I*Rational(7,60)) + Rational(-32320,1)*exp(2*pi*I*Rational(8,60)) + Rational(-28880,1)*exp(2*pi*I*Rational(9,60)) + Rational(20840,1)*exp(2*pi*I*Rational(10,60)) + Rational(-28880,1)*exp(2*pi*I*Rational(11,60)) + Rational(115520,1)*exp(2*pi*I*Rational(13,60)) + Rational(-80800,1)*exp(2*pi*I*Rational(14,60)) + Rational(-24850,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 9
+                                },
+                                {'e': (Rational(-719,1)*exp(2*pi*I*Rational(1,4))), 'm': 10}
+                            ],
+                            'mu': 3
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(576,1) + Rational(-140,1)*exp(2*pi*I*Rational(1,60)) + Rational(357,1)*exp(2*pi*I*Rational(2,60)) + Rational(-50,1)*exp(2*pi*I*Rational(5,60)) + Rational(-140,1)*exp(2*pi*I*Rational(7,60)) + Rational(-357,1)*exp(2*pi*I*Rational(8,60)) + Rational(140,1)*exp(2*pi*I*Rational(9,60)) + Rational(-576,1)*exp(2*pi*I*Rational(10,60)) + Rational(140,1)*exp(2*pi*I*Rational(11,60)) + Rational(140,1)*exp(2*pi*I*Rational(13,60)) + Rational(-40,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -10
+                                },
+                                {'e': (Rational(2400,1)*exp(2*pi*I*Rational(1,12))), 'm': -9},
+                                {
+                                    'e': (Rational(6100,1) + Rational(2320,1)*exp(2*pi*I*Rational(1,60)) + Rational(3910,1)*exp(2*pi*I*Rational(2,60)) + Rational(3260,1)*exp(2*pi*I*Rational(5,60)) + Rational(2320,1)*exp(2*pi*I*Rational(7,60)) + Rational(-3910,1)*exp(2*pi*I*Rational(8,60)) + Rational(-2320,1)*exp(2*pi*I*Rational(9,60)) + Rational(-6100,1)*exp(2*pi*I*Rational(10,60)) + Rational(-2320,1)*exp(2*pi*I*Rational(11,60)) + Rational(-2320,1)*exp(2*pi*I*Rational(13,60)) + Rational(-4200,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(-960,1) + Rational(-5760,1)*exp(2*pi*I*Rational(1,60)) + Rational(18720,1)*exp(2*pi*I*Rational(5,60)) + Rational(5760,1)*exp(2*pi*I*Rational(7,60)) + Rational(5760,1)*exp(2*pi*I*Rational(9,60)) + Rational(-960,1)*exp(2*pi*I*Rational(10,60)) + Rational(5760,1)*exp(2*pi*I*Rational(11,60)) + Rational(-5760,1)*exp(2*pi*I*Rational(13,60)) + Rational(-5760,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(13920,1) + Rational(4900,1)*exp(2*pi*I*Rational(1,60)) + Rational(10785,1)*exp(2*pi*I*Rational(2,60)) + Rational(31430,1)*exp(2*pi*I*Rational(5,60)) + Rational(4900,1)*exp(2*pi*I*Rational(7,60)) + Rational(-10785,1)*exp(2*pi*I*Rational(8,60)) + Rational(-4900,1)*exp(2*pi*I*Rational(9,60)) + Rational(-13920,1)*exp(2*pi*I*Rational(10,60)) + Rational(-4900,1)*exp(2*pi*I*Rational(11,60)) + Rational(-4900,1)*exp(2*pi*I*Rational(13,60)) + Rational(-57960,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-17088,1) + Rational(29568,1)*exp(2*pi*I*Rational(1,60)) + Rational(-1792,1)*exp(2*pi*I*Rational(2,60)) + Rational(3584,1)*exp(2*pi*I*Rational(4,60)) + Rational(-63744,1)*exp(2*pi*I*Rational(5,60)) + Rational(3584,1)*exp(2*pi*I*Rational(6,60)) + Rational(-29568,1)*exp(2*pi*I*Rational(7,60)) + Rational(1792,1)*exp(2*pi*I*Rational(8,60)) + Rational(-29568,1)*exp(2*pi*I*Rational(9,60)) + Rational(-13504,1)*exp(2*pi*I*Rational(10,60)) + Rational(-29568,1)*exp(2*pi*I*Rational(11,60)) + Rational(29568,1)*exp(2*pi*I*Rational(13,60)) + Rational(-3584,1)*exp(2*pi*I*Rational(14,60)) + Rational(29568,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-74640,1) + Rational(-57600,1)*exp(2*pi*I*Rational(1,60)) + Rational(-36600,1)*exp(2*pi*I*Rational(2,60)) + Rational(-102000,1)*exp(2*pi*I*Rational(5,60)) + Rational(-57600,1)*exp(2*pi*I*Rational(7,60)) + Rational(36600,1)*exp(2*pi*I*Rational(8,60)) + Rational(57600,1)*exp(2*pi*I*Rational(9,60)) + Rational(74640,1)*exp(2*pi*I*Rational(10,60)) + Rational(57600,1)*exp(2*pi*I*Rational(11,60)) + Rational(57600,1)*exp(2*pi*I*Rational(13,60)) + Rational(146400,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-24000,1) + Rational(-67200,1)*exp(2*pi*I*Rational(1,60)) + Rational(-6400,1)*exp(2*pi*I*Rational(2,60)) + Rational(12800,1)*exp(2*pi*I*Rational(4,60)) + Rational(76800,1)*exp(2*pi*I*Rational(5,60)) + Rational(12800,1)*exp(2*pi*I*Rational(6,60)) + Rational(67200,1)*exp(2*pi*I*Rational(7,60)) + Rational(6400,1)*exp(2*pi*I*Rational(8,60)) + Rational(67200,1)*exp(2*pi*I*Rational(9,60)) + Rational(-11200,1)*exp(2*pi*I*Rational(10,60)) + Rational(67200,1)*exp(2*pi*I*Rational(11,60)) + Rational(-67200,1)*exp(2*pi*I*Rational(13,60)) + Rational(-12800,1)*exp(2*pi*I*Rational(14,60)) + Rational(-67200,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(-144000,1) + Rational(-58520,1)*exp(2*pi*I*Rational(1,60)) + Rational(-27270,1)*exp(2*pi*I*Rational(2,60)) + Rational(-15940,1)*exp(2*pi*I*Rational(5,60)) + Rational(-58520,1)*exp(2*pi*I*Rational(7,60)) + Rational(27270,1)*exp(2*pi*I*Rational(8,60)) + Rational(58520,1)*exp(2*pi*I*Rational(9,60)) + Rational(144000,1)*exp(2*pi*I*Rational(10,60)) + Rational(58520,1)*exp(2*pi*I*Rational(11,60)) + Rational(58520,1)*exp(2*pi*I*Rational(13,60)) + Rational(-26640,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(61760,1) + Rational(94080,1)*exp(2*pi*I*Rational(1,60)) + Rational(28160,1)*exp(2*pi*I*Rational(2,60)) + Rational(-56320,1)*exp(2*pi*I*Rational(4,60)) + Rational(-64320,1)*exp(2*pi*I*Rational(5,60)) + Rational(-56320,1)*exp(2*pi*I*Rational(6,60)) + Rational(-94080,1)*exp(2*pi*I*Rational(7,60)) + Rational(-28160,1)*exp(2*pi*I*Rational(8,60)) + Rational(-94080,1)*exp(2*pi*I*Rational(9,60)) + Rational(5440,1)*exp(2*pi*I*Rational(10,60)) + Rational(-94080,1)*exp(2*pi*I*Rational(11,60)) + Rational(94080,1)*exp(2*pi*I*Rational(13,60)) + Rational(56320,1)*exp(2*pi*I*Rational(14,60)) + Rational(94080,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-41096,1) + Rational(-48224,1)*exp(2*pi*I*Rational(1,60)) + Rational(-58652,1)*exp(2*pi*I*Rational(2,60)) + Rational(-201432,1)*exp(2*pi*I*Rational(5,60)) + Rational(-48224,1)*exp(2*pi*I*Rational(7,60)) + Rational(58652,1)*exp(2*pi*I*Rational(8,60)) + Rational(48224,1)*exp(2*pi*I*Rational(9,60)) + Rational(41096,1)*exp(2*pi*I*Rational(10,60)) + Rational(48224,1)*exp(2*pi*I*Rational(11,60)) + Rational(48224,1)*exp(2*pi*I*Rational(13,60)) + Rational(354640,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(-61760,1) + Rational(-94080,1)*exp(2*pi*I*Rational(1,60)) + Rational(-28160,1)*exp(2*pi*I*Rational(2,60)) + Rational(56320,1)*exp(2*pi*I*Rational(4,60)) + Rational(64320,1)*exp(2*pi*I*Rational(5,60)) + Rational(56320,1)*exp(2*pi*I*Rational(6,60)) + Rational(94080,1)*exp(2*pi*I*Rational(7,60)) + Rational(28160,1)*exp(2*pi*I*Rational(8,60)) + Rational(94080,1)*exp(2*pi*I*Rational(9,60)) + Rational(-5440,1)*exp(2*pi*I*Rational(10,60)) + Rational(94080,1)*exp(2*pi*I*Rational(11,60)) + Rational(-94080,1)*exp(2*pi*I*Rational(13,60)) + Rational(-56320,1)*exp(2*pi*I*Rational(14,60)) + Rational(-94080,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(200640,1) + Rational(-54040,1)*exp(2*pi*I*Rational(1,60)) + Rational(-390,1)*exp(2*pi*I*Rational(2,60)) + Rational(-68900,1)*exp(2*pi*I*Rational(5,60)) + Rational(-54040,1)*exp(2*pi*I*Rational(7,60)) + Rational(390,1)*exp(2*pi*I*Rational(8,60)) + Rational(54040,1)*exp(2*pi*I*Rational(9,60)) + Rational(-200640,1)*exp(2*pi*I*Rational(10,60)) + Rational(54040,1)*exp(2*pi*I*Rational(11,60)) + Rational(54040,1)*exp(2*pi*I*Rational(13,60)) + Rational(83760,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(24000,1) + Rational(67200,1)*exp(2*pi*I*Rational(1,60)) + Rational(6400,1)*exp(2*pi*I*Rational(2,60)) + Rational(-12800,1)*exp(2*pi*I*Rational(4,60)) + Rational(-76800,1)*exp(2*pi*I*Rational(5,60)) + Rational(-12800,1)*exp(2*pi*I*Rational(6,60)) + Rational(-67200,1)*exp(2*pi*I*Rational(7,60)) + Rational(-6400,1)*exp(2*pi*I*Rational(8,60)) + Rational(-67200,1)*exp(2*pi*I*Rational(9,60)) + Rational(11200,1)*exp(2*pi*I*Rational(10,60)) + Rational(-67200,1)*exp(2*pi*I*Rational(11,60)) + Rational(67200,1)*exp(2*pi*I*Rational(13,60)) + Rational(12800,1)*exp(2*pi*I*Rational(14,60)) + Rational(67200,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(109680,1) + Rational(-59520,1)*exp(2*pi*I*Rational(1,60)) + Rational(-25080,1)*exp(2*pi*I*Rational(2,60)) + Rational(-73200,1)*exp(2*pi*I*Rational(5,60)) + Rational(-59520,1)*exp(2*pi*I*Rational(7,60)) + Rational(25080,1)*exp(2*pi*I*Rational(8,60)) + Rational(59520,1)*exp(2*pi*I*Rational(9,60)) + Rational(-109680,1)*exp(2*pi*I*Rational(10,60)) + Rational(59520,1)*exp(2*pi*I*Rational(11,60)) + Rational(59520,1)*exp(2*pi*I*Rational(13,60)) + Rational(86880,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(17088,1) + Rational(-29568,1)*exp(2*pi*I*Rational(1,60)) + Rational(1792,1)*exp(2*pi*I*Rational(2,60)) + Rational(-3584,1)*exp(2*pi*I*Rational(4,60)) + Rational(63744,1)*exp(2*pi*I*Rational(5,60)) + Rational(-3584,1)*exp(2*pi*I*Rational(6,60)) + Rational(29568,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1792,1)*exp(2*pi*I*Rational(8,60)) + Rational(29568,1)*exp(2*pi*I*Rational(9,60)) + Rational(13504,1)*exp(2*pi*I*Rational(10,60)) + Rational(29568,1)*exp(2*pi*I*Rational(11,60)) + Rational(-29568,1)*exp(2*pi*I*Rational(13,60)) + Rational(3584,1)*exp(2*pi*I*Rational(14,60)) + Rational(-29568,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(2880,1) + Rational(3620,1)*exp(2*pi*I*Rational(1,60)) + Rational(3105,1)*exp(2*pi*I*Rational(2,60)) + Rational(31990,1)*exp(2*pi*I*Rational(5,60)) + Rational(3620,1)*exp(2*pi*I*Rational(7,60)) + Rational(-3105,1)*exp(2*pi*I*Rational(8,60)) + Rational(-3620,1)*exp(2*pi*I*Rational(9,60)) + Rational(-2880,1)*exp(2*pi*I*Rational(10,60)) + Rational(-3620,1)*exp(2*pi*I*Rational(11,60)) + Rational(-3620,1)*exp(2*pi*I*Rational(13,60)) + Rational(-60360,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(960,1) + Rational(5760,1)*exp(2*pi*I*Rational(1,60)) + Rational(-18720,1)*exp(2*pi*I*Rational(5,60)) + Rational(-5760,1)*exp(2*pi*I*Rational(7,60)) + Rational(-5760,1)*exp(2*pi*I*Rational(9,60)) + Rational(960,1)*exp(2*pi*I*Rational(10,60)) + Rational(-5760,1)*exp(2*pi*I*Rational(11,60)) + Rational(5760,1)*exp(2*pi*I*Rational(13,60)) + Rational(5760,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-9260,1) + Rational(3280,1)*exp(2*pi*I*Rational(1,60)) + Rational(-1850,1)*exp(2*pi*I*Rational(2,60)) + Rational(1660,1)*exp(2*pi*I*Rational(5,60)) + Rational(3280,1)*exp(2*pi*I*Rational(7,60)) + Rational(1850,1)*exp(2*pi*I*Rational(8,60)) + Rational(-3280,1)*exp(2*pi*I*Rational(9,60)) + Rational(9260,1)*exp(2*pi*I*Rational(10,60)) + Rational(-3280,1)*exp(2*pi*I*Rational(11,60)) + Rational(-3280,1)*exp(2*pi*I*Rational(13,60)) + Rational(-40,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                },
+                                {'e': (Rational(-2400,1)*exp(2*pi*I*Rational(1,12))), 'm': 9},
+                                {
+                                    'e': (Rational(-288,1) + Rational(-268,1)*exp(2*pi*I*Rational(1,60)) + Rational(-411,1)*exp(2*pi*I*Rational(2,60)) + Rational(-34,1)*exp(2*pi*I*Rational(5,60)) + Rational(-268,1)*exp(2*pi*I*Rational(7,60)) + Rational(411,1)*exp(2*pi*I*Rational(8,60)) + Rational(268,1)*exp(2*pi*I*Rational(9,60)) + Rational(288,1)*exp(2*pi*I*Rational(10,60)) + Rational(268,1)*exp(2*pi*I*Rational(11,60)) + Rational(268,1)*exp(2*pi*I*Rational(13,60)) + Rational(-200,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 10
+                                }
+                            ],
+                            'mu': 4
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-225,1) + Rational(-51,1)*exp(2*pi*I*Rational(2,60)) + Rational(-51,1)*exp(2*pi*I*Rational(4,60)) + Rational(734,1)*exp(2*pi*I*Rational(5,60)) + Rational(-51,1)*exp(2*pi*I*Rational(6,60)) + Rational(248,1)*exp(2*pi*I*Rational(7,60)) + Rational(51,1)*exp(2*pi*I*Rational(8,60)) + Rational(138,1)*exp(2*pi*I*Rational(10,60)) + Rational(-248,1)*exp(2*pi*I*Rational(13,60)) + Rational(51,1)*exp(2*pi*I*Rational(14,60)) + Rational(-734,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -10
+                                },
+                                {'e': (Rational(1600,1)*exp(2*pi*I*Rational(1,12))), 'm': -9},
+                                {
+                                    'e': (Rational(-3470,1) + Rational(-370,1)*exp(2*pi*I*Rational(2,60)) + Rational(-370,1)*exp(2*pi*I*Rational(4,60)) + Rational(7180,1)*exp(2*pi*I*Rational(5,60)) + Rational(-370,1)*exp(2*pi*I*Rational(6,60)) + Rational(1800,1)*exp(2*pi*I*Rational(7,60)) + Rational(370,1)*exp(2*pi*I*Rational(8,60)) + Rational(1920,1)*exp(2*pi*I*Rational(10,60)) + Rational(-1800,1)*exp(2*pi*I*Rational(13,60)) + Rational(370,1)*exp(2*pi*I*Rational(14,60)) + Rational(-7180,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(7680,1) + Rational(-3840,1)*exp(2*pi*I*Rational(1,60)) + Rational(1920,1)*exp(2*pi*I*Rational(5,60)) + Rational(3840,1)*exp(2*pi*I*Rational(7,60)) + Rational(3840,1)*exp(2*pi*I*Rational(9,60)) + Rational(-4800,1)*exp(2*pi*I*Rational(10,60)) + Rational(3840,1)*exp(2*pi*I*Rational(11,60)) + Rational(-3840,1)*exp(2*pi*I*Rational(13,60)) + Rational(6720,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(14035,1) + Rational(-5015,1)*exp(2*pi*I*Rational(2,60)) + Rational(-5015,1)*exp(2*pi*I*Rational(4,60)) + Rational(-25610,1)*exp(2*pi*I*Rational(5,60)) + Rational(-5015,1)*exp(2*pi*I*Rational(6,60)) + Rational(-32680,1)*exp(2*pi*I*Rational(7,60)) + Rational(5015,1)*exp(2*pi*I*Rational(8,60)) + Rational(-4510,1)*exp(2*pi*I*Rational(10,60)) + Rational(32680,1)*exp(2*pi*I*Rational(13,60)) + Rational(5015,1)*exp(2*pi*I*Rational(14,60)) + Rational(25610,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-116992,1) + Rational(19712,1)*exp(2*pi*I*Rational(1,60)) + Rational(-8960,1)*exp(2*pi*I*Rational(2,60)) + Rational(-5376,1)*exp(2*pi*I*Rational(4,60)) + Rational(-32640,1)*exp(2*pi*I*Rational(5,60)) + Rational(-5376,1)*exp(2*pi*I*Rational(6,60)) + Rational(8960,1)*exp(2*pi*I*Rational(8,60)) + Rational(-19712,1)*exp(2*pi*I*Rational(9,60)) + Rational(47680,1)*exp(2*pi*I*Rational(10,60)) + Rational(-19712,1)*exp(2*pi*I*Rational(11,60)) + Rational(5376,1)*exp(2*pi*I*Rational(14,60)) + Rational(9856,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(76440,1) + Rational(-7320,1)*exp(2*pi*I*Rational(2,60)) + Rational(-7320,1)*exp(2*pi*I*Rational(4,60)) + Rational(-91440,1)*exp(2*pi*I*Rational(5,60)) + Rational(-7320,1)*exp(2*pi*I*Rational(6,60)) + Rational(-65760,1)*exp(2*pi*I*Rational(7,60)) + Rational(7320,1)*exp(2*pi*I*Rational(8,60)) + Rational(-34560,1)*exp(2*pi*I*Rational(10,60)) + Rational(65760,1)*exp(2*pi*I*Rational(13,60)) + Rational(7320,1)*exp(2*pi*I*Rational(14,60)) + Rational(91440,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(108800,1) + Rational(-44800,1)*exp(2*pi*I*Rational(1,60)) + Rational(19200,1)*exp(2*pi*I*Rational(2,60)) + Rational(32000,1)*exp(2*pi*I*Rational(4,60)) + Rational(22400,1)*exp(2*pi*I*Rational(5,60)) + Rational(32000,1)*exp(2*pi*I*Rational(6,60)) + Rational(44800,1)*exp(2*pi*I*Rational(7,60)) + Rational(-19200,1)*exp(2*pi*I*Rational(8,60)) + Rational(44800,1)*exp(2*pi*I*Rational(9,60)) + Rational(-81600,1)*exp(2*pi*I*Rational(10,60)) + Rational(44800,1)*exp(2*pi*I*Rational(11,60)) + Rational(-44800,1)*exp(2*pi*I*Rational(13,60)) + Rational(-32000,1)*exp(2*pi*I*Rational(14,60)) + Rational(-16000,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(77390,1) + Rational(27850,1)*exp(2*pi*I*Rational(2,60)) + Rational(27850,1)*exp(2*pi*I*Rational(4,60)) + Rational(184540,1)*exp(2*pi*I*Rational(5,60)) + Rational(27850,1)*exp(2*pi*I*Rational(6,60)) + Rational(113840,1)*exp(2*pi*I*Rational(7,60)) + Rational(-27850,1)*exp(2*pi*I*Rational(8,60)) + Rational(-52620,1)*exp(2*pi*I*Rational(10,60)) + Rational(-113840,1)*exp(2*pi*I*Rational(13,60)) + Rational(-27850,1)*exp(2*pi*I*Rational(14,60)) + Rational(-184540,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(184320,1) + Rational(62720,1)*exp(2*pi*I*Rational(1,60)) + Rational(140800,1)*exp(2*pi*I*Rational(2,60)) + Rational(84480,1)*exp(2*pi*I*Rational(4,60)) + Rational(-11520,1)*exp(2*pi*I*Rational(5,60)) + Rational(84480,1)*exp(2*pi*I*Rational(6,60)) + Rational(-140800,1)*exp(2*pi*I*Rational(8,60)) + Rational(-62720,1)*exp(2*pi*I*Rational(9,60)) + Rational(-128960,1)*exp(2*pi*I*Rational(10,60)) + Rational(-62720,1)*exp(2*pi*I*Rational(11,60)) + Rational(-84480,1)*exp(2*pi*I*Rational(14,60)) + Rational(31360,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(126060,1) + Rational(3476,1)*exp(2*pi*I*Rational(2,60)) + Rational(3476,1)*exp(2*pi*I*Rational(4,60)) + Rational(131208,1)*exp(2*pi*I*Rational(5,60)) + Rational(3476,1)*exp(2*pi*I*Rational(6,60)) + Rational(-186384,1)*exp(2*pi*I*Rational(7,60)) + Rational(-3476,1)*exp(2*pi*I*Rational(8,60)) + Rational(-64768,1)*exp(2*pi*I*Rational(10,60)) + Rational(186384,1)*exp(2*pi*I*Rational(13,60)) + Rational(-3476,1)*exp(2*pi*I*Rational(14,60)) + Rational(-131208,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(128000,1) + Rational(-62720,1)*exp(2*pi*I*Rational(1,60)) + Rational(84480,1)*exp(2*pi*I*Rational(2,60)) + Rational(140800,1)*exp(2*pi*I*Rational(4,60)) + Rational(31360,1)*exp(2*pi*I*Rational(5,60)) + Rational(140800,1)*exp(2*pi*I*Rational(6,60)) + Rational(62720,1)*exp(2*pi*I*Rational(7,60)) + Rational(-84480,1)*exp(2*pi*I*Rational(8,60)) + Rational(62720,1)*exp(2*pi*I*Rational(9,60)) + Rational(-139840,1)*exp(2*pi*I*Rational(10,60)) + Rational(62720,1)*exp(2*pi*I*Rational(11,60)) + Rational(-62720,1)*exp(2*pi*I*Rational(13,60)) + Rational(-140800,1)*exp(2*pi*I*Rational(14,60)) + Rational(-51200,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-143410,1) + Rational(18890,1)*exp(2*pi*I*Rational(2,60)) + Rational(18890,1)*exp(2*pi*I*Rational(4,60)) + Rational(237500,1)*exp(2*pi*I*Rational(5,60)) + Rational(18890,1)*exp(2*pi*I*Rational(6,60)) + Rational(109360,1)*exp(2*pi*I*Rational(7,60)) + Rational(-18890,1)*exp(2*pi*I*Rational(8,60)) + Rational(62260,1)*exp(2*pi*I*Rational(10,60)) + Rational(-109360,1)*exp(2*pi*I*Rational(13,60)) + Rational(-18890,1)*exp(2*pi*I*Rational(14,60)) + Rational(-237500,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(121600,1) + Rational(44800,1)*exp(2*pi*I*Rational(1,60)) + Rational(32000,1)*exp(2*pi*I*Rational(2,60)) + Rational(19200,1)*exp(2*pi*I*Rational(4,60)) + Rational(-28800,1)*exp(2*pi*I*Rational(5,60)) + Rational(19200,1)*exp(2*pi*I*Rational(6,60)) + Rational(-32000,1)*exp(2*pi*I*Rational(8,60)) + Rational(-44800,1)*exp(2*pi*I*Rational(9,60)) + Rational(-59200,1)*exp(2*pi*I*Rational(10,60)) + Rational(-44800,1)*exp(2*pi*I*Rational(11,60)) + Rational(-19200,1)*exp(2*pi*I*Rational(14,60)) + Rational(22400,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-42600,1) + Rational(-11160,1)*exp(2*pi*I*Rational(2,60)) + Rational(-11160,1)*exp(2*pi*I*Rational(4,60)) + Rational(-120240,1)*exp(2*pi*I*Rational(5,60)) + Rational(-11160,1)*exp(2*pi*I*Rational(6,60)) + Rational(-63840,1)*exp(2*pi*I*Rational(7,60)) + Rational(11160,1)*exp(2*pi*I*Rational(8,60)) + Rational(26880,1)*exp(2*pi*I*Rational(10,60)) + Rational(63840,1)*exp(2*pi*I*Rational(13,60)) + Rational(11160,1)*exp(2*pi*I*Rational(14,60)) + Rational(120240,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-113408,1) + Rational(-19712,1)*exp(2*pi*I*Rational(1,60)) + Rational(-5376,1)*exp(2*pi*I*Rational(2,60)) + Rational(-8960,1)*exp(2*pi*I*Rational(4,60)) + Rational(9856,1)*exp(2*pi*I*Rational(5,60)) + Rational(-8960,1)*exp(2*pi*I*Rational(6,60)) + Rational(19712,1)*exp(2*pi*I*Rational(7,60)) + Rational(5376,1)*exp(2*pi*I*Rational(8,60)) + Rational(19712,1)*exp(2*pi*I*Rational(9,60)) + Rational(74688,1)*exp(2*pi*I*Rational(10,60)) + Rational(19712,1)*exp(2*pi*I*Rational(11,60)) + Rational(-19712,1)*exp(2*pi*I*Rational(13,60)) + Rational(8960,1)*exp(2*pi*I*Rational(14,60)) + Rational(12928,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(18835,1) + Rational(-2455,1)*exp(2*pi*I*Rational(2,60)) + Rational(-2455,1)*exp(2*pi*I*Rational(4,60)) + Rational(-26170,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2455,1)*exp(2*pi*I*Rational(6,60)) + Rational(-31400,1)*exp(2*pi*I*Rational(7,60)) + Rational(2455,1)*exp(2*pi*I*Rational(8,60)) + Rational(-8190,1)*exp(2*pi*I*Rational(10,60)) + Rational(31400,1)*exp(2*pi*I*Rational(13,60)) + Rational(2455,1)*exp(2*pi*I*Rational(14,60)) + Rational(26170,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(7680,1) + Rational(3840,1)*exp(2*pi*I*Rational(1,60)) + Rational(-10560,1)*exp(2*pi*I*Rational(5,60)) + Rational(-3840,1)*exp(2*pi*I*Rational(9,60)) + Rational(-2880,1)*exp(2*pi*I*Rational(10,60)) + Rational(-3840,1)*exp(2*pi*I*Rational(11,60)) + Rational(1920,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(4850,1) + Rational(1550,1)*exp(2*pi*I*Rational(2,60)) + Rational(1550,1)*exp(2*pi*I*Rational(4,60)) + Rational(8780,1)*exp(2*pi*I*Rational(5,60)) + Rational(1550,1)*exp(2*pi*I*Rational(6,60)) + Rational(840,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1550,1)*exp(2*pi*I*Rational(8,60)) + Rational(-3200,1)*exp(2*pi*I*Rational(10,60)) + Rational(-840,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1550,1)*exp(2*pi*I*Rational(14,60)) + Rational(-8780,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                },
+                                {'e': (Rational(-1600,1)*exp(2*pi*I*Rational(1,4))), 'm': 9},
+                                {
+                                    'e': (Rational(95,1) + Rational(205,1)*exp(2*pi*I*Rational(2,60)) + Rational(205,1)*exp(2*pi*I*Rational(4,60)) + Rational(718,1)*exp(2*pi*I*Rational(5,60)) + Rational(205,1)*exp(2*pi*I*Rational(6,60)) + Rational(376,1)*exp(2*pi*I*Rational(7,60)) + Rational(-205,1)*exp(2*pi*I*Rational(8,60)) + Rational(-150,1)*exp(2*pi*I*Rational(10,60)) + Rational(-376,1)*exp(2*pi*I*Rational(13,60)) + Rational(-205,1)*exp(2*pi*I*Rational(14,60)) + Rational(-718,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 10
+                                }
+                            ],
+                            'mu': 5
+                        }
+                    ]
+                },
+                {
+                    'J': 10,
+                    'corepresentation': 'H',
+                    'dim': 5,
+                    'from': {'irrep': 'Hg', 'kappa': 2},
+                    'kappa': 2,
+                    'vectors': [
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(523672837136,1) + Rational(270302421822,1)*exp(2*pi*I*Rational(1,60)) + Rational(204659012438,1)*exp(2*pi*I*Rational(2,60)) + Rational(-409318024876,1)*exp(2*pi*I*Rational(4,60)) + Rational(243451604385,1)*exp(2*pi*I*Rational(5,60)) + Rational(-409318024876,1)*exp(2*pi*I*Rational(6,60)) + Rational(-270302421822,1)*exp(2*pi*I*Rational(7,60)) + Rational(-204659012438,1)*exp(2*pi*I*Rational(8,60)) + Rational(-270302421822,1)*exp(2*pi*I*Rational(9,60)) + Rational(114354812260,1)*exp(2*pi*I*Rational(10,60)) + Rational(-270302421822,1)*exp(2*pi*I*Rational(11,60)) + Rational(270302421822,1)*exp(2*pi*I*Rational(13,60)) + Rational(409318024876,1)*exp(2*pi*I*Rational(14,60)) + Rational(270302421822,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -10
+                                },
+                                {
+                                    'e': (Rational(1030165243080,1) + Rational(668948955040,1)*exp(2*pi*I*Rational(1,60)) + Rational(247668200600,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1388580608560,1)*exp(2*pi*I*Rational(4,60)) + Rational(746846793660,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1388580608560,1)*exp(2*pi*I*Rational(6,60)) + Rational(-1364548688480,1)*exp(2*pi*I*Rational(7,60)) + Rational(-247668200600,1)*exp(2*pi*I*Rational(8,60)) + Rational(-668948955040,1)*exp(2*pi*I*Rational(9,60)) + Rational(-772791812200,1)*exp(2*pi*I*Rational(10,60)) + Rational(-668948955040,1)*exp(2*pi*I*Rational(11,60)) + Rational(1364548688480,1)*exp(2*pi*I*Rational(13,60)) + Rational(1388580608560,1)*exp(2*pi*I*Rational(14,60)) + Rational(421041592360,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(3416343130592,1) + Rational(-46582699008,1)*exp(2*pi*I*Rational(1,60)) + Rational(1296612666128,1)*exp(2*pi*I*Rational(2,60)) + Rational(-2593225332256,1)*exp(2*pi*I*Rational(4,60)) + Rational(2450247487674,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2593225332256,1)*exp(2*pi*I*Rational(6,60)) + Rational(46582699008,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1296612666128,1)*exp(2*pi*I*Rational(8,60)) + Rational(46582699008,1)*exp(2*pi*I*Rational(9,60)) + Rational(823117798336,1)*exp(2*pi*I*Rational(10,60)) + Rational(46582699008,1)*exp(2*pi*I*Rational(11,60)) + Rational(-46582699008,1)*exp(2*pi*I*Rational(13,60)) + Rational(2593225332256,1)*exp(2*pi*I*Rational(14,60)) + Rational(-46582699008,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(-9370278433656,1) + Rational(-13983149187168,1)*exp(2*pi*I*Rational(1,60)) + Rational(-8862061330344,1)*exp(2*pi*I*Rational(2,60)) + Rational(11454910240848,1)*exp(2*pi*I*Rational(4,60)) + Rational(-7344928723164,1)*exp(2*pi*I*Rational(5,60)) + Rational(11454910240848,1)*exp(2*pi*I*Rational(6,60)) + Rational(9155591566752,1)*exp(2*pi*I*Rational(7,60)) + Rational(8862061330344,1)*exp(2*pi*I*Rational(8,60)) + Rational(13983149187168,1)*exp(2*pi*I*Rational(9,60)) + Rational(-498661849128,1)*exp(2*pi*I*Rational(10,60)) + Rational(13983149187168,1)*exp(2*pi*I*Rational(11,60)) + Rational(-9155591566752,1)*exp(2*pi*I*Rational(13,60)) + Rational(-11454910240848,1)*exp(2*pi*I*Rational(14,60)) + Rational(-12889938642600,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-28725723617360,1) + Rational(-9048439815642,1)*exp(2*pi*I*Rational(1,60)) + Rational(-11424005134510,1)*exp(2*pi*I*Rational(2,60)) + Rational(22848010269020,1)*exp(2*pi*I*Rational(4,60)) + Rational(14455314729261,1)*exp(2*pi*I*Rational(5,60)) + Rational(22848010269020,1)*exp(2*pi*I*Rational(6,60)) + Rational(9048439815642,1)*exp(2*pi*I*Rational(7,60)) + Rational(11424005134510,1)*exp(2*pi*I*Rational(8,60)) + Rational(9048439815642,1)*exp(2*pi*I*Rational(9,60)) + Rational(-5877713348340,1)*exp(2*pi*I*Rational(10,60)) + Rational(9048439815642,1)*exp(2*pi*I*Rational(11,60)) + Rational(-9048439815642,1)*exp(2*pi*I*Rational(13,60)) + Rational(-22848010269020,1)*exp(2*pi*I*Rational(14,60)) + Rational(-9048439815642,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(40457062998944,1) + Rational(-14961691721408,1)*exp(2*pi*I*Rational(1,60)) + Rational(-6127470450080,1)*exp(2*pi*I*Rational(2,60)) + Rational(-21801415497920,1)*exp(2*pi*I*Rational(4,60)) + Rational(-16551815846352,1)*exp(2*pi*I*Rational(5,60)) + Rational(-21801415497920,1)*exp(2*pi*I*Rational(6,60)) + Rational(-2202943940288,1)*exp(2*pi*I*Rational(7,60)) + Rational(6127470450080,1)*exp(2*pi*I*Rational(8,60)) + Rational(14961691721408,1)*exp(2*pi*I*Rational(9,60)) + Rational(-6927188902176,1)*exp(2*pi*I*Rational(10,60)) + Rational(14961691721408,1)*exp(2*pi*I*Rational(11,60)) + Rational(2202943940288,1)*exp(2*pi*I*Rational(13,60)) + Rational(21801415497920,1)*exp(2*pi*I*Rational(14,60)) + Rational(-962704288544,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-75950500511424,1) + Rational(-17570754929664,1)*exp(2*pi*I*Rational(1,60)) + Rational(-25433071456416,1)*exp(2*pi*I*Rational(2,60)) + Rational(50866142912832,1)*exp(2*pi*I*Rational(4,60)) + Rational(1408289678712,1)*exp(2*pi*I*Rational(5,60)) + Rational(50866142912832,1)*exp(2*pi*I*Rational(6,60)) + Rational(17570754929664,1)*exp(2*pi*I*Rational(7,60)) + Rational(25433071456416,1)*exp(2*pi*I*Rational(8,60)) + Rational(17570754929664,1)*exp(2*pi*I*Rational(9,60)) + Rational(-25084357598592,1)*exp(2*pi*I*Rational(10,60)) + Rational(17570754929664,1)*exp(2*pi*I*Rational(11,60)) + Rational(-17570754929664,1)*exp(2*pi*I*Rational(13,60)) + Rational(-50866142912832,1)*exp(2*pi*I*Rational(14,60)) + Rational(-17570754929664,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-49758271962080,1) + Rational(-77027838472640,1)*exp(2*pi*I*Rational(1,60)) + Rational(-45227501120800,1)*exp(2*pi*I*Rational(2,60)) + Rational(43781327965760,1)*exp(2*pi*I*Rational(4,60)) + Rational(-43037202071280,1)*exp(2*pi*I*Rational(5,60)) + Rational(43781327965760,1)*exp(2*pi*I*Rational(6,60)) + Rational(59687729727040,1)*exp(2*pi*I*Rational(7,60)) + Rational(45227501120800,1)*exp(2*pi*I*Rational(8,60)) + Rational(77027838472640,1)*exp(2*pi*I*Rational(9,60)) + Rational(-27935140778400,1)*exp(2*pi*I*Rational(10,60)) + Rational(77027838472640,1)*exp(2*pi*I*Rational(11,60)) + Rational(-59687729727040,1)*exp(2*pi*I*Rational(13,60)) + Rational(-43781327965760,1)*exp(2*pi*I*Rational(14,60)) + Rational(-60755825923040,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(75168028492960,1) + Rational(-16893143464548,1)*exp(2*pi*I*Rational(1,60)) + Rational(17219477472860,1)*exp(2*pi*I*Rational(2,60)) + Rational(-34438954945720,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1039306814286,1)*exp(2*pi*I*Rational(5,60)) + Rational(-34438954945720,1)*exp(2*pi*I*Rational(6,60)) + Rational(16893143464548,1)*exp(2*pi*I*Rational(7,60)) + Rational(-17219477472860,1)*exp(2*pi*I*Rational(8,60)) + Rational(16893143464548,1)*exp(2*pi*I*Rational(9,60)) + Rational(40729073547240,1)*exp(2*pi*I*Rational(10,60)) + Rational(16893143464548,1)*exp(2*pi*I*Rational(11,60)) + Rational(-16893143464548,1)*exp(2*pi*I*Rational(13,60)) + Rational(34438954945720,1)*exp(2*pi*I*Rational(14,60)) + Rational(-16893143464548,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-11039546300432,1) + Rational(-34563054000384,1)*exp(2*pi*I*Rational(1,60)) + Rational(62526598111952,1)*exp(2*pi*I*Rational(2,60)) + Rational(-23114404971424,1)*exp(2*pi*I*Rational(4,60)) + Rational(-14337026737592,1)*exp(2*pi*I*Rational(5,60)) + Rational(-23114404971424,1)*exp(2*pi*I*Rational(6,60)) + Rational(34721541593856,1)*exp(2*pi*I*Rational(7,60)) + Rational(-62526598111952,1)*exp(2*pi*I*Rational(8,60)) + Rational(34563054000384,1)*exp(2*pi*I*Rational(9,60)) + Rational(21986627951184,1)*exp(2*pi*I*Rational(10,60)) + Rational(34563054000384,1)*exp(2*pi*I*Rational(11,60)) + Rational(-34721541593856,1)*exp(2*pi*I*Rational(13,60)) + Rational(23114404971424,1)*exp(2*pi*I*Rational(14,60)) + Rational(-14000817618320,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {'e': (Rational(247783929998748,1)*exp(2*pi*I*Rational(1,12))), 'm': 0},
+                                {
+                                    'e': (Rational(45101032922608,1) + Rational(-34721541593856,1)*exp(2*pi*I*Rational(1,60)) + Rational(-39412193140528,1)*exp(2*pi*I*Rational(2,60)) + Rational(-23114404971424,1)*exp(2*pi*I*Rational(4,60)) + Rational(6225209644472,1)*exp(2*pi*I*Rational(5,60)) + Rational(-23114404971424,1)*exp(2*pi*I*Rational(6,60)) + Rational(34563054000384,1)*exp(2*pi*I*Rational(7,60)) + Rational(39412193140528,1)*exp(2*pi*I*Rational(8,60)) + Rational(34721541593856,1)*exp(2*pi*I*Rational(9,60)) + Rational(-34153951271856,1)*exp(2*pi*I*Rational(10,60)) + Rational(34721541593856,1)*exp(2*pi*I*Rational(11,60)) + Rational(-34563054000384,1)*exp(2*pi*I*Rational(13,60)) + Rational(23114404971424,1)*exp(2*pi*I*Rational(14,60)) + Rational(-55283777975920,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(238203656493920,1) + Rational(116409881792412,1)*exp(2*pi*I*Rational(1,60)) + Rational(108562562345380,1)*exp(2*pi*I*Rational(2,60)) + Rational(-217125124690760,1)*exp(2*pi*I*Rational(4,60)) + Rational(70640071936434,1)*exp(2*pi*I*Rational(5,60)) + Rational(-217125124690760,1)*exp(2*pi*I*Rational(6,60)) + Rational(-116409881792412,1)*exp(2*pi*I*Rational(7,60)) + Rational(-108562562345380,1)*exp(2*pi*I*Rational(8,60)) + Rational(-116409881792412,1)*exp(2*pi*I*Rational(9,60)) + Rational(21078531803160,1)*exp(2*pi*I*Rational(10,60)) + Rational(-116409881792412,1)*exp(2*pi*I*Rational(11,60)) + Rational(116409881792412,1)*exp(2*pi*I*Rational(13,60)) + Rational(217125124690760,1)*exp(2*pi*I*Rational(14,60)) + Rational(116409881792412,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-71716468744160,1) + Rational(-59687729727040,1)*exp(2*pi*I*Rational(1,60)) + Rational(1446173155040,1)*exp(2*pi*I*Rational(2,60)) + Rational(43781327965760,1)*exp(2*pi*I*Rational(4,60)) + Rational(-26765189521680,1)*exp(2*pi*I*Rational(5,60)) + Rational(43781327965760,1)*exp(2*pi*I*Rational(6,60)) + Rational(77027838472640,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1446173155040,1)*exp(2*pi*I*Rational(8,60)) + Rational(59687729727040,1)*exp(2*pi*I*Rational(9,60)) + Rational(-5976943996320,1)*exp(2*pi*I*Rational(10,60)) + Rational(59687729727040,1)*exp(2*pi*I*Rational(11,60)) + Rational(-77027838472640,1)*exp(2*pi*I*Rational(13,60)) + Rational(-43781327965760,1)*exp(2*pi*I*Rational(14,60)) + Rational(-75959742276640,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-51118237352256,1) + Rational(-26946565161984,1)*exp(2*pi*I*Rational(1,60)) + Rational(-26289757794144,1)*exp(2*pi*I*Rational(2,60)) + Rational(52579515588288,1)*exp(2*pi*I*Rational(4,60)) + Rational(-9687790080648,1)*exp(2*pi*I*Rational(5,60)) + Rational(52579515588288,1)*exp(2*pi*I*Rational(6,60)) + Rational(26946565161984,1)*exp(2*pi*I*Rational(7,60)) + Rational(26289757794144,1)*exp(2*pi*I*Rational(8,60)) + Rational(26946565161984,1)*exp(2*pi*I*Rational(9,60)) + Rational(1461278236032,1)*exp(2*pi*I*Rational(10,60)) + Rational(26946565161984,1)*exp(2*pi*I*Rational(11,60)) + Rational(-26946565161984,1)*exp(2*pi*I*Rational(13,60)) + Rational(-52579515588288,1)*exp(2*pi*I*Rational(14,60)) + Rational(-26946565161984,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(14874226595744,1) + Rational(2202943940288,1)*exp(2*pi*I*Rational(1,60)) + Rational(27928885948000,1)*exp(2*pi*I*Rational(2,60)) + Rational(-21801415497920,1)*exp(2*pi*I*Rational(4,60)) + Rational(-2552828413488,1)*exp(2*pi*I*Rational(5,60)) + Rational(-21801415497920,1)*exp(2*pi*I*Rational(6,60)) + Rational(14961691721408,1)*exp(2*pi*I*Rational(7,60)) + Rational(-27928885948000,1)*exp(2*pi*I*Rational(8,60)) + Rational(-2202943940288,1)*exp(2*pi*I*Rational(9,60)) + Rational(18655647501024,1)*exp(2*pi*I*Rational(10,60)) + Rational(-2202943940288,1)*exp(2*pi*I*Rational(11,60)) + Rational(-14961691721408,1)*exp(2*pi*I*Rational(13,60)) + Rational(21801415497920,1)*exp(2*pi*I*Rational(14,60)) + Rational(-11796043492576,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-30462232934320,1) + Rational(-12345859715802,1)*exp(2*pi*I*Rational(1,60)) + Rational(-12206175125330,1)*exp(2*pi*I*Rational(2,60)) + Rational(24412350250660,1)*exp(2*pi*I*Rational(4,60)) + Rational(12868616340141,1)*exp(2*pi*I*Rational(5,60)) + Rational(24412350250660,1)*exp(2*pi*I*Rational(6,60)) + Rational(12345859715802,1)*exp(2*pi*I*Rational(7,60)) + Rational(12206175125330,1)*exp(2*pi*I*Rational(8,60)) + Rational(12345859715802,1)*exp(2*pi*I*Rational(9,60)) + Rational(-6049882683660,1)*exp(2*pi*I*Rational(10,60)) + Rational(12345859715802,1)*exp(2*pi*I*Rational(11,60)) + Rational(-12345859715802,1)*exp(2*pi*I*Rational(13,60)) + Rational(-24412350250660,1)*exp(2*pi*I*Rational(14,60)) + Rational(-12345859715802,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(-11953572089976,1) + Rational(-9155591566752,1)*exp(2*pi*I*Rational(1,60)) + Rational(-2592848910504,1)*exp(2*pi*I*Rational(2,60)) + Rational(11454910240848,1)*exp(2*pi*I*Rational(4,60)) + Rational(-6251718178596,1)*exp(2*pi*I*Rational(5,60)) + Rational(11454910240848,1)*exp(2*pi*I*Rational(6,60)) + Rational(13983149187168,1)*exp(2*pi*I*Rational(7,60)) + Rational(2592848910504,1)*exp(2*pi*I*Rational(8,60)) + Rational(9155591566752,1)*exp(2*pi*I*Rational(9,60)) + Rational(2084631807192,1)*exp(2*pi*I*Rational(10,60)) + Rational(9155591566752,1)*exp(2*pi*I*Rational(11,60)) + Rational(-13983149187168,1)*exp(2*pi*I*Rational(13,60)) + Rational(-11454910240848,1)*exp(2*pi*I*Rational(14,60)) + Rational(-10248802111320,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(4058288508448,1) + Rational(2665248586752,1)*exp(2*pi*I*Rational(1,60)) + Rational(1745906701552,1)*exp(2*pi*I*Rational(2,60)) + Rational(-3491813403104,1)*exp(2*pi*I*Rational(4,60)) + Rational(4662020717754,1)*exp(2*pi*I*Rational(5,60)) + Rational(-3491813403104,1)*exp(2*pi*I*Rational(6,60)) + Rational(-2665248586752,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1745906701552,1)*exp(2*pi*I*Rational(8,60)) + Rational(-2665248586752,1)*exp(2*pi*I*Rational(9,60)) + Rational(566475105344,1)*exp(2*pi*I*Rational(10,60)) + Rational(-2665248586752,1)*exp(2*pi*I*Rational(11,60)) + Rational(2665248586752,1)*exp(2*pi*I*Rational(13,60)) + Rational(3491813403104,1)*exp(2*pi*I*Rational(14,60)) + Rational(2665248586752,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(615788796360,1) + Rational(1364548688480,1)*exp(2*pi*I*Rational(1,60)) + Rational(1140912407960,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1388580608560,1)*exp(2*pi*I*Rational(4,60)) + Rational(498939430980,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1388580608560,1)*exp(2*pi*I*Rational(6,60)) + Rational(-668948955040,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1140912407960,1)*exp(2*pi*I*Rational(8,60)) + Rational(-1364548688480,1)*exp(2*pi*I*Rational(9,60)) + Rational(-358415365480,1)*exp(2*pi*I*Rational(10,60)) + Rational(-1364548688480,1)*exp(2*pi*I*Rational(11,60)) + Rational(668948955040,1)*exp(2*pi*I*Rational(13,60)) + Rational(1388580608560,1)*exp(2*pi*I*Rational(14,60)) + Rational(1612456051160,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 9
+                                },
+                                {
+                                    'e': (Rational(473126097904,1) + Rational(36060083262,1)*exp(2*pi*I*Rational(1,60)) + Rational(195936515242,1)*exp(2*pi*I*Rational(2,60)) + Rational(-391873030484,1)*exp(2*pi*I*Rational(4,60)) + Rational(136645243425,1)*exp(2*pi*I*Rational(5,60)) + Rational(-391873030484,1)*exp(2*pi*I*Rational(6,60)) + Rational(-36060083262,1)*exp(2*pi*I*Rational(7,60)) + Rational(-195936515242,1)*exp(2*pi*I*Rational(8,60)) + Rational(-36060083262,1)*exp(2*pi*I*Rational(9,60)) + Rational(81253067420,1)*exp(2*pi*I*Rational(10,60)) + Rational(-36060083262,1)*exp(2*pi*I*Rational(11,60)) + Rational(36060083262,1)*exp(2*pi*I*Rational(13,60)) + Rational(391873030484,1)*exp(2*pi*I*Rational(14,60)) + Rational(36060083262,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 10
+                                }
+                            ],
+                            'mu': 1
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(-6566542194,1) + Rational(-41830675008,1)*exp(2*pi*I*Rational(1,60)) + Rational(-6566542194,1)*exp(2*pi*I*Rational(2,60)) + Rational(6566542194,1)*exp(2*pi*I*Rational(4,60)) + Rational(29209715637,1)*exp(2*pi*I*Rational(5,60)) + Rational(6566542194,1)*exp(2*pi*I*Rational(6,60)) + Rational(20915337504,1)*exp(2*pi*I*Rational(7,60)) + Rational(6566542194,1)*exp(2*pi*I*Rational(8,60)) + Rational(41830675008,1)*exp(2*pi*I*Rational(9,60)) + Rational(4570049172,1)*exp(2*pi*I*Rational(10,60)) + Rational(41830675008,1)*exp(2*pi*I*Rational(11,60)) + Rational(-20915337504,1)*exp(2*pi*I*Rational(13,60)) + Rational(-6566542194,1)*exp(2*pi*I*Rational(14,60)) + Rational(-12620959371,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -10
+                                },
+                                {
+                                    'e': (Rational(14194406400,1) + Rational(-25701196800,1)*exp(2*pi*I*Rational(2,60)) + Rational(-25701196800,1)*exp(2*pi*I*Rational(4,60)) + Rational(-34497571500,1)*exp(2*pi*I*Rational(5,60)) + Rational(-25701196800,1)*exp(2*pi*I*Rational(6,60)) + Rational(-48518608800,1)*exp(2*pi*I*Rational(7,60)) + Rational(25701196800,1)*exp(2*pi*I*Rational(8,60)) + Rational(5753395200,1)*exp(2*pi*I*Rational(10,60)) + Rational(48518608800,1)*exp(2*pi*I*Rational(13,60)) + Rational(25701196800,1)*exp(2*pi*I*Rational(14,60)) + Rational(34497571500,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(241306914960,1) + Rational(409330841880,1)*exp(2*pi*I*Rational(1,60)) + Rational(241306914960,1)*exp(2*pi*I*Rational(2,60)) + Rational(-241306914960,1)*exp(2*pi*I*Rational(4,60)) + Rational(-202902811430,1)*exp(2*pi*I*Rational(5,60)) + Rational(-241306914960,1)*exp(2*pi*I*Rational(6,60)) + Rational(-204665420940,1)*exp(2*pi*I*Rational(7,60)) + Rational(-241306914960,1)*exp(2*pi*I*Rational(8,60)) + Rational(-409330841880,1)*exp(2*pi*I*Rational(9,60)) + Rational(-206267888640,1)*exp(2*pi*I*Rational(10,60)) + Rational(-409330841880,1)*exp(2*pi*I*Rational(11,60)) + Rational(204665420940,1)*exp(2*pi*I*Rational(13,60)) + Rational(241306914960,1)*exp(2*pi*I*Rational(14,60)) + Rational(206428030450,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(-124416691200,1) + Rational(-203262796800,1)*exp(2*pi*I*Rational(2,60)) + Rational(-203262796800,1)*exp(2*pi*I*Rational(4,60)) + Rational(-908356734900,1)*exp(2*pi*I*Rational(5,60)) + Rational(-203262796800,1)*exp(2*pi*I*Rational(6,60)) + Rational(-761529013920,1)*exp(2*pi*I*Rational(7,60)) + Rational(203262796800,1)*exp(2*pi*I*Rational(8,60)) + Rational(163839744000,1)*exp(2*pi*I*Rational(10,60)) + Rational(761529013920,1)*exp(2*pi*I*Rational(13,60)) + Rational(203262796800,1)*exp(2*pi*I*Rational(14,60)) + Rational(908356734900,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(281351807610,1) + Rational(-1785448914240,1)*exp(2*pi*I*Rational(1,60)) + Rational(281351807610,1)*exp(2*pi*I*Rational(2,60)) + Rational(-281351807610,1)*exp(2*pi*I*Rational(4,60)) + Rational(2025224349105,1)*exp(2*pi*I*Rational(5,60)) + Rational(-281351807610,1)*exp(2*pi*I*Rational(6,60)) + Rational(892724457120,1)*exp(2*pi*I*Rational(7,60)) + Rational(-281351807610,1)*exp(2*pi*I*Rational(8,60)) + Rational(1785448914240,1)*exp(2*pi*I*Rational(9,60)) + Rational(534490649820,1)*exp(2*pi*I*Rational(10,60)) + Rational(1785448914240,1)*exp(2*pi*I*Rational(11,60)) + Rational(-892724457120,1)*exp(2*pi*I*Rational(13,60)) + Rational(281351807610,1)*exp(2*pi*I*Rational(14,60)) + Rational(239775434865,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-219906385920,1) + Rational(-263522826240,1)*exp(2*pi*I*Rational(2,60)) + Rational(-263522826240,1)*exp(2*pi*I*Rational(4,60)) + Rational(-5062580737776,1)*exp(2*pi*I*Rational(5,60)) + Rational(-263522826240,1)*exp(2*pi*I*Rational(6,60)) + Rational(-4548101086272,1)*exp(2*pi*I*Rational(7,60)) + Rational(263522826240,1)*exp(2*pi*I*Rational(8,60)) + Rational(241714606080,1)*exp(2*pi*I*Rational(10,60)) + Rational(4548101086272,1)*exp(2*pi*I*Rational(13,60)) + Rational(263522826240,1)*exp(2*pi*I*Rational(14,60)) + Rational(5062580737776,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-6381833893920,1) + Rational(-5284381670880,1)*exp(2*pi*I*Rational(1,60)) + Rational(-6381833893920,1)*exp(2*pi*I*Rational(2,60)) + Rational(6381833893920,1)*exp(2*pi*I*Rational(4,60)) + Rational(1686964782840,1)*exp(2*pi*I*Rational(5,60)) + Rational(6381833893920,1)*exp(2*pi*I*Rational(6,60)) + Rational(2642190835440,1)*exp(2*pi*I*Rational(7,60)) + Rational(6381833893920,1)*exp(2*pi*I*Rational(8,60)) + Rational(5284381670880,1)*exp(2*pi*I*Rational(9,60)) + Rational(7913555498880,1)*exp(2*pi*I*Rational(10,60)) + Rational(5284381670880,1)*exp(2*pi*I*Rational(11,60)) + Rational(-2642190835440,1)*exp(2*pi*I*Rational(13,60)) + Rational(-6381833893920,1)*exp(2*pi*I*Rational(14,60)) + Rational(-3597416888040,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-1657503590400,1) + Rational(-810947328000,1)*exp(2*pi*I*Rational(2,60)) + Rational(-810947328000,1)*exp(2*pi*I*Rational(4,60)) + Rational(-5783909490000,1)*exp(2*pi*I*Rational(5,60)) + Rational(-810947328000,1)*exp(2*pi*I*Rational(6,60)) + Rational(-5314596168000,1)*exp(2*pi*I*Rational(7,60)) + Rational(810947328000,1)*exp(2*pi*I*Rational(8,60)) + Rational(1234225459200,1)*exp(2*pi*I*Rational(10,60)) + Rational(5314596168000,1)*exp(2*pi*I*Rational(13,60)) + Rational(810947328000,1)*exp(2*pi*I*Rational(14,60)) + Rational(5783909490000,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(13293549510540,1) + Rational(-2002737360000,1)*exp(2*pi*I*Rational(1,60)) + Rational(13293549510540,1)*exp(2*pi*I*Rational(2,60)) + Rational(-13293549510540,1)*exp(2*pi*I*Rational(4,60)) + Rational(2868705733530,1)*exp(2*pi*I*Rational(5,60)) + Rational(-13293549510540,1)*exp(2*pi*I*Rational(6,60)) + Rational(1001368680000,1)*exp(2*pi*I*Rational(7,60)) + Rational(-13293549510540,1)*exp(2*pi*I*Rational(8,60)) + Rational(2002737360000,1)*exp(2*pi*I*Rational(9,60)) + Rational(-13124685969720,1)*exp(2*pi*I*Rational(10,60)) + Rational(2002737360000,1)*exp(2*pi*I*Rational(11,60)) + Rational(-1001368680000,1)*exp(2*pi*I*Rational(13,60)) + Rational(13293549510540,1)*exp(2*pi*I*Rational(14,60)) + Rational(865968373530,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-6435034268520,1)*exp(2*pi*I*Rational(1,12)) + Rational(6435034268520,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(-2695852199040,1) + Rational(8633636483472,1)*exp(2*pi*I*Rational(1,60)) + Rational(-2695852199040,1)*exp(2*pi*I*Rational(2,60)) + Rational(2695852199040,1)*exp(2*pi*I*Rational(4,60)) + Rational(-12077137277348,1)*exp(2*pi*I*Rational(5,60)) + Rational(2695852199040,1)*exp(2*pi*I*Rational(6,60)) + Rational(-4316818241736,1)*exp(2*pi*I*Rational(7,60)) + Rational(2695852199040,1)*exp(2*pi*I*Rational(8,60)) + Rational(-8633636483472,1)*exp(2*pi*I*Rational(9,60)) + Rational(-2549777493120,1)*exp(2*pi*I*Rational(10,60)) + Rational(-8633636483472,1)*exp(2*pi*I*Rational(11,60)) + Rational(4316818241736,1)*exp(2*pi*I*Rational(13,60)) + Rational(-2695852199040,1)*exp(2*pi*I*Rational(14,60)) + Rational(-3443500793876,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(6435034268520,1)*exp(2*pi*I*Rational(1,12)) + Rational(-6435034268520,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-16011414582540,1) + Rational(-14465966236800,1)*exp(2*pi*I*Rational(1,60)) + Rational(-16011414582540,1)*exp(2*pi*I*Rational(2,60)) + Rational(16011414582540,1)*exp(2*pi*I*Rational(4,60)) + Rational(6906263288730,1)*exp(2*pi*I*Rational(5,60)) + Rational(16011414582540,1)*exp(2*pi*I*Rational(6,60)) + Rational(7232983118400,1)*exp(2*pi*I*Rational(7,60)) + Rational(16011414582540,1)*exp(2*pi*I*Rational(8,60)) + Rational(14465966236800,1)*exp(2*pi*I*Rational(9,60)) + Rational(19270657780920,1)*exp(2*pi*I*Rational(10,60)) + Rational(14465966236800,1)*exp(2*pi*I*Rational(11,60)) + Rational(-7232983118400,1)*exp(2*pi*I*Rational(13,60)) + Rational(-16011414582540,1)*exp(2*pi*I*Rational(14,60)) + Rational(-7559702948070,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(1657503590400,1) + Rational(810947328000,1)*exp(2*pi*I*Rational(2,60)) + Rational(810947328000,1)*exp(2*pi*I*Rational(4,60)) + Rational(5783909490000,1)*exp(2*pi*I*Rational(5,60)) + Rational(810947328000,1)*exp(2*pi*I*Rational(6,60)) + Rational(5314596168000,1)*exp(2*pi*I*Rational(7,60)) + Rational(-810947328000,1)*exp(2*pi*I*Rational(8,60)) + Rational(-1234225459200,1)*exp(2*pi*I*Rational(10,60)) + Rational(-5314596168000,1)*exp(2*pi*I*Rational(13,60)) + Rational(-810947328000,1)*exp(2*pi*I*Rational(14,60)) + Rational(-5783909490000,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(2249075250720,1) + Rational(-6026944282080,1)*exp(2*pi*I*Rational(1,60)) + Rational(2249075250720,1)*exp(2*pi*I*Rational(2,60)) + Rational(-2249075250720,1)*exp(2*pi*I*Rational(4,60)) + Rational(635115976440,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2249075250720,1)*exp(2*pi*I*Rational(6,60)) + Rational(3013472141040,1)*exp(2*pi*I*Rational(7,60)) + Rational(-2249075250720,1)*exp(2*pi*I*Rational(8,60)) + Rational(6026944282080,1)*exp(2*pi*I*Rational(9,60)) + Rational(-4055603460480,1)*exp(2*pi*I*Rational(10,60)) + Rational(6026944282080,1)*exp(2*pi*I*Rational(11,60)) + Rational(-3013472141040,1)*exp(2*pi*I*Rational(13,60)) + Rational(2249075250720,1)*exp(2*pi*I*Rational(14,60)) + Rational(-5391828305640,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(219906385920,1) + Rational(263522826240,1)*exp(2*pi*I*Rational(2,60)) + Rational(263522826240,1)*exp(2*pi*I*Rational(4,60)) + Rational(5062580737776,1)*exp(2*pi*I*Rational(5,60)) + Rational(263522826240,1)*exp(2*pi*I*Rational(6,60)) + Rational(4548101086272,1)*exp(2*pi*I*Rational(7,60)) + Rational(-263522826240,1)*exp(2*pi*I*Rational(8,60)) + Rational(-241714606080,1)*exp(2*pi*I*Rational(10,60)) + Rational(-4548101086272,1)*exp(2*pi*I*Rational(13,60)) + Rational(-263522826240,1)*exp(2*pi*I*Rational(14,60)) + Rational(-5062580737776,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(561302913990,1) + Rational(-1635183493440,1)*exp(2*pi*I*Rational(1,60)) + Rational(561302913990,1)*exp(2*pi*I*Rational(2,60)) + Rational(-561302913990,1)*exp(2*pi*I*Rational(4,60)) + Rational(1950658921905,1)*exp(2*pi*I*Rational(5,60)) + Rational(-561302913990,1)*exp(2*pi*I*Rational(6,60)) + Rational(817591746720,1)*exp(2*pi*I*Rational(7,60)) + Rational(-561302913990,1)*exp(2*pi*I*Rational(8,60)) + Rational(1635183493440,1)*exp(2*pi*I*Rational(9,60)) + Rational(471203319780,1)*exp(2*pi*I*Rational(10,60)) + Rational(1635183493440,1)*exp(2*pi*I*Rational(11,60)) + Rational(-817591746720,1)*exp(2*pi*I*Rational(13,60)) + Rational(561302913990,1)*exp(2*pi*I*Rational(14,60)) + Rational(315475428465,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(124416691200,1) + Rational(203262796800,1)*exp(2*pi*I*Rational(2,60)) + Rational(203262796800,1)*exp(2*pi*I*Rational(4,60)) + Rational(908356734900,1)*exp(2*pi*I*Rational(5,60)) + Rational(203262796800,1)*exp(2*pi*I*Rational(6,60)) + Rational(761529013920,1)*exp(2*pi*I*Rational(7,60)) + Rational(-203262796800,1)*exp(2*pi*I*Rational(8,60)) + Rational(-163839744000,1)*exp(2*pi*I*Rational(10,60)) + Rational(-761529013920,1)*exp(2*pi*I*Rational(13,60)) + Rational(-203262796800,1)*exp(2*pi*I*Rational(14,60)) + Rational(-908356734900,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-70285074960,1) + Rational(486887168280,1)*exp(2*pi*I*Rational(1,60)) + Rational(-70285074960,1)*exp(2*pi*I*Rational(2,60)) + Rational(70285074960,1)*exp(2*pi*I*Rational(4,60)) + Rational(-256608283430,1)*exp(2*pi*I*Rational(5,60)) + Rational(70285074960,1)*exp(2*pi*I*Rational(6,60)) + Rational(-243443584140,1)*exp(2*pi*I*Rational(7,60)) + Rational(70285074960,1)*exp(2*pi*I*Rational(8,60)) + Rational(-486887168280,1)*exp(2*pi*I*Rational(9,60)) + Rational(-88846335360,1)*exp(2*pi*I*Rational(10,60)) + Rational(-486887168280,1)*exp(2*pi*I*Rational(11,60)) + Rational(243443584140,1)*exp(2*pi*I*Rational(13,60)) + Rational(-70285074960,1)*exp(2*pi*I*Rational(14,60)) + Rational(230278884850,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(-14194406400,1) + Rational(25701196800,1)*exp(2*pi*I*Rational(2,60)) + Rational(25701196800,1)*exp(2*pi*I*Rational(4,60)) + Rational(34497571500,1)*exp(2*pi*I*Rational(5,60)) + Rational(25701196800,1)*exp(2*pi*I*Rational(6,60)) + Rational(48518608800,1)*exp(2*pi*I*Rational(7,60)) + Rational(-25701196800,1)*exp(2*pi*I*Rational(8,60)) + Rational(-5753395200,1)*exp(2*pi*I*Rational(10,60)) + Rational(-48518608800,1)*exp(2*pi*I*Rational(13,60)) + Rational(-25701196800,1)*exp(2*pi*I*Rational(14,60)) + Rational(-34497571500,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 9
+                                },
+                                {
+                                    'e': (Rational(-787223886,1) + Rational(-36166721088,1)*exp(2*pi*I*Rational(1,60)) + Rational(-787223886,1)*exp(2*pi*I*Rational(2,60)) + Rational(787223886,1)*exp(2*pi*I*Rational(4,60)) + Rational(24715195317,1)*exp(2*pi*I*Rational(5,60)) + Rational(787223886,1)*exp(2*pi*I*Rational(6,60)) + Rational(18083360544,1)*exp(2*pi*I*Rational(7,60)) + Rational(787223886,1)*exp(2*pi*I*Rational(8,60)) + Rational(36166721088,1)*exp(2*pi*I*Rational(9,60)) + Rational(23475698988,1)*exp(2*pi*I*Rational(10,60)) + Rational(36166721088,1)*exp(2*pi*I*Rational(11,60)) + Rational(-18083360544,1)*exp(2*pi*I*Rational(13,60)) + Rational(-787223886,1)*exp(2*pi*I*Rational(14,60)) + Rational(-11451525771,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 10
+                                }
+                            ],
+                            'mu': 2
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(125106176,1) + Rational(-96997888,1)*exp(2*pi*I*Rational(1,60)) + Rational(98162688,1)*exp(2*pi*I*Rational(2,60)) + Rational(-49081344,1)*exp(2*pi*I*Rational(4,60)) + Rational(-49081344,1)*exp(2*pi*I*Rational(6,60)) + Rational(-98162688,1)*exp(2*pi*I*Rational(8,60)) + Rational(96997888,1)*exp(2*pi*I*Rational(9,60)) + Rational(-152049664,1)*exp(2*pi*I*Rational(10,60)) + Rational(96997888,1)*exp(2*pi*I*Rational(11,60)) + Rational(49081344,1)*exp(2*pi*I*Rational(14,60)) + Rational(31128295,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -10
+                                },
+                                {
+                                    'e': (Rational(2114207220,1) + Rational(-1862129030,1)*exp(2*pi*I*Rational(1,60)) + Rational(1753889280,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1059455610,1)*exp(2*pi*I*Rational(4,60)) + Rational(214090240,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1059455610,1)*exp(2*pi*I*Rational(6,60)) + Rational(209364480,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1753889280,1)*exp(2*pi*I*Rational(8,60)) + Rational(1862129030,1)*exp(2*pi*I*Rational(9,60)) + Rational(-2826903040,1)*exp(2*pi*I*Rational(10,60)) + Rational(1862129030,1)*exp(2*pi*I*Rational(11,60)) + Rational(-209364480,1)*exp(2*pi*I*Rational(13,60)) + Rational(1059455610,1)*exp(2*pi*I*Rational(14,60)) + Rational(995704070,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(2078668800,1) + Rational(-1270514032,1)*exp(2*pi*I*Rational(1,60)) + Rational(1544524800,1)*exp(2*pi*I*Rational(2,60)) + Rational(-772262400,1)*exp(2*pi*I*Rational(4,60)) + Rational(-772262400,1)*exp(2*pi*I*Rational(6,60)) + Rational(-1544524800,1)*exp(2*pi*I*Rational(8,60)) + Rational(1270514032,1)*exp(2*pi*I*Rational(9,60)) + Rational(-2612812800,1)*exp(2*pi*I*Rational(10,60)) + Rational(1270514032,1)*exp(2*pi*I*Rational(11,60)) + Rational(772262400,1)*exp(2*pi*I*Rational(14,60)) + Rational(1183453384,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(-13771283316,1) + Rational(4103544042,1)*exp(2*pi*I*Rational(1,60)) + Rational(-7398243840,1)*exp(2*pi*I*Rational(2,60)) + Rational(-2365189398,1)*exp(2*pi*I*Rational(4,60)) + Rational(8956945920,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2365189398,1)*exp(2*pi*I*Rational(6,60)) + Rational(5853719040,1)*exp(2*pi*I*Rational(7,60)) + Rational(7398243840,1)*exp(2*pi*I*Rational(8,60)) + Rational(-4103544042,1)*exp(2*pi*I*Rational(9,60)) + Rational(11569758720,1)*exp(2*pi*I*Rational(10,60)) + Rational(-4103544042,1)*exp(2*pi*I*Rational(11,60)) + Rational(-5853719040,1)*exp(2*pi*I*Rational(13,60)) + Rational(2365189398,1)*exp(2*pi*I*Rational(14,60)) + Rational(-13028278794,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {'e': (Rational(-380527235,1)*exp(2*pi*I*Rational(1,4))), 'm': -6},
+                                {
+                                    'e': (Rational(-40166852816,1) + Rational(-22010688120,1)*exp(2*pi*I*Rational(1,60)) + Rational(-3728584704,1)*exp(2*pi*I*Rational(2,60)) + Rational(-45039679368,1)*exp(2*pi*I*Rational(4,60)) + Rational(79313215488,1)*exp(2*pi*I*Rational(5,60)) + Rational(-45039679368,1)*exp(2*pi*I*Rational(6,60)) + Rational(48785258496,1)*exp(2*pi*I*Rational(7,60)) + Rational(3728584704,1)*exp(2*pi*I*Rational(8,60)) + Rational(22010688120,1)*exp(2*pi*I*Rational(9,60)) + Rational(9522419712,1)*exp(2*pi*I*Rational(10,60)) + Rational(22010688120,1)*exp(2*pi*I*Rational(11,60)) + Rational(-48785258496,1)*exp(2*pi*I*Rational(13,60)) + Rational(45039679368,1)*exp(2*pi*I*Rational(14,60)) + Rational(-67701083560,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-70674739200,1) + Rational(52938974304,1)*exp(2*pi*I*Rational(1,60)) + Rational(-52513843200,1)*exp(2*pi*I*Rational(2,60)) + Rational(26256921600,1)*exp(2*pi*I*Rational(4,60)) + Rational(26256921600,1)*exp(2*pi*I*Rational(6,60)) + Rational(52513843200,1)*exp(2*pi*I*Rational(8,60)) + Rational(-52938974304,1)*exp(2*pi*I*Rational(9,60)) + Rational(88835635200,1)*exp(2*pi*I*Rational(10,60)) + Rational(-52938974304,1)*exp(2*pi*I*Rational(11,60)) + Rational(-26256921600,1)*exp(2*pi*I*Rational(14,60)) + Rational(-35366666448,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(-11436565040,1) + Rational(-35315119320,1)*exp(2*pi*I*Rational(1,60)) + Rational(13741178880,1)*exp(2*pi*I*Rational(2,60)) + Rational(-47533838040,1)*exp(2*pi*I*Rational(4,60)) + Rational(63804149760,1)*exp(2*pi*I*Rational(5,60)) + Rational(-47533838040,1)*exp(2*pi*I*Rational(6,60)) + Rational(38772664320,1)*exp(2*pi*I*Rational(7,60)) + Rational(-13741178880,1)*exp(2*pi*I*Rational(8,60)) + Rational(35315119320,1)*exp(2*pi*I*Rational(9,60)) + Rational(-25031485440,1)*exp(2*pi*I*Rational(10,60)) + Rational(35315119320,1)*exp(2*pi*I*Rational(11,60)) + Rational(-38772664320,1)*exp(2*pi*I*Rational(13,60)) + Rational(47533838040,1)*exp(2*pi*I*Rational(14,60)) + Rational(-48571168520,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(159510374400,1) + Rational(-123672307200,1)*exp(2*pi*I*Rational(1,60)) + Rational(125157427200,1)*exp(2*pi*I*Rational(2,60)) + Rational(-62578713600,1)*exp(2*pi*I*Rational(4,60)) + Rational(-62578713600,1)*exp(2*pi*I*Rational(6,60)) + Rational(-125157427200,1)*exp(2*pi*I*Rational(8,60)) + Rational(123672307200,1)*exp(2*pi*I*Rational(9,60)) + Rational(-193863321600,1)*exp(2*pi*I*Rational(10,60)) + Rational(123672307200,1)*exp(2*pi*I*Rational(11,60)) + Rational(62578713600,1)*exp(2*pi*I*Rational(14,60)) + Rational(89537643910,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(41156810552,1) + Rational(-64334557716,1)*exp(2*pi*I*Rational(1,60)) + Rational(45891056640,1)*exp(2*pi*I*Rational(2,60)) + Rational(-72249524204,1)*exp(2*pi*I*Rational(4,60)) + Rational(71083217920,1)*exp(2*pi*I*Rational(5,60)) + Rational(-72249524204,1)*exp(2*pi*I*Rational(6,60)) + Rational(45891056640,1)*exp(2*pi*I*Rational(7,60)) + Rational(-45891056640,1)*exp(2*pi*I*Rational(8,60)) + Rational(64334557716,1)*exp(2*pi*I*Rational(9,60)) + Rational(-71083217920,1)*exp(2*pi*I*Rational(10,60)) + Rational(64334557716,1)*exp(2*pi*I*Rational(11,60)) + Rational(-45891056640,1)*exp(2*pi*I*Rational(13,60)) + Rational(72249524204,1)*exp(2*pi*I*Rational(14,60)) + Rational(-37199327308,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(75817464008,1) + Rational(-18443501076,1)*exp(2*pi*I*Rational(1,60)) + Rational(45891056640,1)*exp(2*pi*I*Rational(2,60)) + Rational(26358467564,1)*exp(2*pi*I*Rational(4,60)) + Rational(-71083217920,1)*exp(2*pi*I*Rational(5,60)) + Rational(26358467564,1)*exp(2*pi*I*Rational(6,60)) + Rational(-45891056640,1)*exp(2*pi*I*Rational(7,60)) + Rational(-45891056640,1)*exp(2*pi*I*Rational(8,60)) + Rational(18443501076,1)*exp(2*pi*I*Rational(9,60)) + Rational(-71083217920,1)*exp(2*pi*I*Rational(10,60)) + Rational(18443501076,1)*exp(2*pi*I*Rational(11,60)) + Rational(45891056640,1)*exp(2*pi*I*Rational(13,60)) + Rational(-26358467564,1)*exp(2*pi*I*Rational(14,60)) + Rational(79774947252,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(-159510374400,1) + Rational(123672307200,1)*exp(2*pi*I*Rational(1,60)) + Rational(-125157427200,1)*exp(2*pi*I*Rational(2,60)) + Rational(62578713600,1)*exp(2*pi*I*Rational(4,60)) + Rational(62578713600,1)*exp(2*pi*I*Rational(6,60)) + Rational(125157427200,1)*exp(2*pi*I*Rational(8,60)) + Rational(-123672307200,1)*exp(2*pi*I*Rational(9,60)) + Rational(193863321600,1)*exp(2*pi*I*Rational(10,60)) + Rational(-123672307200,1)*exp(2*pi*I*Rational(11,60)) + Rational(-62578713600,1)*exp(2*pi*I*Rational(14,60)) + Rational(-89537643910,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(50209229360,1) + Rational(3457545000,1)*exp(2*pi*I*Rational(1,60)) + Rational(13741178880,1)*exp(2*pi*I*Rational(2,60)) + Rational(33792659160,1)*exp(2*pi*I*Rational(4,60)) + Rational(-63804149760,1)*exp(2*pi*I*Rational(5,60)) + Rational(33792659160,1)*exp(2*pi*I*Rational(6,60)) + Rational(-38772664320,1)*exp(2*pi*I*Rational(7,60)) + Rational(-13741178880,1)*exp(2*pi*I*Rational(8,60)) + Rational(-3457545000,1)*exp(2*pi*I*Rational(9,60)) + Rational(-25031485440,1)*exp(2*pi*I*Rational(10,60)) + Rational(-3457545000,1)*exp(2*pi*I*Rational(11,60)) + Rational(38772664320,1)*exp(2*pi*I*Rational(13,60)) + Rational(-33792659160,1)*exp(2*pi*I*Rational(14,60)) + Rational(54005645560,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(70674739200,1) + Rational(-52938974304,1)*exp(2*pi*I*Rational(1,60)) + Rational(52513843200,1)*exp(2*pi*I*Rational(2,60)) + Rational(-26256921600,1)*exp(2*pi*I*Rational(4,60)) + Rational(-26256921600,1)*exp(2*pi*I*Rational(6,60)) + Rational(-52513843200,1)*exp(2*pi*I*Rational(8,60)) + Rational(52938974304,1)*exp(2*pi*I*Rational(9,60)) + Rational(-88835635200,1)*exp(2*pi*I*Rational(10,60)) + Rational(52938974304,1)*exp(2*pi*I*Rational(11,60)) + Rational(26256921600,1)*exp(2*pi*I*Rational(14,60)) + Rational(35366666448,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(26915848400,1) + Rational(26774570376,1)*exp(2*pi*I*Rational(1,60)) + Rational(-3728584704,1)*exp(2*pi*I*Rational(2,60)) + Rational(48768264072,1)*exp(2*pi*I*Rational(4,60)) + Rational(-79313215488,1)*exp(2*pi*I*Rational(5,60)) + Rational(48768264072,1)*exp(2*pi*I*Rational(6,60)) + Rational(-48785258496,1)*exp(2*pi*I*Rational(7,60)) + Rational(3728584704,1)*exp(2*pi*I*Rational(8,60)) + Rational(-26774570376,1)*exp(2*pi*I*Rational(9,60)) + Rational(9522419712,1)*exp(2*pi*I*Rational(10,60)) + Rational(-26774570376,1)*exp(2*pi*I*Rational(11,60)) + Rational(48785258496,1)*exp(2*pi*I*Rational(13,60)) + Rational(-48768264072,1)*exp(2*pi*I*Rational(14,60)) + Rational(60397390424,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {'e': (Rational(380527235,1)*exp(2*pi*I*Rational(1,4))), 'm': 6},
+                                {
+                                    'e': (Rational(-5196719244,1) + Rational(9957263082,1)*exp(2*pi*I*Rational(1,60)) + Rational(-7398243840,1)*exp(2*pi*I*Rational(2,60)) + Rational(9763433238,1)*exp(2*pi*I*Rational(4,60)) + Rational(-8956945920,1)*exp(2*pi*I*Rational(5,60)) + Rational(9763433238,1)*exp(2*pi*I*Rational(6,60)) + Rational(-5853719040,1)*exp(2*pi*I*Rational(7,60)) + Rational(7398243840,1)*exp(2*pi*I*Rational(8,60)) + Rational(-9957263082,1)*exp(2*pi*I*Rational(9,60)) + Rational(11569758720,1)*exp(2*pi*I*Rational(10,60)) + Rational(-9957263082,1)*exp(2*pi*I*Rational(11,60)) + Rational(5853719040,1)*exp(2*pi*I*Rational(13,60)) + Rational(-9763433238,1)*exp(2*pi*I*Rational(14,60)) + Rational(1782386166,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-2078668800,1) + Rational(1270514032,1)*exp(2*pi*I*Rational(1,60)) + Rational(-1544524800,1)*exp(2*pi*I*Rational(2,60)) + Rational(772262400,1)*exp(2*pi*I*Rational(4,60)) + Rational(772262400,1)*exp(2*pi*I*Rational(6,60)) + Rational(1544524800,1)*exp(2*pi*I*Rational(8,60)) + Rational(-1270514032,1)*exp(2*pi*I*Rational(9,60)) + Rational(2612812800,1)*exp(2*pi*I*Rational(10,60)) + Rational(-1270514032,1)*exp(2*pi*I*Rational(11,60)) + Rational(-772262400,1)*exp(2*pi*I*Rational(14,60)) + Rational(-1183453384,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(2466585100,1) + Rational(-1652764550,1)*exp(2*pi*I*Rational(1,60)) + Rational(1753889280,1)*exp(2*pi*I*Rational(2,60)) + Rational(-694433670,1)*exp(2*pi*I*Rational(4,60)) + Rational(-214090240,1)*exp(2*pi*I*Rational(5,60)) + Rational(-694433670,1)*exp(2*pi*I*Rational(6,60)) + Rational(-209364480,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1753889280,1)*exp(2*pi*I*Rational(8,60)) + Rational(1652764550,1)*exp(2*pi*I*Rational(9,60)) + Rational(-2826903040,1)*exp(2*pi*I*Rational(10,60)) + Rational(1652764550,1)*exp(2*pi*I*Rational(11,60)) + Rational(209364480,1)*exp(2*pi*I*Rational(13,60)) + Rational(694433670,1)*exp(2*pi*I*Rational(14,60)) + Rational(1419158790,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 9
+                                },
+                                {
+                                    'e': (Rational(-125106176,1) + Rational(96997888,1)*exp(2*pi*I*Rational(1,60)) + Rational(-98162688,1)*exp(2*pi*I*Rational(2,60)) + Rational(49081344,1)*exp(2*pi*I*Rational(4,60)) + Rational(49081344,1)*exp(2*pi*I*Rational(6,60)) + Rational(98162688,1)*exp(2*pi*I*Rational(8,60)) + Rational(-96997888,1)*exp(2*pi*I*Rational(9,60)) + Rational(152049664,1)*exp(2*pi*I*Rational(10,60)) + Rational(-96997888,1)*exp(2*pi*I*Rational(11,60)) + Rational(-49081344,1)*exp(2*pi*I*Rational(14,60)) + Rational(-31128295,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 10
+                                }
+                            ],
+                            'mu': 3
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(23475698988,1) + Rational(18083360544,1)*exp(2*pi*I*Rational(1,60)) + Rational(787223886,1)*exp(2*pi*I*Rational(2,60)) + Rational(24715195317,1)*exp(2*pi*I*Rational(5,60)) + Rational(18083360544,1)*exp(2*pi*I*Rational(7,60)) + Rational(-787223886,1)*exp(2*pi*I*Rational(8,60)) + Rational(-18083360544,1)*exp(2*pi*I*Rational(9,60)) + Rational(-23475698988,1)*exp(2*pi*I*Rational(10,60)) + Rational(-18083360544,1)*exp(2*pi*I*Rational(11,60)) + Rational(-18083360544,1)*exp(2*pi*I*Rational(13,60)) + Rational(-31347030090,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -10
+                                },
+                                {
+                                    'e': (Rational(45648998400,1) + Rational(48518608800,1)*exp(2*pi*I*Rational(1,60)) + Rational(25701196800,1)*exp(2*pi*I*Rational(2,60)) + Rational(-51402393600,1)*exp(2*pi*I*Rational(4,60)) + Rational(-34497571500,1)*exp(2*pi*I*Rational(5,60)) + Rational(-51402393600,1)*exp(2*pi*I*Rational(6,60)) + Rational(-48518608800,1)*exp(2*pi*I*Rational(7,60)) + Rational(-25701196800,1)*exp(2*pi*I*Rational(8,60)) + Rational(-48518608800,1)*exp(2*pi*I*Rational(9,60)) + Rational(-5753395200,1)*exp(2*pi*I*Rational(10,60)) + Rational(-48518608800,1)*exp(2*pi*I*Rational(11,60)) + Rational(48518608800,1)*exp(2*pi*I*Rational(13,60)) + Rational(51402393600,1)*exp(2*pi*I*Rational(14,60)) + Rational(48518608800,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(-88846335360,1) + Rational(-243443584140,1)*exp(2*pi*I*Rational(1,60)) + Rational(70285074960,1)*exp(2*pi*I*Rational(2,60)) + Rational(-256608283430,1)*exp(2*pi*I*Rational(5,60)) + Rational(-243443584140,1)*exp(2*pi*I*Rational(7,60)) + Rational(-70285074960,1)*exp(2*pi*I*Rational(8,60)) + Rational(243443584140,1)*exp(2*pi*I*Rational(9,60)) + Rational(88846335360,1)*exp(2*pi*I*Rational(10,60)) + Rational(243443584140,1)*exp(2*pi*I*Rational(11,60)) + Rational(243443584140,1)*exp(2*pi*I*Rational(13,60)) + Rational(269772982720,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(242685849600,1) + Rational(761529013920,1)*exp(2*pi*I*Rational(1,60)) + Rational(203262796800,1)*exp(2*pi*I*Rational(2,60)) + Rational(-406525593600,1)*exp(2*pi*I*Rational(4,60)) + Rational(-908356734900,1)*exp(2*pi*I*Rational(5,60)) + Rational(-406525593600,1)*exp(2*pi*I*Rational(6,60)) + Rational(-761529013920,1)*exp(2*pi*I*Rational(7,60)) + Rational(-203262796800,1)*exp(2*pi*I*Rational(8,60)) + Rational(-761529013920,1)*exp(2*pi*I*Rational(9,60)) + Rational(-163839744000,1)*exp(2*pi*I*Rational(10,60)) + Rational(-761529013920,1)*exp(2*pi*I*Rational(11,60)) + Rational(761529013920,1)*exp(2*pi*I*Rational(13,60)) + Rational(406525593600,1)*exp(2*pi*I*Rational(14,60)) + Rational(761529013920,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(471203319780,1) + Rational(817591746720,1)*exp(2*pi*I*Rational(1,60)) + Rational(-561302913990,1)*exp(2*pi*I*Rational(2,60)) + Rational(1950658921905,1)*exp(2*pi*I*Rational(5,60)) + Rational(817591746720,1)*exp(2*pi*I*Rational(7,60)) + Rational(561302913990,1)*exp(2*pi*I*Rational(8,60)) + Rational(-817591746720,1)*exp(2*pi*I*Rational(9,60)) + Rational(-471203319780,1)*exp(2*pi*I*Rational(10,60)) + Rational(-817591746720,1)*exp(2*pi*I*Rational(11,60)) + Rational(-817591746720,1)*exp(2*pi*I*Rational(13,60)) + Rational(-3083726097090,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(285331046400,1) + Rational(4548101086272,1)*exp(2*pi*I*Rational(1,60)) + Rational(263522826240,1)*exp(2*pi*I*Rational(2,60)) + Rational(-527045652480,1)*exp(2*pi*I*Rational(4,60)) + Rational(-5062580737776,1)*exp(2*pi*I*Rational(5,60)) + Rational(-527045652480,1)*exp(2*pi*I*Rational(6,60)) + Rational(-4548101086272,1)*exp(2*pi*I*Rational(7,60)) + Rational(-263522826240,1)*exp(2*pi*I*Rational(8,60)) + Rational(-4548101086272,1)*exp(2*pi*I*Rational(9,60)) + Rational(-241714606080,1)*exp(2*pi*I*Rational(10,60)) + Rational(-4548101086272,1)*exp(2*pi*I*Rational(11,60)) + Rational(4548101086272,1)*exp(2*pi*I*Rational(13,60)) + Rational(527045652480,1)*exp(2*pi*I*Rational(14,60)) + Rational(4548101086272,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-4055603460480,1) + Rational(3013472141040,1)*exp(2*pi*I*Rational(1,60)) + Rational(-2249075250720,1)*exp(2*pi*I*Rational(2,60)) + Rational(635115976440,1)*exp(2*pi*I*Rational(5,60)) + Rational(3013472141040,1)*exp(2*pi*I*Rational(7,60)) + Rational(2249075250720,1)*exp(2*pi*I*Rational(8,60)) + Rational(-3013472141040,1)*exp(2*pi*I*Rational(9,60)) + Rational(4055603460480,1)*exp(2*pi*I*Rational(10,60)) + Rational(-3013472141040,1)*exp(2*pi*I*Rational(11,60)) + Rational(-3013472141040,1)*exp(2*pi*I*Rational(13,60)) + Rational(1743240188160,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(387669196800,1) + Rational(5314596168000,1)*exp(2*pi*I*Rational(1,60)) + Rational(810947328000,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1621894656000,1)*exp(2*pi*I*Rational(4,60)) + Rational(-5783909490000,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1621894656000,1)*exp(2*pi*I*Rational(6,60)) + Rational(-5314596168000,1)*exp(2*pi*I*Rational(7,60)) + Rational(-810947328000,1)*exp(2*pi*I*Rational(8,60)) + Rational(-5314596168000,1)*exp(2*pi*I*Rational(9,60)) + Rational(-1234225459200,1)*exp(2*pi*I*Rational(10,60)) + Rational(-5314596168000,1)*exp(2*pi*I*Rational(11,60)) + Rational(5314596168000,1)*exp(2*pi*I*Rational(13,60)) + Rational(1621894656000,1)*exp(2*pi*I*Rational(14,60)) + Rational(5314596168000,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(19270657780920,1) + Rational(7232983118400,1)*exp(2*pi*I*Rational(1,60)) + Rational(16011414582540,1)*exp(2*pi*I*Rational(2,60)) + Rational(6906263288730,1)*exp(2*pi*I*Rational(5,60)) + Rational(7232983118400,1)*exp(2*pi*I*Rational(7,60)) + Rational(-16011414582540,1)*exp(2*pi*I*Rational(8,60)) + Rational(-7232983118400,1)*exp(2*pi*I*Rational(9,60)) + Rational(-19270657780920,1)*exp(2*pi*I*Rational(10,60)) + Rational(-7232983118400,1)*exp(2*pi*I*Rational(11,60)) + Rational(-7232983118400,1)*exp(2*pi*I*Rational(13,60)) + Rational(-6579543459060,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {'e': (Rational(-6435034268520,1)*exp(2*pi*I*Rational(1,12))), 'm': -1},
+                                {
+                                    'e': (Rational(-2549777493120,1) + Rational(-4316818241736,1)*exp(2*pi*I*Rational(1,60)) + Rational(2695852199040,1)*exp(2*pi*I*Rational(2,60)) + Rational(-12077137277348,1)*exp(2*pi*I*Rational(5,60)) + Rational(-4316818241736,1)*exp(2*pi*I*Rational(7,60)) + Rational(-2695852199040,1)*exp(2*pi*I*Rational(8,60)) + Rational(4316818241736,1)*exp(2*pi*I*Rational(9,60)) + Rational(2549777493120,1)*exp(2*pi*I*Rational(10,60)) + Rational(4316818241736,1)*exp(2*pi*I*Rational(11,60)) + Rational(4316818241736,1)*exp(2*pi*I*Rational(13,60)) + Rational(19837456312960,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 0
+                                },
+                                {'e': (Rational(6435034268520,1)*exp(2*pi*I*Rational(1,12))), 'm': 1},
+                                {
+                                    'e': (Rational(-13124685969720,1) + Rational(1001368680000,1)*exp(2*pi*I*Rational(1,60)) + Rational(-13293549510540,1)*exp(2*pi*I*Rational(2,60)) + Rational(2868705733530,1)*exp(2*pi*I*Rational(5,60)) + Rational(1001368680000,1)*exp(2*pi*I*Rational(7,60)) + Rational(13293549510540,1)*exp(2*pi*I*Rational(8,60)) + Rational(-1001368680000,1)*exp(2*pi*I*Rational(9,60)) + Rational(13124685969720,1)*exp(2*pi*I*Rational(10,60)) + Rational(-1001368680000,1)*exp(2*pi*I*Rational(11,60)) + Rational(-1001368680000,1)*exp(2*pi*I*Rational(13,60)) + Rational(-4736042787060,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(-387669196800,1) + Rational(-5314596168000,1)*exp(2*pi*I*Rational(1,60)) + Rational(-810947328000,1)*exp(2*pi*I*Rational(2,60)) + Rational(1621894656000,1)*exp(2*pi*I*Rational(4,60)) + Rational(5783909490000,1)*exp(2*pi*I*Rational(5,60)) + Rational(1621894656000,1)*exp(2*pi*I*Rational(6,60)) + Rational(5314596168000,1)*exp(2*pi*I*Rational(7,60)) + Rational(810947328000,1)*exp(2*pi*I*Rational(8,60)) + Rational(5314596168000,1)*exp(2*pi*I*Rational(9,60)) + Rational(1234225459200,1)*exp(2*pi*I*Rational(10,60)) + Rational(5314596168000,1)*exp(2*pi*I*Rational(11,60)) + Rational(-5314596168000,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1621894656000,1)*exp(2*pi*I*Rational(14,60)) + Rational(-5314596168000,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(7913555498880,1) + Rational(2642190835440,1)*exp(2*pi*I*Rational(1,60)) + Rational(6381833893920,1)*exp(2*pi*I*Rational(2,60)) + Rational(1686964782840,1)*exp(2*pi*I*Rational(5,60)) + Rational(2642190835440,1)*exp(2*pi*I*Rational(7,60)) + Rational(-6381833893920,1)*exp(2*pi*I*Rational(8,60)) + Rational(-2642190835440,1)*exp(2*pi*I*Rational(9,60)) + Rational(-7913555498880,1)*exp(2*pi*I*Rational(10,60)) + Rational(-2642190835440,1)*exp(2*pi*I*Rational(11,60)) + Rational(-2642190835440,1)*exp(2*pi*I*Rational(13,60)) + Rational(-731738730240,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-285331046400,1) + Rational(-4548101086272,1)*exp(2*pi*I*Rational(1,60)) + Rational(-263522826240,1)*exp(2*pi*I*Rational(2,60)) + Rational(527045652480,1)*exp(2*pi*I*Rational(4,60)) + Rational(5062580737776,1)*exp(2*pi*I*Rational(5,60)) + Rational(527045652480,1)*exp(2*pi*I*Rational(6,60)) + Rational(4548101086272,1)*exp(2*pi*I*Rational(7,60)) + Rational(263522826240,1)*exp(2*pi*I*Rational(8,60)) + Rational(4548101086272,1)*exp(2*pi*I*Rational(9,60)) + Rational(241714606080,1)*exp(2*pi*I*Rational(10,60)) + Rational(4548101086272,1)*exp(2*pi*I*Rational(11,60)) + Rational(-4548101086272,1)*exp(2*pi*I*Rational(13,60)) + Rational(-527045652480,1)*exp(2*pi*I*Rational(14,60)) + Rational(-4548101086272,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(534490649820,1) + Rational(892724457120,1)*exp(2*pi*I*Rational(1,60)) + Rational(-281351807610,1)*exp(2*pi*I*Rational(2,60)) + Rational(2025224349105,1)*exp(2*pi*I*Rational(5,60)) + Rational(892724457120,1)*exp(2*pi*I*Rational(7,60)) + Rational(281351807610,1)*exp(2*pi*I*Rational(8,60)) + Rational(-892724457120,1)*exp(2*pi*I*Rational(9,60)) + Rational(-534490649820,1)*exp(2*pi*I*Rational(10,60)) + Rational(-892724457120,1)*exp(2*pi*I*Rational(11,60)) + Rational(-892724457120,1)*exp(2*pi*I*Rational(13,60)) + Rational(-3157724241090,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(-242685849600,1) + Rational(-761529013920,1)*exp(2*pi*I*Rational(1,60)) + Rational(-203262796800,1)*exp(2*pi*I*Rational(2,60)) + Rational(406525593600,1)*exp(2*pi*I*Rational(4,60)) + Rational(908356734900,1)*exp(2*pi*I*Rational(5,60)) + Rational(406525593600,1)*exp(2*pi*I*Rational(6,60)) + Rational(761529013920,1)*exp(2*pi*I*Rational(7,60)) + Rational(203262796800,1)*exp(2*pi*I*Rational(8,60)) + Rational(761529013920,1)*exp(2*pi*I*Rational(9,60)) + Rational(163839744000,1)*exp(2*pi*I*Rational(10,60)) + Rational(761529013920,1)*exp(2*pi*I*Rational(11,60)) + Rational(-761529013920,1)*exp(2*pi*I*Rational(13,60)) + Rational(-406525593600,1)*exp(2*pi*I*Rational(14,60)) + Rational(-761529013920,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(-206267888640,1) + Rational(-204665420940,1)*exp(2*pi*I*Rational(1,60)) + Rational(-241306914960,1)*exp(2*pi*I*Rational(2,60)) + Rational(-202902811430,1)*exp(2*pi*I*Rational(5,60)) + Rational(-204665420940,1)*exp(2*pi*I*Rational(7,60)) + Rational(241306914960,1)*exp(2*pi*I*Rational(8,60)) + Rational(204665420940,1)*exp(2*pi*I*Rational(9,60)) + Rational(206267888640,1)*exp(2*pi*I*Rational(10,60)) + Rational(204665420940,1)*exp(2*pi*I*Rational(11,60)) + Rational(204665420940,1)*exp(2*pi*I*Rational(13,60)) + Rational(201140201920,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(-45648998400,1) + Rational(-48518608800,1)*exp(2*pi*I*Rational(1,60)) + Rational(-25701196800,1)*exp(2*pi*I*Rational(2,60)) + Rational(51402393600,1)*exp(2*pi*I*Rational(4,60)) + Rational(34497571500,1)*exp(2*pi*I*Rational(5,60)) + Rational(51402393600,1)*exp(2*pi*I*Rational(6,60)) + Rational(48518608800,1)*exp(2*pi*I*Rational(7,60)) + Rational(25701196800,1)*exp(2*pi*I*Rational(8,60)) + Rational(48518608800,1)*exp(2*pi*I*Rational(9,60)) + Rational(5753395200,1)*exp(2*pi*I*Rational(10,60)) + Rational(48518608800,1)*exp(2*pi*I*Rational(11,60)) + Rational(-48518608800,1)*exp(2*pi*I*Rational(13,60)) + Rational(-51402393600,1)*exp(2*pi*I*Rational(14,60)) + Rational(-48518608800,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 9
+                                },
+                                {
+                                    'e': (Rational(4570049172,1) + Rational(20915337504,1)*exp(2*pi*I*Rational(1,60)) + Rational(6566542194,1)*exp(2*pi*I*Rational(2,60)) + Rational(29209715637,1)*exp(2*pi*I*Rational(5,60)) + Rational(20915337504,1)*exp(2*pi*I*Rational(7,60)) + Rational(-6566542194,1)*exp(2*pi*I*Rational(8,60)) + Rational(-20915337504,1)*exp(2*pi*I*Rational(9,60)) + Rational(-4570049172,1)*exp(2*pi*I*Rational(10,60)) + Rational(-20915337504,1)*exp(2*pi*I*Rational(11,60)) + Rational(-20915337504,1)*exp(2*pi*I*Rational(13,60)) + Rational(-37504093770,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 10
+                                }
+                            ],
+                            'mu': 4
+                        },
+                        {
+                            'components': [
+                                {
+                                    'e': (Rational(358442650082,1) + Rational(-195936515242,1)*exp(2*pi*I*Rational(2,60)) + Rational(-195936515242,1)*exp(2*pi*I*Rational(4,60)) + Rational(136645243425,1)*exp(2*pi*I*Rational(5,60)) + Rational(-195936515242,1)*exp(2*pi*I*Rational(6,60)) + Rational(-36060083262,1)*exp(2*pi*I*Rational(7,60)) + Rational(195936515242,1)*exp(2*pi*I*Rational(8,60)) + Rational(-81253067420,1)*exp(2*pi*I*Rational(10,60)) + Rational(36060083262,1)*exp(2*pi*I*Rational(13,60)) + Rational(195936515242,1)*exp(2*pi*I*Rational(14,60)) + Rational(-136645243425,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -10
+                                },
+                                {
+                                    'e': (Rational(883538977080,1) + Rational(695599733440,1)*exp(2*pi*I*Rational(1,60)) + Rational(1140912407960,1)*exp(2*pi*I*Rational(2,60)) + Rational(247668200600,1)*exp(2*pi*I*Rational(4,60)) + Rational(-498939430980,1)*exp(2*pi*I*Rational(5,60)) + Rational(247668200600,1)*exp(2*pi*I*Rational(6,60)) + Rational(668948955040,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1140912407960,1)*exp(2*pi*I*Rational(8,60)) + Rational(-695599733440,1)*exp(2*pi*I*Rational(9,60)) + Rational(-358415365480,1)*exp(2*pi*I*Rational(10,60)) + Rational(-695599733440,1)*exp(2*pi*I*Rational(11,60)) + Rational(-668948955040,1)*exp(2*pi*I*Rational(13,60)) + Rational(-247668200600,1)*exp(2*pi*I*Rational(14,60)) + Rational(1442446527100,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -9
+                                },
+                                {
+                                    'e': (Rational(2878856912240,1) + Rational(-1745906701552,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1745906701552,1)*exp(2*pi*I*Rational(4,60)) + Rational(4662020717754,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1745906701552,1)*exp(2*pi*I*Rational(6,60)) + Rational(-2665248586752,1)*exp(2*pi*I*Rational(7,60)) + Rational(1745906701552,1)*exp(2*pi*I*Rational(8,60)) + Rational(-566475105344,1)*exp(2*pi*I*Rational(10,60)) + Rational(2665248586752,1)*exp(2*pi*I*Rational(13,60)) + Rational(1745906701552,1)*exp(2*pi*I*Rational(14,60)) + Rational(-4662020717754,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -8
+                                },
+                                {
+                                    'e': (Rational(7276091372280,1) + Rational(4827557620416,1)*exp(2*pi*I*Rational(1,60)) + Rational(-2592848910504,1)*exp(2*pi*I*Rational(2,60)) + Rational(-8862061330344,1)*exp(2*pi*I*Rational(4,60)) + Rational(6251718178596,1)*exp(2*pi*I*Rational(5,60)) + Rational(-8862061330344,1)*exp(2*pi*I*Rational(6,60)) + Rational(-13983149187168,1)*exp(2*pi*I*Rational(7,60)) + Rational(2592848910504,1)*exp(2*pi*I*Rational(8,60)) + Rational(-4827557620416,1)*exp(2*pi*I*Rational(9,60)) + Rational(2084631807192,1)*exp(2*pi*I*Rational(10,60)) + Rational(-4827557620416,1)*exp(2*pi*I*Rational(11,60)) + Rational(13983149187168,1)*exp(2*pi*I*Rational(13,60)) + Rational(8862061330344,1)*exp(2*pi*I*Rational(14,60)) + Rational(-2517371102748,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -7
+                                },
+                                {
+                                    'e': (Rational(-24305940492650,1) + Rational(12206175125330,1)*exp(2*pi*I*Rational(2,60)) + Rational(12206175125330,1)*exp(2*pi*I*Rational(4,60)) + Rational(12868616340141,1)*exp(2*pi*I*Rational(5,60)) + Rational(12206175125330,1)*exp(2*pi*I*Rational(6,60)) + Rational(12345859715802,1)*exp(2*pi*I*Rational(7,60)) + Rational(-12206175125330,1)*exp(2*pi*I*Rational(8,60)) + Rational(6049882683660,1)*exp(2*pi*I*Rational(10,60)) + Rational(-12345859715802,1)*exp(2*pi*I*Rational(13,60)) + Rational(-12206175125330,1)*exp(2*pi*I*Rational(14,60)) + Rational(-12868616340141,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -6
+                                },
+                                {
+                                    'e': (Rational(-5600988148768,1) + Rational(17164635661696,1)*exp(2*pi*I*Rational(1,60)) + Rational(27928885948000,1)*exp(2*pi*I*Rational(2,60)) + Rational(-6127470450080,1)*exp(2*pi*I*Rational(4,60)) + Rational(2552828413488,1)*exp(2*pi*I*Rational(5,60)) + Rational(-6127470450080,1)*exp(2*pi*I*Rational(6,60)) + Rational(-14961691721408,1)*exp(2*pi*I*Rational(7,60)) + Rational(-27928885948000,1)*exp(2*pi*I*Rational(8,60)) + Rational(-17164635661696,1)*exp(2*pi*I*Rational(9,60)) + Rational(18655647501024,1)*exp(2*pi*I*Rational(10,60)) + Rational(-17164635661696,1)*exp(2*pi*I*Rational(11,60)) + Rational(14961691721408,1)*exp(2*pi*I*Rational(13,60)) + Rational(6127470450080,1)*exp(2*pi*I*Rational(14,60)) + Rational(612819815344,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -5
+                                },
+                                {
+                                    'e': (Rational(-23367201322080,1) + Rational(26289757794144,1)*exp(2*pi*I*Rational(2,60)) + Rational(26289757794144,1)*exp(2*pi*I*Rational(4,60)) + Rational(-9687790080648,1)*exp(2*pi*I*Rational(5,60)) + Rational(26289757794144,1)*exp(2*pi*I*Rational(6,60)) + Rational(26946565161984,1)*exp(2*pi*I*Rational(7,60)) + Rational(-26289757794144,1)*exp(2*pi*I*Rational(8,60)) + Rational(-1461278236032,1)*exp(2*pi*I*Rational(10,60)) + Rational(-26946565161984,1)*exp(2*pi*I*Rational(13,60)) + Rational(-26289757794144,1)*exp(2*pi*I*Rational(14,60)) + Rational(9687790080648,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -4
+                                },
+                                {
+                                    'e': (Rational(79139585895520,1) + Rational(17340108745600,1)*exp(2*pi*I*Rational(1,60)) + Rational(1446173155040,1)*exp(2*pi*I*Rational(2,60)) + Rational(-45227501120800,1)*exp(2*pi*I*Rational(4,60)) + Rational(26765189521680,1)*exp(2*pi*I*Rational(5,60)) + Rational(-45227501120800,1)*exp(2*pi*I*Rational(6,60)) + Rational(-77027838472640,1)*exp(2*pi*I*Rational(7,60)) + Rational(-1446173155040,1)*exp(2*pi*I*Rational(8,60)) + Rational(-17340108745600,1)*exp(2*pi*I*Rational(9,60)) + Rational(-5976943996320,1)*exp(2*pi*I*Rational(10,60)) + Rational(-17340108745600,1)*exp(2*pi*I*Rational(11,60)) + Rational(77027838472640,1)*exp(2*pi*I*Rational(13,60)) + Rational(45227501120800,1)*exp(2*pi*I*Rational(14,60)) + Rational(-25697093325680,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -3
+                                },
+                                {
+                                    'e': (Rational(150719625951700,1) + Rational(-108562562345380,1)*exp(2*pi*I*Rational(2,60)) + Rational(-108562562345380,1)*exp(2*pi*I*Rational(4,60)) + Rational(70640071936434,1)*exp(2*pi*I*Rational(5,60)) + Rational(-108562562345380,1)*exp(2*pi*I*Rational(6,60)) + Rational(-116409881792412,1)*exp(2*pi*I*Rational(7,60)) + Rational(108562562345380,1)*exp(2*pi*I*Rational(8,60)) + Rational(-21078531803160,1)*exp(2*pi*I*Rational(10,60)) + Rational(116409881792412,1)*exp(2*pi*I*Rational(13,60)) + Rational(108562562345380,1)*exp(2*pi*I*Rational(14,60)) + Rational(-70640071936434,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -2
+                                },
+                                {
+                                    'e': (Rational(-50359274791280,1) + Rational(-158487593472,1)*exp(2*pi*I*Rational(1,60)) + Rational(-39412193140528,1)*exp(2*pi*I*Rational(2,60)) + Rational(62526598111952,1)*exp(2*pi*I*Rational(4,60)) + Rational(-6225209644472,1)*exp(2*pi*I*Rational(5,60)) + Rational(62526598111952,1)*exp(2*pi*I*Rational(6,60)) + Rational(-34563054000384,1)*exp(2*pi*I*Rational(7,60)) + Rational(39412193140528,1)*exp(2*pi*I*Rational(8,60)) + Rational(158487593472,1)*exp(2*pi*I*Rational(9,60)) + Rational(-34153951271856,1)*exp(2*pi*I*Rational(10,60)) + Rational(158487593472,1)*exp(2*pi*I*Rational(11,60)) + Rational(34563054000384,1)*exp(2*pi*I*Rational(13,60)) + Rational(-62526598111952,1)*exp(2*pi*I*Rational(14,60)) + Rational(-14495514331064,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': -1
+                                },
+                                {
+                                    'e': (Rational(247783929998748,1)*exp(2*pi*I*Rational(1,12)) + Rational(-247783929998748,1)*exp(2*pi*I*Rational(3,12))),
+                                    'm': 0
+                                },
+                                {
+                                    'e': (Rational(51579516461200,1) + Rational(158487593472,1)*exp(2*pi*I*Rational(1,60)) + Rational(62526598111952,1)*exp(2*pi*I*Rational(2,60)) + Rational(-39412193140528,1)*exp(2*pi*I*Rational(4,60)) + Rational(14337026737592,1)*exp(2*pi*I*Rational(5,60)) + Rational(-39412193140528,1)*exp(2*pi*I*Rational(6,60)) + Rational(-34721541593856,1)*exp(2*pi*I*Rational(7,60)) + Rational(-62526598111952,1)*exp(2*pi*I*Rational(8,60)) + Rational(-158487593472,1)*exp(2*pi*I*Rational(9,60)) + Rational(21986627951184,1)*exp(2*pi*I*Rational(10,60)) + Rational(-158487593472,1)*exp(2*pi*I*Rational(11,60)) + Rational(34721541593856,1)*exp(2*pi*I*Rational(13,60)) + Rational(39412193140528,1)*exp(2*pi*I*Rational(14,60)) + Rational(6383697237944,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 1
+                                },
+                                {
+                                    'e': (Rational(98677624567340,1) + Rational(-17219477472860,1)*exp(2*pi*I*Rational(2,60)) + Rational(-17219477472860,1)*exp(2*pi*I*Rational(4,60)) + Rational(-1039306814286,1)*exp(2*pi*I*Rational(5,60)) + Rational(-17219477472860,1)*exp(2*pi*I*Rational(6,60)) + Rational(16893143464548,1)*exp(2*pi*I*Rational(7,60)) + Rational(17219477472860,1)*exp(2*pi*I*Rational(8,60)) + Rational(-40729073547240,1)*exp(2*pi*I*Rational(10,60)) + Rational(-16893143464548,1)*exp(2*pi*I*Rational(13,60)) + Rational(17219477472860,1)*exp(2*pi*I*Rational(14,60)) + Rational(1039306814286,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 2
+                                },
+                                {
+                                    'e': (Rational(32465911619680,1) + Rational(-17340108745600,1)*exp(2*pi*I*Rational(1,60)) + Rational(-45227501120800,1)*exp(2*pi*I*Rational(2,60)) + Rational(1446173155040,1)*exp(2*pi*I*Rational(4,60)) + Rational(43037202071280,1)*exp(2*pi*I*Rational(5,60)) + Rational(1446173155040,1)*exp(2*pi*I*Rational(6,60)) + Rational(-59687729727040,1)*exp(2*pi*I*Rational(7,60)) + Rational(45227501120800,1)*exp(2*pi*I*Rational(8,60)) + Rational(17340108745600,1)*exp(2*pi*I*Rational(9,60)) + Rational(-27935140778400,1)*exp(2*pi*I*Rational(10,60)) + Rational(17340108745600,1)*exp(2*pi*I*Rational(11,60)) + Rational(59687729727040,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1446173155040,1)*exp(2*pi*I*Rational(14,60)) + Rational(-44105298267280,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 3
+                                },
+                                {
+                                    'e': (Rational(-75601786653600,1) + Rational(25433071456416,1)*exp(2*pi*I*Rational(2,60)) + Rational(25433071456416,1)*exp(2*pi*I*Rational(4,60)) + Rational(1408289678712,1)*exp(2*pi*I*Rational(5,60)) + Rational(25433071456416,1)*exp(2*pi*I*Rational(6,60)) + Rational(17570754929664,1)*exp(2*pi*I*Rational(7,60)) + Rational(-25433071456416,1)*exp(2*pi*I*Rational(8,60)) + Rational(25084357598592,1)*exp(2*pi*I*Rational(10,60)) + Rational(-17570754929664,1)*exp(2*pi*I*Rational(13,60)) + Rational(-25433071456416,1)*exp(2*pi*I*Rational(14,60)) + Rational(-1408289678712,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 4
+                                },
+                                {
+                                    'e': (Rational(-39657344546848,1) + Rational(-17164635661696,1)*exp(2*pi*I*Rational(1,60)) + Rational(-6127470450080,1)*exp(2*pi*I*Rational(2,60)) + Rational(27928885948000,1)*exp(2*pi*I*Rational(4,60)) + Rational(16551815846352,1)*exp(2*pi*I*Rational(5,60)) + Rational(27928885948000,1)*exp(2*pi*I*Rational(6,60)) + Rational(2202943940288,1)*exp(2*pi*I*Rational(7,60)) + Rational(6127470450080,1)*exp(2*pi*I*Rational(8,60)) + Rational(17164635661696,1)*exp(2*pi*I*Rational(9,60)) + Rational(-6927188902176,1)*exp(2*pi*I*Rational(10,60)) + Rational(17164635661696,1)*exp(2*pi*I*Rational(11,60)) + Rational(-2202943940288,1)*exp(2*pi*I*Rational(13,60)) + Rational(-27928885948000,1)*exp(2*pi*I*Rational(14,60)) + Rational(-19717464075184,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 5
+                                },
+                                {
+                                    'e': (Rational(-23179431831190,1) + Rational(11424005134510,1)*exp(2*pi*I*Rational(2,60)) + Rational(11424005134510,1)*exp(2*pi*I*Rational(4,60)) + Rational(14455314729261,1)*exp(2*pi*I*Rational(5,60)) + Rational(11424005134510,1)*exp(2*pi*I*Rational(6,60)) + Rational(9048439815642,1)*exp(2*pi*I*Rational(7,60)) + Rational(-11424005134510,1)*exp(2*pi*I*Rational(8,60)) + Rational(5877713348340,1)*exp(2*pi*I*Rational(10,60)) + Rational(-9048439815642,1)*exp(2*pi*I*Rational(13,60)) + Rational(-11424005134510,1)*exp(2*pi*I*Rational(14,60)) + Rational(-14455314729261,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 6
+                                },
+                                {
+                                    'e': (Rational(1006878952440,1) + Rational(-4827557620416,1)*exp(2*pi*I*Rational(1,60)) + Rational(-8862061330344,1)*exp(2*pi*I*Rational(2,60)) + Rational(-2592848910504,1)*exp(2*pi*I*Rational(4,60)) + Rational(7344928723164,1)*exp(2*pi*I*Rational(5,60)) + Rational(-2592848910504,1)*exp(2*pi*I*Rational(6,60)) + Rational(-9155591566752,1)*exp(2*pi*I*Rational(7,60)) + Rational(8862061330344,1)*exp(2*pi*I*Rational(8,60)) + Rational(4827557620416,1)*exp(2*pi*I*Rational(9,60)) + Rational(-498661849128,1)*exp(2*pi*I*Rational(10,60)) + Rational(4827557620416,1)*exp(2*pi*I*Rational(11,60)) + Rational(9155591566752,1)*exp(2*pi*I*Rational(13,60)) + Rational(2592848910504,1)*exp(2*pi*I*Rational(14,60)) + Rational(-11079275799012,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 7
+                                },
+                                {
+                                    'e': (Rational(2942848262800,1) + Rational(-1296612666128,1)*exp(2*pi*I*Rational(2,60)) + Rational(-1296612666128,1)*exp(2*pi*I*Rational(4,60)) + Rational(2450247487674,1)*exp(2*pi*I*Rational(5,60)) + Rational(-1296612666128,1)*exp(2*pi*I*Rational(6,60)) + Rational(46582699008,1)*exp(2*pi*I*Rational(7,60)) + Rational(1296612666128,1)*exp(2*pi*I*Rational(8,60)) + Rational(-823117798336,1)*exp(2*pi*I*Rational(10,60)) + Rational(-46582699008,1)*exp(2*pi*I*Rational(13,60)) + Rational(1296612666128,1)*exp(2*pi*I*Rational(14,60)) + Rational(-2450247487674,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 8
+                                },
+                                {
+                                    'e': (Rational(-9705230280,1) + Rational(-695599733440,1)*exp(2*pi*I*Rational(1,60)) + Rational(247668200600,1)*exp(2*pi*I*Rational(2,60)) + Rational(1140912407960,1)*exp(2*pi*I*Rational(4,60)) + Rational(-746846793660,1)*exp(2*pi*I*Rational(5,60)) + Rational(1140912407960,1)*exp(2*pi*I*Rational(6,60)) + Rational(1364548688480,1)*exp(2*pi*I*Rational(7,60)) + Rational(-247668200600,1)*exp(2*pi*I*Rational(8,60)) + Rational(695599733440,1)*exp(2*pi*I*Rational(9,60)) + Rational(-772791812200,1)*exp(2*pi*I*Rational(10,60)) + Rational(695599733440,1)*exp(2*pi*I*Rational(11,60)) + Rational(-1364548688480,1)*exp(2*pi*I*Rational(13,60)) + Rational(-1140912407960,1)*exp(2*pi*I*Rational(14,60)) + Rational(-196660302460,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 9
+                                },
+                                {
+                                    'e': (Rational(433368636958,1) + Rational(-204659012438,1)*exp(2*pi*I*Rational(2,60)) + Rational(-204659012438,1)*exp(2*pi*I*Rational(4,60)) + Rational(243451604385,1)*exp(2*pi*I*Rational(5,60)) + Rational(-204659012438,1)*exp(2*pi*I*Rational(6,60)) + Rational(-270302421822,1)*exp(2*pi*I*Rational(7,60)) + Rational(204659012438,1)*exp(2*pi*I*Rational(8,60)) + Rational(-114354812260,1)*exp(2*pi*I*Rational(10,60)) + Rational(270302421822,1)*exp(2*pi*I*Rational(13,60)) + Rational(204659012438,1)*exp(2*pi*I*Rational(14,60)) + Rational(-243451604385,1)*exp(2*pi*I*Rational(15,60))),
+                                    'm': 10
+                                }
+                            ],
+                            'mu': 5
+                        }
+                    ]
+                }
+            ],
+            'vector_count': 121
+        },
+        'from': 'rotation/Ih#/subduction_basis',
+        'full_set': 'rotation/Ih#/subduction_basis/full_set',
+        'status': 'split'
+    },
     'subduction_corepresentations': {
         'J_max': 6,
         'g': [

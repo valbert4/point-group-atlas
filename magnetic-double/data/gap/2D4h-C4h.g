@@ -2420,6 +2420,20 @@ o3md := rec(
   ],
   ("splitting") := [
     rec(
+      ("blocks") := [
+        rec(
+          ("N") := 1,
+          ("copy") := 1,
+          ("corepresentation") := "1E1hg",
+          ("partners") := [ rec( ("mu") := 1, ("terms") := [ rec( ("e") := -1*E(8)^3, ("i") := 2 ) ] ) ]
+        ),
+        rec(
+          ("N") := 1,
+          ("copy") := 1,
+          ("corepresentation") := "2E1hg",
+          ("partners") := [ rec( ("mu") := 1, ("terms") := [ rec( ("e") := E(8), ("i") := 1 ) ] ) ]
+        )
+      ],
       ("irrep") := "E1hg",
       ("terms") := [
         rec( ("corepresentation") := "1E1hg", ("multiplicity") := 1 ),
@@ -2427,6 +2441,20 @@ o3md := rec(
       ]
     ),
     rec(
+      ("blocks") := [
+        rec(
+          ("N") := 1,
+          ("copy") := 1,
+          ("corepresentation") := "1E3hg",
+          ("partners") := [ rec( ("mu") := 1, ("terms") := [ rec( ("e") := E(8), ("i") := 2 ) ] ) ]
+        ),
+        rec(
+          ("N") := 1,
+          ("copy") := 1,
+          ("corepresentation") := "2E3hg",
+          ("partners") := [ rec( ("mu") := 1, ("terms") := [ rec( ("e") := -1*E(8)^3, ("i") := 1 ) ] ) ]
+        )
+      ],
       ("irrep") := "E3hg",
       ("terms") := [
         rec( ("corepresentation") := "1E3hg", ("multiplicity") := 1 ),
@@ -2434,6 +2462,20 @@ o3md := rec(
       ]
     ),
     rec(
+      ("blocks") := [
+        rec(
+          ("N") := 1,
+          ("copy") := 1,
+          ("corepresentation") := "1E1hu",
+          ("partners") := [ rec( ("mu") := 1, ("terms") := [ rec( ("e") := -1*E(8)^3, ("i") := 2 ) ] ) ]
+        ),
+        rec(
+          ("N") := 1,
+          ("copy") := 1,
+          ("corepresentation") := "2E1hu",
+          ("partners") := [ rec( ("mu") := 1, ("terms") := [ rec( ("e") := E(8), ("i") := 1 ) ] ) ]
+        )
+      ],
       ("irrep") := "E1hu",
       ("terms") := [
         rec( ("corepresentation") := "1E1hu", ("multiplicity") := 1 ),
@@ -2441,6 +2483,20 @@ o3md := rec(
       ]
     ),
     rec(
+      ("blocks") := [
+        rec(
+          ("N") := 1,
+          ("copy") := 1,
+          ("corepresentation") := "1E3hu",
+          ("partners") := [ rec( ("mu") := 1, ("terms") := [ rec( ("e") := E(8), ("i") := 2 ) ] ) ]
+        ),
+        rec(
+          ("N") := 1,
+          ("copy") := 1,
+          ("corepresentation") := "2E3hu",
+          ("partners") := [ rec( ("mu") := 1, ("terms") := [ rec( ("e") := -1*E(8)^3, ("i") := 1 ) ] ) ]
+        )
+      ],
       ("irrep") := "E3hu",
       ("terms") := [
         rec( ("corepresentation") := "1E3hu", ("multiplicity") := 1 ),
@@ -2448,6 +2504,1302 @@ o3md := rec(
       ]
     )
   ],
+  ("subduction_basis") := rec(
+    ("enumerated") := rec(
+      ("block_count") := 132,
+      ("blocks") := [
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 1,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 1,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 3,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 3,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 3,
+          ("vectors") := [ rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 3 ) ], ("mu") := 1 ) ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 3,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -3 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 5,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 5,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 5,
+          ("vectors") := [ rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 3 ) ], ("mu") := 1 ) ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 5,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -5 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 5,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -3 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 5,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 5 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 7,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 7,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -7 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 7,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 7,
+          ("vectors") := [ rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 7 ) ], ("mu") := 1 ) ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 7,
+          ("vectors") := [ rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 3 ) ], ("mu") := 1 ) ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 7,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -5 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 7,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -3 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 7,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 5 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 9,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 9,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -7 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 9,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 9 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 9,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 9,
+          ("vectors") := [ rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 7 ) ], ("mu") := 1 ) ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 9,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -9 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 9,
+          ("vectors") := [ rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 3 ) ], ("mu") := 1 ) ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 9,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -5 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 9,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -3 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 9,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 5 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 11,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 11,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -7 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 11,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 9 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 11,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 11,
+          ("vectors") := [ rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 7 ) ], ("mu") := 1 ) ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 11,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -9 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 11,
+          ("vectors") := [ rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 3 ) ], ("mu") := 1 ) ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 11,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -5 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 11,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 11 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 11,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -3 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 11,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 5 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 11,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -11 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 13,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 13,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -7 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 13,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 9 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 13,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 13,
+          ("vectors") := [ rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 7 ) ], ("mu") := 1 ) ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 13,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -9 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 13,
+          ("vectors") := [ rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 3 ) ], ("mu") := 1 ) ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 13,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -5 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 13,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 11 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 4 ),
+          ("kappa") := 4,
+          ("twoJ") := 13,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -13 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 13,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -3 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 13,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 5 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 13,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -11 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 4 ),
+          ("kappa") := 4,
+          ("twoJ") := 13,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 13 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 15,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 15,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -7 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 15,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 9 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 4 ),
+          ("kappa") := 4,
+          ("twoJ") := 15,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -15 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 15,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 15,
+          ("vectors") := [ rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 7 ) ], ("mu") := 1 ) ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 15,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -9 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 4 ),
+          ("kappa") := 4,
+          ("twoJ") := 15,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 15 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 15,
+          ("vectors") := [ rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 3 ) ], ("mu") := 1 ) ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 15,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -5 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 15,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 11 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 4 ),
+          ("kappa") := 4,
+          ("twoJ") := 15,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -13 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 15,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -3 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 15,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 5 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 15,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -11 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 4 ),
+          ("kappa") := 4,
+          ("twoJ") := 15,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 13 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 17,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 17,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -7 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 17,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 9 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 4 ),
+          ("kappa") := 4,
+          ("twoJ") := 17,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -15 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 5 ),
+          ("kappa") := 5,
+          ("twoJ") := 17,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 17 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 17,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 17,
+          ("vectors") := [ rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 7 ) ], ("mu") := 1 ) ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 17,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -9 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 4 ),
+          ("kappa") := 4,
+          ("twoJ") := 17,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 15 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 5 ),
+          ("kappa") := 5,
+          ("twoJ") := 17,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -17 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 17,
+          ("vectors") := [ rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 3 ) ], ("mu") := 1 ) ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 17,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -5 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 17,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 11 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 4 ),
+          ("kappa") := 4,
+          ("twoJ") := 17,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -13 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 17,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -3 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 17,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 5 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 17,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -11 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 4 ),
+          ("kappa") := 4,
+          ("twoJ") := 17,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 13 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 19,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 19,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -7 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 19,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 9 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 4 ),
+          ("kappa") := 4,
+          ("twoJ") := 19,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -15 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 5 ),
+          ("kappa") := 5,
+          ("twoJ") := 19,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 17 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 19,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 19,
+          ("vectors") := [ rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 7 ) ], ("mu") := 1 ) ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 19,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -9 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 4 ),
+          ("kappa") := 4,
+          ("twoJ") := 19,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 15 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 5 ),
+          ("kappa") := 5,
+          ("twoJ") := 19,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -17 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 19,
+          ("vectors") := [ rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 3 ) ], ("mu") := 1 ) ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 19,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -5 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 19,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 11 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 4 ),
+          ("kappa") := 4,
+          ("twoJ") := 19,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -13 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 5 ),
+          ("kappa") := 5,
+          ("twoJ") := 19,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 19 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 19,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -3 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 19,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 5 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 19,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -11 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 4 ),
+          ("kappa") := 4,
+          ("twoJ") := 19,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 13 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 5 ),
+          ("kappa") := 5,
+          ("twoJ") := 19,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -19 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -7 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 9 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 4 ),
+          ("kappa") := 4,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -15 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 5 ),
+          ("kappa") := 5,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 17 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -1 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 21,
+          ("vectors") := [ rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 7 ) ], ("mu") := 1 ) ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -9 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 4 ),
+          ("kappa") := 4,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 15 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E1hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E1hg", ("kappa") := 5 ),
+          ("kappa") := 5,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -17 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 21,
+          ("vectors") := [ rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 3 ) ], ("mu") := 1 ) ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -5 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 11 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 4 ),
+          ("kappa") := 4,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -13 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 5 ),
+          ("kappa") := 5,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := 19 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "1E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 6 ),
+          ("kappa") := 6,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("twoM") := -21 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 1 ),
+          ("kappa") := 1,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -3 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 2 ),
+          ("kappa") := 2,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 5 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 3 ),
+          ("kappa") := 3,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -11 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 4 ),
+          ("kappa") := 4,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 13 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 5 ),
+          ("kappa") := 5,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := -19 ) ], ("mu") := 1 )
+          ]
+        ),
+        rec(
+          ("corepresentation") := "2E3hg",
+          ("dim") := 1,
+          ("from") := rec( ("irrep") := "E3hg", ("kappa") := 6 ),
+          ("kappa") := 6,
+          ("twoJ") := 21,
+          ("vectors") := [
+            rec( ("components") := [ rec( ("e") := -1*E(8)^3, ("twoM") := 21 ) ], ("mu") := 1 )
+          ]
+        )
+      ],
+      ("twoJ_max") := 21,
+      ("twoJ_min") := 1,
+      ("vector_count") := 132
+    ),
+    ("from") := "double/2D4h#/subduction_basis",
+    ("status") := "split"
+  ),
   ("subduction_corepresentations") := rec(
     ("g") := [
       rec(

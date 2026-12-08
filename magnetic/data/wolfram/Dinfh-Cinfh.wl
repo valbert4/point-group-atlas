@@ -1988,14 +1988,76 @@ o3m = <|
   },
   "splitting" -> {
     <|
+      "blocks" -> {
+        <|
+          "cases" -> {
+            <|
+              "N" -> 1,
+              "condition" -> "always",
+              "partners" -> {<|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1|>}|>}
+            |>
+          },
+          "copy" -> 1,
+          "corepresentation" -> "Ag"
+        |>
+      },
       "irrep" -> "A1g",
       "terms" -> {<|"corepresentation" -> "Ag", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "cases" -> {
+            <|
+              "N" -> 1,
+              "condition" -> "always",
+              "partners" -> {<|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 1|>}|>}
+            |>
+          },
+          "copy" -> 1,
+          "corepresentation" -> "Ag"
+        |>
+      },
       "irrep" -> "A2g",
       "terms" -> {<|"corepresentation" -> "Ag", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "cases" -> {
+            <|
+              "N" -> 1,
+              "condition" -> "n even",
+              "partners" -> {<|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2|>}|>}
+            |>,
+            <|
+              "N" -> 1,
+              "condition" -> "n odd",
+              "partners" -> {<|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 2|>}|>}
+            |>
+          },
+          "copy" -> 1,
+          "corepresentation" -> "1Eg",
+          "index" -> "n"
+        |>,
+        <|
+          "cases" -> {
+            <|
+              "N" -> 1,
+              "condition" -> "n even",
+              "partners" -> {<|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1|>}|>}
+            |>,
+            <|
+              "N" -> 1,
+              "condition" -> "n odd",
+              "partners" -> {<|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 1|>}|>}
+            |>
+          },
+          "copy" -> 1,
+          "corepresentation" -> "2Eg",
+          "index" -> "n"
+        |>
+      },
       "index" -> "n",
       "irrep" -> "Eg",
       "terms" -> {
@@ -2004,14 +2066,76 @@ o3m = <|
       }
     |>,
     <|
+      "blocks" -> {
+        <|
+          "cases" -> {
+            <|
+              "N" -> 1,
+              "condition" -> "always",
+              "partners" -> {<|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1|>}|>}
+            |>
+          },
+          "copy" -> 1,
+          "corepresentation" -> "Au"
+        |>
+      },
       "irrep" -> "A1u",
       "terms" -> {<|"corepresentation" -> "Au", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "cases" -> {
+            <|
+              "N" -> 1,
+              "condition" -> "always",
+              "partners" -> {<|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 1|>}|>}
+            |>
+          },
+          "copy" -> 1,
+          "corepresentation" -> "Au"
+        |>
+      },
       "irrep" -> "A2u",
       "terms" -> {<|"corepresentation" -> "Au", "multiplicity" -> 1|>}
     |>,
     <|
+      "blocks" -> {
+        <|
+          "cases" -> {
+            <|
+              "N" -> 1,
+              "condition" -> "n even",
+              "partners" -> {<|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 2|>}|>}
+            |>,
+            <|
+              "N" -> 1,
+              "condition" -> "n odd",
+              "partners" -> {<|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 2|>}|>}
+            |>
+          },
+          "copy" -> 1,
+          "corepresentation" -> "1Eu",
+          "index" -> "n"
+        |>,
+        <|
+          "cases" -> {
+            <|
+              "N" -> 1,
+              "condition" -> "n even",
+              "partners" -> {<|"mu" -> 1, "terms" -> {<|"e" -> Exp[2 Pi I/4], "i" -> 1|>}|>}
+            |>,
+            <|
+              "N" -> 1,
+              "condition" -> "n odd",
+              "partners" -> {<|"mu" -> 1, "terms" -> {<|"e" -> 1, "i" -> 1|>}|>}
+            |>
+          },
+          "copy" -> 1,
+          "corepresentation" -> "2Eu",
+          "index" -> "n"
+        |>
+      },
       "index" -> "n",
       "irrep" -> "Eu",
       "terms" -> {
@@ -2020,6 +2144,238 @@ o3m = <|
       }
     |>
   },
+  "subduction_basis" -> <|
+    "enumerated" -> <|
+      "J_max" -> 4,
+      "J_min" -> 0,
+      "block_count" -> 25,
+      "blocks" -> {
+        <|
+          "J" -> 0,
+          "corepresentation" -> "Ag",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "A1g", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> 0|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 1,
+          "corepresentation" -> "Au",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "A2u", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> Exp[2 Pi I/4], "m" -> 0|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 1,
+          "corepresentation" -> "1Eu",
+          "dim" -> 1,
+          "from" -> <|"index" -> "1", "irrep" -> "Eu", "kappa" -> 1|>,
+          "index" -> "1",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> 1|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 1,
+          "corepresentation" -> "2Eu",
+          "dim" -> 1,
+          "from" -> <|"index" -> "1", "irrep" -> "Eu", "kappa" -> 1|>,
+          "index" -> "1",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> -1|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 2,
+          "corepresentation" -> "Ag",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "A1g", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> 0|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 2,
+          "corepresentation" -> "1Eg",
+          "dim" -> 1,
+          "from" -> <|"index" -> "1", "irrep" -> "Eg", "kappa" -> 1|>,
+          "index" -> "1",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> Exp[2 Pi I/4], "m" -> 1|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 2,
+          "corepresentation" -> "1Eg",
+          "dim" -> 1,
+          "from" -> <|"index" -> "2", "irrep" -> "Eg", "kappa" -> 1|>,
+          "index" -> "2",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> 2|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 2,
+          "corepresentation" -> "2Eg",
+          "dim" -> 1,
+          "from" -> <|"index" -> "1", "irrep" -> "Eg", "kappa" -> 1|>,
+          "index" -> "1",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> Exp[2 Pi I/4], "m" -> -1|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 2,
+          "corepresentation" -> "2Eg",
+          "dim" -> 1,
+          "from" -> <|"index" -> "2", "irrep" -> "Eg", "kappa" -> 1|>,
+          "index" -> "2",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> -2|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 3,
+          "corepresentation" -> "Au",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "A2u", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> Exp[2 Pi I/4], "m" -> 0|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 3,
+          "corepresentation" -> "1Eu",
+          "dim" -> 1,
+          "from" -> <|"index" -> "1", "irrep" -> "Eu", "kappa" -> 1|>,
+          "index" -> "1",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> 1|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 3,
+          "corepresentation" -> "1Eu",
+          "dim" -> 1,
+          "from" -> <|"index" -> "2", "irrep" -> "Eu", "kappa" -> 1|>,
+          "index" -> "2",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> Exp[2 Pi I/4], "m" -> 2|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 3,
+          "corepresentation" -> "1Eu",
+          "dim" -> 1,
+          "from" -> <|"index" -> "3", "irrep" -> "Eu", "kappa" -> 1|>,
+          "index" -> "3",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> 3|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 3,
+          "corepresentation" -> "2Eu",
+          "dim" -> 1,
+          "from" -> <|"index" -> "1", "irrep" -> "Eu", "kappa" -> 1|>,
+          "index" -> "1",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> -1|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 3,
+          "corepresentation" -> "2Eu",
+          "dim" -> 1,
+          "from" -> <|"index" -> "2", "irrep" -> "Eu", "kappa" -> 1|>,
+          "index" -> "2",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> Exp[2 Pi I/4], "m" -> -2|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 3,
+          "corepresentation" -> "2Eu",
+          "dim" -> 1,
+          "from" -> <|"index" -> "3", "irrep" -> "Eu", "kappa" -> 1|>,
+          "index" -> "3",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> -3|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 4,
+          "corepresentation" -> "Ag",
+          "dim" -> 1,
+          "from" -> <|"irrep" -> "A1g", "kappa" -> 1|>,
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> 0|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 4,
+          "corepresentation" -> "1Eg",
+          "dim" -> 1,
+          "from" -> <|"index" -> "1", "irrep" -> "Eg", "kappa" -> 1|>,
+          "index" -> "1",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> Exp[2 Pi I/4], "m" -> 1|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 4,
+          "corepresentation" -> "1Eg",
+          "dim" -> 1,
+          "from" -> <|"index" -> "2", "irrep" -> "Eg", "kappa" -> 1|>,
+          "index" -> "2",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> 2|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 4,
+          "corepresentation" -> "1Eg",
+          "dim" -> 1,
+          "from" -> <|"index" -> "3", "irrep" -> "Eg", "kappa" -> 1|>,
+          "index" -> "3",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> Exp[2 Pi I/4], "m" -> 3|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 4,
+          "corepresentation" -> "1Eg",
+          "dim" -> 1,
+          "from" -> <|"index" -> "4", "irrep" -> "Eg", "kappa" -> 1|>,
+          "index" -> "4",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> 4|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 4,
+          "corepresentation" -> "2Eg",
+          "dim" -> 1,
+          "from" -> <|"index" -> "1", "irrep" -> "Eg", "kappa" -> 1|>,
+          "index" -> "1",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> Exp[2 Pi I/4], "m" -> -1|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 4,
+          "corepresentation" -> "2Eg",
+          "dim" -> 1,
+          "from" -> <|"index" -> "2", "irrep" -> "Eg", "kappa" -> 1|>,
+          "index" -> "2",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> -2|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 4,
+          "corepresentation" -> "2Eg",
+          "dim" -> 1,
+          "from" -> <|"index" -> "3", "irrep" -> "Eg", "kappa" -> 1|>,
+          "index" -> "3",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> Exp[2 Pi I/4], "m" -> -3|>}, "mu" -> 1|>}
+        |>,
+        <|
+          "J" -> 4,
+          "corepresentation" -> "2Eg",
+          "dim" -> 1,
+          "from" -> <|"index" -> "4", "irrep" -> "Eg", "kappa" -> 1|>,
+          "index" -> "4",
+          "kappa" -> 1,
+          "vectors" -> {<|"components" -> {<|"e" -> 1, "m" -> -4|>}, "mu" -> 1|>}
+        |>
+      },
+      "vector_count" -> 25
+    |>,
+    "from" -> "rotation/Dinfh#/subduction_basis",
+    "status" -> "split"
+  |>,
   "subduction_corepresentations" -> <|
     "J_max" -> 6,
     "g" -> {

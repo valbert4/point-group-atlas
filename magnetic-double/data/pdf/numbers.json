@@ -29,6 +29,7 @@
     },
     "2C10-C5": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -59,6 +60,7 @@
     },
     "2C10h-C10": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -75,6 +77,7 @@
     },
     "2C10h-C5h": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -91,6 +94,7 @@
     },
     "2C10h-S10": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -121,6 +125,7 @@
     },
     "2C10v-C10": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -136,6 +141,7 @@
     },
     "2C10v-C5v": {
       "e:constants": "1.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -177,6 +183,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C11h-C11": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -206,6 +213,7 @@
     },
     "2C11v-C11": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -234,6 +242,7 @@
     },
     "2C12-C6": {
       "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -262,6 +271,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C12h-C12": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -278,6 +288,7 @@
     },
     "2C12h-C6h": {
       "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -294,6 +305,7 @@
     },
     "2C12h-S12": {
       "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -323,6 +335,7 @@
     },
     "2C12v-C12": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -338,6 +351,7 @@
     },
     "2C12v-C6v": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -366,6 +380,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C1h-C1": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -393,6 +408,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C1v-C1": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -420,6 +436,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C2-C1": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -447,6 +464,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C2h-C1v": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -462,6 +480,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C2h-C2": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -477,6 +496,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C2h-S2": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -504,6 +524,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C2v-C1v": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -518,6 +539,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C2v-C2": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -558,6 +580,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C3h-C3": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -587,6 +610,7 @@
     },
     "2C3v-C3": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -614,6 +638,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C4-C2": {
+      "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -642,6 +668,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C4h-C2h": {
+      "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -657,6 +685,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C4h-C4": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -672,6 +701,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C4h-S4": {
+      "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -700,6 +731,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C4v-C2v": {
+      "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -716,6 +749,7 @@
     },
     "2C4v-C4": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -759,6 +793,7 @@
     },
     "2C5h-C5": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -789,6 +824,7 @@
     },
     "2C5v-C5": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -817,6 +853,7 @@
     },
     "2C6-C3": {
       "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -846,6 +883,7 @@
     },
     "2C6h-C3h": {
       "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -861,6 +899,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C6h-C6": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -877,6 +916,7 @@
     },
     "2C6h-S6": {
       "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -906,6 +946,7 @@
     },
     "2C6v-C3v": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -922,6 +963,7 @@
     },
     "2C6v-C6": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -962,6 +1004,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C7h-C7": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -991,6 +1034,7 @@
     },
     "2C7v-C7": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1019,6 +1063,7 @@
     },
     "2C8-C4": {
       "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1048,6 +1093,7 @@
     },
     "2C8h-C4h": {
       "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1063,6 +1109,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C8h-C8": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1079,6 +1126,7 @@
     },
     "2C8h-S8": {
       "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1108,6 +1156,7 @@
     },
     "2C8v-C4v": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1124,6 +1173,7 @@
     },
     "2C8v-C8": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1164,6 +1214,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2C9h-C9": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1193,6 +1244,7 @@
     },
     "2C9v-C9": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1236,6 +1288,7 @@
     },
     "2Cinfh-Cinf": {
       "e:pinrule": "4.1.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1266,6 +1319,7 @@
     },
     "2Cinfv-Cinf": {
       "e:pinrule": "4.1.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1293,6 +1347,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D1-C1": {
+      "e:constants": "4.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1322,6 +1378,7 @@
     },
     "2D10-C10": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1337,6 +1394,7 @@
     },
     "2D10-D5": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1367,6 +1425,7 @@
     },
     "2D10d-C10v": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1383,6 +1442,7 @@
     },
     "2D10d-D10": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1399,6 +1459,7 @@
     },
     "2D10d-S20": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1428,6 +1489,7 @@
     },
     "2D10h-C10h": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1443,6 +1505,7 @@
     },
     "2D10h-C10v": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1459,6 +1522,7 @@
     },
     "2D10h-D10": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1475,6 +1539,7 @@
     },
     "2D10h-D5d": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1491,6 +1556,7 @@
     },
     "2D10h-D5h": {
       "e:constants": "1.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1520,6 +1586,7 @@
     },
     "2D11-C11": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1548,6 +1615,7 @@
     },
     "2D11d-C11v": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1563,6 +1631,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D11d-D11": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1579,6 +1648,7 @@
     },
     "2D11d-S22": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1607,6 +1677,7 @@
     },
     "2D11h-C11h": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1621,6 +1692,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D11h-C11v": {
+      "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1636,6 +1709,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D11h-D11": {
+      "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1665,6 +1740,7 @@
     },
     "2D12-C12": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1680,6 +1756,7 @@
     },
     "2D12-D6": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1709,6 +1786,7 @@
     },
     "2D12d-C12v": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1725,6 +1803,7 @@
     },
     "2D12d-D12": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1741,6 +1820,7 @@
     },
     "2D12d-S24": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1769,6 +1849,7 @@
     },
     "2D12h-C12h": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1783,6 +1864,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D12h-C12v": {
+      "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1798,6 +1881,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D12h-D12": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1814,6 +1898,7 @@
     },
     "2D12h-D6d": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1830,6 +1915,7 @@
     },
     "2D12h-D6h": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1858,6 +1944,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D1d-C1v": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1873,6 +1960,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D1d-C2": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1888,6 +1976,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D1d-S2": {
+      "e:constants": "4.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1915,6 +2005,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D1h-C1v": {
+      "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1929,6 +2021,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D1h-C2": {
+      "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1956,6 +2050,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D2-C2": {
+      "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1983,6 +2079,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D2d-C2v": {
+      "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -1998,6 +2096,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D2d-D2": {
+      "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2014,6 +2114,7 @@
     },
     "2D2d-S4": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2041,6 +2142,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D2h-C2h": {
+      "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2055,6 +2158,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D2h-C2v": {
+      "e:constants": "4.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2070,6 +2175,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D2h-D2": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2099,6 +2205,7 @@
     },
     "2D3-C3": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2127,6 +2234,7 @@
     },
     "2D3d-C3v": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2142,6 +2250,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D3d-D3": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2158,6 +2267,7 @@
     },
     "2D3d-S6": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2186,6 +2296,7 @@
     },
     "2D3h-C3h": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2200,6 +2311,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D3h-C3v": {
+      "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2215,6 +2328,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D3h-D3": {
+      "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2244,6 +2359,7 @@
     },
     "2D4-C4": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2258,6 +2374,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D4-D2": {
+      "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2287,6 +2405,7 @@
     },
     "2D4d-C4v": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2303,6 +2422,7 @@
     },
     "2D4d-D4": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2319,6 +2439,7 @@
     },
     "2D4d-S8": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2347,6 +2468,7 @@
     },
     "2D4h-C4h": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2361,6 +2483,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D4h-C4v": {
+      "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2376,6 +2500,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D4h-D2d": {
+      "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2391,6 +2517,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D4h-D2h": {
+      "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2406,6 +2534,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D4h-D4": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2436,6 +2565,7 @@
     },
     "2D5-C5": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2465,6 +2595,7 @@
     },
     "2D5d-C5v": {
       "e:constants": "1.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2481,6 +2612,7 @@
     },
     "2D5d-D5": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2497,6 +2629,7 @@
     },
     "2D5d-S10": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2526,6 +2659,7 @@
     },
     "2D5h-C5h": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2541,6 +2675,7 @@
     },
     "2D5h-C5v": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2557,6 +2692,7 @@
     },
     "2D5h-D5": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2586,6 +2722,7 @@
     },
     "2D6-C6": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2601,6 +2738,7 @@
     },
     "2D6-D3": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2630,6 +2768,7 @@
     },
     "2D6d-C6v": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2646,6 +2785,7 @@
     },
     "2D6d-D6": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2662,6 +2802,7 @@
     },
     "2D6d-S12": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2690,6 +2831,7 @@
     },
     "2D6h-C6h": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2704,6 +2846,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D6h-C6v": {
+      "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2720,6 +2864,7 @@
     },
     "2D6h-D3d": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2736,6 +2881,7 @@
     },
     "2D6h-D3h": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2751,6 +2897,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D6h-D6": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2780,6 +2927,7 @@
     },
     "2D7-C7": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2808,6 +2956,7 @@
     },
     "2D7d-C7v": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2823,6 +2972,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D7d-D7": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2839,6 +2989,7 @@
     },
     "2D7d-S14": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2867,6 +3018,7 @@
     },
     "2D7h-C7h": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2881,6 +3033,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D7h-C7v": {
+      "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2896,6 +3050,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D7h-D7": {
+      "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2925,6 +3081,7 @@
     },
     "2D8-C8": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2940,6 +3097,7 @@
     },
     "2D8-D4": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2969,6 +3127,7 @@
     },
     "2D8d-C8v": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -2985,6 +3144,7 @@
     },
     "2D8d-D8": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3001,6 +3161,7 @@
     },
     "2D8d-S16": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3029,6 +3190,7 @@
     },
     "2D8h-C8h": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3043,6 +3205,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D8h-C8v": {
+      "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3059,6 +3223,7 @@
     },
     "2D8h-D4d": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3075,6 +3240,7 @@
     },
     "2D8h-D4h": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3090,6 +3256,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D8h-D8": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3119,6 +3286,7 @@
     },
     "2D9-C9": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3147,6 +3315,7 @@
     },
     "2D9d-C9v": {
       "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3162,6 +3331,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D9d-D9": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3178,6 +3348,7 @@
     },
     "2D9d-S18": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3206,6 +3377,7 @@
     },
     "2D9h-C9h": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3220,6 +3392,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D9h-C9v": {
+      "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3235,6 +3409,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2D9h-D9": {
+      "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3264,7 +3440,9 @@
       "s:symmetrized_powers": "2.4"
     },
     "2Dinf-Cinf": {
+      "e:constants": "2.2.1",
       "e:pinrule": "4.1.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3293,7 +3471,9 @@
       "s:symmetrized_powers": "2.4"
     },
     "2Dinfh-Cinfh": {
+      "e:constants": "2.2.1",
       "e:pinrule": "4.1.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3308,7 +3488,9 @@
       "s:symmetrized_powers": "2.4"
     },
     "2Dinfh-Cinfv": {
+      "e:constants": "2.6.1",
       "e:pinrule": "4.1.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3325,6 +3507,7 @@
     },
     "2Dinfh-Dinf": {
       "e:pinrule": "4.1.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3369,6 +3552,7 @@
     },
     "2Ih-I": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3398,6 +3582,7 @@
     },
     "2O-T": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3434,6 +3619,7 @@
       "e:cube": "2.4.2",
       "e:pinrule": "4.1.1",
       "e:powers": "2.4.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3462,6 +3648,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2Oh-O": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3477,6 +3664,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2Oh-Td": {
+      "e:constants": "2.3.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3493,6 +3682,7 @@
     },
     "2Oh-Th": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3523,6 +3713,7 @@
     },
     "2S10-C5": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3552,6 +3743,7 @@
     },
     "2S12-C6": {
       "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3580,6 +3772,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2S14-C7": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3609,6 +3802,7 @@
     },
     "2S16-C8": {
       "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3637,6 +3831,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2S18-C9": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3665,6 +3860,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2S2-C1": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3695,6 +3891,7 @@
     },
     "2S20-C10": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3723,6 +3920,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2S22-C11": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3752,6 +3950,7 @@
     },
     "2S24-C12": {
       "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3780,6 +3979,8 @@
       "s:symmetrized_powers": "2.4"
     },
     "2S4-C2": {
+      "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3808,6 +4009,7 @@
       "s:symmetrized_powers": "2.4"
     },
     "2S6-C3": {
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3837,6 +4039,7 @@
     },
     "2S8-C4": {
       "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3897,6 +4100,7 @@
     },
     "2Td-T": {
       "e:constants": "2.2.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
@@ -3927,6 +4131,7 @@
     },
     "2Th-T": {
       "e:constants": "2.6.1",
+      "s:bases": "4.2",
       "s:character_table": "2.2",
       "s:clebsch_gordan": "2.6",
       "s:corep_matrices": "2.3",
