@@ -2705,6 +2705,8 @@ o3md = <|
     "symmetry_number" -> "rotation/O3#/group/symmetry_number"
   |>,
   "invariants" -> <|
+    "binary" -> <|"generators" -> {}, "ring" -> "double/SU2#/invariants/binary"|>,
+    "molien" -> <|"instances" -> "double/SU2#/invariants/molien/instances", "levels" -> {}|>,
     "two_vectors" -> "magnetic/O3-SO3#/invariants/two_vectors",
     "vector_pairs" -> "magnetic/O3-SO3#/invariants/vector_pairs"
   |>,
@@ -2902,6 +2904,7 @@ o3md = <|
     <|"component" -> "Cphi", "sign" -> 1|>,
     <|"component" -> "iCphi", "sign" -> -1|>
   },
+  "spin_orbitals" -> "double/Pinminus3#/spin_orbitals",
   "splitting" -> {
     <|
       "blocks" -> {

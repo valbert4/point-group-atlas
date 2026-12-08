@@ -3657,6 +3657,114 @@ o3md = {
         'symmetry_number': 'rotation/S14#/group/symmetry_number'
     },
     'invariants': {
+        'binary': {
+            'generators': [
+                {
+                    'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'generator': 1}],
+                    'degree': 2
+                },
+                {
+                    'components': [{'e': Rational(1,1), 'generator': 2}, {'e': Rational(1,1), 'generator': 3}],
+                    'degree': 14
+                },
+                {
+                    'components': [{'generator': 2, 'q': [1, 1]}, {'generator': 3, 'q': [-1, 1]}],
+                    'degree': 14,
+                    'factor': (Rational(1,1)*exp(2*pi*I*Rational(1,4)))
+                }
+            ],
+            'real_form': 'pointless',
+            'relation': {
+                'degree': 28,
+                'terms': [
+                    {'exponents': [0, 0, 2], 'value': Rational(1,1)},
+                    {'exponents': [0, 2, 0], 'value': Rational(1,1)},
+                    {'exponents': [14, 0, 0], 'value': Rational(4,1)}
+                ]
+            },
+            'ring': 'double/2S14#/invariants/binary',
+            'semi_invariants': [
+                {
+                    'case': 'c',
+                    'irrep': '1E1g',
+                    'module': 'double/2S14#/invariants/binary/semi_invariants/0',
+                    'partner': '2E1g'
+                },
+                {
+                    'case': 'c',
+                    'irrep': '2E1g',
+                    'module': 'double/2S14#/invariants/binary/semi_invariants/1',
+                    'partner': '1E1g'
+                },
+                {
+                    'case': 'c',
+                    'irrep': '1E2g',
+                    'module': 'double/2S14#/invariants/binary/semi_invariants/2',
+                    'partner': '2E2g'
+                },
+                {
+                    'case': 'c',
+                    'irrep': '2E2g',
+                    'module': 'double/2S14#/invariants/binary/semi_invariants/3',
+                    'partner': '1E2g'
+                },
+                {
+                    'case': 'c',
+                    'irrep': '1E3g',
+                    'module': 'double/2S14#/invariants/binary/semi_invariants/4',
+                    'partner': '2E3g'
+                },
+                {
+                    'case': 'c',
+                    'irrep': '2E3g',
+                    'module': 'double/2S14#/invariants/binary/semi_invariants/5',
+                    'partner': '1E3g'
+                },
+                {
+                    'case': 'b',
+                    'irrep': 'A7hg',
+                    'module': 'double/2S14#/invariants/binary/semi_invariants/6',
+                    'pairs': [{'components': [{'e': Rational(1,1), 'generator': 1}], 'degree': 7}]
+                },
+                {
+                    'case': 'c',
+                    'irrep': '1E1hg',
+                    'module': 'double/2S14#/invariants/binary/semi_invariants/7',
+                    'partner': '2E1hg'
+                },
+                {
+                    'case': 'c',
+                    'irrep': '2E1hg',
+                    'module': 'double/2S14#/invariants/binary/semi_invariants/8',
+                    'partner': '1E1hg'
+                },
+                {
+                    'case': 'c',
+                    'irrep': '1E3hg',
+                    'module': 'double/2S14#/invariants/binary/semi_invariants/9',
+                    'partner': '2E3hg'
+                },
+                {
+                    'case': 'c',
+                    'irrep': '2E3hg',
+                    'module': 'double/2S14#/invariants/binary/semi_invariants/10',
+                    'partner': '1E3hg'
+                },
+                {
+                    'case': 'c',
+                    'irrep': '1E5hg',
+                    'module': 'double/2S14#/invariants/binary/semi_invariants/11',
+                    'partner': '2E5hg'
+                },
+                {
+                    'case': 'c',
+                    'irrep': '2E5hg',
+                    'module': 'double/2S14#/invariants/binary/semi_invariants/12',
+                    'partner': '1E5hg'
+                }
+            ]
+        },
+        'molien': 'double/2S14#/invariants/molien',
         'two_vectors': 'magnetic/S14-1p#/invariants/two_vectors',
         'vector_pairs': 'magnetic/S14-1p#/invariants/vector_pairs'
     },
@@ -4123,6 +4231,7 @@ o3md = {
         ]
     },
     'schema': 'point-group-atlas/magnetic-double/group/1',
+    'spin_orbitals': 'double/2S14#/spin_orbitals',
     'subduction_corepresentations': {
         'g': [
             {

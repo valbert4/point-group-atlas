@@ -1068,6 +1068,143 @@ o3m := rec(
   ),
   ("invariants") := rec(
     ("bases") := "rotation/D11d#/subduction_basis",
+    ("corepresentations") := [
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "A1",
+        ("dim") := 1,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("exponents") := "1" ) ], ("degree") := 1 )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 1 ], ("numerator") := [ 1 ] )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "A2",
+        ("dim") := 1,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("exponents") := "2" ) ], ("degree") := 2 )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1 ] )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "E1",
+        ("dim") := 2,
+        ("generators") := [
+          rec(
+            ("components") := [ rec( ("e") := -1*E(11)^6, ("exponents") := "1,1" ) ],
+            ("degree") := 2
+          ),
+          rec(
+            ("components") := [
+              rec( ("e") := 1, ("exponents") := "11,0" ),
+              rec( ("e") := 1, ("exponents") := "0,11" )
+            ],
+            ("degree") := 11
+          )
+        ],
+        ("hilbert_series") := rec(
+          ("denominator") := "rotation/C11v#/subduction_unitary/levels/0/symmetric/generating_function/denominator",
+          ("numerator") := "rotation/C11v#/subduction_unitary/levels/0/symmetric/generating_function/numerators/0/coefficients"
+        )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "E2",
+        ("dim") := 2,
+        ("generators") := [
+          rec(
+            ("components") := [ rec( ("e") := E(11), ("exponents") := "1,1" ) ],
+            ("degree") := 2
+          ),
+          rec(
+            ("components") := [
+              rec( ("e") := 1, ("exponents") := "11,0" ),
+              rec( ("e") := 1, ("exponents") := "0,11" )
+            ],
+            ("degree") := 11
+          )
+        ],
+        ("hilbert_series") := rec(
+          ("denominator") := "rotation/C11v#/subduction_unitary/levels/1/symmetric/generating_function/denominator",
+          ("numerator") := "rotation/C11v#/subduction_unitary/levels/1/symmetric/generating_function/numerators/0/coefficients"
+        )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "E3",
+        ("dim") := 2,
+        ("generators") := [
+          rec(
+            ("components") := [ rec( ("e") := -1*E(11)^7, ("exponents") := "1,1" ) ],
+            ("degree") := 2
+          ),
+          rec(
+            ("components") := [
+              rec( ("e") := 1, ("exponents") := "11,0" ),
+              rec( ("e") := 1, ("exponents") := "0,11" )
+            ],
+            ("degree") := 11
+          )
+        ],
+        ("hilbert_series") := rec(
+          ("denominator") := "rotation/C11v#/subduction_unitary/levels/2/symmetric/generating_function/denominator",
+          ("numerator") := "rotation/C11v#/subduction_unitary/levels/2/symmetric/generating_function/numerators/0/coefficients"
+        )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "E4",
+        ("dim") := 2,
+        ("generators") := [
+          rec(
+            ("components") := [ rec( ("e") := E(11)^2, ("exponents") := "1,1" ) ],
+            ("degree") := 2
+          ),
+          rec(
+            ("components") := [
+              rec( ("e") := 1, ("exponents") := "11,0" ),
+              rec( ("e") := 1, ("exponents") := "0,11" )
+            ],
+            ("degree") := 11
+          )
+        ],
+        ("hilbert_series") := rec(
+          ("denominator") := "rotation/C11v#/subduction_unitary/levels/3/symmetric/generating_function/denominator",
+          ("numerator") := "rotation/C11v#/subduction_unitary/levels/3/symmetric/generating_function/numerators/0/coefficients"
+        )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "E5",
+        ("dim") := 2,
+        ("generators") := [
+          rec(
+            ("components") := [ rec( ("e") := -1*E(11)^8, ("exponents") := "1,1" ) ],
+            ("degree") := 2
+          ),
+          rec(
+            ("components") := [
+              rec( ("e") := 1, ("exponents") := "11,0" ),
+              rec( ("e") := 1, ("exponents") := "0,11" )
+            ],
+            ("degree") := 11
+          )
+        ],
+        ("hilbert_series") := rec(
+          ("denominator") := "rotation/C11v#/subduction_unitary/levels/4/symmetric/generating_function/denominator",
+          ("numerator") := "rotation/C11v#/subduction_unitary/levels/4/symmetric/generating_function/numerators/0/coefficients"
+        )
+      )
+    ],
     ("multipoles") := [
       rec(
         ("J") := 0,

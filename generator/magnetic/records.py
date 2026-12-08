@@ -230,6 +230,9 @@ def record(stem):
         BWB.add_to_record(CATALOGUE, stem, doc)
     # the couplings of the levels (section 35.2): level_couplings and vector_series, and the record's file of tensors
     LC.add_to_record(CATALOGUE, stem, doc)
+    # the invariants of each corepresentation (section 35.3)
+    from . import corep_invariants as CI
+    doc["invariants"]["corepresentations"] = CI.corep_entries(stem, doc)
     # the values of the invariants in two vectors that a record of volume I it names holds, by pointer (section 35.1)
     INV.point_to_volume_one(doc, INV.point_group_pairs)
     return doc

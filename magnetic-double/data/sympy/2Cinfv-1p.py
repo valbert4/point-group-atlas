@@ -321,6 +321,11 @@ o3md = {
         'symmetry_number': 'rotation/Cinfv#/group/symmetry_number'
     },
     'invariants': {
+        'binary': {
+            'generators': [{'components': [{'e': Rational(1,1), 'generator': 1}], 'degree': 4}],
+            'ring': 'double/2Cinfv#/invariants/binary'
+        },
+        'molien': 'double/2Cinfv#/invariants/molien',
         'two_vectors': 'magnetic/Cinfv-1p#/invariants/two_vectors',
         'vector_pairs': 'magnetic/Cinfv-1p#/invariants/vector_pairs'
     },
@@ -560,6 +565,7 @@ o3md = {
         'symbols': {'index': 'n', 'rank': 'J'}
     },
     'schema': 'point-group-atlas/magnetic-double/group-continuous/1',
+    'spin_orbitals': 'double/2Cinfv#/spin_orbitals',
     'subduction_corepresentations': {
         'g': [
             [{'corepresentation': 'Eh', 'index': Rational(1,2), 'multiplicity': 1}],

@@ -991,6 +991,95 @@ o3m = <|
   |>,
   "invariants" -> <|
     "bases" -> "rotation/Oh#/subduction_basis",
+    "corepresentations" -> {
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "Ag",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "1"|>}, "degree" -> 1|>},
+        "hilbert_series" -> <|"denominator" -> {1}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "1Eg",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "3"|>}, "degree" -> 3|>},
+        "hilbert_series" -> <|"denominator" -> {3}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "2Eg",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "3"|>}, "degree" -> 3|>},
+        "hilbert_series" -> <|"denominator" -> {3}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "conjugator" -> "rotation/Th#/subduction_unitary/levels/0/chain/image/conjugator",
+        "corepresentation" -> "Tg",
+        "dim" -> 3,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "generator" -> 1|>}, "degree" -> 2|>,
+          <|"components" -> {<|"e" -> Exp[2 Pi I/4], "generator" -> 2|>}, "degree" -> 3|>,
+          <|"components" -> {<|"e" -> 1, "generator" -> 3|>}, "degree" -> 4|>,
+          <|"components" -> {<|"e" -> Exp[2 Pi I/4], "generator" -> 4|>}, "degree" -> 6|>
+        },
+        "hilbert_series" -> <|
+          "denominator" -> "rotation/Th#/subduction_unitary/levels/0/symmetric/generating_function/denominator",
+          "numerator" -> "rotation/Th#/subduction_unitary/levels/0/symmetric/generating_function/numerators/0/coefficients"
+        |>,
+        "ring" -> "rotation/T#/invariants"
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "Au",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "2"|>}, "degree" -> 2|>},
+        "hilbert_series" -> <|"denominator" -> {2}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "1Eu",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "6"|>}, "degree" -> 6|>},
+        "hilbert_series" -> <|"denominator" -> {6}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "2Eu",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "6"|>}, "degree" -> 6|>},
+        "hilbert_series" -> <|"denominator" -> {6}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "conjugator" -> "rotation/Th#/subduction_unitary/levels/1/chain/image/conjugator",
+        "corepresentation" -> "Tu",
+        "dim" -> 3,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "generator" -> 1|>}, "degree" -> 2|>,
+          <|"components" -> {<|"e" -> 1, "generator" -> 2|>}, "degree" -> 4|>,
+          <|
+            "components" -> {<|"e" -> 2, "generator" -> 3|>, <|"e" -> -15, "generator" -> 4|>},
+            "degree" -> 6
+          |>,
+          <|"components" -> {<|"e" -> Exp[2 Pi I/4], "generator" -> 4|>}, "degree" -> 6|>
+        },
+        "hilbert_series" -> <|
+          "denominator" -> "rotation/Th#/subduction_unitary/levels/1/symmetric/generating_function/denominator",
+          "numerator" -> "rotation/Th#/subduction_unitary/levels/1/symmetric/generating_function/numerators/0/coefficients"
+        |>,
+        "ring" -> "rotation/Th#/invariants"
+      |>
+    },
     "multipoles" -> {
       <|
         "J" -> 0,

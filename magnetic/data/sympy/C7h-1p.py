@@ -1268,6 +1268,165 @@ o3m = {
     },
     'invariants': {
         'bases': 'rotation/C7h#/subduction_basis',
+        'corepresentations': [
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': 'Ap',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '1'}], 'degree': 1}],
+                'hilbert_series': {'denominator': [1], 'numerator': [1]}
+            },
+            {
+                'case': 'c',
+                'complete': True,
+                'corepresentation': '1E1p',
+                'dim': 2,
+                'generators': [
+                    {'components': [{'e': Rational(1,1), 'exponents': '1,1'}], 'degree': 2},
+                    {
+                        'components': [
+                            {'e': Rational(1,1), 'exponents': '7,0'},
+                            {'e': Rational(1,1), 'exponents': '0,7'}
+                        ],
+                        'degree': 7
+                    },
+                    {
+                        'components': [{'exponents': '7,0', 'q': [1, 1]}, {'exponents': '0,7', 'q': [-1, 1]}],
+                        'degree': 7,
+                        'factor': (Rational(1,1)*exp(2*pi*I*Rational(1,4)))
+                    }
+                ],
+                'hilbert_series': {'denominator': [2, 7], 'numerator': [1, 0, 0, 0, 0, 0, 0, 1]}
+            },
+            {
+                'case': 'c',
+                'complete': True,
+                'corepresentation': '1E2p',
+                'dim': 2,
+                'generators': [
+                    {'components': [{'e': Rational(1,1), 'exponents': '1,1'}], 'degree': 2},
+                    {
+                        'components': [
+                            {'e': Rational(1,1), 'exponents': '7,0'},
+                            {'e': Rational(1,1), 'exponents': '0,7'}
+                        ],
+                        'degree': 7
+                    },
+                    {
+                        'components': [{'exponents': '7,0', 'q': [1, 1]}, {'exponents': '0,7', 'q': [-1, 1]}],
+                        'degree': 7,
+                        'factor': (Rational(1,1)*exp(2*pi*I*Rational(1,4)))
+                    }
+                ],
+                'hilbert_series': {'denominator': [2, 7], 'numerator': [1, 0, 0, 0, 0, 0, 0, 1]}
+            },
+            {
+                'case': 'c',
+                'complete': True,
+                'corepresentation': '1E3p',
+                'dim': 2,
+                'generators': [
+                    {'components': [{'e': Rational(1,1), 'exponents': '1,1'}], 'degree': 2},
+                    {
+                        'components': [
+                            {'e': Rational(1,1), 'exponents': '7,0'},
+                            {'e': Rational(1,1), 'exponents': '0,7'}
+                        ],
+                        'degree': 7
+                    },
+                    {
+                        'components': [{'exponents': '7,0', 'q': [1, 1]}, {'exponents': '0,7', 'q': [-1, 1]}],
+                        'degree': 7,
+                        'factor': (Rational(1,1)*exp(2*pi*I*Rational(1,4)))
+                    }
+                ],
+                'hilbert_series': {'denominator': [2, 7], 'numerator': [1, 0, 0, 0, 0, 0, 0, 1]}
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': 'App',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '2'}], 'degree': 2}],
+                'hilbert_series': {'denominator': [2], 'numerator': [1]}
+            },
+            {
+                'case': 'c',
+                'complete': True,
+                'corepresentation': '1E1pp',
+                'dim': 2,
+                'generators': [
+                    {'components': [{'e': Rational(1,1), 'exponents': '1,1'}], 'degree': 2},
+                    {
+                        'components': [
+                            {'e': Rational(1,1), 'exponents': '14,0'},
+                            {'e': Rational(1,1), 'exponents': '0,14'}
+                        ],
+                        'degree': 14
+                    },
+                    {
+                        'components': [{'exponents': '14,0', 'q': [1, 1]}, {'exponents': '0,14', 'q': [-1, 1]}],
+                        'degree': 14,
+                        'factor': (Rational(1,1)*exp(2*pi*I*Rational(1,4)))
+                    }
+                ],
+                'hilbert_series': {
+                    'denominator': [2, 14],
+                    'numerator': [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+                }
+            },
+            {
+                'case': 'c',
+                'complete': True,
+                'corepresentation': '1E2pp',
+                'dim': 2,
+                'generators': [
+                    {'components': [{'e': Rational(1,1), 'exponents': '1,1'}], 'degree': 2},
+                    {
+                        'components': [
+                            {'e': Rational(1,1), 'exponents': '14,0'},
+                            {'e': Rational(1,1), 'exponents': '0,14'}
+                        ],
+                        'degree': 14
+                    },
+                    {
+                        'components': [{'exponents': '14,0', 'q': [1, 1]}, {'exponents': '0,14', 'q': [-1, 1]}],
+                        'degree': 14,
+                        'factor': (Rational(1,1)*exp(2*pi*I*Rational(1,4)))
+                    }
+                ],
+                'hilbert_series': {
+                    'denominator': [2, 14],
+                    'numerator': [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+                }
+            },
+            {
+                'case': 'c',
+                'complete': True,
+                'corepresentation': '1E3pp',
+                'dim': 2,
+                'generators': [
+                    {'components': [{'e': Rational(1,1), 'exponents': '1,1'}], 'degree': 2},
+                    {
+                        'components': [
+                            {'e': Rational(1,1), 'exponents': '14,0'},
+                            {'e': Rational(1,1), 'exponents': '0,14'}
+                        ],
+                        'degree': 14
+                    },
+                    {
+                        'components': [{'exponents': '14,0', 'q': [1, 1]}, {'exponents': '0,14', 'q': [-1, 1]}],
+                        'degree': 14,
+                        'factor': (Rational(1,1)*exp(2*pi*I*Rational(1,4)))
+                    }
+                ],
+                'hilbert_series': {
+                    'denominator': [2, 14],
+                    'numerator': [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+                }
+            }
+        ],
         'multipoles': [
             {
                 'J': 0,

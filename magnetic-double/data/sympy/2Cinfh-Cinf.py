@@ -304,6 +304,26 @@ o3md = {
         'symmetry_number': 'rotation/Cinfh#/group/symmetry_number'
     },
     'invariants': {
+        'binary': {
+            'generators': [
+                {
+                    'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'generator': 1}],
+                    'degree': 2
+                }
+            ],
+            'ring': 'double/2Cinf#/invariants/binary'
+        },
+        'molien': {
+            'families': 'double/2Cinf#/invariants/molien/families',
+            'levels': [
+                {
+                    'case': 'c',
+                    'corepresentation': '1Eh',
+                    'hilbert_series': 'double/2Cinf#/invariants/molien/levels/0/hilbert_series',
+                    'members': ['1Eh', '2Eh']
+                }
+            ]
+        },
         'two_vectors': 'magnetic/Cinfh-Cinf#/invariants/two_vectors',
         'vector_pairs': 'magnetic/Cinfh-Cinf#/invariants/vector_pairs'
     },
@@ -599,6 +619,7 @@ o3md = {
     'representative': {'component': 'iCphi', 'turn': [0, 1]},
     'schema': 'point-group-atlas/magnetic-double/group-continuous/1',
     'signs': [{'component': 'Cphi', 'sign': 1}, {'component': 'iCphi', 'sign': -1}],
+    'spin_orbitals': 'double/2Cinfh#/spin_orbitals',
     'splitting': [
         {
             'blocks': [

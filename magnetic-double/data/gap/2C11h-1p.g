@@ -7190,6 +7190,307 @@ o3md := rec(
     ("symmetry_number") := "rotation/C11h#/group/symmetry_number"
   ),
   ("invariants") := rec(
+    ("binary") := rec(
+      ("generators") := [
+        rec( ("components") := [ rec( ("e") := E(4), ("generator") := 1 ) ], ("degree") := 2 ),
+        rec(
+          ("components") := [ rec( ("e") := 1, ("generator") := 2 ), rec( ("e") := 1, ("generator") := 3 ) ],
+          ("degree") := 44
+        ),
+        rec(
+          ("components") := [
+            rec( ("generator") := 2, ("q") := [ 1, 1 ] ),
+            rec( ("generator") := 3, ("q") := [ -1, 1 ] )
+          ],
+          ("degree") := 44,
+          ("factor") := E(4)
+        )
+      ],
+      ("real_form") := "non-split",
+      ("relation") := rec(
+        ("degree") := 88,
+        ("terms") := [
+          rec( ("exponents") := [ 0, 0, 2 ], ("value") := -1 ),
+          rec( ("exponents") := [ 0, 2, 0 ], ("value") := -1 ),
+          rec( ("exponents") := [ 44, 0, 0 ], ("value") := 4 )
+        ]
+      ),
+      ("ring") := "double/2C11h#/invariants/binary",
+      ("semi_invariants") := [
+        rec(
+          ("case") := "c",
+          ("irrep") := "1E1p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/0",
+          ("partner") := "2E1p"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "2E1p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/1",
+          ("partner") := "1E1p"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "1E2p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/2",
+          ("partner") := "2E2p"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "2E2p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/3",
+          ("partner") := "1E2p"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "1E3p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/4",
+          ("partner") := "2E3p"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "2E3p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/5",
+          ("partner") := "1E3p"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "1E4p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/6",
+          ("partner") := "2E4p"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "2E4p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/7",
+          ("partner") := "1E4p"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "1E5p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/8",
+          ("partner") := "2E5p"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "2E5p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/9",
+          ("partner") := "1E5p"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := 1, ("generator") := 1 ), rec( ("e") := 1, ("generator") := 2 ) ],
+              ("degree") := 22
+            ),
+            rec(
+              ("components") := [
+                rec( ("generator") := 1, ("q") := [ 1, 1 ] ),
+                rec( ("generator") := 2, ("q") := [ -1, 1 ] )
+              ],
+              ("degree") := 22,
+              ("factor") := E(4)
+            )
+          ],
+          ("irrep") := "App",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/10"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "1E1pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/11",
+          ("partner") := "2E1pp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "2E1pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/12",
+          ("partner") := "1E1pp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "1E2pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/13",
+          ("partner") := "2E2pp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "2E2pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/14",
+          ("partner") := "1E2pp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "1E3pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/15",
+          ("partner") := "2E3pp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "2E3pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/16",
+          ("partner") := "1E3pp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "1E4pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/17",
+          ("partner") := "2E4pp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "2E4pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/18",
+          ("partner") := "1E4pp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "1E5pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/19",
+          ("partner") := "2E5pp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "2E5pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/20",
+          ("partner") := "1E5pp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E1hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/21",
+          ("partner") := "E1hpp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E3hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/22",
+          ("partner") := "E3hpp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E5hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/23",
+          ("partner") := "E5hpp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E7hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/24",
+          ("partner") := "E7hpp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E9hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/25",
+          ("partner") := "E9hpp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E11hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/26",
+          ("partner") := "E11hpp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E13hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/27",
+          ("partner") := "E13hpp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E15hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/28",
+          ("partner") := "E15hpp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E17hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/29",
+          ("partner") := "E17hpp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E19hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/30",
+          ("partner") := "E19hpp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E21hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/31",
+          ("partner") := "E21hpp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E1hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/32",
+          ("partner") := "E1hp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E3hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/33",
+          ("partner") := "E3hp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E5hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/34",
+          ("partner") := "E5hp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E7hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/35",
+          ("partner") := "E7hp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E9hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/36",
+          ("partner") := "E9hp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E11hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/37",
+          ("partner") := "E11hp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E13hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/38",
+          ("partner") := "E13hp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E15hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/39",
+          ("partner") := "E15hp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E17hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/40",
+          ("partner") := "E17hp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E19hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/41",
+          ("partner") := "E19hp"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "E21hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/42",
+          ("partner") := "E21hp"
+        )
+      ]
+    ),
+    ("molien") := "double/2C11h#/invariants/molien",
     ("two_vectors") := "magnetic/C11h-1p#/invariants/two_vectors",
     ("vector_pairs") := "magnetic/C11h-1p#/invariants/vector_pairs"
   ),
@@ -7802,6 +8103,7 @@ o3md := rec(
     ]
   ),
   ("schema") := "point-group-atlas/magnetic-double/group/1",
+  ("spin_orbitals") := "double/2C11h#/spin_orbitals",
   ("subduction_corepresentations") := rec(
     ("g") := [
       rec(

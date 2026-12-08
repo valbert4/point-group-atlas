@@ -393,6 +393,59 @@ o3md = <|
     "symmetry_number" -> "rotation/D3h#/group/symmetry_number"
   |>,
   "invariants" -> <|
+    "binary" -> <|
+      "generators" -> {
+        <|"components" -> {<|"e" -> 1, "generator" -> 1|>}, "degree" -> 4|>,
+        <|"components" -> {<|"e" -> 1, "generator" -> 2|>}, "degree" -> 6|>,
+        <|"components" -> {<|"e" -> 1, "generator" -> 3|>}, "degree" -> 8|>
+      },
+      "real_form" -> "split",
+      "relation" -> <|
+        "degree" -> 16,
+        "terms" -> {
+          <|"exponents" -> {0, 0, 2}, "value" -> -1|>,
+          <|"exponents" -> {1, 2, 0}, "value" -> 1|>,
+          <|"exponents" -> {4, 0, 0}, "value" -> 4|>
+        }
+      |>,
+      "ring" -> "double/2D3#/invariants/binary",
+      "semi_invariants" -> {
+        <|
+          "case" -> "a",
+          "generators" -> {
+            <|"components" -> {<|"e" -> Exp[2 Pi I/4], "generator" -> 1|>}, "degree" -> 2|>,
+            <|"components" -> {<|"e" -> Exp[2 Pi I/4], "generator" -> 2|>}, "degree" -> 6|>
+          },
+          "irrep" -> "A2",
+          "module" -> "double/2D3#/invariants/binary/semi_invariants/0"
+        |>,
+        <|
+          "case" -> "a",
+          "generators" -> {
+            <|
+              "components" -> {<|"e" -> -1 Exp[2 Pi I 3/8], "generator" -> 1|>},
+              "degree" -> 3
+            |>,
+            <|
+              "components" -> {<|"e" -> -1 Exp[2 Pi I 3/8], "generator" -> 2|>},
+              "degree" -> 5
+            |>
+          },
+          "irrep" -> "1E3h",
+          "module" -> "double/2D3#/invariants/binary/semi_invariants/1"
+        |>,
+        <|
+          "case" -> "a",
+          "generators" -> {
+            <|"components" -> {<|"e" -> Exp[2 Pi I/8], "generator" -> 1|>}, "degree" -> 3|>,
+            <|"components" -> {<|"e" -> Exp[2 Pi I/8], "generator" -> 2|>}, "degree" -> 5|>
+          },
+          "irrep" -> "2E3h",
+          "module" -> "double/2D3#/invariants/binary/semi_invariants/2"
+        |>
+      }
+    |>,
+    "molien" -> <|"irreps" -> "double/2D3#/invariants/molien/irreps", "levels" -> {}|>,
     "two_vectors" -> "magnetic/D3h-D3#/invariants/two_vectors",
     "vector_pairs" -> "magnetic/D3h-D3#/invariants/vector_pairs"
   |>,
@@ -587,6 +640,471 @@ o3md = <|
     <|"class" -> "bS3", "elements" -> {15, 17}, "sign" -> -1|>,
     <|"class" -> "sv", "elements" -> {18, 19, 20, 21, 22, 23}, "sign" -> -1|>
   },
+  "spin_orbitals" -> <|
+    "form" -> "LS",
+    "from" -> "double/2D3h#/spin_orbitals",
+    "shells" -> {
+      <|
+        "functions" -> {"s"},
+        "l" -> 0,
+        "levels" -> {
+          <|
+            "copies" -> {
+              <|
+                "corepresentation" -> "E1h",
+                "dim" -> 2,
+                "from" -> <|"irrep" -> "E1h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {<|"e" -> Exp[2 Pi I/8], "function" -> "s", "twoMs" -> -1|>},
+                    "mu" -> 1
+                  |>,
+                  <|
+                    "components" -> {<|"e" -> Exp[2 Pi I/8], "function" -> "s", "twoMs" -> 1|>},
+                    "mu" -> 2
+                  |>
+                }
+              |>
+            },
+            "orbital_id" -> "A1p"
+          |>
+        },
+        "shell" -> "s"
+      |>,
+      <|
+        "functions" -> {"p_x", "p_y", "p_z"},
+        "l" -> 1,
+        "levels" -> {
+          <|
+            "copies" -> {
+              <|
+                "corepresentation" -> "E1h",
+                "dim" -> 2,
+                "from" -> <|"irrep" -> "E5h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "p_x", "twoMs" -> 1|>,
+                      <|"e" -> -1 Exp[2 Pi I 3/8], "function" -> "p_y", "twoMs" -> 1|>
+                    },
+                    "mu" -> 1
+                  |>,
+                  <|
+                    "components" -> {
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "p_x", "twoMs" -> -1|>,
+                      <|"e" -> Exp[2 Pi I 3/8], "function" -> "p_y", "twoMs" -> -1|>
+                    },
+                    "mu" -> 2
+                  |>
+                }
+              |>,
+              <|
+                "corepresentation" -> "1E3h",
+                "dim" -> 1,
+                "from" -> <|"irrep" -> "E3h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "p_x", "twoMs" -> 1|>,
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "p_x", "twoMs" -> -1|>,
+                      <|"e" -> Exp[2 Pi I 3/8], "function" -> "p_y", "twoMs" -> 1|>,
+                      <|"e" -> -1 Exp[2 Pi I 3/8], "function" -> "p_y", "twoMs" -> -1|>
+                    },
+                    "mu" -> 1
+                  |>
+                }
+              |>,
+              <|
+                "corepresentation" -> "2E3h",
+                "dim" -> 1,
+                "from" -> <|"irrep" -> "E3h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {
+                      <|"e" -> -1 Exp[2 Pi I 3/8], "function" -> "p_x", "twoMs" -> 1|>,
+                      <|"e" -> Exp[2 Pi I 3/8], "function" -> "p_x", "twoMs" -> -1|>,
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "p_y", "twoMs" -> 1|>,
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "p_y", "twoMs" -> -1|>
+                    },
+                    "mu" -> 1
+                  |>
+                }
+              |>
+            },
+            "orbital_id" -> "E1p"
+          |>,
+          <|
+            "copies" -> {
+              <|
+                "corepresentation" -> "E1h",
+                "dim" -> 2,
+                "from" -> <|"irrep" -> "E5h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {<|"e" -> Exp[2 Pi I/8], "function" -> "p_z", "twoMs" -> -1|>},
+                    "mu" -> 1
+                  |>,
+                  <|
+                    "components" -> {<|"e" -> -1 Exp[2 Pi I/8], "function" -> "p_z", "twoMs" -> 1|>},
+                    "mu" -> 2
+                  |>
+                }
+              |>
+            },
+            "orbital_id" -> "A2pp"
+          |>
+        },
+        "shell" -> "p"
+      |>,
+      <|
+        "functions" -> {"d_z2", "d_x2-y2", "d_xy", "d_yz", "d_zx"},
+        "l" -> 2,
+        "levels" -> {
+          <|
+            "copies" -> {
+              <|
+                "corepresentation" -> "E1h",
+                "dim" -> 2,
+                "from" -> <|"irrep" -> "E1h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {<|"e" -> Exp[2 Pi I/8], "function" -> "d_z2", "twoMs" -> -1|>},
+                    "mu" -> 1
+                  |>,
+                  <|
+                    "components" -> {<|"e" -> Exp[2 Pi I/8], "function" -> "d_z2", "twoMs" -> 1|>},
+                    "mu" -> 2
+                  |>
+                }
+              |>
+            },
+            "orbital_id" -> "A1p"
+          |>,
+          <|
+            "copies" -> {
+              <|
+                "corepresentation" -> "E1h",
+                "dim" -> 2,
+                "from" -> <|"irrep" -> "E5h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "d_x2-y2", "twoMs" -> 1|>,
+                      <|"e" -> 2 Exp[2 Pi I 3/8], "function" -> "d_xy", "twoMs" -> 1|>
+                    },
+                    "mu" -> 1
+                  |>,
+                  <|
+                    "components" -> {
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "d_x2-y2", "twoMs" -> -1|>,
+                      <|"e" -> -2 Exp[2 Pi I 3/8], "function" -> "d_xy", "twoMs" -> -1|>
+                    },
+                    "mu" -> 2
+                  |>
+                }
+              |>,
+              <|
+                "corepresentation" -> "1E3h",
+                "dim" -> 1,
+                "from" -> <|"irrep" -> "E3h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "d_x2-y2", "twoMs" -> 1|>,
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "d_x2-y2", "twoMs" -> -1|>,
+                      <|"e" -> -2 Exp[2 Pi I 3/8], "function" -> "d_xy", "twoMs" -> 1|>,
+                      <|"e" -> 2 Exp[2 Pi I 3/8], "function" -> "d_xy", "twoMs" -> -1|>
+                    },
+                    "mu" -> 1
+                  |>
+                }
+              |>,
+              <|
+                "corepresentation" -> "2E3h",
+                "dim" -> 1,
+                "from" -> <|"irrep" -> "E3h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {
+                      <|"e" -> -1 Exp[2 Pi I 3/8], "function" -> "d_x2-y2", "twoMs" -> 1|>,
+                      <|"e" -> Exp[2 Pi I 3/8], "function" -> "d_x2-y2", "twoMs" -> -1|>,
+                      <|"e" -> -2 Exp[2 Pi I/8], "function" -> "d_xy", "twoMs" -> 1|>,
+                      <|"e" -> -2 Exp[2 Pi I/8], "function" -> "d_xy", "twoMs" -> -1|>
+                    },
+                    "mu" -> 1
+                  |>
+                }
+              |>
+            },
+            "orbital_id" -> "E1p"
+          |>,
+          <|
+            "copies" -> {
+              <|
+                "corepresentation" -> "E1h",
+                "dim" -> 2,
+                "from" -> <|"irrep" -> "E1h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {
+                      <|"e" -> -1 Exp[2 Pi I 3/8], "function" -> "d_yz", "twoMs" -> 1|>,
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "d_zx", "twoMs" -> 1|>
+                    },
+                    "mu" -> 1
+                  |>,
+                  <|
+                    "components" -> {
+                      <|"e" -> -1 Exp[2 Pi I 3/8], "function" -> "d_yz", "twoMs" -> -1|>,
+                      <|"e" -> -1 Exp[2 Pi I/8], "function" -> "d_zx", "twoMs" -> -1|>
+                    },
+                    "mu" -> 2
+                  |>
+                }
+              |>,
+              <|
+                "corepresentation" -> "1E3h",
+                "dim" -> 1,
+                "from" -> <|"irrep" -> "E3h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {
+                      <|"e" -> -1 Exp[2 Pi I 3/8], "function" -> "d_yz", "twoMs" -> 1|>,
+                      <|"e" -> -1 Exp[2 Pi I 3/8], "function" -> "d_yz", "twoMs" -> -1|>,
+                      <|"e" -> -1 Exp[2 Pi I/8], "function" -> "d_zx", "twoMs" -> 1|>,
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "d_zx", "twoMs" -> -1|>
+                    },
+                    "mu" -> 1
+                  |>
+                }
+              |>,
+              <|
+                "corepresentation" -> "2E3h",
+                "dim" -> 1,
+                "from" -> <|"irrep" -> "E3h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "d_yz", "twoMs" -> 1|>,
+                      <|"e" -> -1 Exp[2 Pi I/8], "function" -> "d_yz", "twoMs" -> -1|>,
+                      <|"e" -> -1 Exp[2 Pi I 3/8], "function" -> "d_zx", "twoMs" -> 1|>,
+                      <|"e" -> -1 Exp[2 Pi I 3/8], "function" -> "d_zx", "twoMs" -> -1|>
+                    },
+                    "mu" -> 1
+                  |>
+                }
+              |>
+            },
+            "orbital_id" -> "E1pp"
+          |>
+        },
+        "shell" -> "d"
+      |>,
+      <|
+        "functions" -> {"f_z3", "f_xz2", "f_yz2", "f_z(x2-y2)", "f_xyz", "f_x(x2-3y2)", "f_y(3x2-y2)"},
+        "l" -> 3,
+        "levels" -> {
+          <|
+            "copies" -> {
+              <|
+                "corepresentation" -> "E1h",
+                "dim" -> 2,
+                "from" -> <|"irrep" -> "E1h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {<|"e" -> Exp[2 Pi I/8], "function" -> "f_x(x2-3y2)", "twoMs" -> -1|>},
+                    "mu" -> 1
+                  |>,
+                  <|
+                    "components" -> {<|"e" -> Exp[2 Pi I/8], "function" -> "f_x(x2-3y2)", "twoMs" -> 1|>},
+                    "mu" -> 2
+                  |>
+                }
+              |>
+            },
+            "orbital_id" -> "A1p"
+          |>,
+          <|
+            "copies" -> {
+              <|
+                "corepresentation" -> "E1h",
+                "dim" -> 2,
+                "from" -> <|"irrep" -> "E1h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {<|"e" -> -1 Exp[2 Pi I 3/8], "function" -> "f_y(3x2-y2)", "twoMs" -> -1|>},
+                    "mu" -> 1
+                  |>,
+                  <|
+                    "components" -> {<|"e" -> Exp[2 Pi I 3/8], "function" -> "f_y(3x2-y2)", "twoMs" -> 1|>},
+                    "mu" -> 2
+                  |>
+                }
+              |>
+            },
+            "orbital_id" -> "A2p"
+          |>,
+          <|
+            "copies" -> {
+              <|
+                "corepresentation" -> "E1h",
+                "dim" -> 2,
+                "from" -> <|"irrep" -> "E5h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "f_xz2", "twoMs" -> 1|>,
+                      <|"e" -> -1 Exp[2 Pi I 3/8], "function" -> "f_yz2", "twoMs" -> 1|>
+                    },
+                    "mu" -> 1
+                  |>,
+                  <|
+                    "components" -> {
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "f_xz2", "twoMs" -> -1|>,
+                      <|"e" -> Exp[2 Pi I 3/8], "function" -> "f_yz2", "twoMs" -> -1|>
+                    },
+                    "mu" -> 2
+                  |>
+                }
+              |>,
+              <|
+                "corepresentation" -> "1E3h",
+                "dim" -> 1,
+                "from" -> <|"irrep" -> "E3h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "f_xz2", "twoMs" -> 1|>,
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "f_xz2", "twoMs" -> -1|>,
+                      <|"e" -> Exp[2 Pi I 3/8], "function" -> "f_yz2", "twoMs" -> 1|>,
+                      <|"e" -> -1 Exp[2 Pi I 3/8], "function" -> "f_yz2", "twoMs" -> -1|>
+                    },
+                    "mu" -> 1
+                  |>
+                }
+              |>,
+              <|
+                "corepresentation" -> "2E3h",
+                "dim" -> 1,
+                "from" -> <|"irrep" -> "E3h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {
+                      <|"e" -> -1 Exp[2 Pi I 3/8], "function" -> "f_xz2", "twoMs" -> 1|>,
+                      <|"e" -> Exp[2 Pi I 3/8], "function" -> "f_xz2", "twoMs" -> -1|>,
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "f_yz2", "twoMs" -> 1|>,
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "f_yz2", "twoMs" -> -1|>
+                    },
+                    "mu" -> 1
+                  |>
+                }
+              |>
+            },
+            "orbital_id" -> "E1p"
+          |>,
+          <|
+            "copies" -> {
+              <|
+                "corepresentation" -> "E1h",
+                "dim" -> 2,
+                "from" -> <|"irrep" -> "E5h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {<|"e" -> Exp[2 Pi I/8], "function" -> "f_z3", "twoMs" -> -1|>},
+                    "mu" -> 1
+                  |>,
+                  <|
+                    "components" -> {<|"e" -> -1 Exp[2 Pi I/8], "function" -> "f_z3", "twoMs" -> 1|>},
+                    "mu" -> 2
+                  |>
+                }
+              |>
+            },
+            "orbital_id" -> "A2pp"
+          |>,
+          <|
+            "copies" -> {
+              <|
+                "corepresentation" -> "E1h",
+                "dim" -> 2,
+                "from" -> <|"irrep" -> "E1h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "f_z(x2-y2)", "twoMs" -> 1|>,
+                      <|"e" -> 2 Exp[2 Pi I 3/8], "function" -> "f_xyz", "twoMs" -> 1|>
+                    },
+                    "mu" -> 1
+                  |>,
+                  <|
+                    "components" -> {
+                      <|"e" -> -1 Exp[2 Pi I/8], "function" -> "f_z(x2-y2)", "twoMs" -> -1|>,
+                      <|"e" -> 2 Exp[2 Pi I 3/8], "function" -> "f_xyz", "twoMs" -> -1|>
+                    },
+                    "mu" -> 2
+                  |>
+                }
+              |>,
+              <|
+                "corepresentation" -> "1E3h",
+                "dim" -> 1,
+                "from" -> <|"irrep" -> "E3h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {
+                      <|"e" -> Exp[2 Pi I/8], "function" -> "f_z(x2-y2)", "twoMs" -> 1|>,
+                      <|"e" -> -1 Exp[2 Pi I/8], "function" -> "f_z(x2-y2)", "twoMs" -> -1|>,
+                      <|"e" -> -2 Exp[2 Pi I 3/8], "function" -> "f_xyz", "twoMs" -> 1|>,
+                      <|"e" -> -2 Exp[2 Pi I 3/8], "function" -> "f_xyz", "twoMs" -> -1|>
+                    },
+                    "mu" -> 1
+                  |>
+                }
+              |>,
+              <|
+                "corepresentation" -> "2E3h",
+                "dim" -> 1,
+                "from" -> <|"irrep" -> "E3h", "kappa" -> 1|>,
+                "kappa" -> 1,
+                "vectors" -> {
+                  <|
+                    "components" -> {
+                      <|"e" -> -1 Exp[2 Pi I 3/8], "function" -> "f_z(x2-y2)", "twoMs" -> 1|>,
+                      <|"e" -> -1 Exp[2 Pi I 3/8], "function" -> "f_z(x2-y2)", "twoMs" -> -1|>,
+                      <|"e" -> -2 Exp[2 Pi I/8], "function" -> "f_xyz", "twoMs" -> 1|>,
+                      <|"e" -> 2 Exp[2 Pi I/8], "function" -> "f_xyz", "twoMs" -> -1|>
+                    },
+                    "mu" -> 1
+                  |>
+                }
+              |>
+            },
+            "orbital_id" -> "E1pp"
+          |>
+        },
+        "shell" -> "f"
+      |>
+    }
+  |>,
   "splitting" -> {
     <|
       "blocks" -> {

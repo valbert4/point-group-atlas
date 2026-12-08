@@ -4174,6 +4174,81 @@ o3m := rec(
   ),
   ("invariants") := rec(
     ("bases") := "rotation/O3#/subduction_basis",
+    ("corepresentations") := [
+      rec(
+        ("case") := "a",
+        ("corepresentation") := "Dg",
+        ("index") := "J",
+        ("instances") := [
+          rec(
+            ("J") := 0,
+            ("dim") := 1,
+            ("hilbert_series") := rec( ("denominator") := [ 1 ], ("numerator") := [ 1 ] )
+          ),
+          rec(
+            ("J") := 1,
+            ("dim") := 3,
+            ("hilbert_series") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1 ] )
+          ),
+          rec(
+            ("J") := 2,
+            ("dim") := 5,
+            ("hilbert_series") := rec( ("denominator") := [ 2, 3 ], ("numerator") := [ 1 ] )
+          ),
+          rec(
+            ("J") := 3,
+            ("dim") := 7,
+            ("hilbert_series") := rec(
+              ("denominator") := [ 2, 4, 6, 10 ],
+              ("numerator") := [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ]
+            )
+          ),
+          rec(
+            ("J") := 4,
+            ("dim") := 9,
+            ("hilbert_series") := rec(
+              ("denominator") := [ 2, 3, 4, 5, 6, 7 ],
+              ("numerator") := [ 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1 ]
+            )
+          )
+        ]
+      ),
+      rec(
+        ("case") := "a",
+        ("corepresentation") := "Du",
+        ("index") := "J",
+        ("instances") := [
+          rec(
+            ("J") := 0,
+            ("dim") := 1,
+            ("hilbert_series") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1 ] )
+          ),
+          rec(
+            ("J") := 1,
+            ("dim") := 3,
+            ("hilbert_series") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1 ] )
+          ),
+          rec(
+            ("J") := 2,
+            ("dim") := 5,
+            ("hilbert_series") := rec( ("denominator") := [ 2, 6 ], ("numerator") := [ 1 ] )
+          ),
+          rec(
+            ("J") := 3,
+            ("dim") := 7,
+            ("hilbert_series") := rec( ("denominator") := [ 2, 4, 6, 10 ], ("numerator") := [ 1 ] )
+          ),
+          rec(
+            ("J") := 4,
+            ("dim") := 9,
+            ("hilbert_series") := rec(
+              ("denominator") := [ 2, 4, 6, 6, 10, 14 ],
+              ("numerator") := [ 1, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 0, 2, 0, 1, 0, 2, 0, 3, 0, 2, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1 ]
+            )
+          )
+        ]
+      )
+    ],
     ("every_rank") := rec( ("electric") := "1 for J = 0", ("electric-toroidal") := "0" ),
     ("multipoles") := [
       rec( ("J") := 0, ("kind") := "electric", ("multiplicity") := 1 ),

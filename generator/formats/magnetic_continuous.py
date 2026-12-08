@@ -17,6 +17,7 @@ from .. import names, serialize
 from . import hasse
 from . import latex as L
 from . import bw_bases as BB
+from . import corep_rings as CR
 from . import magnetic_latex as ML
 from .angular import SUBDUCTION_RULE
 from .double_latex import follow, record_of, target
@@ -1388,7 +1389,8 @@ PARTS = (
                    ("level_operators", section_level_operators))),
     ("Angular momentum", (("subduction_o3", section_subduction_parent), ("bases", BB.section_bases))),
     ("Tensors", (("time_odd", ML.section_time_odd), ("multipoles", section_multipoles),
-                 ("level_couplings", section_level_couplings), ("invariants", ML.section_invariants))),
+                 ("level_couplings", section_level_couplings), ("invariants", ML.section_invariants),
+                 ("corep_invariants", CR.section_corep_invariants))),
 )
 
 

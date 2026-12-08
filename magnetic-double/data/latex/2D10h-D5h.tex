@@ -145,6 +145,7 @@
 \newcommand{\hmname}[1]{#1}
 \newcommand{\orbname}[1]{#1}
 \newcommand{\ptag}[1]{\mathrm{#1}}
+\newcommand{\orbital}[1]{\mathrm{#1}}
 \newcommand{\dirprod}{\times}
 \newcommand{\sdprod}{\rtimes}
 \newcommand{\nconj}[1]{{\scriptsize$\times#1$}}
@@ -226,7 +227,7 @@ The field \texttt{magnetic\symbol{95}type} is III, so $\grp{2D_{10h}}(\grp{D_{5h
 \section{Symmetry operations}\label{s:elements}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.21}{21}, \href{../../../double/CONVENTIONS.pdf\#conv.22}{22}, \href{../../../magnetic/CONVENTIONS.pdf\#conv.30.1}{30.1} and \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2}.
 \leavevmode\label{n:constant.golden}\label{n:constant.root}\label{n:index.root.order}Exact values are rationals, square roots, cosines and sines of rational multiples of $\pi$, and the constants
-\begin{equation}\label{e:constants}\goldenratio = \tfrac{1}{2}\bigl(1+\sqrt{5}\bigr),\qquad \rootunity{n} = \expe^{2\pi\iunit/n}\quad(n = 5),\end{equation}
+\begin{equation}\label{e:constants}\goldenratio = \tfrac{1}{2}\bigl(1+\sqrt{5}\bigr),\qquad \rootunity{n} = \expe^{2\pi\iunit/n}\quad(n = 5, 20),\end{equation}
 where $\iunit$ is the imaginary unit and $\expe$ is the base of the natural logarithm.
 \leavevmode\label{n:element.label}\label{n:index.label.t}An element of $\grp{2D_{10h}}(\grp{D_{5h}})$ is a pair $(x, t)$ of an element $x$ of $\grp{2D_{10h}}$, its label, and $t = 1$ for an antiunitary element, the product of time reversal and $x$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.2}{40.2}). Two elements multiply as their labels do in the section Symmetry operations of the document of \href{../../../double/data/pdf/2D10h.pdf}{$\grp{2D_{10h}}$}, with the factor $\elt{\barred{E}}$ when both are antiunitary. \label{n:head.order.element}\label{n:head.inverse.class}\label{n:head.square.class}\label{n:head.ambivalent} A row is a class of $\grp{2D_{10h}}$. A row gives the indices $k$ of its elements and the sign $\theta$ of the elements of $\grp{2D_{10h}}(\grp{D_{5h}})$ over them, $-1$ for the antiunitary ones. For an antiunitary class it also gives the order of its elements (ord), the classes of the labels of their inverses and of their squares, and whether each of them is conjugate to its inverse (ambivalent). The unitary elements are those of $\grp{2D_{5h}}$. The antiunitary representative $\elt{a}$ of the corepresentations (\texttt{representative}) has the label of index 2 (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.42.1}{42.1}). \label{n:matrix.frame}The frame of \href{../../../magnetic/data/pdf/D10h-D5h.pdf}{$\grp{D_{10h}}(\grp{D_{5h}})$} (\texttt{frame}) is the rotation $F = \begin{pmatrix}\sin\tfrac{2\pi}{5} & \tfrac{1}{2}(1 - \goldenratio) & 0\\\tfrac{1}{2}(\goldenratio - 1) & \sin\tfrac{2\pi}{5} & 0\\0 & 0 & 1\end{pmatrix}$, which with its lift to $\grp{SU(2)}$ carries the elements of the record of $\grp{2D_{5h}}$ to their images in $\grp{2D_{10h}}$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.40.4}{40.4}).
 {\small\begin{longtable}{@{}llrrlll@{}}\toprule
@@ -744,4 +745,49 @@ $\irrJp{\nicefrac{3}{2}}{+1}$ & 4 & 2~0~4~2~4 & 0~1~1~2~4 & 0~0~3~1~4 & 0~4~0~6~
 \bottomrule\end{longtable}}
 Every spinor level of $\grp{2D_{10h}}(\grp{D_{5h}})$ has dimension at least 2, and the couplings of a level through the identity are the multipoles of \href{../../../magnetic/data/pdf/D10h-D5h.pdf}{$\grp{D_{10h}}(\grp{D_{5h}})$} (the section Multipoles of its document).
 The invariants of $\grp{2D_{10h}}(\grp{D_{5h}})$ in two vectors of each pair of kinds are those of \href{../../../magnetic/data/pdf/D10h-D5h.pdf}{$\grp{D_{10h}}(\grp{D_{5h}})$}, in the section Invariants of its document (\texttt{two\symbol{95}vectors}, \texttt{vector\symbol{95}pairs}).
+\needspace{103pt}
+\section{Spin--orbitals}\label{s:spin_orbitals}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.25.4}{25.4} and \href{../../CONVENTIONS.pdf\#conv.45.3}{45.3}.
+\leavevmode\label{n:index.orbital.l}The states of an electron of orbital angular momentum $l$ and spin $\nicefrac{1}{2}$ are each given up to a positive factor. \label{n:local.spinor.uv}\label{n:local.function.f}They are written in the functions $f$ of the $\orbital{s}$, $\orbital{p}$ and $\orbital{d}$ shells of \href{../../../rotation/data/pdf/D10h.pdf}{$\grp{D_{10h}}$} times the spin kets $u = \jm{1/2}{1/2}$ and $v = \jm{1/2}{-1/2}$, as in the section Spin--orbitals of the document of \href{../../../double/data/pdf/2D10h.pdf}{$\grp{2D_{10h}}$}. The record also holds the $\orbital{f}$ shell (\texttt{spin\symbol{95}orbitals}). An orbital level is that of an irrep $\Gamma$ of \href{../../../rotation/data/pdf/D10h.pdf}{$\grp{D_{10h}}$} over $\mathbb{R}$, a complex pair named by both its irreps. With the spin, it splits into the spinor corepresentations of $\grp{2D_{10h}}(\grp{D_{5h}})$. \label{n:head.state}Under the heading of its shell, a row gives $\Gamma$, the corepresentation, its partner $\intx$ and the state. The copies are those of \href{../../../double/data/pdf/2D10h.pdf}{$\grp{2D_{10h}}$}, grouped by time reversal and multiplied by the splitting matrices of section~\ref{s:subduction}, each in the phase form. The representative acts on them by the matrices of section~\ref{s:corep_matrices}, as on the bases (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.45.3}{45.3}).
+{\small\begin{longtable}{@{}llrl@{\hspace{18pt}}llrl@{}}\toprule
+$\Gamma$ & corep & $\intx$ & state & $\Gamma$ & corep & $\intx$ & state\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+\multicolumn{4}{@{}l@{\hspace{18pt}}}{$\orbital{s}$ shell} & \multicolumn{4}{@{}l@{}}{$\orbital{d}$ shell}\\*
+$\irr{a}_{1\ptag{g}}$ & $\irr{e}_{1/2}$ & 1 & $\iunit{}\,\orbital{s}v$ & $\irr{a}_{1\ptag{g}}$ & $\irr{e}_{1/2}$ & 1 & $\iunit{}\,\orbital{d}_{z^2}v$\\*
+ & $\irr{e}_{1/2}$ & 2 & $\rootunity{5}\,\orbital{s}u$ &  & $\irr{e}_{1/2}$ & 2 & $\rootunity{5}\,\orbital{d}_{z^2}u$\\*
+\multicolumn{4}{@{}l@{\hspace{18pt}}}{$\orbital{p}$ shell} & $\irr{e}_{1\ptag{g}}$ & $\irr{e}_{1/2}$ & 1 & $\left(\orbital{d}_{yz} + \iunit{}\,\orbital{d}_{zx}\right)u$\\*
+$\irr{a}_{2\ptag{u}}$ & $\irr{e}_{9/2}$ & 1 & $\iunit{}\,\orbital{p}_{z}u$ &  & $\irr{e}_{1/2}$ & 2 & $-\left(\rootunity{20}^{9}\,\orbital{d}_{yz} + \rootunity{5}\,\orbital{d}_{zx}\right)v$\\*
+ & $\irr{e}_{9/2}$ & 2 & $\rootunity{5}^{4}\,\orbital{p}_{z}v$ &  & $\irr{e}_{3/2}$ & 1 & $\left(\orbital{d}_{yz} + \iunit{}\,\orbital{d}_{zx}\right)v$\\*
+$\irr{e}_{1\ptag{u}}$ & $\irr{e}_{7/2}$ & 1 & $\left(\iunit{}\,\orbital{p}_{x} - \orbital{p}_{y}\right)u$ &  & $\irr{e}_{3/2}$ & 2 & $\rootunity{20}^{7}\left(\orbital{d}_{yz} - \iunit{}\,\orbital{d}_{zx}\right)u$\\*
+ & $\irr{e}_{7/2}$ & 2 & $-\rootunity{5}^{2}\left(\orbital{p}_{x} - \iunit{}\,\orbital{p}_{y}\right)v$ & $\irr{e}_{2\ptag{g}}$ & $\irr{e}_{3/2}$ & 1 & $\left(\iunit{}\,\orbital{d}_{x^2-y^2} + 2\orbital{d}_{xy}\right)u$\\*
+ & $\irr{e}_{9/2}$ & 1 & $\left(\iunit{}\,\orbital{p}_{x} - \orbital{p}_{y}\right)v$ &  & $\irr{e}_{3/2}$ & 2 & $\rootunity{5}^{3}\left(\orbital{d}_{x^2-y^2} + 2\iunit{}\,\orbital{d}_{xy}\right)v$\\*
+ & $\irr{e}_{9/2}$ & 2 & $-\rootunity{5}^{4}\left(\orbital{p}_{x} - \iunit{}\,\orbital{p}_{y}\right)u$ &  & $\irr{e}_{5/2}$ & 1 & $\left(\iunit{}\,\orbital{d}_{x^2-y^2} + 2\orbital{d}_{xy}\right)v$\\*
+ &  &  &  &  & $\irr{e}_{5/2}$ & 2 & $\left(\orbital{d}_{x^2-y^2} + 2\iunit{}\,\orbital{d}_{xy}\right)u$\\
+\bottomrule\end{longtable}}
+\needspace{103pt}
+\section{Invariant polynomials}\label{s:invariants}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.26.4}{26.4} and \href{../../CONVENTIONS.pdf\#conv.45.4}{45.4}.
+\leavevmode\label{n:local.binary.form}A binary form $f$ in the spin kets $u = \jm{1/2}{1/2}$ and $v = \jm{1/2}{-1/2}$ is invariant when every element of $\grp{2D_{10h}}(\grp{D_{5h}})$ leaves it unchanged. A unitary element acts as in volume II at the parity $+1$, and an antiunitary one as its label followed by time reversal, which takes $f(u, v)$ to the conjugate of $f$ at $(v, -u)$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.45.4}{45.4}).
+\leavevmode\label{n:local.binary.real}\label{n:head.degree}\label{n:head.form}The invariant forms of \href{../../../double/data/pdf/2D5h.pdf}{$\grp{2D_{5h}}$}, the functions on the singularity of type D\textsubscript{12}, are the polynomials in its generators $f_1$, $f_2$, $f_3$ (the section Invariant polynomials of its document). The antiunitary elements act on them as one antilinear map of square 1. The forms that this map fixes are the polynomials with real coefficients in the generators $\mathnormal{g}_{1}$, $\mathnormal{g}_{2}$, $\mathnormal{g}_{3}$ of the table, a real form of the same series.
+{\small\begin{longtable}{@{}lrl@{}}\toprule
+& degree & form\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\mathnormal{g}_{1}$ & 4 & $f_{1}$\\*
+$\mathnormal{g}_{2}$ & 20 & $f_{2}$\\*
+$\mathnormal{g}_{3}$ & 22 & $f_{3}$\\
+\bottomrule\end{longtable}}
+The generators satisfy one relation, of degree 44, with real coefficients:
+\begin{equation}\label{e:relation-real}4\mathnormal{g}_{1}^{11} - \mathnormal{g}_{1}\mathnormal{g}_{2}^{2} + \mathnormal{g}_{3}^{2} = 0.\end{equation}
+The real form of the quotient is split: an antiunitary element squares to $\elt{E}$, and the antiunitary half pairs no two irreps of the image on $u$, $v$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.45.4}{45.4}).
+\leavevmode\label{n:function.character.plain}\label{n:head.generators}A form with $\elt{x} f = \chi(\elt{x}) f$ for a one-dimensional irrep $\chi$ of $\grp{2D_{5h}}$ is a semi-invariant of $\chi$, and the semi-invariants of $\chi$ are those of the document of \href{../../../double/data/pdf/2D5h.pdf}{$\grp{2D_{5h}}$}. The antiunitary elements act on them by the case of $\chi$. In case (a) they fix a real form, whose generators the table gives. In case (b) the forms come in pairs of a form and its image, and the table gives the first form of each pair. In case (c) they take the semi-invariants of $\chi$ onto those of its partner.
+{\small\begin{longtable}{@{}lll@{}}\toprule
+$\chi$ & case & generators\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irr{a}_{2}'$ & (a) & $\iunit{}\,uv$, $-\iunit{}\,u^{20} + \iunit{}\,v^{20}$\\*
+$\irr{a}_{1}''$ & (a) & $-u^{10} + v^{10}$, $u^{11}v + uv^{11}$\\*
+$\irr{a}_{2}''$ & (a) & $\iunit{}\,u^{10} + \iunit{}\,v^{10}$, $-\iunit{}\,u^{11}v + \iunit{}\,uv^{11}$\\
+\bottomrule\end{longtable}}
+\needspace{46pt}
+\paragraph{Molien series.}
+\leavevmode\label{n:function.hilbert}A spinor corepresentation $V$ of $\grp{2D_{10h}}(\grp{D_{5h}})$ of case (a) has the Molien series $H_V(t)$ of its irrep, in the section Invariant polynomials of the document of \href{../../../double/data/pdf/2D5h.pdf}{$\grp{2D_{5h}}$}.
 \end{document}

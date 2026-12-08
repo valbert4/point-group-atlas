@@ -2291,6 +2291,74 @@ o3md = <|
     "symmetry_number" -> "rotation/Th#/group/symmetry_number"
   |>,
   "invariants" -> <|
+    "binary" -> <|
+      "generators" -> {
+        <|"components" -> {<|"e" -> 1, "generator" -> 1|>}, "degree" -> 6|>,
+        <|"components" -> {<|"e" -> 1, "generator" -> 2|>}, "degree" -> 8|>,
+        <|"components" -> {<|"e" -> 1, "generator" -> 3|>}, "degree" -> 12|>
+      },
+      "real_form" -> "non-split",
+      "relation" -> <|
+        "degree" -> 24,
+        "terms" -> {
+          <|"exponents" -> {0, 0, 2}, "value" -> 1|>,
+          <|"exponents" -> {0, 3, 0}, "value" -> -1|>,
+          <|"exponents" -> {4, 0, 0}, "value" -> 108|>
+        }
+      |>,
+      "ring" -> "double/2Th#/invariants/binary",
+      "semi_invariants" -> {
+        <|
+          "case" -> "c",
+          "irrep" -> "1Eg",
+          "module" -> "double/2Th#/invariants/binary/semi_invariants/0",
+          "partner" -> "2Eg"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2Eg",
+          "module" -> "double/2Th#/invariants/binary/semi_invariants/1",
+          "partner" -> "1Eg"
+        |>
+      }
+    |>,
+    "higher" -> {
+      <|
+        "case" -> "c",
+        "corepresentation" -> "1G3hg",
+        "dim" -> 4,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "generator" -> 1|>}, "degree" -> 2|>,
+          <|"components" -> {<|"e" -> 1, "generator" -> 2|>}, "degree" -> 4|>,
+          <|"components" -> {<|"e" -> 1, "generator" -> 3|>}, "degree" -> 4|>,
+          <|"components" -> {<|"e" -> 1, "generator" -> 4|>}, "degree" -> 4|>,
+          <|"components" -> {<|"e" -> 1, "generator" -> 5|>}, "degree" -> 4|>,
+          <|"components" -> {<|"e" -> 1, "generator" -> 6|>}, "degree" -> 6|>,
+          <|"components" -> {<|"e" -> 1, "generator" -> 7|>}, "degree" -> 6|>,
+          <|"components" -> {<|"e" -> 1, "generator" -> 8|>}, "degree" -> 6|>
+        },
+        "members" -> {"1G3hg", "2G3hg"},
+        "same_as" -> "magnetic-double/2T-1p#/invariants/higher/0/ring"
+      |>,
+      <|
+        "case" -> "c",
+        "corepresentation" -> "1G3hu",
+        "dim" -> 4,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "generator" -> 1|>}, "degree" -> 2|>,
+          <|"components" -> {<|"e" -> 1, "generator" -> 2|>}, "degree" -> 4|>,
+          <|"components" -> {<|"e" -> 1, "generator" -> 3|>}, "degree" -> 4|>,
+          <|"components" -> {<|"e" -> 1, "generator" -> 4|>}, "degree" -> 4|>,
+          <|"components" -> {<|"e" -> 1, "generator" -> 5|>}, "degree" -> 4|>,
+          <|"components" -> {<|"e" -> 1, "generator" -> 6|>}, "degree" -> 6|>,
+          <|"components" -> {<|"e" -> 1, "generator" -> 7|>}, "degree" -> 6|>,
+          <|"components" -> {<|"e" -> 1, "generator" -> 8|>}, "degree" -> 6|>
+        },
+        "members" -> {"1G3hu", "2G3hu"},
+        "same_as" -> "magnetic-double/2T-1p#/invariants/higher/0/ring"
+      |>
+    },
+    "molien" -> "double/2Th#/invariants/molien",
     "two_vectors" -> "magnetic/Th-1p#/invariants/two_vectors",
     "vector_pairs" -> "magnetic/Th-1p#/invariants/vector_pairs"
   |>,
@@ -2510,6 +2578,7 @@ o3md = <|
     }
   |>,
   "schema" -> "point-group-atlas/magnetic-double/group/1",
+  "spin_orbitals" -> "double/2Th#/spin_orbitals",
   "subduction_corepresentations" -> <|
     "g" -> {
       <|"1G3hg" -> 0, "1G3hu" -> 0, "E1hg" -> 1, "E1hu" -> 0|>,

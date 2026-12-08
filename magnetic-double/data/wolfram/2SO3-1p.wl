@@ -2673,6 +2673,8 @@ o3md = <|
     "symmetry_number" -> "rotation/SO3#/group/symmetry_number"
   |>,
   "invariants" -> <|
+    "binary" -> <|"generators" -> {}, "ring" -> "double/SU2#/invariants/binary"|>,
+    "molien" -> "double/SU2#/invariants/molien",
     "two_vectors" -> "magnetic/SO3-1p#/invariants/two_vectors",
     "vector_pairs" -> "magnetic/SO3-1p#/invariants/vector_pairs"
   |>,
@@ -2876,6 +2878,7 @@ o3md = <|
     "symbols" -> <|"index" -> "j", "rank" -> "K"|>
   |>,
   "schema" -> "point-group-atlas/magnetic-double/group-continuous/1",
+  "spin_orbitals" -> "double/SU2#/spin_orbitals",
   "subduction_corepresentations" -> <|
     "g" -> {
       {<|"corepresentation" -> "Dhalf", "index" -> (1/2), "multiplicity" -> 1|>},

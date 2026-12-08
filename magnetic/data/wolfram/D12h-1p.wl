@@ -4137,6 +4137,242 @@ o3m = <|
   |>,
   "invariants" -> <|
     "bases" -> "rotation/D12h#/subduction_basis",
+    "corepresentations" -> {
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "A1g",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "1"|>}, "degree" -> 1|>},
+        "hilbert_series" -> <|"denominator" -> {1}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "A2g",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "2"|>}, "degree" -> 2|>},
+        "hilbert_series" -> <|"denominator" -> {2}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "B1g",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "2"|>}, "degree" -> 2|>},
+        "hilbert_series" -> <|"denominator" -> {2}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "B2g",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "2"|>}, "degree" -> 2|>},
+        "hilbert_series" -> <|"denominator" -> {2}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "E1g",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "12,0"|>, <|"e" -> 1, "exponents" -> "0,12"|>},
+            "degree" -> 12
+          |>
+        },
+        "hilbert_series" -> <|
+          "denominator" -> "rotation/D12h#/subduction_unitary/levels/0/symmetric/generating_function/denominator",
+          "numerator" -> "rotation/D12h#/subduction_unitary/levels/0/symmetric/generating_function/numerators/0/coefficients"
+        |>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "E2g",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "6,0"|>, <|"e" -> 1, "exponents" -> "0,6"|>},
+            "degree" -> 6
+          |>
+        },
+        "hilbert_series" -> <|
+          "denominator" -> "rotation/D12h#/subduction_unitary/levels/1/symmetric/generating_function/denominator",
+          "numerator" -> "rotation/D12h#/subduction_unitary/levels/1/symmetric/generating_function/numerators/0/coefficients"
+        |>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "E3g",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "4,0"|>, <|"e" -> 1, "exponents" -> "0,4"|>},
+            "degree" -> 4
+          |>
+        },
+        "hilbert_series" -> <|
+          "denominator" -> "rotation/D12h#/subduction_unitary/levels/2/symmetric/generating_function/denominator",
+          "numerator" -> "rotation/D12h#/subduction_unitary/levels/2/symmetric/generating_function/numerators/0/coefficients"
+        |>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "E4g",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "3,0"|>, <|"e" -> 1, "exponents" -> "0,3"|>},
+            "degree" -> 3
+          |>
+        },
+        "hilbert_series" -> <|
+          "denominator" -> "rotation/D12h#/subduction_unitary/levels/3/symmetric/generating_function/denominator",
+          "numerator" -> "rotation/D12h#/subduction_unitary/levels/3/symmetric/generating_function/numerators/0/coefficients"
+        |>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "E5g",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "12,0"|>, <|"e" -> 1, "exponents" -> "0,12"|>},
+            "degree" -> 12
+          |>
+        },
+        "hilbert_series" -> <|
+          "denominator" -> "rotation/D12h#/subduction_unitary/levels/4/symmetric/generating_function/denominator",
+          "numerator" -> "rotation/D12h#/subduction_unitary/levels/4/symmetric/generating_function/numerators/0/coefficients"
+        |>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "A1u",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "2"|>}, "degree" -> 2|>},
+        "hilbert_series" -> <|"denominator" -> {2}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "A2u",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "2"|>}, "degree" -> 2|>},
+        "hilbert_series" -> <|"denominator" -> {2}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "B1u",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "2"|>}, "degree" -> 2|>},
+        "hilbert_series" -> <|"denominator" -> {2}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "B2u",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "2"|>}, "degree" -> 2|>},
+        "hilbert_series" -> <|"denominator" -> {2}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "E1u",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "12,0"|>, <|"e" -> 1, "exponents" -> "0,12"|>},
+            "degree" -> 12
+          |>
+        },
+        "hilbert_series" -> <|
+          "denominator" -> "rotation/D12h#/subduction_unitary/levels/5/symmetric/generating_function/denominator",
+          "numerator" -> "rotation/D12h#/subduction_unitary/levels/5/symmetric/generating_function/numerators/0/coefficients"
+        |>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "E2u",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "6,0"|>, <|"e" -> 1, "exponents" -> "0,6"|>},
+            "degree" -> 6
+          |>
+        },
+        "hilbert_series" -> <|
+          "denominator" -> "rotation/D12h#/subduction_unitary/levels/6/symmetric/generating_function/denominator",
+          "numerator" -> "rotation/D12h#/subduction_unitary/levels/6/symmetric/generating_function/numerators/0/coefficients"
+        |>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "E3u",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "4,0"|>, <|"e" -> 1, "exponents" -> "0,4"|>},
+            "degree" -> 4
+          |>
+        },
+        "hilbert_series" -> <|
+          "denominator" -> "rotation/D12h#/subduction_unitary/levels/7/symmetric/generating_function/denominator",
+          "numerator" -> "rotation/D12h#/subduction_unitary/levels/7/symmetric/generating_function/numerators/0/coefficients"
+        |>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "E4u",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "6,0"|>, <|"e" -> 1, "exponents" -> "0,6"|>},
+            "degree" -> 6
+          |>
+        },
+        "hilbert_series" -> <|
+          "denominator" -> "rotation/D12h#/subduction_unitary/levels/8/symmetric/generating_function/denominator",
+          "numerator" -> "rotation/D12h#/subduction_unitary/levels/8/symmetric/generating_function/numerators/0/coefficients"
+        |>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "E5u",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "12,0"|>, <|"e" -> 1, "exponents" -> "0,12"|>},
+            "degree" -> 12
+          |>
+        },
+        "hilbert_series" -> <|
+          "denominator" -> "rotation/D12h#/subduction_unitary/levels/9/symmetric/generating_function/denominator",
+          "numerator" -> "rotation/D12h#/subduction_unitary/levels/9/symmetric/generating_function/numerators/0/coefficients"
+        |>
+      |>
+    },
     "multipoles" -> {
       <|
         "J" -> 0,

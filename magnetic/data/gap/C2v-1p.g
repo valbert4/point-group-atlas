@@ -252,6 +252,48 @@ o3m := rec(
   ),
   ("invariants") := rec(
     ("bases") := "rotation/C2v#/subduction_basis",
+    ("corepresentations") := [
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "A1",
+        ("dim") := 1,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("exponents") := "1" ) ], ("degree") := 1 )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 1 ], ("numerator") := [ 1 ] )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "A2",
+        ("dim") := 1,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("exponents") := "2" ) ], ("degree") := 2 )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1 ] )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "B1",
+        ("dim") := 1,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("exponents") := "2" ) ], ("degree") := 2 )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1 ] )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "B2",
+        ("dim") := 1,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("exponents") := "2" ) ], ("degree") := 2 )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1 ] )
+      )
+    ],
     ("multipoles") := [
       rec(
         ("J") := 0,

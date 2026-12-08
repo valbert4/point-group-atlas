@@ -1787,6 +1787,104 @@ o3m = <|
   |>,
   "invariants" -> <|
     "bases" -> "rotation/D6d#/subduction_basis",
+    "corepresentations" -> {
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "A",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "1"|>}, "degree" -> 1|>},
+        "hilbert_series" -> <|"denominator" -> {1}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "B",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "2"|>}, "degree" -> 2|>},
+        "hilbert_series" -> <|"denominator" -> {2}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "1E1",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "12"|>}, "degree" -> 12|>},
+        "hilbert_series" -> <|"denominator" -> {12}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "2E1",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "12"|>}, "degree" -> 12|>},
+        "hilbert_series" -> <|"denominator" -> {12}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "1E2",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "6"|>}, "degree" -> 6|>},
+        "hilbert_series" -> <|"denominator" -> {6}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "2E2",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "6"|>}, "degree" -> 6|>},
+        "hilbert_series" -> <|"denominator" -> {6}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "1E3",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "4"|>}, "degree" -> 4|>},
+        "hilbert_series" -> <|"denominator" -> {4}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "2E3",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "4"|>}, "degree" -> 4|>},
+        "hilbert_series" -> <|"denominator" -> {4}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "1E4",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "3"|>}, "degree" -> 3|>},
+        "hilbert_series" -> <|"denominator" -> {3}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "2E4",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "3"|>}, "degree" -> 3|>},
+        "hilbert_series" -> <|"denominator" -> {3}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "1E5",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "12"|>}, "degree" -> 12|>},
+        "hilbert_series" -> <|"denominator" -> {12}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "2E5",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "12"|>}, "degree" -> 12|>},
+        "hilbert_series" -> <|"denominator" -> {12}, "numerator" -> {1}|>
+      |>
+    },
     "multipoles" -> {
       <|
         "J" -> 0,

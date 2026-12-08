@@ -241,6 +241,23 @@ o3m = <|
   |>,
   "invariants" -> <|
     "bases" -> "rotation/Cinf#/subduction_basis",
+    "corepresentations" -> {
+      <|
+        "case" -> "a",
+        "corepresentation" -> "A",
+        "dim" -> 1,
+        "generator_degrees" -> {1},
+        "hilbert_series" -> <|"denominator" -> {1}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "c",
+        "corepresentation" -> "1E",
+        "dim" -> 2,
+        "generator_degrees" -> {2},
+        "hilbert_series" -> <|"denominator" -> {2}, "numerator" -> {1}|>,
+        "index" -> "n"
+      |>
+    },
     "every_rank" -> <|"electric" -> "1", "electric-toroidal" -> "1"|>,
     "multipoles" -> {
       <|"J" -> 0, "kind" -> "electric", "multiplicity" -> 1|>,

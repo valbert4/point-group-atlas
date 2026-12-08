@@ -1897,6 +1897,209 @@ o3m = <|
   |>,
   "invariants" -> <|
     "bases" -> "rotation/C9h#/subduction_basis",
+    "corepresentations" -> {
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "Ap",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "1"|>}, "degree" -> 1|>},
+        "hilbert_series" -> <|"denominator" -> {1}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "c",
+        "complete" -> True,
+        "corepresentation" -> "1E1p",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "9,0"|>, <|"e" -> 1, "exponents" -> "0,9"|>},
+            "degree" -> 9
+          |>,
+          <|
+            "components" -> {
+              <|"exponents" -> "9,0", "q" -> {1, 1}|>,
+              <|"exponents" -> "0,9", "q" -> {-1, 1}|>
+            },
+            "degree" -> 9,
+            "factor" -> Exp[2 Pi I/4]
+          |>
+        },
+        "hilbert_series" -> <|"denominator" -> {2, 9}, "numerator" -> {1, 0, 0, 0, 0, 0, 0, 0, 0, 1}|>
+      |>,
+      <|
+        "case" -> "c",
+        "complete" -> True,
+        "corepresentation" -> "1E2p",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "9,0"|>, <|"e" -> 1, "exponents" -> "0,9"|>},
+            "degree" -> 9
+          |>,
+          <|
+            "components" -> {
+              <|"exponents" -> "9,0", "q" -> {1, 1}|>,
+              <|"exponents" -> "0,9", "q" -> {-1, 1}|>
+            },
+            "degree" -> 9,
+            "factor" -> Exp[2 Pi I/4]
+          |>
+        },
+        "hilbert_series" -> <|"denominator" -> {2, 9}, "numerator" -> {1, 0, 0, 0, 0, 0, 0, 0, 0, 1}|>
+      |>,
+      <|
+        "case" -> "c",
+        "complete" -> True,
+        "corepresentation" -> "1E3p",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "3,0"|>, <|"e" -> 1, "exponents" -> "0,3"|>},
+            "degree" -> 3
+          |>,
+          <|
+            "components" -> {
+              <|"exponents" -> "3,0", "q" -> {1, 1}|>,
+              <|"exponents" -> "0,3", "q" -> {-1, 1}|>
+            },
+            "degree" -> 3,
+            "factor" -> Exp[2 Pi I/4]
+          |>
+        },
+        "hilbert_series" -> <|"denominator" -> {2, 3}, "numerator" -> {1, 0, 0, 1}|>
+      |>,
+      <|
+        "case" -> "c",
+        "complete" -> True,
+        "corepresentation" -> "1E4p",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "9,0"|>, <|"e" -> 1, "exponents" -> "0,9"|>},
+            "degree" -> 9
+          |>,
+          <|
+            "components" -> {
+              <|"exponents" -> "9,0", "q" -> {1, 1}|>,
+              <|"exponents" -> "0,9", "q" -> {-1, 1}|>
+            },
+            "degree" -> 9,
+            "factor" -> Exp[2 Pi I/4]
+          |>
+        },
+        "hilbert_series" -> <|"denominator" -> {2, 9}, "numerator" -> {1, 0, 0, 0, 0, 0, 0, 0, 0, 1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "App",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "2"|>}, "degree" -> 2|>},
+        "hilbert_series" -> <|"denominator" -> {2}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "c",
+        "complete" -> True,
+        "corepresentation" -> "1E1pp",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "18,0"|>, <|"e" -> 1, "exponents" -> "0,18"|>},
+            "degree" -> 18
+          |>,
+          <|
+            "components" -> {
+              <|"exponents" -> "18,0", "q" -> {1, 1}|>,
+              <|"exponents" -> "0,18", "q" -> {-1, 1}|>
+            },
+            "degree" -> 18,
+            "factor" -> Exp[2 Pi I/4]
+          |>
+        },
+        "hilbert_series" -> <|
+          "denominator" -> {2, 18},
+          "numerator" -> {1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1}
+        |>
+      |>,
+      <|
+        "case" -> "c",
+        "complete" -> True,
+        "corepresentation" -> "1E2pp",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "18,0"|>, <|"e" -> 1, "exponents" -> "0,18"|>},
+            "degree" -> 18
+          |>,
+          <|
+            "components" -> {
+              <|"exponents" -> "18,0", "q" -> {1, 1}|>,
+              <|"exponents" -> "0,18", "q" -> {-1, 1}|>
+            },
+            "degree" -> 18,
+            "factor" -> Exp[2 Pi I/4]
+          |>
+        },
+        "hilbert_series" -> <|
+          "denominator" -> {2, 18},
+          "numerator" -> {1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1}
+        |>
+      |>,
+      <|
+        "case" -> "c",
+        "complete" -> True,
+        "corepresentation" -> "1E3pp",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "6,0"|>, <|"e" -> 1, "exponents" -> "0,6"|>},
+            "degree" -> 6
+          |>,
+          <|
+            "components" -> {
+              <|"exponents" -> "6,0", "q" -> {1, 1}|>,
+              <|"exponents" -> "0,6", "q" -> {-1, 1}|>
+            },
+            "degree" -> 6,
+            "factor" -> Exp[2 Pi I/4]
+          |>
+        },
+        "hilbert_series" -> <|"denominator" -> {2, 6}, "numerator" -> {1, 0, 0, 0, 0, 0, 1}|>
+      |>,
+      <|
+        "case" -> "c",
+        "complete" -> True,
+        "corepresentation" -> "1E4pp",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "18,0"|>, <|"e" -> 1, "exponents" -> "0,18"|>},
+            "degree" -> 18
+          |>,
+          <|
+            "components" -> {
+              <|"exponents" -> "18,0", "q" -> {1, 1}|>,
+              <|"exponents" -> "0,18", "q" -> {-1, 1}|>
+            },
+            "degree" -> 18,
+            "factor" -> Exp[2 Pi I/4]
+          |>
+        },
+        "hilbert_series" -> <|
+          "denominator" -> {2, 18},
+          "numerator" -> {1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1}
+        |>
+      |>
+    },
     "multipoles" -> {
       <|
         "J" -> 0,

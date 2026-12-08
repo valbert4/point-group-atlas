@@ -20,7 +20,8 @@ H = N.entry
 SECTIONS = tuple("conventions|conv:%d|" % n for n in range(40, 50))
 # The parts of the documents of this catalogue (magnetic_double_latex.PARTS).
 PARTS = ("identification", "elements", "irreps", "character_table", "corep_matrices", "symmetrized_powers", "fusion",
-         "clebsch_gordan", "subgroups", "subduction", "level_operators", "subduction_parent", "bases", "classes")
+         "clebsch_gordan", "subgroups", "subduction", "level_operators", "subduction_parent", "bases", "classes",
+         "spin_orbitals", "invariants")
 DOCUMENTS = tuple("*|%s|" % k for k in ("title",) + PARTS)
 LOCAL = SECTIONS + DOCUMENTS
 
@@ -29,14 +30,18 @@ FROM_DOUBLE = ("group.pin.minus", "group.preimage", "mark.bar", "mark.section.se
                "irrep.spinor.a", "irrep.spinor.e", "irrep.spinor.g", "irrep.spinor.i", "function.section",
                "group.abstract.quaternion", "group.abstract.sl", "group.su2", "matrix.wigner",
                "abbreviation.parent.su2", "matrix.lift.su2", "local.pin.sign", "matrix.element.pin", "local.euler.sign",
-               "matrix.pauli")
+               "matrix.pauli",
+               # the part Spinors and tensors (sections 45.3 and 45.4): volume II's spin-orbitals and invariants
+               "local.spinor.uv", "index.orbital.l", "local.function.f", "local.binary.form", "function.hilbert",
+               "local.ket.X", "head.state", "head.form", "head.generators")
 # Forms that this catalogue's text adds to a record of Double: the conjugation of 2H's matrices by a lift of the frame.
-MORE_FORMS = {"matrix.lift.su2": (r"V^{\dagger}",)}
+MORE_FORMS = {"matrix.lift.su2": (r"V^{\dagger}",), "local.binary.form": ("f(.)", "f_{*}")}
 # The records of Rotation that this catalogue uses beyond those of Magnetic.
 USED_MORE = ("group.su2", "matrix.wigner", "group.abstract.dihedral", "group.abstract.cyclic", "relation.semidirect",
              "group.abstract.symmetric", "group.abstract.quasidihedral",
              "angle.euler.alpha", "angle.euler.beta", "angle.euler.gamma", "head.sym", "head.size",
-             "head.classof", "index.element.inverse", "vector.pole")
+             "head.classof", "index.element.inverse", "vector.pole", "head.degree", "typography.orbital",
+             "function.character.plain")
 
 MAGNETIC_DOUBLE = (
     S("group.parent.md", "group", r"\grp{Pin^{-}(3)1'}",
@@ -77,7 +82,18 @@ MAGNETIC_DOUBLE = (
       "ambivalent", defined=("part:elements", "conv:40.2")),
     S("index.label.t", "index", "t",
       r"the label of an element $(\elt{x}, t)$ of the parent: 0 for a unitary element, 1 for an antiunitary one, with "
-      r"$u$ a second one", "t", "u", scope=LOCAL, defined=("conv:40.2", "part:elements"), index=True),
+      r"$u$ a second one", "t", "u",
+      scope=tuple(x for x in LOCAL if x not in ("*|spin_orbitals|", "*|invariants|", "conventions|conv:45|")) + (
+          "conventions|conv:45.1|", "conventions|conv:45.2|"),
+      defined=("conv:40.2", "part:elements"), index=True),
+    H("head.fixed", "head", "fixed",
+      "how the antiunitary map fixes the generators of a ring of the unitary half: as they are, times "
+      r"$\mathrm{i}$, or as combinations", "fixed", defined=("part:invariants", "conv:45.4")),
+    S("local.binary.real", "local", r"\mathnormal{g}_k",
+      r"the generators of the binary forms that a magnetic double group leaves invariant, real combinations of the "
+      r"generators $f_k$ of the forms of its unitary half", r"\mathnormal{g}_{#}", r"\mathnormal{g}_{#}^{#}",
+      r"\mathnormal{g}_{*}",
+      scope=("*|invariants|", "conventions|conv:45|"), defined=("part:invariants", "conv:45.4")),
     S("angle.psi.half", "index", r"\psi",
       r"the variable of the characters on an arc of the class space, half the angle $\omega$ of the lift", r"\psi",
       scope=("conventions|conv:49|",),
@@ -98,9 +114,12 @@ PLACES = {"conv:20": "conv:40.1", "conv:20.1": "conv:40.1", "conv:20.2": "conv:4
           "conv:32.3": "conv:42.3", "conv:32.4": "conv:42.4", "conv:33": "conv:43", "conv:33.1": "conv:44.1",
           "conv:34": "conv:45",
           "conv:34.1": "conv:45.1", "conv:35.2": "conv:45.2", "conv:37.8": "conv:49.7",
-          "conv:36": "conv:48", "conv:38": "conv:46", "conv:38.1": "conv:46", "conv:38.2": "conv:46"}
+          "conv:36": "conv:48", "conv:38": "conv:46", "conv:38.1": "conv:46", "conv:38.2": "conv:46",
+          "conv:25.4": "conv:45.3", "conv:26.4": "conv:45.4"}
 # The records of Magnetic and Double read with this catalogue's meaning.
 MEANING = {
+    "local.splitting.reversal": r"the matrix of time reversal on a copy of a corepresentation of $\grp{2G1'}$, on a "
+                                r"spinor copy that of $\varTheta$, of square $-1$",
     "group.magnetic": r"a magnetic point group, a closed subgroup of the parent $\grp{O(3)1'}$, whose preimage a record "
                       r"of this catalogue holds",
     "group.magnetic.gray": r"the preimage $\grp{2G} \cup \varTheta\,\grp{2G}$ of a group $\grp{G1'}$ of magnetic type "
@@ -134,9 +153,11 @@ PATTERN = {"mark.section.second": r"<group:\grp{D_{3d}}(\grp{S_{6}})>\secondclas
 DEFINED = {"function.section": ("conv:47", "part:elements"), "group.su2": ("conv:40.4",),
            "matrix.lift.su2": ("conv:21.1",), "local.pin.sign": ("conv:40.4",),
            "matrix.frame": ("conv:40.4", "part:elements"), "matrix.element.pin": ("conv:40.2", "part:elements"),
-           "mark.double": ("conv:40.3", "part:identification")}
+           "mark.double": ("conv:40.3", "part:identification"), "local.splitting.reversal": ("conv:44.1",)}
 # The places of records of Rotation that this catalogue reads with volume II's meaning, outside PLACES.
-BASE_DEFINED = {"irrep.o3": ("conv:25.1", "part:subduction_parent"), "irrep.so3": ("conv:25.1",)}
+BASE_DEFINED = {"irrep.o3": ("conv:25.1", "part:subduction_parent"), "irrep.so3": ("conv:25.1",),
+                "head.degree": ("part:invariants", "conv:0.1"),
+                "function.character.plain": ("part:invariants", "part:subduction", "conv:6")}
 # The notation that this catalogue shows in place of a record's own: its groups are preimages.
 GLYPH = {"group.magnetic.gray": r"\grp{2G1'}", "group.magnetic.blackwhite": r"\grp{2G}(\grp{H})"}
 
@@ -159,7 +180,17 @@ def _placed(r):
 # The records of Magnetic whose scope in this catalogue's conventions is narrower than all its sections: the unitary
 # part U of the matrix of the representative, which section 42.4 names (section 40.4 writes U for an SU(2) matrix).
 NARROWED = {"matrix.corep.unitary": tuple("conventions|conv:%d|" % n for n in range(30, 40)) + (
-    "conventions|conv:42|", "conventions|conv:46|")}
+    "conventions|conv:42|", "conventions|conv:46|"),
+    # volume II's symbols of its part Spinors and tensors, in this catalogue's sections Spin--orbitals and Invariant
+    # polynomials and in section 45 alone
+    "local.spinor.uv": ("*|spin_orbitals|", "*|invariants|", "conventions|conv:45|"),
+    "index.orbital.l": ("*|spin_orbitals|", "conventions|conv:45|"),
+    "local.function.f": ("*|spin_orbitals|", "conventions|conv:45.3|"),
+    "local.binary.form": ("*|invariants|", "conventions|conv:45|"),
+    "function.hilbert": ("*|invariants|", "conventions|conv:45|"),
+    "local.ket.X": ("*|invariants|", "conventions|conv:45|"),
+    # the matrix W of time reversal of section 33.1, which section 44.1 reads for spinors
+    "local.splitting.reversal": ("conventions|conv:44|",)}
 
 
 def _widened(r):
@@ -192,10 +223,16 @@ DROP_UNUSED = (
     'index.coupling.value', 'local.coupling.operator', 'local.coupling.partners', 'local.coupling.rank',
     'operator.real', 'operator.imaginary', 'index.partner.summed', 'matrix.operator', 'matrix.rotation',
     # the symbols of the bases and the copy rule of magnetic type III that only volume III's conventions write
-    'operator.diagonal', 'vector.basis.symmetry', 'local.coupling.bar', 'local.splitting.reversal',
+    'operator.diagonal', 'vector.basis.symmetry', 'local.coupling.bar',
     # the polynomials in two vectors and the parity of J of the residues of m, which the sections' documents name by
     # one line since round 14
-    'head.polynomial', 'local.component.polar', 'local.component.axial', 'head.parity',)
+    'head.polynomial', 'local.component.polar', 'local.component.axial', 'head.parity',
+    # the degrees a and b of an invariant in two vectors, whose part Invariants volume III's documents alone have: the
+    # part Invariant polynomials of this catalogue (round 16) is no place of theirs
+    'index.degree.polar', 'index.degree.axial',
+    # the invariants of the corepresentations of volume III (section 35.3), which volume IV names by pointers
+    'local.partner.corep', 'function.molien.corep', 'local.generator.image', 'matrix.conjugator.level',
+    'head.generators.corep',)
 
 
 def records():
@@ -216,7 +253,7 @@ def records():
             replace[key] = dict(replace[key], defined=_placed(base[key]._replace(
                 defined=tuple(replace[key]["defined"]))).defined)
     for key, defined in BASE_DEFINED.items():
-        replace[key] = dict(replace[key], defined=defined)
+        replace[key] = dict(replace.get(key, {}), defined=defined)
     # a record of Rotation whose id a record of Double taken here holds (Q_n, set by Double's \Quat) is Double's
     taken = {i for i in FROM_DOUBLE if i in double} - drop
     out, _ = N.extend(extra, drop=tuple(r.id for r in N.BASE_RECORDS

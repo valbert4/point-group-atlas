@@ -729,6 +729,158 @@ o3md = {
         'symmetry_number': 'rotation/T#/group/symmetry_number'
     },
     'invariants': {
+        'binary': {
+            'generators': [
+                {'components': [{'e': Rational(1,1), 'generator': 1}], 'degree': 6},
+                {'components': [{'e': Rational(1,1), 'generator': 2}], 'degree': 8},
+                {'components': [{'e': Rational(1,1), 'generator': 3}], 'degree': 12}
+            ],
+            'real_form': 'non-split',
+            'relation': {
+                'degree': 24,
+                'terms': [
+                    {'exponents': [0, 0, 2], 'value': Rational(1,1)},
+                    {'exponents': [0, 3, 0], 'value': Rational(-1,1)},
+                    {'exponents': [4, 0, 0], 'value': Rational(108,1)}
+                ]
+            },
+            'ring': 'double/2T#/invariants/binary',
+            'semi_invariants': [
+                {
+                    'case': 'c',
+                    'irrep': '1E',
+                    'module': 'double/2T#/invariants/binary/semi_invariants/0',
+                    'partner': '2E'
+                },
+                {
+                    'case': 'c',
+                    'irrep': '2E',
+                    'module': 'double/2T#/invariants/binary/semi_invariants/1',
+                    'partner': '1E'
+                }
+            ]
+        },
+        'higher': [
+            {
+                'case': 'c',
+                'corepresentation': '1G3h',
+                'dim': 4,
+                'generators': [
+                    {'components': [{'e': Rational(1,1), 'generator': 1}], 'degree': 2},
+                    {'components': [{'e': Rational(1,1), 'generator': 2}], 'degree': 4},
+                    {'components': [{'e': Rational(1,1), 'generator': 3}], 'degree': 4},
+                    {'components': [{'e': Rational(1,1), 'generator': 4}], 'degree': 4},
+                    {'components': [{'e': Rational(1,1), 'generator': 5}], 'degree': 4},
+                    {'components': [{'e': Rational(1,1), 'generator': 6}], 'degree': 6},
+                    {'components': [{'e': Rational(1,1), 'generator': 7}], 'degree': 6},
+                    {'components': [{'e': Rational(1,1), 'generator': 8}], 'degree': 6}
+                ],
+                'members': ['1G3h', '2G3h'],
+                'ring': {
+                    'complete': True,
+                    'degree_cap': 12,
+                    'generators': [
+                        {'degree': 2, 'poly': {'0,0,1,1': Rational(-1,1), '1,1,0,0': Rational(1,1)}},
+                        {
+                            'degree': 4,
+                            'poly': {
+                                '0,0,0,4': Rational(1,1),
+                                '0,0,4,0': Rational(-3,1),
+                                '0,1,2,1': Rational(-24,1),
+                                '0,2,0,2': Rational(-6,1),
+                                '0,4,0,0': Rational(-3,1),
+                                '1,2,1,0': Rational(-24,1),
+                                '2,0,2,0': Rational(-6,1),
+                                '4,0,0,0': Rational(1,1)
+                            }
+                        },
+                        {
+                            'degree': 4,
+                            'poly': {
+                                '0,1,0,3': Rational(1,1),
+                                '0,2,2,0': Rational(-9,1),
+                                '0,3,0,1': Rational(3,1),
+                                '1,0,3,0': Rational(3,1),
+                                '2,0,0,2': Rational(1,1),
+                                '3,0,1,0': Rational(1,1)
+                            }
+                        },
+                        {
+                            'degree': 4,
+                            'poly': {
+                                '0,0,2,2': Rational(1,1),
+                                '0,2,2,0': Rational(3,1),
+                                '0,3,0,1': Rational(-4,1),
+                                '1,0,3,0': Rational(-4,1),
+                                '1,1,1,1': Rational(4,1),
+                                '2,0,0,2': Rational(-1,1),
+                                '2,2,0,0': Rational(1,1)
+                            }
+                        },
+                        {
+                            'degree': 4,
+                            'poly': {
+                                '0,0,4,0': Rational(1,1),
+                                '0,1,2,1': Rational(-1,1),
+                                '0,2,0,2': Rational(-1,1),
+                                '0,4,0,0': Rational(1,1),
+                                '1,0,1,2': Rational(1,1),
+                                '1,2,1,0': Rational(-1,1),
+                                '2,0,2,0': Rational(-1,1),
+                                '2,1,0,1': Rational(1,1)
+                            }
+                        },
+                        {
+                            'degree': 6,
+                            'poly': {
+                                '0,0,1,5': Rational(-1,1),
+                                '0,0,5,1': Rational(9,1),
+                                '0,2,1,3': Rational(30,1),
+                                '0,4,1,1': Rational(-45,1),
+                                '1,1,0,4': Rational(-5,1),
+                                '1,1,4,0': Rational(45,1),
+                                '1,3,0,2': Rational(30,1),
+                                '1,5,0,0': Rational(-9,1),
+                                '2,0,3,1': Rational(-30,1),
+                                '3,1,2,0': Rational(-30,1),
+                                '4,0,1,1': Rational(5,1),
+                                '5,1,0,0': Rational(1,1)
+                            }
+                        },
+                        {
+                            'degree': 6,
+                            'poly': {
+                                '0,1,5,0': Rational(18,1),
+                                '0,3,1,2': Rational(-30,1),
+                                '0,5,1,0': Rational(-18,1),
+                                '1,0,0,5': Rational(-1,1),
+                                '1,0,4,1': Rational(15,1),
+                                '1,4,0,1': Rational(-15,1),
+                                '2,1,3,0': Rational(30,1),
+                                '5,0,0,1': Rational(1,1)
+                            }
+                        },
+                        {
+                            'degree': 6,
+                            'poly': {
+                                '0,1,1,4': Rational(-1,1),
+                                '0,1,5,0': Rational(3,1),
+                                '0,3,1,2': Rational(4,1),
+                                '0,5,1,0': Rational(-3,1),
+                                '1,0,4,1': Rational(-2,1),
+                                '1,2,0,3': Rational(-2,1),
+                                '1,4,0,1': Rational(2,1),
+                                '2,1,3,0': Rational(-4,1),
+                                '3,0,2,1': Rational(2,1),
+                                '4,1,1,0': Rational(1,1)
+                            }
+                        }
+                    ],
+                    'primary': {'degrees': [2, 4, 4, 6], 'generators': [0, 1, 2, 5]}
+                }
+            }
+        ],
+        'molien': 'double/2T#/invariants/molien',
         'two_vectors': 'magnetic/T-1p#/invariants/two_vectors',
         'vector_pairs': 'magnetic/T-1p#/invariants/vector_pairs'
     },
@@ -877,6 +1029,7 @@ o3md = {
         ]
     },
     'schema': 'point-group-atlas/magnetic-double/group/1',
+    'spin_orbitals': 'double/2T#/spin_orbitals',
     'subduction_corepresentations': {
         'g': [
             {'1G3h': 0, 'E1h': 1},

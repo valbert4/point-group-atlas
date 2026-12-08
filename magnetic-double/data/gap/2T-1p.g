@@ -692,6 +692,158 @@ o3md := rec(
     ("symmetry_number") := "rotation/T#/group/symmetry_number"
   ),
   ("invariants") := rec(
+    ("binary") := rec(
+      ("generators") := [
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 6 ),
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 8 ),
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 3 ) ], ("degree") := 12 )
+      ],
+      ("real_form") := "non-split",
+      ("relation") := rec(
+        ("degree") := 24,
+        ("terms") := [
+          rec( ("exponents") := [ 0, 0, 2 ], ("value") := 1 ),
+          rec( ("exponents") := [ 0, 3, 0 ], ("value") := -1 ),
+          rec( ("exponents") := [ 4, 0, 0 ], ("value") := 108 )
+        ]
+      ),
+      ("ring") := "double/2T#/invariants/binary",
+      ("semi_invariants") := [
+        rec(
+          ("case") := "c",
+          ("irrep") := "1E",
+          ("module") := "double/2T#/invariants/binary/semi_invariants/0",
+          ("partner") := "2E"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "2E",
+          ("module") := "double/2T#/invariants/binary/semi_invariants/1",
+          ("partner") := "1E"
+        )
+      ]
+    ),
+    ("higher") := [
+      rec(
+        ("case") := "c",
+        ("corepresentation") := "1G3h",
+        ("dim") := 4,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 2 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 4 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 3 ) ], ("degree") := 4 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 4 ) ], ("degree") := 4 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 5 ) ], ("degree") := 4 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 6 ) ], ("degree") := 6 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 7 ) ], ("degree") := 6 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 8 ) ], ("degree") := 6 )
+        ],
+        ("members") := [ "1G3h", "2G3h" ],
+        ("ring") := rec(
+          ("complete") := true,
+          ("degree_cap") := 12,
+          ("generators") := [
+            rec( ("degree") := 2, ("poly") := rec( ("0,0,1,1") := -1, ("1,1,0,0") := 1 ) ),
+            rec(
+              ("degree") := 4,
+              ("poly") := rec(
+                ("0,0,0,4") := 1,
+                ("0,0,4,0") := -3,
+                ("0,1,2,1") := -24,
+                ("0,2,0,2") := -6,
+                ("0,4,0,0") := -3,
+                ("1,2,1,0") := -24,
+                ("2,0,2,0") := -6,
+                ("4,0,0,0") := 1
+              )
+            ),
+            rec(
+              ("degree") := 4,
+              ("poly") := rec(
+                ("0,1,0,3") := 1,
+                ("0,2,2,0") := -9,
+                ("0,3,0,1") := 3,
+                ("1,0,3,0") := 3,
+                ("2,0,0,2") := 1,
+                ("3,0,1,0") := 1
+              )
+            ),
+            rec(
+              ("degree") := 4,
+              ("poly") := rec(
+                ("0,0,2,2") := 1,
+                ("0,2,2,0") := 3,
+                ("0,3,0,1") := -4,
+                ("1,0,3,0") := -4,
+                ("1,1,1,1") := 4,
+                ("2,0,0,2") := -1,
+                ("2,2,0,0") := 1
+              )
+            ),
+            rec(
+              ("degree") := 4,
+              ("poly") := rec(
+                ("0,0,4,0") := 1,
+                ("0,1,2,1") := -1,
+                ("0,2,0,2") := -1,
+                ("0,4,0,0") := 1,
+                ("1,0,1,2") := 1,
+                ("1,2,1,0") := -1,
+                ("2,0,2,0") := -1,
+                ("2,1,0,1") := 1
+              )
+            ),
+            rec(
+              ("degree") := 6,
+              ("poly") := rec(
+                ("0,0,1,5") := -1,
+                ("0,0,5,1") := 9,
+                ("0,2,1,3") := 30,
+                ("0,4,1,1") := -45,
+                ("1,1,0,4") := -5,
+                ("1,1,4,0") := 45,
+                ("1,3,0,2") := 30,
+                ("1,5,0,0") := -9,
+                ("2,0,3,1") := -30,
+                ("3,1,2,0") := -30,
+                ("4,0,1,1") := 5,
+                ("5,1,0,0") := 1
+              )
+            ),
+            rec(
+              ("degree") := 6,
+              ("poly") := rec(
+                ("0,1,5,0") := 18,
+                ("0,3,1,2") := -30,
+                ("0,5,1,0") := -18,
+                ("1,0,0,5") := -1,
+                ("1,0,4,1") := 15,
+                ("1,4,0,1") := -15,
+                ("2,1,3,0") := 30,
+                ("5,0,0,1") := 1
+              )
+            ),
+            rec(
+              ("degree") := 6,
+              ("poly") := rec(
+                ("0,1,1,4") := -1,
+                ("0,1,5,0") := 3,
+                ("0,3,1,2") := 4,
+                ("0,5,1,0") := -3,
+                ("1,0,4,1") := -2,
+                ("1,2,0,3") := -2,
+                ("1,4,0,1") := 2,
+                ("2,1,3,0") := -4,
+                ("3,0,2,1") := 2,
+                ("4,1,1,0") := 1
+              )
+            )
+          ],
+          ("primary") := rec( ("degrees") := [ 2, 4, 4, 6 ], ("generators") := [ 0, 1, 2, 5 ] )
+        )
+      )
+    ],
+    ("molien") := "double/2T#/invariants/molien",
     ("two_vectors") := "magnetic/T-1p#/invariants/two_vectors",
     ("vector_pairs") := "magnetic/T-1p#/invariants/vector_pairs"
   ),
@@ -840,6 +992,7 @@ o3md := rec(
     ]
   ),
   ("schema") := "point-group-atlas/magnetic-double/group/1",
+  ("spin_orbitals") := "double/2T#/spin_orbitals",
   ("subduction_corepresentations") := rec(
     ("g") := [
       rec( ("1G3h") := 0, ("E1h") := 1 ),

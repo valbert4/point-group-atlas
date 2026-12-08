@@ -145,6 +145,44 @@ o3md := rec(
     ("symmetry_number") := "rotation/C1#/group/symmetry_number"
   ),
   ("invariants") := rec(
+    ("binary") := rec(
+      ("generators") := [
+        rec(
+          ("components") := [ rec( ("e") := 1, ("generator") := 1 ), rec( ("e") := 1, ("generator") := 3 ) ],
+          ("degree") := 2
+        ),
+        rec(
+          ("components") := [
+            rec( ("generator") := 1, ("q") := [ 1, 1 ] ),
+            rec( ("generator") := 3, ("q") := [ -1, 1 ] )
+          ],
+          ("degree") := 2,
+          ("factor") := E(4)
+        ),
+        rec( ("components") := [ rec( ("e") := E(4), ("generator") := 2 ) ], ("degree") := 2 )
+      ],
+      ("real_form") := "pointless",
+      ("relation") := rec(
+        ("degree") := 4,
+        ("terms") := [
+          rec( ("exponents") := [ 0, 0, 2 ], ("value") := 4 ),
+          rec( ("exponents") := [ 0, 2, 0 ], ("value") := 1 ),
+          rec( ("exponents") := [ 2, 0, 0 ], ("value") := 1 )
+        ]
+      ),
+      ("ring") := "double/2C1#/invariants/binary",
+      ("semi_invariants") := [
+        rec(
+          ("case") := "b",
+          ("irrep") := "A1h",
+          ("module") := "double/2C1#/invariants/binary/semi_invariants/0",
+          ("pairs") := [
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 1 )
+          ]
+        )
+      ]
+    ),
+    ("molien") := "double/2C1#/invariants/molien",
     ("two_vectors") := "magnetic/C1-1p#/invariants/two_vectors",
     ("vector_pairs") := "magnetic/C1-1p#/invariants/vector_pairs"
   ),
@@ -245,6 +283,7 @@ o3md := rec(
     ]
   ),
   ("schema") := "point-group-atlas/magnetic-double/group/1",
+  ("spin_orbitals") := "double/2C1#/spin_orbitals",
   ("subduction_corepresentations") := rec(
     ("g") := [
       rec( ("A1h") := 1 ),

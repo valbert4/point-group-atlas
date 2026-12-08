@@ -1139,6 +1139,9 @@ def record(stem):
     # the couplings of the levels (section 37.8): level_couplings and vector_series, and the record's file of tensors
     from . import lc_continuous as LCC
     LCC.add_to_record("magnetic", stem, doc)
+    # the invariants of each family of corepresentations (sections 35.3 and 37.6)
+    from . import corep_invariants as CI
+    doc["invariants"]["corepresentations"] = CI.continuous_entries(stem, doc)
     # the values of the invariants in two vectors that a record of volume I it names holds, by pointer (section 37.6)
     INV.point_to_volume_one(doc, INV.point_group_pairs)
     return doc

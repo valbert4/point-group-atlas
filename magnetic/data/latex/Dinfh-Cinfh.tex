@@ -427,8 +427,8 @@ A block is a copy of a corepresentation of $\grp{D_{\infty h}}(\grp{C_{\infty h}
 {\small\setlength{\tabcolsep}{4pt}\begin{longtable}{@{}llll@{\hspace{18pt}}llll@{}}\toprule
 irrep & corep & case & $S$ & irrep & corep & case & $S$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
-$\irr{a}_{1\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & every $n$ & $\left(\begin{irmatrix}{0.2778em}1\end{irmatrix}\right)$ & $\irr{a}_{1\ptag{u}}$ & $\irr{a}_{\ptag{u}}$ & every $n$ & $\left(\begin{irmatrix}{0.2778em}1\end{irmatrix}\right)$\\*
-$\irr{a}_{2\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ & every $n$ & $\left(\begin{irmatrix}{0.2778em}\iunit{}\end{irmatrix}\right)$ & $\irr{a}_{2\ptag{u}}$ & $\irr{a}_{\ptag{u}}$ & every $n$ & $\left(\begin{irmatrix}{0.2778em}\iunit{}\end{irmatrix}\right)$\\*
+$\irr{a}_{1\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ &  & $\left(\begin{irmatrix}{0.2778em}1\end{irmatrix}\right)$ & $\irr{a}_{1\ptag{u}}$ & $\irr{a}_{\ptag{u}}$ &  & $\left(\begin{irmatrix}{0.2778em}1\end{irmatrix}\right)$\\*
+$\irr{a}_{2\ptag{g}}$ & $\irr{a}_{\ptag{g}}$ &  & $\left(\begin{irmatrix}{0.2778em}\iunit{}\end{irmatrix}\right)$ & $\irr{a}_{2\ptag{u}}$ & $\irr{a}_{\ptag{u}}$ &  & $\left(\begin{irmatrix}{0.2778em}\iunit{}\end{irmatrix}\right)$\\*
 $\irr{e}_{n,\ptag{g}}$ & $\conjpair{1}\irr{e}_{n,\ptag{g}}$ & $n$ even & $\left(\begin{irmatrix}{0.2778em}0\\1\end{irmatrix}\right)$ & $\irr{e}_{n,\ptag{u}}$ & $\conjpair{1}\irr{e}_{n,\ptag{u}}$ & $n$ even & $\left(\begin{irmatrix}{0.2778em}0\\\iunit{}\end{irmatrix}\right)$\\*
 $\irr{e}_{n,\ptag{g}}$ & $\conjpair{1}\irr{e}_{n,\ptag{g}}$ & $n$ odd & $\left(\begin{irmatrix}{0.2778em}0\\\iunit{}\end{irmatrix}\right)$ & $\irr{e}_{n,\ptag{u}}$ & $\conjpair{1}\irr{e}_{n,\ptag{u}}$ & $n$ odd & $\left(\begin{irmatrix}{0.2778em}0\\1\end{irmatrix}\right)$\\*
 $\irr{e}_{n,\ptag{g}}$ & $\conjpair{2}\irr{e}_{n,\ptag{g}}$ & $n$ even & $\left(\begin{irmatrix}{0.2778em}1\\0\end{irmatrix}\right)$ & $\irr{e}_{n,\ptag{u}}$ & $\conjpair{2}\irr{e}_{n,\ptag{u}}$ & $n$ even & $\left(\begin{irmatrix}{0.2778em}\iunit{}\\0\end{irmatrix}\right)$\\*
@@ -531,7 +531,21 @@ The vectors are two axial vectors even under time reversal, such as two ferroaxi
 \needspace{58pt}
 \paragraph{$\jahn{eV}$ and $\jahn{aeV}$.}
 The vectors are an axial vector even under time reversal, such as a ferroaxial rotation, and an axial vector odd under it, such as a magnetic field. The tables of the pair are those of the pair $\jahn{aV}$ and $\jahn{aeV}$ of \href{C7v-C7.pdf}{$\grp{C_{7v}}(\grp{C_{7}})$}, in the section Invariants of its document.
-\needspace{46pt}
+\needspace{150pt}
 \paragraph{$\jahn{aeV}$ and $\jahn{aeV}$.}
 The vectors are two axial vectors odd under time reversal, such as two magnetic fields. The tables of the pair are those of the pair $\jahn{V}$ and $\jahn{V}$ of \href{../../../rotation/data/pdf/C7v.pdf}{$\grp{C_{7v}}$} in volume I, in the section Invariants in two vectors of its document.
+\needspace{103pt}
+\section{Invariants of the corepresentations}\label{s:corep_invariants}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.35.3}{35.3}.
+\leavevmode\label{n:local.partner.corep}\label{n:function.molien.corep}\label{n:head.generators.corep}A polynomial in the partners $x_1, \dots, x_d$ of a member of a family of corepresentations is invariant when every element of $\grp{D_{\infty h}}(\grp{C_{\infty h}})$ leaves it unchanged, an antiunitary element conjugating its coefficients. A row gives a family, its dimension $d$, the Molien series $H(t)$ of its invariants and the degrees of their generators (generators), each member alike (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.35.3}{35.3}).
+{\small\begin{longtable}{@{}lrll@{}}\toprule
+family & $d$ & $H(t)$ & generators\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irr{a}_{\ptag{g}}$ & 1 & $1/(1-t)$ & 1\\*
+$\conjpair{1}\irr{e}_{n,\ptag{g}}$ & 1 & $1$ & none\\*
+$\conjpair{2}\irr{e}_{n,\ptag{g}}$ & 1 & $1$ & none\\*
+$\irr{a}_{\ptag{u}}$ & 1 & $1/(1-t^{2})$ & 2\\*
+$\conjpair{1}\irr{e}_{n,\ptag{u}}$ & 1 & $1$ & none\\*
+$\conjpair{2}\irr{e}_{n,\ptag{u}}$ & 1 & $1$ & none\\
+\bottomrule\end{longtable}}
 \end{document}

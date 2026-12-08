@@ -393,6 +393,30 @@ o3m = {
     },
     'invariants': {
         'bases': 'rotation/Dinf#/subduction_basis',
+        'corepresentations': [
+            {
+                'case': 'a',
+                'corepresentation': 'A1',
+                'dim': 1,
+                'generator_degrees': [1],
+                'hilbert_series': {'denominator': [1], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'corepresentation': 'A2',
+                'dim': 1,
+                'generator_degrees': [2],
+                'hilbert_series': {'denominator': [2], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'corepresentation': 'E',
+                'dim': 2,
+                'generator_degrees': [2],
+                'hilbert_series': {'denominator': [2], 'numerator': [1]},
+                'index': 'n'
+            }
+        ],
         'every_rank': {'electric': '1 for J even', 'electric-toroidal': '1 for J even'},
         'multipoles': [
             {'J': 0, 'kind': 'electric', 'multiplicity': 1},

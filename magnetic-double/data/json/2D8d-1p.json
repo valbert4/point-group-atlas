@@ -10678,6 +10678,246 @@
     "symmetry_number": "rotation/D8d#/group/symmetry_number"
   },
   "invariants": {
+    "binary": {
+      "generators": [
+        {
+          "components": [
+            {
+              "e": {
+                "f": "q",
+                "v": [
+                  1,
+                  1
+                ]
+              },
+              "generator": 1
+            }
+          ],
+          "degree": 4
+        },
+        {
+          "components": [
+            {
+              "e": {
+                "f": "q",
+                "v": [
+                  1,
+                  1
+                ]
+              },
+              "generator": 2
+            }
+          ],
+          "degree": 32
+        },
+        {
+          "components": [
+            {
+              "e": {
+                "f": "q",
+                "v": [
+                  1,
+                  1
+                ]
+              },
+              "generator": 3
+            }
+          ],
+          "degree": 34
+        }
+      ],
+      "real_form": "split",
+      "relation": {
+        "degree": 68,
+        "terms": [
+          {
+            "exponents": [
+              0,
+              0,
+              2
+            ],
+            "value": {
+              "f": "q",
+              "v": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "exponents": [
+              1,
+              2,
+              0
+            ],
+            "value": {
+              "f": "q",
+              "v": [
+                -1,
+                1
+              ]
+            }
+          },
+          {
+            "exponents": [
+              17,
+              0,
+              0
+            ],
+            "value": {
+              "f": "q",
+              "v": [
+                4,
+                1
+              ]
+            }
+          }
+        ]
+      },
+      "ring": "double/2D8d#/invariants/binary",
+      "semi_invariants": [
+        {
+          "case": "a",
+          "generators": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 4,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "generator": 1
+                }
+              ],
+              "degree": 2
+            },
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 4,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "generator": 2
+                }
+              ],
+              "degree": 32
+            }
+          ],
+          "irrep": "A2",
+          "module": "double/2D8d#/invariants/binary/semi_invariants/0"
+        },
+        {
+          "case": "a",
+          "generators": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "f": "q",
+                    "v": [
+                      1,
+                      1
+                    ]
+                  },
+                  "generator": 1
+                }
+              ],
+              "degree": 16
+            },
+            {
+              "components": [
+                {
+                  "e": {
+                    "f": "q",
+                    "v": [
+                      1,
+                      1
+                    ]
+                  },
+                  "generator": 2
+                }
+              ],
+              "degree": 18
+            }
+          ],
+          "irrep": "B1",
+          "module": "double/2D8d#/invariants/binary/semi_invariants/1"
+        },
+        {
+          "case": "a",
+          "generators": [
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 4,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "generator": 1
+                }
+              ],
+              "degree": 16
+            },
+            {
+              "components": [
+                {
+                  "e": {
+                    "M": 4,
+                    "c": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        1,
+                        1
+                      ]
+                    ],
+                    "f": "cyc"
+                  },
+                  "generator": 2
+                }
+              ],
+              "degree": 18
+            }
+          ],
+          "irrep": "B2",
+          "module": "double/2D8d#/invariants/binary/semi_invariants/2"
+        }
+      ]
+    },
+    "molien": "double/2D8d#/invariants/molien",
     "two_vectors": "magnetic/D8d-1p#/invariants/two_vectors",
     "vector_pairs": "magnetic/D8d-1p#/invariants/vector_pairs"
   },
@@ -12440,6 +12680,7 @@
     ]
   },
   "schema": "point-group-atlas/magnetic-double/group/1",
+  "spin_orbitals": "double/2D8d#/spin_orbitals",
   "subduction_corepresentations": {
     "g": [
       {

@@ -186,6 +186,16 @@ o3m = <|
   |>,
   "invariants" -> <|
     "bases" -> "rotation/D1#/subduction_basis",
+    "corepresentations" -> {
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "A",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "1"|>}, "degree" -> 1|>},
+        "hilbert_series" -> <|"denominator" -> {1}, "numerator" -> {1}|>
+      |>
+    },
     "multipoles" -> {
       <|
         "J" -> 0,

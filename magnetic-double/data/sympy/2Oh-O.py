@@ -730,6 +730,57 @@ o3md = {
         'symmetry_number': 'rotation/Oh#/group/symmetry_number'
     },
     'invariants': {
+        'binary': {
+            'generators': [
+                {'components': [{'e': Rational(1,1), 'generator': 1}], 'degree': 8},
+                {'components': [{'e': Rational(1,1), 'generator': 2}], 'degree': 12},
+                {'components': [{'e': Rational(1,1), 'generator': 3}], 'degree': 18}
+            ],
+            'real_form': 'split',
+            'relation': {
+                'degree': 36,
+                'terms': [
+                    {'exponents': [0, 0, 2], 'value': Rational(-1,1)},
+                    {'exponents': [0, 3, 0], 'value': Rational(-108,1)},
+                    {'exponents': [3, 1, 0], 'value': Rational(1,1)}
+                ]
+            },
+            'ring': 'double/2O#/invariants/binary',
+            'semi_invariants': [
+                {
+                    'case': 'a',
+                    'generators': [
+                        {'components': [{'e': Rational(1,1), 'generator': 1}], 'degree': 6},
+                        {'components': [{'e': Rational(1,1), 'generator': 2}], 'degree': 12}
+                    ],
+                    'irrep': 'A2',
+                    'module': 'double/2O#/invariants/binary/semi_invariants/0'
+                }
+            ]
+        },
+        'higher': [
+            {
+                'case': 'a',
+                'corepresentation': 'G3h',
+                'dim': 4,
+                'generators': [
+                    {'components': [{'e': Rational(1,1), 'generator': 1}], 'degree': 4},
+                    {'components': [{'e': Rational(1,1), 'generator': 2}], 'degree': 4},
+                    {'components': [{'e': Rational(1,1), 'generator': 3}], 'degree': 4},
+                    {'components': [{'e': Rational(1,1), 'generator': 4}], 'degree': 6},
+                    {'components': [{'e': Rational(1,1), 'generator': 5}], 'degree': 6},
+                    {'components': [{'e': Rational(1,1), 'generator': 6}], 'degree': 6},
+                    {'components': [{'e': Rational(1,1), 'generator': 7}], 'degree': 8},
+                    {'components': [{'e': Rational(1,1), 'generator': 8}], 'degree': 8},
+                    {'components': [{'e': Rational(1,1), 'generator': 9}], 'degree': 8},
+                    {'components': [{'e': Rational(1,1), 'generator': 10}], 'degree': 8},
+                    {'components': [{'e': Rational(1,1), 'generator': 11}], 'degree': 10},
+                    {'components': [{'e': Rational(1,1), 'generator': 12}], 'degree': 10}
+                ],
+                'ring': 'double/2O#/invariants/higher/0'
+            }
+        ],
+        'molien': {'irreps': 'double/2O#/invariants/molien/irreps', 'levels': []},
         'two_vectors': 'magnetic/Oh-O#/invariants/two_vectors',
         'vector_pairs': 'magnetic/Oh-O#/invariants/vector_pairs'
     },
@@ -1002,6 +1053,443 @@ o3md = {
             'sign': -1
         }
     ],
+    'spin_orbitals': {
+        'form': 'LS',
+        'from': 'double/2Oh#/spin_orbitals',
+        'shells': [
+            {
+                'functions': ['s'],
+                'l': 0,
+                'levels': [
+                    {
+                        'copies': [
+                            {
+                                'corepresentation': 'E1h',
+                                'dim': 2,
+                                'from': {'irrep': 'E1hg', 'kappa': 1},
+                                'kappa': 1,
+                                'vectors': [
+                                    {'components': [{'e': Rational(1,1), 'function': 's', 'twoMs': 1}], 'mu': 1},
+                                    {'components': [{'e': Rational(1,1), 'function': 's', 'twoMs': -1}], 'mu': 2}
+                                ]
+                            }
+                        ],
+                        'orbital_id': 'A1g'
+                    }
+                ],
+                'shell': 's'
+            },
+            {
+                'functions': ['p_x', 'p_y', 'p_z'],
+                'l': 1,
+                'levels': [
+                    {
+                        'copies': [
+                            {
+                                'corepresentation': 'E1h',
+                                'dim': 2,
+                                'from': {'irrep': 'E1hu', 'kappa': 1},
+                                'kappa': 1,
+                                'vectors': [
+                                    {
+                                        'components': [
+                                            {'e': Rational(1,1), 'function': 'p_x', 'twoMs': -1},
+                                            {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'p_y', 'twoMs': -1},
+                                            {'e': Rational(1,1), 'function': 'p_z', 'twoMs': 1}
+                                        ],
+                                        'mu': 1
+                                    },
+                                    {
+                                        'components': [
+                                            {'e': Rational(1,1), 'function': 'p_x', 'twoMs': 1},
+                                            {'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'p_y', 'twoMs': 1},
+                                            {'e': Rational(-1,1), 'function': 'p_z', 'twoMs': -1}
+                                        ],
+                                        'mu': 2
+                                    }
+                                ]
+                            },
+                            {
+                                'corepresentation': 'G3h',
+                                'dim': 4,
+                                'from': {'irrep': 'G3hu', 'kappa': 1},
+                                'kappa': 1,
+                                'vectors': [
+                                    {
+                                        'components': [
+                                            {'e': Rational(1,1), 'function': 'p_x', 'twoMs': 1},
+                                            {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'p_y', 'twoMs': 1}
+                                        ],
+                                        'mu': 1
+                                    },
+                                    {
+                                        'components': [
+                                            {'e': Rational(1,1), 'function': 'p_x', 'twoMs': -1},
+                                            {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'p_y', 'twoMs': -1},
+                                            {'e': Rational(-2,1), 'function': 'p_z', 'twoMs': 1}
+                                        ],
+                                        'mu': 2
+                                    },
+                                    {
+                                        'components': [
+                                            {'e': Rational(-1,1), 'function': 'p_x', 'twoMs': 1},
+                                            {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'p_y', 'twoMs': 1},
+                                            {'e': Rational(-2,1), 'function': 'p_z', 'twoMs': -1}
+                                        ],
+                                        'mu': 3
+                                    },
+                                    {
+                                        'components': [
+                                            {'e': Rational(-1,1), 'function': 'p_x', 'twoMs': -1},
+                                            {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'p_y', 'twoMs': -1}
+                                        ],
+                                        'mu': 4
+                                    }
+                                ]
+                            }
+                        ],
+                        'orbital_id': 'T1u'
+                    }
+                ],
+                'shell': 'p'
+            },
+            {
+                'functions': ['d_z2', 'd_x2-y2', 'd_xy', 'd_yz', 'd_zx'],
+                'l': 2,
+                'levels': [
+                    {
+                        'copies': [
+                            {
+                                'corepresentation': 'G3h',
+                                'dim': 4,
+                                'from': {'irrep': 'G3hg', 'kappa': 1},
+                                'kappa': 1,
+                                'vectors': [
+                                    {
+                                        'components': [{'e': Rational(1,1), 'function': 'd_x2-y2', 'twoMs': -1}],
+                                        'mu': 1
+                                    },
+                                    {'components': [{'e': Rational(-1,1), 'function': 'd_z2', 'twoMs': 1}], 'mu': 2},
+                                    {'components': [{'e': Rational(1,1), 'function': 'd_z2', 'twoMs': -1}], 'mu': 3},
+                                    {
+                                        'components': [{'e': Rational(-1,1), 'function': 'd_x2-y2', 'twoMs': 1}],
+                                        'mu': 4
+                                    }
+                                ]
+                            }
+                        ],
+                        'orbital_id': 'Eg'
+                    },
+                    {
+                        'copies': [
+                            {
+                                'corepresentation': 'E5h',
+                                'dim': 2,
+                                'from': {'irrep': 'E5hg', 'kappa': 1},
+                                'kappa': 1,
+                                'vectors': [
+                                    {
+                                        'components': [
+                                            {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'd_xy', 'twoMs': 1},
+                                            {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'd_yz', 'twoMs': -1},
+                                            {'e': Rational(-1,1), 'function': 'd_zx', 'twoMs': -1}
+                                        ],
+                                        'mu': 1
+                                    },
+                                    {
+                                        'components': [
+                                            {'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'd_xy', 'twoMs': -1},
+                                            {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'd_yz', 'twoMs': 1},
+                                            {'e': Rational(1,1), 'function': 'd_zx', 'twoMs': 1}
+                                        ],
+                                        'mu': 2
+                                    }
+                                ]
+                            },
+                            {
+                                'corepresentation': 'G3h',
+                                'dim': 4,
+                                'from': {'irrep': 'G3hg', 'kappa': 1},
+                                'kappa': 1,
+                                'vectors': [
+                                    {
+                                        'components': [
+                                            {'e': (Rational(2,1)*exp(2*pi*I*Rational(1,4))), 'function': 'd_xy', 'twoMs': -1},
+                                            {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'd_yz', 'twoMs': 1},
+                                            {'e': Rational(1,1), 'function': 'd_zx', 'twoMs': 1}
+                                        ],
+                                        'mu': 1
+                                    },
+                                    {
+                                        'components': [
+                                            {'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'd_yz', 'twoMs': -1},
+                                            {'e': Rational(-1,1), 'function': 'd_zx', 'twoMs': -1}
+                                        ],
+                                        'mu': 2
+                                    },
+                                    {
+                                        'components': [
+                                            {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'd_yz', 'twoMs': 1},
+                                            {'e': Rational(-1,1), 'function': 'd_zx', 'twoMs': 1}
+                                        ],
+                                        'mu': 3
+                                    },
+                                    {
+                                        'components': [
+                                            {'e': (Rational(2,1)*exp(2*pi*I*Rational(1,4))), 'function': 'd_xy', 'twoMs': 1},
+                                            {'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'd_yz', 'twoMs': -1},
+                                            {'e': Rational(1,1), 'function': 'd_zx', 'twoMs': -1}
+                                        ],
+                                        'mu': 4
+                                    }
+                                ]
+                            }
+                        ],
+                        'orbital_id': 'T2g'
+                    }
+                ],
+                'shell': 'd'
+            },
+            {
+                'functions': ['f_z3', 'f_xz2', 'f_yz2', 'f_z(x2-y2)', 'f_xyz', 'f_x(x2-3y2)', 'f_y(3x2-y2)'],
+                'l': 3,
+                'levels': [
+                    {
+                        'copies': [
+                            {
+                                'corepresentation': 'E5h',
+                                'dim': 2,
+                                'from': {'irrep': 'E5hu', 'kappa': 1},
+                                'kappa': 1,
+                                'vectors': [
+                                    {
+                                        'components': [
+                                            {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'f_xyz', 'twoMs': 1}
+                                        ],
+                                        'mu': 1
+                                    },
+                                    {
+                                        'components': [
+                                            {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'f_xyz', 'twoMs': -1}
+                                        ],
+                                        'mu': 2
+                                    }
+                                ]
+                            }
+                        ],
+                        'orbital_id': 'A2u'
+                    },
+                    {
+                        'copies': [
+                            {
+                                'corepresentation': 'E1h',
+                                'dim': 2,
+                                'from': {'irrep': 'E1hu', 'kappa': 1},
+                                'kappa': 1,
+                                'vectors': [
+                                    {
+                                        'components': [
+                                            {'e': Rational(4,1), 'function': 'f_z3', 'twoMs': 1},
+                                            {'e': Rational(-3,1), 'function': 'f_xz2', 'twoMs': -1},
+                                            {'e': (Rational(-3,1)*exp(2*pi*I*Rational(1,4))), 'function': 'f_yz2', 'twoMs': -1},
+                                            {'e': Rational(5,1), 'function': 'f_x(x2-3y2)', 'twoMs': -1},
+                                            {
+                                                'e': (Rational(-5,1)*exp(2*pi*I*Rational(1,4))),
+                                                'function': 'f_y(3x2-y2)',
+                                                'twoMs': -1
+                                            }
+                                        ],
+                                        'mu': 1
+                                    },
+                                    {
+                                        'components': [
+                                            {'e': Rational(-4,1), 'function': 'f_z3', 'twoMs': -1},
+                                            {'e': Rational(-3,1), 'function': 'f_xz2', 'twoMs': 1},
+                                            {'e': (Rational(3,1)*exp(2*pi*I*Rational(1,4))), 'function': 'f_yz2', 'twoMs': 1},
+                                            {'e': Rational(5,1), 'function': 'f_x(x2-3y2)', 'twoMs': 1},
+                                            {
+                                                'e': (Rational(5,1)*exp(2*pi*I*Rational(1,4))),
+                                                'function': 'f_y(3x2-y2)',
+                                                'twoMs': 1
+                                            }
+                                        ],
+                                        'mu': 2
+                                    }
+                                ]
+                            },
+                            {
+                                'corepresentation': 'G3h',
+                                'dim': 4,
+                                'from': {'irrep': 'G3hu', 'kappa': 1},
+                                'kappa': 1,
+                                'vectors': [
+                                    {
+                                        'components': [
+                                            {'e': Rational(3,1), 'function': 'f_xz2', 'twoMs': 1},
+                                            {'e': (Rational(3,1)*exp(2*pi*I*Rational(1,4))), 'function': 'f_yz2', 'twoMs': 1},
+                                            {'e': Rational(-5,1), 'function': 'f_x(x2-3y2)', 'twoMs': 1},
+                                            {
+                                                'e': (Rational(5,1)*exp(2*pi*I*Rational(1,4))),
+                                                'function': 'f_y(3x2-y2)',
+                                                'twoMs': 1
+                                            }
+                                        ],
+                                        'mu': 1
+                                    },
+                                    {
+                                        'components': [
+                                            {'e': Rational(8,1), 'function': 'f_z3', 'twoMs': 1},
+                                            {'e': Rational(3,1), 'function': 'f_xz2', 'twoMs': -1},
+                                            {'e': (Rational(3,1)*exp(2*pi*I*Rational(1,4))), 'function': 'f_yz2', 'twoMs': -1},
+                                            {'e': Rational(-5,1), 'function': 'f_x(x2-3y2)', 'twoMs': -1},
+                                            {
+                                                'e': (Rational(5,1)*exp(2*pi*I*Rational(1,4))),
+                                                'function': 'f_y(3x2-y2)',
+                                                'twoMs': -1
+                                            }
+                                        ],
+                                        'mu': 2
+                                    },
+                                    {
+                                        'components': [
+                                            {'e': Rational(8,1), 'function': 'f_z3', 'twoMs': -1},
+                                            {'e': Rational(-3,1), 'function': 'f_xz2', 'twoMs': 1},
+                                            {'e': (Rational(3,1)*exp(2*pi*I*Rational(1,4))), 'function': 'f_yz2', 'twoMs': 1},
+                                            {'e': Rational(5,1), 'function': 'f_x(x2-3y2)', 'twoMs': 1},
+                                            {
+                                                'e': (Rational(5,1)*exp(2*pi*I*Rational(1,4))),
+                                                'function': 'f_y(3x2-y2)',
+                                                'twoMs': 1
+                                            }
+                                        ],
+                                        'mu': 3
+                                    },
+                                    {
+                                        'components': [
+                                            {'e': Rational(-3,1), 'function': 'f_xz2', 'twoMs': -1},
+                                            {'e': (Rational(3,1)*exp(2*pi*I*Rational(1,4))), 'function': 'f_yz2', 'twoMs': -1},
+                                            {'e': Rational(5,1), 'function': 'f_x(x2-3y2)', 'twoMs': -1},
+                                            {
+                                                'e': (Rational(5,1)*exp(2*pi*I*Rational(1,4))),
+                                                'function': 'f_y(3x2-y2)',
+                                                'twoMs': -1
+                                            }
+                                        ],
+                                        'mu': 4
+                                    }
+                                ]
+                            }
+                        ],
+                        'orbital_id': 'T1u'
+                    },
+                    {
+                        'copies': [
+                            {
+                                'corepresentation': 'E5h',
+                                'dim': 2,
+                                'from': {'irrep': 'E5hu', 'kappa': 1},
+                                'kappa': 1,
+                                'vectors': [
+                                    {
+                                        'components': [
+                                            {'e': Rational(1,1), 'function': 'f_xz2', 'twoMs': -1},
+                                            {'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'f_yz2', 'twoMs': -1},
+                                            {'e': Rational(-4,1), 'function': 'f_z(x2-y2)', 'twoMs': 1},
+                                            {'e': Rational(1,1), 'function': 'f_x(x2-3y2)', 'twoMs': -1},
+                                            {
+                                                'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))),
+                                                'function': 'f_y(3x2-y2)',
+                                                'twoMs': -1
+                                            }
+                                        ],
+                                        'mu': 1
+                                    },
+                                    {
+                                        'components': [
+                                            {'e': Rational(1,1), 'function': 'f_xz2', 'twoMs': 1},
+                                            {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'f_yz2', 'twoMs': 1},
+                                            {'e': Rational(4,1), 'function': 'f_z(x2-y2)', 'twoMs': -1},
+                                            {'e': Rational(1,1), 'function': 'f_x(x2-3y2)', 'twoMs': 1},
+                                            {
+                                                'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,4))),
+                                                'function': 'f_y(3x2-y2)',
+                                                'twoMs': 1
+                                            }
+                                        ],
+                                        'mu': 2
+                                    }
+                                ]
+                            },
+                            {
+                                'corepresentation': 'G3h',
+                                'dim': 4,
+                                'from': {'irrep': 'G3hu', 'kappa': 1},
+                                'kappa': 1,
+                                'vectors': [
+                                    {
+                                        'components': [
+                                            {'e': Rational(1,1), 'function': 'f_xz2', 'twoMs': 1},
+                                            {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'f_yz2', 'twoMs': 1},
+                                            {'e': Rational(-8,1), 'function': 'f_z(x2-y2)', 'twoMs': -1},
+                                            {'e': Rational(1,1), 'function': 'f_x(x2-3y2)', 'twoMs': 1},
+                                            {
+                                                'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,4))),
+                                                'function': 'f_y(3x2-y2)',
+                                                'twoMs': 1
+                                            }
+                                        ],
+                                        'mu': 1
+                                    },
+                                    {
+                                        'components': [
+                                            {'e': Rational(-1,1), 'function': 'f_xz2', 'twoMs': -1},
+                                            {'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'f_yz2', 'twoMs': -1},
+                                            {'e': Rational(-1,1), 'function': 'f_x(x2-3y2)', 'twoMs': -1},
+                                            {
+                                                'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))),
+                                                'function': 'f_y(3x2-y2)',
+                                                'twoMs': -1
+                                            }
+                                        ],
+                                        'mu': 2
+                                    },
+                                    {
+                                        'components': [
+                                            {'e': Rational(1,1), 'function': 'f_xz2', 'twoMs': 1},
+                                            {'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'f_yz2', 'twoMs': 1},
+                                            {'e': Rational(1,1), 'function': 'f_x(x2-3y2)', 'twoMs': 1},
+                                            {
+                                                'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))),
+                                                'function': 'f_y(3x2-y2)',
+                                                'twoMs': 1
+                                            }
+                                        ],
+                                        'mu': 3
+                                    },
+                                    {
+                                        'components': [
+                                            {'e': Rational(-1,1), 'function': 'f_xz2', 'twoMs': -1},
+                                            {'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'function': 'f_yz2', 'twoMs': -1},
+                                            {'e': Rational(-8,1), 'function': 'f_z(x2-y2)', 'twoMs': 1},
+                                            {'e': Rational(-1,1), 'function': 'f_x(x2-3y2)', 'twoMs': -1},
+                                            {
+                                                'e': (Rational(-1,1)*exp(2*pi*I*Rational(1,4))),
+                                                'function': 'f_y(3x2-y2)',
+                                                'twoMs': -1
+                                            }
+                                        ],
+                                        'mu': 4
+                                    }
+                                ]
+                            }
+                        ],
+                        'orbital_id': 'T2u'
+                    }
+                ],
+                'shell': 'f'
+            }
+        ]
+    },
     'splitting': [
         {
             'blocks': [

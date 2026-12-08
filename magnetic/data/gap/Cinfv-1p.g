@@ -389,6 +389,30 @@ o3m := rec(
   ),
   ("invariants") := rec(
     ("bases") := "rotation/Cinfv#/subduction_basis",
+    ("corepresentations") := [
+      rec(
+        ("case") := "a",
+        ("corepresentation") := "A1",
+        ("dim") := 1,
+        ("generator_degrees") := [ 1 ],
+        ("hilbert_series") := rec( ("denominator") := [ 1 ], ("numerator") := [ 1 ] )
+      ),
+      rec(
+        ("case") := "a",
+        ("corepresentation") := "A2",
+        ("dim") := 1,
+        ("generator_degrees") := [ 2 ],
+        ("hilbert_series") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1 ] )
+      ),
+      rec(
+        ("case") := "a",
+        ("corepresentation") := "E",
+        ("dim") := 2,
+        ("generator_degrees") := [ 2 ],
+        ("hilbert_series") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1 ] ),
+        ("index") := "n"
+      )
+    ],
     ("every_rank") := rec( ("electric") := "1", ("electric-toroidal") := "0" ),
     ("multipoles") := [
       rec( ("J") := 0, ("kind") := "electric", ("multiplicity") := 1 ),

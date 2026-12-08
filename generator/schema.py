@@ -403,6 +403,7 @@ MAGNETIC_SECTIONS = [
     ("$.clebsch_gordan", "38"),
     ("$.subgroup_lattice", "36"),
     ("$.invariants", "35.1"),
+    ("$.invariants.corepresentations", "35.3"),
     ("$.level_couplings", "35.2"),
     ("$.vector_series", "35.2"),
 ]
@@ -437,6 +438,7 @@ MAGNETIC_CONTINUOUS_SECTIONS = [
     ("$.clebsch_gordan", "37.7"),
     ("$.subgroup_classes", "37.5"),
     ("$.invariants", "37.6"),
+    ("$.invariants.corepresentations", "35.3"),
     ("$.level_couplings", "37.8"),
     ("$.vector_series", "37.8"),
 ]
@@ -452,6 +454,7 @@ MAGNETIC_DOUBLE_MAP_PATHS = {
     "$.subduction_corepresentations.g[]",
     "$.subduction_corepresentations.u[]",
     "$.vector_series[].bivariate[].counts",
+    "$.invariants.higher[].ring.generators[].poly",
 }
 MAGNETIC_DOUBLE_SECTIONS = [
     ("$", "40"),
@@ -478,6 +481,10 @@ MAGNETIC_DOUBLE_SECTIONS = [
     ("$.subgroup_lattice", "48"),
     ("$.level_couplings", "45.2"),
     ("$.vector_series", "45.2"),
+    ("$.spin_orbitals", "45.3"),
+    ("$.invariants.binary", "45.4"),
+    ("$.invariants.molien", "45.4"),
+    ("$.invariants.higher", "45.4"),
 ]
 MAGNETIC_DOUBLE_SECTION_SECTIONS = [
     ("$", "47"),
@@ -515,6 +522,9 @@ MAGNETIC_DOUBLE_CONTINUOUS_SECTIONS = [
     ("$.subgroup_classes", "49.6"),
     ("$.level_couplings", "49.7"),
     ("$.vector_series", "49.7"),
+    ("$.spin_orbitals", "45.3"),
+    ("$.invariants.binary", "45.4"),
+    ("$.invariants.molien", "45.4"),
 ]
 MAGNETIC_DOUBLE_TITLES = {"group": "Point Group Atlas magnetic double point-group record",
                           "section": "Point Group Atlas magnetic double point-group record (a section)",

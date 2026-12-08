@@ -188,6 +188,12 @@ def record(stem):
     # the couplings of the spinor levels (section 45.2): level_couplings and vector_series, and the record's file of
     # tensors
     LC.add_to_record(names.CATALOGUE, stem, doc)
+    # volume II's part Spinors and tensors (sections 45.3 and 45.4): the spin-orbitals adapted to the representative (a
+    # pointer in magnetic type II) and the invariant polynomials beside the pointers to the invariants in two vectors
+    from . import md_invariants as MI
+    from . import md_spin_orbitals as SO
+    doc["spin_orbitals"] = SO.grey_pointer(doc) if M.grey else SO.spin_orbitals(names.CATALOGUE, stem, doc)
+    doc["invariants"].update(MI.finite_invariants(doc, stem))
     return doc
 
 

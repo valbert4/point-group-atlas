@@ -319,6 +319,13 @@ o3md := rec(
     ("symmetry_number") := "rotation/Cinfv#/group/symmetry_number"
   ),
   ("invariants") := rec(
+    ("binary") := rec(
+      ("generators") := [
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 4 )
+      ],
+      ("ring") := "double/2Cinfv#/invariants/binary"
+    ),
+    ("molien") := "double/2Cinfv#/invariants/molien",
     ("two_vectors") := "magnetic/Cinfv-1p#/invariants/two_vectors",
     ("vector_pairs") := "magnetic/Cinfv-1p#/invariants/vector_pairs"
   ),
@@ -564,6 +571,7 @@ o3md := rec(
     ("symbols") := rec( ("index") := "n", ("rank") := "J" )
   ),
   ("schema") := "point-group-atlas/magnetic-double/group-continuous/1",
+  ("spin_orbitals") := "double/2Cinfv#/spin_orbitals",
   ("subduction_corepresentations") := rec(
     ("g") := [
       [ rec( ("corepresentation") := "Eh", ("index") := 1/2, ("multiplicity") := 1 ) ],

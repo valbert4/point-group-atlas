@@ -4193,6 +4193,53 @@ o3md := rec(
     ("symmetry_number") := "rotation/D7d#/group/symmetry_number"
   ),
   ("invariants") := rec(
+    ("binary") := rec(
+      ("generators") := [
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 4 ),
+        rec(
+          ("components") := [ rec( ("e") := E(4), ("generator") := 2 ) ],
+          ("degree") := 14
+        ),
+        rec(
+          ("components") := [ rec( ("e") := E(4), ("generator") := 3 ) ],
+          ("degree") := 16
+        )
+      ],
+      ("real_form") := "non-split",
+      ("relation") := rec(
+        ("degree") := 32,
+        ("terms") := [
+          rec( ("exponents") := [ 0, 0, 2 ], ("value") := 1 ),
+          rec( ("exponents") := [ 1, 2, 0 ], ("value") := -1 ),
+          rec( ("exponents") := [ 8, 0, 0 ], ("value") := 4 )
+        ]
+      ),
+      ("ring") := "double/2D7d#/invariants/binary",
+      ("semi_invariants") := [
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := E(4), ("generator") := 1 ) ], ("degree") := 2 ),
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 14 )
+          ],
+          ("irrep") := "A2g",
+          ("module") := "double/2D7d#/invariants/binary/semi_invariants/0"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "1E7hg",
+          ("module") := "double/2D7d#/invariants/binary/semi_invariants/1",
+          ("partner") := "2E7hg"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "2E7hg",
+          ("module") := "double/2D7d#/invariants/binary/semi_invariants/2",
+          ("partner") := "1E7hg"
+        )
+      ]
+    ),
+    ("molien") := "double/2D7d#/invariants/molien",
     ("two_vectors") := "magnetic/D7d-1p#/invariants/two_vectors",
     ("vector_pairs") := "magnetic/D7d-1p#/invariants/vector_pairs"
   ),
@@ -4634,6 +4681,7 @@ o3md := rec(
     ]
   ),
   ("schema") := "point-group-atlas/magnetic-double/group/1",
+  ("spin_orbitals") := "double/2D7d#/spin_orbitals",
   ("subduction_corepresentations") := rec(
     ("g") := [
       rec(

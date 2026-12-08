@@ -641,6 +641,56 @@ o3m = {
     },
     'invariants': {
         'bases': 'rotation/D3h#/subduction_basis',
+        'corepresentations': [
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': 'Ap',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '1'}], 'degree': 1}],
+                'hilbert_series': {'denominator': [1], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': '1E1p',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '3'}], 'degree': 3}],
+                'hilbert_series': {'denominator': [3], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': '2E1p',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '3'}], 'degree': 3}],
+                'hilbert_series': {'denominator': [3], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': 'App',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '2'}], 'degree': 2}],
+                'hilbert_series': {'denominator': [2], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': '1E1pp',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '6'}], 'degree': 6}],
+                'hilbert_series': {'denominator': [6], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': '2E1pp',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '6'}], 'degree': 6}],
+                'hilbert_series': {'denominator': [6], 'numerator': [1]}
+            }
+        ],
         'multipoles': [
             {
                 'J': 0,

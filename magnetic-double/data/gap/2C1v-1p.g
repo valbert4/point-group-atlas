@@ -177,6 +177,47 @@ o3md := rec(
     ("symmetry_number") := "rotation/C1v#/group/symmetry_number"
   ),
   ("invariants") := rec(
+    ("binary") := rec(
+      ("generators") := [
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 2 ),
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 4 ),
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 3 ) ], ("degree") := 4 )
+      ],
+      ("real_form") := "non-split",
+      ("relation") := rec(
+        ("degree") := 8,
+        ("terms") := [
+          rec( ("exponents") := [ 0, 0, 2 ], ("value") := -16 ),
+          rec( ("exponents") := [ 0, 2, 0 ], ("value") := -1 ),
+          rec( ("exponents") := [ 4, 0, 0 ], ("value") := 1 )
+        ]
+      ),
+      ("ring") := "double/2C1v#/invariants/binary",
+      ("semi_invariants") := [
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := E(4), ("generator") := 1 ) ], ("degree") := 2 ),
+            rec( ("components") := [ rec( ("e") := E(4), ("generator") := 2 ) ], ("degree") := 2 )
+          ],
+          ("irrep") := "App",
+          ("module") := "double/2C1v#/invariants/binary/semi_invariants/0"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "1E1h",
+          ("module") := "double/2C1v#/invariants/binary/semi_invariants/1",
+          ("partner") := "2E1h"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "2E1h",
+          ("module") := "double/2C1v#/invariants/binary/semi_invariants/2",
+          ("partner") := "1E1h"
+        )
+      ]
+    ),
+    ("molien") := "double/2C1v#/invariants/molien",
     ("two_vectors") := "magnetic/C1v-1p#/invariants/two_vectors",
     ("vector_pairs") := "magnetic/C1v-1p#/invariants/vector_pairs"
   ),
@@ -290,6 +331,7 @@ o3md := rec(
     ]
   ),
   ("schema") := "point-group-atlas/magnetic-double/group/1",
+  ("spin_orbitals") := "double/2C1v#/spin_orbitals",
   ("subduction_corepresentations") := rec(
     ("g") := [
       rec( ("1E1h") := 1 ),

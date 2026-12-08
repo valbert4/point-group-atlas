@@ -320,6 +320,64 @@ o3m := rec(
   ),
   ("invariants") := rec(
     ("bases") := "rotation/Th#/subduction_basis",
+    ("corepresentations") := [
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "A",
+        ("dim") := 1,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("exponents") := "1" ) ], ("degree") := 1 )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 1 ], ("numerator") := [ 1 ] )
+      ),
+      rec(
+        ("case") := "c",
+        ("complete") := true,
+        ("corepresentation") := "1E",
+        ("dim") := 2,
+        ("generators") := [
+          rec(
+            ("components") := [ rec( ("e") := 1, ("exponents") := "1,1" ) ],
+            ("degree") := 2
+          ),
+          rec(
+            ("components") := [
+              rec( ("e") := 1, ("exponents") := "3,0" ),
+              rec( ("e") := 1, ("exponents") := "0,3" )
+            ],
+            ("degree") := 3
+          ),
+          rec(
+            ("components") := [
+              rec( ("exponents") := "3,0", ("q") := [ 1, 1 ] ),
+              rec( ("exponents") := "0,3", ("q") := [ -1, 1 ] )
+            ],
+            ("degree") := 3,
+            ("factor") := E(4)
+          )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 2, 3 ], ("numerator") := [ 1, 0, 0, 1 ] )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("conjugator") := "rotation/T#/subduction_unitary/levels/0/chain/image/conjugator",
+        ("corepresentation") := "T",
+        ("dim") := 3,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 2 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 3 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 3 ) ], ("degree") := 4 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 4 ) ], ("degree") := 6 )
+        ],
+        ("hilbert_series") := rec(
+          ("denominator") := "rotation/T#/subduction_unitary/levels/0/symmetric/generating_function/denominator",
+          ("numerator") := "rotation/T#/subduction_unitary/levels/0/symmetric/generating_function/numerators/0/coefficients"
+        ),
+        ("ring") := "rotation/T#/invariants"
+      )
+    ],
     ("multipoles") := [
       rec(
         ("J") := 0,

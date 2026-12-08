@@ -517,6 +517,48 @@ o3m = <|
   |>,
   "invariants" -> <|
     "bases" -> "rotation/C5v#/subduction_basis",
+    "corepresentations" -> {
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "A",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "1"|>}, "degree" -> 1|>},
+        "hilbert_series" -> <|"denominator" -> {1}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "1E1",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "5"|>}, "degree" -> 5|>},
+        "hilbert_series" -> <|"denominator" -> {5}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "2E1",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "5"|>}, "degree" -> 5|>},
+        "hilbert_series" -> <|"denominator" -> {5}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "1E2",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "5"|>}, "degree" -> 5|>},
+        "hilbert_series" -> <|"denominator" -> {5}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "2E2",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "5"|>}, "degree" -> 5|>},
+        "hilbert_series" -> <|"denominator" -> {5}, "numerator" -> {1}|>
+      |>
+    },
     "multipoles" -> {
       <|
         "J" -> 0,

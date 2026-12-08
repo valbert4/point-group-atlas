@@ -1175,6 +1175,125 @@
       "additionalProperties": false,
       "description": "See CONVENTIONS.md section 40.4.",
       "properties": {
+        "binary": {
+          "additionalProperties": false,
+          "description": "See CONVENTIONS.md section 45.4.",
+          "properties": {
+            "generators": {
+              "description": "See CONVENTIONS.md section 45.4.",
+              "items": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 45.4.",
+                "properties": {
+                  "components": {
+                    "description": "See CONVENTIONS.md section 45.4.",
+                    "items": {
+                      "additionalProperties": false,
+                      "description": "See CONVENTIONS.md section 45.4.",
+                      "properties": {
+                        "e": {
+                          "$ref": "#/$defs/exact",
+                          "description": "See CONVENTIONS.md section 45.4."
+                        },
+                        "generator": {
+                          "description": "See CONVENTIONS.md section 45.4.",
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "e",
+                        "generator"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "degree": {
+                    "description": "See CONVENTIONS.md section 45.4.",
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "components",
+                  "degree"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "ring": {
+              "description": "See CONVENTIONS.md section 45.4.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "generators",
+            "ring"
+          ],
+          "type": "object"
+        },
+        "molien": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "families": {
+                  "description": "See CONVENTIONS.md section 45.4.",
+                  "type": "string"
+                },
+                "instances": {
+                  "description": "See CONVENTIONS.md section 45.4.",
+                  "type": "string"
+                },
+                "levels": {
+                  "description": "See CONVENTIONS.md section 45.4.",
+                  "items": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 45.4.",
+                    "properties": {
+                      "case": {
+                        "description": "See CONVENTIONS.md section 45.4.",
+                        "type": "string"
+                      },
+                      "corepresentation": {
+                        "description": "See CONVENTIONS.md section 45.4.",
+                        "type": "string"
+                      },
+                      "hilbert_series": {
+                        "description": "See CONVENTIONS.md section 45.4.",
+                        "type": "string"
+                      },
+                      "members": {
+                        "description": "See CONVENTIONS.md section 45.4.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 45.4.",
+                          "type": "string"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "required": [
+                      "case",
+                      "corepresentation",
+                      "hilbert_series",
+                      "members"
+                    ],
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              },
+              "required": [
+                "levels"
+              ],
+              "type": "object"
+            }
+          ],
+          "description": "See CONVENTIONS.md section 45.4."
+        },
         "two_vectors": {
           "description": "See CONVENTIONS.md section 40.4.",
           "type": "string"
@@ -1185,6 +1304,8 @@
         }
       },
       "required": [
+        "binary",
+        "molien",
         "two_vectors",
         "vector_pairs"
       ],
@@ -1940,6 +2061,10 @@
         "type": "object"
       },
       "type": "array"
+    },
+    "spin_orbitals": {
+      "description": "See CONVENTIONS.md section 45.3.",
+      "type": "string"
     },
     "splitting": {
       "description": "See CONVENTIONS.md section 49.4.",
@@ -2845,6 +2970,7 @@
     "invariants",
     "level_couplings",
     "schema",
+    "spin_orbitals",
     "subduction_corepresentations",
     "subgroup_classes",
     "symmetrized_powers",

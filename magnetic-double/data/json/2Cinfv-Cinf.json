@@ -1129,6 +1129,30 @@
     "symmetry_number": "rotation/Cinfv#/group/symmetry_number"
   },
   "invariants": {
+    "binary": {
+      "generators": [
+        {
+          "components": [
+            {
+              "e": {
+                "f": "q",
+                "v": [
+                  1,
+                  1
+                ]
+              },
+              "generator": 1
+            }
+          ],
+          "degree": 2
+        }
+      ],
+      "ring": "double/2Cinf#/invariants/binary"
+    },
+    "molien": {
+      "families": "double/2Cinf#/invariants/molien/families",
+      "levels": []
+    },
     "two_vectors": "magnetic/Cinfv-Cinf#/invariants/two_vectors",
     "vector_pairs": "magnetic/Cinfv-Cinf#/invariants/vector_pairs"
   },
@@ -2187,6 +2211,7 @@
       "sign": -1
     }
   ],
+  "spin_orbitals": "double/2Cinfv#/spin_orbitals",
   "splitting": [
     {
       "blocks": [

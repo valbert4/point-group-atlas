@@ -14620,6 +14620,583 @@ o3md := rec(
     ("symmetry_number") := "rotation/D11h#/group/symmetry_number"
   ),
   ("invariants") := rec(
+    ("binary") := rec(
+      ("generators") := [
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 2 ),
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 44 ),
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 3 ) ], ("degree") := 44 )
+      ],
+      ("real_form") := "split",
+      ("relation") := rec(
+        ("degree") := 88,
+        ("terms") := [
+          rec( ("exponents") := [ 0, 1, 1 ], ("value") := -1 ),
+          rec( ("exponents") := [ 44, 0, 0 ], ("value") := 1 )
+        ]
+      ),
+      ("ring") := "double/2C11h#/invariants/binary",
+      ("semi_invariants") := [
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 20 ),
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 24 )
+          ],
+          ("irrep") := "1E1p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/0"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 20 ),
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 24 )
+          ],
+          ("irrep") := "2E1p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/1"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 4 ),
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 40 )
+          ],
+          ("irrep") := "1E2p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/2"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 4 ),
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 40 )
+          ],
+          ("irrep") := "2E2p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/3"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 16 ),
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 28 )
+          ],
+          ("irrep") := "1E3p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/4"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 16 ),
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 28 )
+          ],
+          ("irrep") := "2E3p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/5"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 8 ),
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 36 )
+          ],
+          ("irrep") := "1E4p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/6"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 8 ),
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 36 )
+          ],
+          ("irrep") := "2E4p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/7"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 12 ),
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 32 )
+          ],
+          ("irrep") := "1E5p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/8"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 12 ),
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 32 )
+          ],
+          ("irrep") := "2E5p",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/9"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := E(4), ("generator") := 1 ) ],
+              ("degree") := 22
+            ),
+            rec(
+              ("components") := [ rec( ("e") := E(4), ("generator") := 2 ) ],
+              ("degree") := 22
+            )
+          ],
+          ("irrep") := "App",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/10"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := E(4), ("generator") := 1 ) ], ("degree") := 2 ),
+            rec(
+              ("components") := [ rec( ("e") := E(4), ("generator") := 2 ) ],
+              ("degree") := 42
+            )
+          ],
+          ("irrep") := "1E1pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/11"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := E(4), ("generator") := 1 ) ], ("degree") := 2 ),
+            rec(
+              ("components") := [ rec( ("e") := E(4), ("generator") := 2 ) ],
+              ("degree") := 42
+            )
+          ],
+          ("irrep") := "2E1pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/12"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := E(4), ("generator") := 1 ) ],
+              ("degree") := 18
+            ),
+            rec(
+              ("components") := [ rec( ("e") := E(4), ("generator") := 2 ) ],
+              ("degree") := 26
+            )
+          ],
+          ("irrep") := "1E2pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/13"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := E(4), ("generator") := 1 ) ],
+              ("degree") := 18
+            ),
+            rec(
+              ("components") := [ rec( ("e") := E(4), ("generator") := 2 ) ],
+              ("degree") := 26
+            )
+          ],
+          ("irrep") := "2E2pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/14"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := E(4), ("generator") := 1 ) ], ("degree") := 6 ),
+            rec(
+              ("components") := [ rec( ("e") := E(4), ("generator") := 2 ) ],
+              ("degree") := 38
+            )
+          ],
+          ("irrep") := "1E3pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/15"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := E(4), ("generator") := 1 ) ], ("degree") := 6 ),
+            rec(
+              ("components") := [ rec( ("e") := E(4), ("generator") := 2 ) ],
+              ("degree") := 38
+            )
+          ],
+          ("irrep") := "2E3pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/16"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := E(4), ("generator") := 1 ) ],
+              ("degree") := 14
+            ),
+            rec(
+              ("components") := [ rec( ("e") := E(4), ("generator") := 2 ) ],
+              ("degree") := 30
+            )
+          ],
+          ("irrep") := "1E4pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/17"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := E(4), ("generator") := 1 ) ],
+              ("degree") := 14
+            ),
+            rec(
+              ("components") := [ rec( ("e") := E(4), ("generator") := 2 ) ],
+              ("degree") := 30
+            )
+          ],
+          ("irrep") := "2E4pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/18"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := E(4), ("generator") := 1 ) ],
+              ("degree") := 10
+            ),
+            rec(
+              ("components") := [ rec( ("e") := E(4), ("generator") := 2 ) ],
+              ("degree") := 34
+            )
+          ],
+          ("irrep") := "1E5pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/19"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := E(4), ("generator") := 1 ) ],
+              ("degree") := 10
+            ),
+            rec(
+              ("components") := [ rec( ("e") := E(4), ("generator") := 2 ) ],
+              ("degree") := 34
+            )
+          ],
+          ("irrep") := "2E5pp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/20"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("generator") := 1 ) ], ("degree") := 1 ),
+            rec(
+              ("components") := [ rec( ("e") := E(8), ("generator") := 2 ) ],
+              ("degree") := 43
+            )
+          ],
+          ("irrep") := "E1hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/21"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("generator") := 1 ) ], ("degree") := 3 ),
+            rec(
+              ("components") := [ rec( ("e") := E(8), ("generator") := 2 ) ],
+              ("degree") := 41
+            )
+          ],
+          ("irrep") := "E3hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/22"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("generator") := 1 ) ], ("degree") := 5 ),
+            rec(
+              ("components") := [ rec( ("e") := E(8), ("generator") := 2 ) ],
+              ("degree") := 39
+            )
+          ],
+          ("irrep") := "E5hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/23"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("generator") := 1 ) ], ("degree") := 7 ),
+            rec(
+              ("components") := [ rec( ("e") := E(8), ("generator") := 2 ) ],
+              ("degree") := 37
+            )
+          ],
+          ("irrep") := "E7hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/24"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := E(8), ("generator") := 1 ) ], ("degree") := 9 ),
+            rec(
+              ("components") := [ rec( ("e") := E(8), ("generator") := 2 ) ],
+              ("degree") := 35
+            )
+          ],
+          ("irrep") := "E9hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/25"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := E(8), ("generator") := 1 ) ],
+              ("degree") := 11
+            ),
+            rec(
+              ("components") := [ rec( ("e") := E(8), ("generator") := 2 ) ],
+              ("degree") := 33
+            )
+          ],
+          ("irrep") := "E11hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/26"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := E(8), ("generator") := 1 ) ],
+              ("degree") := 13
+            ),
+            rec(
+              ("components") := [ rec( ("e") := E(8), ("generator") := 2 ) ],
+              ("degree") := 31
+            )
+          ],
+          ("irrep") := "E13hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/27"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := E(8), ("generator") := 1 ) ],
+              ("degree") := 15
+            ),
+            rec(
+              ("components") := [ rec( ("e") := E(8), ("generator") := 2 ) ],
+              ("degree") := 29
+            )
+          ],
+          ("irrep") := "E15hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/28"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := E(8), ("generator") := 1 ) ],
+              ("degree") := 17
+            ),
+            rec(
+              ("components") := [ rec( ("e") := E(8), ("generator") := 2 ) ],
+              ("degree") := 27
+            )
+          ],
+          ("irrep") := "E17hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/29"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := E(8), ("generator") := 1 ) ],
+              ("degree") := 19
+            ),
+            rec(
+              ("components") := [ rec( ("e") := E(8), ("generator") := 2 ) ],
+              ("degree") := 25
+            )
+          ],
+          ("irrep") := "E19hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/30"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := E(8), ("generator") := 1 ) ],
+              ("degree") := 21
+            ),
+            rec(
+              ("components") := [ rec( ("e") := E(8), ("generator") := 2 ) ],
+              ("degree") := 23
+            )
+          ],
+          ("irrep") := "E21hp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/31"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 1 ) ],
+              ("degree") := 1
+            ),
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 2 ) ],
+              ("degree") := 43
+            )
+          ],
+          ("irrep") := "E1hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/32"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 1 ) ],
+              ("degree") := 3
+            ),
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 2 ) ],
+              ("degree") := 41
+            )
+          ],
+          ("irrep") := "E3hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/33"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 1 ) ],
+              ("degree") := 5
+            ),
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 2 ) ],
+              ("degree") := 39
+            )
+          ],
+          ("irrep") := "E5hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/34"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 1 ) ],
+              ("degree") := 7
+            ),
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 2 ) ],
+              ("degree") := 37
+            )
+          ],
+          ("irrep") := "E7hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/35"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 1 ) ],
+              ("degree") := 9
+            ),
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 2 ) ],
+              ("degree") := 35
+            )
+          ],
+          ("irrep") := "E9hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/36"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 1 ) ],
+              ("degree") := 11
+            ),
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 2 ) ],
+              ("degree") := 33
+            )
+          ],
+          ("irrep") := "E11hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/37"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 1 ) ],
+              ("degree") := 13
+            ),
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 2 ) ],
+              ("degree") := 31
+            )
+          ],
+          ("irrep") := "E13hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/38"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 1 ) ],
+              ("degree") := 15
+            ),
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 2 ) ],
+              ("degree") := 29
+            )
+          ],
+          ("irrep") := "E15hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/39"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 1 ) ],
+              ("degree") := 17
+            ),
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 2 ) ],
+              ("degree") := 27
+            )
+          ],
+          ("irrep") := "E17hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/40"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 1 ) ],
+              ("degree") := 19
+            ),
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 2 ) ],
+              ("degree") := 25
+            )
+          ],
+          ("irrep") := "E19hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/41"
+        ),
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 1 ) ],
+              ("degree") := 21
+            ),
+            rec(
+              ("components") := [ rec( ("e") := -1*E(8)^3, ("generator") := 2 ) ],
+              ("degree") := 23
+            )
+          ],
+          ("irrep") := "E21hpp",
+          ("module") := "double/2C11h#/invariants/binary/semi_invariants/42"
+        )
+      ]
+    ),
+    ("molien") := rec( ("irreps") := "double/2C11h#/invariants/molien/irreps", ("levels") := [] ),
     ("two_vectors") := "magnetic/D11h-C11h#/invariants/two_vectors",
     ("vector_pairs") := "magnetic/D11h-C11h#/invariants/vector_pairs"
   ),
@@ -15492,6 +16069,546 @@ o3md := rec(
       ("sign") := -1
     )
   ],
+  ("spin_orbitals") := rec(
+    ("form") := "LS",
+    ("from") := "double/2D11h#/spin_orbitals",
+    ("shells") := [
+      rec(
+        ("functions") := [ "s" ],
+        ("l") := 0,
+        ("levels") := [
+          rec(
+            ("copies") := [
+              rec(
+                ("corepresentation") := "E1hp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E1h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [ rec( ("e") := -1*E(8)^3, ("function") := "s", ("twoMs") := 1 ) ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E1hpp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E1h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [ rec( ("e") := E(8), ("function") := "s", ("twoMs") := -1 ) ],
+                    ("mu") := 1
+                  )
+                ]
+              )
+            ],
+            ("orbital_id") := "A1p"
+          )
+        ],
+        ("shell") := "s"
+      ),
+      rec(
+        ("functions") := [ "p_x", "p_y", "p_z" ],
+        ("l") := 1,
+        ("levels") := [
+          rec(
+            ("copies") := [
+              rec(
+                ("corepresentation") := "E19hp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E19h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := -1*E(8)^3, ("function") := "p_x", ("twoMs") := 1 ),
+                      rec( ("e") := E(8), ("function") := "p_y", ("twoMs") := 1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E21hp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E21h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := -1*E(8)^3, ("function") := "p_x", ("twoMs") := 1 ),
+                      rec( ("e") := -1*E(8), ("function") := "p_y", ("twoMs") := 1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E19hpp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E19h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := E(8), ("function") := "p_x", ("twoMs") := -1 ),
+                      rec( ("e") := -1*E(8)^3, ("function") := "p_y", ("twoMs") := -1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E21hpp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E21h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := E(8), ("function") := "p_x", ("twoMs") := -1 ),
+                      rec( ("e") := E(8)^3, ("function") := "p_y", ("twoMs") := -1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              )
+            ],
+            ("orbital_id") := "E1p"
+          ),
+          rec(
+            ("copies") := [
+              rec(
+                ("corepresentation") := "E21hp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E21h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [ rec( ("e") := -1*E(8)^3, ("function") := "p_z", ("twoMs") := -1 ) ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E21hpp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E21h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [ rec( ("e") := E(8), ("function") := "p_z", ("twoMs") := 1 ) ],
+                    ("mu") := 1
+                  )
+                ]
+              )
+            ],
+            ("orbital_id") := "A2pp"
+          )
+        ],
+        ("shell") := "p"
+      ),
+      rec(
+        ("functions") := [ "d_z2", "d_x2-y2", "d_xy", "d_yz", "d_zx" ],
+        ("l") := 2,
+        ("levels") := [
+          rec(
+            ("copies") := [
+              rec(
+                ("corepresentation") := "E1hp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E1h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [ rec( ("e") := -1*E(8)^3, ("function") := "d_z2", ("twoMs") := 1 ) ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E1hpp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E1h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [ rec( ("e") := E(8), ("function") := "d_z2", ("twoMs") := -1 ) ],
+                    ("mu") := 1
+                  )
+                ]
+              )
+            ],
+            ("orbital_id") := "A1p"
+          ),
+          rec(
+            ("copies") := [
+              rec(
+                ("corepresentation") := "E3hp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E3h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := -1*E(8)^3, ("function") := "d_x2-y2", ("twoMs") := 1 ),
+                      rec( ("e") := -2*E(8), ("function") := "d_xy", ("twoMs") := 1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E5hp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E5h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := -1*E(8)^3, ("function") := "d_x2-y2", ("twoMs") := 1 ),
+                      rec( ("e") := 2*E(8), ("function") := "d_xy", ("twoMs") := 1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E3hpp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E3h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := E(8), ("function") := "d_x2-y2", ("twoMs") := -1 ),
+                      rec( ("e") := 2*E(8)^3, ("function") := "d_xy", ("twoMs") := -1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E5hpp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E5h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := E(8), ("function") := "d_x2-y2", ("twoMs") := -1 ),
+                      rec( ("e") := -2*E(8)^3, ("function") := "d_xy", ("twoMs") := -1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              )
+            ],
+            ("orbital_id") := "E2p"
+          ),
+          rec(
+            ("copies") := [
+              rec(
+                ("corepresentation") := "E1hp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E1h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := E(8), ("function") := "d_yz", ("twoMs") := -1 ),
+                      rec( ("e") := -1*E(8)^3, ("function") := "d_zx", ("twoMs") := -1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E3hp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E3h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := E(8), ("function") := "d_yz", ("twoMs") := -1 ),
+                      rec( ("e") := E(8)^3, ("function") := "d_zx", ("twoMs") := -1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E1hpp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E1h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := -1*E(8)^3, ("function") := "d_yz", ("twoMs") := 1 ),
+                      rec( ("e") := E(8), ("function") := "d_zx", ("twoMs") := 1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E3hpp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E3h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := -1*E(8)^3, ("function") := "d_yz", ("twoMs") := 1 ),
+                      rec( ("e") := -1*E(8), ("function") := "d_zx", ("twoMs") := 1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              )
+            ],
+            ("orbital_id") := "E1pp"
+          )
+        ],
+        ("shell") := "d"
+      ),
+      rec(
+        ("functions") := [ "f_z3", "f_xz2", "f_yz2", "f_z(x2-y2)", "f_xyz", "f_x(x2-3y2)", "f_y(3x2-y2)" ],
+        ("l") := 3,
+        ("levels") := [
+          rec(
+            ("copies") := [
+              rec(
+                ("corepresentation") := "E19hp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E19h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := -1*E(8)^3, ("function") := "f_xz2", ("twoMs") := 1 ),
+                      rec( ("e") := E(8), ("function") := "f_yz2", ("twoMs") := 1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E21hp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E21h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := -1*E(8)^3, ("function") := "f_xz2", ("twoMs") := 1 ),
+                      rec( ("e") := -1*E(8), ("function") := "f_yz2", ("twoMs") := 1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E19hpp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E19h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := E(8), ("function") := "f_xz2", ("twoMs") := -1 ),
+                      rec( ("e") := -1*E(8)^3, ("function") := "f_yz2", ("twoMs") := -1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E21hpp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E21h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := E(8), ("function") := "f_xz2", ("twoMs") := -1 ),
+                      rec( ("e") := E(8)^3, ("function") := "f_yz2", ("twoMs") := -1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              )
+            ],
+            ("orbital_id") := "E1p"
+          ),
+          rec(
+            ("copies") := [
+              rec(
+                ("corepresentation") := "E15hp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E15h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := -1*E(8)^3, ("function") := "f_x(x2-3y2)", ("twoMs") := 1 ),
+                      rec( ("e") := E(8), ("function") := "f_y(3x2-y2)", ("twoMs") := 1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E17hp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E17h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := -1*E(8)^3, ("function") := "f_x(x2-3y2)", ("twoMs") := 1 ),
+                      rec( ("e") := -1*E(8), ("function") := "f_y(3x2-y2)", ("twoMs") := 1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E15hpp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E15h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := E(8), ("function") := "f_x(x2-3y2)", ("twoMs") := -1 ),
+                      rec( ("e") := -1*E(8)^3, ("function") := "f_y(3x2-y2)", ("twoMs") := -1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E17hpp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E17h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := E(8), ("function") := "f_x(x2-3y2)", ("twoMs") := -1 ),
+                      rec( ("e") := E(8)^3, ("function") := "f_y(3x2-y2)", ("twoMs") := -1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              )
+            ],
+            ("orbital_id") := "E3p"
+          ),
+          rec(
+            ("copies") := [
+              rec(
+                ("corepresentation") := "E21hp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E21h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [ rec( ("e") := -1*E(8)^3, ("function") := "f_z3", ("twoMs") := -1 ) ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E21hpp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E21h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [ rec( ("e") := E(8), ("function") := "f_z3", ("twoMs") := 1 ) ],
+                    ("mu") := 1
+                  )
+                ]
+              )
+            ],
+            ("orbital_id") := "A2pp"
+          ),
+          rec(
+            ("copies") := [
+              rec(
+                ("corepresentation") := "E17hp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E17h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := -1*E(8)^3, ("function") := "f_z(x2-y2)", ("twoMs") := -1 ),
+                      rec( ("e") := -2*E(8), ("function") := "f_xyz", ("twoMs") := -1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E19hp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E19h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := -1*E(8)^3, ("function") := "f_z(x2-y2)", ("twoMs") := -1 ),
+                      rec( ("e") := 2*E(8), ("function") := "f_xyz", ("twoMs") := -1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E17hpp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E17h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := E(8), ("function") := "f_z(x2-y2)", ("twoMs") := 1 ),
+                      rec( ("e") := 2*E(8)^3, ("function") := "f_xyz", ("twoMs") := 1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              ),
+              rec(
+                ("corepresentation") := "E19hpp",
+                ("dim") := 1,
+                ("from") := rec( ("irrep") := "E19h", ("kappa") := 1 ),
+                ("kappa") := 1,
+                ("vectors") := [
+                  rec(
+                    ("components") := [
+                      rec( ("e") := E(8), ("function") := "f_z(x2-y2)", ("twoMs") := 1 ),
+                      rec( ("e") := -2*E(8)^3, ("function") := "f_xyz", ("twoMs") := 1 )
+                    ],
+                    ("mu") := 1
+                  )
+                ]
+              )
+            ],
+            ("orbital_id") := "E2pp"
+          )
+        ],
+        ("shell") := "f"
+      )
+    ]
+  ),
   ("splitting") := [
     rec(
       ("blocks") := [

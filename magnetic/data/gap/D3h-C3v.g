@@ -293,6 +293,51 @@ o3m := rec(
   ),
   ("invariants") := rec(
     ("bases") := "rotation/D3h#/subduction_basis",
+    ("corepresentations") := [
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "A1",
+        ("dim") := 1,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("exponents") := "1" ) ], ("degree") := 1 )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 1 ], ("numerator") := [ 1 ] )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "A2",
+        ("dim") := 1,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("exponents") := "2" ) ], ("degree") := 2 )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1 ] )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "E1",
+        ("dim") := 2,
+        ("generators") := [
+          rec(
+            ("components") := [ rec( ("e") := 1, ("exponents") := "1,1" ) ],
+            ("degree") := 2
+          ),
+          rec(
+            ("components") := [
+              rec( ("e") := 1, ("exponents") := "3,0" ),
+              rec( ("e") := 1, ("exponents") := "0,3" )
+            ],
+            ("degree") := 3
+          )
+        ],
+        ("hilbert_series") := rec(
+          ("denominator") := "rotation/C3v#/subduction_unitary/levels/0/symmetric/generating_function/denominator",
+          ("numerator") := "rotation/C3v#/subduction_unitary/levels/0/symmetric/generating_function/numerators/0/coefficients"
+        )
+      )
+    ],
     ("multipoles") := [
       rec(
         ("J") := 0,

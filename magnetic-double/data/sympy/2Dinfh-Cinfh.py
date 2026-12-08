@@ -1378,6 +1378,11 @@ o3md = {
         'symmetry_number': 'rotation/Dinfh#/group/symmetry_number'
     },
     'invariants': {
+        'binary': {
+            'generators': [{'components': [{'e': Rational(1,1), 'generator': 1}], 'degree': 2}],
+            'ring': 'double/2Cinfh#/invariants/binary'
+        },
+        'molien': {'families': 'double/2Cinfh#/invariants/molien/families', 'levels': []},
         'two_vectors': 'magnetic/Dinfh-Cinfh#/invariants/two_vectors',
         'vector_pairs': 'magnetic/Dinfh-Cinfh#/invariants/vector_pairs'
     },
@@ -1955,6 +1960,7 @@ o3md = {
         {'component': 'iCphi', 'sign': 1},
         {'component': 'sv', 'sign': -1}
     ],
+    'spin_orbitals': 'double/2Dinfh#/spin_orbitals',
     'splitting': [
         {
             'blocks': [

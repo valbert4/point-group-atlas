@@ -897,6 +897,140 @@ o3m := rec(
   ),
   ("invariants") := rec(
     ("bases") := "rotation/D5h#/subduction_basis",
+    ("corepresentations") := [
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "A1p",
+        ("dim") := 1,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("exponents") := "1" ) ], ("degree") := 1 )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 1 ], ("numerator") := [ 1 ] )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "A2p",
+        ("dim") := 1,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("exponents") := "2" ) ], ("degree") := 2 )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1 ] )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "E1p",
+        ("dim") := 2,
+        ("generators") := [
+          rec(
+            ("components") := [ rec( ("e") := 1, ("exponents") := "1,1" ) ],
+            ("degree") := 2
+          ),
+          rec(
+            ("components") := [
+              rec( ("e") := 1, ("exponents") := "5,0" ),
+              rec( ("e") := 1, ("exponents") := "0,5" )
+            ],
+            ("degree") := 5
+          )
+        ],
+        ("hilbert_series") := rec(
+          ("denominator") := "rotation/D5h#/subduction_unitary/levels/0/symmetric/generating_function/denominator",
+          ("numerator") := "rotation/D5h#/subduction_unitary/levels/0/symmetric/generating_function/numerators/0/coefficients"
+        )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "E2p",
+        ("dim") := 2,
+        ("generators") := [
+          rec(
+            ("components") := [ rec( ("e") := 1, ("exponents") := "1,1" ) ],
+            ("degree") := 2
+          ),
+          rec(
+            ("components") := [
+              rec( ("e") := 1, ("exponents") := "5,0" ),
+              rec( ("e") := 1, ("exponents") := "0,5" )
+            ],
+            ("degree") := 5
+          )
+        ],
+        ("hilbert_series") := rec(
+          ("denominator") := "rotation/D5h#/subduction_unitary/levels/1/symmetric/generating_function/denominator",
+          ("numerator") := "rotation/D5h#/subduction_unitary/levels/1/symmetric/generating_function/numerators/0/coefficients"
+        )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "A1pp",
+        ("dim") := 1,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("exponents") := "2" ) ], ("degree") := 2 )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1 ] )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "A2pp",
+        ("dim") := 1,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("exponents") := "2" ) ], ("degree") := 2 )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1 ] )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "E1pp",
+        ("dim") := 2,
+        ("generators") := [
+          rec(
+            ("components") := [ rec( ("e") := 1, ("exponents") := "1,1" ) ],
+            ("degree") := 2
+          ),
+          rec(
+            ("components") := [
+              rec( ("e") := 1, ("exponents") := "10,0" ),
+              rec( ("e") := 1, ("exponents") := "0,10" )
+            ],
+            ("degree") := 10
+          )
+        ],
+        ("hilbert_series") := rec(
+          ("denominator") := "rotation/D5h#/subduction_unitary/levels/2/symmetric/generating_function/denominator",
+          ("numerator") := "rotation/D5h#/subduction_unitary/levels/2/symmetric/generating_function/numerators/0/coefficients"
+        )
+      ),
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "E2pp",
+        ("dim") := 2,
+        ("generators") := [
+          rec(
+            ("components") := [ rec( ("e") := 1, ("exponents") := "1,1" ) ],
+            ("degree") := 2
+          ),
+          rec(
+            ("components") := [
+              rec( ("e") := 1, ("exponents") := "10,0" ),
+              rec( ("e") := 1, ("exponents") := "0,10" )
+            ],
+            ("degree") := 10
+          )
+        ],
+        ("hilbert_series") := rec(
+          ("denominator") := "rotation/D5h#/subduction_unitary/levels/3/symmetric/generating_function/denominator",
+          ("numerator") := "rotation/D5h#/subduction_unitary/levels/3/symmetric/generating_function/numerators/0/coefficients"
+        )
+      )
+    ],
     ("multipoles") := [
       rec(
         ("J") := 0,

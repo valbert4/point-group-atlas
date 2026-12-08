@@ -104,6 +104,7 @@
 - Klein, F. (1884). *Vorlesungen über das Ikosaeder und die Auflösung der Gleichungen vom fünften Grade*. B. G. Teubner, Leipzig.
 - König, E., and Kremer, S. (1973). Symmetry coupling coefficients for point groups and the importance of Racah's lemma for the standardization of phase. *Theoretica Chimica Acta* 32(1), 27–40. https://doi.org/10.1007/BF01209413
 - Köppel, H., Yarkony, D. R., and Barentzen, H. (2009). *The Jahn–Teller Effect: Fundamentals and Implications for Physics and Chemistry*, edited volume. Springer Series in Chemical Physics 97. Springer, Berlin. ISBN 978-3-642-03431-2. https://doi.org/10.1007/978-3-642-03432-9
+- Kopský, V. (1982). Integrity bases for corepresentations of magnetic crystal point groups. *Physica A* 114(1–3), 526–532. https://doi.org/10.1016/0378-4371(82)90343-0
 - Koster, G. F., Dimmock, J. O., Wheeler, R. G., and Statz, H. (1963). *Properties of the Thirty-Two Point Groups*. MIT Press Research Monographs 34. MIT Press, Cambridge, MA.
 - Kotani, M. (1937). Note on the theory of electronic states of polyatomic molecules. *Proceedings of the Physico-Mathematical Society of Japan. 3rd Series* 19, 460–470. https://doi.org/10.11429/ppmsj1919.19.0_460
 - Kubischta, E. (2025). Quantum codes from symmetry. PhD thesis, University of Maryland, College Park. https://doi.org/10.13016/amow-9smk

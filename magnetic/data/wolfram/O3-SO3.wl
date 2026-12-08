@@ -4100,6 +4100,46 @@ o3m = <|
   |>,
   "invariants" -> <|
     "bases" -> "rotation/O3#/subduction_basis",
+    "corepresentations" -> {
+      <|
+        "case" -> "a",
+        "corepresentation" -> "D",
+        "index" -> "J",
+        "instances" -> {
+          <|
+            "J" -> 0,
+            "dim" -> 1,
+            "hilbert_series" -> <|"denominator" -> {1}, "numerator" -> {1}|>
+          |>,
+          <|
+            "J" -> 1,
+            "dim" -> 3,
+            "hilbert_series" -> <|"denominator" -> {2}, "numerator" -> {1}|>
+          |>,
+          <|
+            "J" -> 2,
+            "dim" -> 5,
+            "hilbert_series" -> <|"denominator" -> {2, 3}, "numerator" -> {1}|>
+          |>,
+          <|
+            "J" -> 3,
+            "dim" -> 7,
+            "hilbert_series" -> <|
+              "denominator" -> {2, 4, 6, 10},
+              "numerator" -> {1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1}
+            |>
+          |>,
+          <|
+            "J" -> 4,
+            "dim" -> 9,
+            "hilbert_series" -> <|
+              "denominator" -> {2, 3, 4, 5, 6, 7},
+              "numerator" -> {1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1}
+            |>
+          |>
+        }
+      |>
+    },
     "every_rank" -> <|
       "electric" -> "1 for J = 0",
       "electric-toroidal" -> "0",

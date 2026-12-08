@@ -1241,6 +1241,54 @@ o3m := rec(
   ),
   ("invariants") := rec(
     ("bases") := "rotation/Dinfh#/subduction_basis",
+    ("corepresentations") := [
+      rec(
+        ("case") := "a",
+        ("corepresentation") := "Ag",
+        ("dim") := 1,
+        ("generator_degrees") := [ 1 ],
+        ("hilbert_series") := rec( ("denominator") := [ 1 ], ("numerator") := [ 1 ] )
+      ),
+      rec(
+        ("case") := "a",
+        ("corepresentation") := "1Eg",
+        ("dim") := 1,
+        ("generator_degrees") := [],
+        ("hilbert_series") := rec( ("denominator") := [], ("numerator") := [ 1 ] ),
+        ("index") := "n"
+      ),
+      rec(
+        ("case") := "a",
+        ("corepresentation") := "2Eg",
+        ("dim") := 1,
+        ("generator_degrees") := [],
+        ("hilbert_series") := rec( ("denominator") := [], ("numerator") := [ 1 ] ),
+        ("index") := "n"
+      ),
+      rec(
+        ("case") := "a",
+        ("corepresentation") := "Au",
+        ("dim") := 1,
+        ("generator_degrees") := [ 2 ],
+        ("hilbert_series") := rec( ("denominator") := [ 2 ], ("numerator") := [ 1 ] )
+      ),
+      rec(
+        ("case") := "a",
+        ("corepresentation") := "1Eu",
+        ("dim") := 1,
+        ("generator_degrees") := [],
+        ("hilbert_series") := rec( ("denominator") := [], ("numerator") := [ 1 ] ),
+        ("index") := "n"
+      ),
+      rec(
+        ("case") := "a",
+        ("corepresentation") := "2Eu",
+        ("dim") := 1,
+        ("generator_degrees") := [],
+        ("hilbert_series") := rec( ("denominator") := [], ("numerator") := [ 1 ] ),
+        ("index") := "n"
+      )
+    ],
     ("every_rank") := rec(
       ("electric") := "1 for J even",
       ("electric-toroidal") := "0",

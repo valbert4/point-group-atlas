@@ -315,6 +315,52 @@ o3m = {
     },
     'invariants': {
         'bases': 'rotation/D6#/subduction_basis',
+        'corepresentations': [
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': 'A1',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '1'}], 'degree': 1}],
+                'hilbert_series': {'denominator': [1], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': 'A2',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '2'}], 'degree': 2}],
+                'hilbert_series': {'denominator': [2], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': 'E1',
+                'dim': 2,
+                'generators': [
+                    {
+                        'components': [
+                            {
+                                'e': (Rational(1,1) + Rational(1,1)*exp(2*pi*I*Rational(1,3))),
+                                'exponents': '1,1'
+                            }
+                        ],
+                        'degree': 2
+                    },
+                    {
+                        'components': [
+                            {'e': Rational(1,1), 'exponents': '3,0'},
+                            {'e': Rational(1,1), 'exponents': '0,3'}
+                        ],
+                        'degree': 3
+                    }
+                ],
+                'hilbert_series': {
+                    'denominator': 'rotation/D3#/subduction_unitary/levels/0/symmetric/generating_function/denominator',
+                    'numerator': 'rotation/D3#/subduction_unitary/levels/0/symmetric/generating_function/numerators/0/coefficients'
+                }
+            }
+        ],
         'multipoles': [
             {
                 'J': 0,

@@ -33,6 +33,7 @@ from . import group as GR
 from . import hasse
 from . import latex as L
 from . import bw_bases as BB
+from . import md_spinors as MS
 from . import magnetic_latex as ML
 from . import representations as R
 from .double_latex import follow, half_frac, record_of, target
@@ -1341,7 +1342,8 @@ PARTS = (
     ("Subgroups", (("subgroups", section_subgroups), ("subduction", section_splitting),
                    ("level_operators", section_level_operators))),
     ("Angular momentum", (("subduction_parent", section_subduction_parent), ("bases", BB.section_bases))),
-    ("Spinors and tensors", (("level_couplings", section_level_couplings),)),
+    ("Spinors and tensors", (("level_couplings", section_level_couplings), ("spin_orbitals", MS.section_spin_orbitals),
+                             ("invariants", MS.section_invariants))),
 )
 # The parts of a section's document (section 47): the sections of volume II's section documents that volume III's document
 # of the image M has, in volume II's order and with volume III's titles and keys, the invariants in volume III's part.

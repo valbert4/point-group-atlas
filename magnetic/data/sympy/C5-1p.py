@@ -264,6 +264,60 @@ o3m = {
     },
     'invariants': {
         'bases': 'rotation/C5#/subduction_basis',
+        'corepresentations': [
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': 'A',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '1'}], 'degree': 1}],
+                'hilbert_series': {'denominator': [1], 'numerator': [1]}
+            },
+            {
+                'case': 'c',
+                'complete': True,
+                'corepresentation': '1E1',
+                'dim': 2,
+                'generators': [
+                    {'components': [{'e': Rational(1,1), 'exponents': '1,1'}], 'degree': 2},
+                    {
+                        'components': [
+                            {'e': Rational(1,1), 'exponents': '5,0'},
+                            {'e': Rational(1,1), 'exponents': '0,5'}
+                        ],
+                        'degree': 5
+                    },
+                    {
+                        'components': [{'exponents': '5,0', 'q': [1, 1]}, {'exponents': '0,5', 'q': [-1, 1]}],
+                        'degree': 5,
+                        'factor': (Rational(1,1)*exp(2*pi*I*Rational(1,4)))
+                    }
+                ],
+                'hilbert_series': {'denominator': [2, 5], 'numerator': [1, 0, 0, 0, 0, 1]}
+            },
+            {
+                'case': 'c',
+                'complete': True,
+                'corepresentation': '1E2',
+                'dim': 2,
+                'generators': [
+                    {'components': [{'e': Rational(1,1), 'exponents': '1,1'}], 'degree': 2},
+                    {
+                        'components': [
+                            {'e': Rational(1,1), 'exponents': '5,0'},
+                            {'e': Rational(1,1), 'exponents': '0,5'}
+                        ],
+                        'degree': 5
+                    },
+                    {
+                        'components': [{'exponents': '5,0', 'q': [1, 1]}, {'exponents': '0,5', 'q': [-1, 1]}],
+                        'degree': 5,
+                        'factor': (Rational(1,1)*exp(2*pi*I*Rational(1,4)))
+                    }
+                ],
+                'hilbert_series': {'denominator': [2, 5], 'numerator': [1, 0, 0, 0, 0, 1]}
+            }
+        ],
         'multipoles': [
             {
                 'J': 0,

@@ -714,6 +714,64 @@ o3m = {
     },
     'invariants': {
         'bases': 'rotation/D7#/subduction_basis',
+        'corepresentations': [
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': 'A',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '1'}], 'degree': 1}],
+                'hilbert_series': {'denominator': [1], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': '1E1',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '7'}], 'degree': 7}],
+                'hilbert_series': {'denominator': [7], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': '2E1',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '7'}], 'degree': 7}],
+                'hilbert_series': {'denominator': [7], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': '1E2',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '7'}], 'degree': 7}],
+                'hilbert_series': {'denominator': [7], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': '2E2',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '7'}], 'degree': 7}],
+                'hilbert_series': {'denominator': [7], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': '1E3',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '7'}], 'degree': 7}],
+                'hilbert_series': {'denominator': [7], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': '2E3',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '7'}], 'degree': 7}],
+                'hilbert_series': {'denominator': [7], 'numerator': [1]}
+            }
+        ],
         'multipoles': [
             {
                 'J': 0,

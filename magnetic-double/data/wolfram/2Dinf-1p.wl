@@ -428,6 +428,11 @@ o3md = <|
     "symmetry_number" -> "rotation/Dinf#/group/symmetry_number"
   |>,
   "invariants" -> <|
+    "binary" -> <|
+      "generators" -> {<|"components" -> {<|"e" -> 1, "generator" -> 1|>}, "degree" -> 4|>},
+      "ring" -> "double/2Dinf#/invariants/binary"
+    |>,
+    "molien" -> "double/2Dinf#/invariants/molien",
     "two_vectors" -> "magnetic/Dinf-1p#/invariants/two_vectors",
     "vector_pairs" -> "magnetic/Dinf-1p#/invariants/vector_pairs"
   |>,
@@ -683,6 +688,7 @@ o3md = <|
     "symbols" -> <|"index" -> "n", "rank" -> "J"|>
   |>,
   "schema" -> "point-group-atlas/magnetic-double/group-continuous/1",
+  "spin_orbitals" -> "double/2Dinf#/spin_orbitals",
   "subduction_corepresentations" -> <|
     "g" -> {
       {<|"corepresentation" -> "Eh", "index" -> (1/2), "multiplicity" -> 1|>},

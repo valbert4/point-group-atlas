@@ -2488,6 +2488,47 @@ o3md = <|
     "symmetry_number" -> "rotation/D5d#/group/symmetry_number"
   |>,
   "invariants" -> <|
+    "binary" -> <|
+      "generators" -> {
+        <|"components" -> {<|"e" -> 1, "generator" -> 1|>}, "degree" -> 4|>,
+        <|"components" -> {<|"e" -> Exp[2 Pi I/4], "generator" -> 2|>}, "degree" -> 10|>,
+        <|"components" -> {<|"e" -> Exp[2 Pi I/4], "generator" -> 3|>}, "degree" -> 12|>
+      },
+      "real_form" -> "non-split",
+      "relation" -> <|
+        "degree" -> 24,
+        "terms" -> {
+          <|"exponents" -> {0, 0, 2}, "value" -> 1|>,
+          <|"exponents" -> {1, 2, 0}, "value" -> -1|>,
+          <|"exponents" -> {6, 0, 0}, "value" -> 4|>
+        }
+      |>,
+      "ring" -> "double/2D5d#/invariants/binary",
+      "semi_invariants" -> {
+        <|
+          "case" -> "a",
+          "generators" -> {
+            <|"components" -> {<|"e" -> Exp[2 Pi I/4], "generator" -> 1|>}, "degree" -> 2|>,
+            <|"components" -> {<|"e" -> 1, "generator" -> 2|>}, "degree" -> 10|>
+          },
+          "irrep" -> "A2g",
+          "module" -> "double/2D5d#/invariants/binary/semi_invariants/0"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E5hg",
+          "module" -> "double/2D5d#/invariants/binary/semi_invariants/1",
+          "partner" -> "2E5hg"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E5hg",
+          "module" -> "double/2D5d#/invariants/binary/semi_invariants/2",
+          "partner" -> "1E5hg"
+        |>
+      }
+    |>,
+    "molien" -> "double/2D5d#/invariants/molien",
     "two_vectors" -> "magnetic/D5d-1p#/invariants/two_vectors",
     "vector_pairs" -> "magnetic/D5d-1p#/invariants/vector_pairs"
   |>,
@@ -2769,6 +2810,7 @@ o3md = <|
     }
   |>,
   "schema" -> "point-group-atlas/magnetic-double/group/1",
+  "spin_orbitals" -> "double/2D5d#/spin_orbitals",
   "subduction_corepresentations" -> <|
     "g" -> {
       <|"1E5hg" -> 0, "1E5hu" -> 0, "E1hg" -> 1, "E1hu" -> 0, "E3hg" -> 0, "E3hu" -> 0|>,

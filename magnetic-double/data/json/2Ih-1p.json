@@ -1173383,6 +1173383,1985 @@
     "symmetry_number": "rotation/Ih#/group/symmetry_number"
   },
   "invariants": {
+    "binary": {
+      "generators": [
+        {
+          "components": [
+            {
+              "e": {
+                "f": "q",
+                "v": [
+                  1,
+                  1
+                ]
+              },
+              "generator": 1
+            }
+          ],
+          "degree": 12
+        },
+        {
+          "components": [
+            {
+              "e": {
+                "f": "q",
+                "v": [
+                  1,
+                  1
+                ]
+              },
+              "generator": 2
+            }
+          ],
+          "degree": 20
+        },
+        {
+          "components": [
+            {
+              "e": {
+                "f": "q",
+                "v": [
+                  1,
+                  1
+                ]
+              },
+              "generator": 3
+            }
+          ],
+          "degree": 30
+        }
+      ],
+      "real_form": "split",
+      "relation": {
+        "degree": 60,
+        "terms": [
+          {
+            "exponents": [
+              0,
+              0,
+              2
+            ],
+            "value": {
+              "M": 5,
+              "c": [
+                [
+                  100,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  200,
+                  1
+                ],
+                [
+                  200,
+                  1
+                ]
+              ],
+              "f": "cyc"
+            }
+          },
+          {
+            "exponents": [
+              0,
+              3,
+              0
+            ],
+            "value": {
+              "f": "q",
+              "v": [
+                -3125,
+                1
+              ]
+            }
+          },
+          {
+            "exponents": [
+              5,
+              0,
+              0
+            ],
+            "value": {
+              "f": "q",
+              "v": [
+                27,
+                1
+              ]
+            }
+          }
+        ]
+      },
+      "ring": "double/2Ih#/invariants/binary",
+      "semi_invariants": []
+    },
+    "higher": [
+      {
+        "case": "a",
+        "corepresentation": "G3hg",
+        "dim": 4,
+        "generators": [
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 1
+              }
+            ],
+            "degree": 4
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 2
+              }
+            ],
+            "degree": 4
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 3
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 4
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 5
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 6
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 7
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 8
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 9
+              }
+            ],
+            "degree": 12
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 10
+              }
+            ],
+            "degree": 12
+          }
+        ],
+        "ring": "double/2I#/invariants/higher/0"
+      },
+      {
+        "case": "a",
+        "corepresentation": "I5hg",
+        "dim": 6,
+        "generators": [
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 1
+              }
+            ],
+            "degree": 4
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 2
+              }
+            ],
+            "degree": 4
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 3
+              }
+            ],
+            "degree": 4
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 4
+              }
+            ],
+            "degree": 4
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 5
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 6
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 7
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 8
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 9
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 10
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 11
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 12
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 13
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 14
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 15
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 16
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 17
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 18
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 19
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 20
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 21
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 22
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 23
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 24
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 25
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 26
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 27
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 28
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 29
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 30
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 31
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 32
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 33
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 34
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 35
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 36
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 37
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 38
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 39
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 40
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 41
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 42
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 43
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 44
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 45
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 46
+              }
+            ],
+            "degree": 12
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 47
+              }
+            ],
+            "degree": 12
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 48
+              }
+            ],
+            "degree": 12
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 49
+              }
+            ],
+            "degree": 12
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 50
+              }
+            ],
+            "degree": 12
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 51
+              }
+            ],
+            "degree": 12
+          }
+        ],
+        "ring": "double/2I#/invariants/higher/1"
+      },
+      {
+        "case": "a",
+        "corepresentation": "G3hu",
+        "dim": 4,
+        "generators": [
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 1
+              }
+            ],
+            "degree": 4
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 2
+              }
+            ],
+            "degree": 4
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 3
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 4
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 5
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 6
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 7
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 8
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 9
+              }
+            ],
+            "degree": 12
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 10
+              }
+            ],
+            "degree": 12
+          }
+        ],
+        "ring": "double/2I#/invariants/higher/0"
+      },
+      {
+        "case": "a",
+        "corepresentation": "I5hu",
+        "dim": 6,
+        "generators": [
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 1
+              }
+            ],
+            "degree": 4
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 2
+              }
+            ],
+            "degree": 4
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 3
+              }
+            ],
+            "degree": 4
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 4
+              }
+            ],
+            "degree": 4
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 5
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 6
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 7
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 8
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 9
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 10
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 11
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 12
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 13
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 14
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 15
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 16
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 17
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 18
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 19
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 20
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 21
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 22
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 23
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 24
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 25
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 26
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 27
+              }
+            ],
+            "degree": 8
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 28
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 29
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 30
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 31
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 32
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 33
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 34
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 35
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 36
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 37
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 38
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 39
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 40
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 41
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 42
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 43
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 44
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 45
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 46
+              }
+            ],
+            "degree": 12
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 47
+              }
+            ],
+            "degree": 12
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 48
+              }
+            ],
+            "degree": 12
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 49
+              }
+            ],
+            "degree": 12
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 50
+              }
+            ],
+            "degree": 12
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 51
+              }
+            ],
+            "degree": 12
+          }
+        ],
+        "ring": "double/2I#/invariants/higher/1"
+      }
+    ],
+    "molien": "double/2Ih#/invariants/molien",
     "two_vectors": "magnetic/Ih-1p#/invariants/two_vectors",
     "vector_pairs": "magnetic/Ih-1p#/invariants/vector_pairs"
   },
@@ -1174850,6 +1176829,7 @@
     ]
   },
   "schema": "point-group-atlas/magnetic-double/group/1",
+  "spin_orbitals": "double/2Ih#/spin_orbitals",
   "subduction_corepresentations": {
     "g": [
       {

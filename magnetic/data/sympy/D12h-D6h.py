@@ -1922,6 +1922,184 @@ o3m = {
     },
     'invariants': {
         'bases': 'rotation/D12h#/subduction_basis',
+        'corepresentations': [
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': 'A1g',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '1'}], 'degree': 1}],
+                'hilbert_series': {'denominator': [1], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': 'A2g',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '2'}], 'degree': 2}],
+                'hilbert_series': {'denominator': [2], 'numerator': [1]}
+            },
+            {
+                'case': 'c',
+                'complete': True,
+                'corepresentation': 'B1g',
+                'dim': 2,
+                'generators': [
+                    {
+                        'components': [
+                            {'e': Rational(1,1), 'exponents': '2,0'},
+                            {'e': Rational(1,1), 'exponents': '0,2'}
+                        ],
+                        'degree': 2
+                    },
+                    {
+                        'components': [{'exponents': '2,0', 'q': [1, 1]}, {'exponents': '0,2', 'q': [-1, 1]}],
+                        'degree': 2,
+                        'factor': (Rational(1,1)*exp(2*pi*I*Rational(1,4)))
+                    }
+                ],
+                'hilbert_series': {'denominator': [2, 2], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': 'E1g',
+                'dim': 2,
+                'generators': [
+                    {
+                        'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,12))), 'exponents': '1,1'}],
+                        'degree': 2
+                    },
+                    {
+                        'components': [
+                            {'e': Rational(1,1), 'exponents': '6,0'},
+                            {'e': Rational(1,1), 'exponents': '0,6'}
+                        ],
+                        'degree': 6
+                    }
+                ],
+                'hilbert_series': {
+                    'denominator': 'rotation/D6h#/subduction_unitary/levels/0/symmetric/generating_function/denominator',
+                    'numerator': 'rotation/D6h#/subduction_unitary/levels/0/symmetric/generating_function/numerators/0/coefficients'
+                }
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': 'E2g',
+                'dim': 2,
+                'generators': [
+                    {
+                        'components': [
+                            {
+                                'e': (Rational(1,1) + Rational(1,1)*exp(2*pi*I*Rational(1,3))),
+                                'exponents': '1,1'
+                            }
+                        ],
+                        'degree': 2
+                    },
+                    {
+                        'components': [
+                            {'e': Rational(1,1), 'exponents': '3,0'},
+                            {'e': Rational(1,1), 'exponents': '0,3'}
+                        ],
+                        'degree': 3
+                    }
+                ],
+                'hilbert_series': {
+                    'denominator': 'rotation/D6h#/subduction_unitary/levels/1/symmetric/generating_function/denominator',
+                    'numerator': 'rotation/D6h#/subduction_unitary/levels/1/symmetric/generating_function/numerators/0/coefficients'
+                }
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': 'A1u',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '2'}], 'degree': 2}],
+                'hilbert_series': {'denominator': [2], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': 'A2u',
+                'dim': 1,
+                'generators': [{'components': [{'e': Rational(1,1), 'exponents': '2'}], 'degree': 2}],
+                'hilbert_series': {'denominator': [2], 'numerator': [1]}
+            },
+            {
+                'case': 'c',
+                'complete': True,
+                'corepresentation': 'B1u',
+                'dim': 2,
+                'generators': [
+                    {
+                        'components': [
+                            {'e': Rational(1,1), 'exponents': '2,0'},
+                            {'e': Rational(1,1), 'exponents': '0,2'}
+                        ],
+                        'degree': 2
+                    },
+                    {
+                        'components': [{'exponents': '2,0', 'q': [1, 1]}, {'exponents': '0,2', 'q': [-1, 1]}],
+                        'degree': 2,
+                        'factor': (Rational(1,1)*exp(2*pi*I*Rational(1,4)))
+                    }
+                ],
+                'hilbert_series': {'denominator': [2, 2], 'numerator': [1]}
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': 'E1u',
+                'dim': 2,
+                'generators': [
+                    {
+                        'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,12))), 'exponents': '1,1'}],
+                        'degree': 2
+                    },
+                    {
+                        'components': [
+                            {'e': Rational(1,1), 'exponents': '6,0'},
+                            {'e': Rational(1,1), 'exponents': '0,6'}
+                        ],
+                        'degree': 6
+                    }
+                ],
+                'hilbert_series': {
+                    'denominator': 'rotation/D6h#/subduction_unitary/levels/2/symmetric/generating_function/denominator',
+                    'numerator': 'rotation/D6h#/subduction_unitary/levels/2/symmetric/generating_function/numerators/0/coefficients'
+                }
+            },
+            {
+                'case': 'a',
+                'complete': True,
+                'corepresentation': 'E2u',
+                'dim': 2,
+                'generators': [
+                    {
+                        'components': [
+                            {
+                                'e': (Rational(1,1) + Rational(1,1)*exp(2*pi*I*Rational(1,3))),
+                                'exponents': '1,1'
+                            }
+                        ],
+                        'degree': 2
+                    },
+                    {
+                        'components': [
+                            {'e': Rational(1,1), 'exponents': '6,0'},
+                            {'e': Rational(1,1), 'exponents': '0,6'}
+                        ],
+                        'degree': 6
+                    }
+                ],
+                'hilbert_series': {
+                    'denominator': 'rotation/D6h#/subduction_unitary/levels/3/symmetric/generating_function/denominator',
+                    'numerator': 'rotation/D6h#/subduction_unitary/levels/3/symmetric/generating_function/numerators/0/coefficients'
+                }
+            }
+        ],
         'multipoles': [
             {
                 'J': 0,

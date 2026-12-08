@@ -8391,6 +8391,325 @@ o3md = <|
     "symmetry_number" -> "rotation/S24#/group/symmetry_number"
   |>,
   "invariants" -> <|
+    "binary" -> <|
+      "generators" -> {
+        <|"components" -> {<|"e" -> Exp[2 Pi I/4], "generator" -> 1|>}, "degree" -> 2|>,
+        <|
+          "components" -> {<|"e" -> 1, "generator" -> 2|>, <|"e" -> 1, "generator" -> 3|>},
+          "degree" -> 48
+        |>,
+        <|
+          "components" -> {<|"generator" -> 2, "q" -> {1, 1}|>, <|"generator" -> 3, "q" -> {-1, 1}|>},
+          "degree" -> 48,
+          "factor" -> Exp[2 Pi I/4]
+        |>
+      },
+      "real_form" -> "non-split",
+      "relation" -> <|
+        "degree" -> 96,
+        "terms" -> {
+          <|"exponents" -> {0, 0, 2}, "value" -> -1|>,
+          <|"exponents" -> {0, 2, 0}, "value" -> -1|>,
+          <|"exponents" -> {48, 0, 0}, "value" -> 4|>
+        }
+      |>,
+      "ring" -> "double/2S24#/invariants/binary",
+      "semi_invariants" -> {
+        <|
+          "case" -> "a",
+          "generators" -> {
+            <|
+              "components" -> {<|"e" -> 1, "generator" -> 1|>, <|"e" -> 1, "generator" -> 2|>},
+              "degree" -> 24
+            |>,
+            <|
+              "components" -> {<|"generator" -> 1, "q" -> {1, 1}|>, <|"generator" -> 2, "q" -> {-1, 1}|>},
+              "degree" -> 24,
+              "factor" -> Exp[2 Pi I/4]
+            |>
+          },
+          "irrep" -> "B",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/0"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E1",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/1",
+          "partner" -> "2E1"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E1",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/2",
+          "partner" -> "1E1"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E2",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/3",
+          "partner" -> "2E2"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E2",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/4",
+          "partner" -> "1E2"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E3",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/5",
+          "partner" -> "2E3"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E3",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/6",
+          "partner" -> "1E3"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E4",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/7",
+          "partner" -> "2E4"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E4",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/8",
+          "partner" -> "1E4"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E5",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/9",
+          "partner" -> "2E5"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E5",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/10",
+          "partner" -> "1E5"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E6",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/11",
+          "partner" -> "2E6"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E6",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/12",
+          "partner" -> "1E6"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E7",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/13",
+          "partner" -> "2E7"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E7",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/14",
+          "partner" -> "1E7"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E8",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/15",
+          "partner" -> "2E8"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E8",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/16",
+          "partner" -> "1E8"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E9",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/17",
+          "partner" -> "2E9"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E9",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/18",
+          "partner" -> "1E9"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E10",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/19",
+          "partner" -> "2E10"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E10",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/20",
+          "partner" -> "1E10"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E11",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/21",
+          "partner" -> "2E11"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E11",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/22",
+          "partner" -> "1E11"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E1h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/23",
+          "partner" -> "2E1h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E1h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/24",
+          "partner" -> "1E1h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E3h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/25",
+          "partner" -> "2E3h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E3h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/26",
+          "partner" -> "1E3h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E5h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/27",
+          "partner" -> "2E5h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E5h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/28",
+          "partner" -> "1E5h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E7h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/29",
+          "partner" -> "2E7h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E7h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/30",
+          "partner" -> "1E7h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E9h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/31",
+          "partner" -> "2E9h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E9h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/32",
+          "partner" -> "1E9h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E11h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/33",
+          "partner" -> "2E11h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E11h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/34",
+          "partner" -> "1E11h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E13h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/35",
+          "partner" -> "2E13h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E13h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/36",
+          "partner" -> "1E13h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E15h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/37",
+          "partner" -> "2E15h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E15h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/38",
+          "partner" -> "1E15h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E17h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/39",
+          "partner" -> "2E17h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E17h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/40",
+          "partner" -> "1E17h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E19h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/41",
+          "partner" -> "2E19h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E19h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/42",
+          "partner" -> "1E19h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E21h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/43",
+          "partner" -> "2E21h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E21h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/44",
+          "partner" -> "1E21h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E23h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/45",
+          "partner" -> "2E23h"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E23h",
+          "module" -> "double/2S24#/invariants/binary/semi_invariants/46",
+          "partner" -> "1E23h"
+        |>
+      }
+    |>,
+    "molien" -> "double/2S24#/invariants/molien",
     "two_vectors" -> "magnetic/S24-1p#/invariants/two_vectors",
     "vector_pairs" -> "magnetic/S24-1p#/invariants/vector_pairs"
   |>,
@@ -9049,6 +9368,7 @@ o3md = <|
     }
   |>,
   "schema" -> "point-group-atlas/magnetic-double/group/1",
+  "spin_orbitals" -> "double/2S24#/spin_orbitals",
   "subduction_corepresentations" -> <|
     "g" -> {
       <|

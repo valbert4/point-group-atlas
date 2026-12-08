@@ -379,6 +379,62 @@ o3m = <|
   |>,
   "invariants" -> <|
     "bases" -> "rotation/D8#/subduction_basis",
+    "corepresentations" -> {
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "A1",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "1"|>}, "degree" -> 1|>},
+        "hilbert_series" -> <|"denominator" -> {1}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "A2",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "2"|>}, "degree" -> 2|>},
+        "hilbert_series" -> <|"denominator" -> {2}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "c",
+        "complete" -> True,
+        "corepresentation" -> "B1",
+        "dim" -> 2,
+        "generators" -> {
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "2,0"|>, <|"e" -> 1, "exponents" -> "0,2"|>},
+            "degree" -> 2
+          |>,
+          <|
+            "components" -> {
+              <|"exponents" -> "2,0", "q" -> {1, 1}|>,
+              <|"exponents" -> "0,2", "q" -> {-1, 1}|>
+            },
+            "degree" -> 2,
+            "factor" -> Exp[2 Pi I/4]
+          |>
+        },
+        "hilbert_series" -> <|"denominator" -> {2, 2}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "E1",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> Exp[2 Pi I/8], "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "4,0"|>, <|"e" -> 1, "exponents" -> "0,4"|>},
+            "degree" -> 4
+          |>
+        },
+        "hilbert_series" -> <|
+          "denominator" -> "rotation/D4#/subduction_unitary/levels/0/symmetric/generating_function/denominator",
+          "numerator" -> "rotation/D4#/subduction_unitary/levels/0/symmetric/generating_function/numerators/0/coefficients"
+        |>
+      |>
+    },
     "multipoles" -> {
       <|
         "J" -> 0,

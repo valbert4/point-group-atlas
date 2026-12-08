@@ -6482,6 +6482,53 @@ o3md = <|
     "symmetry_number" -> "rotation/D11h#/group/symmetry_number"
   |>,
   "invariants" -> <|
+    "binary" -> <|
+      "generators" -> {
+        <|"components" -> {<|"e" -> 1, "generator" -> 1|>}, "degree" -> 4|>,
+        <|"components" -> {<|"e" -> 1, "generator" -> 2|>}, "degree" -> 44|>,
+        <|"components" -> {<|"e" -> 1, "generator" -> 3|>}, "degree" -> 46|>
+      },
+      "real_form" -> "split",
+      "relation" -> <|
+        "degree" -> 92,
+        "terms" -> {
+          <|"exponents" -> {0, 0, 2}, "value" -> 1|>,
+          <|"exponents" -> {1, 2, 0}, "value" -> -1|>,
+          <|"exponents" -> {23, 0, 0}, "value" -> 4|>
+        }
+      |>,
+      "ring" -> "double/2D11h#/invariants/binary",
+      "semi_invariants" -> {
+        <|
+          "case" -> "a",
+          "generators" -> {
+            <|"components" -> {<|"e" -> Exp[2 Pi I/4], "generator" -> 1|>}, "degree" -> 2|>,
+            <|"components" -> {<|"e" -> Exp[2 Pi I/4], "generator" -> 2|>}, "degree" -> 44|>
+          },
+          "irrep" -> "A2p",
+          "module" -> "double/2D11h#/invariants/binary/semi_invariants/0"
+        |>,
+        <|
+          "case" -> "a",
+          "generators" -> {
+            <|"components" -> {<|"e" -> Exp[2 Pi I/4], "generator" -> 1|>}, "degree" -> 22|>,
+            <|"components" -> {<|"e" -> Exp[2 Pi I/4], "generator" -> 2|>}, "degree" -> 24|>
+          },
+          "irrep" -> "A1pp",
+          "module" -> "double/2D11h#/invariants/binary/semi_invariants/1"
+        |>,
+        <|
+          "case" -> "a",
+          "generators" -> {
+            <|"components" -> {<|"e" -> 1, "generator" -> 1|>}, "degree" -> 22|>,
+            <|"components" -> {<|"e" -> 1, "generator" -> 2|>}, "degree" -> 24|>
+          },
+          "irrep" -> "A2pp",
+          "module" -> "double/2D11h#/invariants/binary/semi_invariants/2"
+        |>
+      }
+    |>,
+    "molien" -> "double/2D11h#/invariants/molien",
     "two_vectors" -> "magnetic/D11h-1p#/invariants/two_vectors",
     "vector_pairs" -> "magnetic/D11h-1p#/invariants/vector_pairs"
   |>,
@@ -6970,6 +7017,7 @@ o3md = <|
     }
   |>,
   "schema" -> "point-group-atlas/magnetic-double/group/1",
+  "spin_orbitals" -> "double/2D11h#/spin_orbitals",
   "subduction_corepresentations" -> <|
     "g" -> {
       <|

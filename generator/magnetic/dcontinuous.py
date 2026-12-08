@@ -1131,4 +1131,9 @@ def record(stem):
     # tensors
     from . import lc_continuous as LCC
     LCC.add_to_record("magnetic-double", stem, doc)
+    # volume II's part Spinors and tensors (sections 45.3 and 45.4): the spin-orbitals of 2G by pointer, and the invariant
+    # polynomials beside the pointers to the invariants in two vectors
+    from . import md_invariants as MI
+    doc["spin_orbitals"] = pointer("double", M.G.stem, "/spin_orbitals")
+    doc["invariants"].update(MI.continuous_invariants(doc, stem))
     return doc

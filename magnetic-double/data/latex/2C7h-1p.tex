@@ -145,6 +145,7 @@
 \newcommand{\hmname}[1]{#1}
 \newcommand{\orbname}[1]{#1}
 \newcommand{\ptag}[1]{\mathrm{#1}}
+\newcommand{\orbital}[1]{\mathrm{#1}}
 \newcommand{\dirprod}{\times}
 \newcommand{\sdprod}{\rtimes}
 \newcommand{\nconj}[1]{{\scriptsize$\times#1$}}
@@ -1051,4 +1052,58 @@ $\irrJp{\nicefrac{3}{2}}{+1}$ & 6 & 3 & E0,2~ET1~MT0,2~M1 & 0 & 0\\
 \bottomrule\end{longtable}}
 Every spinor level of $\grp{2C_{7h}1'}$ has dimension at least 2, and the couplings of a level through the identity are the multipoles of \href{../../../magnetic/data/pdf/C7h-1p.pdf}{$\grp{C_{7h}1'}$} (the section Multipoles of its document).
 The invariants of $\grp{2C_{7h}1'}$ in two vectors of each pair of kinds are those of \href{../../../magnetic/data/pdf/C7h-1p.pdf}{$\grp{C_{7h}1'}$}, in the section Invariants of its document (\texttt{two\symbol{95}vectors}, \texttt{vector\symbol{95}pairs}).
+\needspace{78pt}
+\section{Spin--orbitals}\label{s:spin_orbitals}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.25.4}{25.4} and \href{../../CONVENTIONS.pdf\#conv.45.3}{45.3}.
+The spin--orbitals of $\grp{2C_{7h}1'}$ are those of \href{../../../double/data/pdf/2C7h.pdf}{$\grp{2C_{7h}}$}, in the section Spin--orbitals of its document. Their copies are adapted to time reversal with the matrices $N$ of this catalogue (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.45.3}{45.3}).
+\needspace{103pt}
+\section{Invariant polynomials}\label{s:invariants}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.26.4}{26.4} and \href{../../CONVENTIONS.pdf\#conv.45.4}{45.4}.
+\leavevmode\label{n:local.spinor.uv}\label{n:local.binary.form}A binary form $f$ in the spin kets $u = \jm{1/2}{1/2}$ and $v = \jm{1/2}{-1/2}$ is invariant when every element of $\grp{2C_{7h}1'}$ leaves it unchanged. A unitary element acts as in volume II at the parity $+1$, and an antiunitary one as its label followed by time reversal, which takes $f(u, v)$ to the conjugate of $f$ at $(v, -u)$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.45.4}{45.4}).
+\leavevmode\label{n:local.binary.real}\label{n:head.degree}\label{n:head.form}The invariant forms of \href{../../../double/data/pdf/2C7h.pdf}{$\grp{2C_{7h}}$}, the functions on the singularity of type A\textsubscript{27}, are the polynomials in its generators $f_1$, $f_2$, $f_3$ (the section Invariant polynomials of its document). The antiunitary elements act on them as one antilinear map of square 1. The forms that this map fixes are the polynomials with real coefficients in the generators $\mathnormal{g}_{1}$, $\mathnormal{g}_{2}$, $\mathnormal{g}_{3}$ of the table, a real form of the same series.
+{\small\begin{longtable}{@{}lrl@{}}\toprule
+& degree & form\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\mathnormal{g}_{1}$ & 2 & $\iunit{}\,f_{1}$\\*
+$\mathnormal{g}_{2}$ & 28 & $f_{2} + f_{3}$\\*
+$\mathnormal{g}_{3}$ & 28 & $\iunit{}\left(f_{2} - f_{3}\right)$\\
+\bottomrule\end{longtable}}
+The generators satisfy one relation, of degree 56, with real coefficients:
+\begin{equation}\label{e:relation-real}4\mathnormal{g}_{1}^{28} - \mathnormal{g}_{2}^{2} - \mathnormal{g}_{3}^{2} = 0.\end{equation}
+The real form of the quotient is non-split: an antiunitary element squares to $\elt{E}$, and the antiunitary half pairs two irreps of the image on $u$, $v$ (case (c)) (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.45.4}{45.4}).
+\leavevmode\label{n:function.character.plain}\label{n:head.generators}A form with $\elt{x} f = \chi(\elt{x}) f$ for a one-dimensional irrep $\chi$ of $\grp{2C_{7h}}$ is a semi-invariant of $\chi$, and the semi-invariants of $\chi$ are those of the document of \href{../../../double/data/pdf/2C7h.pdf}{$\grp{2C_{7h}}$}. The antiunitary elements act on them by the case of $\chi$. In case (a) they fix a real form, whose generators the table gives. In case (b) the forms come in pairs of a form and its image, and the table gives the first form of each pair. In case (c) they take the semi-invariants of $\chi$ onto those of its partner.
+{\small\begin{longtable}{@{}lll@{}}\toprule
+$\chi$ & case & generators\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\conjpair{1}\irr{e}_{1}'$ & (c) & the images of those of $\conjpair{2}\irr{e}_{1}'$\\*
+$\conjpair{2}\irr{e}_{1}'$ & (c) & the images of those of $\conjpair{1}\irr{e}_{1}'$\\
+$\conjpair{1}\irr{e}_{2}'$ & (c) & the images of those of $\conjpair{2}\irr{e}_{2}'$\\
+$\conjpair{2}\irr{e}_{2}'$ & (c) & the images of those of $\conjpair{1}\irr{e}_{2}'$\\
+$\conjpair{1}\irr{e}_{3}'$ & (c) & the images of those of $\conjpair{2}\irr{e}_{3}'$\\
+$\conjpair{2}\irr{e}_{3}'$ & (c) & the images of those of $\conjpair{1}\irr{e}_{3}'$\\
+$\irr{a}''$ & (a) & $u^{14} + v^{14}$, $\iunit{}\left(-u^{14} + v^{14}\right)$\\
+$\conjpair{1}\irr{e}_{1}''$ & (c) & the images of those of $\conjpair{2}\irr{e}_{1}''$\\
+$\conjpair{2}\irr{e}_{1}''$ & (c) & the images of those of $\conjpair{1}\irr{e}_{1}''$\\
+$\conjpair{1}\irr{e}_{2}''$ & (c) & the images of those of $\conjpair{2}\irr{e}_{2}''$\\
+$\conjpair{2}\irr{e}_{2}''$ & (c) & the images of those of $\conjpair{1}\irr{e}_{2}''$\\
+$\conjpair{1}\irr{e}_{3}''$ & (c) & the images of those of $\conjpair{2}\irr{e}_{3}''$\\
+$\conjpair{2}\irr{e}_{3}''$ & (c) & the images of those of $\conjpair{1}\irr{e}_{3}''$\\
+$\irr{e}_{1/2}'$ & (c) & the images of those of $\irr{e}_{1/2}''$\\
+$\irr{e}_{3/2}'$ & (c) & the images of those of $\irr{e}_{3/2}''$\\
+$\irr{e}_{5/2}'$ & (c) & the images of those of $\irr{e}_{5/2}''$\\
+$\irr{e}_{7/2}'$ & (c) & the images of those of $\irr{e}_{7/2}''$\\
+$\irr{e}_{9/2}'$ & (c) & the images of those of $\irr{e}_{9/2}''$\\
+$\irr{e}_{11/2}'$ & (c) & the images of those of $\irr{e}_{11/2}''$\\
+$\irr{e}_{13/2}'$ & (c) & the images of those of $\irr{e}_{13/2}''$\\
+$\irr{e}_{1/2}''$ & (c) & the images of those of $\irr{e}_{1/2}'$\\
+$\irr{e}_{3/2}''$ & (c) & the images of those of $\irr{e}_{3/2}'$\\
+$\irr{e}_{5/2}''$ & (c) & the images of those of $\irr{e}_{5/2}'$\\
+$\irr{e}_{7/2}''$ & (c) & the images of those of $\irr{e}_{7/2}'$\\
+$\irr{e}_{9/2}''$ & (c) & the images of those of $\irr{e}_{9/2}'$\\
+$\irr{e}_{11/2}''$ & (c) & the images of those of $\irr{e}_{11/2}'$\\*
+$\irr{e}_{13/2}''$ & (c) & the images of those of $\irr{e}_{13/2}'$\\
+\bottomrule\end{longtable}}
+\needspace{46pt}
+\paragraph{Molien series.}
+\leavevmode\label{n:function.hilbert}The spinor corepresentations $V$ of $\grp{2C_{7h}1'}$ are the spinor irreps and the spinor levels of \href{../../../double/data/pdf/2C7h.pdf}{$\grp{2C_{7h}}$}, whose Molien series its document gives (the section Invariant polynomials).
 \end{document}

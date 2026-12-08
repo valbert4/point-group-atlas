@@ -568,6 +568,130 @@ o3m := rec(
   ),
   ("invariants") := rec(
     ("bases") := "rotation/C9#/subduction_basis",
+    ("corepresentations") := [
+      rec(
+        ("case") := "a",
+        ("complete") := true,
+        ("corepresentation") := "A",
+        ("dim") := 1,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("exponents") := "1" ) ], ("degree") := 1 )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 1 ], ("numerator") := [ 1 ] )
+      ),
+      rec(
+        ("case") := "c",
+        ("complete") := true,
+        ("corepresentation") := "1E1",
+        ("dim") := 2,
+        ("generators") := [
+          rec(
+            ("components") := [ rec( ("e") := 1, ("exponents") := "1,1" ) ],
+            ("degree") := 2
+          ),
+          rec(
+            ("components") := [
+              rec( ("e") := 1, ("exponents") := "9,0" ),
+              rec( ("e") := 1, ("exponents") := "0,9" )
+            ],
+            ("degree") := 9
+          ),
+          rec(
+            ("components") := [
+              rec( ("exponents") := "9,0", ("q") := [ 1, 1 ] ),
+              rec( ("exponents") := "0,9", ("q") := [ -1, 1 ] )
+            ],
+            ("degree") := 9,
+            ("factor") := E(4)
+          )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 2, 9 ], ("numerator") := [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 1 ] )
+      ),
+      rec(
+        ("case") := "c",
+        ("complete") := true,
+        ("corepresentation") := "1E2",
+        ("dim") := 2,
+        ("generators") := [
+          rec(
+            ("components") := [ rec( ("e") := 1, ("exponents") := "1,1" ) ],
+            ("degree") := 2
+          ),
+          rec(
+            ("components") := [
+              rec( ("e") := 1, ("exponents") := "9,0" ),
+              rec( ("e") := 1, ("exponents") := "0,9" )
+            ],
+            ("degree") := 9
+          ),
+          rec(
+            ("components") := [
+              rec( ("exponents") := "9,0", ("q") := [ 1, 1 ] ),
+              rec( ("exponents") := "0,9", ("q") := [ -1, 1 ] )
+            ],
+            ("degree") := 9,
+            ("factor") := E(4)
+          )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 2, 9 ], ("numerator") := [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 1 ] )
+      ),
+      rec(
+        ("case") := "c",
+        ("complete") := true,
+        ("corepresentation") := "1E3",
+        ("dim") := 2,
+        ("generators") := [
+          rec(
+            ("components") := [ rec( ("e") := 1, ("exponents") := "1,1" ) ],
+            ("degree") := 2
+          ),
+          rec(
+            ("components") := [
+              rec( ("e") := 1, ("exponents") := "3,0" ),
+              rec( ("e") := 1, ("exponents") := "0,3" )
+            ],
+            ("degree") := 3
+          ),
+          rec(
+            ("components") := [
+              rec( ("exponents") := "3,0", ("q") := [ 1, 1 ] ),
+              rec( ("exponents") := "0,3", ("q") := [ -1, 1 ] )
+            ],
+            ("degree") := 3,
+            ("factor") := E(4)
+          )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 2, 3 ], ("numerator") := [ 1, 0, 0, 1 ] )
+      ),
+      rec(
+        ("case") := "c",
+        ("complete") := true,
+        ("corepresentation") := "1E4",
+        ("dim") := 2,
+        ("generators") := [
+          rec(
+            ("components") := [ rec( ("e") := 1, ("exponents") := "1,1" ) ],
+            ("degree") := 2
+          ),
+          rec(
+            ("components") := [
+              rec( ("e") := 1, ("exponents") := "9,0" ),
+              rec( ("e") := 1, ("exponents") := "0,9" )
+            ],
+            ("degree") := 9
+          ),
+          rec(
+            ("components") := [
+              rec( ("exponents") := "9,0", ("q") := [ 1, 1 ] ),
+              rec( ("exponents") := "0,9", ("q") := [ -1, 1 ] )
+            ],
+            ("degree") := 9,
+            ("factor") := E(4)
+          )
+        ],
+        ("hilbert_series") := rec( ("denominator") := [ 2, 9 ], ("numerator") := [ 1, 0, 0, 0, 0, 0, 0, 0, 0, 1 ] )
+      )
+    ],
     ("multipoles") := [
       rec(
         ("J") := 0,

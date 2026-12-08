@@ -317,6 +317,66 @@ o3md = {
         'symmetry_number': 'rotation/C3#/group/symmetry_number'
     },
     'invariants': {
+        'binary': {
+            'generators': [
+                {
+                    'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'generator': 1}],
+                    'degree': 2
+                },
+                {
+                    'components': [{'e': Rational(1,1), 'generator': 2}, {'e': Rational(1,1), 'generator': 3}],
+                    'degree': 6
+                },
+                {
+                    'components': [{'generator': 2, 'q': [1, 1]}, {'generator': 3, 'q': [-1, 1]}],
+                    'degree': 6,
+                    'factor': (Rational(1,1)*exp(2*pi*I*Rational(1,4)))
+                }
+            ],
+            'real_form': 'pointless',
+            'relation': {
+                'degree': 12,
+                'terms': [
+                    {'exponents': [0, 0, 2], 'value': Rational(1,1)},
+                    {'exponents': [0, 2, 0], 'value': Rational(1,1)},
+                    {'exponents': [6, 0, 0], 'value': Rational(4,1)}
+                ]
+            },
+            'ring': 'double/2C3#/invariants/binary',
+            'semi_invariants': [
+                {
+                    'case': 'c',
+                    'irrep': '1E1',
+                    'module': 'double/2C3#/invariants/binary/semi_invariants/0',
+                    'partner': '2E1'
+                },
+                {
+                    'case': 'c',
+                    'irrep': '2E1',
+                    'module': 'double/2C3#/invariants/binary/semi_invariants/1',
+                    'partner': '1E1'
+                },
+                {
+                    'case': 'b',
+                    'irrep': 'A3h',
+                    'module': 'double/2C3#/invariants/binary/semi_invariants/2',
+                    'pairs': [{'components': [{'e': Rational(1,1), 'generator': 1}], 'degree': 3}]
+                },
+                {
+                    'case': 'c',
+                    'irrep': '1E1h',
+                    'module': 'double/2C3#/invariants/binary/semi_invariants/3',
+                    'partner': '2E1h'
+                },
+                {
+                    'case': 'c',
+                    'irrep': '2E1h',
+                    'module': 'double/2C3#/invariants/binary/semi_invariants/4',
+                    'partner': '1E1h'
+                }
+            ]
+        },
+        'molien': 'double/2C3#/invariants/molien',
         'two_vectors': 'magnetic/C3-1p#/invariants/two_vectors',
         'vector_pairs': 'magnetic/C3-1p#/invariants/vector_pairs'
     },
@@ -460,6 +520,7 @@ o3md = {
         ]
     },
     'schema': 'point-group-atlas/magnetic-double/group/1',
+    'spin_orbitals': 'double/2C3#/spin_orbitals',
     'subduction_corepresentations': {
         'g': [
             {'1E1h': 1, 'A3h': 0},

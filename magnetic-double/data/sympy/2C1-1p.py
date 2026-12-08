@@ -130,6 +130,42 @@ o3md = {
         'symmetry_number': 'rotation/C1#/group/symmetry_number'
     },
     'invariants': {
+        'binary': {
+            'generators': [
+                {
+                    'components': [{'e': Rational(1,1), 'generator': 1}, {'e': Rational(1,1), 'generator': 3}],
+                    'degree': 2
+                },
+                {
+                    'components': [{'generator': 1, 'q': [1, 1]}, {'generator': 3, 'q': [-1, 1]}],
+                    'degree': 2,
+                    'factor': (Rational(1,1)*exp(2*pi*I*Rational(1,4)))
+                },
+                {
+                    'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'generator': 2}],
+                    'degree': 2
+                }
+            ],
+            'real_form': 'pointless',
+            'relation': {
+                'degree': 4,
+                'terms': [
+                    {'exponents': [0, 0, 2], 'value': Rational(4,1)},
+                    {'exponents': [0, 2, 0], 'value': Rational(1,1)},
+                    {'exponents': [2, 0, 0], 'value': Rational(1,1)}
+                ]
+            },
+            'ring': 'double/2C1#/invariants/binary',
+            'semi_invariants': [
+                {
+                    'case': 'b',
+                    'irrep': 'A1h',
+                    'module': 'double/2C1#/invariants/binary/semi_invariants/0',
+                    'pairs': [{'components': [{'e': Rational(1,1), 'generator': 1}], 'degree': 1}]
+                }
+            ]
+        },
+        'molien': 'double/2C1#/invariants/molien',
         'two_vectors': 'magnetic/C1-1p#/invariants/two_vectors',
         'vector_pairs': 'magnetic/C1-1p#/invariants/vector_pairs'
     },
@@ -230,6 +266,7 @@ o3md = {
         ]
     },
     'schema': 'point-group-atlas/magnetic-double/group/1',
+    'spin_orbitals': 'double/2C1#/spin_orbitals',
     'subduction_corepresentations': {
         'g': [{'A1h': 1}, {'A1h': 2}, {'A1h': 3}, {'A1h': 4}, {'A1h': 5}, {'A1h': 6}, {'A1h': 7}],
         'twoJ_max': 13,

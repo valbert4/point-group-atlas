@@ -52365,6 +52365,5953 @@
   },
   "invariants": {
     "bases": "rotation/I#/subduction_basis",
+    "corepresentations": [
+      {
+        "case": "a",
+        "complete": true,
+        "corepresentation": "A1",
+        "dim": 1,
+        "generators": [
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "exponents": "1"
+              }
+            ],
+            "degree": 1
+          }
+        ],
+        "hilbert_series": {
+          "denominator": [
+            1
+          ],
+          "numerator": [
+            1
+          ]
+        }
+      },
+      {
+        "case": "a",
+        "complete": true,
+        "conjugator": "rotation/I#/subduction_unitary/levels/0/chain/image/conjugator",
+        "corepresentation": "T1",
+        "dim": 3,
+        "generators": [
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 1
+              }
+            ],
+            "degree": 2
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 2
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 3
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 4
+              }
+            ],
+            "degree": 15
+          }
+        ],
+        "hilbert_series": {
+          "denominator": "rotation/I#/subduction_unitary/levels/0/symmetric/generating_function/denominator",
+          "numerator": "rotation/I#/subduction_unitary/levels/0/symmetric/generating_function/numerators/0/coefficients"
+        },
+        "ring": "rotation/I#/invariants"
+      },
+      {
+        "case": "a",
+        "complete": true,
+        "conjugator": "rotation/I#/subduction_unitary/levels/1/chain/image/conjugator",
+        "corepresentation": "T2",
+        "dim": 3,
+        "generators": [
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 1
+              }
+            ],
+            "degree": 2
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 2
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 3
+              }
+            ],
+            "degree": 10
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "generator": 4
+              }
+            ],
+            "degree": 15
+          }
+        ],
+        "hilbert_series": {
+          "denominator": "rotation/I#/subduction_unitary/levels/1/symmetric/generating_function/denominator",
+          "numerator": "rotation/I#/subduction_unitary/levels/1/symmetric/generating_function/numerators/0/coefficients"
+        },
+        "ring": "rotation/I#/invariants"
+      },
+      {
+        "case": "a",
+        "complete": true,
+        "corepresentation": "G",
+        "degree_cap": 12,
+        "dim": 4,
+        "generators": [
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "exponents": "1,0,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "exponents": "0,1,1,0"
+              }
+            ],
+            "degree": 2
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "exponents": "2,0,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "exponents": "1,2,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "exponents": "0,1,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "exponents": "0,0,2,1"
+              }
+            ],
+            "degree": 3
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    2,
+                    1
+                  ]
+                },
+                "exponents": "3,1,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1,
+                    1
+                  ]
+                },
+                "exponents": "2,0,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    4,
+                    1
+                  ]
+                },
+                "exponents": "1,1,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    2,
+                    1
+                  ]
+                },
+                "exponents": "1,0,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    2,
+                    1
+                  ]
+                },
+                "exponents": "0,3,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1,
+                    1
+                  ]
+                },
+                "exponents": "0,2,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    2,
+                    1
+                  ]
+                },
+                "exponents": "0,0,1,3"
+              }
+            ],
+            "degree": 4
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "exponents": "5,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -4,
+                    1
+                  ]
+                },
+                "exponents": "3,0,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    6,
+                    1
+                  ]
+                },
+                "exponents": "2,2,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    6,
+                    1
+                  ]
+                },
+                "exponents": "2,1,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -4,
+                    1
+                  ]
+                },
+                "exponents": "1,3,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -4,
+                    1
+                  ]
+                },
+                "exponents": "1,1,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    6,
+                    1
+                  ]
+                },
+                "exponents": "1,0,2,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "exponents": "0,5,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    6,
+                    1
+                  ]
+                },
+                "exponents": "0,2,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -4,
+                    1
+                  ]
+                },
+                "exponents": "0,1,3,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "exponents": "0,0,5,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,5"
+              }
+            ],
+            "degree": 5
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "exponents": "10,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    5,
+                    1
+                  ]
+                },
+                "exponents": "8,0,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -15,
+                    1
+                  ]
+                },
+                "exponents": "7,2,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -20,
+                    1
+                  ]
+                },
+                "exponents": "7,1,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    35,
+                    1
+                  ]
+                },
+                "exponents": "6,3,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -5,
+                    1
+                  ]
+                },
+                "exponents": "6,1,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -10,
+                    1
+                  ]
+                },
+                "exponents": "6,0,2,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -11,
+                    1
+                  ]
+                },
+                "exponents": "5,5,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    45,
+                    1
+                  ]
+                },
+                "exponents": "5,2,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    40,
+                    1
+                  ]
+                },
+                "exponents": "5,1,3,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    11,
+                    1
+                  ]
+                },
+                "exponents": "5,0,5,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -2,
+                    1
+                  ]
+                },
+                "exponents": "5,0,0,5"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    25,
+                    1
+                  ]
+                },
+                "exponents": "4,4,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -75,
+                    1
+                  ]
+                },
+                "exponents": "4,3,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -25,
+                    1
+                  ]
+                },
+                "exponents": "4,2,4,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    50,
+                    1
+                  ]
+                },
+                "exponents": "4,1,1,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -25,
+                    1
+                  ]
+                },
+                "exponents": "4,0,3,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -40,
+                    1
+                  ]
+                },
+                "exponents": "3,5,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    25,
+                    1
+                  ]
+                },
+                "exponents": "3,4,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -25,
+                    1
+                  ]
+                },
+                "exponents": "3,3,0,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -200,
+                    1
+                  ]
+                },
+                "exponents": "3,2,2,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    75,
+                    1
+                  ]
+                },
+                "exponents": "3,1,4,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -35,
+                    1
+                  ]
+                },
+                "exponents": "3,0,6,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -5,
+                    1
+                  ]
+                },
+                "exponents": "3,0,1,6"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    20,
+                    1
+                  ]
+                },
+                "exponents": "2,7,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    10,
+                    1
+                  ]
+                },
+                "exponents": "2,6,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    75,
+                    1
+                  ]
+                },
+                "exponents": "2,4,1,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    200,
+                    1
+                  ]
+                },
+                "exponents": "2,3,3,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -45,
+                    1
+                  ]
+                },
+                "exponents": "2,2,5,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -10,
+                    1
+                  ]
+                },
+                "exponents": "2,2,0,6"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    15,
+                    1
+                  ]
+                },
+                "exponents": "2,1,7,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    45,
+                    1
+                  ]
+                },
+                "exponents": "2,1,2,5"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    25,
+                    1
+                  ]
+                },
+                "exponents": "2,0,4,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -5,
+                    1
+                  ]
+                },
+                "exponents": "1,8,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -35,
+                    1
+                  ]
+                },
+                "exponents": "1,6,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -45,
+                    1
+                  ]
+                },
+                "exponents": "1,5,2,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -50,
+                    1
+                  ]
+                },
+                "exponents": "1,4,4,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    5,
+                    1
+                  ]
+                },
+                "exponents": "1,3,6,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    40,
+                    1
+                  ]
+                },
+                "exponents": "1,3,1,5"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -75,
+                    1
+                  ]
+                },
+                "exponents": "1,2,3,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -40,
+                    1
+                  ]
+                },
+                "exponents": "1,1,5,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    5,
+                    1
+                  ]
+                },
+                "exponents": "1,1,0,8"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    20,
+                    1
+                  ]
+                },
+                "exponents": "1,0,7,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -15,
+                    1
+                  ]
+                },
+                "exponents": "1,0,2,7"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1,
+                    1
+                  ]
+                },
+                "exponents": "0,10,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    15,
+                    1
+                  ]
+                },
+                "exponents": "0,7,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    5,
+                    1
+                  ]
+                },
+                "exponents": "0,6,3,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    2,
+                    1
+                  ]
+                },
+                "exponents": "0,5,5,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    11,
+                    1
+                  ]
+                },
+                "exponents": "0,5,0,5"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -25,
+                    1
+                  ]
+                },
+                "exponents": "0,4,2,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    25,
+                    1
+                  ]
+                },
+                "exponents": "0,3,4,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    10,
+                    1
+                  ]
+                },
+                "exponents": "0,2,6,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -20,
+                    1
+                  ]
+                },
+                "exponents": "0,2,1,7"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -5,
+                    1
+                  ]
+                },
+                "exponents": "0,1,8,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    35,
+                    1
+                  ]
+                },
+                "exponents": "0,1,3,6"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1,
+                    1
+                  ]
+                },
+                "exponents": "0,0,10,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -11,
+                    1
+                  ]
+                },
+                "exponents": "0,0,5,5"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,10"
+              }
+            ],
+            "degree": 10
+          }
+        ],
+        "hilbert_series": {
+          "denominator": "rotation/I#/subduction_unitary/levels/2/symmetric/generating_function/denominator",
+          "numerator": "rotation/I#/subduction_unitary/levels/2/symmetric/generating_function/numerators/0/coefficients"
+        }
+      },
+      {
+        "case": "a",
+        "complete": true,
+        "corepresentation": "H",
+        "degree_cap": 12,
+        "dim": 5,
+        "generators": [
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    2,
+                    1
+                  ]
+                },
+                "exponents": "1,0,0,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    2,
+                    1
+                  ]
+                },
+                "exponents": "0,1,0,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "exponents": "0,0,2,0,0"
+              }
+            ],
+            "degree": 2
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "exponents": "3,0,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    6,
+                    1
+                  ]
+                },
+                "exponents": "2,0,1,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -6,
+                    1
+                  ]
+                },
+                "exponents": "2,0,0,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -6,
+                    1
+                  ]
+                },
+                "exponents": "1,2,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "1,1,0,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -6,
+                    1
+                  ]
+                },
+                "exponents": "1,0,1,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    3,
+                    1
+                  ]
+                },
+                "exponents": "1,0,0,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -6,
+                    1
+                  ]
+                },
+                "exponents": "1,0,0,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -6,
+                    1
+                  ]
+                },
+                "exponents": "0,2,1,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    3,
+                    1
+                  ]
+                },
+                "exponents": "0,2,0,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -6,
+                    1
+                  ]
+                },
+                "exponents": "0,1,1,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "0,1,0,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    4,
+                    1
+                  ]
+                },
+                "exponents": "0,0,3,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -6,
+                    1
+                  ]
+                },
+                "exponents": "0,0,1,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    6,
+                    1
+                  ]
+                },
+                "exponents": "0,0,1,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -6,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,0,3"
+              }
+            ],
+            "degree": 3
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    3,
+                    1
+                  ]
+                },
+                "exponents": "2,0,0,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    6,
+                    1
+                  ]
+                },
+                "exponents": "1,1,1,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "exponents": "0,3,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    3,
+                    1
+                  ]
+                },
+                "exponents": "0,1,0,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    6,
+                    1
+                  ]
+                },
+                "exponents": "0,0,1,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,3,0"
+              }
+            ],
+            "degree": 3
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    14,
+                    1
+                  ]
+                },
+                "exponents": "3,0,1,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    21,
+                    1
+                  ]
+                },
+                "exponents": "2,2,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -9,
+                    1
+                  ]
+                },
+                "exponents": "2,0,0,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    24,
+                    1
+                  ]
+                },
+                "exponents": "1,1,0,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "1,0,2,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    42,
+                    1
+                  ]
+                },
+                "exponents": "1,0,1,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    42,
+                    1
+                  ]
+                },
+                "exponents": "0,2,1,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -9,
+                    1
+                  ]
+                },
+                "exponents": "0,2,0,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "0,1,2,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -4,
+                    1
+                  ]
+                },
+                "exponents": "0,0,4,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    14,
+                    1
+                  ]
+                },
+                "exponents": "0,0,1,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    21,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,2,2"
+              }
+            ],
+            "degree": 4
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    22,
+                    1
+                  ]
+                },
+                "exponents": "5,0,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -66,
+                    1
+                  ]
+                },
+                "exponents": "4,0,1,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -19,
+                    1
+                  ]
+                },
+                "exponents": "4,0,0,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    44,
+                    1
+                  ]
+                },
+                "exponents": "3,2,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    80,
+                    1
+                  ]
+                },
+                "exponents": "3,1,0,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -4,
+                    1
+                  ]
+                },
+                "exponents": "3,0,2,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -48,
+                    1
+                  ]
+                },
+                "exponents": "3,0,1,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    44,
+                    1
+                  ]
+                },
+                "exponents": "3,0,0,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    4,
+                    1
+                  ]
+                },
+                "exponents": "3,0,0,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -66,
+                    1
+                  ]
+                },
+                "exponents": "2,2,1,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -84,
+                    1
+                  ]
+                },
+                "exponents": "2,2,0,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -48,
+                    1
+                  ]
+                },
+                "exponents": "2,1,1,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -48,
+                    1
+                  ]
+                },
+                "exponents": "2,1,0,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    64,
+                    1
+                  ]
+                },
+                "exponents": "2,0,3,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    24,
+                    1
+                  ]
+                },
+                "exponents": "2,0,2,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    132,
+                    1
+                  ]
+                },
+                "exponents": "2,0,1,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -18,
+                    1
+                  ]
+                },
+                "exponents": "2,0,1,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    42,
+                    1
+                  ]
+                },
+                "exponents": "2,0,0,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    4,
+                    1
+                  ]
+                },
+                "exponents": "2,0,0,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    33,
+                    1
+                  ]
+                },
+                "exponents": "1,4,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    48,
+                    1
+                  ]
+                },
+                "exponents": "1,3,0,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    24,
+                    1
+                  ]
+                },
+                "exponents": "1,2,2,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    48,
+                    1
+                  ]
+                },
+                "exponents": "1,2,1,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    36,
+                    1
+                  ]
+                },
+                "exponents": "1,2,0,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    42,
+                    1
+                  ]
+                },
+                "exponents": "1,2,0,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -48,
+                    1
+                  ]
+                },
+                "exponents": "1,1,2,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -168,
+                    1
+                  ]
+                },
+                "exponents": "1,1,1,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -24,
+                    1
+                  ]
+                },
+                "exponents": "1,1,0,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -48,
+                    1
+                  ]
+                },
+                "exponents": "1,1,0,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    80,
+                    1
+                  ]
+                },
+                "exponents": "1,0,3,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -12,
+                    1
+                  ]
+                },
+                "exponents": "1,0,2,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    24,
+                    1
+                  ]
+                },
+                "exponents": "1,0,2,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    48,
+                    1
+                  ]
+                },
+                "exponents": "1,0,1,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -48,
+                    1
+                  ]
+                },
+                "exponents": "1,0,1,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -66,
+                    1
+                  ]
+                },
+                "exponents": "1,0,0,4,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -84,
+                    1
+                  ]
+                },
+                "exponents": "1,0,0,2,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -19,
+                    1
+                  ]
+                },
+                "exponents": "1,0,0,0,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -66,
+                    1
+                  ]
+                },
+                "exponents": "0,4,1,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -66,
+                    1
+                  ]
+                },
+                "exponents": "0,4,0,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    48,
+                    1
+                  ]
+                },
+                "exponents": "0,3,1,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -24,
+                    1
+                  ]
+                },
+                "exponents": "0,3,0,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -64,
+                    1
+                  ]
+                },
+                "exponents": "0,2,3,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -12,
+                    1
+                  ]
+                },
+                "exponents": "0,2,2,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -18,
+                    1
+                  ]
+                },
+                "exponents": "0,2,1,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    132,
+                    1
+                  ]
+                },
+                "exponents": "0,2,1,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    36,
+                    1
+                  ]
+                },
+                "exponents": "0,2,0,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    44,
+                    1
+                  ]
+                },
+                "exponents": "0,2,0,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    80,
+                    1
+                  ]
+                },
+                "exponents": "0,1,3,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -48,
+                    1
+                  ]
+                },
+                "exponents": "0,1,2,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    48,
+                    1
+                  ]
+                },
+                "exponents": "0,1,1,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -48,
+                    1
+                  ]
+                },
+                "exponents": "0,1,1,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    48,
+                    1
+                  ]
+                },
+                "exponents": "0,1,0,3,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    80,
+                    1
+                  ]
+                },
+                "exponents": "0,1,0,1,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -16,
+                    1
+                  ]
+                },
+                "exponents": "0,0,5,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -64,
+                    1
+                  ]
+                },
+                "exponents": "0,0,3,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    64,
+                    1
+                  ]
+                },
+                "exponents": "0,0,3,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    24,
+                    1
+                  ]
+                },
+                "exponents": "0,0,2,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -4,
+                    1
+                  ]
+                },
+                "exponents": "0,0,2,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -66,
+                    1
+                  ]
+                },
+                "exponents": "0,0,1,4,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -66,
+                    1
+                  ]
+                },
+                "exponents": "0,0,1,2,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -66,
+                    1
+                  ]
+                },
+                "exponents": "0,0,1,0,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    33,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,4,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    44,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,2,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    22,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,0,5"
+              }
+            ],
+            "degree": 5
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    11,
+                    1
+                  ]
+                },
+                "exponents": "4,1,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -16,
+                    1
+                  ]
+                },
+                "exponents": "3,0,0,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "2,1,1,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    6,
+                    1
+                  ]
+                },
+                "exponents": "2,1,0,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    36,
+                    1
+                  ]
+                },
+                "exponents": "2,0,2,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    24,
+                    1
+                  ]
+                },
+                "exponents": "1,3,0,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "1,2,1,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -16,
+                    1
+                  ]
+                },
+                "exponents": "1,1,3,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -16,
+                    1
+                  ]
+                },
+                "exponents": "1,1,0,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "1,0,1,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    24,
+                    1
+                  ]
+                },
+                "exponents": "1,0,0,3,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -9,
+                    1
+                  ]
+                },
+                "exponents": "0,4,0,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "0,3,2,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    6,
+                    1
+                  ]
+                },
+                "exponents": "0,2,0,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    36,
+                    1
+                  ]
+                },
+                "exponents": "0,1,2,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "0,1,1,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -9,
+                    1
+                  ]
+                },
+                "exponents": "0,1,0,4,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -16,
+                    1
+                  ]
+                },
+                "exponents": "0,0,3,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "0,0,2,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    11,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,1,4"
+              }
+            ],
+            "degree": 5
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    326,
+                    1
+                  ]
+                },
+                "exponents": "6,0,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -150,
+                    1
+                  ]
+                },
+                "exponents": "5,0,1,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    150,
+                    1
+                  ]
+                },
+                "exponents": "5,0,0,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    150,
+                    1
+                  ]
+                },
+                "exponents": "4,2,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -300,
+                    1
+                  ]
+                },
+                "exponents": "4,1,0,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -450,
+                    1
+                  ]
+                },
+                "exponents": "4,0,2,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1095,
+                    1
+                  ]
+                },
+                "exponents": "4,0,1,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -960,
+                    1
+                  ]
+                },
+                "exponents": "4,0,0,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -300,
+                    1
+                  ]
+                },
+                "exponents": "4,0,0,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1050,
+                    1
+                  ]
+                },
+                "exponents": "3,2,1,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    885,
+                    1
+                  ]
+                },
+                "exponents": "3,2,0,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    2820,
+                    1
+                  ]
+                },
+                "exponents": "3,1,1,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1500,
+                    1
+                  ]
+                },
+                "exponents": "3,1,0,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    520,
+                    1
+                  ]
+                },
+                "exponents": "3,0,3,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    900,
+                    1
+                  ]
+                },
+                "exponents": "3,0,2,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -300,
+                    1
+                  ]
+                },
+                "exponents": "3,0,1,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -150,
+                    1
+                  ]
+                },
+                "exponents": "3,0,1,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    600,
+                    1
+                  ]
+                },
+                "exponents": "3,0,0,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -5,
+                    1
+                  ]
+                },
+                "exponents": "3,0,0,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -450,
+                    1
+                  ]
+                },
+                "exponents": "2,4,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -315,
+                    1
+                  ]
+                },
+                "exponents": "2,3,0,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1710,
+                    1
+                  ]
+                },
+                "exponents": "2,2,2,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -2250,
+                    1
+                  ]
+                },
+                "exponents": "2,2,1,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1350,
+                    1
+                  ]
+                },
+                "exponents": "2,2,0,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -450,
+                    1
+                  ]
+                },
+                "exponents": "2,2,0,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    900,
+                    1
+                  ]
+                },
+                "exponents": "2,1,2,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -900,
+                    1
+                  ]
+                },
+                "exponents": "2,1,1,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -900,
+                    1
+                  ]
+                },
+                "exponents": "2,1,0,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1845,
+                    1
+                  ]
+                },
+                "exponents": "2,1,0,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -600,
+                    1
+                  ]
+                },
+                "exponents": "2,0,4,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    600,
+                    1
+                  ]
+                },
+                "exponents": "2,0,3,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    900,
+                    1
+                  ]
+                },
+                "exponents": "2,0,2,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1890,
+                    1
+                  ]
+                },
+                "exponents": "2,0,2,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    630,
+                    1
+                  ]
+                },
+                "exponents": "2,0,1,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -150,
+                    1
+                  ]
+                },
+                "exponents": "2,0,1,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    990,
+                    1
+                  ]
+                },
+                "exponents": "2,0,0,4,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -450,
+                    1
+                  ]
+                },
+                "exponents": "2,0,0,2,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -300,
+                    1
+                  ]
+                },
+                "exponents": "2,0,0,0,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1305,
+                    1
+                  ]
+                },
+                "exponents": "1,4,1,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    450,
+                    1
+                  ]
+                },
+                "exponents": "1,4,0,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    900,
+                    1
+                  ]
+                },
+                "exponents": "1,3,1,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    900,
+                    1
+                  ]
+                },
+                "exponents": "1,3,0,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    600,
+                    1
+                  ]
+                },
+                "exponents": "1,2,3,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -900,
+                    1
+                  ]
+                },
+                "exponents": "1,2,2,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1350,
+                    1
+                  ]
+                },
+                "exponents": "1,2,1,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    630,
+                    1
+                  ]
+                },
+                "exponents": "1,2,1,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1755,
+                    1
+                  ]
+                },
+                "exponents": "1,2,0,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    600,
+                    1
+                  ]
+                },
+                "exponents": "1,2,0,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1200,
+                    1
+                  ]
+                },
+                "exponents": "1,1,3,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    360,
+                    1
+                  ]
+                },
+                "exponents": "1,1,2,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1980,
+                    1
+                  ]
+                },
+                "exponents": "1,1,1,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -900,
+                    1
+                  ]
+                },
+                "exponents": "1,1,1,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    900,
+                    1
+                  ]
+                },
+                "exponents": "1,1,0,3,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1500,
+                    1
+                  ]
+                },
+                "exponents": "1,1,0,1,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1320,
+                    1
+                  ]
+                },
+                "exponents": "1,0,4,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1560,
+                    1
+                  ]
+                },
+                "exponents": "1,0,3,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    600,
+                    1
+                  ]
+                },
+                "exponents": "1,0,3,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -900,
+                    1
+                  ]
+                },
+                "exponents": "1,0,2,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    900,
+                    1
+                  ]
+                },
+                "exponents": "1,0,2,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    450,
+                    1
+                  ]
+                },
+                "exponents": "1,0,1,4,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -2250,
+                    1
+                  ]
+                },
+                "exponents": "1,0,1,2,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1095,
+                    1
+                  ]
+                },
+                "exponents": "1,0,1,0,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    450,
+                    1
+                  ]
+                },
+                "exponents": "1,0,0,4,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    885,
+                    1
+                  ]
+                },
+                "exponents": "1,0,0,2,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    150,
+                    1
+                  ]
+                },
+                "exponents": "1,0,0,0,5"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -324,
+                    1
+                  ]
+                },
+                "exponents": "0,6,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -450,
+                    1
+                  ]
+                },
+                "exponents": "0,4,2,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    450,
+                    1
+                  ]
+                },
+                "exponents": "0,4,1,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    990,
+                    1
+                  ]
+                },
+                "exponents": "0,4,0,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -900,
+                    1
+                  ]
+                },
+                "exponents": "0,3,2,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1980,
+                    1
+                  ]
+                },
+                "exponents": "0,3,1,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -405,
+                    1
+                  ]
+                },
+                "exponents": "0,3,0,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -900,
+                    1
+                  ]
+                },
+                "exponents": "0,3,0,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    600,
+                    1
+                  ]
+                },
+                "exponents": "0,2,4,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1560,
+                    1
+                  ]
+                },
+                "exponents": "0,2,3,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1890,
+                    1
+                  ]
+                },
+                "exponents": "0,2,2,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    900,
+                    1
+                  ]
+                },
+                "exponents": "0,2,2,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1350,
+                    1
+                  ]
+                },
+                "exponents": "0,2,1,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -300,
+                    1
+                  ]
+                },
+                "exponents": "0,2,1,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1350,
+                    1
+                  ]
+                },
+                "exponents": "0,2,0,2,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -960,
+                    1
+                  ]
+                },
+                "exponents": "0,2,0,0,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1320,
+                    1
+                  ]
+                },
+                "exponents": "0,1,4,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1200,
+                    1
+                  ]
+                },
+                "exponents": "0,1,3,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -900,
+                    1
+                  ]
+                },
+                "exponents": "0,1,2,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    900,
+                    1
+                  ]
+                },
+                "exponents": "0,1,2,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    900,
+                    1
+                  ]
+                },
+                "exponents": "0,1,1,3,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    2820,
+                    1
+                  ]
+                },
+                "exponents": "0,1,1,1,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -315,
+                    1
+                  ]
+                },
+                "exponents": "0,1,0,3,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -300,
+                    1
+                  ]
+                },
+                "exponents": "0,1,0,1,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    176,
+                    1
+                  ]
+                },
+                "exponents": "0,0,6,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    600,
+                    1
+                  ]
+                },
+                "exponents": "0,0,4,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -600,
+                    1
+                  ]
+                },
+                "exponents": "0,0,4,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    600,
+                    1
+                  ]
+                },
+                "exponents": "0,0,3,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    520,
+                    1
+                  ]
+                },
+                "exponents": "0,0,3,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -450,
+                    1
+                  ]
+                },
+                "exponents": "0,0,2,4,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1710,
+                    1
+                  ]
+                },
+                "exponents": "0,0,2,2,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -450,
+                    1
+                  ]
+                },
+                "exponents": "0,0,2,0,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1305,
+                    1
+                  ]
+                },
+                "exponents": "0,0,1,4,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1050,
+                    1
+                  ]
+                },
+                "exponents": "0,0,1,2,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -150,
+                    1
+                  ]
+                },
+                "exponents": "0,0,1,0,5"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -324,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,6,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -450,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,4,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    150,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,2,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    326,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,0,6"
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    14,
+                    1
+                  ]
+                },
+                "exponents": "5,1,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -6,
+                    1
+                  ]
+                },
+                "exponents": "5,0,0,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    23,
+                    1
+                  ]
+                },
+                "exponents": "4,1,1,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    14,
+                    1
+                  ]
+                },
+                "exponents": "4,1,0,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -36,
+                    1
+                  ]
+                },
+                "exponents": "4,0,1,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    8,
+                    1
+                  ]
+                },
+                "exponents": "4,0,0,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -23,
+                    1
+                  ]
+                },
+                "exponents": "3,3,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -34,
+                    1
+                  ]
+                },
+                "exponents": "3,2,0,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "3,1,2,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -12,
+                    1
+                  ]
+                },
+                "exponents": "3,1,1,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -16,
+                    1
+                  ]
+                },
+                "exponents": "3,1,0,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    15,
+                    1
+                  ]
+                },
+                "exponents": "3,1,0,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -4,
+                    1
+                  ]
+                },
+                "exponents": "3,0,1,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -20,
+                    1
+                  ]
+                },
+                "exponents": "3,0,0,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -34,
+                    1
+                  ]
+                },
+                "exponents": "3,0,0,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    18,
+                    1
+                  ]
+                },
+                "exponents": "2,3,1,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -30,
+                    1
+                  ]
+                },
+                "exponents": "2,3,0,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -66,
+                    1
+                  ]
+                },
+                "exponents": "2,2,1,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -39,
+                    1
+                  ]
+                },
+                "exponents": "2,2,0,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    56,
+                    1
+                  ]
+                },
+                "exponents": "2,1,3,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -12,
+                    1
+                  ]
+                },
+                "exponents": "2,1,2,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    42,
+                    1
+                  ]
+                },
+                "exponents": "2,1,1,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    78,
+                    1
+                  ]
+                },
+                "exponents": "2,1,1,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    96,
+                    1
+                  ]
+                },
+                "exponents": "2,1,0,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -34,
+                    1
+                  ]
+                },
+                "exponents": "2,1,0,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -24,
+                    1
+                  ]
+                },
+                "exponents": "2,0,3,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "2,0,2,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    24,
+                    1
+                  ]
+                },
+                "exponents": "2,0,1,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    78,
+                    1
+                  ]
+                },
+                "exponents": "2,0,1,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -36,
+                    1
+                  ]
+                },
+                "exponents": "2,0,0,3,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    15,
+                    1
+                  ]
+                },
+                "exponents": "2,0,0,1,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "1,5,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    18,
+                    1
+                  ]
+                },
+                "exponents": "1,4,0,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -12,
+                    1
+                  ]
+                },
+                "exponents": "1,3,2,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    60,
+                    1
+                  ]
+                },
+                "exponents": "1,3,1,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    15,
+                    1
+                  ]
+                },
+                "exponents": "1,3,0,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -36,
+                    1
+                  ]
+                },
+                "exponents": "1,3,0,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -12,
+                    1
+                  ]
+                },
+                "exponents": "1,2,2,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "1,2,1,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -30,
+                    1
+                  ]
+                },
+                "exponents": "1,2,0,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    96,
+                    1
+                  ]
+                },
+                "exponents": "1,2,0,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    8,
+                    1
+                  ]
+                },
+                "exponents": "1,1,4,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -112,
+                    1
+                  ]
+                },
+                "exponents": "1,1,3,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -12,
+                    1
+                  ]
+                },
+                "exponents": "1,1,2,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "1,1,2,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "1,1,1,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -4,
+                    1
+                  ]
+                },
+                "exponents": "1,1,1,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    18,
+                    1
+                  ]
+                },
+                "exponents": "1,1,0,4,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -39,
+                    1
+                  ]
+                },
+                "exponents": "1,1,0,2,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    8,
+                    1
+                  ]
+                },
+                "exponents": "1,1,0,0,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -112,
+                    1
+                  ]
+                },
+                "exponents": "1,0,3,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -12,
+                    1
+                  ]
+                },
+                "exponents": "1,0,2,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    60,
+                    1
+                  ]
+                },
+                "exponents": "1,0,1,3,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -12,
+                    1
+                  ]
+                },
+                "exponents": "1,0,1,1,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -6,
+                    1
+                  ]
+                },
+                "exponents": "1,0,0,5,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -30,
+                    1
+                  ]
+                },
+                "exponents": "1,0,0,3,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    14,
+                    1
+                  ]
+                },
+                "exponents": "1,0,0,1,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "0,5,1,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -6,
+                    1
+                  ]
+                },
+                "exponents": "0,5,0,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -9,
+                    1
+                  ]
+                },
+                "exponents": "0,4,1,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    18,
+                    1
+                  ]
+                },
+                "exponents": "0,4,0,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -8,
+                    1
+                  ]
+                },
+                "exponents": "0,3,3,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -30,
+                    1
+                  ]
+                },
+                "exponents": "0,3,1,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    24,
+                    1
+                  ]
+                },
+                "exponents": "0,3,1,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -30,
+                    1
+                  ]
+                },
+                "exponents": "0,3,0,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -20,
+                    1
+                  ]
+                },
+                "exponents": "0,3,0,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    56,
+                    1
+                  ]
+                },
+                "exponents": "0,2,3,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -12,
+                    1
+                  ]
+                },
+                "exponents": "0,2,2,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -30,
+                    1
+                  ]
+                },
+                "exponents": "0,2,1,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    42,
+                    1
+                  ]
+                },
+                "exponents": "0,2,1,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    15,
+                    1
+                  ]
+                },
+                "exponents": "0,2,0,3,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -16,
+                    1
+                  ]
+                },
+                "exponents": "0,2,0,1,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    56,
+                    1
+                  ]
+                },
+                "exponents": "0,1,3,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -24,
+                    1
+                  ]
+                },
+                "exponents": "0,1,3,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -12,
+                    1
+                  ]
+                },
+                "exponents": "0,1,2,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -9,
+                    1
+                  ]
+                },
+                "exponents": "0,1,1,4,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -66,
+                    1
+                  ]
+                },
+                "exponents": "0,1,1,2,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -36,
+                    1
+                  ]
+                },
+                "exponents": "0,1,1,0,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    18,
+                    1
+                  ]
+                },
+                "exponents": "0,1,0,4,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -34,
+                    1
+                  ]
+                },
+                "exponents": "0,1,0,2,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -6,
+                    1
+                  ]
+                },
+                "exponents": "0,1,0,0,5"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    8,
+                    1
+                  ]
+                },
+                "exponents": "0,0,4,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -8,
+                    1
+                  ]
+                },
+                "exponents": "0,0,3,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    56,
+                    1
+                  ]
+                },
+                "exponents": "0,0,3,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -12,
+                    1
+                  ]
+                },
+                "exponents": "0,0,2,3,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "0,0,2,1,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "0,0,1,5,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    18,
+                    1
+                  ]
+                },
+                "exponents": "0,0,1,3,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    23,
+                    1
+                  ]
+                },
+                "exponents": "0,0,1,1,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    12,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,5,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -23,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,3,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    14,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,1,5"
+              }
+            ],
+            "degree": 6
+          },
+          {
+            "components": [
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    132,
+                    1
+                  ]
+                },
+                "exponents": "7,0,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    152,
+                    1
+                  ]
+                },
+                "exponents": "6,0,1,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    204,
+                    1
+                  ]
+                },
+                "exponents": "6,0,0,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -201,
+                    1
+                  ]
+                },
+                "exponents": "5,2,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -984,
+                    1
+                  ]
+                },
+                "exponents": "5,1,0,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -240,
+                    1
+                  ]
+                },
+                "exponents": "5,0,2,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -204,
+                    1
+                  ]
+                },
+                "exponents": "5,0,1,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    132,
+                    1
+                  ]
+                },
+                "exponents": "5,0,0,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    9,
+                    1
+                  ]
+                },
+                "exponents": "5,0,0,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    390,
+                    1
+                  ]
+                },
+                "exponents": "4,2,1,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    30,
+                    1
+                  ]
+                },
+                "exponents": "4,2,0,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -240,
+                    1
+                  ]
+                },
+                "exponents": "4,1,1,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -60,
+                    1
+                  ]
+                },
+                "exponents": "4,1,0,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    420,
+                    1
+                  ]
+                },
+                "exponents": "4,0,3,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -30,
+                    1
+                  ]
+                },
+                "exponents": "4,0,2,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -870,
+                    1
+                  ]
+                },
+                "exponents": "4,0,1,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -510,
+                    1
+                  ]
+                },
+                "exponents": "4,0,1,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -780,
+                    1
+                  ]
+                },
+                "exponents": "4,0,0,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -150,
+                    1
+                  ]
+                },
+                "exponents": "4,0,0,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    150,
+                    1
+                  ]
+                },
+                "exponents": "3,4,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -420,
+                    1
+                  ]
+                },
+                "exponents": "3,3,0,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1140,
+                    1
+                  ]
+                },
+                "exponents": "3,2,2,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1110,
+                    1
+                  ]
+                },
+                "exponents": "3,2,1,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -270,
+                    1
+                  ]
+                },
+                "exponents": "3,2,0,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    240,
+                    1
+                  ]
+                },
+                "exponents": "3,2,0,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1320,
+                    1
+                  ]
+                },
+                "exponents": "3,1,2,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    4440,
+                    1
+                  ]
+                },
+                "exponents": "3,1,1,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1200,
+                    1
+                  ]
+                },
+                "exponents": "3,1,0,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    420,
+                    1
+                  ]
+                },
+                "exponents": "3,1,0,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -200,
+                    1
+                  ]
+                },
+                "exponents": "3,0,4,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -120,
+                    1
+                  ]
+                },
+                "exponents": "3,0,3,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -480,
+                    1
+                  ]
+                },
+                "exponents": "3,0,2,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1380,
+                    1
+                  ]
+                },
+                "exponents": "3,0,2,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    480,
+                    1
+                  ]
+                },
+                "exponents": "3,0,1,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    610,
+                    1
+                  ]
+                },
+                "exponents": "3,0,1,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -660,
+                    1
+                  ]
+                },
+                "exponents": "3,0,0,4,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    150,
+                    1
+                  ]
+                },
+                "exponents": "3,0,0,2,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -150,
+                    1
+                  ]
+                },
+                "exponents": "3,0,0,0,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1170,
+                    1
+                  ]
+                },
+                "exponents": "2,4,1,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -495,
+                    1
+                  ]
+                },
+                "exponents": "2,4,0,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -990,
+                    1
+                  ]
+                },
+                "exponents": "2,3,1,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -180,
+                    1
+                  ]
+                },
+                "exponents": "2,3,0,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -120,
+                    1
+                  ]
+                },
+                "exponents": "2,2,3,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -900,
+                    1
+                  ]
+                },
+                "exponents": "2,2,2,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -3240,
+                    1
+                  ]
+                },
+                "exponents": "2,2,1,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1440,
+                    1
+                  ]
+                },
+                "exponents": "2,2,1,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    150,
+                    1
+                  ]
+                },
+                "exponents": "2,2,0,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -120,
+                    1
+                  ]
+                },
+                "exponents": "2,1,3,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -2520,
+                    1
+                  ]
+                },
+                "exponents": "2,1,2,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    360,
+                    1
+                  ]
+                },
+                "exponents": "2,1,1,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -2250,
+                    1
+                  ]
+                },
+                "exponents": "2,1,1,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -720,
+                    1
+                  ]
+                },
+                "exponents": "2,1,0,3,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    420,
+                    1
+                  ]
+                },
+                "exponents": "2,1,0,1,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    48,
+                    1
+                  ]
+                },
+                "exponents": "2,0,5,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -960,
+                    1
+                  ]
+                },
+                "exponents": "2,0,4,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -840,
+                    1
+                  ]
+                },
+                "exponents": "2,0,3,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1080,
+                    1
+                  ]
+                },
+                "exponents": "2,0,3,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1260,
+                    1
+                  ]
+                },
+                "exponents": "2,0,2,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1380,
+                    1
+                  ]
+                },
+                "exponents": "2,0,2,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    180,
+                    1
+                  ]
+                },
+                "exponents": "2,0,1,4,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1440,
+                    1
+                  ]
+                },
+                "exponents": "2,0,1,2,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -510,
+                    1
+                  ]
+                },
+                "exponents": "2,0,1,0,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    180,
+                    1
+                  ]
+                },
+                "exponents": "2,0,0,4,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    240,
+                    1
+                  ]
+                },
+                "exponents": "2,0,0,2,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    9,
+                    1
+                  ]
+                },
+                "exponents": "2,0,0,0,5"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    396,
+                    1
+                  ]
+                },
+                "exponents": "1,6,0,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    108,
+                    1
+                  ]
+                },
+                "exponents": "1,5,0,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    450,
+                    1
+                  ]
+                },
+                "exponents": "1,4,2,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -180,
+                    1
+                  ]
+                },
+                "exponents": "1,4,1,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -270,
+                    1
+                  ]
+                },
+                "exponents": "1,4,0,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    180,
+                    1
+                  ]
+                },
+                "exponents": "1,4,0,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    2520,
+                    1
+                  ]
+                },
+                "exponents": "1,3,2,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1800,
+                    1
+                  ]
+                },
+                "exponents": "1,3,1,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    180,
+                    1
+                  ]
+                },
+                "exponents": "1,3,0,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -720,
+                    1
+                  ]
+                },
+                "exponents": "1,3,0,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -960,
+                    1
+                  ]
+                },
+                "exponents": "1,2,4,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    120,
+                    1
+                  ]
+                },
+                "exponents": "1,2,3,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1620,
+                    1
+                  ]
+                },
+                "exponents": "1,2,2,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1260,
+                    1
+                  ]
+                },
+                "exponents": "1,2,2,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    4050,
+                    1
+                  ]
+                },
+                "exponents": "1,2,1,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    480,
+                    1
+                  ]
+                },
+                "exponents": "1,2,1,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    135,
+                    1
+                  ]
+                },
+                "exponents": "1,2,0,4,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -780,
+                    1
+                  ]
+                },
+                "exponents": "1,2,0,0,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1920,
+                    1
+                  ]
+                },
+                "exponents": "1,1,4,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -2400,
+                    1
+                  ]
+                },
+                "exponents": "1,1,3,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    360,
+                    1
+                  ]
+                },
+                "exponents": "1,1,2,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -2520,
+                    1
+                  ]
+                },
+                "exponents": "1,1,2,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1800,
+                    1
+                  ]
+                },
+                "exponents": "1,1,1,3,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    4440,
+                    1
+                  ]
+                },
+                "exponents": "1,1,1,1,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -216,
+                    1
+                  ]
+                },
+                "exponents": "1,1,0,5,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -180,
+                    1
+                  ]
+                },
+                "exponents": "1,1,0,3,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -60,
+                    1
+                  ]
+                },
+                "exponents": "1,1,0,1,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    672,
+                    1
+                  ]
+                },
+                "exponents": "1,0,5,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -600,
+                    1
+                  ]
+                },
+                "exponents": "1,0,4,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -960,
+                    1
+                  ]
+                },
+                "exponents": "1,0,4,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    120,
+                    1
+                  ]
+                },
+                "exponents": "1,0,3,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -120,
+                    1
+                  ]
+                },
+                "exponents": "1,0,3,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    720,
+                    1
+                  ]
+                },
+                "exponents": "1,0,2,4,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -900,
+                    1
+                  ]
+                },
+                "exponents": "1,0,2,2,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -30,
+                    1
+                  ]
+                },
+                "exponents": "1,0,2,0,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -180,
+                    1
+                  ]
+                },
+                "exponents": "1,0,1,4,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1110,
+                    1
+                  ]
+                },
+                "exponents": "1,0,1,2,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -204,
+                    1
+                  ]
+                },
+                "exponents": "1,0,1,0,5"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    396,
+                    1
+                  ]
+                },
+                "exponents": "1,0,0,6,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -495,
+                    1
+                  ]
+                },
+                "exponents": "1,0,0,4,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    30,
+                    1
+                  ]
+                },
+                "exponents": "1,0,0,2,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    204,
+                    1
+                  ]
+                },
+                "exponents": "1,0,0,0,6"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -198,
+                    1
+                  ]
+                },
+                "exponents": "0,6,1,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    396,
+                    1
+                  ]
+                },
+                "exponents": "0,6,0,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -216,
+                    1
+                  ]
+                },
+                "exponents": "0,5,1,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -216,
+                    1
+                  ]
+                },
+                "exponents": "0,5,0,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    420,
+                    1
+                  ]
+                },
+                "exponents": "0,4,3,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    720,
+                    1
+                  ]
+                },
+                "exponents": "0,4,2,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -270,
+                    1
+                  ]
+                },
+                "exponents": "0,4,1,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    180,
+                    1
+                  ]
+                },
+                "exponents": "0,4,1,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    135,
+                    1
+                  ]
+                },
+                "exponents": "0,4,0,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -660,
+                    1
+                  ]
+                },
+                "exponents": "0,4,0,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    120,
+                    1
+                  ]
+                },
+                "exponents": "0,3,3,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    360,
+                    1
+                  ]
+                },
+                "exponents": "0,3,2,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -90,
+                    1
+                  ]
+                },
+                "exponents": "0,3,1,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    360,
+                    1
+                  ]
+                },
+                "exponents": "0,3,1,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    180,
+                    1
+                  ]
+                },
+                "exponents": "0,3,0,3,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1200,
+                    1
+                  ]
+                },
+                "exponents": "0,3,0,1,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -48,
+                    1
+                  ]
+                },
+                "exponents": "0,2,5,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -600,
+                    1
+                  ]
+                },
+                "exponents": "0,2,4,0,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1080,
+                    1
+                  ]
+                },
+                "exponents": "0,2,3,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -840,
+                    1
+                  ]
+                },
+                "exponents": "0,2,3,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1620,
+                    1
+                  ]
+                },
+                "exponents": "0,2,2,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -480,
+                    1
+                  ]
+                },
+                "exponents": "0,2,2,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -270,
+                    1
+                  ]
+                },
+                "exponents": "0,2,1,4,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -3240,
+                    1
+                  ]
+                },
+                "exponents": "0,2,1,2,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -870,
+                    1
+                  ]
+                },
+                "exponents": "0,2,1,0,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -270,
+                    1
+                  ]
+                },
+                "exponents": "0,2,0,4,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -270,
+                    1
+                  ]
+                },
+                "exponents": "0,2,0,2,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    132,
+                    1
+                  ]
+                },
+                "exponents": "0,2,0,0,5"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    672,
+                    1
+                  ]
+                },
+                "exponents": "0,1,5,1,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1920,
+                    1
+                  ]
+                },
+                "exponents": "0,1,4,1,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    120,
+                    1
+                  ]
+                },
+                "exponents": "0,1,3,3,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -120,
+                    1
+                  ]
+                },
+                "exponents": "0,1,3,1,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    2520,
+                    1
+                  ]
+                },
+                "exponents": "0,1,2,3,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1320,
+                    1
+                  ]
+                },
+                "exponents": "0,1,2,1,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -216,
+                    1
+                  ]
+                },
+                "exponents": "0,1,1,5,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -990,
+                    1
+                  ]
+                },
+                "exponents": "0,1,1,3,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -240,
+                    1
+                  ]
+                },
+                "exponents": "0,1,1,1,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    108,
+                    1
+                  ]
+                },
+                "exponents": "0,1,0,5,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -420,
+                    1
+                  ]
+                },
+                "exponents": "0,1,0,3,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -984,
+                    1
+                  ]
+                },
+                "exponents": "0,1,0,1,5"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -64,
+                    1
+                  ]
+                },
+                "exponents": "0,0,7,0,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -48,
+                    1
+                  ]
+                },
+                "exponents": "0,0,5,2,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    48,
+                    1
+                  ]
+                },
+                "exponents": "0,0,5,0,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -960,
+                    1
+                  ]
+                },
+                "exponents": "0,0,4,2,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -200,
+                    1
+                  ]
+                },
+                "exponents": "0,0,4,0,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    420,
+                    1
+                  ]
+                },
+                "exponents": "0,0,3,4,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -120,
+                    1
+                  ]
+                },
+                "exponents": "0,0,3,2,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    420,
+                    1
+                  ]
+                },
+                "exponents": "0,0,3,0,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    450,
+                    1
+                  ]
+                },
+                "exponents": "0,0,2,4,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    1140,
+                    1
+                  ]
+                },
+                "exponents": "0,0,2,2,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -240,
+                    1
+                  ]
+                },
+                "exponents": "0,0,2,0,5"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -198,
+                    1
+                  ]
+                },
+                "exponents": "0,0,1,6,0"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -1170,
+                    1
+                  ]
+                },
+                "exponents": "0,0,1,4,2"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    390,
+                    1
+                  ]
+                },
+                "exponents": "0,0,1,2,4"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    152,
+                    1
+                  ]
+                },
+                "exponents": "0,0,1,0,6"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    396,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,6,1"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    150,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,4,3"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    -201,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,2,5"
+              },
+              {
+                "e": {
+                  "f": "q",
+                  "v": [
+                    132,
+                    1
+                  ]
+                },
+                "exponents": "0,0,0,0,7"
+              }
+            ],
+            "degree": 7
+          }
+        ],
+        "hilbert_series": {
+          "denominator": "rotation/I#/subduction_unitary/levels/3/symmetric/generating_function/denominator",
+          "numerator": "rotation/I#/subduction_unitary/levels/3/symmetric/generating_function/numerators/0/coefficients"
+        }
+      }
+    ],
     "multipoles": [
       {
         "J": 0,

@@ -1306,6 +1306,123 @@
           "description": "See CONVENTIONS.md section 37.6.",
           "type": "string"
         },
+        "corepresentations": {
+          "description": "See CONVENTIONS.md section 35.3.",
+          "items": {
+            "additionalProperties": false,
+            "description": "See CONVENTIONS.md section 35.3.",
+            "properties": {
+              "case": {
+                "description": "See CONVENTIONS.md section 35.3.",
+                "type": "string"
+              },
+              "corepresentation": {
+                "description": "See CONVENTIONS.md section 35.3.",
+                "type": "string"
+              },
+              "dim": {
+                "description": "See CONVENTIONS.md section 35.3.",
+                "type": "integer"
+              },
+              "generator_degrees": {
+                "description": "See CONVENTIONS.md section 35.3.",
+                "items": {
+                  "description": "See CONVENTIONS.md section 35.3.",
+                  "type": "integer"
+                },
+                "type": "array"
+              },
+              "hilbert_series": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 35.3.",
+                "properties": {
+                  "denominator": {
+                    "description": "See CONVENTIONS.md section 35.3.",
+                    "items": {
+                      "description": "See CONVENTIONS.md section 35.3.",
+                      "type": "integer"
+                    },
+                    "type": "array"
+                  },
+                  "numerator": {
+                    "description": "See CONVENTIONS.md section 35.3.",
+                    "items": {
+                      "description": "See CONVENTIONS.md section 35.3.",
+                      "type": "integer"
+                    },
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "denominator",
+                  "numerator"
+                ],
+                "type": "object"
+              },
+              "index": {
+                "description": "See CONVENTIONS.md section 35.3.",
+                "type": "string"
+              },
+              "instances": {
+                "description": "See CONVENTIONS.md section 35.3.",
+                "items": {
+                  "additionalProperties": false,
+                  "description": "See CONVENTIONS.md section 35.3.",
+                  "properties": {
+                    "J": {
+                      "description": "See CONVENTIONS.md section 35.3.",
+                      "type": "integer"
+                    },
+                    "dim": {
+                      "description": "See CONVENTIONS.md section 35.3.",
+                      "type": "integer"
+                    },
+                    "hilbert_series": {
+                      "additionalProperties": false,
+                      "description": "See CONVENTIONS.md section 35.3.",
+                      "properties": {
+                        "denominator": {
+                          "description": "See CONVENTIONS.md section 35.3.",
+                          "items": {
+                            "description": "See CONVENTIONS.md section 35.3.",
+                            "type": "integer"
+                          },
+                          "type": "array"
+                        },
+                        "numerator": {
+                          "description": "See CONVENTIONS.md section 35.3.",
+                          "items": {
+                            "description": "See CONVENTIONS.md section 35.3.",
+                            "type": "integer"
+                          },
+                          "type": "array"
+                        }
+                      },
+                      "required": [
+                        "denominator",
+                        "numerator"
+                      ],
+                      "type": "object"
+                    }
+                  },
+                  "required": [
+                    "J",
+                    "dim",
+                    "hilbert_series"
+                  ],
+                  "type": "object"
+                },
+                "type": "array"
+              }
+            },
+            "required": [
+              "case",
+              "corepresentation"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
         "every_rank": {
           "additionalProperties": {
             "description": "See CONVENTIONS.md section 37.6.",
@@ -1588,6 +1705,7 @@
       },
       "required": [
         "bases",
+        "corepresentations",
         "every_rank",
         "multipoles",
         "rings",

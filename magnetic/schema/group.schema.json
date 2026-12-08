@@ -785,6 +785,149 @@
           "description": "See CONVENTIONS.md section 35.1.",
           "type": "string"
         },
+        "corepresentations": {
+          "description": "See CONVENTIONS.md section 35.3.",
+          "items": {
+            "additionalProperties": false,
+            "description": "See CONVENTIONS.md section 35.3.",
+            "properties": {
+              "case": {
+                "description": "See CONVENTIONS.md section 35.3.",
+                "type": "string"
+              },
+              "complete": {
+                "description": "See CONVENTIONS.md section 35.3.",
+                "type": "boolean"
+              },
+              "conjugator": {
+                "description": "See CONVENTIONS.md section 35.3.",
+                "type": "string"
+              },
+              "corepresentation": {
+                "description": "See CONVENTIONS.md section 35.3.",
+                "type": "string"
+              },
+              "degree_cap": {
+                "description": "See CONVENTIONS.md section 35.3.",
+                "type": "integer"
+              },
+              "dim": {
+                "description": "See CONVENTIONS.md section 35.3.",
+                "type": "integer"
+              },
+              "generators": {
+                "description": "See CONVENTIONS.md section 35.3.",
+                "items": {
+                  "additionalProperties": false,
+                  "description": "See CONVENTIONS.md section 35.3.",
+                  "properties": {
+                    "components": {
+                      "description": "See CONVENTIONS.md section 35.3.",
+                      "items": {
+                        "additionalProperties": false,
+                        "description": "See CONVENTIONS.md section 35.3.",
+                        "properties": {
+                          "e": {
+                            "$ref": "#/$defs/exact",
+                            "description": "See CONVENTIONS.md section 35.3."
+                          },
+                          "exponents": {
+                            "description": "See CONVENTIONS.md section 35.3.",
+                            "type": "string"
+                          },
+                          "generator": {
+                            "description": "See CONVENTIONS.md section 35.3.",
+                            "type": "integer"
+                          },
+                          "q": {
+                            "description": "See CONVENTIONS.md section 35.3.",
+                            "items": {
+                              "description": "See CONVENTIONS.md section 35.3.",
+                              "type": "integer"
+                            },
+                            "type": "array"
+                          }
+                        },
+                        "required": [],
+                        "type": "object"
+                      },
+                      "type": "array"
+                    },
+                    "degree": {
+                      "description": "See CONVENTIONS.md section 35.3.",
+                      "type": "integer"
+                    },
+                    "factor": {
+                      "$ref": "#/$defs/exact",
+                      "description": "See CONVENTIONS.md section 35.3."
+                    }
+                  },
+                  "required": [
+                    "components",
+                    "degree"
+                  ],
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "hilbert_series": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 35.3.",
+                "properties": {
+                  "denominator": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "items": {
+                          "description": "See CONVENTIONS.md section 35.3.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      }
+                    ],
+                    "description": "See CONVENTIONS.md section 35.3."
+                  },
+                  "numerator": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "items": {
+                          "description": "See CONVENTIONS.md section 35.3.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      }
+                    ],
+                    "description": "See CONVENTIONS.md section 35.3."
+                  }
+                },
+                "required": [
+                  "denominator",
+                  "numerator"
+                ],
+                "type": "object"
+              },
+              "ring": {
+                "description": "See CONVENTIONS.md section 35.3.",
+                "type": "string"
+              }
+            },
+            "required": [
+              "case",
+              "complete",
+              "corepresentation",
+              "dim",
+              "generators",
+              "hilbert_series"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
         "multipoles": {
           "description": "See CONVENTIONS.md section 35.1.",
           "items": {
@@ -1080,6 +1223,7 @@
       },
       "required": [
         "bases",
+        "corepresentations",
         "multipoles",
         "rings",
         "two_vectors",

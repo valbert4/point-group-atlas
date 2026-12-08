@@ -4498,6 +4498,65 @@ o3md = {
         'symmetry_number': 'rotation/D9h#/group/symmetry_number'
     },
     'invariants': {
+        'binary': {
+            'generators': [
+                {'components': [{'e': Rational(1,1), 'generator': 1}], 'degree': 4},
+                {'components': [{'e': Rational(1,1), 'generator': 2}], 'degree': 36},
+                {'components': [{'e': Rational(1,1), 'generator': 3}], 'degree': 38}
+            ],
+            'real_form': 'split',
+            'relation': {
+                'degree': 76,
+                'terms': [
+                    {'exponents': [0, 0, 2], 'value': Rational(1,1)},
+                    {'exponents': [1, 2, 0], 'value': Rational(-1,1)},
+                    {'exponents': [19, 0, 0], 'value': Rational(4,1)}
+                ]
+            },
+            'ring': 'double/2D9h#/invariants/binary',
+            'semi_invariants': [
+                {
+                    'case': 'a',
+                    'generators': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'generator': 1}],
+                            'degree': 2
+                        },
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'generator': 2}],
+                            'degree': 36
+                        }
+                    ],
+                    'irrep': 'A2p',
+                    'module': 'double/2D9h#/invariants/binary/semi_invariants/0'
+                },
+                {
+                    'case': 'a',
+                    'generators': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'generator': 1}],
+                            'degree': 18
+                        },
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'generator': 2}],
+                            'degree': 20
+                        }
+                    ],
+                    'irrep': 'A1pp',
+                    'module': 'double/2D9h#/invariants/binary/semi_invariants/1'
+                },
+                {
+                    'case': 'a',
+                    'generators': [
+                        {'components': [{'e': Rational(1,1), 'generator': 1}], 'degree': 18},
+                        {'components': [{'e': Rational(1,1), 'generator': 2}], 'degree': 20}
+                    ],
+                    'irrep': 'A2pp',
+                    'module': 'double/2D9h#/invariants/binary/semi_invariants/2'
+                }
+            ]
+        },
+        'molien': 'double/2D9h#/invariants/molien',
         'two_vectors': 'magnetic/D9h-1p#/invariants/two_vectors',
         'vector_pairs': 'magnetic/D9h-1p#/invariants/vector_pairs'
     },
@@ -4878,6 +4937,7 @@ o3md = {
         ]
     },
     'schema': 'point-group-atlas/magnetic-double/group/1',
+    'spin_orbitals': 'double/2D9h#/spin_orbitals',
     'subduction_corepresentations': {
         'g': [
             {'E11h': 0, 'E13h': 0, 'E15h': 0, 'E17h': 0, 'E1h': 1, 'E3h': 0, 'E5h': 0, 'E7h': 0, 'E9h': 0},

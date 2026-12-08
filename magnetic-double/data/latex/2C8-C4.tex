@@ -145,6 +145,7 @@
 \newcommand{\hmname}[1]{#1}
 \newcommand{\orbname}[1]{#1}
 \newcommand{\ptag}[1]{\mathrm{#1}}
+\newcommand{\orbital}[1]{\mathrm{#1}}
 \newcommand{\dirprod}{\times}
 \newcommand{\sdprod}{\rtimes}
 \newcommand{\nconj}[1]{{\scriptsize$\times#1$}}
@@ -497,4 +498,63 @@ $\irrJp{\nicefrac{3}{2}}{+1}$ & 6 & 3 & E0,1,2~ET0,1,2~MT0,1,2~M0,1,2 & 0 & 0\\
 \bottomrule\end{longtable}}
 Every spinor level of $\grp{2C_{8}}(\grp{C_{4}})$ has dimension at least 2, and the couplings of a level through the identity are the multipoles of \href{../../../magnetic/data/pdf/C8-C4.pdf}{$\grp{C_{8}}(\grp{C_{4}})$} (the section Multipoles of its document).
 The invariants of $\grp{2C_{8}}(\grp{C_{4}})$ in two vectors of each pair of kinds are those of \href{../../../magnetic/data/pdf/C8-C4.pdf}{$\grp{C_{8}}(\grp{C_{4}})$}, in the section Invariants of its document (\texttt{two\symbol{95}vectors}, \texttt{vector\symbol{95}pairs}).
+\needspace{103pt}
+\section{Spin--orbitals}\label{s:spin_orbitals}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.25.4}{25.4} and \href{../../CONVENTIONS.pdf\#conv.45.3}{45.3}.
+\leavevmode\label{n:index.orbital.l}The states of an electron of orbital angular momentum $l$ and spin $\nicefrac{1}{2}$ are each given up to a positive factor. \label{n:local.spinor.uv}\label{n:local.function.f}They are written in the functions $f$ of the $\orbital{s}$, $\orbital{p}$ and $\orbital{d}$ shells of \href{../../../rotation/data/pdf/C8.pdf}{$\grp{C_{8}}$} times the spin kets $u = \jm{1/2}{1/2}$ and $v = \jm{1/2}{-1/2}$, as in the section Spin--orbitals of the document of \href{../../../double/data/pdf/2C8.pdf}{$\grp{2C_{8}}$}. The record also holds the $\orbital{f}$ shell (\texttt{spin\symbol{95}orbitals}). An orbital level is that of an irrep $\Gamma$ of \href{../../../rotation/data/pdf/C8.pdf}{$\grp{C_{8}}$} over $\mathbb{R}$, a complex pair named by both its irreps. With the spin, it splits into the spinor corepresentations of $\grp{2C_{8}}(\grp{C_{4}})$. \label{n:head.state}Under the heading of its shell, a row gives $\Gamma$, the corepresentation, its copy index $\mult$, its partner $\intx$ and the state. The copies are those of \href{../../../double/data/pdf/2C8.pdf}{$\grp{2C_{8}}$}, grouped by time reversal and multiplied by the splitting matrices of section~\ref{s:subduction}, each in the phase form. The representative acts on them by the matrices of section~\ref{s:corep_matrices}, as on the bases (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.45.3}{45.3}).
+{\small\begin{longtable}{@{}llrrl@{}}\toprule
+$\Gamma$ & corep & $\mult$ & $\intx$ & state\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+\multicolumn{5}{@{}l@{}}{$\orbital{s}$ shell}\\*
+$\irr{a}$ & $\conjpair{1}\irr{e}_{1/2}\,\conjpair{2}\irr{e}_{1/2}$ & 1 & 1 & $\orbital{s}u$\\*
+ & $\conjpair{1}\irr{e}_{1/2}\,\conjpair{2}\irr{e}_{1/2}$ & 1 & 2 & $\rootunity{16}\,\orbital{s}v$\\
+\multicolumn{5}{@{}l@{}}{$\orbital{p}$ shell}\\*
+$\irr{a}$ & $\conjpair{1}\irr{e}_{1/2}\,\conjpair{2}\irr{e}_{1/2}$ & 1 & 1 & $\orbital{p}_{z}u$\\*
+ & $\conjpair{1}\irr{e}_{1/2}\,\conjpair{2}\irr{e}_{1/2}$ & 1 & 2 & $\rootunity{16}\,\orbital{p}_{z}v$\\
+$\conjpair{1}\irr{e}_{1}\,\conjpair{2}\irr{e}_{1}$ & $\conjpair{1}\irr{e}_{1/2}\,\conjpair{2}\irr{e}_{1/2}$ & 1 & 1 & $\left(\orbital{p}_{x} + \iunit{}\,\orbital{p}_{y}\right)v$\\*
+ & $\conjpair{1}\irr{e}_{1/2}\,\conjpair{2}\irr{e}_{1/2}$ & 1 & 2 & $-\rootunity{16}\left(\orbital{p}_{x} - \iunit{}\,\orbital{p}_{y}\right)u$\\*
+ & $\conjpair{1}\irr{e}_{3/2}\,\conjpair{2}\irr{e}_{3/2}$ & 1 & 1 & $\left(\orbital{p}_{x} + \iunit{}\,\orbital{p}_{y}\right)u$\\*
+ & $\conjpair{1}\irr{e}_{3/2}\,\conjpair{2}\irr{e}_{3/2}$ & 1 & 2 & $\rootunity{16}^{3}\left(\orbital{p}_{x} - \iunit{}\,\orbital{p}_{y}\right)v$\\
+\multicolumn{5}{@{}l@{}}{$\orbital{d}$ shell}\\*
+$\irr{a}$ & $\conjpair{1}\irr{e}_{1/2}\,\conjpair{2}\irr{e}_{1/2}$ & 1 & 1 & $\orbital{d}_{z^2}u$\\*
+ & $\conjpair{1}\irr{e}_{1/2}\,\conjpair{2}\irr{e}_{1/2}$ & 1 & 2 & $\rootunity{16}\,\orbital{d}_{z^2}v$\\
+$\conjpair{1}\irr{e}_{1}\,\conjpair{2}\irr{e}_{1}$ & $\conjpair{1}\irr{e}_{1/2}\,\conjpair{2}\irr{e}_{1/2}$ & 1 & 1 & $\left(\orbital{d}_{yz} - \iunit{}\,\orbital{d}_{zx}\right)v$\\*
+ & $\conjpair{1}\irr{e}_{1/2}\,\conjpair{2}\irr{e}_{1/2}$ & 1 & 2 & $-\rootunity{16}\left(\orbital{d}_{yz} + \iunit{}\,\orbital{d}_{zx}\right)u$\\*
+ & $\conjpair{1}\irr{e}_{3/2}\,\conjpair{2}\irr{e}_{3/2}$ & 1 & 1 & $\left(\orbital{d}_{yz} - \iunit{}\,\orbital{d}_{zx}\right)u$\\*
+ & $\conjpair{1}\irr{e}_{3/2}\,\conjpair{2}\irr{e}_{3/2}$ & 1 & 2 & $\rootunity{16}^{3}\left(\orbital{d}_{yz} + \iunit{}\,\orbital{d}_{zx}\right)v$\\
+$\conjpair{1}\irr{e}_{2}\,\conjpair{2}\irr{e}_{2}$ & $\conjpair{1}\irr{e}_{3/2}\,\conjpair{2}\irr{e}_{3/2}$ & 1 & 1 & $\left(\orbital{d}_{x^2-y^2} + 2\iunit{}\,\orbital{d}_{xy}\right)v$\\*
+ & $\conjpair{1}\irr{e}_{3/2}\,\conjpair{2}\irr{e}_{3/2}$ & 1 & 2 & $-\rootunity{16}^{3}\left(\orbital{d}_{x^2-y^2} - 2\iunit{}\,\orbital{d}_{xy}\right)u$\\*
+ & $\conjpair{1}\irr{e}_{3/2}\,\conjpair{2}\irr{e}_{3/2}$ & 2 & 1 & $\left(\orbital{d}_{x^2-y^2} - 2\iunit{}\,\orbital{d}_{xy}\right)v$\\*
+ & $\conjpair{1}\irr{e}_{3/2}\,\conjpair{2}\irr{e}_{3/2}$ & 2 & 2 & $\rootunity{16}^{3}\left(\orbital{d}_{x^2-y^2} + 2\iunit{}\,\orbital{d}_{xy}\right)u$\\
+\bottomrule\end{longtable}}
+\needspace{103pt}
+\section{Invariant polynomials}\label{s:invariants}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.26.4}{26.4} and \href{../../CONVENTIONS.pdf\#conv.45.4}{45.4}.
+\leavevmode\label{n:local.binary.form}A binary form $f$ in the spin kets $u = \jm{1/2}{1/2}$ and $v = \jm{1/2}{-1/2}$ is invariant when every element of $\grp{2C_{8}}(\grp{C_{4}})$ leaves it unchanged. A unitary element acts as in volume II at the parity $+1$, and an antiunitary one as its label followed by time reversal, which takes $f(u, v)$ to the conjugate of $f$ at $(v, -u)$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.45.4}{45.4}).
+\leavevmode\label{n:local.binary.real}\label{n:head.degree}\label{n:head.form}The invariant forms of \href{../../../double/data/pdf/2C4.pdf}{$\grp{2C_{4}}$}, the functions on the singularity of type A\textsubscript{7}, are the polynomials in its generators $f_1$, $f_2$, $f_3$ (the section Invariant polynomials of its document). The antiunitary elements act on them as one antilinear map of square 1. The forms that this map fixes are the polynomials with real coefficients in the generators $\mathnormal{g}_{1}$, $\mathnormal{g}_{2}$, $\mathnormal{g}_{3}$ of the table, a real form of the same series.
+{\small\begin{longtable}{@{}lrl@{}}\toprule
+& degree & form\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\mathnormal{g}_{1}$ & 2 & $\iunit{}\,f_{1}$\\*
+$\mathnormal{g}_{2}$ & 8 & $f_{2} - f_{3}$\\*
+$\mathnormal{g}_{3}$ & 8 & $\iunit{}\left(f_{2} + f_{3}\right)$\\
+\bottomrule\end{longtable}}
+The generators satisfy one relation, of degree 16, with real coefficients:
+\begin{equation}\label{e:relation-real}4\mathnormal{g}_{1}^{8} + \mathnormal{g}_{2}^{2} + \mathnormal{g}_{3}^{2} = 0.\end{equation}
+The real form of the quotient is pointless: no antiunitary element squares to $\elt{E}$, so the magnetic group contains no $2'$ and no $m'$, and the only real point of the quotient of the plane by the image on $u$, $v$ is the origin (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.45.4}{45.4}).
+\leavevmode\label{n:function.character.plain}\label{n:head.generators}A form with $\elt{x} f = \chi(\elt{x}) f$ for a one-dimensional irrep $\chi$ of $\grp{2C_{4}}$ is a semi-invariant of $\chi$, and the semi-invariants of $\chi$ are those of the document of \href{../../../double/data/pdf/2C4.pdf}{$\grp{2C_{4}}$}. The antiunitary elements act on them by the case of $\chi$. In case (a) they fix a real form, whose generators the table gives. In case (b) the forms come in pairs of a form and its image, and the table gives the first form of each pair. In case (c) they take the semi-invariants of $\chi$ onto those of its partner.
+{\small\begin{longtable}{@{}lll@{}}\toprule
+$\chi$ & case & generators\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irr{b}$ & (b) & $v^{4}$\\*
+$\conjpair{1}\irr{e}$ & (c) & the images of those of $\conjpair{2}\irr{e}$\\*
+$\conjpair{2}\irr{e}$ & (c) & the images of those of $\conjpair{1}\irr{e}$\\*
+$\conjpair{1}\irr{e}_{1/2}$ & (c) & the images of those of $\conjpair{2}\irr{e}_{1/2}$\\*
+$\conjpair{2}\irr{e}_{1/2}$ & (c) & the images of those of $\conjpair{1}\irr{e}_{1/2}$\\*
+$\conjpair{1}\irr{e}_{3/2}$ & (c) & the images of those of $\conjpair{2}\irr{e}_{3/2}$\\*
+$\conjpair{2}\irr{e}_{3/2}$ & (c) & the images of those of $\conjpair{1}\irr{e}_{3/2}$\\
+\bottomrule\end{longtable}}
+\needspace{58pt}
+\paragraph{Molien series.}
+\leavevmode\label{n:function.hilbert}A spinor corepresentation $V$ of $\grp{2C_{8}}(\grp{C_{4}})$ of case (a) has the Molien series $H_V(t)$ of its irrep, in the section Invariant polynomials of the document of \href{../../../double/data/pdf/2C4.pdf}{$\grp{2C_{4}}$}. The levels $\conjpair{1}\irr{e}_{1/2}\,\conjpair{2}\irr{e}_{1/2}$ and $\conjpair{1}\irr{e}_{3/2}\,\conjpair{2}\irr{e}_{3/2}$ are levels of $\grp{2C_{4}}$, with the series of that document.
 \end{document}

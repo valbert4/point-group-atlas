@@ -2877,6 +2877,34 @@
     "symmetry_number": "rotation/Cinfh#/group/symmetry_number"
   },
   "invariants": {
+    "binary": {
+      "generators": [
+        {
+          "components": [
+            {
+              "e": {
+                "M": 4,
+                "c": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "f": "cyc"
+              },
+              "generator": 1
+            }
+          ],
+          "degree": 2
+        }
+      ],
+      "ring": "double/2Cinfh#/invariants/binary"
+    },
+    "molien": "double/2Cinfh#/invariants/molien",
     "two_vectors": "magnetic/Cinfh-1p#/invariants/two_vectors",
     "vector_pairs": "magnetic/Cinfh-1p#/invariants/vector_pairs"
   },
@@ -4331,6 +4359,7 @@
     }
   },
   "schema": "point-group-atlas/magnetic-double/group-continuous/1",
+  "spin_orbitals": "double/2Cinfh#/spin_orbitals",
   "subduction_corepresentations": {
     "g": [
       [

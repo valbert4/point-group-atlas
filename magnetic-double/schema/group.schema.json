@@ -580,6 +580,479 @@
       "additionalProperties": false,
       "description": "See CONVENTIONS.md section 40.4.",
       "properties": {
+        "binary": {
+          "additionalProperties": false,
+          "description": "See CONVENTIONS.md section 45.4.",
+          "properties": {
+            "generators": {
+              "description": "See CONVENTIONS.md section 45.4.",
+              "items": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 45.4.",
+                "properties": {
+                  "components": {
+                    "description": "See CONVENTIONS.md section 45.4.",
+                    "items": {
+                      "additionalProperties": false,
+                      "description": "See CONVENTIONS.md section 45.4.",
+                      "properties": {
+                        "e": {
+                          "$ref": "#/$defs/exact",
+                          "description": "See CONVENTIONS.md section 45.4."
+                        },
+                        "generator": {
+                          "description": "See CONVENTIONS.md section 45.4.",
+                          "type": "integer"
+                        },
+                        "q": {
+                          "description": "See CONVENTIONS.md section 45.4.",
+                          "items": {
+                            "description": "See CONVENTIONS.md section 45.4.",
+                            "type": "integer"
+                          },
+                          "type": "array"
+                        }
+                      },
+                      "required": [
+                        "generator"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "degree": {
+                    "description": "See CONVENTIONS.md section 45.4.",
+                    "type": "integer"
+                  },
+                  "factor": {
+                    "$ref": "#/$defs/exact",
+                    "description": "See CONVENTIONS.md section 45.4."
+                  }
+                },
+                "required": [
+                  "components",
+                  "degree"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "real_form": {
+              "description": "See CONVENTIONS.md section 45.4.",
+              "type": "string"
+            },
+            "relation": {
+              "additionalProperties": false,
+              "description": "See CONVENTIONS.md section 45.4.",
+              "properties": {
+                "degree": {
+                  "description": "See CONVENTIONS.md section 45.4.",
+                  "type": "integer"
+                },
+                "terms": {
+                  "description": "See CONVENTIONS.md section 45.4.",
+                  "items": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 45.4.",
+                    "properties": {
+                      "exponents": {
+                        "description": "See CONVENTIONS.md section 45.4.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 45.4.",
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      },
+                      "value": {
+                        "$ref": "#/$defs/exact",
+                        "description": "See CONVENTIONS.md section 45.4."
+                      }
+                    },
+                    "required": [
+                      "exponents",
+                      "value"
+                    ],
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              },
+              "required": [
+                "degree",
+                "terms"
+              ],
+              "type": "object"
+            },
+            "ring": {
+              "description": "See CONVENTIONS.md section 45.4.",
+              "type": "string"
+            },
+            "semi_invariants": {
+              "description": "See CONVENTIONS.md section 45.4.",
+              "items": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 45.4.",
+                "properties": {
+                  "case": {
+                    "description": "See CONVENTIONS.md section 45.4.",
+                    "type": "string"
+                  },
+                  "generators": {
+                    "description": "See CONVENTIONS.md section 45.4.",
+                    "items": {
+                      "additionalProperties": false,
+                      "description": "See CONVENTIONS.md section 45.4.",
+                      "properties": {
+                        "components": {
+                          "description": "See CONVENTIONS.md section 45.4.",
+                          "items": {
+                            "additionalProperties": false,
+                            "description": "See CONVENTIONS.md section 45.4.",
+                            "properties": {
+                              "e": {
+                                "$ref": "#/$defs/exact",
+                                "description": "See CONVENTIONS.md section 45.4."
+                              },
+                              "generator": {
+                                "description": "See CONVENTIONS.md section 45.4.",
+                                "type": "integer"
+                              },
+                              "q": {
+                                "description": "See CONVENTIONS.md section 45.4.",
+                                "items": {
+                                  "description": "See CONVENTIONS.md section 45.4.",
+                                  "type": "integer"
+                                },
+                                "type": "array"
+                              }
+                            },
+                            "required": [
+                              "generator"
+                            ],
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "degree": {
+                          "description": "See CONVENTIONS.md section 45.4.",
+                          "type": "integer"
+                        },
+                        "factor": {
+                          "$ref": "#/$defs/exact",
+                          "description": "See CONVENTIONS.md section 45.4."
+                        }
+                      },
+                      "required": [
+                        "components",
+                        "degree"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "irrep": {
+                    "description": "See CONVENTIONS.md section 45.4.",
+                    "type": "string"
+                  },
+                  "module": {
+                    "description": "See CONVENTIONS.md section 45.4.",
+                    "type": "string"
+                  },
+                  "pairs": {
+                    "description": "See CONVENTIONS.md section 45.4.",
+                    "items": {
+                      "additionalProperties": false,
+                      "description": "See CONVENTIONS.md section 45.4.",
+                      "properties": {
+                        "components": {
+                          "description": "See CONVENTIONS.md section 45.4.",
+                          "items": {
+                            "additionalProperties": false,
+                            "description": "See CONVENTIONS.md section 45.4.",
+                            "properties": {
+                              "e": {
+                                "$ref": "#/$defs/exact",
+                                "description": "See CONVENTIONS.md section 45.4."
+                              },
+                              "generator": {
+                                "description": "See CONVENTIONS.md section 45.4.",
+                                "type": "integer"
+                              }
+                            },
+                            "required": [
+                              "e",
+                              "generator"
+                            ],
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "degree": {
+                          "description": "See CONVENTIONS.md section 45.4.",
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "components",
+                        "degree"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "partner": {
+                    "description": "See CONVENTIONS.md section 45.4.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "case",
+                  "irrep",
+                  "module"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "generators",
+            "real_form",
+            "relation",
+            "ring",
+            "semi_invariants"
+          ],
+          "type": "object"
+        },
+        "higher": {
+          "description": "See CONVENTIONS.md section 45.4.",
+          "items": {
+            "additionalProperties": false,
+            "description": "See CONVENTIONS.md section 45.4.",
+            "properties": {
+              "case": {
+                "description": "See CONVENTIONS.md section 45.4.",
+                "type": "string"
+              },
+              "corepresentation": {
+                "description": "See CONVENTIONS.md section 45.4.",
+                "type": "string"
+              },
+              "dim": {
+                "description": "See CONVENTIONS.md section 45.4.",
+                "type": "integer"
+              },
+              "generators": {
+                "description": "See CONVENTIONS.md section 45.4.",
+                "items": {
+                  "additionalProperties": false,
+                  "description": "See CONVENTIONS.md section 45.4.",
+                  "properties": {
+                    "components": {
+                      "description": "See CONVENTIONS.md section 45.4.",
+                      "items": {
+                        "additionalProperties": false,
+                        "description": "See CONVENTIONS.md section 45.4.",
+                        "properties": {
+                          "e": {
+                            "$ref": "#/$defs/exact",
+                            "description": "See CONVENTIONS.md section 45.4."
+                          },
+                          "generator": {
+                            "description": "See CONVENTIONS.md section 45.4.",
+                            "type": "integer"
+                          }
+                        },
+                        "required": [
+                          "e",
+                          "generator"
+                        ],
+                        "type": "object"
+                      },
+                      "type": "array"
+                    },
+                    "degree": {
+                      "description": "See CONVENTIONS.md section 45.4.",
+                      "type": "integer"
+                    }
+                  },
+                  "required": [
+                    "components",
+                    "degree"
+                  ],
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "members": {
+                "description": "See CONVENTIONS.md section 45.4.",
+                "items": {
+                  "description": "See CONVENTIONS.md section 45.4.",
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "ring": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "additionalProperties": false,
+                    "properties": {
+                      "complete": {
+                        "description": "See CONVENTIONS.md section 45.4.",
+                        "type": "boolean"
+                      },
+                      "degree_cap": {
+                        "description": "See CONVENTIONS.md section 45.4.",
+                        "type": "integer"
+                      },
+                      "generators": {
+                        "description": "See CONVENTIONS.md section 45.4.",
+                        "items": {
+                          "additionalProperties": false,
+                          "description": "See CONVENTIONS.md section 45.4.",
+                          "properties": {
+                            "degree": {
+                              "description": "See CONVENTIONS.md section 45.4.",
+                              "type": "integer"
+                            },
+                            "poly": {
+                              "additionalProperties": {
+                                "$ref": "#/$defs/exact",
+                                "description": "See CONVENTIONS.md section 45.4."
+                              },
+                              "description": "See CONVENTIONS.md section 45.4.",
+                              "type": "object"
+                            }
+                          },
+                          "required": [
+                            "degree",
+                            "poly"
+                          ],
+                          "type": "object"
+                        },
+                        "type": "array"
+                      },
+                      "primary": {
+                        "additionalProperties": false,
+                        "description": "See CONVENTIONS.md section 45.4.",
+                        "properties": {
+                          "degrees": {
+                            "description": "See CONVENTIONS.md section 45.4.",
+                            "items": {
+                              "description": "See CONVENTIONS.md section 45.4.",
+                              "type": "integer"
+                            },
+                            "type": "array"
+                          },
+                          "generators": {
+                            "description": "See CONVENTIONS.md section 45.4.",
+                            "items": {
+                              "description": "See CONVENTIONS.md section 45.4.",
+                              "type": "integer"
+                            },
+                            "type": "array"
+                          }
+                        },
+                        "required": [
+                          "degrees",
+                          "generators"
+                        ],
+                        "type": "object"
+                      }
+                    },
+                    "required": [
+                      "complete",
+                      "degree_cap",
+                      "generators",
+                      "primary"
+                    ],
+                    "type": "object"
+                  }
+                ],
+                "description": "See CONVENTIONS.md section 45.4."
+              },
+              "same_as": {
+                "description": "See CONVENTIONS.md section 45.4.",
+                "type": "string"
+              }
+            },
+            "required": [
+              "case",
+              "corepresentation",
+              "dim",
+              "generators"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "molien": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "irreps": {
+                  "description": "See CONVENTIONS.md section 45.4.",
+                  "type": "string"
+                },
+                "levels": {
+                  "description": "See CONVENTIONS.md section 45.4.",
+                  "items": {
+                    "additionalProperties": false,
+                    "description": "See CONVENTIONS.md section 45.4.",
+                    "properties": {
+                      "case": {
+                        "description": "See CONVENTIONS.md section 45.4.",
+                        "type": "string"
+                      },
+                      "corepresentation": {
+                        "description": "See CONVENTIONS.md section 45.4.",
+                        "type": "string"
+                      },
+                      "dim": {
+                        "description": "See CONVENTIONS.md section 45.4.",
+                        "type": "integer"
+                      },
+                      "hilbert_series": {
+                        "description": "See CONVENTIONS.md section 45.4.",
+                        "type": "string"
+                      },
+                      "members": {
+                        "description": "See CONVENTIONS.md section 45.4.",
+                        "items": {
+                          "description": "See CONVENTIONS.md section 45.4.",
+                          "type": "string"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "required": [
+                      "case",
+                      "corepresentation",
+                      "dim",
+                      "hilbert_series",
+                      "members"
+                    ],
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              },
+              "required": [
+                "irreps",
+                "levels"
+              ],
+              "type": "object"
+            }
+          ],
+          "description": "See CONVENTIONS.md section 45.4."
+        },
         "two_vectors": {
           "description": "See CONVENTIONS.md section 40.4.",
           "type": "string"
@@ -590,6 +1063,8 @@
         }
       },
       "required": [
+        "binary",
+        "molien",
         "two_vectors",
         "vector_pairs"
       ],
@@ -1121,6 +1596,196 @@
         "type": "object"
       },
       "type": "array"
+    },
+    "spin_orbitals": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "form": {
+              "description": "See CONVENTIONS.md section 45.3.",
+              "type": "string"
+            },
+            "from": {
+              "description": "See CONVENTIONS.md section 45.3.",
+              "type": "string"
+            },
+            "shells": {
+              "description": "See CONVENTIONS.md section 45.3.",
+              "items": {
+                "additionalProperties": false,
+                "description": "See CONVENTIONS.md section 45.3.",
+                "properties": {
+                  "functions": {
+                    "description": "See CONVENTIONS.md section 45.3.",
+                    "items": {
+                      "description": "See CONVENTIONS.md section 45.3.",
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "l": {
+                    "description": "See CONVENTIONS.md section 45.3.",
+                    "type": "integer"
+                  },
+                  "levels": {
+                    "description": "See CONVENTIONS.md section 45.3.",
+                    "items": {
+                      "additionalProperties": false,
+                      "description": "See CONVENTIONS.md section 45.3.",
+                      "properties": {
+                        "copies": {
+                          "description": "See CONVENTIONS.md section 45.3.",
+                          "items": {
+                            "additionalProperties": false,
+                            "description": "See CONVENTIONS.md section 45.3.",
+                            "properties": {
+                              "corepresentation": {
+                                "description": "See CONVENTIONS.md section 45.3.",
+                                "type": "string"
+                              },
+                              "dim": {
+                                "description": "See CONVENTIONS.md section 45.3.",
+                                "type": "integer"
+                              },
+                              "from": {
+                                "additionalProperties": false,
+                                "description": "See CONVENTIONS.md section 45.3.",
+                                "properties": {
+                                  "irrep": {
+                                    "description": "See CONVENTIONS.md section 45.3.",
+                                    "type": "string"
+                                  },
+                                  "kappa": {
+                                    "description": "See CONVENTIONS.md section 45.3.",
+                                    "type": "integer"
+                                  }
+                                },
+                                "required": [
+                                  "irrep",
+                                  "kappa"
+                                ],
+                                "type": "object"
+                              },
+                              "kappa": {
+                                "description": "See CONVENTIONS.md section 45.3.",
+                                "type": "integer"
+                              },
+                              "vectors": {
+                                "description": "See CONVENTIONS.md section 45.3.",
+                                "items": {
+                                  "additionalProperties": false,
+                                  "description": "See CONVENTIONS.md section 45.3.",
+                                  "properties": {
+                                    "components": {
+                                      "description": "See CONVENTIONS.md section 45.3.",
+                                      "items": {
+                                        "additionalProperties": false,
+                                        "description": "See CONVENTIONS.md section 45.3.",
+                                        "properties": {
+                                          "e": {
+                                            "$ref": "#/$defs/exact",
+                                            "description": "See CONVENTIONS.md section 45.3."
+                                          },
+                                          "function": {
+                                            "description": "See CONVENTIONS.md section 45.3.",
+                                            "type": "string"
+                                          },
+                                          "q": {
+                                            "description": "See CONVENTIONS.md section 45.3.",
+                                            "items": {
+                                              "description": "See CONVENTIONS.md section 45.3.",
+                                              "type": "integer"
+                                            },
+                                            "type": "array"
+                                          },
+                                          "twoMs": {
+                                            "description": "See CONVENTIONS.md section 45.3.",
+                                            "type": "integer"
+                                          }
+                                        },
+                                        "required": [
+                                          "function",
+                                          "twoMs"
+                                        ],
+                                        "type": "object"
+                                      },
+                                      "type": "array"
+                                    },
+                                    "factor": {
+                                      "$ref": "#/$defs/exact",
+                                      "description": "See CONVENTIONS.md section 45.3."
+                                    },
+                                    "mu": {
+                                      "description": "See CONVENTIONS.md section 45.3.",
+                                      "type": "integer"
+                                    }
+                                  },
+                                  "required": [
+                                    "components",
+                                    "mu"
+                                  ],
+                                  "type": "object"
+                                },
+                                "type": "array"
+                              }
+                            },
+                            "required": [
+                              "corepresentation",
+                              "dim",
+                              "from",
+                              "kappa",
+                              "vectors"
+                            ],
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "orbital_id": {
+                          "description": "See CONVENTIONS.md section 45.3.",
+                          "type": "string"
+                        },
+                        "partner": {
+                          "description": "See CONVENTIONS.md section 45.3.",
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "copies",
+                        "orbital_id"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "shell": {
+                    "description": "See CONVENTIONS.md section 45.3.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "functions",
+                  "l",
+                  "levels",
+                  "shell"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "form",
+            "from",
+            "shells"
+          ],
+          "type": "object"
+        }
+      ],
+      "description": "See CONVENTIONS.md section 45.3."
     },
     "splitting": {
       "description": "See CONVENTIONS.md section 44.1.",
@@ -1814,6 +2479,7 @@
     "invariants",
     "level_couplings",
     "schema",
+    "spin_orbitals",
     "subduction_corepresentations",
     "subgroup_lattice",
     "symmetrized_powers",

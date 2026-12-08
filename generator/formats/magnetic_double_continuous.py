@@ -19,6 +19,7 @@ from . import double_continuous as DCN
 from . import hasse
 from . import latex as L
 from . import bw_bases as BB
+from . import md_spinors as MS
 from . import magnetic_continuous as MC
 from . import magnetic_double_latex as MDL
 from . import magnetic_latex as ML
@@ -995,7 +996,8 @@ PARTS = (
     ("Subgroups", (("subgroups", section_subgroups), ("subduction", section_splitting),
                    ("level_operators", section_level_operators))),
     ("Angular momentum", (("subduction_parent", section_subduction_parent), ("bases", BB.section_bases))),
-    ("Spinors and tensors", (("level_couplings", section_level_couplings),)),
+    ("Spinors and tensors", (("level_couplings", section_level_couplings), ("spin_orbitals", MS.section_spin_orbitals),
+                             ("invariants", MS.section_invariants))),
 )
 
 

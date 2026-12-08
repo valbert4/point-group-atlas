@@ -2725,6 +2725,8 @@ o3md := rec(
     ("symmetry_number") := "rotation/O3#/group/symmetry_number"
   ),
   ("invariants") := rec(
+    ("binary") := rec( ("generators") := [], ("ring") := "double/SU2#/invariants/binary" ),
+    ("molien") := rec( ("instances") := "double/SU2#/invariants/molien/instances", ("levels") := [] ),
     ("two_vectors") := "magnetic/O3-SO3#/invariants/two_vectors",
     ("vector_pairs") := "magnetic/O3-SO3#/invariants/vector_pairs"
   ),
@@ -2922,6 +2924,7 @@ o3md := rec(
     rec( ("component") := "Cphi", ("sign") := 1 ),
     rec( ("component") := "iCphi", ("sign") := -1 )
   ],
+  ("spin_orbitals") := "double/Pinminus3#/spin_orbitals",
   ("splitting") := [
     rec(
       ("blocks") := [

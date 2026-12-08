@@ -273,13 +273,18 @@ $`\mathsfit{x}^{-1}`$ (section 40.2), with $`\mathsfit{x}`$ the label of the rep
 $`\mathcal{D}(\mathsfit{a}) = U K`$ (section 46). This element is $`\bar{\mathsfit{E}}\mathsfit{a}^{-1}`$, so
 $`\mathsfit{a}^{-1}`$ acts by $`-U^{*}`$. In magnetic type II the rule is that of section 26.1.
 
-The copies are those of the bases of $`\mathsf{2G}`$ (section 26), split by the matrices of section 44.1. A copy of a
+The copies are those of the bases of $`\mathsf{2G}`$ (section 26), split by the matrices of section 44.1. At the
+parity $`-1`$ a block of $`\mathsf{2G}`$ keeps the kets of its block at the parity $`+1`$, as in volume II. Its irrep
+$`\Lambda`$ becomes the irrep of character $`\varepsilon\,\chi_{\Lambda}`$ on the elements $`(U, \varepsilon)`$, the
+label `g` becoming `u` (sections 25.1 and 29.4). A copy of a
 spinor corepresentation of $`\mathsf{2G1'}`$ is a block of a pseudoreal irrep or the pair of blocks $`\kappa`$ and
 $`\kappa + 1`$ of a real irrep. For a complex pair it is the two blocks at the same $`J`$ and $`\kappa`$. A
 corepresentation can occur twice in one splitting (39 entries). Its two copies are then the reduced row echelon basis
 over $`\mathbb{R}`$ of the allowed columns 1, by rows in their real and imaginary parts, made orthogonal and each in the
 phase form. The signs, the scale of the vectors, the order of the copies and the field `subduction_basis` are those
-of section 32.4, with `twoJ` and `twoM` for `J` and `m`. The two copies of one block keep their order. Its
+of section 32.4, with `twoJ` and `twoM` for `J` and `m`. For a real irrep of $`\mathsf{2G}`$, whose copy of a
+corepresentation of $`\mathsf{2G1'}`$ is the pair of blocks $`\kappa`$ and $`\kappa + 1`$, the `kappa` of `from`
+names $`\kappa`$, the first block of the pair. The two copies of one block keep their order. Its
 `enumerated` holds the copies for $`2J \le 21`$ (`twoJ_min` and `twoJ_max`), and its `full_set` points to the files of
 $`\mathsf{2G}`$ for $`2J \le 121`$. A document's table of these bases stops at $`2J = 11`$.
 
@@ -309,7 +314,11 @@ complex pair. The field `splitting` has one entry for each of them, a pair under
 multiplicities of its terms sum to more than 1.
 
 Each entry of `splitting` also has `blocks`, the splitting matrices of the spinor corepresentation of
-$`\mathsf{2G1'}`$ on its copy (section 42.4), stored and scaled as in section 33.1.
+$`\mathsf{2G1'}`$ on its copy (section 42.4), stored and scaled as in section 33.1. Their equations are those of
+section 33.1, read for spinors. There $`W`$ is the matrix of $`\varTheta`$ on the spinor copy (section 26.1), of square
+$`-1`$, and $`D^{\Gamma}`$ is block-diagonal for a real irrep taken twice and for a complex pair. The element
+$`\mathsfit{h}`$ runs over $`\mathsf{2H}`$, and $`\mathsfit{g}`$ is the element of $`\mathsf{2G}`$ under the
+representative.
 
 ### 44.2 Subduction from the parent
 
@@ -355,6 +364,105 @@ corepresentations are those of $`\mathsf{M}`$, and its spins couple as those of 
 $`\bar{\mathsfit{E}}`$ acts on their operators as the identity. The document of a preimage sets the table of
 section 35.2 in its part Spinors and tensors, and the document of a section points to the tables of $`\mathsf{M}`$
 and of its preimage. However, a continuous preimage has the fields of section 49.7.
+
+### 45.3 Spin–orbitals
+
+The field `spin_orbitals` of a preimage of magnetic type II is the pointer to the spin–orbitals of the record of
+$`\mathsf{2G}`$ (section 25.4). Their copies are adapted to $`\varTheta`$ with the matrices $`N`$ of section 42.2. A
+finite preimage of magnetic type III holds the spin–orbitals of section 25.4 adapted to its representative, with
+`form` `"LS"`, `from` (the pointer to those of $`\mathsf{2G}`$) and `shells`. Each shell has `shell`, `l`,
+`functions` and `levels`. A level is the orbital level of a real irrep $`\Gamma`$ of $`\mathsf{G}`$ (`orbital_id`) or
+the two levels of a complex pair (`orbital_id` and `partner`). Its `copies` are blocks of section 42.4, whose vectors
+list `function`, `twoMs` and the coefficient as in section 25.4.
+
+The copies of a spinor corepresentation of $`\mathsf{2G1'}`$ are those of $`\mathsf{2G}`$, grouped by the cases of
+section 25.4. In the level of a real $`\Gamma`$ such a copy is a block, the blocks $`\kappa`$ and $`\kappa + 1`$ of a
+real irrep, or a block with its image under $`\varTheta`$. Across the levels of a complex pair, the copies
+$`v^{(2)}`$ of the second level are the images of the copies $`v^{(1)}`$ of the first. The copies of
+$`\mathsf{2G1'}`$ there are $`v^{(1)} + v^{(2)}`$ and $`\mathrm{i}(v^{(1)} - v^{(2)})`$ in case (a), the pair in case
+(b), and a block with its image in case (c). Each copy times the splitting matrix of its corepresentation
+(section 44.1) gives the copies of the terms of its restriction, in the order of these terms.
+
+Each copy of the group is then multiplied by a sign. This sign puts the first nonzero coefficient of its partner 1 in
+the phase form (section 14), in the order of the functions, $`u`$ before $`v`$. Its partners obey the partner law with
+the matrices of $`\mathsf{2H}`$, the representative acts on them as on the bases of section 42.4, and each vector has
+the scale of section 32.4. The index $`\kappa`$ numbers the copies of one corepresentation in one level, in the order of
+section 42.4. The documents set the spin–orbitals for $`l \le 2`$.
+
+Continuous groups. The field `spin_orbitals` of a continuous preimage is the pointer to the spin–orbitals of
+$`\mathsf{2G}`$. In magnetic type III their copies times the splitting matrices of section 49.4, at the index of each
+family, give the copies of the group.
+
+### 45.4 Invariant polynomials
+
+The field `invariants` of a preimage holds, besides the pointers of section 40.5, the invariant polynomials of
+section 26.4. An element $`(\mathsfit{x}, t)`$ acts on a binary form as $`\mathsfit{x}`$ does at the parity $`+1`$
+(section 26.1), and then for $`t = 1`$ time reversal takes $`f(u, v)`$ to the conjugate of $`f`$ at $`(v, -u)`$. This
+rule is that of section 41.1 on $`u`$ and $`v`$, extended to their products. On the invariant forms of $`\mathsf{2H}`$
+every antiunitary element acts alike, as an antilinear map of square 1, since the square of the representative lies in
+$`\mathsf{2H}`$.
+
+The forms that this map fixes are the invariants of the group. They form a ring over $`\mathbb{R}`$, a real form of
+the ring of $`\mathsf{2H}`$ of the same Hilbert series [Kop82, section 2]. In magnetic type III the forms of
+$`\mathsf{2H}`$ are those of its record, in its frame. There the label $`\mathsfit{x}`$ of the representative acts as
+$`V^{\dagger} U V`$, with $`U`$ its $`\mathsf{SU(2)}`$ part and $`V`$ the lift of the frame of section 40.4. The field
+`invariants` has these fields:
+
+- `binary`: the invariant forms, with these fields:
+  - `ring`: the pointer to the invariant forms of $`\mathsf{2H}`$, whose type, generators $`f_k`$, relation and
+    Hilbert series are those of section 26.4.
+  - `generators`: the generators of the invariants of the group, each a combination of the $`f_k`$ of one degree
+    (`degree`, and `components` with `generator`, the index $`k`$, and the coefficient).
+  - `relation`: the relation of these generators, with real coefficients, as in section 26.4.
+  - `real_form`: `"pointless"`, `"non-split"` or `"split"`, by the rule below.
+  - `semi_invariants`: the semi-invariants of the one-dimensional irreps of $`\mathsf{2H}`$, by their case.
+- `molien`: the Molien series of the spinor corepresentations.
+- `higher` (the groups over $`\mathsf{2O}`$, $`\mathsf{2T_{d}}`$, $`\mathsf{2O_{h}}`$, $`\mathsf{2I}`$,
+  $`\mathsf{2I_{h}}`$, $`\mathsf{2T}`$ and $`\mathsf{2T_{h}}`$): the invariants of the spinor levels of dimension 4 and
+  6.
+
+The generators of one degree are the combinations of the $`f_k`$ of that degree that the antilinear map fixes. They
+are the reduced row echelon basis over $`\mathbb{R}`$ of these combinations, by the real and imaginary parts of their
+coefficients, each at the scale of section 32.4. A generator $`f_k`$ with the image $`f_k`$ stays, and one with the
+image $`-f_k`$ becomes $`\mathrm{i} f_k`$. Two generators exchanged by the map, as $`u^n`$ and $`v^n`$ of a cyclic
+image, give their sum and $`\mathrm{i}`$ times their difference.
+
+The real form of the quotient of the plane by the image of $`\mathsf{2H}`$ on $`u`$, $`v`$ depends on the
+antiunitary elements. It is `"pointless"` when no antiunitary element squares to $`\mathsfit{E}`$: its only real point
+is then the origin, and the magnetic group contains no $`2'`$ and no $`m'`$ (section 41.2). Otherwise it is
+`"non-split"` when an irrep of $`\mathsf{2H}`$ trivial on the elements that act on $`u`$, $`v`$ as the identity is of
+case (c) (section 42.1), and `"split"` otherwise.
+
+An entry of `semi_invariants` has `irrep` (a one-dimensional irrep $`\chi`$ of the field `semi_invariants` of the
+record of $`\mathsf{2H}`$), `module` (the pointer to its entry there) and `case`. The forms with
+$`\mathsfit{k} f = \chi(\mathsfit{k}) f`$ then follow the case:
+
+- Case (a): the antilinear map takes these forms onto themselves and fixes a real form of their module. Its
+  `generators` are chosen among the generators of the module as above.
+- Case (b): the map has the square $`-1`$ on these forms, so each degree has even dimension and the forms come in
+  pairs $`(f, \mathsfit{a} f)`$. The field `pairs` lists the first form of each pair, the next generator of the module
+  outside the span of the pairs before it.
+- Case (c): the map takes these forms onto those of the `partner`.
+
+The field `molien` of a preimage of magnetic type II is the pointer to the Molien series of $`\mathsf{2G}`$
+(section 26.4), whose spinor levels are the corepresentations of the group. In magnetic type III `irreps` points to the
+series of the spinor irreps of $`\mathsf{2H}`$, which are those of the corepresentations of case (a). The list `levels`
+gives each corepresentation of case (b) or (c) with its `members`, `dim` and `hilbert_series`. This series is the
+pointer to the level of $`\mathsf{2H}`$ with these members (section 25.3) where it has one, and otherwise it is written
+as in section 26.4.
+
+An entry of `higher` has `corepresentation`, `case` and `dim`. For a corepresentation of case (a) whose irrep has an
+entry in the field `higher` of the record of $`\mathsf{2H}`$, `ring` points to that entry. Its `generators` are then
+combinations of the generators of that entry, chosen as above, the Fischer product weighing $`X^a`$ as in section 26.4.
+For the level $`{}^1\mathrm{\scriptsize G}_{3/2}\,{}^2\mathrm{\scriptsize G}_{3/2}`$ of case (c) of the groups whose
+$`\mathsf{2H}`$ is $`\mathsf{2T}`$ or $`\mathsf{2T_{h}}`$, the ring is that of $`\mathsf{2T}`$ on $`D^{(3/2)}`$, with
+the series of volume II's record of $`\mathsf{2T}`$. The record `2T-1p` holds its generators of degree at most 12
+(`ring`), chosen and certified as the entries of `higher` of section 26.4. The other records name that entry
+(`same_as`).
+
+Continuous groups. A continuous preimage has `binary` with `ring` and the generator of $`uv`$ or $`(uv)^2`$ that the
+antilinear map fixes, none over $`\mathsf{SU(2)}`$, and no relation. Its `molien` points to the series of the
+families of $`\mathsf{2H}`$, with the levels of case (b) or (c) by pointer to those of $`\mathsf{2H}`$.
 
 ## 46. Products and Clebsch–Gordan coefficients
 
@@ -645,6 +753,7 @@ This index lists the common notation of the documents and selected symbols of th
 | case | the case (a), (b) or (c) of an irrep or of a corepresentation | 42.1 |
 | centralizer | the centralizer of a subgroup in the group, by its class | 48 |
 | $`\chi_{\Gamma}(\mathsfit{g})`$ | the character of the irrep $`\Gamma`$ at the element $`\mathsfit{g}`$ | 6 |
+| $`\chi(\mathsfit{g})`$ | the character of the irrep in question at the element $`\mathsfit{g}`$ | 6 |
 | $`\mathsf{C_{i}}`$ | the group of the inversion | 2 |
 | $`\mathsf{C_{\infty}}`$ | the rotations about $`z`$ | 3 |
 | $`\mathsf{C_{\infty h}}`$ | $`\mathsf{C_{\infty}}`$ with the horizontal mirror | 3 |
@@ -667,6 +776,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`D^{(J,p)}`$ | the irrep of $`\mathsf{Pin^{-}(3)}`$ of angular momentum $`J`$ and parity $`p`$, pulled back from $`\mathsf{O(3)}`$ at integer $`J`$ | 25.1 |
 | $`d`$ | the dimension of an irrep | 9 |
 | $`\mathcal{D}_1, \mathcal{D}_2`$ | the two factors of a product of corepresentations | 46 |
+| degree | the degree of an invariant polynomial | 0.1 |
 | $`\delta_{j,k}`$ | the Kronecker delta | 0.1 |
 | $`\det`$ | the determinant, of a matrix or of an element: $`\det \mathsfit{g} = \det P(\mathsfit{g})`$ | 0.1 |
 | $`\mathsf{Dih_{\mathnormal{n}}}`$ | the dihedral group of order $`n`$ | 2 |
@@ -688,7 +798,9 @@ This index lists the common notation of the documents and selected symbols of th
 | exch. sym., exch. anti. | symmetric and antisymmetric under the exchange of the two factors: the rule that distinguishes two copies of an irrep or of a corepresentation in a square | 0.1 |
 | $`F`$ | the exact rotation of the field `frame`, which carries the elements of the record of $`\mathsf{H}`$ to their images in $`\mathsf{G}`$ | 40.4 |
 | family | a family of irreps | 0.1 |
+| fixed | how the antiunitary map fixes the generators of a ring of the unitary half: as they are, times $`\mathrm{i}`$, or as combinations | 45.4 |
 | $`F_m`$ | the weight $`(J + m)!\,(J - m)!`$ of the ket $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$ | 14 |
+| form | a binary form | 45.4 |
 | from | the block of $`\mathsf{G}`$ that a copy of a corepresentation comes from, by its irrep and its copy index | 42.4 |
 | $`\mathsf{G}`$ | a group of this catalogue (a document names its own group) | 0.1 |
 | $`\mathrm{\scriptsize G}`$ | a four-dimensional irrep | 6 |
@@ -699,6 +811,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathrm{\scriptsize G}_{3/2}`$ | a four-dimensional spinor irrep, with $`{}^1\mathrm{\scriptsize G}_{J}`$ and $`{}^2\mathrm{\scriptsize G}_{J}`$ the two-dimensional spinor irreps of a complex-conjugate pair | 42.3 |
 | $`\Gamma`$ | an irrep of $`\mathsf{G}`$, with $`\Gamma'`$ an irrep of the parent record $`\mathsf{T}`$, $`\mathsf{O}`$ or $`\mathsf{I}`$ whose bases a derived record relabels | 6 |
 | $`\gamma`$ | the third Euler angle | 4 |
+| generators | the generators of the semi-invariants of a one-dimensional irrep, or the degrees of the generators of the invariants of a spinor irrep | 45.4 |
 | $`\mathsf{GL}(2,3)`$ | the group of the invertible $`2 \times 2`$ matrices over the field of 3 elements | 2 |
 | $`\mathnormal{g}`$ rank | the $`\mathnormal{g}`$-matrix rank of a level, the rank of a generic combination of its couplings of magnetic rank 1 | 45.2 |
 | $`\mathnormal{g}`$ span | the operator span of a level, the dimension of the real span of the operators of its couplings of magnetic rank 1 | 45.2 |
@@ -752,6 +865,7 @@ This index lists the common notation of the documents and selected symbols of th
 | ord | the order of an element | 40.2 |
 | order | the order of a subgroup | 0.1 |
 | $`p`$ | the parity of an irrep $`D^{(J,p)}`$ of $`\mathsf{Pin^{-}(3)}`$: $`p = \pm 1`$ | 11 |
+| $`\mathrm{p}`$ | the letter of a real solid harmonic of degree 0 to 3 (s, p, d, f), or of an atomic subshell of that angular momentum (with a power $`n`$, the configuration of $`n`$ electrons in it), or of a component $`\mathrm{R}_x`$, $`\mathrm{R}_y`$, $`\mathrm{R}_z`$ of an axial vector | 13 |
 | parent J | the copy of an irrep that $`\mathsf{SU(2)}`$ parentage places in the components of total angular momentum $`J`$, each copy orthogonal to those before | 46 |
 | $`\varphi`$ | the golden ratio $`\tfrac{1}{2}\bigl(1 + \sqrt{5}\bigr)`$ | 0.1 |
 | $`\pi`$ | the ratio of a circle's circumference to its diameter | 0.1 |
@@ -778,6 +892,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsf{SO(3)}`$ | the group of all rotations, with $`\mathsf{SO(2)}`$ the rotations about one axis and $`\mathsf{SO(\mathnormal{N})}`$ the rotations of $`N`$ dimensions | 3 |
 | splits | the kinds and the ranks up to 2 that split a level in first order, each kind by its letters and its ranks | 45.2 |
 | square | the class of the squares of the elements of a class (of a continuous group, the square of each antiunitary element of a component) | 40.2 |
+| state | a state, up to a positive factor | 45.3 |
 | $`\mathsf{SU(2)}`$ | the unitary $`2\times2`$ matrices of determinant 1, the double cover of $`\mathsf{SO(3)}`$ | 40.4 |
 | subgrp | a subgroup, the representative of its class | 0.1 |
 | $`\mathsf{Sym_{\mathnormal{n}}}`$ | the symmetric group of degree $`n`$ | 2 |

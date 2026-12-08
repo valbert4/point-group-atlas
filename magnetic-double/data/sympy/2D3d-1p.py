@@ -1297,6 +1297,56 @@ o3md = {
         'symmetry_number': 'rotation/D3d#/group/symmetry_number'
     },
     'invariants': {
+        'binary': {
+            'generators': [
+                {'components': [{'e': Rational(1,1), 'generator': 1}], 'degree': 4},
+                {
+                    'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'generator': 2}],
+                    'degree': 6
+                },
+                {
+                    'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'generator': 3}],
+                    'degree': 8
+                }
+            ],
+            'real_form': 'non-split',
+            'relation': {
+                'degree': 16,
+                'terms': [
+                    {'exponents': [0, 0, 2], 'value': Rational(1,1)},
+                    {'exponents': [1, 2, 0], 'value': Rational(-1,1)},
+                    {'exponents': [4, 0, 0], 'value': Rational(4,1)}
+                ]
+            },
+            'ring': 'double/2D3d#/invariants/binary',
+            'semi_invariants': [
+                {
+                    'case': 'a',
+                    'generators': [
+                        {
+                            'components': [{'e': (Rational(1,1)*exp(2*pi*I*Rational(1,4))), 'generator': 1}],
+                            'degree': 2
+                        },
+                        {'components': [{'e': Rational(1,1), 'generator': 2}], 'degree': 6}
+                    ],
+                    'irrep': 'A2g',
+                    'module': 'double/2D3d#/invariants/binary/semi_invariants/0'
+                },
+                {
+                    'case': 'c',
+                    'irrep': '1E3hg',
+                    'module': 'double/2D3d#/invariants/binary/semi_invariants/1',
+                    'partner': '2E3hg'
+                },
+                {
+                    'case': 'c',
+                    'irrep': '2E3hg',
+                    'module': 'double/2D3d#/invariants/binary/semi_invariants/2',
+                    'partner': '1E3hg'
+                }
+            ]
+        },
+        'molien': 'double/2D3d#/invariants/molien',
         'two_vectors': 'magnetic/D3d-1p#/invariants/two_vectors',
         'vector_pairs': 'magnetic/D3d-1p#/invariants/vector_pairs'
     },
@@ -1511,6 +1561,7 @@ o3md = {
         ]
     },
     'schema': 'point-group-atlas/magnetic-double/group/1',
+    'spin_orbitals': 'double/2D3d#/spin_orbitals',
     'subduction_corepresentations': {
         'g': [
             {'1E3hg': 0, '1E3hu': 0, 'E1hg': 1, 'E1hu': 0},

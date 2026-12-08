@@ -145,6 +145,7 @@
 \newcommand{\hmname}[1]{#1}
 \newcommand{\orbname}[1]{#1}
 \newcommand{\ptag}[1]{\mathrm{#1}}
+\newcommand{\orbital}[1]{\mathrm{#1}}
 \newcommand{\dirprod}{\times}
 \newcommand{\sdprod}{\rtimes}
 \newcommand{\nconj}[1]{{\scriptsize$\times#1$}}
@@ -488,4 +489,52 @@ $\irrJp{\nicefrac{3}{2}}{+1}$ & 10 & 3 & E0,1,2~ET1,2~MT1,2~M0,1,2 & 0 & 0\\
 \bottomrule\end{longtable}}
 The spinor levels $\conjpair{1}\irr{e}_{1/2}$, $\conjpair{2}\irr{e}_{1/2}$, $\conjpair{1}\irr{e}_{3/2}$, $\conjpair{2}\irr{e}_{3/2}$, $\conjpair{1}\irr{e}_{5/2}$ and $\conjpair{2}\irr{e}_{5/2}$ of dimension 1 couple to a quantity only through the multipoles of \href{../../../magnetic/data/pdf/C6v-C6.pdf}{$\grp{C_{6v}}(\grp{C_{6}})$} (the section Multipoles of its document).
 The invariants of $\grp{2C_{6v}}(\grp{C_{6}})$ in two vectors of each pair of kinds are those of \href{../../../magnetic/data/pdf/C6v-C6.pdf}{$\grp{C_{6v}}(\grp{C_{6}})$}, in the section Invariants of its document (\texttt{two\symbol{95}vectors}, \texttt{vector\symbol{95}pairs}).
+\needspace{103pt}
+\section{Spin--orbitals}\label{s:spin_orbitals}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.25.4}{25.4} and \href{../../CONVENTIONS.pdf\#conv.45.3}{45.3}.
+\leavevmode\label{n:index.orbital.l}The states of an electron of orbital angular momentum $l$ and spin $\nicefrac{1}{2}$ are each given up to a positive factor. \label{n:local.spinor.uv}\label{n:local.function.f}They are written in the functions $f$ of the $\orbital{s}$, $\orbital{p}$ and $\orbital{d}$ shells of \href{../../../rotation/data/pdf/C6v.pdf}{$\grp{C_{6v}}$} times the spin kets $u = \jm{1/2}{1/2}$ and $v = \jm{1/2}{-1/2}$, as in the section Spin--orbitals of the document of \href{../../../double/data/pdf/2C6v.pdf}{$\grp{2C_{6v}}$}. The record also holds the $\orbital{f}$ shell (\texttt{spin\symbol{95}orbitals}). An orbital level is that of an irrep $\Gamma$ of \href{../../../rotation/data/pdf/C6v.pdf}{$\grp{C_{6v}}$} over $\mathbb{R}$, a complex pair named by both its irreps. With the spin, it splits into the spinor corepresentations of $\grp{2C_{6v}}(\grp{C_{6}})$. \label{n:head.state}Under the heading of its shell, a row gives $\Gamma$, the corepresentation, its partner $\intx$ and the state. The copies are those of \href{../../../double/data/pdf/2C6v.pdf}{$\grp{2C_{6v}}$}, grouped by time reversal and multiplied by the splitting matrices of section~\ref{s:subduction}, each in the phase form. The representative acts on them by the matrices of section~\ref{s:corep_matrices}, as on the bases (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.45.3}{45.3}).
+{\small\begin{longtable}{@{}llrl@{\hspace{18pt}}llrl@{}}\toprule
+$\Gamma$ & corep & $\intx$ & state & $\Gamma$ & corep & $\intx$ & state\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+\multicolumn{4}{@{}l@{\hspace{18pt}}}{$\orbital{s}$ shell} & \multicolumn{4}{@{}l@{}}{$\orbital{d}$ shell}\\*
+$\irr{a}_{1}$ & $\conjpair{1}\irr{e}_{1/2}$ & 1 & $\iunit{}\,\orbital{s}u$ & $\irr{a}_{1}$ & $\conjpair{1}\irr{e}_{1/2}$ & 1 & $\iunit{}\,\orbital{d}_{z^2}u$\\*
+ & $\conjpair{2}\irr{e}_{1/2}$ & 1 & $\iunit{}\,\orbital{s}v$ &  & $\conjpair{2}\irr{e}_{1/2}$ & 1 & $\iunit{}\,\orbital{d}_{z^2}v$\\*
+\multicolumn{4}{@{}l@{\hspace{18pt}}}{$\orbital{p}$ shell} & $\irr{e}_{1}$ & $\conjpair{1}\irr{e}_{1/2}$ & 1 & $\left(\orbital{d}_{yz} - \iunit{}\,\orbital{d}_{zx}\right)v$\\*
+$\irr{a}_{1}$ & $\conjpair{1}\irr{e}_{1/2}$ & 1 & $\iunit{}\,\orbital{p}_{z}u$ &  & $\conjpair{2}\irr{e}_{1/2}$ & 1 & $\left(\orbital{d}_{yz} + \iunit{}\,\orbital{d}_{zx}\right)u$\\*
+ & $\conjpair{2}\irr{e}_{1/2}$ & 1 & $\iunit{}\,\orbital{p}_{z}v$ &  & $\conjpair{1}\irr{e}_{3/2}$ & 1 & $\left(\orbital{d}_{yz} - \iunit{}\,\orbital{d}_{zx}\right)u$\\*
+$\irr{e}_{1}$ & $\conjpair{1}\irr{e}_{1/2}$ & 1 & $\left(\iunit{}\,\orbital{p}_{x} - \orbital{p}_{y}\right)v$ &  & $\conjpair{2}\irr{e}_{3/2}$ & 1 & $\left(\orbital{d}_{yz} + \iunit{}\,\orbital{d}_{zx}\right)v$\\*
+ & $\conjpair{2}\irr{e}_{1/2}$ & 1 & $\left(\iunit{}\,\orbital{p}_{x} + \orbital{p}_{y}\right)u$ & $\irr{e}_{2}$ & $\conjpair{1}\irr{e}_{3/2}$ & 1 & $\left(\iunit{}\,\orbital{d}_{x^2-y^2} - 2\orbital{d}_{xy}\right)v$\\*
+ & $\conjpair{1}\irr{e}_{3/2}$ & 1 & $\left(\iunit{}\,\orbital{p}_{x} - \orbital{p}_{y}\right)u$ &  & $\conjpair{2}\irr{e}_{3/2}$ & 1 & $\left(\iunit{}\,\orbital{d}_{x^2-y^2} + 2\orbital{d}_{xy}\right)u$\\*
+ & $\conjpair{2}\irr{e}_{3/2}$ & 1 & $\left(\iunit{}\,\orbital{p}_{x} + \orbital{p}_{y}\right)v$ &  & $\conjpair{1}\irr{e}_{5/2}$ & 1 & $\left(\iunit{}\,\orbital{d}_{x^2-y^2} - 2\orbital{d}_{xy}\right)u$\\*
+ &  &  &  &  & $\conjpair{2}\irr{e}_{5/2}$ & 1 & $\left(\iunit{}\,\orbital{d}_{x^2-y^2} + 2\orbital{d}_{xy}\right)v$\\
+\bottomrule\end{longtable}}
+\needspace{103pt}
+\section{Invariant polynomials}\label{s:invariants}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../../double/CONVENTIONS.pdf\#conv.26.4}{26.4} and \href{../../CONVENTIONS.pdf\#conv.45.4}{45.4}.
+\leavevmode\label{n:local.binary.form}A binary form $f$ in the spin kets $u = \jm{1/2}{1/2}$ and $v = \jm{1/2}{-1/2}$ is invariant when every element of $\grp{2C_{6v}}(\grp{C_{6}})$ leaves it unchanged. A unitary element acts as in volume II at the parity $+1$, and an antiunitary one as its label followed by time reversal, which takes $f(u, v)$ to the conjugate of $f$ at $(v, -u)$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.45.4}{45.4}).
+\leavevmode\label{n:local.binary.real}\label{n:head.degree}\label{n:head.form}The invariant forms of \href{../../../double/data/pdf/2C6.pdf}{$\grp{2C_{6}}$}, the functions on the singularity of type A\textsubscript{11}, are the polynomials in its generators $f_1$, $f_2$, $f_3$ (the section Invariant polynomials of its document). The antiunitary elements act on them as one antilinear map of square 1. The forms that this map fixes are the polynomials with real coefficients in the generators $\mathnormal{g}_{1}$, $\mathnormal{g}_{2}$, $\mathnormal{g}_{3}$ of the table, a real form of the same series.
+{\small\begin{longtable}{@{}lrl@{}}\toprule
+& degree & form\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\mathnormal{g}_{1}$ & 2 & $f_{1}$\\*
+$\mathnormal{g}_{2}$ & 12 & $f_{2}$\\*
+$\mathnormal{g}_{3}$ & 12 & $f_{3}$\\
+\bottomrule\end{longtable}}
+The generators satisfy one relation, of degree 24, with real coefficients:
+\begin{equation}\label{e:relation-real}\mathnormal{g}_{1}^{12} - \mathnormal{g}_{2}\mathnormal{g}_{3} = 0.\end{equation}
+The real form of the quotient is split: an antiunitary element squares to $\elt{E}$, and the antiunitary half pairs no two irreps of the image on $u$, $v$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.45.4}{45.4}).
+\leavevmode\label{n:function.character.plain}\label{n:head.generators}A form with $\elt{x} f = \chi(\elt{x}) f$ for a one-dimensional irrep $\chi$ of $\grp{2C_{6}}$ is a semi-invariant of $\chi$, and the semi-invariants of $\chi$ are those of the document of \href{../../../double/data/pdf/2C6.pdf}{$\grp{2C_{6}}$}. The antiunitary elements act on them by the case of $\chi$. In case (a) they fix a real form, whose generators the table gives. In case (b) the forms come in pairs of a form and its image, and the table gives the first form of each pair. In case (c) they take the semi-invariants of $\chi$ onto those of its partner.
+{\small\begin{longtable}{@{}lll@{\hspace{18pt}}lll@{}}\toprule
+$\chi$ & case & generators & $\chi$ & case & generators\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irr{b}$ & (a) & $v^{6}$, $u^{6}$ & $\conjpair{2}\irr{e}_{1/2}$ & (a) & $v$, $u^{11}$\\*
+$\conjpair{1}\irr{e}_{1}$ & (a) & $u^{2}$, $v^{10}$ & $\conjpair{1}\irr{e}_{3/2}$ & (a) & $u^{3}$, $v^{9}$\\*
+$\conjpair{2}\irr{e}_{1}$ & (a) & $v^{2}$, $u^{10}$ & $\conjpair{2}\irr{e}_{3/2}$ & (a) & $v^{3}$, $u^{9}$\\*
+$\conjpair{1}\irr{e}_{2}$ & (a) & $u^{4}$, $v^{8}$ & $\conjpair{1}\irr{e}_{5/2}$ & (a) & $u^{5}$, $v^{7}$\\*
+$\conjpair{2}\irr{e}_{2}$ & (a) & $v^{4}$, $u^{8}$ & $\conjpair{2}\irr{e}_{5/2}$ & (a) & $v^{5}$, $u^{7}$\\*
+$\conjpair{1}\irr{e}_{1/2}$ & (a) & $u$, $v^{11}$ &  &  & \\
+\bottomrule\end{longtable}}
+\needspace{46pt}
+\paragraph{Molien series.}
+\leavevmode\label{n:function.hilbert}A spinor corepresentation $V$ of $\grp{2C_{6v}}(\grp{C_{6}})$ of case (a) has the Molien series $H_V(t)$ of its irrep, in the section Invariant polynomials of the document of \href{../../../double/data/pdf/2C6.pdf}{$\grp{2C_{6}}$}.
 \end{document}

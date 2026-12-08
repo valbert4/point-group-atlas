@@ -20,12 +20,32 @@ SECTIONS = tuple("conventions|conv:%d|" % n for n in range(30, 40))
 PARTS = ("identification", "elements", "class_space", "irreps", "families", "character_table",
          "corep_matrices", "symmetrized_powers", "fusion", "clebsch_gordan", "subgroups",
          "subduction", "level_operators", "subduction_o3", "bases", "time_odd", "multipoles", "level_couplings",
-         "invariants")
+         "invariants", "corep_invariants")
 DOCUMENTS = tuple("*|%s|" % k for k in ("title",) + PARTS)
 LOCAL = SECTIONS + DOCUMENTS
 H = N.entry
 
 MAGNETIC = (
+    # the invariants of a corepresentation (section 35.3)
+    S("local.partner.corep", "local", r"x_i",
+      r"the partners $x_1, \dots, x_d$ of a copy of a corepresentation, the variables of its invariant polynomials, "
+      r"with $x = x_1$ in dimension 1", "x_{#}", "x_{#}^{#}", "x", "x^{#}", "x_{*}",
+      scope=("conventions|conv:35.3|", "*|corep_invariants|"), defined=("conv:35.3", "part:corep_invariants")),
+    S("function.molien.corep", "function", "H(t)",
+      r"the Molien series of a corepresentation: the series in $t$ whose coefficient of $t^n$ is the number of its "
+      r"independent invariant polynomials of degree $n$", "H(.)", "t", "t^{#}",
+      scope=("conventions|conv:35.3|", "*|corep_invariants|"), defined=("conv:35.3", "part:corep_invariants")),
+    S("local.generator.image", "local", "f_k",
+      r"the $k$-th generator of the invariant polynomials of the image record of a level of volume I", "f_{#}",
+      "f_{*}", "f", "f(.)", scope=("conventions|conv:35.3|", "*|corep_invariants|"),
+      defined=("conv:35.3", "part:corep_invariants")),
+    S("matrix.conjugator.level", "matrix", "u",
+      r"the conjugator of the chain of a level of volume I, which carries its matrices onto those of its image record",
+      "u", "u^{-#}", scope=("conventions|conv:35.3|", "*|corep_invariants|"),
+      defined=("conv:35.3", "part:corep_invariants")),
+    H("head.generators.corep", "head", "generators",
+      "the generators of the invariant polynomials of a corepresentation that the group fixes, or their degrees",
+      "generators", defined=("part:corep_invariants", "conv:35.3")),
     # the parent and the groups (section 30.1)
     S("group.magnetic", "group", r"\grp{M}",
       r"a magnetic point group, a closed subgroup of the parent $\grp{O(3)1'}$", r"\grp{M}",

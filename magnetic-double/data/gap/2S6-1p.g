@@ -1029,6 +1029,68 @@ o3md := rec(
     ("symmetry_number") := "rotation/S6#/group/symmetry_number"
   ),
   ("invariants") := rec(
+    ("binary") := rec(
+      ("generators") := [
+        rec( ("components") := [ rec( ("e") := E(4), ("generator") := 1 ) ], ("degree") := 2 ),
+        rec(
+          ("components") := [ rec( ("e") := 1, ("generator") := 2 ), rec( ("e") := 1, ("generator") := 3 ) ],
+          ("degree") := 6
+        ),
+        rec(
+          ("components") := [
+            rec( ("generator") := 2, ("q") := [ 1, 1 ] ),
+            rec( ("generator") := 3, ("q") := [ -1, 1 ] )
+          ],
+          ("degree") := 6,
+          ("factor") := E(4)
+        )
+      ],
+      ("real_form") := "pointless",
+      ("relation") := rec(
+        ("degree") := 12,
+        ("terms") := [
+          rec( ("exponents") := [ 0, 0, 2 ], ("value") := 1 ),
+          rec( ("exponents") := [ 0, 2, 0 ], ("value") := 1 ),
+          rec( ("exponents") := [ 6, 0, 0 ], ("value") := 4 )
+        ]
+      ),
+      ("ring") := "double/2S6#/invariants/binary",
+      ("semi_invariants") := [
+        rec(
+          ("case") := "c",
+          ("irrep") := "1E1g",
+          ("module") := "double/2S6#/invariants/binary/semi_invariants/0",
+          ("partner") := "2E1g"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "2E1g",
+          ("module") := "double/2S6#/invariants/binary/semi_invariants/1",
+          ("partner") := "1E1g"
+        ),
+        rec(
+          ("case") := "b",
+          ("irrep") := "A3hg",
+          ("module") := "double/2S6#/invariants/binary/semi_invariants/2",
+          ("pairs") := [
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 3 )
+          ]
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "1E1hg",
+          ("module") := "double/2S6#/invariants/binary/semi_invariants/3",
+          ("partner") := "2E1hg"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "2E1hg",
+          ("module") := "double/2S6#/invariants/binary/semi_invariants/4",
+          ("partner") := "1E1hg"
+        )
+      ]
+    ),
+    ("molien") := "double/2S6#/invariants/molien",
     ("two_vectors") := "magnetic/S6-1p#/invariants/two_vectors",
     ("vector_pairs") := "magnetic/S6-1p#/invariants/vector_pairs"
   ),
@@ -1236,6 +1298,7 @@ o3md := rec(
     ]
   ),
   ("schema") := "point-group-atlas/magnetic-double/group/1",
+  ("spin_orbitals") := "double/2S6#/spin_orbitals",
   ("subduction_corepresentations") := rec(
     ("g") := [
       rec( ("1E1hg") := 1, ("1E1hu") := 0, ("A3hg") := 0, ("A3hu") := 0 ),

@@ -2526,6 +2526,77 @@ o3md := rec(
     ("symmetry_number") := "rotation/Oh#/group/symmetry_number"
   ),
   ("invariants") := rec(
+    ("binary") := rec(
+      ("generators") := [
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 8 ),
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 12 ),
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 3 ) ], ("degree") := 18 )
+      ],
+      ("real_form") := "split",
+      ("relation") := rec(
+        ("degree") := 36,
+        ("terms") := [
+          rec( ("exponents") := [ 0, 0, 2 ], ("value") := -1 ),
+          rec( ("exponents") := [ 0, 3, 0 ], ("value") := -108 ),
+          rec( ("exponents") := [ 3, 1, 0 ], ("value") := 1 )
+        ]
+      ),
+      ("ring") := "double/2Oh#/invariants/binary",
+      ("semi_invariants") := [
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 6 ),
+            rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 12 )
+          ],
+          ("irrep") := "A2g",
+          ("module") := "double/2Oh#/invariants/binary/semi_invariants/0"
+        )
+      ]
+    ),
+    ("higher") := [
+      rec(
+        ("case") := "a",
+        ("corepresentation") := "G3hg",
+        ("dim") := 4,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 4 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 4 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 3 ) ], ("degree") := 4 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 4 ) ], ("degree") := 6 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 5 ) ], ("degree") := 6 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 6 ) ], ("degree") := 6 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 7 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 8 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 9 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 10 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 11 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 12 ) ], ("degree") := 10 )
+        ],
+        ("ring") := "double/2O#/invariants/higher/0"
+      ),
+      rec(
+        ("case") := "a",
+        ("corepresentation") := "G3hu",
+        ("dim") := 4,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 4 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 4 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 3 ) ], ("degree") := 4 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 4 ) ], ("degree") := 6 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 5 ) ], ("degree") := 6 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 6 ) ], ("degree") := 6 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 7 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 8 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 9 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 10 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 11 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 12 ) ], ("degree") := 10 )
+        ],
+        ("ring") := "double/2O#/invariants/higher/0"
+      )
+    ],
+    ("molien") := "double/2Oh#/invariants/molien",
     ("two_vectors") := "magnetic/Oh-1p#/invariants/two_vectors",
     ("vector_pairs") := "magnetic/Oh-1p#/invariants/vector_pairs"
   ),
@@ -2791,6 +2862,7 @@ o3md := rec(
     ]
   ),
   ("schema") := "point-group-atlas/magnetic-double/group/1",
+  ("spin_orbitals") := "double/2Oh#/spin_orbitals",
   ("subduction_corepresentations") := rec(
     ("g") := [
       rec(

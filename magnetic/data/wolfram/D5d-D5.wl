@@ -340,6 +340,58 @@ o3m = <|
   |>,
   "invariants" -> <|
     "bases" -> "rotation/D5d#/subduction_basis",
+    "corepresentations" -> {
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "A1",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "1"|>}, "degree" -> 1|>},
+        "hilbert_series" -> <|"denominator" -> {1}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "A2",
+        "dim" -> 1,
+        "generators" -> {<|"components" -> {<|"e" -> 1, "exponents" -> "2"|>}, "degree" -> 2|>},
+        "hilbert_series" -> <|"denominator" -> {2}, "numerator" -> {1}|>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "E1",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "5,0"|>, <|"e" -> 1, "exponents" -> "0,5"|>},
+            "degree" -> 5
+          |>
+        },
+        "hilbert_series" -> <|
+          "denominator" -> "rotation/D5#/subduction_unitary/levels/0/symmetric/generating_function/denominator",
+          "numerator" -> "rotation/D5#/subduction_unitary/levels/0/symmetric/generating_function/numerators/0/coefficients"
+        |>
+      |>,
+      <|
+        "case" -> "a",
+        "complete" -> True,
+        "corepresentation" -> "E2",
+        "dim" -> 2,
+        "generators" -> {
+          <|"components" -> {<|"e" -> 1, "exponents" -> "1,1"|>}, "degree" -> 2|>,
+          <|
+            "components" -> {<|"e" -> 1, "exponents" -> "5,0"|>, <|"e" -> 1, "exponents" -> "0,5"|>},
+            "degree" -> 5
+          |>
+        },
+        "hilbert_series" -> <|
+          "denominator" -> "rotation/D5#/subduction_unitary/levels/1/symmetric/generating_function/denominator",
+          "numerator" -> "rotation/D5#/subduction_unitary/levels/1/symmetric/generating_function/numerators/0/coefficients"
+        |>
+      |>
+    },
     "multipoles" -> {
       <|
         "J" -> 0,

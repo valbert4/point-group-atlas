@@ -455,6 +455,13 @@ o3md := rec(
     ("symmetry_number") := "rotation/Cinfv#/group/symmetry_number"
   ),
   ("invariants") := rec(
+    ("binary") := rec(
+      ("generators") := [
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 2 )
+      ],
+      ("ring") := "double/2Cinf#/invariants/binary"
+    ),
+    ("molien") := rec( ("families") := "double/2Cinf#/invariants/molien/families", ("levels") := [] ),
     ("two_vectors") := "magnetic/Cinfv-Cinf#/invariants/two_vectors",
     ("vector_pairs") := "magnetic/Cinfv-Cinf#/invariants/vector_pairs"
   ),
@@ -788,6 +795,7 @@ o3md := rec(
     rec( ("component") := "Cphi", ("sign") := 1 ),
     rec( ("component") := "sv", ("sign") := -1 )
   ],
+  ("spin_orbitals") := "double/2Cinfv#/spin_orbitals",
   ("splitting") := [
     rec(
       ("blocks") := [

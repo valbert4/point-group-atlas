@@ -371,6 +371,23 @@ o3m = {
     },
     'invariants': {
         'bases': 'rotation/Cinfh#/subduction_basis',
+        'corepresentations': [
+            {
+                'case': 'a',
+                'corepresentation': 'A',
+                'dim': 1,
+                'generator_degrees': [1],
+                'hilbert_series': {'denominator': [1], 'numerator': [1]}
+            },
+            {
+                'case': 'c',
+                'corepresentation': '1E',
+                'dim': 2,
+                'generator_degrees': [2],
+                'hilbert_series': {'denominator': [2], 'numerator': [1]},
+                'index': 'n'
+            }
+        ],
         'every_rank': {
             'electric': '1 for J even',
             'electric-toroidal': '1 for J odd',

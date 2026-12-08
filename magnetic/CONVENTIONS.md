@@ -317,8 +317,12 @@ the block of its partner at the same $`J`$ and $`\kappa`$. Its kets times the sp
 copy is then multiplied by $`\pm 1`$, the sign that gives the first nonzero coefficient of partner 1, in the order of
 its components, the phase form of section 14. In case (b) the sign is that of $`v^{(1)}`$, and in case (c) that of the
 block of $`\Lambda`$. The splitting matrices are the same at every $`J`$ and both parities. At the parity
-$`-(-1)^J`$ a block of $`\mathsf{G}`$ is that of $`\Gamma \otimes \det`$ with the intertwiner and the factor of
-section 14.3, the factor 1 for a complex pair, as in section 35.2.
+$`-(-1)^J`$ a block of $`\mathsf{G}`$ is the block of volume I at that parity. For an axial or continuous
+$`\mathsf{G}`$ it is the block of rule 6 of section 14.1, whose partners can change order and gain the factor
+$`\mathrm{i}`$. For $`\mathsf{T_{h}}`$, $`\mathsf{O_{h}}`$, $`\mathsf{T_{d}}`$ and $`\mathsf{I_{h}}`$ it is the block
+of section 14.3. The records build it from the block of $`\Gamma`$ at the parity $`(-1)^J`$ with the intertwiner onto
+$`\Gamma \otimes \det`$ of first nonzero entry 1. A factor $`\pm 1`$ or $`\pm\mathrm{i}`$ then adapts the
+block to time reversal (section 14), the factor 1 for a complex pair.
 
 The index $`\kappa`$ numbers the copies of one corepresentation at one $`J`$ in the irrep order of $`\mathsf{G}`$,
 then by the index $`\kappa`$ of the block of $`\mathsf{G}`$. The copies are orthonormal, as in section 14.
@@ -397,7 +401,8 @@ D^{\Gamma}(\mathsfit{h})^{\dagger} S = S\, \mathcal{D}(\mathsfit{h})^{*} \quad \
 ```
 
 Here $`D^{\Gamma}`$ is the irrep of $`\mathsf{G}`$ on the copy, block-diagonal for a complex pair, and $`W`$ is the
-matrix of time reversal on the copy (section 14). The element $`\mathsfit{g}`$ is that of the representative
+matrix of time reversal on the copy (section 14). An element $`\mathsfit{h}`$ of $`\mathsf{H}`$ enters the matrices of
+$`\mathsf{G}`$ as its image, of matrix $`F\, P(\mathsfit{h})\, F^{-1}`$ (section 30.3). The element $`\mathsfit{g}`$ is that of the representative
 $`\mathsfit{a} = \varTheta\mathsfit{g}`$, and $`\mathcal{D}(\mathsfit{a}) = U K`$. The matrix $`S`$ is unique up to
 the commutant of the term, and it takes the forms of section 38.1 on its column 1:
 
@@ -596,8 +601,8 @@ copy of $`\Gamma`$ in $`\mathcal{D} \otimes \mathcal{D}`$ (section 38.1). Each o
 and multiplied on the right by $`U^{*}`$, where $`\mathcal{D}(\varTheta) = U K`$. Its time parity (`time_parity`)
 is its sign under the exchange of the two factors times the sign of $`\varTheta^{2}`$ on the level. A copy of
 $`\Gamma`$ in the quantity is a block of section 14 at $`J`$, adapted to time reversal. At the parity
-$`-(-1)^{J}`$ it is the block of $`\Gamma \otimes \det`$ with the intertwiner and the factor of section 14.3, the
-factor 1 for a complex pair. Two copies of the time parity of the kind give the coupling
+$`-(-1)^{J}`$ it is the block of volume I at that parity, built as in section 32.4. This block is that of rule 6 of
+section 14.1 for an axial or continuous $`\mathsf{G}`$ and that of section 14.3 otherwise. Two copies of the time parity of the kind give the coupling
 $`\sum_{\mu} A_{\mu} \otimes B_{\mu}^{\dagger}`$, normalized and multiplied by the factor `xi`, 1 or
 $`\mathrm{i}`$, that makes it Hermitian. Here $`A_{\mu}`$ and $`B_{\mu}`$ are the partners of the two copies. For a complex
 pair $`\Gamma`$ the sum $`X`$ runs over the partners of its first irrep, and the couplings are $`X + X^{\dagger}`$
@@ -662,7 +667,8 @@ The field `properties` has these fields:
 - `g_matrix_rank`: the rank of a generic combination of these couplings, read as a map from the three components
   of the quantity to the operators.
 - `dipolar`, `octupolar` (a level of dimension 2): the dimension of the traceless operators reached at magnetic rank
-  1, and that of those first reached at magnetic rank 3.
+  1, and the dimension of those reached at magnetic rank 3 and not at magnetic rank 1. The second number includes
+  the operators also reached at rank 2.
 - `splits_first_order`: for each kind that splits the level, its ranks up to 2 with more couplings than the
   multipoles of section 35.1.
 - `first_rank_splitting`: the least rank at which a quantity even (`even`) and one odd (`odd`) under time reversal
@@ -681,6 +687,54 @@ A document sets in its section Couplings of a level the counts, `operator_span`,
 level of dimension 1 couples to a quantity only through the multipoles of the section Multipoles.
 
 Continuous groups. The fields of a record of a continuous group follow section 37.8.
+
+### 35.3 Invariants of a corepresentation
+
+The field `corepresentations` of `invariants` gives the invariant polynomials of each corepresentation
+$`\mathcal{D}`$ of the group, in the order of `corepresentations`, with `corepresentation`, `case` and `dim`. A
+polynomial in the partners $`x_1, \dots, x_d`$ of a copy of $`\mathcal{D}`$ (section 32.4) is a ket of a symmetric
+power of the copy. An element acts on it as on the copy: an element $`\mathsfit{h}`$ of $`\mathsf{H}`$ by the partner
+law, and $`\mathsfit{a}^{-1}`$ by the matrix $`U^{*}`$ after the conjugation of the coefficients, with
+$`\mathcal{D}(\mathsfit{a}) = U K`$.
+
+The invariants of $`\mathsf{H}`$ in these polynomials are those of $`D^{\Lambda}`$, $`D^{\Lambda} \oplus D^{\Lambda}`$
+or $`D^{\Lambda} \oplus D^{\Lambda^{\mathsfit{a}}}`$ in the cases (a), (b) and (c). Every antiunitary element acts on
+them alike, as an antilinear map of square 1, since $`\mathsfit{a}^{2}`$ lies in $`\mathsf{H}`$. The invariants of
+$`\mathsf{M}`$ are the polynomials that this map fixes, a ring over $`\mathbb{R}`$ of the Hilbert series of the
+invariants of $`\mathsf{H}`$ [Kop82, section 2]. Each entry has these fields:
+
+- `hilbert_series`: the Molien series $`\lvert\mathsf{H}\rvert^{-1}\sum_{\mathsfit{h}} 1/\det(1 - t\,\mathcal{D}(\mathsfit{h}))`$,
+  with `numerator` and `denominator` as in section 19. Where $`\mathcal{D}`$ is a level of $`\mathsf{H}`$ of section 19
+  (case (a), dimension 2 or more), they are the pointers to its numerator of the trivial irrep and to its denominator.
+- `generators`: the generators of the invariants of $`\mathsf{M}`$, each with its `degree`.
+- `ring` and `conjugator` (a level whose chain names an image record, section 19): the pointers to the invariant
+  polynomials of that record (section 13.1) and to the matrix $`u`$ of the chain.
+- `complete`: whether the generators generate the ring, with `degree_cap` where they stop at a degree.
+
+Where the entry has `ring`, a generator is a combination of the invariant polynomials $`f`$ of the image record. Each
+$`f(x)`$ is read as $`f(x\,u^{-1})`$ in the partners (`components`: `generator`, its index from 1, and the coefficient).
+Otherwise a generator is a polynomial in the partners (`components`: `exponents` and the coefficient). The generators of
+one degree are the invariants of $`\mathsf{M}`$ orthogonal, for the Fischer product (section 13.1), to the products of
+the generators of lower degree. They are the reduced row echelon basis over $`\mathbb{R}`$ of these invariants, by the
+real and imaginary parts of their coefficients. The coefficients are in descending lexicographic order of the monomials,
+or in the order of the generators of the image. Each generator has the scale of section 32.4.
+
+The generators of a corepresentation of dimension 1 or 2 run up to the degree of the order of its group of matrices.
+This order bounds the degrees of a generating set [Ben93], so these generators are complete. Those of a level with
+`ring` are the ring's, complete in volume I. The levels $`\mathrm{\scriptsize G}`$ and $`\mathrm{\scriptsize H}`$ of
+$`\mathsf{I}`$ and $`\mathsf{I_{h}}`$ give their generators up to the degree `degree_cap`, computed with Sage [Sag26]
+and Singular [DGPS25]. They are complete where a homogeneous system of parameters lies among them and their products
+span the invariants up to the last degree of the numerator of the series over its degrees. On the level
+$`\mathrm{\scriptsize H}_{\mathrm{u}}`$ the inversion acts as $`-1`$, so its invariants are the even part of the ring of
+$`\mathrm{\scriptsize H}`$. That part is generated by the even generators of $`\mathrm{\scriptsize H}`$ and the products
+of two odd ones, all of degree at most 14, and the generators of $`\mathrm{\scriptsize H}_{\mathrm{u}}`$ span it up to
+degree 14.
+
+Continuous groups. A continuous record gives each family of corepresentations with `index`, `case`, `dim`,
+`hilbert_series` and the degrees of its generators (`generator_degrees`). A family of dimension 1 has the invariant
+$`x_1`$ or $`x_1^{2}`$ when its matrices are 1 or $`\pm 1`$, and the constants alone otherwise. A family of dimension 2
+has its invariant quadratic form. The families $`D^{(J)}`$ of $`\mathsf{SO(3)}`$ and $`\mathsf{O(3)}`$ give the series
+of their instances for $`J \le 4`$ (`instances`), and no generators.
 
 ## 36. Subgroup lattices
 
@@ -1142,6 +1196,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsf{G1'}`$ | the group $`\mathsf{G} \times \{\mathsfit{E}, \varTheta\}`$ of magnetic type II, with $`\mathsf{O(3)1'}`$ the parent | 30.1 |
 | $`\mathsfit{g}^{-1}`$ | the inverse of $`\mathsfit{g}`$ | 0.1 |
 | $`\Gamma`$ | an irrep of $`\mathsf{G}`$, with $`\Gamma'`$ an irrep of the parent record $`\mathsf{T}`$, $`\mathsf{O}`$ or $`\mathsf{I}`$ whose bases a derived record relabels | 6 |
+| generators | the generators of the invariant polynomials of a corepresentation that the group fixes, or their degrees | 35.3 |
 | $`\mathsf{G}(\mathsf{H})`$ | the group $`\mathsf{H} \cup \varTheta(\mathsf{G} \setminus \mathsf{H})`$ of magnetic type III | 30.1 |
 | $`\mathnormal{g}`$ rank | the $`\mathnormal{g}`$-matrix rank of a level, the rank of a generic combination of its couplings of magnetic rank 1 | 35.2 |
 | $`\mathnormal{g}`$ span | the operator span of a level, the dimension of the real span of the operators of its couplings of magnetic rank 1 | 35.2 |

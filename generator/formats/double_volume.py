@@ -241,8 +241,10 @@ def heading_anchors(work):
 
 def compile_volume(tex, out, files=()):
     """Compile the volume as volume.compile_volume does, the labels of both files of conventions
-    required at their headings."""
-    env = dict(os.environ, **pdf.ENVIRONMENT)
+    required at their headings.  The volume of the magnetic double groups passes TeX's default main memory (5000000
+    words) since its part Spinors and tensors (round 16): the compile adds memory at run time (Web2C's extra_mem_top
+    and extra_mem_bot), which changes no output."""
+    env = dict(os.environ, **pdf.ENVIRONMENT, extra_mem_top="5000000", extra_mem_bot="5000000")
     with tempfile.TemporaryDirectory() as work:
         serialize.write_text(os.path.join(work, "volume.tex"), tex)
         for path, text in dict(files).items():

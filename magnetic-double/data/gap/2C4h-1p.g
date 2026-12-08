@@ -1277,6 +1277,91 @@ o3md := rec(
     ("symmetry_number") := "rotation/C4h#/group/symmetry_number"
   ),
   ("invariants") := rec(
+    ("binary") := rec(
+      ("generators") := [
+        rec( ("components") := [ rec( ("e") := E(4), ("generator") := 1 ) ], ("degree") := 2 ),
+        rec(
+          ("components") := [ rec( ("e") := 1, ("generator") := 2 ), rec( ("e") := 1, ("generator") := 3 ) ],
+          ("degree") := 8
+        ),
+        rec(
+          ("components") := [
+            rec( ("generator") := 2, ("q") := [ 1, 1 ] ),
+            rec( ("generator") := 3, ("q") := [ -1, 1 ] )
+          ],
+          ("degree") := 8,
+          ("factor") := E(4)
+        )
+      ],
+      ("real_form") := "non-split",
+      ("relation") := rec(
+        ("degree") := 16,
+        ("terms") := [
+          rec( ("exponents") := [ 0, 0, 2 ], ("value") := -1 ),
+          rec( ("exponents") := [ 0, 2, 0 ], ("value") := -1 ),
+          rec( ("exponents") := [ 8, 0, 0 ], ("value") := 4 )
+        ]
+      ),
+      ("ring") := "double/2C4h#/invariants/binary",
+      ("semi_invariants") := [
+        rec(
+          ("case") := "a",
+          ("generators") := [
+            rec(
+              ("components") := [ rec( ("e") := 1, ("generator") := 1 ), rec( ("e") := 1, ("generator") := 2 ) ],
+              ("degree") := 4
+            ),
+            rec(
+              ("components") := [
+                rec( ("generator") := 1, ("q") := [ 1, 1 ] ),
+                rec( ("generator") := 2, ("q") := [ -1, 1 ] )
+              ],
+              ("degree") := 4,
+              ("factor") := E(4)
+            )
+          ],
+          ("irrep") := "Bg",
+          ("module") := "double/2C4h#/invariants/binary/semi_invariants/0"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "1E1g",
+          ("module") := "double/2C4h#/invariants/binary/semi_invariants/1",
+          ("partner") := "2E1g"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "2E1g",
+          ("module") := "double/2C4h#/invariants/binary/semi_invariants/2",
+          ("partner") := "1E1g"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "1E1hg",
+          ("module") := "double/2C4h#/invariants/binary/semi_invariants/3",
+          ("partner") := "2E1hg"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "2E1hg",
+          ("module") := "double/2C4h#/invariants/binary/semi_invariants/4",
+          ("partner") := "1E1hg"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "1E3hg",
+          ("module") := "double/2C4h#/invariants/binary/semi_invariants/5",
+          ("partner") := "2E3hg"
+        ),
+        rec(
+          ("case") := "c",
+          ("irrep") := "2E3hg",
+          ("module") := "double/2C4h#/invariants/binary/semi_invariants/6",
+          ("partner") := "1E3hg"
+        )
+      ]
+    ),
+    ("molien") := "double/2C4h#/invariants/molien",
     ("two_vectors") := "magnetic/C4h-1p#/invariants/two_vectors",
     ("vector_pairs") := "magnetic/C4h-1p#/invariants/vector_pairs"
   ),
@@ -1494,6 +1579,7 @@ o3md := rec(
     ]
   ),
   ("schema") := "point-group-atlas/magnetic-double/group/1",
+  ("spin_orbitals") := "double/2C4h#/spin_orbitals",
   ("subduction_corepresentations") := rec(
     ("g") := [
       rec( ("1E1hg") := 1, ("1E1hu") := 0, ("1E3hg") := 0, ("1E3hu") := 0 ),

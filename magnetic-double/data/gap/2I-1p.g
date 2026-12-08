@@ -20211,6 +20211,104 @@ o3md := rec(
     ("symmetry_number") := "rotation/I#/group/symmetry_number"
   ),
   ("invariants") := rec(
+    ("binary") := rec(
+      ("generators") := [
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 12 ),
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 20 ),
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 3 ) ], ("degree") := 30 )
+      ],
+      ("real_form") := "split",
+      ("relation") := rec(
+        ("degree") := 60,
+        ("terms") := [
+          rec( ("exponents") := [ 0, 0, 2 ], ("value") := 100+200*E(5)^2+200*E(5)^3 ),
+          rec( ("exponents") := [ 0, 3, 0 ], ("value") := -3125 ),
+          rec( ("exponents") := [ 5, 0, 0 ], ("value") := 27 )
+        ]
+      ),
+      ("ring") := "double/2I#/invariants/binary",
+      ("semi_invariants") := []
+    ),
+    ("higher") := [
+      rec(
+        ("case") := "a",
+        ("corepresentation") := "G3h",
+        ("dim") := 4,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 4 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 4 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 3 ) ], ("degree") := 6 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 4 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 5 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 6 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 7 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 8 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 9 ) ], ("degree") := 12 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 10 ) ], ("degree") := 12 )
+        ],
+        ("ring") := "double/2I#/invariants/higher/0"
+      ),
+      rec(
+        ("case") := "a",
+        ("corepresentation") := "I5h",
+        ("dim") := 6,
+        ("generators") := [
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 4 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 2 ) ], ("degree") := 4 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 3 ) ], ("degree") := 4 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 4 ) ], ("degree") := 4 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 5 ) ], ("degree") := 6 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 6 ) ], ("degree") := 6 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 7 ) ], ("degree") := 6 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 8 ) ], ("degree") := 6 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 9 ) ], ("degree") := 6 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 10 ) ], ("degree") := 6 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 11 ) ], ("degree") := 6 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 12 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 13 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 14 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 15 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 16 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 17 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 18 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 19 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 20 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 21 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 22 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 23 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 24 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 25 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 26 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 27 ) ], ("degree") := 8 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 28 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 29 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 30 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 31 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 32 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 33 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 34 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 35 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 36 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 37 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 38 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 39 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 40 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 41 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 42 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 43 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 44 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 45 ) ], ("degree") := 10 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 46 ) ], ("degree") := 12 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 47 ) ], ("degree") := 12 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 48 ) ], ("degree") := 12 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 49 ) ], ("degree") := 12 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 50 ) ], ("degree") := 12 ),
+          rec( ("components") := [ rec( ("e") := 1, ("generator") := 51 ) ], ("degree") := 12 )
+        ],
+        ("ring") := "double/2I#/invariants/higher/1"
+      )
+    ],
+    ("molien") := "double/2I#/invariants/molien",
     ("two_vectors") := "magnetic/I-1p#/invariants/two_vectors",
     ("vector_pairs") := "magnetic/I-1p#/invariants/vector_pairs"
   ),
@@ -20448,6 +20546,7 @@ o3md := rec(
     ]
   ),
   ("schema") := "point-group-atlas/magnetic-double/group/1",
+  ("spin_orbitals") := "double/2I#/spin_orbitals",
   ("subduction_corepresentations") := rec(
     ("g") := [
       rec( ("E1h") := 1, ("E7h") := 0, ("G3h") := 0, ("I5h") := 0 ),

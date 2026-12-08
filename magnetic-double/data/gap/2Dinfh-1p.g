@@ -960,6 +960,13 @@ o3md := rec(
     ("symmetry_number") := "rotation/Dinfh#/group/symmetry_number"
   ),
   ("invariants") := rec(
+    ("binary") := rec(
+      ("generators") := [
+        rec( ("components") := [ rec( ("e") := 1, ("generator") := 1 ) ], ("degree") := 4 )
+      ],
+      ("ring") := "double/2Dinfh#/invariants/binary"
+    ),
+    ("molien") := "double/2Dinfh#/invariants/molien",
     ("two_vectors") := "magnetic/Dinfh-1p#/invariants/two_vectors",
     ("vector_pairs") := "magnetic/Dinfh-1p#/invariants/vector_pairs"
   ),
@@ -1374,6 +1381,7 @@ o3md := rec(
     ("symbols") := rec( ("index") := "n", ("rank") := "J" )
   ),
   ("schema") := "point-group-atlas/magnetic-double/group-continuous/1",
+  ("spin_orbitals") := "double/2Dinfh#/spin_orbitals",
   ("subduction_corepresentations") := rec(
     ("g") := [
       [ rec( ("corepresentation") := "Ehg", ("index") := 1/2, ("multiplicity") := 1 ) ],

@@ -401,6 +401,11 @@ o3md = <|
     "symmetry_number" -> "rotation/Dinf#/group/symmetry_number"
   |>,
   "invariants" -> <|
+    "binary" -> <|
+      "generators" -> {<|"components" -> {<|"e" -> 1, "generator" -> 1|>}, "degree" -> 2|>},
+      "ring" -> "double/2Cinf#/invariants/binary"
+    |>,
+    "molien" -> <|"families" -> "double/2Cinf#/invariants/molien/families", "levels" -> {}|>,
     "two_vectors" -> "magnetic/Dinf-Cinf#/invariants/two_vectors",
     "vector_pairs" -> "magnetic/Dinf-Cinf#/invariants/vector_pairs"
   |>,
@@ -755,6 +760,7 @@ o3md = <|
   "representative" -> <|"component" -> "c2p", "turn" -> {0, 1}|>,
   "schema" -> "point-group-atlas/magnetic-double/group-continuous/1",
   "signs" -> {<|"component" -> "Cphi", "sign" -> 1|>, <|"component" -> "c2p", "sign" -> -1|>},
+  "spin_orbitals" -> "double/2Dinf#/spin_orbitals",
   "splitting" -> {
     <|
       "blocks" -> {

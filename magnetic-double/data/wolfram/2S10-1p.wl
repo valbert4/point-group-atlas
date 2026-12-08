@@ -2106,6 +2106,87 @@ o3md = <|
     "symmetry_number" -> "rotation/S10#/group/symmetry_number"
   |>,
   "invariants" -> <|
+    "binary" -> <|
+      "generators" -> {
+        <|"components" -> {<|"e" -> Exp[2 Pi I/4], "generator" -> 1|>}, "degree" -> 2|>,
+        <|
+          "components" -> {<|"e" -> 1, "generator" -> 2|>, <|"e" -> 1, "generator" -> 3|>},
+          "degree" -> 10
+        |>,
+        <|
+          "components" -> {<|"generator" -> 2, "q" -> {1, 1}|>, <|"generator" -> 3, "q" -> {-1, 1}|>},
+          "degree" -> 10,
+          "factor" -> Exp[2 Pi I/4]
+        |>
+      },
+      "real_form" -> "pointless",
+      "relation" -> <|
+        "degree" -> 20,
+        "terms" -> {
+          <|"exponents" -> {0, 0, 2}, "value" -> 1|>,
+          <|"exponents" -> {0, 2, 0}, "value" -> 1|>,
+          <|"exponents" -> {10, 0, 0}, "value" -> 4|>
+        }
+      |>,
+      "ring" -> "double/2S10#/invariants/binary",
+      "semi_invariants" -> {
+        <|
+          "case" -> "c",
+          "irrep" -> "1E1g",
+          "module" -> "double/2S10#/invariants/binary/semi_invariants/0",
+          "partner" -> "2E1g"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E1g",
+          "module" -> "double/2S10#/invariants/binary/semi_invariants/1",
+          "partner" -> "1E1g"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E2g",
+          "module" -> "double/2S10#/invariants/binary/semi_invariants/2",
+          "partner" -> "2E2g"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E2g",
+          "module" -> "double/2S10#/invariants/binary/semi_invariants/3",
+          "partner" -> "1E2g"
+        |>,
+        <|
+          "case" -> "b",
+          "irrep" -> "A5hg",
+          "module" -> "double/2S10#/invariants/binary/semi_invariants/4",
+          "pairs" -> {<|"components" -> {<|"e" -> 1, "generator" -> 1|>}, "degree" -> 5|>}
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E1hg",
+          "module" -> "double/2S10#/invariants/binary/semi_invariants/5",
+          "partner" -> "2E1hg"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E1hg",
+          "module" -> "double/2S10#/invariants/binary/semi_invariants/6",
+          "partner" -> "1E1hg"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "1E3hg",
+          "module" -> "double/2S10#/invariants/binary/semi_invariants/7",
+          "partner" -> "2E3hg"
+        |>,
+        <|
+          "case" -> "c",
+          "irrep" -> "2E3hg",
+          "module" -> "double/2S10#/invariants/binary/semi_invariants/8",
+          "partner" -> "1E3hg"
+        |>
+      }
+    |>,
+    "molien" -> "double/2S10#/invariants/molien",
     "two_vectors" -> "magnetic/S10-1p#/invariants/two_vectors",
     "vector_pairs" -> "magnetic/S10-1p#/invariants/vector_pairs"
   |>,
@@ -2383,6 +2464,7 @@ o3md = <|
     }
   |>,
   "schema" -> "point-group-atlas/magnetic-double/group/1",
+  "spin_orbitals" -> "double/2S10#/spin_orbitals",
   "subduction_corepresentations" -> <|
     "g" -> {
       <|"1E1hg" -> 1, "1E1hu" -> 0, "1E3hg" -> 0, "1E3hu" -> 0, "A5hg" -> 0, "A5hu" -> 0|>,

@@ -554,7 +554,18 @@ $a$ & $b$ & polynomial & $a$ & $b$ & polynomial\\\midrule\endhead
 2 & 2 & $u_{x}^{2}v_{x}^{2} + 2u_{x}u_{y}v_{x}v_{y} + u_{y}^{2}v_{y}^{2}$ & 3 & 1 & $u_{x}^{3}v_{x} - 3u_{x}^{2}u_{y}v_{y} - 3u_{x}u_{y}^{2}v_{x} + u_{y}^{3}v_{y}$\\*
 2 & 2 & $u_{x}^{2}v_{x}v_{y} - u_{x}u_{y}v_{x}^{2} + u_{x}u_{y}v_{y}^{2} - u_{y}^{2}v_{x}v_{y}$ & 3 & 1 & $u_{x}^{3}v_{y} + 3u_{x}^{2}u_{y}v_{x} - 3u_{x}u_{y}^{2}v_{y} - u_{y}^{3}v_{x}$\\
 \bottomrule\end{longtable}}
-\needspace{46pt}
+\needspace{150pt}
 \paragraph{$\jahn{aeV}$ and $\jahn{aeV}$.}
 The vectors are two axial vectors odd under time reversal, such as two magnetic fields. The tables of the pair are those of the pair $\jahn{V}$ and $\jahn{V}$ of \href{../../../rotation/data/pdf/S8.pdf}{$\grp{S_{8}}$} in volume I, in the section Invariants in two vectors of its document.
+\needspace{103pt}
+\section{Invariants of the corepresentations}\label{s:corep_invariants}
+Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.35.3}{35.3}.
+\leavevmode\label{n:local.partner.corep}\label{n:function.molien.corep}A polynomial in the partners $x_1, \dots, x_d$ of a copy of a corepresentation (section~\ref{s:bases} for the copies) is invariant when every element of $\grp{C_{8}}(\grp{C_{4}})$ leaves it unchanged, an antiunitary element conjugating its coefficients. The invariants of $\grp{C_{4}}$ in these polynomials are those of the irreps of the corepresentation. The antiunitary elements act on them as one antilinear map, and the polynomials that it fixes are the invariants of $\grp{C_{8}}(\grp{C_{4}})$, with the Molien series $H(t)$ of those of $\grp{C_{4}}$ (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.35.3}{35.3}).\label{n:head.generators.corep} A row gives a corepresentation, its dimension $d$, $H(t)$ and the generators that the antiunitary map fixes. A generator of dimension 1 is written in $x = x_1$.
+{\small\begin{longtable}{@{}lrll@{}}\toprule
+corep & $d$ & $H(t)$ & generators\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irr{a}$ & 1 & $1/(1-t)$ & $x$\\*
+$\irr{b}\,\irr{b}$ & 2 & $(1 + t^{2})/(1-t^{2})^{2}$ & $x_{1}^{2} + x_{2}^{2}$, $\iunit{}\left(x_{1}^{2} - x_{2}^{2}\right)$, $\iunit{}\,x_{1}x_{2}$\\*
+$\conjpair{1}\irr{e}\,\conjpair{2}\irr{e}$ & 2 & $(1 + t^{4})/((1-t^{2})(1-t^{4}))$ & $-\rootunity{8}^{3}\,x_{1}x_{2}$, $x_{1}^{4} + x_{2}^{4}$, $\iunit{}\left(x_{1}^{4} - x_{2}^{4}\right)$\\
+\bottomrule\end{longtable}}
 \end{document}

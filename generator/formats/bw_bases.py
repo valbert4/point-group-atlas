@@ -79,37 +79,69 @@ def continuous(D):
     return D.stored.get("domain") == "continuous"
 
 
+def index_value(idx):
+    """An index of the record ("3", "3/2") as the number that the subduction tables pass to corep_tex: an int or a
+    Fraction, so that the label of a block is the label of the same corepresentation there."""
+    q = Fraction(idx)
+    return int(q) if q.denominator == 1 else q
+
+
+def index_plain(idx):
+    """An index as the labels of the families write it in their templates: 3, 3/2."""
+    q = Fraction(idx)
+    return "%d" % q if q.denominator == 1 else "%d/%d" % (q.numerator, q.denominator)
+
+
 def corep_cell(D, blk):
-    """The corepresentation of a block: its label, at its index in a continuous group."""
+    """The corepresentation of a block: its label, at its index in a continuous group, as the document's table of the
+    subduction from the parent writes it."""
     if continuous(D):
         idx = blk.get("index")
-        return D.corep_tex(blk["corepresentation"], index_text(D, idx) if idx is not None else None)
+        return D.corep_tex(blk["corepresentation"], index_value(idx) if idx is not None else None)
     return D.corep_label(D.corep_of[blk["corepresentation"]])
 
 
 def index_text(D, idx):
-    """An index of the record ("3", "3/2") as the documents set it."""
+    """An index of the record ("3", "3/2") as the documents set it: half_frac takes twice the value."""
     q = Fraction(idx)
     if q.denominator == 1:
         return "%d" % q
-    return half_frac(2 * q.numerator) if q.denominator == 2 else str(idx)
+    return half_frac(q.numerator) if q.denominator == 2 else str(idx)
 
 
 def g_family_tex(D, f, index=None):
-    """The label of the irrep of a family of G (volume I) or 2G (volume II) at an index, of the family without one."""
+    """The label of the irrep over R of a family of G (volume I) or of the corepresentation of 2G1' (volume II's
+    spinor family) at an index, of the family without one, as the document's table Descent of symmetry names its row:
+    a complex pair of volume I by the pair's label without the prefix, a complex pair of spinor families by both
+    labels."""
     if half(D):
         fam = D.gfam[f] if f in D.gfam else None
         if fam is None:
             return D.family_tex(f, index)
-        template = fam["label_template"]
+        templates = [fam["label_template"]]
+        if fam.get("conjugate_of"):
+            templates.append(D.gfam[fam["conjugate_of"]]["label_template"])
     else:
-        template = {x["id"]: x for x in D.Grec["character_functions"]["irrep_families"]}[f]["label_template"]
-    if index is not None:
-        if "(J" in template or "(j" in template:
-            template = template.replace("J", index).replace("j", index)
-        else:
-            template = template.replace("_n", "_" + (index if len(index) == 1 else "{%s}" % index))
-    return irrep_label(template)
+        gdoc = getattr(D, "Gdoc", None)
+        pair = gdoc.pair_label.get(f) if gdoc is not None else None
+        templates = [pair or {x["id"]: x for x in D.Grec["character_functions"]["irrep_families"]}[f]["label_template"]]
+    out = []
+    for template in templates:
+        if half(D):
+            # volume II's spinor families, written as the document's spinor labels (double_continuous.label_tex)
+            from .double_continuous import label_tex
+            if index is not None:
+                template = template.replace("(j", "(%s" % index, 1).replace("(J", "(%s" % index, 1) \
+                    if ("(j" in template or "(J" in template) else template.replace("_n", "_%s" % index, 1)
+            out.append(label_tex(template))
+            continue
+        if index is not None:
+            if "(J" in template or "(j" in template:
+                template = template.replace("J", index).replace("j", index)
+            else:
+                template = template.replace("_n", "_" + (index if len(index) == 1 else "{%s}" % index))
+        out.append(irrep_label(template))
+    return r"\,".join(out)
 
 
 def from_cell(D, blk):
@@ -117,7 +149,7 @@ def from_cell(D, blk):
     src = blk["from"]
     if continuous(D):
         idx = src.get("index")
-        label = g_family_tex(D, src["irrep"], index_text(D, idx) if idx is not None else None)
+        label = g_family_tex(D, src["irrep"], index_plain(idx) if idx is not None else None)
     elif half(D):
         label = D.irrep_id(src["irrep"])
     else:
@@ -279,7 +311,8 @@ def condition_tex(D, cond, symbol):
     """A condition of the cases of a splitting matrix: every index, an even or odd index (n, J or j), or an even or odd
     n - 1/2 at a half-integer index."""
     if cond == "always":
-        return "every $%s$" % symbol
+        # a family without an index (such as the trivial one) has no case
+        return "every $%s$" % symbol if symbol else ""
     word, parity = cond.rsplit(" ", 1)
     if word.endswith(" - 1/2"):
         return r"$%s - \tfrac{1}{2}$ %s" % (word[:-6], parity)
@@ -301,7 +334,7 @@ def splitting_cases(D):
             idx = blk.get("index")
             label = D.corep_tex(blk["corepresentation"], "J" if idx == "j" else idx)
             for c in blk["cases"]:
-                rows.append(("$%s$" % glabel, "$%s$" % label, condition_tex(D, c["condition"], sym or "n"),
+                rows.append(("$%s$" % glabel, "$%s$" % label, condition_tex(D, c["condition"], sym),
                              s_tex(D, c, dhat)))
     spherical = any("diagonal" in c for e in D.stored["splitting"] for blk in e["blocks"] for c in blk["cases"])
     D.w(D.define("matrix.intertwiner", "head.case")

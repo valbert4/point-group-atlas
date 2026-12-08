@@ -139,6 +139,39 @@ o3md = <|
     "symmetry_number" -> "rotation/C1#/group/symmetry_number"
   |>,
   "invariants" -> <|
+    "binary" -> <|
+      "generators" -> {
+        <|
+          "components" -> {<|"e" -> 1, "generator" -> 1|>, <|"e" -> 1, "generator" -> 3|>},
+          "degree" -> 2
+        |>,
+        <|
+          "components" -> {<|"generator" -> 1, "q" -> {1, 1}|>, <|"generator" -> 3, "q" -> {-1, 1}|>},
+          "degree" -> 2,
+          "factor" -> Exp[2 Pi I/4]
+        |>,
+        <|"components" -> {<|"e" -> Exp[2 Pi I/4], "generator" -> 2|>}, "degree" -> 2|>
+      },
+      "real_form" -> "pointless",
+      "relation" -> <|
+        "degree" -> 4,
+        "terms" -> {
+          <|"exponents" -> {0, 0, 2}, "value" -> 4|>,
+          <|"exponents" -> {0, 2, 0}, "value" -> 1|>,
+          <|"exponents" -> {2, 0, 0}, "value" -> 1|>
+        }
+      |>,
+      "ring" -> "double/2C1#/invariants/binary",
+      "semi_invariants" -> {
+        <|
+          "case" -> "b",
+          "irrep" -> "A1h",
+          "module" -> "double/2C1#/invariants/binary/semi_invariants/0",
+          "pairs" -> {<|"components" -> {<|"e" -> 1, "generator" -> 1|>}, "degree" -> 1|>}
+        |>
+      }
+    |>,
+    "molien" -> "double/2C1#/invariants/molien",
     "two_vectors" -> "magnetic/C1-1p#/invariants/two_vectors",
     "vector_pairs" -> "magnetic/C1-1p#/invariants/vector_pairs"
   |>,
@@ -239,6 +272,7 @@ o3md = <|
     }
   |>,
   "schema" -> "point-group-atlas/magnetic-double/group/1",
+  "spin_orbitals" -> "double/2C1#/spin_orbitals",
   "subduction_corepresentations" -> <|
     "g" -> {
       <|"A1h" -> 1|>,
