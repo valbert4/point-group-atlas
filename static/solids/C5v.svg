@@ -1,0 +1,89 @@
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink'><symbol id='s' viewBox='-28.71 -43.654 37.789 33.735'>
+<g style='--f16:color-mix(in srgb,var(--solid-face) 16%,var(--solid-ground));--f19:color-mix(in srgb,var(--solid-face) 19%,var(--solid-ground));--f26:color-mix(in srgb,var(--solid-face) 26%,var(--solid-ground));--f30:color-mix(in srgb,var(--solid-face) 30%,var(--solid-ground));--f34:color-mix(in srgb,var(--solid-face) 34%,var(--solid-ground));--f47:color-mix(in srgb,var(--solid-face) 47%,var(--solid-ground));--i85:color-mix(in srgb,var(--solid-ink) 85%,var(--solid-ground))'>
+<g stroke-miterlimit='10' transform='translate(-9.815,-25.213)scale(0.996264,-0.996264)'>
+<g style='fill:var(--solid-ink);stroke:var(--solid-ink)'>
+<g stroke-width='0.4'>
+<g style='fill:var(--f34);stroke:var(--f34)'>
+<g fill-opacity='0.42'>
+<path d='M0 18.21L18.665-6.829L0-1.736Z' stroke='none'/>
+</g>
+</g>
+<g style='fill:var(--f26);stroke:var(--f26)'>
+<g fill-opacity='0.42'>
+<path d='M0-1.736L-18.665-6.829L0 18.21Z' stroke='none'/>
+</g>
+</g>
+<g style='fill:var(--f47);stroke:var(--f47)'>
+<g fill-opacity='0.42'>
+<path d='M18.665-6.829L11.552-15.052H-11.552L-18.665-6.829L0-1.736Z' stroke='none'/>
+</g>
+</g>
+<g style='fill:var(--f30);stroke:var(--f30)'>
+<g fill-opacity='0.42'>
+<path d='M0 18.21L11.552-15.052L18.665-6.829Z' stroke='none'/>
+</g>
+</g>
+<g style='fill:var(--f16);stroke:var(--f16)'>
+<g fill-opacity='0.42'>
+<path d='M-18.665-6.829L-11.552-15.052L0 18.21Z' stroke='none'/>
+</g>
+</g>
+<g style='fill:var(--f19);stroke:var(--f19)'>
+<g fill-opacity='0.42'>
+<path d='M0 18.21L-11.552-15.052H11.552Z' stroke='none'/>
+</g>
+</g>
+<g style='fill:var(--i85);stroke:var(--i85)'>
+<g stroke-width='0.6'>
+<g stroke-linecap='round'>
+<path d='M11.552-15.052L18.665-6.829' fill='none'/>
+</g>
+</g>
+</g>
+<g style='fill:var(--i85);stroke:var(--i85)'>
+<g stroke-width='0.6'>
+<g stroke-linecap='round'>
+<path d='M18.665-6.829L0 18.21' fill='none'/>
+</g>
+</g>
+</g>
+<g style='fill:var(--i85);stroke:var(--i85)'>
+<g stroke-width='0.6'>
+<g stroke-linecap='round'>
+<path d='M-11.552-15.052L-18.665-6.829' fill='none'/>
+</g>
+</g>
+</g>
+<g style='fill:var(--i85);stroke:var(--i85)'>
+<g stroke-width='0.6'>
+<g stroke-linecap='round'>
+<path d='M-18.665-6.829L0 18.21' fill='none'/>
+</g>
+</g>
+</g>
+<g style='fill:var(--i85);stroke:var(--i85)'>
+<g stroke-width='0.6'>
+<g stroke-linecap='round'>
+<path d='M-11.552-15.052H11.552' fill='none'/>
+</g>
+</g>
+</g>
+<g style='fill:var(--i85);stroke:var(--i85)'>
+<g stroke-width='0.6'>
+<g stroke-linecap='round'>
+<path d='M-11.552-15.052L0 18.21' fill='none'/>
+</g>
+</g>
+</g>
+<g style='fill:var(--i85);stroke:var(--i85)'>
+<g stroke-width='0.6'>
+<g stroke-linecap='round'>
+<path d='M11.552-15.052L0 18.21' fill='none'/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</symbol></svg>

@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.1 Subgroup lattice · 2C6h-1p · Point Group Atlas</title>
+<meta name="description" content="Exact tables of the 98 point groups, 116 double point groups, 270 magnetic point groups and 309 magnetic double point groups: characters, Clebsch–Gordan coefficients and bases, in JSON, GAP, Wolfram Language and SymPy.">
+<link rel="canonical" href="https://valbert4.github.io/point-group-atlas/magnetic-double/2C6h-1p/subgroups/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Point Group Atlas">
+<meta property="og:title" content="3.1 Subgroup lattice · 2C6h-1p · Point Group Atlas">
+<meta property="og:description" content="Exact tables of the 98 point groups, 116 double point groups, 270 magnetic point groups and 309 magnetic double point groups: characters, Clebsch–Gordan coefficients and bases, in JSON, GAP, Wolfram Language and SymPy.">
+<meta property="og:url" content="https://valbert4.github.io/point-group-atlas/magnetic-double/2C6h-1p/subgroups/">
+<meta property="og:image" content="https://valbert4.github.io/point-group-atlas/static/social.png?v=43552ccfbf">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The mark and the title of the Point Group Atlas">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+try { var t = localStorage.getItem("atlas-theme");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+} catch (e) {}
+</script>
+<link rel="icon" type="image/svg+xml" href="../../../static/favicon-magnetic-double.svg">
+<link rel="stylesheet" href="../../../static/site.css?v=52a9046ef8">
+<script src="../../../static/site.js?v=0fda260056" defer></script>
+</head>
+<body class="volume-magnetic-double group">
+<header class="bar"><a class="atlas" href="../../../"><svg class="logo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path class="c1" d="M55.55 47.7L95.94 47.7A46 46 0 0 0 84.11 19.14L55.55 47.7Z"/><path class="c0" d="M47.7 44.45L47.7 4.06A46 46 0 0 0 19.14 15.89L47.7 44.45Z"/><path class="c2" d="M44.45 52.3L4.06 52.3A46 46 0 0 0 15.89 80.86L44.45 52.3Z"/><path class="c3" d="M52.3 55.55L52.3 95.94A46 46 0 0 0 80.86 84.11L52.3 55.55Z"/><path class="c1 l" d="M52.3 44.45L80.86 15.89A46 46 0 0 0 52.3 4.06L52.3 44.45Z"/><path class="c0 l" d="M44.45 47.7L15.89 19.14A46 46 0 0 0 4.06 47.7L44.45 47.7Z"/><path class="c2 l" d="M47.7 55.55L19.14 84.11A46 46 0 0 0 47.7 95.94L47.7 55.55Z"/><path class="c3 l" d="M55.55 52.3L84.11 80.86A46 46 0 0 0 95.94 52.3L55.55 52.3Z"/></svg><img class="wordmark"
+ src="../../../static/wordmark.svg" alt="Point Group Atlas" width="816" height="91"></a><a class="volume" href="../../">Volume IV: magnetic double point groups</a>
+<span class="tools"><button type="button" class="daynight" title="Day or night"
+ aria-label="Switch between day and night">&#x1F312;</button><nav class="related" aria-label="related groups"><a class="cell volume-rotation" href="../../../rotation/C6h/subgroups/" aria-label="Volume I: C6h"><span class="grp">C<sub>6h</sub></span></a><a class="cell volume-double" href="../../../double/2C6h/subgroups/" aria-label="Volume II: 2C6h"><span class="grp">2C<sub>6h</sub></span></a><a class="cell volume-magnetic" href="../../../magnetic/C6h-1p/subgroups/" aria-label="Volume III: C6h1′"><span class="grp">C<sub>6h</sub>1′</span></a><span class="cell volume-magnetic-double on" aria-current="true"><span class="vh">Volume IV: </span><span class="grp">2C<sub>6h</sub>1′</span></span></nav></span></header>
+<nav class="crumbs" aria-label="breadcrumbs"><a href="../../../">Point Group Atlas</a> › <a href="../../">Volume IV</a> › <a href="../../#family-Cnh">C<sub><i>N</i>h</sub></a> › <a href="../"><span class="grp">2C<sub>6h</sub>1′</span></a> › <span><span class="no">3</span> Subgroups</span></nav>
+<nav class="tabs" aria-label="parts and sections"><ul class="parts"><li><a href="../identification/"><span class="no">1</span> The group</a></li><li><a href="../irreps/"><span class="no">2</span> Representations</a></li><li class="on"><a href="./"><span class="no">3</span> Subgroups</a></li><li><a href="../subduction_parent/"><span class="no">4</span> Angular momentum</a></li><li><a href="../level_couplings/"><span class="no">5</span> Spinors and tensors</a></li></ul><ul class="sections"><li class="on"><a href="./"><span class="no">3.1</span> Subgroup lattice</a></li></ul></nav>
+<main>
+<h1 id="s:subgroups"><span class="no">3.1</span> Subgroup lattice <a class="mark-link" href="#s:subgroups" aria-label="link to this heading">¶</a></h1>
+<p class="data">Data: <code>subgroup_lattice</code> in <a class="dl" href="https://github.com/valbert4/point-group-atlas/raw/d3582f07bdd29272de0105bb11b2895396d22e3d/magnetic-double/data/json/2C6h-1p.json" data-raw="https://raw.githubusercontent.com/valbert4/point-group-atlas/d3582f07bdd29272de0105bb11b2895396d22e3d/magnetic-double/data/json/2C6h-1p.json" download="2C6h-1p.json">JSON</a> · <a class="dl" href="https://github.com/valbert4/point-group-atlas/raw/d3582f07bdd29272de0105bb11b2895396d22e3d/magnetic-double/data/gap/2C6h-1p.g" data-raw="https://raw.githubusercontent.com/valbert4/point-group-atlas/d3582f07bdd29272de0105bb11b2895396d22e3d/magnetic-double/data/gap/2C6h-1p.g" download="2C6h-1p.g">GAP</a> · <a class="dl" href="https://github.com/valbert4/point-group-atlas/raw/d3582f07bdd29272de0105bb11b2895396d22e3d/magnetic-double/data/wolfram/2C6h-1p.wl" data-raw="https://raw.githubusercontent.com/valbert4/point-group-atlas/d3582f07bdd29272de0105bb11b2895396d22e3d/magnetic-double/data/wolfram/2C6h-1p.wl" download="2C6h-1p.wl">Wolfram Language</a> · <a class="dl" href="https://github.com/valbert4/point-group-atlas/raw/d3582f07bdd29272de0105bb11b2895396d22e3d/magnetic-double/data/sympy/2C6h-1p.py" data-raw="https://raw.githubusercontent.com/valbert4/point-group-atlas/d3582f07bdd29272de0105bb11b2895396d22e3d/magnetic-double/data/sympy/2C6h-1p.py" download="2C6h-1p.py">SymPy</a></p>
+<p>Conventions: sections <a href="../../../rotation/conventions/15/#conv.15">15</a>, <a href="../../../magnetic/conventions/36/#conv.36">36</a> and <a href="../../conventions/48/#conv.48">48</a>. The diagram shows the conjugacy classes of subgroups, each joined to the classes of its maximal subgroups, and the orders increase upward. <span class="anchor" id="n:index.conjugates.c"></span>A normal subgroup is framed, and <math><semantics><mrow><mo lspace="0em" rspace="0em">×</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">{\times}c</annotation></semantics></math> is the number <math><semantics><mrow><mi>c</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">c &gt; 1</annotation></semantics></math> of conjugate subgroups. <span class="anchor" id="n:mark.letter"></span>A gray letter after a symbol distinguishes the classes of subgroups with that symbol, which are not conjugate in <span class="nowrap"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math>.</span> The table uses the same letters. A class of subgroups that contains <math><semantics><mrow><mover accent="true"><mi>𝘌</mi><mo>ˉ</mo></mover></mrow><annotation encoding="application/x-tex">\mathsfit{\bar{E}}</annotation></semantics></math> is the preimage of a class of subgroups of <span class="nowrap"><a aria-label="C6h1′" href="../../../magnetic/C6h-1p/"><math><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{C_{6h}1'}</annotation></semantics></math></a>,</span> and any other is a class of sections over one (<a href="../../conventions/">Conventions</a>, section <a href="../../conventions/48/#conv.48">48</a>). The table lists the classes by order, then in the order of the classes of subgroups of <math><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{C_{6h}1'}</annotation></semantics></math> that they lie over. <span class="anchor" id="n:head.subgroup"></span><span class="anchor" id="n:head.magnetic.type"></span><span class="anchor" id="n:head.order"></span><span class="anchor" id="n:head.conjugates"></span><span class="anchor" id="n:head.normal"></span>A row gives the representative of a class of subgroups (subgrp), its magnetic type (type), its order, the number of subgroups in the class (conjugates) and whether the representative is normal. <span class="anchor" id="n:head.normalizer"></span><span class="anchor" id="n:head.centralizer"></span>It also gives its normalizer and its centralizer in <span class="nowrap"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math>,</span> by their classes.</p>
+<div class="center"><figure class="diagram"><div class="scroll"><svg class="diagram" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-28.711 -43.66 482.411 520.207" width="772" height="832">
+<defs>
+<path id='dfa3d18cf-g0-49' d='M1.919-4.047H1.787C1.399-3.688 .909-3.664 .55-3.652V-3.276C.783-3.282 1.082-3.294 1.381-3.413V-.377H.586V0H2.714V-.377H1.919V-4.047Z'/>
+<path id='dfa3d18cf-g0-50' d='M1.692-.46C1.62-.46 1.548-.454 1.476-.454H.795L1.722-1.273C1.829-1.369 2.122-1.59 2.236-1.686C2.499-1.925 2.851-2.236 2.851-2.756C2.851-3.431 2.349-4.047 1.494-4.047C.861-4.047 .466-3.706 .263-3.096L.544-2.744C.681-3.246 .891-3.634 1.411-3.634C1.913-3.634 2.295-3.282 2.295-2.744C2.295-2.248 2.002-1.967 1.644-1.626C1.524-1.506 1.201-1.237 1.076-1.118C.903-.962 .49-.562 .317-.412V0H2.851V-.46H1.692Z'/>
+<path id='dfa3d18cf-g0-51' d='M.598-3.067C.843-3.545 1.273-3.676 1.56-3.676C1.913-3.676 2.176-3.473 2.176-3.132C2.176-2.815 1.961-2.427 1.506-2.349C1.476-2.343 1.453-2.343 1.058-2.313V-1.919H1.524C2.092-1.919 2.301-1.47 2.301-1.094C2.301-.628 2.014-.269 1.548-.269C1.124-.269 .64-.472 .341-.855L.263-.466C.61-.078 1.094 .126 1.56 .126C2.343 .126 2.905-.46 2.905-1.088C2.905-1.578 2.511-1.973 2.038-2.11C2.493-2.343 2.726-2.744 2.726-3.132C2.726-3.64 2.206-4.047 1.566-4.047C1.04-4.047 .604-3.772 .353-3.413L.598-3.067Z'/>
+<path id='dfa3d18cf-g0-54' d='M2.624-3.927C2.301-4.047 2.074-4.047 1.961-4.047C1.052-4.047 .263-3.192 .263-1.931C.263-.311 .992 .126 1.596 .126C2.08 .126 2.331-.102 2.517-.293C2.899-.699 2.905-1.124 2.905-1.333C2.905-2.116 2.481-2.768 1.901-2.768C1.315-2.768 .998-2.463 .825-2.289C.903-3.108 1.321-3.676 1.967-3.676C2.086-3.676 2.325-3.664 2.624-3.551V-3.927ZM.831-1.315C.831-1.351 .831-1.441 .837-1.47C.837-1.877 1.094-2.373 1.626-2.373C2.355-2.373 2.355-1.536 2.355-1.333C2.355-1.106 2.355-.855 2.194-.604C2.05-.389 1.871-.269 1.596-.269C.962-.269 .861-1.052 .831-1.315Z'/>
+<path id='dfa3d18cf-g0-67' d='M3.7-.729C3.282-.472 3.09-.359 2.493-.359C1.566-.359 1.004-1.225 1.004-2.086C1.004-2.971 1.62-3.802 2.493-3.802C2.887-3.802 3.294-3.676 3.569-3.467L3.664-4.011C3.246-4.166 2.911-4.214 2.475-4.214C1.291-4.214 .406-3.234 .406-2.08C.406-.849 1.345 .06 2.511 .06C3.096 .06 3.341-.06 3.736-.275L3.7-.729Z'/>
+<path id='dfa3d18cf-g0-83' d='M2.953-3.981C2.57-4.178 2.23-4.274 1.787-4.274C.885-4.274 .353-3.664 .353-3.09C.353-2.845 .43-2.558 .723-2.283C.986-2.038 1.261-1.979 1.632-1.889C2.134-1.769 2.271-1.739 2.445-1.56C2.558-1.447 2.654-1.279 2.654-1.076C2.654-.705 2.319-.323 1.739-.323C1.399-.323 .849-.424 .377-.825L.281-.287C.58-.114 1.076 .126 1.745 .126C2.576 .126 3.168-.478 3.168-1.148C3.168-1.632 2.887-1.907 2.768-2.032C2.517-2.277 2.242-2.343 1.781-2.451C1.417-2.534 1.225-2.582 1.082-2.72C1.004-2.798 .867-2.935 .867-3.162C.867-3.497 1.201-3.844 1.781-3.844C2.236-3.844 2.552-3.7 2.857-3.443L2.953-3.981Z'/>
+<path id='dfa3d18cf-g0-104' d='M2.78-1.769C2.78-2.236 2.642-2.714 1.907-2.714C1.393-2.714 1.118-2.415 .998-2.289V-4.148H.496V0H1.016V-1.453C1.016-1.847 1.184-2.319 1.644-2.319C2.26-2.319 2.26-1.901 2.26-1.728V0H2.78V-1.769Z'/>
+<path id='dfa3d18cf-g0-105' d='M1.052-4.101H.448V-3.497H1.052V-4.101ZM1.004-2.654H.502V0H1.004V-2.654Z'/>
+<path id='dfa3d18cf-g0-115' d='M2.182-2.558C1.775-2.726 1.476-2.744 1.261-2.744C1.112-2.744 .209-2.744 .209-1.949C.209-1.668 .365-1.512 .442-1.441C.652-1.231 .903-1.184 1.219-1.124C1.5-1.07 1.823-1.01 1.823-.723C1.823-.347 1.327-.347 1.243-.347C.861-.347 .502-.484 .263-.652L.179-.203C.383-.102 .747 .06 1.243 .06C1.512 .06 1.775 .018 1.997-.143C2.218-.311 2.289-.574 2.289-.777C2.289-.885 2.277-1.118 2.026-1.345C1.805-1.542 1.59-1.584 1.303-1.638C.95-1.704 .675-1.757 .675-2.02C.675-2.361 1.112-2.361 1.201-2.361C1.542-2.361 1.805-2.289 2.104-2.134L2.182-2.558Z'/>
+<use id='dfa3d18cf-g1-49' xlink:href='#dfa3d18cf-g0-49' transform='scale(1.333)'/>
+<use id='dfa3d18cf-g1-50' xlink:href='#dfa3d18cf-g0-50' transform='scale(1.333)'/>
+<use id='dfa3d18cf-g1-67' xlink:href='#dfa3d18cf-g0-67' transform='scale(1.333)'/>
+<use id='dfa3d18cf-g1-83' xlink:href='#dfa3d18cf-g0-83' transform='scale(1.333)'/>
+<path id='dfa3d18cf-g2-48' d='M1.877-2.809C1.919-2.899 1.931-2.965 1.931-3.001C1.931-3.186 1.763-3.341 1.566-3.341C1.327-3.341 1.255-3.132 1.231-3.049L.395-.49C.383-.454 .365-.406 .365-.383C.365-.281 .604-.233 .61-.233C.664-.233 .687-.287 .711-.335L1.877-2.809Z'/>
+<path id='dfa3d18cf-g3-40' d='M2.654 1.993C2.718 1.993 2.813 1.993 2.813 1.897C2.813 1.865 2.805 1.857 2.702 1.753C1.61 .725 1.339-.757 1.339-1.993C1.339-4.288 2.287-5.364 2.694-5.731C2.805-5.834 2.813-5.842 2.813-5.882S2.782-5.978 2.702-5.978C2.574-5.978 2.176-5.571 2.112-5.499C1.044-4.384 .821-2.949 .821-1.993C.821-.207 1.57 1.227 2.654 1.993Z'/>
+<path id='dfa3d18cf-g3-41' d='M2.463-1.993C2.463-2.75 2.335-3.658 1.841-4.599C1.451-5.332 .725-5.978 .582-5.978C.502-5.978 .478-5.922 .478-5.882C.478-5.85 .478-5.834 .574-5.738C1.69-4.678 1.945-3.22 1.945-1.993C1.945 .295 .996 1.379 .59 1.745C.486 1.849 .478 1.857 .478 1.897S.502 1.993 .582 1.993C.709 1.993 1.108 1.586 1.172 1.514C2.24 .399 2.463-1.036 2.463-1.993Z'/>
+<path id='dfa3d18cf-g3-98' d='M1.467-5.531L.279-5.444V-5.181C.821-5.181 .885-5.125 .885-4.734V0H1.132L1.419-.494C1.61-.223 1.985 .08 2.527 .08C3.539 .08 4.415-.701 4.415-1.722C4.415-2.726 3.595-3.515 2.622-3.515C1.993-3.515 1.602-3.172 1.467-3.029V-5.531ZM1.49-2.519C1.49-2.67 1.49-2.686 1.61-2.829C1.841-3.124 2.216-3.292 2.574-3.292C2.989-3.292 3.3-3.045 3.459-2.805C3.595-2.59 3.706-2.311 3.706-1.73C3.706-1.546 3.706-.98 3.419-.606C3.132-.247 2.758-.143 2.495-.143C2.112-.143 1.793-.343 1.586-.654C1.49-.805 1.49-.813 1.49-.964V-2.519Z'/>
+<path id='dfa3d18cf-g4-97' d='M3.11-1.869C3.11-2.239 3.11-2.504 2.79-2.762C2.504-2.999 2.169-3.11 1.757-3.11C1.095-3.11 .628-2.859 .628-2.434C.628-2.211 .781-2.092 .962-2.092C1.151-2.092 1.29-2.232 1.29-2.42C1.29-2.538 1.234-2.685 1.046-2.741C1.297-2.915 1.702-2.915 1.743-2.915C2.134-2.915 2.559-2.657 2.559-2.071V-1.855C2.176-1.841 1.716-1.82 1.206-1.632C.579-1.402 .384-1.018 .384-.704C.384-.105 1.109 .07 1.604 .07C2.162 .07 2.49-.244 2.636-.516C2.664-.23 2.852 .035 3.173 .035C3.187 .035 3.864 .035 3.864-.628V-1.011H3.626V-.635C3.626-.565 3.626-.23 3.368-.23S3.11-.558 3.11-.649V-1.869ZM2.559-.983C2.559-.314 1.974-.126 1.66-.126C1.304-.126 .969-.363 .969-.704C.969-1.088 1.304-1.625 2.559-1.674V-.983Z'/>
+<path id='dfa3d18cf-g4-98' d='M1.388-4.84L.342-4.763V-4.512C.816-4.512 .865-4.456 .865-4.108V0H1.102L1.346-.425C1.611-.077 1.995 .07 2.364 .07C3.285 .07 4.073-.621 4.073-1.506C4.073-2.357 3.354-3.075 2.441-3.075C2.022-3.075 1.639-2.908 1.388-2.657V-4.84ZM1.416-2.336C1.611-2.657 1.988-2.88 2.406-2.88C2.797-2.88 3.075-2.657 3.215-2.448C3.354-2.246 3.438-1.974 3.438-1.513C3.438-1.353 3.438-.83 3.152-.502C2.873-.188 2.532-.126 2.329-.126C1.771-.126 1.492-.565 1.416-.711V-2.336Z'/>
+</defs>
+<g id='dfa3d18cf-page1'>
+<path d='M212.48 471.563L63.941 414.871' stroke='#808080' fill='none' stroke-width='.399'/>
+<path d='M212.48 471.563L282.781 414.871' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M212.48 471.563L161.738 414.871' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M212.48 471.563L311.695 414.871' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M212.48 471.563L107.598 414.871' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M212.48 471.563L192.356 414.871' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M212.48 471.563L359.602 414.871' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M212.48 471.563L79.25 358.176' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M63.941 414.871L54.02 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M63.941 414.871L225.52 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M282.781 414.871L225.52 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M161.738 414.871L225.52 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M63.941 414.871L76.98 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M63.941 414.871L150.402 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M63.941 414.871L116.102 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M311.695 414.871L116.102 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M107.598 414.871L116.102 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M63.941 414.871L-1.254 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M63.941 414.871L255.566 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M192.356 414.871L255.566 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M359.602 414.871L255.566 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M282.781 414.871L386.813 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M311.695 414.871L386.813 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M192.356 414.871L386.813 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M282.781 414.871L344.859 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M107.598 414.871L344.859 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M359.602 414.871L344.859 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M161.738 414.871L432.449 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M311.695 414.871L432.449 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M359.602 414.871L432.449 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M161.738 414.871L299.504 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M107.598 414.871L299.504 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M192.356 414.871L299.504 301.484' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M63.941 414.871L4.98 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M79.25 358.176L4.98 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M282.781 414.871L211.629 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M161.738 414.871L122.336 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M107.598 414.871L91.156 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M311.695 414.871L258.117 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M192.356 414.871L155.219 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M359.602 414.871L306.309 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M79.25 358.176L306.309 244.789' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M225.52 301.484L158.336 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M225.52 301.484L223.25 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M150.402 301.484L223.25 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-1.254 301.484L124.039 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M255.566 301.484L124.039 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M255.566 301.484L436.703 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M386.813 301.484L436.703 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M344.859 301.484L436.703 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M432.449 301.484L436.703 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M299.504 301.484L436.703 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M76.98 301.484L66.211 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-1.254 301.484L66.211 188.098' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M54.02 301.484L18.02 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M4.98 244.789L18.02 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M225.52 301.484L153.234 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M211.629 244.789L153.234 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M4.98 244.789L42.965 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M4.98 244.789L71.313 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M91.156 244.789L105.895 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M258.117 244.789L105.895 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-1.254 301.484L-12.879 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M4.98 244.789L-12.879 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M255.566 301.484L185.832 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M4.98 244.789L185.832 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M155.219 244.789L185.832 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M306.309 244.789L185.832 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M344.859 301.484L310.277 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M211.629 244.789L310.277 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M91.156 244.789L310.277 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M306.309 244.789L310.277 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M211.629 244.789L359.316 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M258.117 244.789L359.316 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M155.219 244.789L359.316 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M299.504 301.484L261.238 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M122.336 244.789L261.238 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M91.156 244.789L261.238 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M155.219 244.789L261.238 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M432.449 301.484L406.09 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M122.336 244.789L406.09 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M258.117 244.789L406.09 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M306.309 244.789L406.09 131.402' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M66.211 188.098L381.992 74.707' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M158.336 188.098L179.883 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M18.02 131.402L179.883 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M153.234 131.402L179.883 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M42.965 131.402L179.883 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M18.02 131.402L207.945 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M71.313 131.402L207.945 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M105.895 131.402L207.945 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M153.234 131.402L151.816 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M71.313 131.402L151.816 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-12.879 131.402L151.816 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M42.965 131.402L239.41 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M71.313 131.402L239.41 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M185.832 131.402L239.41 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M18.02 131.402L116.102 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-12.879 131.402L116.102 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M185.832 131.402L116.102 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M153.234 131.402L276.828 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M105.895 131.402L276.828 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M185.832 131.402L276.828 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M310.277 131.402L276.828 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M359.316 131.402L276.828 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M261.238 131.402L276.828 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M406.09 131.402L276.828 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M66.211 188.098L34.746 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M42.965 131.402L34.746 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M105.895 131.402L34.746 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M-12.879 131.402L34.746 18.016' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M179.883 18.016L212.48-38.68' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M207.945 18.016L212.48-38.68' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M151.816 18.016L212.48-38.68' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M239.41 18.016L212.48-38.68' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M116.102 18.016L212.48-38.68' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M276.828 18.016L212.48-38.68' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M34.746 18.016L212.48-38.68' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M206.445 476.348H218.516V466.781H206.445Z' fill='#fff'/>
+<path d='M206.445 476.348H218.516V466.781H206.445Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -4.542 1.993)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.741' xlink:href='#dfa3d18cf-g0-49'/>
+</g>
+<path d='M55.789 419.652H72.098V410.09H55.789Z' fill='#fff'/>
+<path d='M55.789 419.652H72.098V410.09H55.789Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -155.197 -54.701)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.741' xlink:href='#dfa3d18cf-g0-49'/>
+</g>
+<path d='M277.574 419.652H287.984V410.09H277.574Z' fill='#fff'/>
+<path d='M277.574 419.652H287.984V410.09H277.574Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 66.588 -54.701)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.915' xlink:href='#dfa3d18cf-g0-105'/>
+</g>
+<path d='M154.18 419.652H169.297V410.09H154.18Z' fill='#fff'/>
+<path d='M154.18 419.652H169.297V410.09H154.18Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -56.805 -54.701)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.915' xlink:href='#dfa3d18cf-g0-105'/>
+<use x='219.903' y='471.564' xlink:href='#dfa3d18cf-g3-98'/>
+</g>
+<path d='M295.129 419.652H328.258V410.09H295.129Z' fill='#fff'/>
+<path d='M295.129 419.652H328.258V410.09H295.129Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 84.145 -54.701)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.741' xlink:href='#dfa3d18cf-g0-50'/>
+<use x='221.564' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='224.857' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='230.268' y='472.741' xlink:href='#dfa3d18cf-g0-49'/>
+<use x='233.941' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 84.145 -54.701)'>
+<use x='238.646' y='471.564' xlink:href='#dfa3d18cf-g4-97'/>
+</g>
+<path d='M90.82 419.652H124.375V410.09H90.82Z' fill='#fff'/>
+<path d='M90.82 419.652H124.375V410.09H90.82Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -120.167 -54.701)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.741' xlink:href='#dfa3d18cf-g0-50'/>
+<use x='221.564' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='224.857' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='230.268' y='472.741' xlink:href='#dfa3d18cf-g0-49'/>
+<use x='233.941' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 -120.167 -54.701)'>
+<use x='238.646' y='471.564' xlink:href='#dfa3d18cf-g4-98'/>
+</g>
+<path d='M176.16 419.652H208.547V410.09H176.16Z' fill='#fff'/>
+<path d='M176.16 419.652H208.547V410.09H176.16Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -34.825 -54.701)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.56' xlink:href='#dfa3d18cf-g0-115'/>
+<use x='220.823' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='224.116' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='229.527' y='472.741' xlink:href='#dfa3d18cf-g0-49'/>
+<use x='233.2' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 -34.825 -54.701)'>
+<use x='237.905' y='471.564' xlink:href='#dfa3d18cf-g4-97'/>
+</g>
+<path d='M343.191 419.652H376.008V410.09H343.191Z' fill='#fff'/>
+<path d='M343.191 419.652H376.008V410.09H343.191Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 132.207 -54.701)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.56' xlink:href='#dfa3d18cf-g0-115'/>
+<use x='220.823' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='224.116' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='229.527' y='472.741' xlink:href='#dfa3d18cf-g0-49'/>
+<use x='233.2' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 132.207 -54.701)'>
+<use x='237.905' y='471.564' xlink:href='#dfa3d18cf-g4-98'/>
+</g>
+<path d='M73.215 362.957H85.285V353.395H73.215Z' fill='#fff'/>
+<path d='M73.215 362.957H85.285V353.395H73.215Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -137.772 -111.395)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.741' xlink:href='#dfa3d18cf-g0-51'/>
+</g>
+<path d='M45.867 306.266H62.176V296.699H45.867Z' fill='#fff'/>
+<path d='M45.867 306.266H62.176V296.699H45.867Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -165.118 -168.088)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.741' xlink:href='#dfa3d18cf-g0-50'/>
+</g>
+<path d='M218.195 306.266H232.844V296.699H218.195Z' fill='#fff'/>
+<path d='M218.195 306.266H232.844V296.699H218.195Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 7.211 -168.088)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.915' xlink:href='#dfa3d18cf-g0-105'/>
+</g>
+<path d='M69.199 306.266H84.766V296.699H69.199Z' fill='#fff'/>
+<path d='M69.199 306.266H84.766V296.699H69.199Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -141.786 -168.088)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.56' xlink:href='#dfa3d18cf-g0-115'/>
+</g>
+<path d='M138.789 306.266H162.012V296.699H138.789Z' fill='#fff'/>
+<path d='M138.789 306.266H162.012V296.699H138.789Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -72.198 -168.088)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.741' xlink:href='#dfa3d18cf-g0-49'/>
+<use x='225.798' y='471.564' xlink:href='#dfa3d18cf-g1-49'/>
+<use x='230.032' y='468.751' xlink:href='#dfa3d18cf-g2-48'/>
+</g>
+<path d='M100.113 306.266H132.09V296.699H100.113Z' fill='#fff'/>
+<path d='M100.113 306.266H132.09V296.699H100.113Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -110.874 -168.088)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.741' xlink:href='#dfa3d18cf-g0-50'/>
+<use x='225.798' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='229.091' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='234.502' y='472.741' xlink:href='#dfa3d18cf-g0-49'/>
+<use x='238.175' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<path d='M-16.414 306.266H13.902V296.699H-16.414Z' fill='#fff'/>
+<path d='M-16.414 306.266H13.902V296.699H-16.414Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -227.399 -168.088)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.915' xlink:href='#dfa3d18cf-g0-105'/>
+<use x='224.138' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='227.431' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='232.841' y='472.741' xlink:href='#dfa3d18cf-g0-49'/>
+<use x='236.515' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<path d='M239.949 306.266H271.188V296.699H239.949Z' fill='#fff'/>
+<path d='M239.949 306.266H271.188V296.699H239.949Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 28.963 -168.088)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.56' xlink:href='#dfa3d18cf-g0-115'/>
+<use x='225.057' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='228.35' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='233.761' y='472.741' xlink:href='#dfa3d18cf-g0-49'/>
+<use x='237.434' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<path d='M369.441 306.266H404.188V296.699H369.441Z' fill='#fff'/>
+<path d='M369.441 306.266H404.188V296.699H369.441Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 158.454 -168.088)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.97' xlink:href='#dfa3d18cf-g0-50'/>
+<use x='221.066' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='224.843' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='228.137' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='233.547' y='472.915' xlink:href='#dfa3d18cf-g0-105'/>
+<use x='235.56' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 158.454 -168.088)'>
+<use x='240.265' y='471.564' xlink:href='#dfa3d18cf-g4-97'/>
+</g>
+<path d='M327.273 306.266H362.445V296.699H327.273Z' fill='#fff'/>
+<path d='M327.273 306.266H362.445V296.699H327.273Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 116.287 -168.088)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.97' xlink:href='#dfa3d18cf-g0-50'/>
+<use x='221.066' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='224.843' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='228.137' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='233.547' y='472.915' xlink:href='#dfa3d18cf-g0-105'/>
+<use x='235.56' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 116.287 -168.088)'>
+<use x='240.265' y='471.564' xlink:href='#dfa3d18cf-g4-98'/>
+</g>
+<path d='M412.727 306.266H452.176V296.699H412.727Z' fill='#fff'/>
+<path d='M412.727 306.266H452.176V296.699H412.727Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 201.74 -168.088)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.97' xlink:href='#dfa3d18cf-g0-50'/>
+<use x='221.066' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='224.843' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='228.137' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='233.547' y='472.915' xlink:href='#dfa3d18cf-g0-105'/>
+<use x='235.56' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+<use x='238.853' y='471.564' xlink:href='#dfa3d18cf-g3-98'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 201.74 -168.088)'>
+<use x='244.97' y='471.564' xlink:href='#dfa3d18cf-g4-97'/>
+</g>
+<path d='M279.566 306.266H319.445V296.699H279.566Z' fill='#fff'/>
+<path d='M279.566 306.266H319.445V296.699H279.566Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 68.58 -168.088)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.97' xlink:href='#dfa3d18cf-g0-50'/>
+<use x='221.066' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='224.843' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='228.137' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='233.547' y='472.915' xlink:href='#dfa3d18cf-g0-105'/>
+<use x='235.56' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+<use x='238.853' y='471.564' xlink:href='#dfa3d18cf-g3-98'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 68.58 -168.088)'>
+<use x='244.97' y='471.564' xlink:href='#dfa3d18cf-g4-98'/>
+</g>
+<path d='M-3.172 249.57H13.137V240.008H-3.172Z' fill='#fff'/>
+<path d='M-3.172 249.57H13.137V240.008H-3.172Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -214.158 -224.782)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.741' xlink:href='#dfa3d18cf-g0-51'/>
+</g>
+<path d='M205.945 249.57H217.313V240.008H205.945Z' fill='#fff'/>
+<path d='M205.945 249.57H217.313V240.008H205.945Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -5.04 -224.782)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-83'/>
+<use x='217.184' y='472.741' xlink:href='#dfa3d18cf-g0-54'/>
+</g>
+<path d='M114.301 249.57H130.375V240.008H114.301Z' fill='#fff'/>
+<path d='M114.301 249.57H130.375V240.008H114.301Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -96.684 -224.782)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-83'/>
+<use x='217.184' y='472.741' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='220.858' y='471.564' xlink:href='#dfa3d18cf-g3-98'/>
+</g>
+<path d='M74.594 249.57H107.719V240.008H74.594Z' fill='#fff'/>
+<path d='M74.594 249.57H107.719V240.008H74.594Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -136.393 -224.782)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.741' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='221.564' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='224.857' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='230.268' y='472.741' xlink:href='#dfa3d18cf-g0-51'/>
+<use x='233.941' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 -136.393 -224.782)'>
+<use x='238.646' y='471.564' xlink:href='#dfa3d18cf-g4-97'/>
+</g>
+<path d='M241.34 249.57H274.895V240.008H241.34Z' fill='#fff'/>
+<path d='M241.34 249.57H274.895V240.008H241.34Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 30.355 -224.782)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.741' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='221.564' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='224.857' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='230.268' y='472.741' xlink:href='#dfa3d18cf-g0-51'/>
+<use x='233.941' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 30.355 -224.782)'>
+<use x='238.646' y='471.564' xlink:href='#dfa3d18cf-g4-98'/>
+</g>
+<path d='M137.016 249.57H173.422V240.008H137.016Z' fill='#fff'/>
+<path d='M137.016 249.57H173.422V240.008H137.016Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -73.969 -224.782)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.97' xlink:href='#dfa3d18cf-g0-51'/>
+<use x='221.066' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='224.843' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='228.137' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='233.547' y='472.741' xlink:href='#dfa3d18cf-g0-51'/>
+<use x='237.221' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 -73.969 -224.782)'>
+<use x='241.926' y='471.564' xlink:href='#dfa3d18cf-g4-97'/>
+</g>
+<path d='M287.891 249.57H324.727V240.008H287.891Z' fill='#fff'/>
+<path d='M287.891 249.57H324.727V240.008H287.891Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 76.905 -224.782)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.97' xlink:href='#dfa3d18cf-g0-51'/>
+<use x='221.066' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='224.843' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='228.137' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='233.547' y='472.741' xlink:href='#dfa3d18cf-g0-51'/>
+<use x='237.221' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 76.905 -224.782)'>
+<use x='241.926' y='471.564' xlink:href='#dfa3d18cf-g4-98'/>
+</g>
+<path d='M148.543 192.879H168.129V183.313H148.543Z' fill='#fff'/>
+<path d='M148.543 192.879H168.129V183.313H148.543Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -62.441 -281.476)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.97' xlink:href='#dfa3d18cf-g0-50'/>
+<use x='225.3' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+</g>
+<path d='M360.742 192.879H383.969V183.313H360.742Z' fill='#fff'/>
+<path d='M360.742 192.879H383.969V183.313H360.742Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 149.757 -281.476)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.741' xlink:href='#dfa3d18cf-g0-50'/>
+<use x='225.798' y='471.564' xlink:href='#dfa3d18cf-g1-49'/>
+<use x='230.032' y='468.751' xlink:href='#dfa3d18cf-g2-48'/>
+</g>
+<path d='M212.469 192.879H234.035V183.313H212.469Z' fill='#fff'/>
+<path d='M212.469 192.879H234.035V183.313H212.469Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 1.484 -281.476)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.915' xlink:href='#dfa3d18cf-g0-105'/>
+<use x='224.138' y='471.564' xlink:href='#dfa3d18cf-g1-49'/>
+<use x='228.372' y='468.751' xlink:href='#dfa3d18cf-g2-48'/>
+</g>
+<path d='M390.594 192.879H413.078V183.313H390.594Z' fill='#fff'/>
+<path d='M390.594 192.879H413.078V183.313H390.594Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 179.608 -281.476)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.56' xlink:href='#dfa3d18cf-g0-115'/>
+<use x='225.057' y='471.564' xlink:href='#dfa3d18cf-g1-49'/>
+<use x='229.291' y='468.751' xlink:href='#dfa3d18cf-g2-48'/>
+</g>
+<path d='M106.41 192.879H141.668V183.313H106.41Z' fill='#fff'/>
+<path d='M106.41 192.879H141.668V183.313H106.41Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -104.576 -281.476)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.97' xlink:href='#dfa3d18cf-g0-50'/>
+<use x='225.3' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='229.078' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='232.371' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='237.781' y='472.741' xlink:href='#dfa3d18cf-g0-50'/>
+<use x='241.455' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<path d='M419.906 192.879H453.5V183.313H419.906Z' fill='#fff'/>
+<path d='M419.906 192.879H453.5V183.313H419.906Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 208.919 -281.476)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.97' xlink:href='#dfa3d18cf-g0-50'/>
+<use x='225.3' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='229.078' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='232.371' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='237.781' y='472.915' xlink:href='#dfa3d18cf-g0-105'/>
+<use x='239.794' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<path d='M48.953 192.879H83.469V183.313H48.953Z' fill='#fff'/>
+<path d='M48.953 192.879H83.469V183.313H48.953Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -162.034 -281.476)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.97' xlink:href='#dfa3d18cf-g0-50'/>
+<use x='225.3' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='229.078' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='232.371' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='237.781' y='472.56' xlink:href='#dfa3d18cf-g0-115'/>
+<use x='240.714' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<path d='M9.867 136.184H26.176V126.621H9.867Z' fill='#fff'/>
+<path d='M9.867 136.184H26.176V126.621H9.867Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -201.118 -338.169)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.741' xlink:href='#dfa3d18cf-g0-54'/>
+</g>
+<path d='M145.434 136.184H161.035V126.621H145.434Z' fill='#fff'/>
+<path d='M145.434 136.184H161.035V126.621H145.434Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -65.551 -338.169)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-83'/>
+<use x='221.419' y='472.741' xlink:href='#dfa3d18cf-g0-54'/>
+</g>
+<path d='M33.172 136.184H52.758V126.621H33.172Z' fill='#fff'/>
+<path d='M33.172 136.184H52.758V126.621H33.172Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -177.813 -338.169)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.97' xlink:href='#dfa3d18cf-g0-51'/>
+<use x='225.3' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+</g>
+<path d='M59.699 136.184H82.926V126.621H59.699Z' fill='#fff'/>
+<path d='M59.699 136.184H82.926V126.621H59.699Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -151.286 -338.169)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.741' xlink:href='#dfa3d18cf-g0-51'/>
+<use x='225.798' y='471.564' xlink:href='#dfa3d18cf-g1-49'/>
+<use x='230.032' y='468.751' xlink:href='#dfa3d18cf-g2-48'/>
+</g>
+<path d='M89.906 136.184H121.887V126.621H89.906Z' fill='#fff'/>
+<path d='M89.906 136.184H121.887V126.621H89.906Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -121.079 -338.169)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.741' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='225.798' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='229.091' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='234.502' y='472.741' xlink:href='#dfa3d18cf-g0-51'/>
+<use x='238.175' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<path d='M-28.512 136.184H2.758V126.621H-28.512Z' fill='#fff'/>
+<path d='M-28.512 136.184H2.758V126.621H-28.512Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -239.499 -338.169)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-83'/>
+<use x='221.419' y='472.741' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='225.092' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='228.386' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='233.796' y='472.741' xlink:href='#dfa3d18cf-g0-51'/>
+<use x='237.47' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<path d='M168.207 136.184H203.461V126.621H168.207Z' fill='#fff'/>
+<path d='M168.207 136.184H203.461V126.621H168.207Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -42.78 -338.169)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.97' xlink:href='#dfa3d18cf-g0-51'/>
+<use x='225.3' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='229.078' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='232.371' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='237.781' y='472.741' xlink:href='#dfa3d18cf-g0-51'/>
+<use x='241.455' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<path d='M292.426 136.184H328.125V126.621H292.426Z' fill='#fff'/>
+<path d='M292.426 136.184H328.125V126.621H292.426Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 81.441 -338.169)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.97' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='221.066' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='224.843' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='228.137' y='471.564' xlink:href='#dfa3d18cf-g1-83'/>
+<use x='232.841' y='472.741' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='236.515' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 81.441 -338.169)'>
+<use x='241.22' y='471.564' xlink:href='#dfa3d18cf-g4-97'/>
+</g>
+<path d='M341.25 136.184H377.383V126.621H341.25Z' fill='#fff'/>
+<path d='M341.25 136.184H377.383V126.621H341.25Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 130.266 -338.169)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.97' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='221.066' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='224.843' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='228.137' y='471.564' xlink:href='#dfa3d18cf-g1-83'/>
+<use x='232.841' y='472.741' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='236.515' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 130.266 -338.169)'>
+<use x='241.22' y='471.564' xlink:href='#dfa3d18cf-g4-98'/>
+</g>
+<path d='M241.035 136.184H281.438V126.621H241.035Z' fill='#fff'/>
+<path d='M241.035 136.184H281.438V126.621H241.035Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 30.048 -338.169)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.97' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='221.066' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='224.843' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='228.137' y='471.564' xlink:href='#dfa3d18cf-g1-83'/>
+<use x='232.841' y='472.741' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='236.515' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+<use x='239.808' y='471.564' xlink:href='#dfa3d18cf-g3-98'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 30.048 -338.169)'>
+<use x='245.925' y='471.564' xlink:href='#dfa3d18cf-g4-97'/>
+</g>
+<path d='M385.672 136.184H426.508V126.621H385.672Z' fill='#fff'/>
+<path d='M385.672 136.184H426.508V126.621H385.672Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 174.686 -338.169)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='217.89' y='472.97' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='221.066' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='224.843' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='228.137' y='471.564' xlink:href='#dfa3d18cf-g1-83'/>
+<use x='232.841' y='472.741' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='236.515' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+<use x='239.808' y='471.564' xlink:href='#dfa3d18cf-g3-98'/>
+</g>
+<g fill='#737373' transform='matrix(1 0 0 1 174.686 -338.169)'>
+<use x='245.925' y='471.564' xlink:href='#dfa3d18cf-g4-98'/>
+</g>
+<path d='M368.742 79.492H395.246V69.926H368.742Z' fill='#fff'/>
+<path d='M368.742 79.492H395.246V69.926H368.742Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 157.756 -394.863)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.97' xlink:href='#dfa3d18cf-g0-50'/>
+<use x='225.3' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='229.078' y='471.564' xlink:href='#dfa3d18cf-g1-49'/>
+<use x='233.312' y='468.751' xlink:href='#dfa3d18cf-g2-48'/>
+</g>
+<path d='M170.09 22.797H189.676V13.234H170.09Z' fill='#fff'/>
+<path d='M170.09 22.797H189.676V13.234H170.09Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -40.898 -451.557)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.97' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='225.3' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+</g>
+<path d='M196.332 22.797H219.559V13.234H196.332Z' fill='#fff'/>
+<path d='M196.332 22.797H219.559V13.234H196.332Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -14.654 -451.557)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.741' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='225.798' y='471.564' xlink:href='#dfa3d18cf-g1-49'/>
+<use x='230.032' y='468.751' xlink:href='#dfa3d18cf-g2-48'/>
+</g>
+<path d='M140.559 22.797H163.078V13.234H140.559Z' fill='#fff'/>
+<path d='M140.559 22.797H163.078V13.234H140.559Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -70.428 -451.557)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-83'/>
+<use x='221.419' y='472.741' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='225.092' y='471.564' xlink:href='#dfa3d18cf-g1-49'/>
+<use x='229.327' y='468.751' xlink:href='#dfa3d18cf-g2-48'/>
+</g>
+<path d='M226.156 22.797H252.66V13.234H226.156Z' fill='#fff'/>
+<path d='M226.156 22.797H252.66V13.234H226.156Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 15.171 -451.557)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.97' xlink:href='#dfa3d18cf-g0-51'/>
+<use x='225.3' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='229.078' y='471.564' xlink:href='#dfa3d18cf-g1-49'/>
+<use x='233.312' y='468.751' xlink:href='#dfa3d18cf-g2-48'/>
+</g>
+<path d='M98.473 22.797H133.731V13.234H98.473Z' fill='#fff'/>
+<path d='M98.473 22.797H133.731V13.234H98.473Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -112.513 -451.557)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.97' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='225.3' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='229.078' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='232.371' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='237.781' y='472.741' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='241.455' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<path d='M259.551 22.797H294.102V13.234H259.551Z' fill='#fff'/>
+<path d='M259.551 22.797H294.102V13.234H259.551Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 48.566 -451.557)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.97' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='225.3' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='229.078' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='232.371' y='471.564' xlink:href='#dfa3d18cf-g1-83'/>
+<use x='237.075' y='472.741' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='240.749' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<path d='M15.477 22.797H54.016V13.234H15.477Z' fill='#fff'/>
+<path d='M15.477 22.797H54.016V13.234H15.477Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -195.509 -451.557)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.97' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='225.3' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='229.078' y='471.564' xlink:href='#dfa3d18cf-g3-40'/>
+<use x='232.371' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='237.781' y='472.97' xlink:href='#dfa3d18cf-g0-51'/>
+<use x='240.957' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='244.734' y='471.564' xlink:href='#dfa3d18cf-g3-41'/>
+</g>
+<path d='M199.227-33.898H225.734V-43.461H199.227Z' fill='#fff'/>
+<path d='M199.227-33.898H225.734V-43.461H199.227Z' stroke='#000' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<g transform='matrix(1 0 0 1 -11.758 -508.25)'>
+<use x='212.48' y='471.564' xlink:href='#dfa3d18cf-g1-50'/>
+<use x='216.714' y='471.564' xlink:href='#dfa3d18cf-g1-67'/>
+<use x='222.124' y='472.97' xlink:href='#dfa3d18cf-g0-54'/>
+<use x='225.3' y='472.97' xlink:href='#dfa3d18cf-g0-104'/>
+<use x='229.078' y='471.564' xlink:href='#dfa3d18cf-g1-49'/>
+<use x='233.312' y='468.751' xlink:href='#dfa3d18cf-g2-48'/>
+</g>
+<path d='M85.063 353.195L205.824 249.77' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M81.141 353.195L120.445 249.77' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M79.773 353.195L90.633 249.77' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M85.484 354.23L250.273 249.77' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M82.586 353.195L151.887 249.77' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M58.602 296.5L153.762 193.078' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M80.555 296.5L154.77 193.078' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M62.375 298.508L360.543 192.301' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M160.148 296.5L362.617 193.078' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M127.356 296.5L361.113 193.078' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M8.605 296.5L213.402 193.078' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M84.965 298.699L390.395 192.07' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M161.441 296.5L390.805 193.078' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M261.992 296.5L395.418 193.078' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M57.098 296.5L120.965 193.078' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M233.043 297.449L427.438 193.078' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M130.18 296.5L422.641 193.078' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M113.91 296.5L68.398 193.078' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M11.492 239.809L146.731 136.383' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M123.695 239.809L151.879 136.383' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M75.988 296.5L43.961 136.383' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M148.086 296.5L73.625 136.383' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M115.801 296.5L106.195 136.383' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M9.414 239.809L101.469 136.383' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M386.008 296.5L360.121 136.383' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M168.16 183.113L372.184 79.691' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M372.777 183.113L381.57 79.691' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M230.223 183.113L375.031 79.691' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M400.965 183.113L382.863 79.691' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M135.367 183.113L370.676 79.691' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M434.301 183.113L384.395 79.691' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M367.547 183.113L212.75 22.996' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M221.16 183.113L153.906 22.996' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M397.086 183.113L244.156 22.996' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M123.805 183.113L116.332 22.996' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M432.027 183.113L281.5 22.996' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+<path d='M374.551 69.727L219.918-33.699' stroke='#808080' fill='none' stroke-width='.399' stroke-miterlimit='10'/>
+</g>
+</svg></div></figure></div>
+<div class="scroll"><table><thead><tr><th class="c-l">subgrp</th><th class="c-l">type</th><th class="c-r">order</th><th class="c-r">conjugates</th><th class="c-l">normal</th><th class="c-l">normalizer</th><th class="c-l">centralizer</th></tr></thead><tbody><tr><td class="c-l"><a aria-label="C1" href="../../../double/C1/"><math><semantics><mrow><msub><mi>𝖢</mi><mn>𝟣</mn></msub></mrow><annotation encoding="application/x-tex">\mathsf{C_{1}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">1</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C1" href="../../../double/2C1/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟣</mn></msub></mrow><annotation encoding="application/x-tex">\mathsf{2C_{1}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">2</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="Ci" href="../../../double/S2/"><math><semantics><mrow><msub><mi>𝖢</mi><mi>𝗂</mi></msub></mrow><annotation encoding="application/x-tex">\mathsf{C_{i}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">2</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="Cib" href="../../../double/S2b/"><math><semantics><mrow><msub><mi>𝖢</mi><mi>𝗂</mi></msub><mi mathvariant="normal">b</mi></mrow><annotation encoding="application/x-tex">\mathsf{C_{i}}\mathrm{b}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">2</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C2(C1)" href="../../C2-C1/"><math><semantics><mrow><msub><mi>𝖢</mi><mn>𝟤</mn></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟣</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{2}}(\mathsf{C_{1}})</annotation></semantics></math></a> </span><span class="mark letter">a</span></td><td class="c-l">III</td><td class="c-r">2</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C2(C1)" href="../../C2-C1/"><math><semantics><mrow><msub><mi>𝖢</mi><mn>𝟤</mn></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟣</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{2}}(\mathsf{C_{1}})</annotation></semantics></math></a> </span><span class="mark letter">b</span></td><td class="c-l">III</td><td class="c-r">2</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="Cs(C1)" href="../../C1v-C1/"><math><semantics><mrow><msub><mi>𝖢</mi><mi>𝗌</mi></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟣</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{s}}(\mathsf{C_{1}})</annotation></semantics></math></a> </span><span class="mark letter">a</span></td><td class="c-l">III</td><td class="c-r">2</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="Cs(C1)" href="../../C1v-C1/"><math><semantics><mrow><msub><mi>𝖢</mi><mi>𝗌</mi></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟣</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{s}}(\mathsf{C_{1}})</annotation></semantics></math></a> </span><span class="mark letter">b</span></td><td class="c-l">III</td><td class="c-r">2</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="C3" href="../../../double/C3/"><math><semantics><mrow><msub><mi>𝖢</mi><mn>𝟥</mn></msub></mrow><annotation encoding="application/x-tex">\mathsf{C_{3}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">3</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C2" href="../../../double/2C2/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟤</mn></msub></mrow><annotation encoding="application/x-tex">\mathsf{2C_{2}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2Ci" href="../../../double/2S2/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mi>𝗂</mi></msub></mrow><annotation encoding="application/x-tex">\mathsf{2C_{i}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2Cs" href="../../../double/2C1v/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mi>𝗌</mi></msub></mrow><annotation encoding="application/x-tex">\mathsf{2C_{s}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C11′" href="../../2C1-1p/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟣</mn></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{1}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C2(C1)" href="../../2C2-C1/"><math><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟤</mn></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟣</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{2}}(\mathsf{C_{1}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2Ci(C1)" href="../../2S2-C1/"><math><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mi>𝗂</mi></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟣</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{i}}(\mathsf{C_{1}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2Cs(C1)" href="../../2C1v-C1/"><math><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mi>𝗌</mi></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟣</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{s}}(\mathsf{C_{1}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C2h(Ci)" href="../../C2h-S2/"><math><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟤</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mi>𝗂</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{2h}}(\mathsf{C_{i}})</annotation></semantics></math></a> </span><span class="mark letter">a</span></td><td class="c-l">III</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C2h(Ci)" href="../../C2h-S2/"><math><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟤</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mi>𝗂</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{2h}}(\mathsf{C_{i}})</annotation></semantics></math></a> </span><span class="mark letter">b</span></td><td class="c-l">III</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C2h(Ci)b" href="../../C2h-S2b/"><math><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟤</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mi>𝗂</mi></msub><mo stretchy="false">)</mo><mi mathvariant="normal">b</mi></mrow><annotation encoding="application/x-tex">\mathsf{C_{2h}}(\mathsf{C_{i}})\mathrm{b}</annotation></semantics></math></a> </span><span class="mark letter">a</span></td><td class="c-l">III</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C2h(Ci)b" href="../../C2h-S2b/"><math><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟤</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mi>𝗂</mi></msub><mo stretchy="false">)</mo><mi mathvariant="normal">b</mi></mrow><annotation encoding="application/x-tex">\mathsf{C_{2h}}(\mathsf{C_{i}})\mathrm{b}</annotation></semantics></math></a> </span><span class="mark letter">b</span></td><td class="c-l">III</td><td class="c-r">4</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C3" href="../../../double/2C3/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟥</mn></msub></mrow><annotation encoding="application/x-tex">\mathsf{2C_{3}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">6</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="S6" href="../../../double/S6/"><math><semantics><mrow><msub><mi>𝖲</mi><mn>𝟨</mn></msub></mrow><annotation encoding="application/x-tex">\mathsf{S_{6}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">6</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="S6b" href="../../../double/S6b/"><math><semantics><mrow><msub><mi>𝖲</mi><mn>𝟨</mn></msub><mi mathvariant="normal">b</mi></mrow><annotation encoding="application/x-tex">\mathsf{S_{6}}\mathrm{b}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">6</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C6(C3)" href="../../C6-C3/"><math><semantics><mrow><msub><mi>𝖢</mi><mn>𝟨</mn></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟥</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{6}}(\mathsf{C_{3}})</annotation></semantics></math></a> </span><span class="mark letter">a</span></td><td class="c-l">III</td><td class="c-r">6</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C6(C3)" href="../../C6-C3/"><math><semantics><mrow><msub><mi>𝖢</mi><mn>𝟨</mn></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟥</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{6}}(\mathsf{C_{3}})</annotation></semantics></math></a> </span><span class="mark letter">b</span></td><td class="c-l">III</td><td class="c-r">6</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C3h(C3)" href="../../C3h-C3/"><math><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟥</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟥</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{3h}}(\mathsf{C_{3}})</annotation></semantics></math></a> </span><span class="mark letter">a</span></td><td class="c-l">III</td><td class="c-r">6</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C3h(C3)" href="../../C3h-C3/"><math><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟥</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟥</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{3h}}(\mathsf{C_{3}})</annotation></semantics></math></a> </span><span class="mark letter">b</span></td><td class="c-l">III</td><td class="c-r">6</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C2h" href="../../../double/2C2h/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟤</mn><mi>𝗁</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\mathsf{2C_{2h}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">8</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C21′" href="../../2C2-1p/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟤</mn></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{2}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">8</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2Ci1′" href="../../2S2-1p/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mi>𝗂</mi></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{i}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">8</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2Cs1′" href="../../2C1v-1p/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mi>𝗌</mi></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{s}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">8</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C2h(C2)" href="../../2C2h-C2/"><math><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟤</mn><mi>𝗁</mi></mrow></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟤</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{2h}}(\mathsf{C_{2}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">8</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C2h(Ci)" href="../../2C2h-S2/"><math><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟤</mn><mi>𝗁</mi></mrow></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mi>𝗂</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{2h}}(\mathsf{C_{i}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">8</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C2h(Cs)" href="../../2C2h-C1v/"><math><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟤</mn><mi>𝗁</mi></mrow></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mi>𝗌</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{2h}}(\mathsf{C_{s}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">8</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C6" href="../../../double/2C6/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟨</mn></msub></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">12</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2S6" href="../../../double/2S6/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖲</mi><mn>𝟨</mn></msub></mrow><annotation encoding="application/x-tex">\mathsf{2S_{6}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">12</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C3h" href="../../../double/2C3h/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟥</mn><mi>𝗁</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\mathsf{2C_{3h}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">12</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C31′" href="../../2C3-1p/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟥</mn></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{3}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">12</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C6(C3)" href="../../2C6-C3/"><math><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟨</mn></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟥</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6}}(\mathsf{C_{3}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">12</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2S6(C3)" href="../../2S6-C3/"><math><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖲</mi><mn>𝟨</mn></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟥</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2S_{6}}(\mathsf{C_{3}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">12</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C3h(C3)" href="../../2C3h-C3/"><math><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟥</mn><mi>𝗁</mi></mrow></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟥</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{3h}}(\mathsf{C_{3}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">12</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C6h(S6)" href="../../C6h-S6/"><math><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖲</mi><mn>𝟨</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{6h}}(\mathsf{S_{6}})</annotation></semantics></math></a> </span><span class="mark letter">a</span></td><td class="c-l">III</td><td class="c-r">12</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C6h(S6)" href="../../C6h-S6/"><math><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖲</mi><mn>𝟨</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{C_{6h}}(\mathsf{S_{6}})</annotation></semantics></math></a> </span><span class="mark letter">b</span></td><td class="c-l">III</td><td class="c-r">12</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C6h(S6)b" href="../../C6h-S6b/"><math><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖲</mi><mn>𝟨</mn></msub><mo stretchy="false">)</mo><mi mathvariant="normal">b</mi></mrow><annotation encoding="application/x-tex">\mathsf{C_{6h}}(\mathsf{S_{6}})\mathrm{b}</annotation></semantics></math></a> </span><span class="mark letter">a</span></td><td class="c-l">III</td><td class="c-r">12</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><span class="nowrap"><a aria-label="C6h(S6)b" href="../../C6h-S6b/"><math><semantics><mrow><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>𝖲</mi><mn>𝟨</mn></msub><mo stretchy="false">)</mo><mi mathvariant="normal">b</mi></mrow><annotation encoding="application/x-tex">\mathsf{C_{6h}}(\mathsf{S_{6}})\mathrm{b}</annotation></semantics></math></a> </span><span class="mark letter">b</span></td><td class="c-l">III</td><td class="c-r">12</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C2h1′" href="../../2C2h-1p/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟤</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{2h}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">16</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C6h" href="../../../double/2C6h/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}}</annotation></semantics></math></a></td><td class="c-l">I</td><td class="c-r">24</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C61′" href="../../2C6-1p/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mn>𝟨</mn></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">24</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2S61′" href="../../2S6-1p/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖲</mi><mn>𝟨</mn></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2S_{6}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">24</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C3h1′" href="../../2C3h-1p/"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟥</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{3h}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">24</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C6h(C6)" href="../../2C6h-C6/"><math><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mn>𝟨</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}}(\mathsf{C_{6}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">24</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C6h(S6)" href="../../2C6h-S6/"><math><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖲</mi><mn>𝟨</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}}(\mathsf{S_{6}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">24</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C6h(C3h)" href="../../2C6h-C3h/"><math><semantics><mrow><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub></mrow><mo stretchy="false">(</mo><msub><mi>𝖢</mi><mrow><mn>𝟥</mn><mi>𝗁</mi></mrow></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}}(\mathsf{C_{3h}})</annotation></semantics></math></a></td><td class="c-l">III</td><td class="c-r">24</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr><tr><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l">II</td><td class="c-r">48</td><td class="c-r">1</td><td class="c-l">yes</td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td><td class="c-l"><a aria-label="2C6h1′" href="../"><math><semantics><mrow><mn>𝟤</mn><msub><mi>𝖢</mi><mrow><mn>𝟨</mn><mi>𝗁</mi></mrow></msub><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{2C_{6h}1'}</annotation></semantics></math></a></td></tr></tbody></table></div>
+</main>
+<nav class="pager"><a class="prev" href="../clebsch_gordan/">← <span class="no">2.6</span> Clebsch–Gordan coefficients</a><a class="next" href="../subduction_parent/"><span class="no">4.1</span> Subduction from <math><semantics><mrow><mi>𝖯</mi><mi>𝗂</mi><msup><mi>𝗇</mi><mo lspace="0em" rspace="0em">−</mo></msup><mo stretchy="false">(</mo><mn>𝟥</mn><mo stretchy="false">)</mo><msup><mn>𝟣</mn><mo class="v-sans-serif" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">\mathsf{Pin^{-}(3)1'}</annotation></semantics></math> →</a></nav>
+<footer class="foot">Point Group Atlas &middot; <a href="https://github.com/valbert4/point-group-atlas">GitHub</a> &middot; <a class="report" href="https://github.com/valbert4/point-group-atlas/issues/new?template=error.yml&amp;title=2C6h-1p%2C%203.1%20Subgroup%20lattice%3A%20&amp;address=https%3A%2F%2Fvalbert4.github.io%2Fpoint-group-atlas%2Fmagnetic-double%2F2C6h-1p%2Fsubgroups%2F&amp;version=d3582f07bdd29272de0105bb11b2895396d22e3d" target="_blank" rel="noopener">Report an error</a></footer>
+</body>
+</html>

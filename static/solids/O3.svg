@@ -1,0 +1,35 @@
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink'><symbol id='s' viewBox='-28.71 -43.654 39.357 39.357'>
+<g style='--i70:color-mix(in srgb,var(--solid-ink) 70%,var(--solid-ground))'>
+<g stroke-miterlimit='10' transform='translate(-9.031,-23.975)scale(0.996264,-0.996264)'>
+<g style='fill:var(--solid-ink);stroke:var(--solid-ink)'>
+<g stroke-width='0.4'>
+<g fill-opacity='0.55'>
+<clipPath id='s-pgfcp1'>
+<path d='M19.632 0C19.632 10.843 10.843 19.632 0 19.632S-19.632 10.843-19.632 0S-10.843-19.632 0-19.632S19.632-10.843 19.632 0ZM0 0'/> </clipPath>
+<g clip-path='url(#s-pgfcp1)'>
+<g transform='matrix(1,0,0,1,0.0,0.0)'>
+<g transform='matrix(0.78246,0,0,0.78246,0.0,0.0)'>
+<radialGradient fx='0.40001' fy='0.59999' id='s-pgfsh2'>
+ <stop offset='0.0' stop-color=' #f3f6fa '/>
+ <stop offset='0.18' stop-color=' #c2d2e3 '/>
+ <stop offset='0.35999' stop-color=' #798998 '/>
+ <stop offset='0.5' stop-color=' #56616d '/>
+ <stop offset='1.0' stop-color=' #000 '/>
+ </radialGradient>
+<g transform='translate(-50.1875,-50.1875)'>
+<circle cx='50.1875' cy='50.1875' r='50.1875' style='fill:url(#s-pgfsh2); stroke:none'/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g style='fill:var(--i70);stroke:var(--i70)'>
+<g stroke-width='0.24'>
+<path d='M19.632 0C19.632 10.843 10.843 19.632 0 19.632S-19.632 10.843-19.632 0S-10.843-19.632 0-19.632S19.632-10.843 19.632 0ZM0 0' fill='none'/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</symbol></svg>
