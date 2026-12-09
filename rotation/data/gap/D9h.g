@@ -15789,6 +15789,7 @@ o3t := rec(
   ("subduction_unitary") := rec(
     ("levels") := [
       rec(
+        ("bases_location") := "data/subduction_unitary/D9h/E1p.json.gz",
         ("chain") := rec(
           ("image") := "C_9v",
           ("kind") := "U(2) > O(2) > image",
@@ -16651,6 +16652,7 @@ o3t := rec(
         ]
       ),
       rec(
+        ("bases_location") := "data/subduction_unitary/D9h/E2p.json.gz",
         ("chain") := rec(
           ("image") := "C_9v",
           ("kind") := "U(2) > O(2) > image",
@@ -17513,6 +17515,7 @@ o3t := rec(
         ]
       ),
       rec(
+        ("bases_location") := "data/subduction_unitary/D9h/E3p.json.gz",
         ("chain") := rec(
           ("image") := "C_3v",
           ("kind") := "U(2) > O(2) > image",
@@ -18421,6 +18424,7 @@ o3t := rec(
         ]
       ),
       rec(
+        ("bases_location") := "data/subduction_unitary/D9h/E4p.json.gz",
         ("chain") := rec(
           ("image") := "C_9v",
           ("kind") := "U(2) > O(2) > image",
@@ -19283,6 +19287,7 @@ o3t := rec(
         ]
       ),
       rec(
+        ("bases_location") := "data/subduction_unitary/D9h/E1pp.json.gz",
         ("chain") := rec(
           ("image") := "C_18v",
           ("kind") := "U(2) > O(2) > image",
@@ -20169,6 +20174,7 @@ o3t := rec(
         ]
       ),
       rec(
+        ("bases_location") := "data/subduction_unitary/D9h/E2pp.json.gz",
         ("chain") := rec(
           ("image") := "C_18v",
           ("kind") := "U(2) > O(2) > image",
@@ -21055,6 +21061,7 @@ o3t := rec(
         ]
       ),
       rec(
+        ("bases_location") := "data/subduction_unitary/D9h/E3pp.json.gz",
         ("chain") := rec(
           ("image") := "C_6v",
           ("kind") := "U(2) > O(2) > image",
@@ -21971,6 +21978,7 @@ o3t := rec(
         ]
       ),
       rec(
+        ("bases_location") := "data/subduction_unitary/D9h/E4pp.json.gz",
         ("chain") := rec(
           ("image") := "C_18v",
           ("kind") := "U(2) > O(2) > image",

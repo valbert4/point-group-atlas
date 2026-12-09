@@ -10328,6 +10328,7 @@ o3t := rec(
   ("subduction_unitary") := rec(
     ("levels") := [
       rec(
+        ("bases_location") := "data/subduction_unitary/Th/Tg.json.gz",
         ("chain") := rec(
           ("image") := rec(
             ("conjugator") := [ [ 1, 0, 0 ], [ 0, 1, 0 ], [ 0, 0, 1 ] ],
@@ -12398,6 +12399,7 @@ o3t := rec(
         ]
       ),
       rec(
+        ("bases_location") := "data/subduction_unitary/Th/Tu.json.gz",
         ("chain") := rec(
           ("image") := rec(
             ("conjugator") := [ [ 1, 0, 0 ], [ 0, 1, 0 ], [ 0, 0, 1 ] ],

@@ -618,12 +618,16 @@ $`\mathsf{M}`$ runs in the order of `corepresentations`, except that the conjuga
 not run. Then come its copies in the operators (`kappa_op`), its copies in the quantity (`kappa_q`) and the units of its
 commutant (`unit`). A copy of $`\Gamma`$ in the operators of a corepresentation level $`\mathcal{D}`$ is a copy of
 $`\Gamma`$ in $`\mathcal{D} \otimes \mathcal{D}'`$ (section 38.1), where $`\mathcal{D}'`$ is the conjugate of
-$`\mathcal{D}`$ (section 32.4). Each of its columns is read as a matrix and multiplied on the right by
-$`(Z^{-1})^{\top}`$. The matrix $`Z`$ carries the complex conjugate of the matrices of $`\mathcal{D}`$ onto those of
-$`\mathcal{D}'`$, adapted to the representative, with the forms of section 33.1 on its row 1. On a restriction, the
-copies in the operators are the blocks of section 32.4 at the ranks $`k = 0, \dots, 2J`$ applied to the unit tensor
-operators, as in magnetic type II. A copy of $`\Gamma`$ in the quantity is a block of section 32.4 at the rank and the
-parity of the kind, times a unit of the commutant of $`\Gamma`$. The units are 1 in case (a), 1 and the first matrix
+$`\mathcal{D}`$ (section 32.4). Where the record holds only $`\mathcal{D}' \otimes \mathcal{D}`$, its copies serve with
+the two factors exchanged. Each column of a copy is read as a matrix and multiplied on the right by
+$`(Z^{-1})^{\top}`$. With $`\mathcal{D}(\mathsfit{a}) = U_{1} K`$ and $`\mathcal{D}'(\mathsfit{a}) = U_{2} K`$, the
+matrix $`Z`$ satisfies $`\mathcal{D}'(\mathsfit{h})^{\top} Z = Z\, \mathcal{D}(\mathsfit{h})^{\dagger}`$ for every
+$`\mathsfit{h} \in \mathsf{H}`$ and $`Z U_{1} = U^{*}_{2} Z^{*}`$. It takes the forms of section 33.1 on its row 1. On
+a restriction, the copies in the operators are the blocks of section 32.4 at the ranks $`k = 0, \dots, 2J`$, applied
+to the unit tensor operators as in magnetic type II. Their parity is $`+1`$, which is $`-(-1)^{k}`$ at odd $`k`$. A
+copy of $`\Gamma`$ in the quantity is a block of section 32.4 at the rank $`J`$ and the parity of the kind,
+$`-(-1)^{J}`$ for the kinds `electric-toroidal` and `magnetic`. Its row of kets is multiplied on the right by a unit
+of the commutant of $`\Gamma`$. The units are 1 in case (a), 1 and the first matrix
 below in case (c) (`unit` `"1"` and `"i"`), and 1 and the three matrices below in case (b) (`"1"`, `"i"`, `"j"`,
 `"k"`). Each is written in blocks by the two irreps of $`\Gamma`$, an entry standing for that multiple of the
 identity:
@@ -634,12 +638,13 @@ identity:
 \begin{pmatrix} 0 & \mathrm{i} \\ \mathrm{i} & 0 \end{pmatrix}.
 ```
 
-Two such copies give the sum $`X = \sum_{\mu} A_{\mu} \otimes B_{\mu}^{\dagger}`$, invariant under $`\mathsf{H}`$,
-which the representative multiplies by a sign. This sign is the time parity of the kind, times $`(-1)^{k}`$ for the
-unit tensor operators of rank $`k`$. The coupling is $`X + X^{\dagger}`$ for the sign $`+1`$ (`xi` 1) and
-$`\mathrm{i}(X - X^{\dagger})`$ for $`-1`$ (`xi` i), normalized. A coupling is kept when it is nonzero and independent
-of the couplings kept before it. Thus the couplings of a kind and a rank are as many as the count, and they span the
-invariant Hermitian tensors. A coupling of magnetic type III has no `time_parity`.
+Two such copies give the sum $`X = \sum_{\mu} A_{\mu} \otimes B_{\mu}^{\dagger}`$, where $`B_{\mu}^{\dagger}`$ is the
+adjoint of the operator $`B_{\mu}`$, the adjoint of $`T^{(J)}_{m}`$ being $`(-1)^{m} T^{(J)}_{-m}`$. The sum is
+invariant under $`\mathsf{H}`$, and the representative multiplies it by a sign. This sign is the time parity of the
+kind, times $`(-1)^{k}`$ for the unit tensor operators of rank $`k`$. The coupling is $`X + X^{\dagger}`$ for the sign
+$`+1`$ (`xi` 1) and $`\mathrm{i}(X - X^{\dagger})`$ for $`-1`$ (`xi` i), normalized. A coupling is kept when it is
+nonzero and independent of the couplings kept before it. Thus the couplings of a kind and a rank are as many as the
+count, and they span the invariant Hermitian tensors. A coupling of magnetic type III has no `time_parity`.
 
 The field `level_couplings` of a finite record has `file`, the name of the file, and `levels`. These are the
 corepresentations in the order of `corepresentations`, then the restrictions of $`D^{(1,+)}`$ and $`D^{(2,+)}`$. Each

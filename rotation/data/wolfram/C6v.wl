@@ -6275,6 +6275,7 @@ o3t = <|
   "subduction_unitary" -> <|
     "levels" -> {
       <|
+        "bases_location" -> "data/subduction_unitary/C6v/E1.json.gz",
         "chain" -> <|
           "image" -> "C_6v",
           "kind" -> "U(2) > O(2) > image",
@@ -6715,6 +6716,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/C6v/E2.json.gz",
         "chain" -> <|
           "image" -> "C_3v",
           "kind" -> "U(2) > O(2) > image",

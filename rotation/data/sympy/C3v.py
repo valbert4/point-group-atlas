@@ -3873,6 +3873,7 @@ o3t = {
     'subduction_unitary': {
         'levels': [
             {
+                'bases_location': 'data/subduction_unitary/C3v/E1.json.gz',
                 'chain': {
                     'image': 'C_3v',
                     'kind': 'U(2) > O(2) > image',

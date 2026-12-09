@@ -5763,6 +5763,7 @@ o3t := rec(
   ("subduction_unitary") := rec(
     ("levels") := [
       rec(
+        ("bases_location") := "data/subduction_unitary/D4/E1.json.gz",
         ("chain") := rec(
           ("image") := "C_4v",
           ("kind") := "U(2) > O(2) > image",

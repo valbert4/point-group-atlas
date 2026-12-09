@@ -46,9 +46,12 @@ Both are asserted against the harmonic table, and image names the group the matr
 abstract type.  The matrices of a level are unitary, real for N = 3; the image lies in the
 orthogonal group of the quadratic form that the level leaves invariant, the O(N) of the chain.
 
-The states (level_bases) of the levels of dimension N >= 4, the G and H of I and I_h, are the
-files data/subduction_unitary/<G>/<irrep id>.json.gz, which the level's `bases_location` names;
-those of I_h are those of I, the irreps relabelled by their parity.
+The states (level_bases) of every level, with those of its terms, are the file
+data/subduction_unitary/<G>/<irrep id>.json.gz that the level's `bases_location` names: v <= 12 for
+N = 2 and 3, v <= 6 for N = 4 and 5 (level_bases.v_max).  The record holds the states of a level of
+dimension 2 or 3 for v <= RECORD_V_MAX and its terms inline as well; a level of dimension N >= 4,
+the G and H of I and I_h, has them in its file alone, and those of I_h are those of I, the irreps
+relabelled by their parity.
 """
 from fractions import Fraction as F
 from math import comb, gcd, lcm
@@ -59,7 +62,8 @@ from . import level_bases as LB
 
 V_MAX = 12                      # the one-row table: v = 0 .. 12
 L_MAX = 12                      # the harmonic table: l = 0 .. 12
-FILE_DIM = 4                    # the states of the levels of dimension >= 4 are files
+FILE_DIM = 4                    # the states of the levels of dimension >= 4 are in their files alone
+RECORD_V_MAX = 6                # and the record holds those of the others for v <= 6 inline
 LEVEL_TAG = "point-group-atlas/level-states/1"
 CHAIN = {2: ("U(2) > O(2) > image",
              "Sym^v = sum over l of r^(v-l) H_l; H_l = E_l of C_infv (l > 0), A_1 (l = 0), "
@@ -615,10 +619,11 @@ def _derived(doc, parent_name, parent, ir, sym, terms):
 
 
 def attach(doc, name, exceptional=None):
-    """doc["subduction_unitary"] when the group has a level; the states of a level of dimension
-    >= FILE_DIM written to their file.  exceptional: the seven exceptional records, for those
-    groups (the images of the levels of dimension 3, and the parent of I_h, whose states of
-    dimension >= FILE_DIM it relabels)."""
+    """doc["subduction_unitary"] when the group has a level; the states of every level written to
+    its file, and those of a level of dimension < FILE_DIM for v <= RECORD_V_MAX, with its terms,
+    to the record as well.  exceptional: the seven exceptional records, for those groups (the
+    images of the levels of dimension 3, and the parent of I_h, whose states of dimension
+    >= FILE_DIM it relabels)."""
     G = Group(doc)
     lvs = levels(G)
     if not lvs:
@@ -648,17 +653,18 @@ def attach(doc, name, exceptional=None):
             states = _derived(doc, parent_name, parent, ir, sym, terms)
         else:
             states = _states(S, ir["id"], level.N, sym, terms)
+        location = levels_location(name, ir["id"])
+        serialize.write_json_gz(names.path(location), {
+            "schema": LEVEL_TAG, "group": name, "irrep": ir["label"], "irrep_id": ir["id"],
+            "symmetric": states[0],
+            "two_column": [{"n": t["n"], "twoS": t["twoS"], "blocks": b}
+                           for t, b in zip(terms, states[1])]})
+        entry["bases_location"] = location
         if level.N >= FILE_DIM:
-            location = levels_location(name, ir["id"])
-            serialize.write_json_gz(names.path(location), {
-                "schema": LEVEL_TAG, "group": name, "irrep": ir["label"], "irrep_id": ir["id"],
-                "symmetric": states[0],
-                "two_column": [{"n": t["n"], "twoS": t["twoS"], "blocks": b}
-                               for t, b in zip(terms, states[1])]})
             _CACHE[(name, ir["id"])] = states
-            entry["bases_location"] = location
         else:
-            sym["bases"] = states[0]
+            sym["bases"] = {"v_max": RECORD_V_MAX,
+                            "blocks": [b for b in states[0]["blocks"] if b["v"] <= RECORD_V_MAX]}
             for t, b in zip(terms, states[1]):
                 t["bases"] = b
         out.append(entry)

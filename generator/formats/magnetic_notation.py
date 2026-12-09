@@ -211,7 +211,7 @@ MAGNETIC = (
       r"B_{*}", r"B_{*}^{\dagger}", scope=("conventions|conv:35|",), defined="conv:35.2"),
     S("local.coupling.bar", "local", "Z",
       r"the matrix that carries the complex conjugate of the matrices of a corepresentation onto those of its "
-      r"conjugate", "Z", "Z^{-#}", scope=("conventions|conv:35|",), defined="conv:35.2"),
+      r"conjugate", "Z", "Z^{-#}", "Z^{*}", scope=("conventions|conv:35|",), defined="conv:35.2"),
     S("local.splitting.reversal", "local", "W",
       r"the matrix of time reversal on a copy of a corepresentation of $\grp{G1'}$", "W",
       scope=("conventions|conv:33|",), defined="conv:33.1"),

@@ -61,8 +61,8 @@ from ..bases import time_reversal as TR
 from ..exact.cyclo import Cyc
 from ..exact.field import Elem, Field
 
-V_MAX = {2: 6, 3: 6}           # the overtone states: v <= 6 for N = 2, 3
-V_MAX_DEFAULT = 3              # and v <= 3 for N = 4, 5
+V_MAX = {2: 12, 3: 12}         # the overtone states of a level's file: v <= 12 for N = 2, 3
+V_MAX_DEFAULT = 6              # and v <= 6 for N = 4, 5
 
 
 def v_max(N):

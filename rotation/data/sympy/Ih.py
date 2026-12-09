@@ -166237,6 +166237,7 @@ o3t = {
     'subduction_unitary': {
         'levels': [
             {
+                'bases_location': 'data/subduction_unitary/Ih/T1g.json.gz',
                 'chain': {
                     'image': {
                         'conjugator': [
@@ -171825,6 +171826,7 @@ o3t = {
                 ]
             },
             {
+                'bases_location': 'data/subduction_unitary/Ih/T2g.json.gz',
                 'chain': {
                     'image': {
                         'conjugator': [
@@ -178060,6 +178062,7 @@ o3t = {
                 ]
             },
             {
+                'bases_location': 'data/subduction_unitary/Ih/T1u.json.gz',
                 'chain': {
                     'image': {
                         'conjugator': [
@@ -183661,6 +183664,7 @@ o3t = {
                 ]
             },
             {
+                'bases_location': 'data/subduction_unitary/Ih/T2u.json.gz',
                 'chain': {
                     'image': {
                         'conjugator': [

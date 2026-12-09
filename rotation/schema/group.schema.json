@@ -5347,6 +5347,7 @@
               }
             },
             "required": [
+              "bases_location",
               "chain",
               "dim",
               "irrep",

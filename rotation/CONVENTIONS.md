@@ -3473,7 +3473,8 @@ with these fields:
   partners of the level transform, such as `"x-iy"` and `"x+iy"`, or `"(x-iy)^2 z"` and `"(x+iy)^2 z"`, for an
   `axial-monomial` irrep. For a `defining` irrep they are `"x"`, `"y"`, `"z"`.
 - `symmetric.bases`: the states of $`v`$ quanta, with these fields:
-  - `v_max`: 6 for $`N = 2`$ and $`N = 3`$, 3 above.
+  - `v_max`: 6 in the record. In the file of `bases_location` it is 12 for $`N = 2`$ and $`N = 3`$ and 6 for
+    $`N = 4`$ and $`N = 5`$.
   - `blocks`: one for each copy of an irrep in each $`r^{v-\ell} H_{\ell}`$, $`v \le`$ `v_max`, by $`v`$, then
     $`\ell`$ descending, then irrep order, with `v`, `l` ($`\ell`$), `irrep`, `irrep_id`, `kappa`, `dim` and
     `vectors`. Each vector has `mu` and `components`, each with `quanta`, the numbers $`v_1, \dots, v_N`$ of
@@ -3497,15 +3498,16 @@ with these fields:
   $`\mathrm{tot}^{-1/2} \sum e\, \lvert \dots\rvert`$ with $`\mathrm{tot} = \sum \lvert e\rvert^2`$, and
   unlike the spins, the orbitals transform by $`D^\Gamma(\mathsfit{g})`$. The other components of a term
   follow by lowering the spin.
-- `bases_location` (the levels of dimension $`N \ge 4`$, the $`\mathrm{\scriptsize G}`$ and
-  $`\mathrm{\scriptsize H}`$ of $`\mathsf{I}`$ and $`\mathsf{I_{h}}`$), in place of `symmetric.bases` and
-  `two_column[].bases`: the file `data/subduction_unitary/<G>/<irrep id>.json.gz` that holds them. The file
-  `{schema, group, irrep, irrep_id, symmetric, two_column}` has `v_max` and `blocks` in `symmetric` and one
-  entry for each shape in `two_column`, in the record's order, with `n`, `twoS` and `blocks`. The states of
-  $`\mathsf{I_{h}}`$ are those of $`\mathsf{I}`$, as in section 14.3, and the level has the sign $`p`$ at
-  $`\mathsfit{i}`$. A block of the irrep $`\Lambda`$ of $`\mathsf{I}`$ at $`v`$ quanta ($`n`$ electrons) is
-  the block of the irrep of $`\mathsf{I_{h}}`$ that has the matrices of $`\Lambda`$ on the rotations and
-  $`p^v`$ ($`p^n`$) at $`\mathsfit{i}`$.
+- `bases_location`: the file `data/subduction_unitary/<G>/<irrep id>.json.gz` that holds the states of the level and
+  of its terms. Every level has it. The record of a level of dimension 2 or 3 also holds these states, as
+  `symmetric.bases` ($`v \le 6`$) and `two_column[].bases`. A level of dimension $`N \ge 4`$, the
+  $`\mathrm{\scriptsize G}`$ and $`\mathrm{\scriptsize H}`$ of $`\mathsf{I}`$ and $`\mathsf{I_{h}}`$, has them in the
+  file alone. The file `{schema, group, irrep, irrep_id, symmetric, two_column}` has `v_max` and `blocks` in
+  `symmetric` and one entry for each shape in `two_column`, in the record's order, with `n`, `twoS` and `blocks`. The
+  states of the levels of dimension 4 and 5 of $`\mathsf{I_{h}}`$ are those of $`\mathsf{I}`$, as in section 14.3, and
+  the level has the sign $`p`$ at $`\mathsfit{i}`$. A block of the irrep $`\Lambda`$ of $`\mathsf{I}`$ at $`v`$ quanta
+  ($`n`$ electrons) is the block of the irrep of $`\mathsf{I_{h}}`$ that has the matrices of $`\Lambda`$ on the
+  rotations and $`p^v`$ ($`p^n`$) at $`\mathsfit{i}`$.
 
 In both bases the states are symmetry-adapted linear combinations (SALCs) of the occupation states and of the
 determinants. The copies of $`\Lambda`$ are orthonormal in the inner product that makes the occupation states
@@ -3627,10 +3629,10 @@ the rows after it. A narrow table is set in copies side by side, and its rows ru
 may break between these rows.
 
 The states of a level are set for $`v \le 2`$ and for each further $`v`$ at which every state fills at most
-four lines, up to $`v = 4`$ for a level of dimension 3. This rule stops the states of the levels of dimension
-3 of $`\mathsf{I}`$ and $`\mathsf{I_{h}}`$ at $`v = 3`$ and those of dimension 4 and 5 at $`v = 2`$. The
-record and the files hold every state for $`v \le`$ `v_max`. The states of a level of dimension 2 are set by
-harmonic degree, a row for each partner of a copy with its states at $`v = \ell, \ell + 2, \dots`$. The
+four lines, up to $`v = 6`$, or $`v = 4`$ for a level of dimension 3. This rule stops the states of the levels
+of dimension 4 and 5 at $`v = 2`$. The record and the files hold every state for $`v \le`$ `v_max`. The states
+of a level of dimension 2 are set by harmonic degree, a row for each partner of a copy with its states at
+$`v = \ell, \ell + 2, \dots`$. The
 level's $`r^2`$ is $`\lvert 11\rangle`$, and from one column to the next every number of quanta rises by 1. An
 occupation state is set without commas, as $`\lvert 03\rangle`$, each number of quanta being a single digit. A
 determinant is set with a bar over the partners of spin down, $`\lvert 1\,\bar{2}\rvert`$. The states of the

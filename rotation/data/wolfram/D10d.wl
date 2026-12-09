@@ -19420,6 +19420,7 @@ o3t = <|
   "subduction_unitary" -> <|
     "levels" -> {
       <|
+        "bases_location" -> "data/subduction_unitary/D10d/E1.json.gz",
         "chain" -> <|
           "image" -> "C_20v",
           "kind" -> "U(2) > O(2) > image",
@@ -20320,6 +20321,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/D10d/E2.json.gz",
         "chain" -> <|
           "image" -> "C_10v",
           "kind" -> "U(2) > O(2) > image",
@@ -21203,6 +21205,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/D10d/E3.json.gz",
         "chain" -> <|
           "image" -> "C_20v",
           "kind" -> "U(2) > O(2) > image",
@@ -22109,6 +22112,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/D10d/E4.json.gz",
         "chain" -> <|
           "image" -> "C_5v",
           "kind" -> "U(2) > O(2) > image",
@@ -22986,6 +22990,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/D10d/E5.json.gz",
         "chain" -> <|
           "image" -> "C_4v",
           "kind" -> "U(2) > O(2) > image",
@@ -23972,6 +23977,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/D10d/E6.json.gz",
         "chain" -> <|
           "image" -> "C_10v",
           "kind" -> "U(2) > O(2) > image",
@@ -24861,6 +24867,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/D10d/E7.json.gz",
         "chain" -> <|
           "image" -> "C_20v",
           "kind" -> "U(2) > O(2) > image",
@@ -25767,6 +25774,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/D10d/E8.json.gz",
         "chain" -> <|
           "image" -> "C_5v",
           "kind" -> "U(2) > O(2) > image",
@@ -26638,6 +26646,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/D10d/E9.json.gz",
         "chain" -> <|
           "image" -> "C_20v",
           "kind" -> "U(2) > O(2) > image",

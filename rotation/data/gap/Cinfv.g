@@ -9448,7 +9448,7 @@ o3t := rec(
         ("symmetric") := rec(
           ("bases") := rec(
             ("rule") := "the occupation state |v1, v2> is the state of v = v1 + v2 quanta of harmonic degree l = |v1 - v2| in r^(2 min(v1, v2)) H_l: partner 1 of E_(ln) when v1 > v2, partner 2 when v1 < v2, A_1 when v1 = v2",
-            ("v_max") := 6
+            ("v_max") := 12
           ),
           ("harmonic") := rec(
             ("l_max_tabulated") := 12,

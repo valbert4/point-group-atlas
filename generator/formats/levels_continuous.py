@@ -17,6 +17,7 @@ from . import levels as LV
 
 TERM_STATES_SET = (1, 2)    # the shells whose term states the documents set: p and d
 SPHERICAL_V_SET = {1: 12, 2: 12, 3: 8}   # the rows of Sym^v D^(J) set, v <= ...
+AXIAL_V_SET = 6                          # the axial overtone states set, v <= 6 (the rule's v_max: 12)
 SHELL_LETTER = {1: "p", 2: "d", 3: "f"}
 SPEC = "SPDFGHIKLMNOQRTUVWXYZ"   # the spectroscopic letters of J' = 0, 1, 2, ... (no J)
 
@@ -202,7 +203,7 @@ def section_overtones(D):
 def section_overtone_states(D):
     lvs = levels(D)
     if not spherical(D):
-        vmax = lvs[0]["symmetric"]["bases"]["v_max"]
+        vmax = min(lvs[0]["symmetric"]["bases"]["v_max"], AXIAL_V_SET)
         D.section(r"Overtone states for \texorpdfstring{$v \le %d$}{v \textleq\ %d}"
                   % (vmax, vmax), "section 19")
         D.w(r"The states are the occupation states themselves. "

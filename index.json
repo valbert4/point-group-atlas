@@ -4,16 +4,16 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 370153,
+          "bytes": 370362,
           "format": "markdown",
           "path": "rotation/CONVENTIONS.md",
-          "sha256": "02d7fbc09e5aadf6e4bc9300b2eb4952e28223223e2a1ed75861397e1b309f3d"
+          "sha256": "74f0d1a52859b13792ccd96d77524fc7e1e9ecb41a2dee4e29435807796fbf84"
         },
         {
-          "bytes": 840967,
+          "bytes": 841188,
           "format": "pdf",
           "path": "rotation/CONVENTIONS.pdf",
-          "sha256": "efa41169df4875be42c49d700306f87f1df438037768f188764fd6e7c72f2209"
+          "sha256": "2e1090d4a0ab94594e79d3754aa1f63f41c755e4a78af011268044ed16d2dbca"
         },
         {
           "bytes": 156100,
@@ -22,10 +22,10 @@
           "sha256": "710aa69589b2132eeb8f1545c4c9089d35e7265df51e72cf3dd68db9fe1526f7"
         },
         {
-          "bytes": 207661,
+          "bytes": 207693,
           "format": "json",
           "path": "rotation/schema/group.schema.json",
-          "sha256": "8f7eeddfc731b9ba5c05f3108a20d4b4fe74e7adc3a16cad5ca636f34969441f"
+          "sha256": "dcd8cef7ac9df39e3029872b581a95a5ed4530759332e2dc7a468163f67509a7"
         },
         {
           "bytes": 265017,
@@ -84,16 +84,16 @@
       "catalogue": "magnetic",
       "files": [
         {
-          "bytes": 106117,
+          "bytes": 106689,
           "format": "markdown",
           "path": "magnetic/CONVENTIONS.md",
-          "sha256": "a5c4625e69cb42e09eca9c69cc581978c3b3262a930b7ed569da510bfc4d97a6"
+          "sha256": "c889e153f38822278d05ec7bf9f80b3e11de55732de53ce3d381927bf10676cf"
         },
         {
-          "bytes": 473236,
+          "bytes": 473980,
           "format": "pdf",
           "path": "magnetic/CONVENTIONS.pdf",
-          "sha256": "cc89fa8fd000f4bd698f48bf4d60cc3e973df832a6c447915be23f6b574781e8"
+          "sha256": "a536a1777f346f7d7e38a8b57fd5d5f1dcd0e6c7f2aee451f2334a3f7cd6cb55"
         },
         {
           "bytes": 46059,
@@ -2238,28 +2238,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 364986,
+          "bytes": 365054,
           "format": "json",
           "path": "rotation/data/json/C3v.json",
-          "sha256": "b9b8c392d70b9e65ef9dd22ffbca71a8cb2ec3e16b8a9b471eb938ca8c1ebec3"
+          "sha256": "65e64285c3a2d9af750c952e12e250b556d3f8f01fc641de7cfd7ca4b393f248"
         },
         {
-          "bytes": 153185,
+          "bytes": 153257,
           "format": "gap",
           "path": "rotation/data/gap/C3v.g",
-          "sha256": "52371fc65437cb5e40e13c357232612b9fedf43d0b10ffb0367ec2d62c45dd64"
+          "sha256": "f17110fd56c7d59a393db8705a453438b99cd9831bd220397ac44b3fbe79baf4"
         },
         {
-          "bytes": 136424,
+          "bytes": 136494,
           "format": "wolfram",
           "path": "rotation/data/wolfram/C3v.wl",
-          "sha256": "178d95f1238a76c012eaec68f70708f5c3903fb5bb4a42e44b74dac0d71cc404"
+          "sha256": "943b4963dd242add05876dc87334b96c8e2bb3616e25fe1274d504ebf5364baa"
         },
         {
-          "bytes": 190317,
+          "bytes": 190393,
           "format": "sympy",
           "path": "rotation/data/sympy/C3v.py",
-          "sha256": "1b662f1ce3e18b4f41d8142312839fb47488c73ab163066d31be455834853645"
+          "sha256": "3d44475e1a95f00ca1a5b0243bba0833544cf8550a6c0ba330c6988d0357d022"
         },
         {
           "bytes": 109863,
@@ -2278,6 +2278,12 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/C3v.json.gz",
           "sha256": "dd4993a0ddabbd37f8789924bced8606f539064aae48218376df1923c3c7bfe3"
+        },
+        {
+          "bytes": 1556,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C3v/E1.json.gz",
+          "sha256": "364ebfafcb9add3f6a0859773548261d261d09bc366ee1916b3361d27c7036a7"
         }
       ],
       "requires": [
@@ -2292,28 +2298,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 494603,
+          "bytes": 494671,
           "format": "json",
           "path": "rotation/data/json/C4v.json",
-          "sha256": "4470a07b50fd137e51554c7b43f8cd015c4910639d6017167b55c2d657b2bb8f"
+          "sha256": "32b6326aa34a7690cc782c11a440096db3181a2af0d228a92e6e37e78cf9cbfc"
         },
         {
-          "bytes": 216708,
+          "bytes": 216780,
           "format": "gap",
           "path": "rotation/data/gap/C4v.g",
-          "sha256": "6aec7f0ad9c9c1fa3e6f93b0771c647c0403ed9b664f9cbaa5df39afaca45ff6"
+          "sha256": "70504c7521100c46e1a01e74b7130a720088f9fde66f5063ca5ce7a177bf9cbb"
         },
         {
-          "bytes": 193327,
+          "bytes": 193397,
           "format": "wolfram",
           "path": "rotation/data/wolfram/C4v.wl",
-          "sha256": "14c73adb361d793b3f39a9dd8ad5b3b6c77c3dd1bc0866638edd28e4302300e6"
+          "sha256": "14e08689319ec59f4dff3008a5fb0127b5ec105d20e3f57efba9302c9805d9f7"
         },
         {
-          "bytes": 264002,
+          "bytes": 264078,
           "format": "sympy",
           "path": "rotation/data/sympy/C4v.py",
-          "sha256": "e2297ecf5cddafe8a7442dbb96dd26573480667543a527823b30c3bcb0074e1b"
+          "sha256": "03bd185e7a765b9b1fc8dbd35a157d9aae284269bc760a229410736ec88bd5e3"
         },
         {
           "bytes": 122742,
@@ -2332,6 +2338,12 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/C4v.json.gz",
           "sha256": "0909276d117a6437d0e534a54c907fa0272aae43780ec911f19e1221da6e3556"
+        },
+        {
+          "bytes": 1762,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C4v/E1.json.gz",
+          "sha256": "aa8c8db06900cf8bf1371cf44a5453a296d20d33de55d5d0766903f91d8c8c98"
         }
       ],
       "requires": [
@@ -2346,28 +2358,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 490408,
+          "bytes": 490544,
           "format": "json",
           "path": "rotation/data/json/C5v.json",
-          "sha256": "37d836dc6a839532b7be71b390dd29fead2b1ce4dffccbaa2297494216e4a14d"
+          "sha256": "000da65822b44df9271d5450c3bb5ae2fa25718c9969a7bcdd13a311166b5545"
         },
         {
-          "bytes": 188888,
+          "bytes": 189032,
           "format": "gap",
           "path": "rotation/data/gap/C5v.g",
-          "sha256": "c409ff6c7aad3747d1afe6190564ff03f7b2f40199f2fb53b540fee4bb87e9cf"
+          "sha256": "925c74b486cbe9d8464b3bf3402cc2a3bad64f5511a95ee7a8cfebb6bbe32be2"
         },
         {
-          "bytes": 171980,
+          "bytes": 172120,
           "format": "wolfram",
           "path": "rotation/data/wolfram/C5v.wl",
-          "sha256": "cc54fc4d6e22fc057049c5c1644f1a2a8f9566219b9a1aba0dab15471692bebb"
+          "sha256": "e98dd00b1c04f8546f23dfd35bf7c864f63cf0857379c18b39978ae3821dbfd1"
         },
         {
-          "bytes": 238009,
+          "bytes": 238161,
           "format": "sympy",
           "path": "rotation/data/sympy/C5v.py",
-          "sha256": "ed2e1dd9e25d13d6d461abe1a4da9daa3a3f29fb7aa06d3a2d03482fe4a0bacf"
+          "sha256": "196c005ab0d1179036490b72a1d2d6867a92467784ce94fdef96bafcf12c40b8"
         },
         {
           "bytes": 121952,
@@ -2386,6 +2398,18 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/C5v.json.gz",
           "sha256": "e69613ec7854b4379c04c78a8e5c8632591453b57a601550f058858f48c8c90c"
+        },
+        {
+          "bytes": 1472,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C5v/E1.json.gz",
+          "sha256": "e4193a6df4807e2e3c06ffb7c748e12b0f6d37a6d89cb50d44f9ad835fe7caef"
+        },
+        {
+          "bytes": 1484,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C5v/E2.json.gz",
+          "sha256": "642331a396de4ee176380ca1c13d599b8573103d084c90e422a0e4ae1dd42c45"
         }
       ],
       "requires": [
@@ -2400,28 +2424,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 723106,
+          "bytes": 723242,
           "format": "json",
           "path": "rotation/data/json/C6v.json",
-          "sha256": "7131f294f896604158f62932bb8ad53f5fba901c15b12c4a430eacbd51135a5d"
+          "sha256": "ea7a9baa6ea2ed0c511f00fdb784c0c501042fa8cb608925c963fe957ed91758"
         },
         {
-          "bytes": 287349,
+          "bytes": 287493,
           "format": "gap",
           "path": "rotation/data/gap/C6v.g",
-          "sha256": "fb5e67a859a5d9fe8e306b699003d508ce98b44d8745ebbf4d95b4c859db5783"
+          "sha256": "a5dd1bacf1e9bf1ee870df33070f8f72aebb5947bfdd98337e2468183ddafe28"
         },
         {
-          "bytes": 258617,
+          "bytes": 258757,
           "format": "wolfram",
           "path": "rotation/data/wolfram/C6v.wl",
-          "sha256": "f475e233f7d47c1b79e874aec3e9a3144dda31bc417cbbb71f852d91bbc34bcd"
+          "sha256": "8d55b0d06765af5d3ddcb936aa68ab08d45bc2729e30aa3e9feab8a3aa0c46a1"
         },
         {
-          "bytes": 364380,
+          "bytes": 364532,
           "format": "sympy",
           "path": "rotation/data/sympy/C6v.py",
-          "sha256": "5966abf5b4c5e3662cf381fafb42c60d7d180c51bc864e38cdbf97f851da61fc"
+          "sha256": "d6c15d9561f5d25eac690deb1b5876532fd0acc764ffebef018764fe5c77a17d"
         },
         {
           "bytes": 141483,
@@ -2440,6 +2464,18 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/C6v.json.gz",
           "sha256": "c39c1f528ac884eed8dcc1944248d65fdee59bc08528ca22fc1d29a630614363"
+        },
+        {
+          "bytes": 1595,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C6v/E1.json.gz",
+          "sha256": "5ae0b75e93911ad8f3d6d558fe86a63d0d9b1a654f7562a7d400e3aa67b2d2c8"
+        },
+        {
+          "bytes": 1562,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C6v/E2.json.gz",
+          "sha256": "6357ba9c633f20ae733f45dcc2deadce57c1ee4a8f04bafd9154f3116ba3ae2d"
         }
       ],
       "requires": [
@@ -2454,28 +2490,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 681185,
+          "bytes": 681389,
           "format": "json",
           "path": "rotation/data/json/C7v.json",
-          "sha256": "56f265af37ea7b3f2e3550ce7e5d45d661d82eeb22f7b044501cb4f3da023d31"
+          "sha256": "2e011b01d6b48448b90247b56658d3fa1ee51d5daab51d3d712bc87fc0512b73"
         },
         {
-          "bytes": 233002,
+          "bytes": 233218,
           "format": "gap",
           "path": "rotation/data/gap/C7v.g",
-          "sha256": "7fdd199b33768d6569870d879ec4ccc246394bd6e0f7bb8f22e0928f17bbbeba"
+          "sha256": "2c2140f809fb7f49b2404b29788c76ffd78a9a231c13754955550e1b6c0855f9"
         },
         {
-          "bytes": 214268,
+          "bytes": 214478,
           "format": "wolfram",
           "path": "rotation/data/wolfram/C7v.wl",
-          "sha256": "b28b6d4e7976249ccb3066a05c77b07166c3ce7c83cef5c640c28ea65d9e9af6"
+          "sha256": "7c0a246d8713686dd495d395eb703f3382d02a75388d143b41c120c41f732c14"
         },
         {
-          "bytes": 298677,
+          "bytes": 298905,
           "format": "sympy",
           "path": "rotation/data/sympy/C7v.py",
-          "sha256": "e29df2fb6d3a6445755ce8cc8f498095329e7e4979ef941c37c7f0c7b92afb5f"
+          "sha256": "3d0fc619812b192d61741f8ff70a72e6c251efa87ca24f6117048f383c65933a"
         },
         {
           "bytes": 136518,
@@ -2494,6 +2530,24 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/C7v.json.gz",
           "sha256": "d6883be1d09ebf686737d59dece63381246434de462528dbaf43566633bd0e92"
+        },
+        {
+          "bytes": 1414,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C7v/E1.json.gz",
+          "sha256": "0da4a0030ffd853c6178b5db3b36a48081046ea9e264daafbe53f17bb9f15477"
+        },
+        {
+          "bytes": 1422,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C7v/E2.json.gz",
+          "sha256": "fcbfaa3b980ab8ea887a397bf36a74e81ef73654fda1772a9ab32a8d7b906908"
+        },
+        {
+          "bytes": 1424,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C7v/E3.json.gz",
+          "sha256": "0b92c59cd14ac93d98ddf8707d343c793d8cd9d2c239659ec91f256ce81a6d39"
         }
       ],
       "requires": [
@@ -2508,28 +2562,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 965725,
+          "bytes": 965929,
           "format": "json",
           "path": "rotation/data/json/C8v.json",
-          "sha256": "5341384972467ca4a6f861a53579fb152563821398e1dc420bd01e7a71ba76a3"
+          "sha256": "81204a3b6bd7c72a1e12eb87a5f8fef8f7bbd64cb3b8620dfbf3fc02597dd084"
         },
         {
-          "bytes": 349041,
+          "bytes": 349257,
           "format": "gap",
           "path": "rotation/data/gap/C8v.g",
-          "sha256": "8a29620df26193b72f0e7422499682615c7b096c975cb6bff7d59bf46debb072"
+          "sha256": "278c232cb9ec2a61ad9c5c93dbf483dbfa184a4ff6d2bc83b933599d9cced402"
         },
         {
-          "bytes": 318428,
+          "bytes": 318638,
           "format": "wolfram",
           "path": "rotation/data/wolfram/C8v.wl",
-          "sha256": "757ac014bba48c8ff2721e55a89627a9b025742f7392ab56c57fc0c501e35767"
+          "sha256": "602430d7d7bba33faa76b021da2fc97490cd319267f4eca691f3b3755e82a2e7"
         },
         {
-          "bytes": 449865,
+          "bytes": 450093,
           "format": "sympy",
           "path": "rotation/data/sympy/C8v.py",
-          "sha256": "530e26c29d4e4a0a1087bcf266c6e1fc675dc7af7d43d31777c203624f8e8d7f"
+          "sha256": "c05b1bd6db859271fc94d8fdb8f2835dc96747dee5fae5eacd39e258e57ab098"
         },
         {
           "bytes": 147564,
@@ -2548,6 +2602,24 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/C8v.json.gz",
           "sha256": "5f9caaeebc023bb0cd3effcb766abd690903dadeecd86c7030ad4fdac0f6f5b8"
+        },
+        {
+          "bytes": 1541,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C8v/E1.json.gz",
+          "sha256": "30e6f83278c3a9e7adb2d2ab7626c2bd30349bca70d745c52ca0f2a003a625c8"
+        },
+        {
+          "bytes": 1768,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C8v/E2.json.gz",
+          "sha256": "8d925a116eb1ebf9d48c8cecdef2e2946680c8154ca3b531ad4e9fa007f1df56"
+        },
+        {
+          "bytes": 1555,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C8v/E3.json.gz",
+          "sha256": "15fb00a0c72882060b06f9c515154a86c5272657bd8643f7587836b48a42e479"
         }
       ],
       "requires": [
@@ -2562,28 +2634,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 918824,
+          "bytes": 919096,
           "format": "json",
           "path": "rotation/data/json/C9v.json",
-          "sha256": "65daa53ffd7efb6f8d703e5c14dee060dbf51f454fdfc62ea5a4003ea1531232"
+          "sha256": "420446af78fdf0b1048cdbc63d0a6f7905bece71a4e9a1d86a6b2dc1607a9559"
         },
         {
-          "bytes": 299599,
+          "bytes": 299887,
           "format": "gap",
           "path": "rotation/data/gap/C9v.g",
-          "sha256": "243bbb6f1533f549e6f90290db2f94f3c7de42cea3774c0b705046fc1fb801f9"
+          "sha256": "c60d391349ff3ce09443189fb51df566ce47e0cf9c98fb6ce9fb5dbbf778be9d"
         },
         {
-          "bytes": 276774,
+          "bytes": 277054,
           "format": "wolfram",
           "path": "rotation/data/wolfram/C9v.wl",
-          "sha256": "8289a759ccd8ef474e131e55a7c39ce22ca50a00536875d18837308d1a2adbcf"
+          "sha256": "c0997ffaa8d375677b42ae99292d68f824e63b6b1d10ba40ce2fb59767f90003"
         },
         {
-          "bytes": 392099,
+          "bytes": 392403,
           "format": "sympy",
           "path": "rotation/data/sympy/C9v.py",
-          "sha256": "ff2e1515810246ee79b55ae6eaef37a7f28ce0420ea7ffd14c7a0070a9976dd5"
+          "sha256": "804887cd7b035b6165a7820e67ad96b525f8c09216d92ae7ba85deaf1a700748"
         },
         {
           "bytes": 148092,
@@ -2602,6 +2674,30 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/C9v.json.gz",
           "sha256": "180385d168a3ae77d74cff44bfe0a7b02396a6ae0077cd9f9724f0a14c57c0b6"
+        },
+        {
+          "bytes": 1390,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C9v/E1.json.gz",
+          "sha256": "7d6fd8b52762593304e55d1ed68f1fd3424a24e1a941a7c4a05501504eb36726"
+        },
+        {
+          "bytes": 1407,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C9v/E2.json.gz",
+          "sha256": "cdb797e0ce15f06e7429d44071c9f8ff3b2ab383fccea03744f85b68d0807b51"
+        },
+        {
+          "bytes": 1561,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C9v/E3.json.gz",
+          "sha256": "f0e5ff475eefb9ef56fda6347d596aef1c2e5fd23aca762c6e0124a53465d698"
+        },
+        {
+          "bytes": 1407,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C9v/E4.json.gz",
+          "sha256": "6b2b319e49f783005b079825619ecc77687e3cc57c87261ef8b6f422c6ba4a3e"
         }
       ],
       "requires": [
@@ -2616,28 +2712,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 1251476,
+          "bytes": 1251752,
           "format": "json",
           "path": "rotation/data/json/C10v.json",
-          "sha256": "cbca4c0e1821afb68e1d9a9a266d863e74635b42b566f11765ffec13fdf9727d"
+          "sha256": "0d09ce96d850aa5ce087cc40f9c2a357b6262b5cfc930608578b80e7d678651c"
         },
         {
-          "bytes": 437323,
+          "bytes": 437615,
           "format": "gap",
           "path": "rotation/data/gap/C10v.g",
-          "sha256": "c39a5413e2beb97394678dfb5e8eb2c6c50f868e39fd6bee953e26a574c84351"
+          "sha256": "8545a815fed0ce12dd3685e6b0d1217b608ea9dfe36e10d373b52f61a22c902d"
         },
         {
-          "bytes": 388864,
+          "bytes": 389148,
           "format": "wolfram",
           "path": "rotation/data/wolfram/C10v.wl",
-          "sha256": "b93fa0cbf7ff3839c609aaaa2eb9de3fff1b74e948b2cef343a09739f28a9441"
+          "sha256": "b1b2d96c0b7cf7b59a228bfe0e82233ea3f23bdd188c64850e986e462a254441"
         },
         {
-          "bytes": 558597,
+          "bytes": 558905,
           "format": "sympy",
           "path": "rotation/data/sympy/C10v.py",
-          "sha256": "27020ea60e2f09cbeb9b2ac00010f7113dba70f9d008cd61509200d11d0e3ead"
+          "sha256": "ab49e4c060663c2eef163ddb0694dd34829e645e85c4c4279b76a1cc1e508944"
         },
         {
           "bytes": 168377,
@@ -2656,6 +2752,30 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/C10v.json.gz",
           "sha256": "b3a2c58f1baf7866ebbff708cdf7c87e7969bf11139efc5803a5b44319d7e11b"
+        },
+        {
+          "bytes": 1494,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C10v/E1.json.gz",
+          "sha256": "bac18bee0b72e88504871cb3752ab37641ba830849dc8875464b8b8380b81e22"
+        },
+        {
+          "bytes": 1478,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C10v/E2.json.gz",
+          "sha256": "6b4a8591d36b2650e3e3c1f1629336a1cb2874caaf71f673a935c7c22650f81c"
+        },
+        {
+          "bytes": 1511,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C10v/E3.json.gz",
+          "sha256": "9e70bff02ba1eeb87858e8d7ac1526d3ac4a52023aaff13f5b3aa5097e129db7"
+        },
+        {
+          "bytes": 1485,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C10v/E4.json.gz",
+          "sha256": "a87d10e5cbde34d4564750b0b2cc5f2104f8d3e31c3bb266002d0a6a0d3efd2c"
         }
       ],
       "requires": [
@@ -2670,28 +2790,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 1269600,
+          "bytes": 1269945,
           "format": "json",
           "path": "rotation/data/json/C11v.json",
-          "sha256": "2a27d201d6604d61064cbdfcbdaf834604719a516a5ca5c293d47a83d0e84477"
+          "sha256": "0e51372afe1b571ab827350f8463ddd43007b1d882aee25db0d4df1d607a75d2"
         },
         {
-          "bytes": 336764,
+          "bytes": 337129,
           "format": "gap",
           "path": "rotation/data/gap/C11v.g",
-          "sha256": "d2dfb0c3e1376c00b34dfb88f70efa120dbb4d7455f46cf39a5625580f18ace6"
+          "sha256": "05681f85d3906306a24da5df18b644140e6cba4eb28d485a39f86cf36d542493"
         },
         {
-          "bytes": 313862,
+          "bytes": 314217,
           "format": "wolfram",
           "path": "rotation/data/wolfram/C11v.wl",
-          "sha256": "368b859dc293241a881cb130464bb1843f9b5efa5d149501a7f17c15d81d185b"
+          "sha256": "14895152f4aaba8fc0937b1e098f50a824ccba0bd0389f958997738cbecf39c6"
         },
         {
-          "bytes": 442515,
+          "bytes": 442900,
           "format": "sympy",
           "path": "rotation/data/sympy/C11v.py",
-          "sha256": "6716a77da7a964ddba404ea190b35491c08d200322cdfb794fbd5317136d8b50"
+          "sha256": "4be3255bd68e9a82ee5e5e574a8e3b002bfc069f23a7fbdea738b4cd4096e84f"
         },
         {
           "bytes": 165326,
@@ -2710,6 +2830,36 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/C11v.json.gz",
           "sha256": "5ccacb29306ba464385d71c5eedd3335ba93fb14c86881bada9201e8587e4eac"
+        },
+        {
+          "bytes": 1378,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C11v/E1.json.gz",
+          "sha256": "ff554ba5619830a4af16baec65e09fc89cf5c90799f72998d5e738723fd64481"
+        },
+        {
+          "bytes": 1386,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C11v/E2.json.gz",
+          "sha256": "18d2d9b12f3f1706e2be7222392e4b0ecf2403a5b31cd160841f2b23ab53de33"
+        },
+        {
+          "bytes": 1393,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C11v/E3.json.gz",
+          "sha256": "e56044617632facf4c8827046ddb788ce60460b48bf57279350f0a333999a495"
+        },
+        {
+          "bytes": 1385,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C11v/E4.json.gz",
+          "sha256": "9da6dc28c8cb4b8168e9f2e4eea212542669ed0a8f32c291cfd4b39d070a8657"
+        },
+        {
+          "bytes": 1395,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C11v/E5.json.gz",
+          "sha256": "31e49cfe6c82015a2ae0ef10234f82d9b0100f9841cec3b1b2b6aebebe892839"
         }
       ],
       "requires": [
@@ -2724,28 +2874,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 1646088,
+          "bytes": 1646433,
           "format": "json",
           "path": "rotation/data/json/C12v.json",
-          "sha256": "4f8858a4801a2cf5bd94e52d7328da36398b6e2407387fdaae35ed0d58f413e6"
+          "sha256": "af4a3c627d144cea2d134e0372669691d2a502386860c59f42165c6379f5ba71"
         },
         {
-          "bytes": 580817,
+          "bytes": 581182,
           "format": "gap",
           "path": "rotation/data/gap/C12v.g",
-          "sha256": "2a127b4ca86ed0f7005cb1446bea52bb121b04bad293ffed425bb7c6ca8e741e"
+          "sha256": "68cfa13fef984291a512fd7be6e61c8c63584ff38f075cd070a518749570332b"
         },
         {
-          "bytes": 543467,
+          "bytes": 543822,
           "format": "wolfram",
           "path": "rotation/data/wolfram/C12v.wl",
-          "sha256": "0c6f71e63bbb0ddd66c5897f6bd810e1b507f3bad2d3624c0ead1521d8e83696"
+          "sha256": "78b50160b5dfa72a11a313ff9018202b1ba3ea423358e2e37a64ef6ea6a6ad5d"
         },
         {
-          "bytes": 745060,
+          "bytes": 745445,
           "format": "sympy",
           "path": "rotation/data/sympy/C12v.py",
-          "sha256": "53b2f6eea812dab7ec935f937c3b2643f10c6ed0afca46e4c84d4f8047368dcf"
+          "sha256": "ac302e5a1237f7ed9432bafc1235ea27706f091a487c4945aec4ae1c8b7a58f4"
         },
         {
           "bytes": 191072,
@@ -2764,6 +2914,36 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/C12v.json.gz",
           "sha256": "92ef1fc7ef0e8d59ea4df395891f0698a127e9453ed98894d29f83ffcecdece2"
+        },
+        {
+          "bytes": 1479,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C12v/E1.json.gz",
+          "sha256": "e7664bff65123c739a7746ea40550b5b25ecbad6797439d83c2f97aee94d20b2"
+        },
+        {
+          "bytes": 1603,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C12v/E2.json.gz",
+          "sha256": "7eb9280e0b21a448ed90c42ad6a9e6ce0fb03a4e8221feeb0c604f555d0fa474"
+        },
+        {
+          "bytes": 1769,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C12v/E3.json.gz",
+          "sha256": "78a547118d97ed243e37dab2884208ecd5b70ef130ac2a5f0b99bb2112d43f95"
+        },
+        {
+          "bytes": 1561,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C12v/E4.json.gz",
+          "sha256": "4d17bdd801afceffc1c8e0d10d186d97f44dfa672585e53cb383f8ef30d8a255"
+        },
+        {
+          "bytes": 1496,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/C12v/E5.json.gz",
+          "sha256": "91cf39242bf81a74243792138a9f26f99de3e76e058bd10ebafc7958ebb70d6c"
         }
       ],
       "requires": [
@@ -2884,28 +3064,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 389246,
+          "bytes": 389313,
           "format": "json",
           "path": "rotation/data/json/D3.json",
-          "sha256": "cd141a8b0a4d7489e1aeedf5d91fe8f723eaab7d6a442e80fbea7e1bd8c4c258"
+          "sha256": "e4720d4538c9db0fab7d10bc76e683a7c8b43f345eae4261dcda025e51e53e6e"
         },
         {
-          "bytes": 155888,
+          "bytes": 155959,
           "format": "gap",
           "path": "rotation/data/gap/D3.g",
-          "sha256": "68aeea824e5cc7f9ba43f4e1ae2fe682da10d67d57500508bc239437dd7161f6"
+          "sha256": "794fed5b5b9ce365105fea1a32cfcbf071c4beb7b837a36e766ef5c32f94221e"
         },
         {
-          "bytes": 140390,
+          "bytes": 140459,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D3.wl",
-          "sha256": "59093719ec6b8ae9b826af414d34a2f788d463aea0312931b9f59204cbea7ca0"
+          "sha256": "e42faeeb9380367df0a459f5c71c589bdb0f003fab2731523c6db3429ed72477"
         },
         {
-          "bytes": 199743,
+          "bytes": 199818,
           "format": "sympy",
           "path": "rotation/data/sympy/D3.py",
-          "sha256": "53629d44cd1072ddf37dbf6c23edcb868c8f3ca78b75b89227f93f1fd8378e87"
+          "sha256": "2cb707a0702dd347cbda82f801d2b553d70d1e6ec5615f96951f878e833b7f81"
         },
         {
           "bytes": 110596,
@@ -2924,6 +3104,12 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D3.json.gz",
           "sha256": "79fe7ac33f5ddde87798a993454d915da70ff026c7045c81ce65dd3f9267db3b"
+        },
+        {
+          "bytes": 1555,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D3/E1.json.gz",
+          "sha256": "eb00865f66c9cd166824bfb3b211eb9df985a24bd5f51e33fca84f9b1f8c359a"
         }
       ],
       "requires": [
@@ -2937,28 +3123,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 556302,
+          "bytes": 556369,
           "format": "json",
           "path": "rotation/data/json/D4.json",
-          "sha256": "2904a526a50bb963b049e6bcbfe7c02e1ea5ee3d965c5c973d52db29f3ded974"
+          "sha256": "30924d594991e4f42b4a14855247408551ea5753edf985bba0155128839dd412"
         },
         {
-          "bytes": 235199,
+          "bytes": 235270,
           "format": "gap",
           "path": "rotation/data/gap/D4.g",
-          "sha256": "e84c267d6cade2366fdeb0fc84d8357f5eae134c6b4fdf10f47bbe671f3f29f1"
+          "sha256": "1e1dbb92aedf3dd1af05b8023f3f1c24d652d6b9f6d5c50e8e4f5b5e85a80d08"
         },
         {
-          "bytes": 211869,
+          "bytes": 211938,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D4.wl",
-          "sha256": "528f187e0fc2f2d19b772d0a210591f6afa41c28080803bb9058fb658d95ebd1"
+          "sha256": "90f651feb70cc888c46712bb8e2a8c3ef2a90e725729d5f366edf91b52daadc4"
         },
         {
-          "bytes": 293306,
+          "bytes": 293381,
           "format": "sympy",
           "path": "rotation/data/sympy/D4.py",
-          "sha256": "ac5b400370f7eb678edf3dd5dc27232a7247c015dfa016362e830cd0d23146e8"
+          "sha256": "45d4219956a746bafcae1e35e582e0642e0e1b663087aa295664e9a3b787be84"
         },
         {
           "bytes": 123216,
@@ -2977,6 +3163,12 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D4.json.gz",
           "sha256": "46e0234a69d6b0c571b3cc6ba23b5f691623dd63638031ebd32ce3e3777faeb2"
+        },
+        {
+          "bytes": 1761,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D4/E1.json.gz",
+          "sha256": "d143e48fb030273aafb69d79f204d205d50b9b479028a1675db87ba0fb8b0db9"
         }
       ],
       "requires": [
@@ -2990,28 +3182,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 542625,
+          "bytes": 542759,
           "format": "json",
           "path": "rotation/data/json/D5.json",
-          "sha256": "132233ba8fec1542267201455c30c1177c616cab900fa50cda6eaf54a2195bc6"
+          "sha256": "55be240ade7deb9674a4eb56172b6ec6c137fca5bcc8c5f9a26c978f46365071"
         },
         {
-          "bytes": 194635,
+          "bytes": 194777,
           "format": "gap",
           "path": "rotation/data/gap/D5.g",
-          "sha256": "a5a4c48d82f1ddbb539c6edcc4b731346a1b456b6ee9bfbb8ca285a53110df8f"
+          "sha256": "57bbff229f0c163484f39183260dac7f568b818b5b5866b32b494955dd6a14e2"
         },
         {
-          "bytes": 180045,
+          "bytes": 180183,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D5.wl",
-          "sha256": "a5f057d609644c9505a6bc94c30083a352513149d75899bd7669c080be403f94"
+          "sha256": "32fdab1287a54082d08b239d50e87c86a0cff4bcf7e73457845d5357eaefd812"
         },
         {
-          "bytes": 255712,
+          "bytes": 255862,
           "format": "sympy",
           "path": "rotation/data/sympy/D5.py",
-          "sha256": "a2e7ececca36d8ecabe3b71a9e3fb0b81663f114a23ec355384567040138faa7"
+          "sha256": "989ebae59e6595c561d8706d254be83f73039d6ca236c8f08ed57c69fa62123a"
         },
         {
           "bytes": 120237,
@@ -3030,6 +3222,18 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D5.json.gz",
           "sha256": "9829ccf904f12ea9975c995dce8e1351d520209daeb70e4e4ddfeeb984ea2b4e"
+        },
+        {
+          "bytes": 1471,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D5/E1.json.gz",
+          "sha256": "8f9e00709742d9f4a21b226a6210db786ae88cc3f9740edced2afb84d4d10001"
+        },
+        {
+          "bytes": 1483,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D5/E2.json.gz",
+          "sha256": "280176b2078459232b9b2b98ea9f8ecb347a0bdc271fc2a78332ecc27e756a50"
         }
       ],
       "requires": [
@@ -3043,28 +3247,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 807739,
+          "bytes": 807873,
           "format": "json",
           "path": "rotation/data/json/D6.json",
-          "sha256": "52086026310157b9f0ab3575875ab337dbd121e6d652a7a019b519864dc5f6ea"
+          "sha256": "cabec6ff90b47e94d6f09bc4e27f002fd6902abc1fe3ec0ab50efae69445c05c"
         },
         {
-          "bytes": 311878,
+          "bytes": 312020,
           "format": "gap",
           "path": "rotation/data/gap/D6.g",
-          "sha256": "740ef12a93da7621dcdcd0f407f2af19a08b1e0116c9bed7ea9fab127796e082"
+          "sha256": "e228fc56da11dfa30906d32610e56b7818e98c63bd99842bb67e7329732c17a3"
         },
         {
-          "bytes": 281944,
+          "bytes": 282082,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D6.wl",
-          "sha256": "922b414b53a2146a47631ce91ff7b3b5e3250f78449aca3d8e27cc92620c1069"
+          "sha256": "a462a4f2f468272055607b1ffa3535093b06097b03584631e694cb51d15d3128"
         },
         {
-          "bytes": 401375,
+          "bytes": 401525,
           "format": "sympy",
           "path": "rotation/data/sympy/D6.py",
-          "sha256": "b7118786407b0660460047bf435bce07a81062773fe85924c35f2dcedf4662a4"
+          "sha256": "15c8fbfb167ffe8774abac56dd96233ead9559ba6fe5e628b2c0a4aa8afa5a03"
         },
         {
           "bytes": 139076,
@@ -3083,6 +3287,18 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D6.json.gz",
           "sha256": "3e9523db473359a4ce583c98d2c42ca1365c66066aab6d428f5cafbbd6188b81"
+        },
+        {
+          "bytes": 1595,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D6/E1.json.gz",
+          "sha256": "8ca5a0c5b0e9fc6c4ca97ee894cbd2240b0cf765a343631dbadb79eba8db3cde"
+        },
+        {
+          "bytes": 1561,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D6/E2.json.gz",
+          "sha256": "29ffae883ffae6b510c6c43dc9094383808bdd904814bfd483111df40972507e"
         }
       ],
       "requires": [
@@ -3096,28 +3312,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 774565,
+          "bytes": 774766,
           "format": "json",
           "path": "rotation/data/json/D7.json",
-          "sha256": "1226f8fd71839152436d77ffcce9792bd26b8c28b2e3530c3f741232f1a4bb0a"
+          "sha256": "a25a7cb65198d341dc05df9f01eb42f7e1bd3ec438a501870a2364de0b148793"
         },
         {
-          "bytes": 242736,
+          "bytes": 242949,
           "format": "gap",
           "path": "rotation/data/gap/D7.g",
-          "sha256": "c855c9489ed20fff08f336779758af4dd9df1d69221de35fc46fad1d3ec601ca"
+          "sha256": "3e5bafbaec346bdf81a7e29bebd677c67ebad342ec774db04c9e546259cef0df"
         },
         {
-          "bytes": 228644,
+          "bytes": 228851,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D7.wl",
-          "sha256": "4254de1504c87723a91a1a267e4836feff4f9caeb99191d58aee0e7f94d939b6"
+          "sha256": "2cab6d7a2c3ac97b7ea24f7a5dff09af02d6834ca6b79a2f89c3232ed9763145"
         },
         {
-          "bytes": 328021,
+          "bytes": 328246,
           "format": "sympy",
           "path": "rotation/data/sympy/D7.py",
-          "sha256": "7b67769f79f0011dd32043964c38f29a76759b2c14af5e868ef5cfe4d8118183"
+          "sha256": "768408abd0f9023f46c84c927873148113d50fa06d403db0ddc1e7ecc2a6a2fc"
         },
         {
           "bytes": 135706,
@@ -3136,6 +3352,24 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D7.json.gz",
           "sha256": "383680a419bdaac293acc4d006b7c1b5e8f76835ca907ed3f4e5cc28bcabe322"
+        },
+        {
+          "bytes": 1414,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D7/E1.json.gz",
+          "sha256": "456795bda4b985c3b53aa2277e68a731402ce0dabd9cfb6ae10348427b97f405"
+        },
+        {
+          "bytes": 1421,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D7/E2.json.gz",
+          "sha256": "48b1790764aad9ab346b26a780e9907c0e107fdad26a0813961c62d6c563308f"
+        },
+        {
+          "bytes": 1423,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D7/E3.json.gz",
+          "sha256": "e17e6be5eeab689536cc15f74d8ec0700411f64fa6811a4cc2a48b0af61b1bce"
         }
       ],
       "requires": [
@@ -3149,28 +3383,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 1119921,
+          "bytes": 1120122,
           "format": "json",
           "path": "rotation/data/json/D8.json",
-          "sha256": "de9628fd293a2ff8cb8ec8bf4498ba3f6775261c50b27747c998a630c4e208de"
+          "sha256": "dc1a663a076ff74402c6e89f446247a1080a099fa17d20bb7a7aab86b24c8871"
         },
         {
-          "bytes": 383882,
+          "bytes": 384095,
           "format": "gap",
           "path": "rotation/data/gap/D8.g",
-          "sha256": "0dd121ca5a0e68800f8304766e55db7894b56ec7050e571c415d7743838115f3"
+          "sha256": "807ab6602ca3671eaf3df69121256110216365e06295eeee3e7dfcfb47d8b51c"
         },
         {
-          "bytes": 355553,
+          "bytes": 355760,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D8.wl",
-          "sha256": "d3326a98fcc1376e317165908ef774e9fe89ce15e1a78c313b2553284e376cbe"
+          "sha256": "d0f85ec2dd852241b05d613f50436306b3150284b177806142aabfa90610e904"
         },
         {
-          "bytes": 512608,
+          "bytes": 512833,
           "format": "sympy",
           "path": "rotation/data/sympy/D8.py",
-          "sha256": "c7886ea31438832b5131630ad135dbcc3a02749458dd502ebdd73fa3f5e0e1f5"
+          "sha256": "c85ced1a63e84dba232a0512094d9ab7badeb7720d7fd7fc69ea78840ad34aab"
         },
         {
           "bytes": 155058,
@@ -3189,6 +3423,24 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D8.json.gz",
           "sha256": "1d8df3e2697d9255c7ccce93607aadb284d23327a6033492cfa9d510ee9b0e65"
+        },
+        {
+          "bytes": 1540,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D8/E1.json.gz",
+          "sha256": "ec13148ff3f202b9523da9f7b7b4eee0c701da650353fc3f0012b706aab1c0c7"
+        },
+        {
+          "bytes": 1767,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D8/E2.json.gz",
+          "sha256": "0be80d5b339b53781b7d382dab0003fa5e251493ac0a9bb4bebb080cb545484a"
+        },
+        {
+          "bytes": 1554,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D8/E3.json.gz",
+          "sha256": "e24fdd284c35ab5d1e9cd31cff6c9e13114b455f528f3d2721089acba7d2b323"
         }
       ],
       "requires": [
@@ -3202,28 +3454,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 1026913,
+          "bytes": 1027181,
           "format": "json",
           "path": "rotation/data/json/D9.json",
-          "sha256": "d0bc9687796b3f14127114006eb6d33d224f3d4d70e31baf40bb5b3afed7f45d"
+          "sha256": "2f587a707628e063c63e369271bc518a11fd70d467bb80a2aea2877681950b30"
         },
         {
-          "bytes": 310102,
+          "bytes": 310386,
           "format": "gap",
           "path": "rotation/data/gap/D9.g",
-          "sha256": "c997ec936506480c5866cbba9bc68619a5cabe2fe6f309dee98b40c3fb6b3299"
+          "sha256": "a09e78730efc562ef8e638c2218385c05095af5006e7e204fc2841884c739e5b"
         },
         {
-          "bytes": 292962,
+          "bytes": 293238,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D9.wl",
-          "sha256": "91829a017a83dc301c8302111f3c0998af69c08aa511f77f5ab6e107f08915d2"
+          "sha256": "2a2cb389efceeac0ccbe59af289671afcbdc2cf7290d6ef57faa6ae107994278"
         },
         {
-          "bytes": 424949,
+          "bytes": 425249,
           "format": "sympy",
           "path": "rotation/data/sympy/D9.py",
-          "sha256": "fb4cc5a0d0acbfa41683e4b3b792028cba9409ee071727ca05d8434c9061cde6"
+          "sha256": "f9f4c37c1ad4fa79c3e8cd7f180da75fbcc8b1eb4cb69db3c49003859702a686"
         },
         {
           "bytes": 152331,
@@ -3242,6 +3494,30 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D9.json.gz",
           "sha256": "f87c0a23dcfb5f54e3f9ef7f67e9b5967412b5b68c1a4828d60620b47778d8d6"
+        },
+        {
+          "bytes": 1390,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9/E1.json.gz",
+          "sha256": "89e9198ed9b94aae8d014ccf3fa92089db53a8b35d3bf3fa49fc2ca3b84a42a0"
+        },
+        {
+          "bytes": 1406,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9/E2.json.gz",
+          "sha256": "f0244ad2bf898e4a14b011c814510d0af6e235031dd25294d3663d4d3cf00f09"
+        },
+        {
+          "bytes": 1559,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9/E3.json.gz",
+          "sha256": "cf0a2a1c9430a9ede0cf3c3ddf5813b37a413b8babfadd78f1904e5c4829715a"
+        },
+        {
+          "bytes": 1405,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9/E4.json.gz",
+          "sha256": "c56e28f2f70c77e5927fdfc2be0ca98bce697f86a16804fa0770289d33082813"
         }
       ],
       "requires": [
@@ -3255,28 +3531,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 1421092,
+          "bytes": 1421364,
           "format": "json",
           "path": "rotation/data/json/D10.json",
-          "sha256": "8659fbc760486d495d38c3726f39bee04fd944ca136177d991f809354a3689e5"
+          "sha256": "000a70e04437cde7bf4bb01380b7261af68bb954863b2d54585c27f0dcf635a5"
         },
         {
-          "bytes": 479531,
+          "bytes": 479819,
           "format": "gap",
           "path": "rotation/data/gap/D10.g",
-          "sha256": "ee77acb71a96bf4bc3e1f7ef4a68019604f9ff1665f0f8ddd35e7450ef0f0ab1"
+          "sha256": "481934cfbf1fdb93e735479b73d521cdbf278eddceb2a585b269ba932bc4680c"
         },
         {
-          "bytes": 432105,
+          "bytes": 432385,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D10.wl",
-          "sha256": "bd6d0c384dd1c4a2fd88d0aa9c4d45b0dc1908790a1babf983ebfc4c8bdcdb0c"
+          "sha256": "9c3e6297672d33f39c5a5d17532a6382f14bbbe19ce981159c297f201659ecc3"
         },
         {
-          "bytes": 630830,
+          "bytes": 631134,
           "format": "sympy",
           "path": "rotation/data/sympy/D10.py",
-          "sha256": "72727f074f0336ea73a644ee3e935b8f85324bec7feed2d785eedc0b58a30514"
+          "sha256": "34c5089a37c2c8aef84c53d119a1c58bfef86eed79b9a3fb0af851b920bcaf0b"
         },
         {
           "bytes": 173368,
@@ -3295,6 +3571,30 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D10.json.gz",
           "sha256": "834a454d364b19d2eb27cce338ef55fcec273ebd30c717942cf4495601da5d3d"
+        },
+        {
+          "bytes": 1494,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10/E1.json.gz",
+          "sha256": "5c52d1ecc580132ac4a3482742d514f636853da883c383955d2733098475d2e5"
+        },
+        {
+          "bytes": 1477,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10/E2.json.gz",
+          "sha256": "45981e8aba77546e83caedb9e8bfb4fb966b38e0c9103fd939d37addc11d8503"
+        },
+        {
+          "bytes": 1511,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10/E3.json.gz",
+          "sha256": "7e6a1e5f6c128011b5e463816793680613ec7ff8435ed8e69c6c012bcaa1e5f9"
+        },
+        {
+          "bytes": 1484,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10/E4.json.gz",
+          "sha256": "09186e95cd5a2fdcceb910235ac0c8c9f8ce9642e54b4a7fc9ade0941cbf783f"
         }
       ],
       "requires": [
@@ -3308,28 +3608,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 1483035,
+          "bytes": 1483375,
           "format": "json",
           "path": "rotation/data/json/D11.json",
-          "sha256": "01040ecc3db0c2bd3314557f53807ce852d4d6a33556f27d5e6630fef329311d"
+          "sha256": "e47cec1f6b0285e2b577823d960fbaceb020f7b36c709038f5ff518763d97728"
         },
         {
-          "bytes": 357645,
+          "bytes": 358005,
           "format": "gap",
           "path": "rotation/data/gap/D11.g",
-          "sha256": "a8197594fc567d692620dbd85e9f7de979f5276b7af32e3526fe990af47352a7"
+          "sha256": "01d0c8305889d81865d599ab4694d10c749c2ba27bc82a0c8abb6ff153004561"
         },
         {
-          "bytes": 346985,
+          "bytes": 347335,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D11.wl",
-          "sha256": "cabdd984a524e08bac243d77d11f860250b46d2a738abb956ddf2bd16a48ee07"
+          "sha256": "1c311b72f2bbf302999ca27ede610500ae0e6242e226913471095d4d6036587e"
         },
         {
-          "bytes": 505090,
+          "bytes": 505470,
           "format": "sympy",
           "path": "rotation/data/sympy/D11.py",
-          "sha256": "8f38cf8f9b447972fd38b32cf5c9f40c8c12aea43bbbcd03f9de7cee1c2a5da7"
+          "sha256": "27e18effb0e966b4aed4a0e6de2f78d8bf9904e7cc79794e87b603658fdc9142"
         },
         {
           "bytes": 171164,
@@ -3348,6 +3648,36 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D11.json.gz",
           "sha256": "d4dbcc9db970990ed36c8fb2494607bf563d458565207e38352e8789d34757d2"
+        },
+        {
+          "bytes": 1380,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11/E1.json.gz",
+          "sha256": "7f8e5f2dd7fc872af798cc927ef4c3ff2cd92df3d05b99b3599073e72d884a8a"
+        },
+        {
+          "bytes": 1386,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11/E2.json.gz",
+          "sha256": "1aac169cda1ea8d9eb1e5cd572abb040d16ca02ae5c172132674958a58fd51b6"
+        },
+        {
+          "bytes": 1392,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11/E3.json.gz",
+          "sha256": "80f0b1fc7f7d898d7158d86cd72963452145d5a29a0e1984028346f3a74b5c46"
+        },
+        {
+          "bytes": 1385,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11/E4.json.gz",
+          "sha256": "d5822bcfcc7a1b19f968ec5b44fb534843712788dc029bf079a27407953847f9"
+        },
+        {
+          "bytes": 1395,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11/E5.json.gz",
+          "sha256": "3ab0e574d60309998a28395d7e93cf1f8b8c893205f2ee094d6877d1eab2d6cf"
         }
       ],
       "requires": [
@@ -3361,28 +3691,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 1871703,
+          "bytes": 1872043,
           "format": "json",
           "path": "rotation/data/json/D12.json",
-          "sha256": "6180c0ecaa9921eebd737fad9cdcaf36b6e97a8f0de0170501ecb41f5a515dd3"
+          "sha256": "c00f75e431082377fb805d141b71c50cd755d3e538312edc6a4c8de6453e22ef"
         },
         {
-          "bytes": 629859,
+          "bytes": 630219,
           "format": "gap",
           "path": "rotation/data/gap/D12.g",
-          "sha256": "13def3a5c171875cf86e4426092dfc23e78bc36c1995e2f3df373ee91d82e295"
+          "sha256": "77811cb1c680d6474108f986aed0c3e249889e2d06b0f09975758a7b1a9cf0ab"
         },
         {
-          "bytes": 597582,
+          "bytes": 597932,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D12.wl",
-          "sha256": "7fe9cdec2ad7601a3e0877250464cacc1f44bb89af21dedc2095cd9a7c8785c5"
+          "sha256": "8ccb95b3f08e72a56e9d0c4425d2fc112752686ee03ef0fc06070e782718ef2d"
         },
         {
-          "bytes": 836205,
+          "bytes": 836585,
           "format": "sympy",
           "path": "rotation/data/sympy/D12.py",
-          "sha256": "66a9494545672365a2f487456a362c4104257e32030a4af58f47000a0e963fb1"
+          "sha256": "d34bb08cb97b91e3b5a9cd7a1763a14bd14dacf901de59d0299fc98570f4bbe6"
         },
         {
           "bytes": 199239,
@@ -3401,6 +3731,36 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D12.json.gz",
           "sha256": "16bafe1cb2df168cbc41e8ef51a5bf9c6d0d35ef07682a799d435595f33706ba"
+        },
+        {
+          "bytes": 1478,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12/E1.json.gz",
+          "sha256": "ffd1b56c4b6b078742ffcd6b4a36d9de0edbba9a18a4910f12d4488791abc9d9"
+        },
+        {
+          "bytes": 1601,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12/E2.json.gz",
+          "sha256": "0d50ccf7d523160f38f0fe28d5be13ddda139f68edf30da5f962a44c0a919bf8"
+        },
+        {
+          "bytes": 1767,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12/E3.json.gz",
+          "sha256": "25ceb43e7709f2f34b07b9d69f5620790f5dbfc8d2349144ad8fc45230fd6bf9"
+        },
+        {
+          "bytes": 1560,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12/E4.json.gz",
+          "sha256": "1b020297c4ef8bee0b88b800df9cd1f6e62955311c1372eafbcb32058360f97b"
+        },
+        {
+          "bytes": 1495,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12/E5.json.gz",
+          "sha256": "c383016d7c320def8a693cf12019b8e08f37e89727b1e6dc57305709c5b6246e"
         }
       ],
       "requires": [
@@ -3522,28 +3882,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 706742,
+          "bytes": 706881,
           "format": "json",
           "path": "rotation/data/json/D3h.json",
-          "sha256": "87146d8db6d001d15b3afeeb0f1eac30e1f239c776d5f570cf0ab7b3de6af931"
+          "sha256": "89f4e19761c8f38b7a8903833e7c9e50d1bdf00f08d7f409412168e568cd5d45"
         },
         {
-          "bytes": 286448,
+          "bytes": 286595,
           "format": "gap",
           "path": "rotation/data/gap/D3h.g",
-          "sha256": "abec4a045c9746dfb9236d30362c4ce0a708d01c7a52fa794600e46d12e2d07e"
+          "sha256": "5a019b796364125ca57d034b0526e886fcc486c28d9120b66f5c2703339a9a44"
         },
         {
-          "bytes": 256464,
+          "bytes": 256607,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D3h.wl",
-          "sha256": "eeb32b866c59ca17303c1c657ac66626f09e93f34b5e58e21ac200b14c03217b"
+          "sha256": "e7190274e9a029ba97814172ff30c0463440b692e592ff9ffcf593932dc84768"
         },
         {
-          "bytes": 357731,
+          "bytes": 357886,
           "format": "sympy",
           "path": "rotation/data/sympy/D3h.py",
-          "sha256": "ac416885b608b716323bf5ef5b1a93ee5c6926a788a1cc1bd3f6d8f6973ae8f8"
+          "sha256": "a8dae592a825b5044791a66646dcf5f3fa4e75d94b816d2cd4a70f915e2a9775"
         },
         {
           "bytes": 136907,
@@ -3562,6 +3922,18 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D3h.json.gz",
           "sha256": "af54240438979314222f5bf33926ca53c6f9d67d3a998c5b15d2f06fdeb3778c"
+        },
+        {
+          "bytes": 1568,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D3h/E1p.json.gz",
+          "sha256": "e245056576d90276b4fa89375739aa0b62a91161bf068b59a5fe49cbf3418b6f"
+        },
+        {
+          "bytes": 1603,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D3h/E1pp.json.gz",
+          "sha256": "66d4a37e87a9488d020b13fe4e2f6bf959dde03a7d1ae9819eae53e09b1639ba"
         }
       ],
       "requires": [
@@ -3576,28 +3948,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 1675070,
+          "bytes": 1675208,
           "format": "json",
           "path": "rotation/data/json/D4h.json",
-          "sha256": "9a33f958d6a84a60e5e2b036345c0191e6778323578c1d84faf8b7193061ac58"
+          "sha256": "80e9f59213fc53e4a2a7a7ca4db03c8dd8e534d5b3895d8ed74a83a543a6b62b"
         },
         {
-          "bytes": 702805,
+          "bytes": 702951,
           "format": "gap",
           "path": "rotation/data/gap/D4h.g",
-          "sha256": "8a487d6dd1bbf39327c6fc70759e727877851e1492df23268fb646134862f994"
+          "sha256": "f9f5370776cee0853683e5eb290b85583e655570571c5a3afff929ec80112b4d"
         },
         {
-          "bytes": 639032,
+          "bytes": 639174,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D4h.wl",
-          "sha256": "83065caf970b31f31a08c8b8ad239f9ad0efcad82e2faaf64979f621fdb6a885"
+          "sha256": "0c1686f9b76a44f2103bbc5842c2b57a61b7cc633e413172f0e5f6b6b3281680"
         },
         {
-          "bytes": 901011,
+          "bytes": 901165,
           "format": "sympy",
           "path": "rotation/data/sympy/D4h.py",
-          "sha256": "5f2b315fe6526ba014723025d44ceb2eeced3c61746eca54fc71e8e880fb4d2b"
+          "sha256": "d25038be47880d45d6f2cd5bf7d404c9ea66b41c7b45a64765dae0e85ceecfc1"
         },
         {
           "bytes": 190472,
@@ -3616,6 +3988,18 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D4h.json.gz",
           "sha256": "8de969c8918aaf658ccba7067cd2d53490af26d9b0b7e1e8650d3ed06250b9e9"
+        },
+        {
+          "bytes": 1773,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D4h/E1g.json.gz",
+          "sha256": "ca5ab381276d4069e845e32736cad496157f7a805ecd8c3b60a54b1d301507cb"
+        },
+        {
+          "bytes": 1775,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D4h/E1u.json.gz",
+          "sha256": "2428a286a5c3bb2dd739ec091a7467466c074798cde23d6221f6f3049e781693"
         }
       ],
       "requires": [
@@ -3630,28 +4014,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 1196002,
+          "bytes": 1196280,
           "format": "json",
           "path": "rotation/data/json/D5h.json",
-          "sha256": "eb7ba37209e6cf261999c4ddb0d46f6ef179422aa63225a7ce40b07d7cfd2652"
+          "sha256": "a954df09d96c9b72ae505d8ae7601bc058f67c688ecb5a75677d9a5393b38199"
         },
         {
-          "bytes": 431855,
+          "bytes": 432149,
           "format": "gap",
           "path": "rotation/data/gap/D5h.g",
-          "sha256": "66569a63357955e952445bceece959363df59d1206f4ac863dec76fc5cf4c288"
+          "sha256": "7426a2b66a7919e4b6b171a9bc40ddb98160be55e75a6de093fd89c6aa956bae"
         },
         {
-          "bytes": 404788,
+          "bytes": 405074,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D5h.wl",
-          "sha256": "30569f70c3c0da2994bb3c9595929524a1a250d666000a53cdf196656f7ea529"
+          "sha256": "f15c39c12b495ada750d6367b7782c4894759abc258d270ed9e7d99da4aded50"
         },
         {
-          "bytes": 536441,
+          "bytes": 536751,
           "format": "sympy",
           "path": "rotation/data/sympy/D5h.py",
-          "sha256": "6291085e6a126eaa7875b4bed3d8c6e8a57a9337b0b0ba6910fc67eacb142f29"
+          "sha256": "e3ac09b7e8974cbffbc15ea2a6e2fa754c53a4ee44053120529fad0c8a7542fc"
         },
         {
           "bytes": 167596,
@@ -3670,6 +4054,30 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D5h.json.gz",
           "sha256": "b4fe7d9408b252151454abffd99a9e52e6b2bb9c4e083d7aeea3cc8aade5993b"
+        },
+        {
+          "bytes": 1481,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D5h/E1p.json.gz",
+          "sha256": "3c01c9b6e499778444762adf540610f8130a731fd069c7836bef07b9eaf621f7"
+        },
+        {
+          "bytes": 1493,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D5h/E2p.json.gz",
+          "sha256": "535e0e27584e39a91fb36f55fc069fbe3567b7572027dd96e645fe17935a5857"
+        },
+        {
+          "bytes": 1511,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D5h/E1pp.json.gz",
+          "sha256": "8dad934a48396d6ab00a54a9ff7776c03ca9eaacf2b16120f8a44a1e9776a203"
+        },
+        {
+          "bytes": 1522,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D5h/E2pp.json.gz",
+          "sha256": "f2709c2e4e0f493df1b9181db2346db3907e16c97275aacd81a71be435172a46"
         }
       ],
       "requires": [
@@ -3684,28 +4092,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 2744064,
+          "bytes": 2744340,
           "format": "json",
           "path": "rotation/data/json/D6h.json",
-          "sha256": "14c51b305e26d8ebc8401c3971efbea54ef84e353d06f3909b2a07c73441e089"
+          "sha256": "abbe9e843bc83194c3451c25a7a96abe4b152a8962d4410bde7e65d3e1cdd149"
         },
         {
-          "bytes": 1037926,
+          "bytes": 1038218,
           "format": "gap",
           "path": "rotation/data/gap/D6h.g",
-          "sha256": "39897d33cb84b40c9a40d9ec0e9456e9a689b6c799582166c900568ea677e8b8"
+          "sha256": "75ca64ef938cb5b9b70d08c60c258c4d2e3e1131074034cd08e5a6c442dde1be"
         },
         {
-          "bytes": 954792,
+          "bytes": 955076,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D6h.wl",
-          "sha256": "fcf2fba5c5276720fb56ba1bb01c0eea9a6e915001c20881a63dda3671584b33"
+          "sha256": "630c3f7e3200033dbb4da88658da35be1a48fa1e7a254233378ce7979b573b70"
         },
         {
-          "bytes": 1402077,
+          "bytes": 1402385,
           "format": "sympy",
           "path": "rotation/data/sympy/D6h.py",
-          "sha256": "0a3b4555aa143a5bf0da89428133c3e65ef744add25a06ba225c90869dcef9d9"
+          "sha256": "f322c4205183438924d01a8ae1d7ddacdb06a6d6187e008b08b65c45ae08d410"
         },
         {
           "bytes": 237529,
@@ -3724,6 +4132,30 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D6h.json.gz",
           "sha256": "8894b064d577f5229eda5f452c0752fb7886e0dc1fb5692f6e10febb84b635da"
+        },
+        {
+          "bytes": 1597,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D6h/E1g.json.gz",
+          "sha256": "c334c06b182e6f6c0a25437700b42f62a8b0539302d061e901b6be6fc886adbe"
+        },
+        {
+          "bytes": 1566,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D6h/E2g.json.gz",
+          "sha256": "0a2dc398f7dc8cf44557c288982764b31682f4a7819ef57c8fb5905a8f2806b3"
+        },
+        {
+          "bytes": 1609,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D6h/E1u.json.gz",
+          "sha256": "81861ae6a090a6776912fb398332196a8bf546223f68273a7e8ce1543fb7ea27"
+        },
+        {
+          "bytes": 1602,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D6h/E2u.json.gz",
+          "sha256": "bfeb942fdb3f64829e9a0cec278bff02023b06d2d11b04db1f442b36b3e71578"
         }
       ],
       "requires": [
@@ -3738,28 +4170,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 1896771,
+          "bytes": 1897188,
           "format": "json",
           "path": "rotation/data/json/D7h.json",
-          "sha256": "b9ba077b9376c47b224ca0a1bcd2afb17801a8fe4481db9e62f0135e7c40b689"
+          "sha256": "dba6304fd779beb5ae1fac31491d654bc3b8433affc9a1257dfc7b717ad11eac"
         },
         {
-          "bytes": 592347,
+          "bytes": 592788,
           "format": "gap",
           "path": "rotation/data/gap/D7h.g",
-          "sha256": "393fdd5ed2935051b9798c6aada180d5deef47d462c240f8876ac54ea7bda41f"
+          "sha256": "cc2cd8eca8749f1cdbe2bce5a1956d999bb3c88575adac85ec3cb90a9f87cdb1"
         },
         {
-          "bytes": 566550,
+          "bytes": 566979,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D7h.wl",
-          "sha256": "460ca93c60982dc608e942755567a498c34cace1c20904987d32882049bc2b84"
+          "sha256": "4eb9e4b9d9cec929fc10856d1dd05f54ee730f51afe700a1c0459b82b0706e5e"
         },
         {
-          "bytes": 832241,
+          "bytes": 832706,
           "format": "sympy",
           "path": "rotation/data/sympy/D7h.py",
-          "sha256": "133cedb7e63e9fe33920326aa3b50dad4733f4ba395e4421300fd833034c9604"
+          "sha256": "c7e93caafa96ab7ab72ba122e88eab9703fe0d2de396a6b9e4c6313e0d60d589"
         },
         {
           "bytes": 204345,
@@ -3778,6 +4210,42 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D7h.json.gz",
           "sha256": "42c27a293a7fd40b9dc2ad68e4bef302f70fa48c10585881af3781b92c5e71b2"
+        },
+        {
+          "bytes": 1423,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D7h/E1p.json.gz",
+          "sha256": "59fff66a1d697e5d2d7ca29ccc4e0802c2b70f01baa4605183aee2fe8b5d53e0"
+        },
+        {
+          "bytes": 1429,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D7h/E2p.json.gz",
+          "sha256": "efde595d7d3520f2f0f72d577776a1e5ced7d65fcaecad1fd7038e0a1a60253c"
+        },
+        {
+          "bytes": 1432,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D7h/E3p.json.gz",
+          "sha256": "de4a2bc5ddb328b56bdb687e471b9f229db7728b098e7f1d079f9984868773a8"
+        },
+        {
+          "bytes": 1455,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D7h/E1pp.json.gz",
+          "sha256": "40a97f895aac7c527c7af4b505da43ba8d401d98472c9dc3f680403718bb7a9f"
+        },
+        {
+          "bytes": 1464,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D7h/E2pp.json.gz",
+          "sha256": "7c6b039a969218131a190c7a8da0ecd6f5d8925ebcb6b76a03b13510ec029b3b"
+        },
+        {
+          "bytes": 1461,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D7h/E3pp.json.gz",
+          "sha256": "e1b84f2bc2ec02d9104c74421d2623e1f9f646e0e95070917453f216fdb21927"
         }
       ],
       "requires": [
@@ -3792,28 +4260,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 4162843,
+          "bytes": 4163257,
           "format": "json",
           "path": "rotation/data/json/D8h.json",
-          "sha256": "a05bb11552191bd5a9dfb46a704f3e0f94f8514a4d2bcca04d9013cf46298798"
+          "sha256": "7bed2dca2dae7c1cac374888a49e80da0911c3e360f73a809db4bd62708d2bfd"
         },
         {
-          "bytes": 1384144,
+          "bytes": 1384582,
           "format": "gap",
           "path": "rotation/data/gap/D8h.g",
-          "sha256": "642429ff28f0e515c58926938626392b6b21943e660e60b73ff9be719cab43ac"
+          "sha256": "3858bd2b5d092cb89bc24f024dce4a24459eff8abd5a50a5d36ca41e39a1fd9b"
         },
         {
-          "bytes": 1303962,
+          "bytes": 1304388,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D8h.wl",
-          "sha256": "e8d63123d3905aeb5287583fb47b5a0e35598e47ac13a2aea6b51a7ab2bf95ac"
+          "sha256": "5ecc40c6f6fa6a445a8c50de2099e0a1e1a80623e4e965552106afd377da058f"
         },
         {
-          "bytes": 1933167,
+          "bytes": 1933629,
           "format": "sympy",
           "path": "rotation/data/sympy/D8h.py",
-          "sha256": "08f6cc3b657cf3076537d5d414443ac1d62fdc2736f0d8ba5f8e73962b32282c"
+          "sha256": "d94e0372f17a13e41431b9d7a4d427f13cad9d44e1f275bb89cd96c4487913b5"
         },
         {
           "bytes": 288571,
@@ -3832,6 +4300,42 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D8h.json.gz",
           "sha256": "7db88b0bf78a0c9fc47e0993c7a78b3b715493d413e8088127c7d44d1fa80603"
+        },
+        {
+          "bytes": 1545,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D8h/E1g.json.gz",
+          "sha256": "2841ab83a7795dc8f605c4528d5e1b6d889a675a02a4652eda10f1c12e529676"
+        },
+        {
+          "bytes": 1775,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D8h/E2g.json.gz",
+          "sha256": "0c157ce54db3f17a03518e4d2def8af993c3abe5c8c6818749c7f808ff22b260"
+        },
+        {
+          "bytes": 1561,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D8h/E3g.json.gz",
+          "sha256": "b63252d5f23ef41aece9539cc29b8f6ad7f60c372616fb99ea65830eb5bb26f0"
+        },
+        {
+          "bytes": 1554,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D8h/E1u.json.gz",
+          "sha256": "55402811a9fd0200fc53d3eea2bfcdac8b0498a40b148ed0ad7ca10b1d50e1a0"
+        },
+        {
+          "bytes": 1776,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D8h/E2u.json.gz",
+          "sha256": "2b3386f0b22b628d4dab122c10ffb67b0379dd4bd7c2f9015578c0c8c2dd979b"
+        },
+        {
+          "bytes": 1563,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D8h/E3u.json.gz",
+          "sha256": "2b1eb5aecbdf1c2f94d7b8861e9b298a7f90ed6cdeed74c36bfe6e3f3b2581b0"
         }
       ],
       "requires": [
@@ -3846,28 +4350,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 2807340,
+          "bytes": 2807896,
           "format": "json",
           "path": "rotation/data/json/D9h.json",
-          "sha256": "a6778e3950a1bf8f035649aed259445cb81f36408655a1d0eea46cbdf0e6be6d"
+          "sha256": "a0a1cadd0afafdcacf53482db7389c569331370b0741323332790fa8a43c0d87"
         },
         {
-          "bytes": 843421,
+          "bytes": 844009,
           "format": "gap",
           "path": "rotation/data/gap/D9h.g",
-          "sha256": "aa955ab352e7b952081e63b7903aa3334152e2c86bde45c42eb0287b9d67fcf0"
+          "sha256": "bbc3d14889e873a4089eda5bd4441d8ee871b7b0b2423a684ee9983b7a632e7f"
         },
         {
-          "bytes": 806616,
+          "bytes": 807188,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D9h.wl",
-          "sha256": "f5b8b3973cefac95992ad36332dcf928634f32222ea34cb3c9bce4c3f5e71202"
+          "sha256": "d74a2c32c35cb8ad65d6d9fcf70454b2f89c172e2e0915aa58b5091839878785"
         },
         {
-          "bytes": 1212207,
+          "bytes": 1212827,
           "format": "sympy",
           "path": "rotation/data/sympy/D9h.py",
-          "sha256": "be1379418c7cf10a04ef36a6cb36c0de52b983806de4533a6c9bdc5791f7a11e"
+          "sha256": "dd72eeeee12a3531dba157303e3749220e98c652b8dfe6b0e7f72549ff4d76ce"
         },
         {
           "bytes": 249983,
@@ -3886,6 +4390,54 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D9h.json.gz",
           "sha256": "d0e9b133992193ed3237e02633d49ddbba05ac3aaa5389cf49cfc618368459c2"
+        },
+        {
+          "bytes": 1399,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9h/E1p.json.gz",
+          "sha256": "a4d23f6bc2c0ccd4179857fba22af8ca84a38effde13d832ebe91beda0bd962e"
+        },
+        {
+          "bytes": 1413,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9h/E2p.json.gz",
+          "sha256": "ab3244c3a7538dbd520d0fd1c75adf1b1d6462f68ca5f1ca656bc5e8eabb3025"
+        },
+        {
+          "bytes": 1571,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9h/E3p.json.gz",
+          "sha256": "976a7df70f4742f0c8eb736ebf76efac13bed099bc9fc3aa2563a21f3371df36"
+        },
+        {
+          "bytes": 1415,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9h/E4p.json.gz",
+          "sha256": "61a53299026e2449df8bc55558058759d75af60d791b66a142226976ac0b96d0"
+        },
+        {
+          "bytes": 1438,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9h/E1pp.json.gz",
+          "sha256": "f9267c9d771db5987bf403acab9cba2df822d646c8f724247c7d2fda1d2f81a1"
+        },
+        {
+          "bytes": 1447,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9h/E2pp.json.gz",
+          "sha256": "877bac65115eb0eee409573cbd394f9b8b5274a142f421d73cccc0c54a222fb8"
+        },
+        {
+          "bytes": 1604,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9h/E3pp.json.gz",
+          "sha256": "c880f6e52f9b69e42bf35fc8d76d6a2dcd8f9d7541612fa962e4a14b0270b666"
+        },
+        {
+          "bytes": 1448,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9h/E4pp.json.gz",
+          "sha256": "6c938b6fe98182e35725a57f797d0490abfa4563ce537eea0702bfcd6dec1019"
         }
       ],
       "requires": [
@@ -3900,28 +4452,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 5300937,
+          "bytes": 5301497,
           "format": "json",
           "path": "rotation/data/json/D10h.json",
-          "sha256": "690ccc6cda4500816b269ec2ed16f5bfd43ec21e91c7117d04e5b2fc83d3ba34"
+          "sha256": "c44261575a2fd437b5a5117c823ea3b1209899c3042896bf58cea4c14f188960"
         },
         {
-          "bytes": 1665345,
+          "bytes": 1665937,
           "format": "gap",
           "path": "rotation/data/gap/D10h.g",
-          "sha256": "23fa347fc4c793e0a402210ddae045fbae9665448f4bcb429111f70848d3bccb"
+          "sha256": "b4e8f587ad754abbe63d1f23a657b174175a574324195d15487dd5d1fa1c7470"
         },
         {
-          "bytes": 1611082,
+          "bytes": 1611658,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D10h.wl",
-          "sha256": "33d836444c581e86ba28496b5c69567ec4d164b992c0f2852d60db7d389f9f2f"
+          "sha256": "3352bcce9618fb0a112541f1d93a53e3e8605a8667b7b9d66d17910af135181f"
         },
         {
-          "bytes": 2426495,
+          "bytes": 2427119,
           "format": "sympy",
           "path": "rotation/data/sympy/D10h.py",
-          "sha256": "15eabd821da5a0e019c386cf2c7133b279abee1ce0b38f1b5c1a8b307a073fff"
+          "sha256": "7a5442ae80a70c0d0f0bf13834ed55bba30118718d613dcdf2445de9a2e87d43"
         },
         {
           "bytes": 346490,
@@ -3940,6 +4492,54 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D10h.json.gz",
           "sha256": "2ee14e49f4967d709c9519d033ba781b128967a9aeb4f2e5263b9f76cbdec110"
+        },
+        {
+          "bytes": 1500,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10h/E1g.json.gz",
+          "sha256": "396c2fe788696e0a0646bdfa791199827b062b774ffd121eba6d7a7ff4fb63e3"
+        },
+        {
+          "bytes": 1481,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10h/E2g.json.gz",
+          "sha256": "f627809c1905081c9d80c476649cf274e7fdb73c467ec1d08a733b48d1979ff5"
+        },
+        {
+          "bytes": 1518,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10h/E3g.json.gz",
+          "sha256": "a431e6e4120244620db91fa02b3461a08f28d0f31d2ec534c60ee523ff68a401"
+        },
+        {
+          "bytes": 1490,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10h/E4g.json.gz",
+          "sha256": "c7d3c8371421b189571f65f4c8f223c14eb2e7c6fe3ac0d1c3459194edd9197b"
+        },
+        {
+          "bytes": 1507,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10h/E1u.json.gz",
+          "sha256": "a70bc2e19f39cefb6ee50635f3ba692acd0a9b4b5b0ce9602eec000bd4ac6847"
+        },
+        {
+          "bytes": 1513,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10h/E2u.json.gz",
+          "sha256": "326268ec01a2f3da83d92b0da956a29cb8af3fe66dbd6720c8a09907ef969246"
+        },
+        {
+          "bytes": 1520,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10h/E3u.json.gz",
+          "sha256": "37f67d322eb46995b8d95656a89cb84146e80a0344ac18b29d88a8b4cfccbc18"
+        },
+        {
+          "bytes": 1520,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10h/E4u.json.gz",
+          "sha256": "8d4c99b05ddf1f59d5bed46cb9cbd2c590dcd8056d0906e5c2156b0b039bf1cf"
         }
       ],
       "requires": [
@@ -3954,28 +4554,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 4126644,
+          "bytes": 4127349,
           "format": "json",
           "path": "rotation/data/json/D11h.json",
-          "sha256": "f8189ca33832a006d6f671ec4754362a8100f1ed988212b3ffbf6432c3da2748"
+          "sha256": "be5b9d11fa6b43276e28c64d9e2488b741ad12c54b830c4535d80e46f60fb99c"
         },
         {
-          "bytes": 1059403,
+          "bytes": 1060148,
           "format": "gap",
           "path": "rotation/data/gap/D11h.g",
-          "sha256": "39b0618324b0d3ab42a02987c5fdebafc440488c162a6d64205e3520997680d3"
+          "sha256": "70074936b328fa2118e32db085fb9b14e15f016dc302282b8f8abacd198baf6f"
         },
         {
-          "bytes": 1035129,
+          "bytes": 1035854,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D11h.wl",
-          "sha256": "d800df5b621bd13fa58b5ee68799f7399d33afae6b2d437a7321da3a20a964ef"
+          "sha256": "4d3092df811a18035575314a87504e3a5b8826081da19a9f25eea289fee5a3ac"
         },
         {
-          "bytes": 1593118,
+          "bytes": 1593903,
           "format": "sympy",
           "path": "rotation/data/sympy/D11h.py",
-          "sha256": "088580aecee88535e38e4e088de1197b9d6327146feb58c070ff3ea6d433fe67"
+          "sha256": "e7c82e0219ce6abf2a8421c0363589cc8bba251efa4adbd9ead2e5fcb6cc5740"
         },
         {
           "bytes": 306849,
@@ -3994,6 +4594,66 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D11h.json.gz",
           "sha256": "942ee4d77eafa337642d9347f227acf9e2549468c4189ad7718d3cb23c7cb307"
+        },
+        {
+          "bytes": 1388,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11h/E1p.json.gz",
+          "sha256": "226b37254ea306f77e4c501e57a5589c8b17f9a18f96ded8b002c16104fba145"
+        },
+        {
+          "bytes": 1394,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11h/E2p.json.gz",
+          "sha256": "20fc929a8d7f4bec3460f51352ec4ce70be3ba9667a30b6129b9f5cdb4629905"
+        },
+        {
+          "bytes": 1401,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11h/E3p.json.gz",
+          "sha256": "b81f4563bc911c7bbbefa389e42eaa985849606490648bb914478016b34e29b6"
+        },
+        {
+          "bytes": 1393,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11h/E4p.json.gz",
+          "sha256": "9b2334fe803ea7b5bc934ac7809492d4252c33daca131e3cfe2c3ed5c291b759"
+        },
+        {
+          "bytes": 1404,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11h/E5p.json.gz",
+          "sha256": "8ecdbd01e8cade5c8cedfbb6a3d30da2ed34f6a05ae8f0bac73bb5bbe9244909"
+        },
+        {
+          "bytes": 1431,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11h/E1pp.json.gz",
+          "sha256": "d9065ea9bd921cccb022282b8ec7679d3decfda500b527fe8c9dbb034fee7552"
+        },
+        {
+          "bytes": 1432,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11h/E2pp.json.gz",
+          "sha256": "e931faf48e32aae4928475bb0838429ac4ecba57ac15a00bf2e892f12dd2c97f"
+        },
+        {
+          "bytes": 1435,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11h/E3pp.json.gz",
+          "sha256": "86dd487e4740bd812f437632663ebf44be23201979d4f32b6bc4ccf63ab18615"
+        },
+        {
+          "bytes": 1436,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11h/E4pp.json.gz",
+          "sha256": "32063bc4905b688b8c71687a6e125ac6e5e537abccb118dcd12f0d357e2b7d39"
+        },
+        {
+          "bytes": 1439,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11h/E5pp.json.gz",
+          "sha256": "7549112356c80b79f19116faf90fd28683226c7b836367421114940838188ad2"
         }
       ],
       "requires": [
@@ -4008,28 +4668,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 7765671,
+          "bytes": 7766371,
           "format": "json",
           "path": "rotation/data/json/D12h.json",
-          "sha256": "d965db4ae6956f1fa1bfdc26754cdcc9469ce23aee278025b64b9f1c47b427d6"
+          "sha256": "520d3abdd3a63ee19b17c4ea16b830c60044766dfbab981bd6e75202e7239e3e"
         },
         {
-          "bytes": 2541656,
+          "bytes": 2542396,
           "format": "gap",
           "path": "rotation/data/gap/D12h.g",
-          "sha256": "0ae766417f706aa52df440b7309c49c387732c0e69e09af3b3cd83283f070265"
+          "sha256": "44834cab48e9d9fdb713952bf73c8d82bcbe3a83e355137c8c3ebb9fc1f9701f"
         },
         {
-          "bytes": 2441882,
+          "bytes": 2442602,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D12h.wl",
-          "sha256": "2b4708604c7ba7e27e76ab9ccc1c99ddd8ca0ac9f45a13aeb31156a4707a908c"
+          "sha256": "fcf53f95c369e915b4e53ad9e4e96d2cc755d7039e1a123347df16260838d2eb"
         },
         {
-          "bytes": 3782911,
+          "bytes": 3783691,
           "format": "sympy",
           "path": "rotation/data/sympy/D12h.py",
-          "sha256": "52f2e208c02f10f6e7dd6dc937e3f44d3d25c0a9ccd022358784f1d0e7706420"
+          "sha256": "c18a923a11bb2f1d67add7efa295b5ac34a952b4cd471ef650de9fa67c576e5f"
         },
         {
           "bytes": 437131,
@@ -4048,6 +4708,66 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D12h.json.gz",
           "sha256": "6919cc648dd068a2743f2ab5ff005bea41035c799b47ad1ff25d9f635ebd12cf"
+        },
+        {
+          "bytes": 1483,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12h/E1g.json.gz",
+          "sha256": "a73085d12e54e44bc2d58d3cdc6fc2826aaeae78dab499f1defbe540877c32fd"
+        },
+        {
+          "bytes": 1607,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12h/E2g.json.gz",
+          "sha256": "f44617b2f251750bde0ecfaf348289a5b9dee141229f3fb2fc623bdafed684fa"
+        },
+        {
+          "bytes": 1775,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12h/E3g.json.gz",
+          "sha256": "6d6f71530a03dbde19c84ed3705ebbf26e41fe18d468c87d05d2942523e36792"
+        },
+        {
+          "bytes": 1568,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12h/E4g.json.gz",
+          "sha256": "d70e7b2f4ad3e604ae98ac87a812203310cda95ba8fdcb2c37a3fdc2ffac6ed0"
+        },
+        {
+          "bytes": 1500,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12h/E5g.json.gz",
+          "sha256": "b7e42e319dee2a67e7654df417456fba7fd875ea13193941c85e421a439fe8a7"
+        },
+        {
+          "bytes": 1494,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12h/E1u.json.gz",
+          "sha256": "110b1a69ae8f33aecde58d723fc26328af34edb1bae36ca15cdbe2cd61b0d2b3"
+        },
+        {
+          "bytes": 1608,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12h/E2u.json.gz",
+          "sha256": "5f0bc0b052ece34f3819ad97d5b106a8f17c2415972b9dae24c3ceb6763cd373"
+        },
+        {
+          "bytes": 1776,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12h/E3u.json.gz",
+          "sha256": "77933d620f3bdc2fe0d582920b911fbd3b5f597d2fdaca49c1c6013482697014"
+        },
+        {
+          "bytes": 1602,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12h/E4u.json.gz",
+          "sha256": "6409ce3ba2f3f261681ba30c245b43d3dc4eefaa839bf308122025b3057fe3d2"
+        },
+        {
+          "bytes": 1505,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12h/E5u.json.gz",
+          "sha256": "14831f38a38ad416ea1b29f117895811391261b6124b6075213cf84a8a6942b8"
         }
       ],
       "requires": [
@@ -4116,28 +4836,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 518860,
+          "bytes": 518928,
           "format": "json",
           "path": "rotation/data/json/D2d.json",
-          "sha256": "83c150ee3726adda96098d8b39f88bb00501e4ab68eb726453bf1c132e1a651e"
+          "sha256": "c6a80cd17549fc347f9a79e5f471aedc1abbdb946efce80f9c588ac8c8d2579f"
         },
         {
-          "bytes": 223622,
+          "bytes": 223694,
           "format": "gap",
           "path": "rotation/data/gap/D2d.g",
-          "sha256": "44912e42e87b816a15fcb0603ba856bb4a7ff59ca4cacc5c48004a304dfe24f4"
+          "sha256": "8a94016a28381f94d20be6406431fdca8c3f580df6d97bf44e93040f0ccd698b"
         },
         {
-          "bytes": 199696,
+          "bytes": 199766,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D2d.wl",
-          "sha256": "a8fb2f5424b4e7ccb4d2c2025a533dc363e42fc62b5ea211b572ad6a624f2df3"
+          "sha256": "2dddb8453730c139543f8f8ab7da7e25482d7d1d3fff9b1c20f6d7858a2321ce"
         },
         {
-          "bytes": 274101,
+          "bytes": 274177,
           "format": "sympy",
           "path": "rotation/data/sympy/D2d.py",
-          "sha256": "8c864febf17e13523b996ac701ea8068ce0bd77e2603e0ee84d3c7af78923ea9"
+          "sha256": "d425ed62f8cb0d13b4c6728d2f0e2c218dcb867ce8e583fa290eea69b27628d8"
         },
         {
           "bytes": 125999,
@@ -4156,6 +4876,12 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D2d.json.gz",
           "sha256": "a6eec94a434de3e0c9ea2d8753a4150d620723aa2648eaf6a6cfa2e170d45e8d"
+        },
+        {
+          "bytes": 1762,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D2d/E1.json.gz",
+          "sha256": "922b1d3ac601c2bb743f2c0c3eb29089c0f7c46c46d1e50bdf75a274c02533ba"
         }
       ],
       "requires": [
@@ -4170,28 +4896,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 708568,
+          "bytes": 708706,
           "format": "json",
           "path": "rotation/data/json/D3d.json",
-          "sha256": "961e69204a4989be61ef39c426c2d7e4780015db7c7d764f38e267c21651c453"
+          "sha256": "abf66806c87bfa5f06a9c57a763cfb389db1588d578bb2ab99d8a5f639b5cf47"
         },
         {
-          "bytes": 276431,
+          "bytes": 276577,
           "format": "gap",
           "path": "rotation/data/gap/D3d.g",
-          "sha256": "7ea5042320ee6e1d50f49ef11019bde63b5a8a00d41db3936304cfde0e992b72"
+          "sha256": "b9635657ad5240e90d9b1ced915909a3e75dd697f91abe59beb77b38dc2f512d"
         },
         {
-          "bytes": 249483,
+          "bytes": 249625,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D3d.wl",
-          "sha256": "fc479b0f1962b68d0f1ee2fe0f20e7f3d2a01af7ed077b1980e29d67ccde78c8"
+          "sha256": "603e3e539c317ace44ba9ead001790f0cf10cebbdfc4c681c8c99213a1914d44"
         },
         {
-          "bytes": 355366,
+          "bytes": 355520,
           "format": "sympy",
           "path": "rotation/data/sympy/D3d.py",
-          "sha256": "7fb96963bfdbd21a06434433351d52afc77996d85f1782ce0011501207ff8fe9"
+          "sha256": "5a4a4c84004b556b532fcb1c9a44e8296851ffe47c42839420f463aab9f7dd55"
         },
         {
           "bytes": 136356,
@@ -4210,6 +4936,18 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D3d.json.gz",
           "sha256": "272565ca268c11b0394a717358b6cc48461bce24f80915ad36760ea0ba52f7af"
+        },
+        {
+          "bytes": 1637,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D3d/E1g.json.gz",
+          "sha256": "f9655ca66d6cfa9727d2b34afb08cbbb0671007cc985f3134f9a43bb8c0fc850"
+        },
+        {
+          "bytes": 1685,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D3d/E1u.json.gz",
+          "sha256": "3b8eb3c67b8929af4004b6bba9f53810f7da7fe73990e9e85bc085b742120b28"
         }
       ],
       "requires": [
@@ -4224,28 +4962,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 987486,
+          "bytes": 987690,
           "format": "json",
           "path": "rotation/data/json/D4d.json",
-          "sha256": "4ae579f887344ec4cd81d7bc08045a297e342a293777fc9b6834e54709792cbf"
+          "sha256": "8fc3897a4fbcc9e66cd81d45223521cc6e28ab5bb787580fd7126ff28eadd05b"
         },
         {
-          "bytes": 357513,
+          "bytes": 357729,
           "format": "gap",
           "path": "rotation/data/gap/D4d.g",
-          "sha256": "b40dc352d26e3600d1021779ab79ac775da05e626b3ff299d7d541ed86d1e8ae"
+          "sha256": "757a5f4507f51570c0b526cd05ea3f2e07564fd6011bd03057b59b7e20bb8aba"
         },
         {
-          "bytes": 325376,
+          "bytes": 325586,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D4d.wl",
-          "sha256": "e98f9f0fa1e2c3fbbc7ca57054e251afd76fb01af4106df8602a00e9db211b72"
+          "sha256": "aaa7444916f21b54afbf850c5d86bd72ffa27ecea315827843c757733ea66bb2"
         },
         {
-          "bytes": 460955,
+          "bytes": 461183,
           "format": "sympy",
           "path": "rotation/data/sympy/D4d.py",
-          "sha256": "e4a84daa10650779738c2a3f4f478d049fbf5f74163adee25d66d320fd5c40ea"
+          "sha256": "b030efeeba303a1035e9669ae93e0718f573648c981d085f5a55caa990ecd293"
         },
         {
           "bytes": 153539,
@@ -4264,6 +5002,24 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D4d.json.gz",
           "sha256": "14402475fe38cbc3d3570b0cd83e6a217588989474e7e966d7a2f936162d29ec"
+        },
+        {
+          "bytes": 1604,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D4d/E1.json.gz",
+          "sha256": "a8dd1d1777d355ab5872707764ab08f20b04766ff4deb8c3fea25113d6141bb5"
+        },
+        {
+          "bytes": 1768,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D4d/E2.json.gz",
+          "sha256": "13ad1e4aa658ff95c033e2f53cf71b85b0d77f7e606ff6dddda2d3b5b53945be"
+        },
+        {
+          "bytes": 1610,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D4d/E3.json.gz",
+          "sha256": "a5771134897e10848087747d810c4486cff156fd517ce6d6e61173588e34fd58"
         }
       ],
       "requires": [
@@ -4278,28 +5034,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 1206462,
+          "bytes": 1206738,
           "format": "json",
           "path": "rotation/data/json/D5d.json",
-          "sha256": "f57a2ff02f75f7831cb0caba5801df4cf21beb51db36e7313a54b65e57226400"
+          "sha256": "472296458aa2d865a1b4e34d334d1e5a019b571e1301cd74826dae29022c5994"
         },
         {
-          "bytes": 422901,
+          "bytes": 423193,
           "format": "gap",
           "path": "rotation/data/gap/D5d.g",
-          "sha256": "b6f7870b996d35f64a2276e00d29548c554c0129d83da2d22bb91efff0355ebe"
+          "sha256": "8c65b3a2d8ad13242e4780b96e04cd1968104ff7a61978dfa17a01ea6cd69fcd"
         },
         {
-          "bytes": 399915,
+          "bytes": 400199,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D5d.wl",
-          "sha256": "23ed407f55fd2baa3aa0882b21b775f241f292fa109182a02964c46c64c04814"
+          "sha256": "7a1c65b51718a8e01563613284ec2a8c32e824fb8960457f52d5e46d8c76c205"
         },
         {
-          "bytes": 541708,
+          "bytes": 542016,
           "format": "sympy",
           "path": "rotation/data/sympy/D5d.py",
-          "sha256": "a47d80103d2dd83f9da55d5192f25815be9c5d4eb56932867d357f810b104184"
+          "sha256": "4789a11325eea5509244e8946a078c3b80b18d64f47e47ad11156ca17ad17c50"
         },
         {
           "bytes": 169765,
@@ -4318,6 +5074,30 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D5d.json.gz",
           "sha256": "a324db37d2b6b62ed9ce0f87641d8367123ad956a8489a34122c5d19735dcd6c"
+        },
+        {
+          "bytes": 1530,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D5d/E1g.json.gz",
+          "sha256": "4e030fad76df56e7178764cacfb432ed101b11da554a88a1c9b69ac88e2f7784"
+        },
+        {
+          "bytes": 1571,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D5d/E2g.json.gz",
+          "sha256": "b4d54b6211ab7ce4c4ff171dd13cb9cbf0ed707022640aa9798397593a162680"
+        },
+        {
+          "bytes": 1567,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D5d/E1u.json.gz",
+          "sha256": "071d9a9b3f508e51e06105b8008e9b577557a87196ec870afc5bbd2060b66ed9"
+        },
+        {
+          "bytes": 1605,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D5d/E2u.json.gz",
+          "sha256": "bb4cdff8431bbfbf0814cd5cbe36d1719661cdd44f6a6b22b37bd2f8b2c052d9"
         }
       ],
       "requires": [
@@ -4332,28 +5112,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 1655084,
+          "bytes": 1655424,
           "format": "json",
           "path": "rotation/data/json/D6d.json",
-          "sha256": "da4f7b596940da549a5186d4a3236224063411f64dc27c21959bfb7d9dac2993"
+          "sha256": "c0f0fea569b2b2edb02b659f3ce48c558f888d1541c6be267b4aea97a2bd2893"
         },
         {
-          "bytes": 585130,
+          "bytes": 585490,
           "format": "gap",
           "path": "rotation/data/gap/D6d.g",
-          "sha256": "18ea22a43fe5835e35d622d06746c895cb8bc70078c21458792068744ffe7d65"
+          "sha256": "af22372f86c14b462eb017988eb1042413c5df3ea61fe98031c353c356da590d"
         },
         {
-          "bytes": 545434,
+          "bytes": 545784,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D6d.wl",
-          "sha256": "672fb80873ace83e156a4b37d7712c51c8e0265c2a9528b1fc2d64d9b8d6efdc"
+          "sha256": "eaf0d66bc48547caec941e28dc6a58f4d1966ac7c2a51131254ac67b332c6e5c"
         },
         {
-          "bytes": 750647,
+          "bytes": 751027,
           "format": "sympy",
           "path": "rotation/data/sympy/D6d.py",
-          "sha256": "6247afa841631320809bbc82553ff0251d8e1b0792c633c92f5b57ed3dd59340"
+          "sha256": "55e01c7859d336a9ccdea6c46a9786472a365235c672b184ac7521cfa5960058"
         },
         {
           "bytes": 193580,
@@ -4372,6 +5152,36 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D6d.json.gz",
           "sha256": "95792794ff1d76265ed28bdf376797feb8485be961764329906cb2bb66933e1b"
+        },
+        {
+          "bytes": 1544,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D6d/E1.json.gz",
+          "sha256": "1bccad2c5d6d6cc910e729d9f2006c8ba1df7206ad8484220c532ccb3398f1ae"
+        },
+        {
+          "bytes": 1684,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D6d/E2.json.gz",
+          "sha256": "24eeae8385068ee161763ca868b8e9ba66efbcc1bb18423ac75d5a1adefe3bad"
+        },
+        {
+          "bytes": 1768,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D6d/E3.json.gz",
+          "sha256": "979ed8d5ce7df61cf2a33e87024ca3ef1fa4e6da4d43f0d8c44f29c50ab6bb06"
+        },
+        {
+          "bytes": 1632,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D6d/E4.json.gz",
+          "sha256": "545141840d475a28672ea45fe4da0600aac51ae380ee3efa0229936498d68bf4"
+        },
+        {
+          "bytes": 1566,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D6d/E5.json.gz",
+          "sha256": "07f9bcc1db9e8074d88167d950e701592e0fce323d385b042ff923d0dd55b4fd"
         }
       ],
       "requires": [
@@ -4386,28 +5196,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 1929888,
+          "bytes": 1930302,
           "format": "json",
           "path": "rotation/data/json/D7d.json",
-          "sha256": "9553c6681253d8c3b7d2ebf210b57f13db5cef3119ea3bda27176df80ef205e8"
+          "sha256": "1ba11b4b2bd3f2c15ff124ab8ee97ce124e58580341420f9d41d218aaffde818"
         },
         {
-          "bytes": 584787,
+          "bytes": 585225,
           "format": "gap",
           "path": "rotation/data/gap/D7d.g",
-          "sha256": "7b35b51cd97374fbbd816032e755d90922d7e4225e06f477449aabde35b88379"
+          "sha256": "fc8382e4f54b8d27d0925d3fc94d252c40ed53415629eeb807def3a3061699eb"
         },
         {
-          "bytes": 565608,
+          "bytes": 566034,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D7d.wl",
-          "sha256": "f47a46771dccb8e870b4824a7083f35f4f0dbcdaee25819336d82db6e761d2b6"
+          "sha256": "14fd4522fb0d851c7f36c187d6584139dd78dccafe7e3bab935f0d79647be93f"
         },
         {
-          "bytes": 849883,
+          "bytes": 850345,
           "format": "sympy",
           "path": "rotation/data/sympy/D7d.py",
-          "sha256": "c4e485ee0f2e924a17c4f5507f57f905e43fa9a21a5ebaedf1fb0ddc5252024a"
+          "sha256": "9097396f4962c2a4be071de14772a7991abf444ba0c55ded67d0bf16d9614c38"
         },
         {
           "bytes": 210952,
@@ -4426,6 +5236,42 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D7d.json.gz",
           "sha256": "d75217d847324a90e67dd2d6aa25d936be036df0550576f455d540ad0123b0af"
+        },
+        {
+          "bytes": 1475,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D7d/E1g.json.gz",
+          "sha256": "83fa459d52ba31b524eccf8ade9bc85a4d63ae9007f2beebd47f92dba04790f6"
+        },
+        {
+          "bytes": 1536,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D7d/E2g.json.gz",
+          "sha256": "0bdfcc3ac6c794431c3ecb56cf4adc49f13f3f338cb2a95c3ff197882a88f16a"
+        },
+        {
+          "bytes": 1538,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D7d/E3g.json.gz",
+          "sha256": "145d4ee15b40c31fe9ad932e1adf230f4907d12582d9f5802a3f77401dc57cd4"
+        },
+        {
+          "bytes": 1519,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D7d/E1u.json.gz",
+          "sha256": "dba176023328913d01cdfc7787a75199eb129ebda439f67a9954a9b4ac3086c2"
+        },
+        {
+          "bytes": 1574,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D7d/E2u.json.gz",
+          "sha256": "55d548681951af5c0a6f7bf757138834ba34714e3f3352c03a005a0ed8f070dd"
+        },
+        {
+          "bytes": 1567,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D7d/E3u.json.gz",
+          "sha256": "0a265d6660af11e3dbeef5c911dde2b633f2e54bde64f623bb43ffe90a751872"
         }
       ],
       "requires": [
@@ -4440,28 +5286,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 2475867,
+          "bytes": 2476343,
           "format": "json",
           "path": "rotation/data/json/D8d.json",
-          "sha256": "cc20d5be4a9b12da566f9a46397351871cad6e29b17bdf7c9575c20e7f55df2b"
+          "sha256": "dd0fdc7afc1709bd87beba2f35f6c568510fb9a114fdbcb904645e6f2b75fe1c"
         },
         {
-          "bytes": 736749,
+          "bytes": 737253,
           "format": "gap",
           "path": "rotation/data/gap/D8d.g",
-          "sha256": "f52f6a80581d8a60843a44452d2aef8c128ec42370d39144725bba232f51d360"
+          "sha256": "d3acbb54ec48ec82ae9c01a8864d6ca7c924f1dcedbdf1e6dd8fe5d3859f26e6"
         },
         {
-          "bytes": 700852,
+          "bytes": 701342,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D8d.wl",
-          "sha256": "a4fd5eb176e1e57591e870eb0574b9a1b7b6d5fbe79ad91626eba0841b38805d"
+          "sha256": "273bdac104c90bee1be6a1b048e7168bd90c344614e9cdfaac2497387abdb95b"
         },
         {
-          "bytes": 949021,
+          "bytes": 949553,
           "format": "sympy",
           "path": "rotation/data/sympy/D8d.py",
-          "sha256": "f23d453dedd059554853f7d19709a7db0e00ebc3e2b5c1b5bf91be56783672a4"
+          "sha256": "7354505ed9c1b547a8d36fa28eec341e879051d41cc0ee31e32995565b6fec8c"
         },
         {
           "bytes": 229280,
@@ -4480,6 +5326,48 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D8d.json.gz",
           "sha256": "35fd29d321d118449b23623e38c123986d7b96fcbfe8d8286f1d901bae652164"
+        },
+        {
+          "bytes": 1499,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D8d/E1.json.gz",
+          "sha256": "60fc5e7b352bb4ff2af22e5ba0bb8c48f51252d513832b6d2821f52bad6c75b1"
+        },
+        {
+          "bytes": 1612,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D8d/E2.json.gz",
+          "sha256": "427a9f2ef4d475aba6f1b34380d067516ebf48bc1ce6e306ff05d017af852ea2"
+        },
+        {
+          "bytes": 1562,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D8d/E3.json.gz",
+          "sha256": "c0b23c33741f0770640a469c5adc36a3c32bbfac0ee0e1337ad9d8fab1890202"
+        },
+        {
+          "bytes": 1768,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D8d/E4.json.gz",
+          "sha256": "204205e0a4f175c5bb1db70f7525c0bfa503750cf779fe17736b3d7e4428796a"
+        },
+        {
+          "bytes": 1562,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D8d/E5.json.gz",
+          "sha256": "aad14480db856c9d7c13131833ea0cbb98c60291cf36e50d848447278f0a6ebe"
+        },
+        {
+          "bytes": 1610,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D8d/E6.json.gz",
+          "sha256": "6cec3ff9b33760d0f19910686483158ee747205d60ced041651c229636470a51"
+        },
+        {
+          "bytes": 1505,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D8d/E7.json.gz",
+          "sha256": "70af735aff0648b2f4807917807774f1da23a67d725542578ccff60f486b52e9"
         }
       ],
       "requires": [
@@ -4494,28 +5382,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 2897619,
+          "bytes": 2898171,
           "format": "json",
           "path": "rotation/data/json/D9d.json",
-          "sha256": "740250a257f408891eece1f1532b3ad9ad8f6639b0ae35ef3432850b5be4aebf"
+          "sha256": "dc26038ada401b1decad1f822ee028a9194b8a406d1a832f4442291bb318e8a4"
         },
         {
-          "bytes": 839032,
+          "bytes": 839616,
           "format": "gap",
           "path": "rotation/data/gap/D9d.g",
-          "sha256": "372aafe7b5c27f21603b943713cdbf8249ead40d8d4786ea60534f887566a883"
+          "sha256": "2fcbf84d040a656eacd7e59d7083db3d97e1131be258a0386752fda93214f17a"
         },
         {
-          "bytes": 814163,
+          "bytes": 814731,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D9d.wl",
-          "sha256": "05ed4c69f4e3c77239b5e55b3d80b8bcfd539aaef2bc6c0965bc95989f1e30e1"
+          "sha256": "5af91b6b70e6707687e43c08597b4e2673049723de4b58f9d80333fb2651a792"
         },
         {
-          "bytes": 1249044,
+          "bytes": 1249660,
           "format": "sympy",
           "path": "rotation/data/sympy/D9d.py",
-          "sha256": "d112d83a0bd488ca949da7ca0a5673fcea9bb845ab9291bca53fdb4bee920830"
+          "sha256": "6f5283d41c223ddc97396b5f2d8c2b8ee896430b21039b4221c4fd98d1fe1cfb"
         },
         {
           "bytes": 265406,
@@ -4534,6 +5422,54 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D9d.json.gz",
           "sha256": "2584d16950046adc05373d267c401074eccb4a6f1ae3ed4eb29bc1bbf6ce40bd"
+        },
+        {
+          "bytes": 1453,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9d/E1g.json.gz",
+          "sha256": "41089c45dd05aac9d17b4b423761e6589b66bd4832b9048afa9d2a88031c10ab"
+        },
+        {
+          "bytes": 1489,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9d/E2g.json.gz",
+          "sha256": "92d9ba8937382449457cc51731aa902095a1ea7ffa5be11064b1fe08152e169e"
+        },
+        {
+          "bytes": 1638,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9d/E3g.json.gz",
+          "sha256": "fff935a8e4176659f78fc62f89117c8986cf57eb462943b22a2675141bf17508"
+        },
+        {
+          "bytes": 1525,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9d/E4g.json.gz",
+          "sha256": "b0cf8709caa04f831b6d24699afcb3bd14f9f6e2bd07fef298863393ca17a3ce"
+        },
+        {
+          "bytes": 1502,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9d/E1u.json.gz",
+          "sha256": "34a7f5b0a7433d43a8332f07816e1a069d4bed154080e729a0278cf0ffdf5b06"
+        },
+        {
+          "bytes": 1523,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9d/E2u.json.gz",
+          "sha256": "7d3653e31b3e1878a73b54c71476f607a637ee350550f3cd5bd44a388c8629ef"
+        },
+        {
+          "bytes": 1686,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9d/E3u.json.gz",
+          "sha256": "c554e8ae7ee4a6ad9d488312d0d74f373c9f2d2b22454982597d48b007df5444"
+        },
+        {
+          "bytes": 1558,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D9d/E4u.json.gz",
+          "sha256": "84efb2d43b4d3ed34618ea8087b6c8b3d692dbc4effc458c03ff6762ae236733"
         }
       ],
       "requires": [
@@ -4548,28 +5484,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 3405658,
+          "bytes": 3406279,
           "format": "json",
           "path": "rotation/data/json/D10d.json",
-          "sha256": "b4de4324baf77d5d8ae892c285398a26675529ee803c6d0d0c8e8c78210f6120"
+          "sha256": "26f6e7d00970bf3e597ae15625e753dfd80f07eacc35b913d0a429de1b1c3445"
         },
         {
-          "bytes": 998501,
+          "bytes": 999158,
           "format": "gap",
           "path": "rotation/data/gap/D10d.g",
-          "sha256": "779a79d62c75c49372c539ffd841f74af0a007a212444ab9beae501f20af8218"
+          "sha256": "f8337a475200c8d88063b4f997c637d7dbec39295ba674a200cf34c37e37c583"
         },
         {
-          "bytes": 976011,
+          "bytes": 976650,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D10d.wl",
-          "sha256": "f9dcbb55d503aeb490cda0873cfd804eb15e7df636e96b12674a9b8da860beb2"
+          "sha256": "faf074f1906f583398c1cb5322b15e65b542896b5dd77678f1f819d5da4ff4d7"
         },
         {
-          "bytes": 1496852,
+          "bytes": 1497545,
           "format": "sympy",
           "path": "rotation/data/sympy/D10d.py",
-          "sha256": "6c26a354748df7e08dbbccfe2f1a8fc68c61ca9fee4878679b12a85808ec2d81"
+          "sha256": "5cbbadb12a2e4359892462eac192df4d8dcb974ea3c9cf30128f7a664efe22bc"
         },
         {
           "bytes": 283234,
@@ -4588,6 +5524,60 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D10d.json.gz",
           "sha256": "0de21c8f29366606f83c3b2a3e7bdd57e984a054d536157068ec5d79ff7128b7"
+        },
+        {
+          "bytes": 1476,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10d/E1.json.gz",
+          "sha256": "207035dbc4dc5c8f779d851b58c3c83d92a86df203cc4a0b5756eb7d18e870a1"
+        },
+        {
+          "bytes": 1564,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10d/E2.json.gz",
+          "sha256": "12cedc4a483e8334f8596c68df4da3d1680fc6c727c268ef6e9b791b14a773f0"
+        },
+        {
+          "bytes": 1547,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10d/E3.json.gz",
+          "sha256": "dd19e3b27f87a012ebca08c77d4a72bef66dffb7c2f817451b3f33952680ff1c"
+        },
+        {
+          "bytes": 1566,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10d/E4.json.gz",
+          "sha256": "82c03a03777691926db61c9a71a6298d77fc07662d55a04b542fbe52c3ac94e5"
+        },
+        {
+          "bytes": 1769,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10d/E5.json.gz",
+          "sha256": "195f055c525b895caaeee1f560c646c710c306fecf739eb34a44c9f9ae919505"
+        },
+        {
+          "bytes": 1605,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10d/E6.json.gz",
+          "sha256": "3702b21c2af4954fc91d00d2a66ed159831e866c74df8793067d4fa086695271"
+        },
+        {
+          "bytes": 1558,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10d/E7.json.gz",
+          "sha256": "87f04587b7af00d33e57b5e8db7233b00288a266773421351076771eb7a1b25c"
+        },
+        {
+          "bytes": 1530,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10d/E8.json.gz",
+          "sha256": "057d6cd7847bf70b53583b9b0354dedbf18de74a311afc5fe1dfa9313b16be41"
+        },
+        {
+          "bytes": 1492,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D10d/E9.json.gz",
+          "sha256": "3ce534117fa2a25d56ad9ce370dd5207a687aa6bf6a7fc463b93948fc337f7ef"
         }
       ],
       "requires": [
@@ -4602,28 +5592,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 4208206,
+          "bytes": 4208906,
           "format": "json",
           "path": "rotation/data/json/D11d.json",
-          "sha256": "4436ac5ee4d5a025ca90447af5abd92781aa52c30111a53949ae97a5f5fc5db1"
+          "sha256": "435e34207d47465fb56c93f62899f7791e78e4987b3d1fd32d269c85b7121dd3"
         },
         {
-          "bytes": 1050531,
+          "bytes": 1051271,
           "format": "gap",
           "path": "rotation/data/gap/D11d.g",
-          "sha256": "78f8a67d67b28ea0259a94b622293fb230d081558d578fd9fccd42c3ad3e49b7"
+          "sha256": "fc4950f7ac61fd1eab9d19edd81b9065f28a99e63de32ba9a346fc40311b4248"
         },
         {
-          "bytes": 1037722,
+          "bytes": 1038442,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D11d.wl",
-          "sha256": "35037b6aabedd7c4f8c3fa37b83775562b8fde01162df36a25404edc9aeec04a"
+          "sha256": "83f3078e4e79c6c846884a8b97d60a6f36e20acef2ec183c08b98a36b9f13dd4"
         },
         {
-          "bytes": 1626225,
+          "bytes": 1627005,
           "format": "sympy",
           "path": "rotation/data/sympy/D11d.py",
-          "sha256": "6586b3f3746ede21922f65f4a33a881bb8eb84c796eebcc93e47d6166331ed58"
+          "sha256": "784935e001f047277a3755d47d5d55a77581d9bd9fa83f9c87bae447d9366b3d"
         },
         {
           "bytes": 324713,
@@ -4642,6 +5632,66 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D11d.json.gz",
           "sha256": "39a76a584a4baffcf587616062e62ec8a0d5bb18c5e5507a7a5d3061e2216ca2"
+        },
+        {
+          "bytes": 1431,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11d/E1g.json.gz",
+          "sha256": "d90ede7bb96aabc9b6f6641a061a7f3f768fb6d94d72a1d6698f917a5259fea3"
+        },
+        {
+          "bytes": 1486,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11d/E2g.json.gz",
+          "sha256": "59250a90d34bbdf83ee32d1278c0a0ee56ffedb12a22042832254430adcfa0d0"
+        },
+        {
+          "bytes": 1516,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11d/E3g.json.gz",
+          "sha256": "4bb796b7f94184de12644398bf2e02aee2028783019819fa7999279ca14b58d7"
+        },
+        {
+          "bytes": 1513,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11d/E4g.json.gz",
+          "sha256": "ae935b98dc6a7fb6c52c1c379474d024fee30cbf4b808171387a955e6b91edf1"
+        },
+        {
+          "bytes": 1527,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11d/E5g.json.gz",
+          "sha256": "cf35d64f9b19c95145c7fd6a16385324c23acb7f4b3cbbe7529bffb32ffb0df7"
+        },
+        {
+          "bytes": 1470,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11d/E1u.json.gz",
+          "sha256": "7b42c6f77bf82f5997c3bbbdd90ea20a90933577076c22ee26b26995b95c0c10"
+        },
+        {
+          "bytes": 1526,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11d/E2u.json.gz",
+          "sha256": "b7a01ab05ffa5fcf7a7b3054e202b19f4f2780300488cb16908d5c058e290a3e"
+        },
+        {
+          "bytes": 1549,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11d/E3u.json.gz",
+          "sha256": "93d9519d1e14049c5c0643284e18a5a214d4741b8f788d559a9c57d1fe327111"
+        },
+        {
+          "bytes": 1559,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11d/E4u.json.gz",
+          "sha256": "08bfc71cf6af57738fd565dd969fc643502f1ad5cdfe2c021d74ecc0834466e4"
+        },
+        {
+          "bytes": 1555,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D11d/E5u.json.gz",
+          "sha256": "aa127cb5361dc1a71a9f9640ad5b560f1a27c4c6671813b2b3227e6e28b837e1"
         }
       ],
       "requires": [
@@ -4656,28 +5706,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 4689879,
+          "bytes": 4690640,
           "format": "json",
           "path": "rotation/data/json/D12d.json",
-          "sha256": "e52a04ba8b28e2f690926ea6585e70fb43ea9d40bfd34f35d10e2e6ecf282e9c"
+          "sha256": "8acaafee982b6d8542e8f2cbc4396cf0683f73c6e7c2bf0ca799adb061e27862"
         },
         {
-          "bytes": 1423558,
+          "bytes": 1424363,
           "format": "gap",
           "path": "rotation/data/gap/D12d.g",
-          "sha256": "ee8afca585c729c151931d58cd9ab0d04118a6ace0bb15548a79096fa728fe30"
+          "sha256": "efdec0194344de57381fd2d8a8a8ca9820160778b9f0abb828f8332a985d0430"
         },
         {
-          "bytes": 1388764,
+          "bytes": 1389547,
           "format": "wolfram",
           "path": "rotation/data/wolfram/D12d.wl",
-          "sha256": "48d15cf259a353c5e680c7baa2b2fb31e06a91358e5e1ea681cf061ba4a1b209"
+          "sha256": "07acbb2b397d4f6c93c52efe852d6b364ffe75d56afa56330e7fbd3b0d5142ae"
         },
         {
-          "bytes": 2185961,
+          "bytes": 2186810,
           "format": "sympy",
           "path": "rotation/data/sympy/D12d.py",
-          "sha256": "fd0a2a7d7dac0757c07e6598f0f044d6de4168762757969b2c1f5beeeaf1464c"
+          "sha256": "b2f03434a6c99f9db159bf36ccc560c8e4d1ec7e93c10a2e40e0b5a2e4eb5b8a"
         },
         {
           "bytes": 345882,
@@ -4696,6 +5746,72 @@
           "format": "json.gz",
           "path": "rotation/data/level_couplings/D12d.json.gz",
           "sha256": "d9c5f80acdf966017963860ce03ae5b88178e0fe6e4682d214e9389b772393a4"
+        },
+        {
+          "bytes": 1452,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12d/E1.json.gz",
+          "sha256": "8969022e1ef51e56f6457487a8f0b775d84d54adf7f932f00cfdf59e6da4572e"
+        },
+        {
+          "bytes": 1554,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12d/E2.json.gz",
+          "sha256": "bb6303db992fa62d6c97b2bc0525166ebccbc149652c7c86467e72284ab6c082"
+        },
+        {
+          "bytes": 1610,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12d/E3.json.gz",
+          "sha256": "bffc844350db69069bfa386a34c8c0704b5f7355e06cc000c2d83107bbd3673f"
+        },
+        {
+          "bytes": 1684,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12d/E4.json.gz",
+          "sha256": "00f05a3b6b42a0eb29f226539f5c8b7059bfbf442d9a117c6f9328332295be3f"
+        },
+        {
+          "bytes": 1547,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12d/E5.json.gz",
+          "sha256": "6f2f5e1d93115570291dca6d6d4e411daed8ceedeed9f59c9be7aa88826ad9e3"
+        },
+        {
+          "bytes": 1768,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12d/E6.json.gz",
+          "sha256": "9ea9736b79b7529f4cc21024d882a303304018bab9b12528886c0db4d27c14ad"
+        },
+        {
+          "bytes": 1547,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12d/E7.json.gz",
+          "sha256": "4158a1ce4ee0393bb28fb1f071386e0802da81733dc79a40de4db65465079895"
+        },
+        {
+          "bytes": 1633,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12d/E8.json.gz",
+          "sha256": "5bc9b0b0662a90b294bcedd3770b0ce13aba3053a420d1260a15177f71900eae"
+        },
+        {
+          "bytes": 1610,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12d/E9.json.gz",
+          "sha256": "06a0025e09553fdf775deadcbab0136d93fac2aafcbd880186eaf0a49bc332d4"
+        },
+        {
+          "bytes": 1570,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12d/E10.json.gz",
+          "sha256": "475d8b730bf4e2e78473c08c2c07fe47e40e1a39aede51eeacabaf28c0934eb3"
+        },
+        {
+          "bytes": 1457,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/D12d/E11.json.gz",
+          "sha256": "e0413988741c26975f372230495f8278cb65e8838622aed40885cb98eab5d194"
         }
       ],
       "requires": [
@@ -4710,28 +5826,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 813260,
+          "bytes": 813325,
           "format": "json",
           "path": "rotation/data/json/T.json",
-          "sha256": "b24268caf3d78eb76e4f3ae0410b38c3c73d034a45808f0f39451c02f840871d"
+          "sha256": "98768592f1b7e41dfb2c8f3591d6821003f4af18f270415920f9ebfcad82b5dc"
         },
         {
-          "bytes": 265577,
+          "bytes": 265646,
           "format": "gap",
           "path": "rotation/data/gap/T.g",
-          "sha256": "7be8c85dc8a77f8096029fcfa2a7e6f5bc9d31fde80e1cd02fb6b429452f0300"
+          "sha256": "6cbd4508cbbeefc1ee718f5c6df75bc538960c863e472aa87a0e3e99050e7708"
         },
         {
-          "bytes": 238831,
+          "bytes": 238898,
           "format": "wolfram",
           "path": "rotation/data/wolfram/T.wl",
-          "sha256": "6afe866e374c46e6c1465c2b9119bedc5c66e74bdedbefeaf999b0f580116976"
+          "sha256": "f494b8230a7020fa8534a24b6f6cefdfb23360b04ebb93b7f71bcc2b60ec3203"
         },
         {
-          "bytes": 360260,
+          "bytes": 360333,
           "format": "sympy",
           "path": "rotation/data/sympy/T.py",
-          "sha256": "254953046521cbd76db373e550f3d46840a2f68a78a114a71808ac25e37c27d7"
+          "sha256": "6ae01115f85a81c79a81d1351321358c4de4e92ff42d89b297411896642b34bd"
         },
         {
           "bytes": 128033,
@@ -4816,6 +5932,12 @@
           "format": "json.gz",
           "path": "rotation/data/symmetry_adapted_bases/T/J010.json.gz",
           "sha256": "f3762cf8e250c6c82a906bc0607d4b556108598fd54b1dcb23c25bf76baa843b"
+        },
+        {
+          "bytes": 41683,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/T/T.json.gz",
+          "sha256": "98f623706ee579d998ae6c8c18430a06a12631d99670d028dd7715a60c091b05"
         }
       ],
       "requires": [
@@ -4829,28 +5951,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 1651660,
+          "bytes": 1651794,
           "format": "json",
           "path": "rotation/data/json/Th.json",
-          "sha256": "ab0df0d322314e50fdaffe7f04dc2ec1d0f06a94c3f5a00608bb067fff49a81e"
+          "sha256": "25848db557ce6360cb5d5da31a8935e2ec325e2a37da41e2431a90cd7916a17f"
         },
         {
-          "bytes": 545410,
+          "bytes": 545552,
           "format": "gap",
           "path": "rotation/data/gap/Th.g",
-          "sha256": "02d7e353190b5acc0da8193f0c729ef456b4476c9f93b431d41d45afc176b49a"
+          "sha256": "a298add9a1e579858f23f5fac720bcec051e3ecacfd94ebd463295f53b1fcc01"
         },
         {
-          "bytes": 476297,
+          "bytes": 476435,
           "format": "wolfram",
           "path": "rotation/data/wolfram/Th.wl",
-          "sha256": "a900d5f4a7222d5f9c09472ea3b8c3053d38cb3eeee4736603b6e110e4bb7d89"
+          "sha256": "a25ee25cb15c1c74bf4c72893456dff2ef87eb118eaf6b8f29d8ba8cb7ed93ec"
         },
         {
-          "bytes": 709880,
+          "bytes": 710030,
           "format": "sympy",
           "path": "rotation/data/sympy/Th.py",
-          "sha256": "3fae1b25087f384920b85eed63dea940873ed1f7e13a2bbebdaa480fe54c4830"
+          "sha256": "a244c5e7a60c43b5ed58037d02e6b5a1c740dc1d8e7c27f227c1b6d78ad30d69"
         },
         {
           "bytes": 176559,
@@ -4935,6 +6057,18 @@
           "format": "json.gz",
           "path": "rotation/data/symmetry_adapted_bases/Th/J010.json.gz",
           "sha256": "7aad77dde1317dc0ca16ec7a871549dfd6d09fb1febedb949e5f5f71cd217b9f"
+        },
+        {
+          "bytes": 41689,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/Th/Tg.json.gz",
+          "sha256": "8d01b1d2d0fbe3d2dc92d27cc2cb4933bfc5f039df44e873c66cb92eff54f812"
+        },
+        {
+          "bytes": 41823,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/Th/Tu.json.gz",
+          "sha256": "c0a3fa14a19789b60e664d4ac21f0c83da61d080588e1d1b2e43701c72bd6798"
         }
       ],
       "requires": [
@@ -4949,28 +6083,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 1542762,
+          "bytes": 1542962,
           "format": "json",
           "path": "rotation/data/json/Td.json",
-          "sha256": "caabfe5296a52e3f970f144d94a4e2dd2d7efdc8c94a40d7488dbbc94fb8f6a4"
+          "sha256": "45fd19354898397b924e301fb8bd43394ac495510d80cd4283b696a8b2783801"
         },
         {
-          "bytes": 467581,
+          "bytes": 467793,
           "format": "gap",
           "path": "rotation/data/gap/Td.g",
-          "sha256": "337fa74d403d81589a03652c302f33f7d25d8ec17b57546112b6ec1c59225dbf"
+          "sha256": "e411b023954e4041665f6b45d60d7e70687b18ecbf7d928d5779444b1f6895a6"
         },
         {
-          "bytes": 418063,
+          "bytes": 418269,
           "format": "wolfram",
           "path": "rotation/data/wolfram/Td.wl",
-          "sha256": "8d9769fe48853e70c7b647791757e5b094b1ab3e576b0dcd40525d21360ce618"
+          "sha256": "a5931a7498620318c33cd008f1738cee8dde6d73afb555ded651295b4283e93f"
         },
         {
-          "bytes": 633886,
+          "bytes": 634110,
           "format": "sympy",
           "path": "rotation/data/sympy/Td.py",
-          "sha256": "3e05583e3323ddeac1859604f6b66e8306c1765514ad5557623ba269ea5de447"
+          "sha256": "885780604543397142c8a17e85264b481516344b8146c5eb9a6eb8949d7a171f"
         },
         {
           "bytes": 160621,
@@ -5055,6 +6189,24 @@
           "format": "json.gz",
           "path": "rotation/data/symmetry_adapted_bases/Td/J010.json.gz",
           "sha256": "634a949768a11b89615936fa691f78d2b309ec8bc5c6cb6dd63823bb825e8c1e"
+        },
+        {
+          "bytes": 1553,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/Td/E.json.gz",
+          "sha256": "9ff0db8e71017d10697d9b2d6f0b91e703df14d54f002b3395ebaa027147b6f6"
+        },
+        {
+          "bytes": 39332,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/Td/T1.json.gz",
+          "sha256": "30efb00e5e8b4d87ae87cbfbd79cadd06543cace3df4632703a569f1af699329"
+        },
+        {
+          "bytes": 39135,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/Td/T2.json.gz",
+          "sha256": "ef78fae096c3b2420f60688755a24599fbfd8308b1572723bca7bcaca7502ef2"
         }
       ],
       "requires": [
@@ -5070,28 +6222,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 1618058,
+          "bytes": 1618255,
           "format": "json",
           "path": "rotation/data/json/O.json",
-          "sha256": "e3cc5cf1e3402e3365eaacb251db960232ef31f12568014be2672cc8646eccfa"
+          "sha256": "0e5d4ecb1f94dcdc0dba198fb4b7420726a12c75a6089ef3cd472232a1f0ce34"
         },
         {
-          "bytes": 487149,
+          "bytes": 487358,
           "format": "gap",
           "path": "rotation/data/gap/O.g",
-          "sha256": "a04169f9766ceecf4083ff2891fc3c2060ae52c1586bf0ed4b98fcef2e4ecd32"
+          "sha256": "dc610fa52ce39d76f8598f6cbbeec133c045c92d5bdb99ec0a2c63bb1c11325d"
         },
         {
-          "bytes": 437419,
+          "bytes": 437622,
           "format": "wolfram",
           "path": "rotation/data/wolfram/O.wl",
-          "sha256": "d2de3adf80f0f868104a8b6a7d4a68f6e63e3b7d74a3896d19efc625557bb365"
+          "sha256": "cf20cbf12bf9ec4f7e1feeb58c4d48fb42e182a383b4d057649fe8b5d624db52"
         },
         {
-          "bytes": 664236,
+          "bytes": 664457,
           "format": "sympy",
           "path": "rotation/data/sympy/O.py",
-          "sha256": "02d44bca4e32ee5fc7465366497ebbdc489275cb2e70c22fd7582c4539c1aee5"
+          "sha256": "4a804a0c93f83bd7f9a3f342f5fe7193383072c0e34661a2d92db833c6f99c18"
         },
         {
           "bytes": 176628,
@@ -5176,6 +6328,24 @@
           "format": "json.gz",
           "path": "rotation/data/symmetry_adapted_bases/O/J010.json.gz",
           "sha256": "d43bb0816ceb6e29625d7a86d8e25985f2372cb01351b2aa20b67df44dcd5b52"
+        },
+        {
+          "bytes": 1553,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/O/E.json.gz",
+          "sha256": "62386628871163742b7b796f2f5c1d2de243f0c7a37d65468b88e57f9e35028b"
+        },
+        {
+          "bytes": 39334,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/O/T1.json.gz",
+          "sha256": "1fcef6a59cff29f360a4faf948d03dec574798333a6d503f7af23f4b2bc5c89d"
+        },
+        {
+          "bytes": 39137,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/O/T2.json.gz",
+          "sha256": "badf0c8d3feb111950699a5f388ab487694bd0f94b0642e0798c916001ff60d8"
         }
       ],
       "requires": [
@@ -5190,28 +6360,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 4684977,
+          "bytes": 4685383,
           "format": "json",
           "path": "rotation/data/json/Oh.json",
-          "sha256": "ca0010787247f0e6a0a1e55f828847e46821216cbe33ee96ab20be38b02ef726"
+          "sha256": "4a25b1fb53128365d39a5e69bf79c378bb69d9532903ee7eb5b5851fa4ac62b5"
         },
         {
-          "bytes": 1525181,
+          "bytes": 1525611,
           "format": "gap",
           "path": "rotation/data/gap/Oh.g",
-          "sha256": "4f5be90dee9622c77c50b39aeb3720c0a86511ef9d41b0a8000b586bf601b2fb"
+          "sha256": "7789e40c9998a7625136f011fbec8aed931517242f3caff510581e4aa3b7be76"
         },
         {
-          "bytes": 1379816,
+          "bytes": 1380234,
           "format": "wolfram",
           "path": "rotation/data/wolfram/Oh.wl",
-          "sha256": "3b385079c8a6d1d539ebcb1ccda07cf6d52e86f06db8fba12ac03c3d3b9d4e26"
+          "sha256": "c4555fe65388e774e4eda2313ae11f11238f5a5846d7c3b5259537e118eb6dc9"
         },
         {
-          "bytes": 2143727,
+          "bytes": 2144181,
           "format": "sympy",
           "path": "rotation/data/sympy/Oh.py",
-          "sha256": "426756011116bf6371cb0e61be944f5538512fc4f9c64c6c3c63de791e6e820c"
+          "sha256": "63c4e922d5879fb6070ba3ce1a7b8468df53e71f1b001e0fe2c6c24bf4bcc4b9"
         },
         {
           "bytes": 307967,
@@ -5296,6 +6466,42 @@
           "format": "json.gz",
           "path": "rotation/data/symmetry_adapted_bases/Oh/J010.json.gz",
           "sha256": "ef734ff8609fa92b2524ebf75788738c3e57c4f30e34483bca853a3f7f91c874"
+        },
+        {
+          "bytes": 1564,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/Oh/Eg.json.gz",
+          "sha256": "3babaa9e2c4a94d4bb9a99367c3f863e0441012c3e575ce264d629759e8a88ac"
+        },
+        {
+          "bytes": 39370,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/Oh/T1g.json.gz",
+          "sha256": "2b58f2f21f12cc7341efa457511866d4cdd0d11ba3ace6596f4cc07353fa3261"
+        },
+        {
+          "bytes": 39176,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/Oh/T2g.json.gz",
+          "sha256": "565c65f1ea37daa78545f3ba226440df85eb66dc21f0bad6fb4d0fe15f65e5dd"
+        },
+        {
+          "bytes": 1604,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/Oh/Eu.json.gz",
+          "sha256": "56a91aee548752160e371766ab8521fbd3043f84740271e2592929383ba3058b"
+        },
+        {
+          "bytes": 39491,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/Oh/T1u.json.gz",
+          "sha256": "39ae8187ab32a81a042d1b08ea26131c61160765587a89c360f72fa7f0cbe0dc"
+        },
+        {
+          "bytes": 39307,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/Oh/T2u.json.gz",
+          "sha256": "92864ddabb1b91636024ee129e8b71aff43337861e6e66b2219345ad235db38e"
         }
       ],
       "requires": [
@@ -5311,40 +6517,40 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 9346633,
+          "bytes": 9346765,
           "format": "json",
           "path": "rotation/data/json/I.json",
-          "sha256": "2e7025e772f68019f0ec48beac661b380efc8c9985b57b7b1c3be42ddf0cdf37"
+          "sha256": "94b59e9f82ecc4884c63e1394594c58d4549df910d727444eb80a1bbf5f3575b"
         },
         {
-          "bytes": 1676823,
+          "bytes": 1676963,
           "format": "gap",
           "path": "rotation/data/gap/I.g",
-          "sha256": "b15b266c328f471a1164f611f6a0fa041d4246f0e306fae64661fd470a9d2df1"
+          "sha256": "605eb260aad26cb859ceed6d2b70fa4e4edbc5f7a0593c0645c3ea106b7db7bd"
         },
         {
-          "bytes": 2101970,
+          "bytes": 2102106,
           "format": "wolfram",
           "path": "rotation/data/wolfram/I.wl",
-          "sha256": "7442e5462cb791eaa20b02587c8c5134773e52b4b2f1ff8baec3b93980c4321c"
+          "sha256": "ee5772274f3c2f2818d44353e89e6a74120bc4ea89451c189ebad644b67efe93"
         },
         {
-          "bytes": 3895427,
+          "bytes": 3895575,
           "format": "sympy",
           "path": "rotation/data/sympy/I.py",
-          "sha256": "af34bcf6a696d3f35ec495ed6ab0d7f47ef20f96632d135354493b812e9ea2b7"
+          "sha256": "d27ae55899ec4cf6ba375e3cb5554b0e4ae68735184ddac3826ceb04b3e88a0a"
         },
         {
-          "bytes": 639821,
+          "bytes": 639820,
           "format": "latex",
           "path": "rotation/data/latex/I.tex",
-          "sha256": "39b8e519ed11bf7aa0d0201094e83c772235fac410e4ec33277a68ef6122bdc9"
+          "sha256": "1fe4c2cfab410b545a38c1ced5c4cba669987534b03599f81b6a3fc49c3859e9"
         },
         {
-          "bytes": 768113,
+          "bytes": 768110,
           "format": "pdf",
           "path": "rotation/data/pdf/I.pdf",
-          "sha256": "5ae5df3a2fb773f8e11c1f082c046508b810d37c574af129af3cb4851808fdcd"
+          "sha256": "fdabda1bf6c76d0df1e9075e74c1428441be2d4867f1a8760312d930207f73a4"
         },
         {
           "bytes": 430178,
@@ -5419,16 +6625,28 @@
           "sha256": "cd3e6a442f274ea922577ae857af8be343be3448b8c93329604769f58e652c5b"
         },
         {
-          "bytes": 27697,
+          "bytes": 332025,
           "format": "json.gz",
-          "path": "rotation/data/subduction_unitary/I/G.json.gz",
-          "sha256": "04010d6ffe6c8d13d41261cfb28592b096e304fe0eace591343fa9f5b1e7c029"
+          "path": "rotation/data/subduction_unitary/I/T1.json.gz",
+          "sha256": "df39b7c03309f52cd5dad6a119a7ff957787ecd92d09b802a8505d8dfdcd6d50"
         },
         {
-          "bytes": 627162,
+          "bytes": 332283,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/I/T2.json.gz",
+          "sha256": "da5f8985ab27e57a192ddad651b7f302f096cb89124cb44a9bd5c2677d826fd1"
+        },
+        {
+          "bytes": 130956,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/I/G.json.gz",
+          "sha256": "ae2eb12779a8231d9651adb7d7e1c6a6dd77e8139cb789fff05eb8b01668931d"
+        },
+        {
+          "bytes": 4000232,
           "format": "json.gz",
           "path": "rotation/data/subduction_unitary/I/H.json.gz",
-          "sha256": "e0bc31c2daf9b7be5dcbe4728aef7f2dd48a92175d17d54e19025c5faf4d857c"
+          "sha256": "fc41ee043aee30886621e6588cc9253216a9bfb03ce34b311a2eacdcb274642b"
         }
       ],
       "requires": [
@@ -5442,40 +6660,40 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 24838722,
+          "bytes": 24838994,
           "format": "json",
           "path": "rotation/data/json/Ih.json",
-          "sha256": "b3da8806c132382432a02b39e80673b0faec15d4cbfb0efae87ba75500934577"
+          "sha256": "3b38325da6a98ab846973e7de3647deabff7abc22879288e0ce29b26d9496a33"
         },
         {
-          "bytes": 5015422,
+          "bytes": 5015710,
           "format": "gap",
           "path": "rotation/data/gap/Ih.g",
-          "sha256": "3a0e38ed45761096feaee4298b053a82f0b3b8451e524fb7f9f1845a1a6a8bbd"
+          "sha256": "b60ea4435d0d47e263b92d34804a742e3c447b85d48f40e78c1e55e5d6bbce7b"
         },
         {
-          "bytes": 6116941,
+          "bytes": 6117221,
           "format": "wolfram",
           "path": "rotation/data/wolfram/Ih.wl",
-          "sha256": "49db9c7542ad168a5784b61eb4772a3c25a0cbd432fff7b82d4c45f75cf2fca3"
+          "sha256": "94559bafd40f0f70d796149efd08a0fde9e53dd66c9da0de95c04fdd92e3e268"
         },
         {
-          "bytes": 11253708,
+          "bytes": 11254012,
           "format": "sympy",
           "path": "rotation/data/sympy/Ih.py",
-          "sha256": "a4d021d9f54bf3f50145d1656475e0251d02e738dcced759d0571a0fade212fb"
+          "sha256": "397e327e1c9d93251da0a5c48268bf1868c7b5daf8c0a493f69d6381eaa4febd"
         },
         {
-          "bytes": 1624194,
+          "bytes": 1624193,
           "format": "latex",
           "path": "rotation/data/latex/Ih.tex",
-          "sha256": "1d6e0a5610a97ca33a5a3ae4a9fb3897ec82965bcd7ee6c90fa2586c0907b1b6"
+          "sha256": "98cc4c72f9a5f269deb56ea35e13f2d2a12d1cbfa49b9afd6b281866c752fe56"
         },
         {
           "bytes": 1354843,
           "format": "pdf",
           "path": "rotation/data/pdf/Ih.pdf",
-          "sha256": "9e88c4fceed88eec767f95a45ed100aa8820db2d4c5a7c230d1514b249094c68"
+          "sha256": "0b5b3b41eb91309e7404c4f11c1290e274fa4557201aeeeead1e7261d3fbb210"
         },
         {
           "bytes": 383410,
@@ -5550,28 +6768,52 @@
           "sha256": "f920f563af0bb3c4a78c057343a092d2efb157ef96fdf70915fd5cab68007ce6"
         },
         {
-          "bytes": 27769,
+          "bytes": 332316,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/Ih/T1g.json.gz",
+          "sha256": "d69e99f338be3e54e5ed7f5b1276806f5ec2dfe42e71c84e8ceabcc46dc135d9"
+        },
+        {
+          "bytes": 332585,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/Ih/T2g.json.gz",
+          "sha256": "73addb63df8c75b4964772c0b9ca7880302d2e9cb83e3823f5ae44aa2bf2c74e"
+        },
+        {
+          "bytes": 131098,
           "format": "json.gz",
           "path": "rotation/data/subduction_unitary/Ih/Gg.json.gz",
-          "sha256": "772d7797be2085e48b200e04f89806bf0ffd4e59a9831a214bc9af60f97a383d"
+          "sha256": "221317e4f2b58e4deb94f458347d7268b94e61b03fffeeba58a50ddcdabd9535"
         },
         {
-          "bytes": 627648,
+          "bytes": 4000960,
           "format": "json.gz",
           "path": "rotation/data/subduction_unitary/Ih/Hg.json.gz",
-          "sha256": "27f053eac6a2d45e8bc8edaaa23005d156bdce02126ccf796e8ae3ecbff868ca"
+          "sha256": "fdff5d274e8e2db79e6ef089f69dca0ee244185719fcd25c6518c36a8dd65dd8"
         },
         {
-          "bytes": 27829,
+          "bytes": 332375,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/Ih/T1u.json.gz",
+          "sha256": "8347e75818676e744d13fddb7bf9bbec80e7f09240184245922a0bb530cb0061"
+        },
+        {
+          "bytes": 332647,
+          "format": "json.gz",
+          "path": "rotation/data/subduction_unitary/Ih/T2u.json.gz",
+          "sha256": "c0de6b43836033c95e060f272581eb9fe88d7b15613a8de52d88a8b2d5f1f6fd"
+        },
+        {
+          "bytes": 131168,
           "format": "json.gz",
           "path": "rotation/data/subduction_unitary/Ih/Gu.json.gz",
-          "sha256": "10b16431de41ba926fac6cdaa1d2142f2aa452a41c9d95e4ad6d86c79c9a70fa"
+          "sha256": "c1c468c39194122f5ef4803f5ce31a1669384f4f019890fbb6fa8ab2b04321f3"
         },
         {
-          "bytes": 627675,
+          "bytes": 4000973,
           "format": "json.gz",
           "path": "rotation/data/subduction_unitary/Ih/Hu.json.gz",
-          "sha256": "21f235ae8d7b9b8515ec6f4f756a9d21466e4efcda81086545640a71b35bee3e"
+          "sha256": "a92f8acc8fd1cf47ac00b0241f3793598569095be599c2c933cc7764aab16f3b"
         }
       ],
       "requires": [
@@ -5692,28 +6934,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 763317,
+          "bytes": 763318,
           "format": "json",
           "path": "rotation/data/json/Cinfv.json",
-          "sha256": "0402d250ed7b659a102fea94d5cab6495e35471cecebac2a4d74422ea18689d5"
+          "sha256": "94a44117b358803c89ab53475bb889b0ea1af4d57ceab86121762fd5d9d686fc"
         },
         {
-          "bytes": 365570,
+          "bytes": 365571,
           "format": "gap",
           "path": "rotation/data/gap/Cinfv.g",
-          "sha256": "6f29742d6788afcd0781dcecf7d66f01a52b4e3dbd3c5ef399a460e07f2a7ce1"
+          "sha256": "d27da06f6318204ec3ff5cb6c86ce0dc27dc63dff164df2d2853b2bca1db56fe"
         },
         {
-          "bytes": 320041,
+          "bytes": 320042,
           "format": "wolfram",
           "path": "rotation/data/wolfram/Cinfv.wl",
-          "sha256": "14c8b762a93cd31439a121342ece1a8cd0a29edfbc56dd07ce712ad4f812bc8d"
+          "sha256": "2e143bc3d74950821c9cbc6a42c33d5d67739ad16f543b706bfdf3d728acbeb3"
         },
         {
-          "bytes": 428546,
+          "bytes": 428547,
           "format": "sympy",
           "path": "rotation/data/sympy/Cinfv.py",
-          "sha256": "5688c5ff6d4da8f9f81b0a772f20898b893ef08ecec8fb29050de321be42fd73"
+          "sha256": "2d8c093c5466dc1e47c6f0ef8ae55f150d810f8756cfd5b38fd90f346c477a1d"
         },
         {
           "bytes": 116233,
@@ -5745,28 +6987,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 791429,
+          "bytes": 791430,
           "format": "json",
           "path": "rotation/data/json/Dinf.json",
-          "sha256": "626b2fc44ebbd558f122882e226d2194e718953ce0a227dae4f59076d6eb9c94"
+          "sha256": "844ea777aff01b88078c11322534e3226f1e348df82aca9f9c602cc6184919cd"
         },
         {
-          "bytes": 374387,
+          "bytes": 374388,
           "format": "gap",
           "path": "rotation/data/gap/Dinf.g",
-          "sha256": "8ec1daae695ccc541447d1bafc6d1c4a3954738c33557765c0b22699b278ebde"
+          "sha256": "1f7e5f42a181cb19c119f759466b2aa3d5046dd69b506943edbc248c57228f2a"
         },
         {
-          "bytes": 326580,
+          "bytes": 326581,
           "format": "wolfram",
           "path": "rotation/data/wolfram/Dinf.wl",
-          "sha256": "5f7d41a597ec1dd4d2668ae39103af426cfb81f332f28cd5fe6edea1086730e9"
+          "sha256": "d23d8f08521cba03a02cc4fb09377fd85742e79b0462640f537f19b33055929c"
         },
         {
-          "bytes": 443781,
+          "bytes": 443782,
           "format": "sympy",
           "path": "rotation/data/sympy/Dinf.py",
-          "sha256": "876d1a358d8a1646a730e38c06e357e1a13f6d1f4623f45909cd30b281fd0a1f"
+          "sha256": "069471a2e0b76ae72f631842cfc01c5ff77d21e06123eef46f6d3621a61488c5"
         },
         {
           "bytes": 100699,
@@ -5798,28 +7040,28 @@
       "catalogue": "rotation",
       "files": [
         {
-          "bytes": 4327517,
+          "bytes": 4327519,
           "format": "json",
           "path": "rotation/data/json/Dinfh.json",
-          "sha256": "b7214fcffd57cd0549f8a41443b3b305866a70fa9f20b5117e0745aae5253c0b"
+          "sha256": "e323c845f54b0d76bf6004d3eba7cf7784ab1c87791f928973016daea0ffd3a0"
         },
         {
-          "bytes": 1963651,
+          "bytes": 1963653,
           "format": "gap",
           "path": "rotation/data/gap/Dinfh.g",
-          "sha256": "eff329dd0c2c78f0c171cce1d95353f13b31f1d8b0d1da43dfc8fa6ab1a9ad2e"
+          "sha256": "a9ae22c8d274b2cfee14c6a81079b0b1e5b701ea168a31ee15d9503e9b414319"
         },
         {
-          "bytes": 1719161,
+          "bytes": 1719163,
           "format": "wolfram",
           "path": "rotation/data/wolfram/Dinfh.wl",
-          "sha256": "20a69b4339869fb2713c32803d0e00ce1c93c72706bf73d0cbb6b84a4ccfdc14"
+          "sha256": "ed8477dca37656dc0bd1a363223bbfdacf5fca4d05fe9229013928867302d98e"
         },
         {
-          "bytes": 2379806,
+          "bytes": 2379808,
           "format": "sympy",
           "path": "rotation/data/sympy/Dinfh.py",
-          "sha256": "57242ce7ef8bca4c9fa5aabcbeb3a5be7224e07294465030e65ef29437c51250"
+          "sha256": "21ae8b5890cedc37f999c5c085236df8b8f5efbe6c4008f4268b1c9660672359"
         },
         {
           "bytes": 217321,

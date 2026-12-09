@@ -5,8 +5,8 @@ species of each harmonic degree, the states) and Electronic terms (the two-colum
 states).  It is the last part.
 
 The states of a level are set for v <= STATES_LEAST and for each further v at which every state
-fills at most latex.VECTOR_LINES lines, up to STATES_MOST[N]; the record and its files hold them
-for v <= v_max.  The
+fills at most latex.VECTOR_LINES lines, up to STATES_MOST[N]; they are read from the record (v <= 6)
+for a level of dimension 2 or 3 and from the level's file (v <= 6) for one of dimension 4 or 5.  The
 states of a level of dimension 2 are set by harmonic degree: a row holds one partner of one
 copy at v = l, l + 2, ..., the same vector with every number of quanta raised by 1 from one column
 to the next (r^2 = |11>).  The states of the terms are set for n <= N electrons when N <= 3 and for
@@ -42,9 +42,15 @@ def continuous(D):
     return bool(su) and "family" in su["levels"][0]
 
 
+def in_file(lv):
+    """Whether the states of a level are in its file alone (a level of dimension 4 or 5)."""
+    return "bases" not in lv["symmetric"]
+
+
 def states(lv):
-    """(the overtone bases, the bases of each term) of a level: its own, or its file's."""
-    if "bases_location" in lv:
+    """(the overtone bases, the bases of each term) of a level: the record's, or its file's where
+    the record holds none."""
+    if in_file(lv):
         f = serialize.read_json_gz(names.path(lv["bases_location"]))
         return f["symmetric"], [t["blocks"] for t in f["two_column"]]
     return lv["symmetric"]["bases"], [t["bases"] for t in lv["two_column"]]
@@ -676,13 +682,13 @@ def stops(D, lvs, tops):
     for lv in lvs:
         top, held = tops[lv["irrep_id"]], states(lv)[0]["v_max"]
         if top < held:
-            key = (top, held, "bases_location" in lv)
+            key = (top, held, in_file(lv))
             out.setdefault(key, []).append("$%s$" % D.irrep_id(lv["irrep_id"]))
     clauses = []
-    for (top, held, in_file), ids in out.items():
+    for (top, held, filed), ids in out.items():
         clauses.append(r"the states of %s %s at $v = %d$ (%s $v \le %d$)" % (
             "the levels" if len(ids) > 1 else "the level", L.listed(ids), top,
-            ("their files hold" if len(ids) > 1 else "its file holds") if in_file
+            ("their files hold" if len(ids) > 1 else "its file holds") if filed
             else "the record holds", held))
     return clauses
 
@@ -745,12 +751,12 @@ def section_term_states(D):
           r"copy index $\mult$ (as in CONVENTIONS.pdf, section 19) and the partner index $\intx$. "
           r"The vector is $\mathrm{tot}^{-1/2}\sum e\,\sdet{\dots}$, where "
           r"$\mathrm{tot} = \sum |e|^2$, and lowering the spin gives the other components. The "
-          r"table gives %s, and the record%s holds every $n$." % (
+          r"table gives %s, and the record%s every $n$." % (
               r"$n \le N$" if all(terms_set(lv["dim"]) == lv["dim"] for lv in lvs) else
               r"$n \le N$ for the levels of dimension $N \le 3$ and $n \le %d$ for the others"
               % TERMS_SET_DEFAULT,
               # the states of a level kept apart (I, Ih: G and H) are in its file
-              " and the files" if any("bases_location" in lv for lv in lvs) else ""))
+              " and the files hold" if any(in_file(lv) for lv in lvs) else " holds"))
     rows = []
     for lv in lvs:
         if len(lvs) > 1:

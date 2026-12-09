@@ -45,7 +45,7 @@ V_MAX = 12                     # the tables: v, l <= 12
 SO3_J = (1, 2, 3)              # the levels of SO(3) and O(3) in the tables
 SHELLS = (1, 2, 3)             # the atomic terms of p, d, f
 OVERTONE_STATES = {1: 4, 2: 4}  # J: v_max of the highest-weight overtone states
-AXIAL_V_MAX = 6                # the axial overtone states, by the rule, are given for v <= 6
+AXIAL_V_MAX = 12               # the axial overtone states, by the rule, are given for v <= 12
 FILE_SHELLS = (3,)             # the shells whose term states are a file: f
 SHELL_TAG = "point-group-atlas/shell-states/1"
 SHELL_LETTER = {1: "p", 2: "d", 3: "f"}

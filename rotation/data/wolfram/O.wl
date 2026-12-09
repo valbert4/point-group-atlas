@@ -8099,6 +8099,7 @@ o3t = <|
   "subduction_unitary" -> <|
     "levels" -> {
       <|
+        "bases_location" -> "data/subduction_unitary/O/E.json.gz",
         "chain" -> <|
           "image" -> "C_3v",
           "kind" -> "U(2) > O(2) > image",
@@ -8537,6 +8538,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/O/T1.json.gz",
         "chain" -> <|
           "image" -> <|
             "conjugator" -> {{1, 0, 0}, {0, 1, 0}, {0, 0, 1}},
@@ -10132,6 +10134,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/O/T2.json.gz",
         "chain" -> <|
           "image" -> <|
             "conjugator" -> {{1, 0, 0}, {0, 1, 0}, {0, 0, 1}},

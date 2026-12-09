@@ -13208,6 +13208,7 @@ o3t = {
     'subduction_unitary': {
         'levels': [
             {
+                'bases_location': 'data/subduction_unitary/D12/E1.json.gz',
                 'chain': {
                     'image': 'C_12v',
                     'kind': 'U(2) > O(2) > image',
@@ -13627,6 +13628,7 @@ o3t = {
                 ]
             },
             {
+                'bases_location': 'data/subduction_unitary/D12/E2.json.gz',
                 'chain': {
                     'image': 'C_6v',
                     'kind': 'U(2) > O(2) > image',
@@ -14072,6 +14074,7 @@ o3t = {
                 ]
             },
             {
+                'bases_location': 'data/subduction_unitary/D12/E3.json.gz',
                 'chain': {
                     'image': 'C_4v',
                     'kind': 'U(2) > O(2) > image',
@@ -14600,6 +14603,7 @@ o3t = {
                 ]
             },
             {
+                'bases_location': 'data/subduction_unitary/D12/E4.json.gz',
                 'chain': {
                     'image': 'C_3v',
                     'kind': 'U(2) > O(2) > image',
@@ -15045,6 +15049,7 @@ o3t = {
                 ]
             },
             {
+                'bases_location': 'data/subduction_unitary/D12/E5.json.gz',
                 'chain': {
                     'image': 'C_12v',
                     'kind': 'U(2) > O(2) > image',

@@ -24120,6 +24120,7 @@ o3t = {
     'subduction_unitary': {
         'levels': [
             {
+                'bases_location': 'data/subduction_unitary/D11h/E1p.json.gz',
                 'chain': {
                     'image': 'C_11v',
                     'kind': 'U(2) > O(2) > image',
@@ -25020,6 +25021,7 @@ o3t = {
                 ]
             },
             {
+                'bases_location': 'data/subduction_unitary/D11h/E2p.json.gz',
                 'chain': {
                     'image': 'C_11v',
                     'kind': 'U(2) > O(2) > image',
@@ -25920,6 +25922,7 @@ o3t = {
                 ]
             },
             {
+                'bases_location': 'data/subduction_unitary/D11h/E3p.json.gz',
                 'chain': {
                     'image': 'C_11v',
                     'kind': 'U(2) > O(2) > image',
@@ -26820,6 +26823,7 @@ o3t = {
                 ]
             },
             {
+                'bases_location': 'data/subduction_unitary/D11h/E4p.json.gz',
                 'chain': {
                     'image': 'C_11v',
                     'kind': 'U(2) > O(2) > image',
@@ -27720,6 +27724,7 @@ o3t = {
                 ]
             },
             {
+                'bases_location': 'data/subduction_unitary/D11h/E5p.json.gz',
                 'chain': {
                     'image': 'C_11v',
                     'kind': 'U(2) > O(2) > image',
@@ -28620,6 +28625,7 @@ o3t = {
                 ]
             },
             {
+                'bases_location': 'data/subduction_unitary/D11h/E1pp.json.gz',
                 'chain': {
                     'image': 'C_22v',
                     'kind': 'U(2) > O(2) > image',
@@ -29560,6 +29566,7 @@ o3t = {
                 ]
             },
             {
+                'bases_location': 'data/subduction_unitary/D11h/E2pp.json.gz',
                 'chain': {
                     'image': 'C_22v',
                     'kind': 'U(2) > O(2) > image',
@@ -30500,6 +30507,7 @@ o3t = {
                 ]
             },
             {
+                'bases_location': 'data/subduction_unitary/D11h/E3pp.json.gz',
                 'chain': {
                     'image': 'C_22v',
                     'kind': 'U(2) > O(2) > image',
@@ -31440,6 +31448,7 @@ o3t = {
                 ]
             },
             {
+                'bases_location': 'data/subduction_unitary/D11h/E4pp.json.gz',
                 'chain': {
                     'image': 'C_22v',
                     'kind': 'U(2) > O(2) > image',
@@ -32380,6 +32389,7 @@ o3t = {
                 ]
             },
             {
+                'bases_location': 'data/subduction_unitary/D11h/E5pp.json.gz',
                 'chain': {
                     'image': 'C_22v',
                     'kind': 'U(2) > O(2) > image',

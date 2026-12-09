@@ -5466,6 +5466,7 @@ o3t = {
     'subduction_unitary': {
         'levels': [
             {
+                'bases_location': 'data/subduction_unitary/T/T.json.gz',
                 'chain': {
                     'image': {
                         'conjugator': [

@@ -32952,6 +32952,7 @@ o3t = <|
   "subduction_unitary" -> <|
     "levels" -> {
       <|
+        "bases_location" -> "data/subduction_unitary/D12d/E1.json.gz",
         "chain" -> <|
           "image" -> "C_24v",
           "kind" -> "U(2) > O(2) > image",
@@ -33928,6 +33929,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/D12d/E2.json.gz",
         "chain" -> <|
           "image" -> "C_12v",
           "kind" -> "U(2) > O(2) > image",
@@ -34891,6 +34893,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/D12d/E3.json.gz",
         "chain" -> <|
           "image" -> "C_8v",
           "kind" -> "U(2) > O(2) > image",
@@ -35853,6 +35856,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/D12d/E4.json.gz",
         "chain" -> <|
           "image" -> "C_6v",
           "kind" -> "U(2) > O(2) > image",
@@ -36836,6 +36840,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/D12d/E5.json.gz",
         "chain" -> <|
           "image" -> "C_24v",
           "kind" -> "U(2) > O(2) > image",
@@ -37818,6 +37823,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/D12d/E6.json.gz",
         "chain" -> <|
           "image" -> "C_4v",
           "kind" -> "U(2) > O(2) > image",
@@ -38872,6 +38878,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/D12d/E7.json.gz",
         "chain" -> <|
           "image" -> "C_24v",
           "kind" -> "U(2) > O(2) > image",
@@ -39854,6 +39861,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/D12d/E8.json.gz",
         "chain" -> <|
           "image" -> "C_3v",
           "kind" -> "U(2) > O(2) > image",
@@ -40837,6 +40845,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/D12d/E9.json.gz",
         "chain" -> <|
           "image" -> "C_8v",
           "kind" -> "U(2) > O(2) > image",
@@ -41799,6 +41808,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/D12d/E10.json.gz",
         "chain" -> <|
           "image" -> "C_12v",
           "kind" -> "U(2) > O(2) > image",
@@ -42758,6 +42768,7 @@ o3t = <|
         }
       |>,
       <|
+        "bases_location" -> "data/subduction_unitary/D12d/E11.json.gz",
         "chain" -> <|
           "image" -> "C_24v",
           "kind" -> "U(2) > O(2) > image",
