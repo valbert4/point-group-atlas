@@ -9404,10 +9404,10 @@
   "level_couplings": {
     "condition_grammar": [
       "always",
-      "J even",
-      "J odd",
-      "J < 2n",
-      "J >= 2n"
+      "l even",
+      "l odd",
+      "l < 2n",
+      "l >= 2n"
     ],
     "families": [
       {
@@ -9421,11 +9421,11 @@
           ],
           "polar": [
             {
-              "condition": "J even",
+              "condition": "l even",
               "count": 1
             },
             {
-              "condition": "J odd",
+              "condition": "l odd",
               "count": 0
             }
           ]
@@ -9442,11 +9442,11 @@
           ],
           "polar": [
             {
-              "condition": "J even",
+              "condition": "l even",
               "count": 1
             },
             {
-              "condition": "J odd",
+              "condition": "l odd",
               "count": 0
             }
           ]
@@ -9459,29 +9459,29 @@
         "rules": {
           "axial": [
             {
-              "condition": "J even",
+              "condition": "l even",
               "count": 0
             },
             {
-              "condition": "J odd, J < 2n",
+              "condition": "l odd, l < 2n",
               "count": 1
             },
             {
-              "condition": "J odd, J >= 2n",
+              "condition": "l odd, l >= 2n",
               "count": 2
             }
           ],
           "polar": [
             {
-              "condition": "J even, J < 2n",
+              "condition": "l even, l < 2n",
               "count": 1
             },
             {
-              "condition": "J even, J >= 2n",
+              "condition": "l even, l >= 2n",
               "count": 2
             },
             {
-              "condition": "J odd",
+              "condition": "l odd",
               "count": 0
             }
           ]
@@ -9498,11 +9498,11 @@
           ],
           "polar": [
             {
-              "condition": "J even",
+              "condition": "l even",
               "count": 1
             },
             {
-              "condition": "J odd",
+              "condition": "l odd",
               "count": 0
             }
           ]
@@ -9519,11 +9519,11 @@
           ],
           "polar": [
             {
-              "condition": "J even",
+              "condition": "l even",
               "count": 1
             },
             {
-              "condition": "J odd",
+              "condition": "l odd",
               "count": 0
             }
           ]
@@ -9536,29 +9536,29 @@
         "rules": {
           "axial": [
             {
-              "condition": "J even",
+              "condition": "l even",
               "count": 0
             },
             {
-              "condition": "J odd, J < 2n",
+              "condition": "l odd, l < 2n",
               "count": 1
             },
             {
-              "condition": "J odd, J >= 2n",
+              "condition": "l odd, l >= 2n",
               "count": 2
             }
           ],
           "polar": [
             {
-              "condition": "J even, J < 2n",
+              "condition": "l even, l < 2n",
               "count": 1
             },
             {
-              "condition": "J even, J >= 2n",
+              "condition": "l even, l >= 2n",
               "count": 2
             },
             {
-              "condition": "J odd",
+              "condition": "l odd",
               "count": 0
             }
           ]
@@ -10634,7 +10634,7 @@
     ],
     "symbols": {
       "index": "n",
-      "rank": "J"
+      "rank": "l"
     }
   },
   "orbifold": {

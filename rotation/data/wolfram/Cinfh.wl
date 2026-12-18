@@ -3264,18 +3264,18 @@ o3t = <|
     }
   |>,
   "level_couplings" -> <|
-    "condition_grammar" -> {"always", "J even", "J odd", "J < 2n", "J >= 2n"},
+    "condition_grammar" -> {"always", "l even", "l odd", "l < 2n", "l >= 2n"},
     "families" -> {
       <|
         "family" -> "Ag",
         "rules" -> <|
           "axial" -> {
-            <|"condition" -> "J even", "count" -> 0|>,
-            <|"condition" -> "J odd", "count" -> 1|>
+            <|"condition" -> "l even", "count" -> 0|>,
+            <|"condition" -> "l odd", "count" -> 1|>
           },
           "polar" -> {
-            <|"condition" -> "J even", "count" -> 1|>,
-            <|"condition" -> "J odd", "count" -> 0|>
+            <|"condition" -> "l even", "count" -> 1|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           }
         |>
       |>,
@@ -3285,12 +3285,12 @@ o3t = <|
         "index" -> "n",
         "rules" -> <|
           "axial" -> {
-            <|"condition" -> "J even", "count" -> 0|>,
-            <|"condition" -> "J odd", "count" -> 1|>
+            <|"condition" -> "l even", "count" -> 0|>,
+            <|"condition" -> "l odd", "count" -> 1|>
           },
           "polar" -> {
-            <|"condition" -> "J even", "count" -> 1|>,
-            <|"condition" -> "J odd", "count" -> 0|>
+            <|"condition" -> "l even", "count" -> 1|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           }
         |>
       |>,
@@ -3300,12 +3300,12 @@ o3t = <|
         "index" -> "n",
         "rules" -> <|
           "axial" -> {
-            <|"condition" -> "J even", "count" -> 0|>,
-            <|"condition" -> "J odd", "count" -> 1|>
+            <|"condition" -> "l even", "count" -> 0|>,
+            <|"condition" -> "l odd", "count" -> 1|>
           },
           "polar" -> {
-            <|"condition" -> "J even", "count" -> 1|>,
-            <|"condition" -> "J odd", "count" -> 0|>
+            <|"condition" -> "l even", "count" -> 1|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           }
         |>
       |>,
@@ -3313,12 +3313,12 @@ o3t = <|
         "family" -> "Au",
         "rules" -> <|
           "axial" -> {
-            <|"condition" -> "J even", "count" -> 0|>,
-            <|"condition" -> "J odd", "count" -> 1|>
+            <|"condition" -> "l even", "count" -> 0|>,
+            <|"condition" -> "l odd", "count" -> 1|>
           },
           "polar" -> {
-            <|"condition" -> "J even", "count" -> 1|>,
-            <|"condition" -> "J odd", "count" -> 0|>
+            <|"condition" -> "l even", "count" -> 1|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           }
         |>
       |>,
@@ -3328,12 +3328,12 @@ o3t = <|
         "index" -> "n",
         "rules" -> <|
           "axial" -> {
-            <|"condition" -> "J even", "count" -> 0|>,
-            <|"condition" -> "J odd", "count" -> 1|>
+            <|"condition" -> "l even", "count" -> 0|>,
+            <|"condition" -> "l odd", "count" -> 1|>
           },
           "polar" -> {
-            <|"condition" -> "J even", "count" -> 1|>,
-            <|"condition" -> "J odd", "count" -> 0|>
+            <|"condition" -> "l even", "count" -> 1|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           }
         |>
       |>,
@@ -3343,12 +3343,12 @@ o3t = <|
         "index" -> "n",
         "rules" -> <|
           "axial" -> {
-            <|"condition" -> "J even", "count" -> 0|>,
-            <|"condition" -> "J odd", "count" -> 1|>
+            <|"condition" -> "l even", "count" -> 0|>,
+            <|"condition" -> "l odd", "count" -> 1|>
           },
           "polar" -> {
-            <|"condition" -> "J even", "count" -> 1|>,
-            <|"condition" -> "J odd", "count" -> 0|>
+            <|"condition" -> "l even", "count" -> 1|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           }
         |>
       |>
@@ -3676,7 +3676,7 @@ o3t = <|
         |>
       |>
     },
-    "symbols" -> <|"index" -> "n", "rank" -> "J"|>
+    "symbols" -> <|"index" -> "n", "rank" -> "l"|>
   |>,
   "orbifold" -> <|"reason" -> "continuous-group", "value" -> Null|>,
   "orbit_space" -> <|

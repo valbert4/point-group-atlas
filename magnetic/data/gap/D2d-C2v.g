@@ -398,103 +398,103 @@ o3m := rec(
     ],
     ("multipoles") := [
       rec(
-        ("J") := 0,
         ("kind") := "electric",
+        ("l") := 0,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/g/table/0/A1"
       ),
       rec(
-        ("J") := 1,
         ("kind") := "electric",
+        ("l") := 1,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/u/table/1/A1"
       ),
       rec(
-        ("J") := 2,
         ("kind") := "electric",
+        ("l") := 2,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/g/table/2/A1"
       ),
       rec(
-        ("J") := 3,
         ("kind") := "electric",
+        ("l") := 3,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/u/table/3/A1"
       ),
       rec(
-        ("J") := 4,
         ("kind") := "electric",
+        ("l") := 4,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/g/table/4/A1"
       ),
       rec(
-        ("J") := 0,
         ("kind") := "electric-toroidal",
+        ("l") := 0,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/u/table/0/A1"
       ),
       rec(
-        ("J") := 1,
         ("kind") := "electric-toroidal",
+        ("l") := 1,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/g/table/1/A1"
       ),
       rec(
-        ("J") := 2,
         ("kind") := "electric-toroidal",
+        ("l") := 2,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/u/table/2/A1"
       ),
       rec(
-        ("J") := 3,
         ("kind") := "electric-toroidal",
+        ("l") := 3,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/g/table/3/A1"
       ),
       rec(
-        ("J") := 4,
         ("kind") := "electric-toroidal",
+        ("l") := 4,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/u/table/4/A1"
       ),
       rec(
-        ("J") := 0,
         ("kind") := "magnetic-toroidal",
+        ("l") := 0,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/g/table/0/B2"
       ),
       rec(
-        ("J") := 1,
         ("kind") := "magnetic-toroidal",
+        ("l") := 1,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/u/table/1/B2"
       ),
       rec(
-        ("J") := 2,
         ("kind") := "magnetic-toroidal",
+        ("l") := 2,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/g/table/2/B2"
       ),
       rec(
-        ("J") := 3,
         ("kind") := "magnetic-toroidal",
+        ("l") := 3,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/u/table/3/B2"
       ),
       rec(
-        ("J") := 4,
         ("kind") := "magnetic-toroidal",
+        ("l") := 4,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/g/table/4/B2"
       ),
       rec(
-        ("J") := 0,
         ("kind") := "magnetic",
+        ("l") := 0,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/u/table/0/B2"
       ),
       rec(
-        ("J") := 1,
         ("kind") := "magnetic",
+        ("l") := 1,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/g/table/1/B2"
       ),
       rec(
-        ("J") := 2,
         ("kind") := "magnetic",
+        ("l") := 2,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/u/table/2/B2"
       ),
       rec(
-        ("J") := 3,
         ("kind") := "magnetic",
+        ("l") := 3,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/g/table/3/B2"
       ),
       rec(
-        ("J") := 4,
         ("kind") := "magnetic",
+        ("l") := 4,
         ("multiplicity") := "rotation/D2d#/subduction_o3/parities/u/table/4/B2"
       )
     ],

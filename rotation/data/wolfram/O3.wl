@@ -142506,7 +142506,7 @@ o3t = <|
     }
   |>,
   "level_couplings" -> <|
-    "condition_grammar" -> {"always", "K even", "K odd", "K <= 2J", "K > 2J"},
+    "condition_grammar" -> {"always", "l even", "l odd", "l <= 2J", "l > 2J"},
     "families" -> {
       <|
         "family" -> "Dg",
@@ -142514,14 +142514,14 @@ o3t = <|
         "index" -> "J",
         "rules" -> <|
           "axial" -> {
-            <|"condition" -> "K even", "count" -> 0|>,
-            <|"condition" -> "K odd, K <= 2J", "count" -> 1|>,
-            <|"condition" -> "K odd, K > 2J", "count" -> 0|>
+            <|"condition" -> "l even", "count" -> 0|>,
+            <|"condition" -> "l odd, l <= 2J", "count" -> 1|>,
+            <|"condition" -> "l odd, l > 2J", "count" -> 0|>
           },
           "polar" -> {
-            <|"condition" -> "K even, K <= 2J", "count" -> 1|>,
-            <|"condition" -> "K even, K > 2J", "count" -> 0|>,
-            <|"condition" -> "K odd", "count" -> 0|>
+            <|"condition" -> "l even, l <= 2J", "count" -> 1|>,
+            <|"condition" -> "l even, l > 2J", "count" -> 0|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           }
         |>
       |>,
@@ -142531,14 +142531,14 @@ o3t = <|
         "index" -> "J",
         "rules" -> <|
           "axial" -> {
-            <|"condition" -> "K even", "count" -> 0|>,
-            <|"condition" -> "K odd, K <= 2J", "count" -> 1|>,
-            <|"condition" -> "K odd, K > 2J", "count" -> 0|>
+            <|"condition" -> "l even", "count" -> 0|>,
+            <|"condition" -> "l odd, l <= 2J", "count" -> 1|>,
+            <|"condition" -> "l odd, l > 2J", "count" -> 0|>
           },
           "polar" -> {
-            <|"condition" -> "K even, K <= 2J", "count" -> 1|>,
-            <|"condition" -> "K even, K > 2J", "count" -> 0|>,
-            <|"condition" -> "K odd", "count" -> 0|>
+            <|"condition" -> "l even, l <= 2J", "count" -> 1|>,
+            <|"condition" -> "l even, l > 2J", "count" -> 0|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           }
         |>
       |>
@@ -142818,7 +142818,7 @@ o3t = <|
         |>
       |>
     },
-    "symbols" -> <|"index" -> "J", "rank" -> "K"|>
+    "symbols" -> <|"index" -> "J", "rank" -> "l"|>
   |>,
   "orbifold" -> <|"reason" -> "continuous-group", "value" -> Null|>,
   "orbit_space" -> <|

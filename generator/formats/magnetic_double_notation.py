@@ -141,6 +141,8 @@ MEANING = {
                            r"$\grp{D_{3d}}(\grp{S_{6}})\secondclass$",
     "matrix.element.pin": r"the $2\times2$ matrix of the element of index $k$ of a section, the transpose of the "
                           r"$\grp{SU(2)}$ part of its label, so that $M(k)\,M(k') = (-1)^{tu}\,M(kk')$",
+    # the rank l in this catalogue's documents, whose section Couplings of a level alone writes it
+    "index.coupling.rank": r"the rank of a quantity in the couplings of a level",
 }
 # The patterns that this catalogue shows in the index in place of a record's own: the mark b after a magnetic group, as
 # section 40.3 names the section records.
@@ -190,7 +192,10 @@ NARROWED = {"matrix.corep.unitary": tuple("conventions|conv:%d|" % n for n in ra
     "function.hilbert": ("*|invariants|", "conventions|conv:45|"),
     "local.ket.X": ("*|invariants|", "conventions|conv:45|"),
     # the matrix W of time reversal of section 33.1, which section 44.1 reads for spinors
-    "local.splitting.reversal": ("conventions|conv:44|",)}
+    "local.splitting.reversal": ("conventions|conv:44|",),
+    # the rank l of a quantity in the documents' section Couplings of a level alone: this catalogue's conventions name
+    # the rank in words, and its documents have no section Multipoles
+    "index.coupling.rank": ("*|level_couplings|",)}
 
 
 def _widened(r):
@@ -222,6 +227,7 @@ DROP_UNUSED = (
     'vector.moment', 'operator.coupling', 'operator.quantity.component', 'index.coupling.coefficient',
     'index.coupling.value', 'local.coupling.operator', 'local.coupling.partners', 'local.coupling.rank',
     'operator.real', 'operator.imaginary', 'index.partner.summed', 'matrix.operator', 'matrix.rotation',
+    'index.coupling.component',
     # the symbols of the bases and the copy rule of magnetic type III that only volume III's conventions write
     'operator.diagonal', 'vector.basis.symmetry', 'local.coupling.bar',
     # the polynomials in two vectors and the parity of J of the residues of m, which the sections' documents name by

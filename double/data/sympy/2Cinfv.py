@@ -535,15 +535,15 @@ o3d = {
         'rule': 'Lambda^n of the spinor level L, n = 0, ..., dim L: chi = e_n(g), n e_n = sum_{k=1}^{n} (-1)^(k-1) e_(n-k) chi_L(g^k); Lambda^(d-n)(L) = Lambda^n(L) (x) Lambda^d(L)'
     },
     'level_couplings': {
-        'condition_grammar': ['always', 'J even', 'J odd', 'J < 2n', 'J >= 2n'],
+        'condition_grammar': ['always', 'l even', 'l odd', 'l < 2n', 'l >= 2n'],
         'families': [
             {
                 'family': 'Eh',
                 'from': '1/2',
                 'index': 'n',
                 'rules': {
-                    'axial': [{'condition': 'J < 2n', 'count': 1}, {'condition': 'J >= 2n', 'count': 2}],
-                    'polar': [{'condition': 'J < 2n', 'count': 1}, {'condition': 'J >= 2n', 'count': 2}]
+                    'axial': [{'condition': 'l < 2n', 'count': 1}, {'condition': 'l >= 2n', 'count': 2}],
+                    'polar': [{'condition': 'l < 2n', 'count': 1}, {'condition': 'l >= 2n', 'count': 2}]
                 }
             }
         ],
@@ -702,7 +702,7 @@ o3d = {
                 }
             }
         ],
-        'symbols': {'index': 'n', 'rank': 'J'}
+        'symbols': {'index': 'n', 'rank': 'l'}
     },
     'orbit_space': 'rotation/Cinfv#/orbit_space',
     'schema': 'point-group-atlas/double/group-continuous/1',

@@ -3314,18 +3314,18 @@ o3t := rec(
     ]
   ),
   ("level_couplings") := rec(
-    ("condition_grammar") := [ "always", "J even", "J odd", "J < 2n", "J >= 2n" ],
+    ("condition_grammar") := [ "always", "l even", "l odd", "l < 2n", "l >= 2n" ],
     ("families") := [
       rec(
         ("family") := "Ag",
         ("rules") := rec(
           ("axial") := [
-            rec( ("condition") := "J even", ("count") := 0 ),
-            rec( ("condition") := "J odd", ("count") := 1 )
+            rec( ("condition") := "l even", ("count") := 0 ),
+            rec( ("condition") := "l odd", ("count") := 1 )
           ],
           ("polar") := [
-            rec( ("condition") := "J even", ("count") := 1 ),
-            rec( ("condition") := "J odd", ("count") := 0 )
+            rec( ("condition") := "l even", ("count") := 1 ),
+            rec( ("condition") := "l odd", ("count") := 0 )
           ]
         )
       ),
@@ -3335,12 +3335,12 @@ o3t := rec(
         ("index") := "n",
         ("rules") := rec(
           ("axial") := [
-            rec( ("condition") := "J even", ("count") := 0 ),
-            rec( ("condition") := "J odd", ("count") := 1 )
+            rec( ("condition") := "l even", ("count") := 0 ),
+            rec( ("condition") := "l odd", ("count") := 1 )
           ],
           ("polar") := [
-            rec( ("condition") := "J even", ("count") := 1 ),
-            rec( ("condition") := "J odd", ("count") := 0 )
+            rec( ("condition") := "l even", ("count") := 1 ),
+            rec( ("condition") := "l odd", ("count") := 0 )
           ]
         )
       ),
@@ -3350,12 +3350,12 @@ o3t := rec(
         ("index") := "n",
         ("rules") := rec(
           ("axial") := [
-            rec( ("condition") := "J even", ("count") := 0 ),
-            rec( ("condition") := "J odd", ("count") := 1 )
+            rec( ("condition") := "l even", ("count") := 0 ),
+            rec( ("condition") := "l odd", ("count") := 1 )
           ],
           ("polar") := [
-            rec( ("condition") := "J even", ("count") := 1 ),
-            rec( ("condition") := "J odd", ("count") := 0 )
+            rec( ("condition") := "l even", ("count") := 1 ),
+            rec( ("condition") := "l odd", ("count") := 0 )
           ]
         )
       ),
@@ -3363,12 +3363,12 @@ o3t := rec(
         ("family") := "Au",
         ("rules") := rec(
           ("axial") := [
-            rec( ("condition") := "J even", ("count") := 0 ),
-            rec( ("condition") := "J odd", ("count") := 1 )
+            rec( ("condition") := "l even", ("count") := 0 ),
+            rec( ("condition") := "l odd", ("count") := 1 )
           ],
           ("polar") := [
-            rec( ("condition") := "J even", ("count") := 1 ),
-            rec( ("condition") := "J odd", ("count") := 0 )
+            rec( ("condition") := "l even", ("count") := 1 ),
+            rec( ("condition") := "l odd", ("count") := 0 )
           ]
         )
       ),
@@ -3378,12 +3378,12 @@ o3t := rec(
         ("index") := "n",
         ("rules") := rec(
           ("axial") := [
-            rec( ("condition") := "J even", ("count") := 0 ),
-            rec( ("condition") := "J odd", ("count") := 1 )
+            rec( ("condition") := "l even", ("count") := 0 ),
+            rec( ("condition") := "l odd", ("count") := 1 )
           ],
           ("polar") := [
-            rec( ("condition") := "J even", ("count") := 1 ),
-            rec( ("condition") := "J odd", ("count") := 0 )
+            rec( ("condition") := "l even", ("count") := 1 ),
+            rec( ("condition") := "l odd", ("count") := 0 )
           ]
         )
       ),
@@ -3393,12 +3393,12 @@ o3t := rec(
         ("index") := "n",
         ("rules") := rec(
           ("axial") := [
-            rec( ("condition") := "J even", ("count") := 0 ),
-            rec( ("condition") := "J odd", ("count") := 1 )
+            rec( ("condition") := "l even", ("count") := 0 ),
+            rec( ("condition") := "l odd", ("count") := 1 )
           ],
           ("polar") := [
-            rec( ("condition") := "J even", ("count") := 1 ),
-            rec( ("condition") := "J odd", ("count") := 0 )
+            rec( ("condition") := "l even", ("count") := 1 ),
+            rec( ("condition") := "l odd", ("count") := 0 )
           ]
         )
       )
@@ -3726,7 +3726,7 @@ o3t := rec(
         )
       )
     ],
-    ("symbols") := rec( ("index") := "n", ("rank") := "J" )
+    ("symbols") := rec( ("index") := "n", ("rank") := "l" )
   ),
   ("orbifold") := rec( ("reason") := "continuous-group", ("value") := fail ),
   ("orbit_space") := rec(

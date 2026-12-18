@@ -466,7 +466,7 @@ o3md := rec(
     ("vector_pairs") := "magnetic/Cinfv-Cinf#/invariants/vector_pairs"
   ),
   ("level_couplings") := rec(
-    ("condition_grammar") := [ "always", "J even", "J odd", "J < 2n", "J >= 2n" ],
+    ("condition_grammar") := [ "always", "l even", "l odd", "l < 2n", "l >= 2n" ],
     ("families") := [
       rec(
         ("case") := "a",
@@ -786,7 +786,7 @@ o3md := rec(
         )
       )
     ],
-    ("symbols") := rec( ("index") := "n", ("rank") := "J" )
+    ("symbols") := rec( ("index") := "n", ("rank") := "l" )
   ),
   ("level_operators") := [],
   ("representative") := rec( ("component") := "sv", ("turn") := [ 0, 1 ] ),

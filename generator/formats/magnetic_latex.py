@@ -40,6 +40,7 @@ from . import latex as L
 from . import bw_bases as BB
 from . import corep_rings as CR
 from . import representations as R
+from . import couplings as CP
 from . import vector_pairs as VP
 from .double_latex import follow, record_of, target
 from .subgroups import type_rank
@@ -1119,20 +1120,20 @@ def section_time_odd(D):
 
 
 def section_multipoles(D):
-    """The multipoles of rank J <= 4 of each kind that M allows, by their multiplicities in the
-    subduction of G (CONVENTIONS.md section 35.1)."""
+    """The multipoles of rank l <= 4 of each kind that M allows, by their multiplicities in the
+    subduction of G (CONVENTIONS.md section 35.1), the rank written \\ell."""
     mp = D.stored["invariants"]["multipoles"]
     kinds = [(k, w) for k, w in MULTIPOLES if any(m["kind"] == k for m in mp)]
     D.section("Multipoles", "section 35.1")
-    D.w(D.define("index.J") + r"A row is a rank $J$. "
+    D.w(D.define("index.coupling.rank") + r"A row is a rank $\ell$. "
         + D.define(*("head.multipole." + k.replace("-", ".") for k, _ in kinds))
         + r"A row gives the number of independent multipoles of each kind that $%s$ allows. It "
-          r"is the multiplicity in $\irrJp{J}{p}$ of the trivial irrep of $%s$%s (%s)."
+          r"is the multiplicity in $\irrJp{\ell}{p}$ of the trivial irrep of $%s$%s (%s)."
           % (D.sym, D.Gsym, "" if D.grey else r" for the electric kinds and of $\chi$ for the "
              r"magnetic kinds", rotation_section(D.G, r"Subduction from $\grp{O(3)}$")))
-    value = {(m["kind"], m["J"]): follow(m["multiplicity"]) for m in mp}
-    head = ["$J$"] + [w for _, w in kinds]
-    rows = [["%d" % J] + ["%d" % value[(k, J)] for k, _ in kinds] for J in range(5)]
+    value = {(m["kind"], m["l"]): follow(m["multiplicity"]) for m in mp}
+    head = [r"$\ell$"] + [w for _, w in kinds]
+    rows = [["%d" % l] + ["%d" % value[(k, l)] for k, _ in kinds] for l in range(5)]
     D.w(r"{\small\begin{longtable}{@{}r%s@{}}\toprule" % ("r" * len(kinds)))
     D.w(" & ".join(head) + r"\\\midrule\endhead")
     for r in rows:
@@ -1144,18 +1145,24 @@ def section_multipoles(D):
 def spin_sentence(D, kinds):
     """The sentence on the operators on a spin, after the table of the multipoles."""
     if any(k == "magnetic" for k, _ in kinds):
-        return (r"The electric entries at even $J$ and the magnetic entries at odd $J$ count the "
+        return (r"The electric entries at even $\ell$ and the magnetic entries at odd $\ell$ count the "
                 r"operators on a spin that $%s$ allows (CONVENTIONS.pdf, section 35.1)." % D.sym)
-    return (r"The electric entries at even $J$ count the operators on a spin that $%s$ allows "
+    return (r"The electric entries at even $\ell$ count the operators on a spin that $%s$ allows "
             r"(CONVENTIONS.pdf, section 35.1)." % D.sym)
 
 
 # ---------------------------------------------------------------- Tensors: the couplings of a level
 # The kinds of section 35.1 as the table of the couplings of a level heads them.
 COUPLING_KINDS = (("electric", "E"), ("electric-toroidal", "ET"), ("magnetic-toroidal", "MT"), ("magnetic", "M"))
-COUPLINGS_SPEC = "lrllllrrlrr"
+COUPLINGS_SPEC = "lrlllllrrlrr"
 # A table of couplings whose estimated width comes within this many points of the text width is set in two blocks.
 COUPLINGS_SLACK = 12
+# The blocks of columns of a table set in two (CP.blocks): the counts and k.p, then the other numbers, each with the
+# level; or k.p in the second block when the first would not fit.  The column k.p reads the series of a polar vector
+# odd under time reversal, a wave vector (section 35.2).
+COUPLINGS_BLOCKS = ([0, 1, 2, 3, 4, 5, 6], [0, 7, 8, 9, 10, 11])
+COUPLINGS_BLOCKS_KP_SECOND = ([0, 1, 2, 3, 4, 5], [0, 6, 7, 8, 9, 10, 11])
+KP_SERIES = "polar_odd"
 
 
 def couplings_splits(splits):
@@ -1165,22 +1172,25 @@ def couplings_splits(splits):
     return "~".join(out) if out else "---"
 
 
-def couplings_rows(entries, label):
+def couplings_rows(entries, label, series):
     """The rows of the table of the couplings of a level (CONVENTIONS.md section 35.2): the level and its dimension,
-    the counts of the four kinds at the ranks 0 to 4, the two g numbers, the first-order splitters and the first
-    ranks at which a quantity even and one odd under time reversal split the level."""
+    the counts of the four kinds at the ranks 0 to 4, the coefficients of degrees 0 to 4 of its series in a polar
+    vector odd under time reversal (`series`, the entries of vector_series by level and index), the two g numbers,
+    the first-order splitters and the first ranks at which a quantity even and one odd under time reversal split the
+    level."""
     rows = []
     for e in entries:
         p = e["properties"]
         first = p["first_rank_splitting"]
         rows.append([label(e), "%d" % e["dimension"]]
                     + ["~".join("%d" % c for c in e["rows"][k]["count"]) for k, _ in COUPLING_KINDS]
+                    + [CP.kp_cell(series[(e["level"], e.get("index"))], KP_SERIES)]
                     + ["%d" % p["operator_span"], "%d" % p["g_matrix_rank"], couplings_splits(p["splits_first_order"])]
                     + ["%d" % first[x] if x in first else "---" for x in ("even", "odd")])
     return rows
 
 
-COUPLINGS_HEAD = (["level", "$d$"] + [w for _, w in COUPLING_KINDS]
+COUPLINGS_HEAD = (["level", "$d$"] + [w for _, w in COUPLING_KINDS] + [CP.KP]
                   + [r"\mbox{$\mathnormal{g}$ span}", r"\mbox{$\mathnormal{g}$ rank}", "splits", "even", "odd"])
 
 
@@ -1194,7 +1204,9 @@ COUPLINGS_DIGIT, COUPLINGS_UPPER, COUPLINGS_LOWER = 4.5, 7.5, 4.6
 def couplings_cell_width(cell):
     """The estimated width (pt) of a cell of the table of couplings: a level by label_width, a number, a list of
     counts or of splitters, or a head by its characters, the g of the heads g span and g rank (each in an \\mbox,
-    which keeps it on one line on the site) as a letter."""
+    which keeps it on one line on the site) as a letter, the head k.p by its width in volume I (CP.KP_WIDTH)."""
+    if cell == CP.KP:
+        return CP.KP_WIDTH
     cell = re.sub(r"\\mbox\{(.*)\}\Z", r"\1", cell).replace(r"$\mathnormal{g}$", "g")
     if "$" in cell:
         return label_width(cell)
@@ -1211,12 +1223,10 @@ def couplings_width(rows, cols, tabcolsep):
 
 def couplings_table(D, rows):
     """The table of the couplings of the levels: at its width when its estimate stays COUPLINGS_SLACK within the text
-    width, and otherwise in two blocks of columns, the counts first, each with the column of the levels."""
-    allcols = list(range(len(COUPLINGS_HEAD)))
-    if couplings_width(rows, allcols, 6.0) <= TEXT_WIDTH - COUPLINGS_SLACK:
-        parts = [allcols]
-    else:
-        parts = [[0, 1, 2, 3, 4, 5], [0, 6, 7, 8, 9, 10]]
+    width, and otherwise in two blocks of columns, the counts and k.p first, each with the column of the levels
+    (CP.blocks)."""
+    parts = CP.blocks(rows, COUPLINGS_BLOCKS, COUPLINGS_BLOCKS_KP_SECOND,
+                      lambda cols: couplings_width(rows, cols, 6.0) <= TEXT_WIDTH - COUPLINGS_SLACK)
     for cols in parts:
         D.w(r"{\small%s\begin{longtable}{@{}%s@{}}\toprule" % (snake_mark(6.0, couplings_width(rows, cols, 6.0)),
                                                                "".join(COUPLINGS_SPEC[j] for j in cols)))
@@ -1226,12 +1236,12 @@ def couplings_table(D, rows):
         D.w(r"\bottomrule\end{longtable}}")
 
 
-def couplings_lead(D, levels, restrictions, parent, corep="corepresentation", rows=None, rank="J"):
-    """The sentences before the table of the couplings of a level: what a row is, then the columns.  `levels` names
-    the corepresentations of dimension 2 or more that the table lists, or is None when every `corep` of the group has
-    dimension 1; a continuous group gives its sentence on the rows in `rows`, and in a spherical group the rank is K
-    (`rank`).  The g of g span, g rank and g-matrix stays with its word: a tie in an \\mbox, a no-break span on the
-    site, since a browser breaks a line after inline math even before a no-break space."""
+def couplings_lead(D, levels, restrictions, parent, corep="corepresentation", rows=None):
+    """The sentences before the table of the couplings of a level: what a row is, then the columns, the rank written
+    \\ell (section 35.2).  `levels` names the corepresentations of dimension 2 or more that the table lists, or is None when
+    every `corep` of the group has dimension 1; a continuous group gives its sentence on the rows in `rows`.  The g of
+    g span, g rank and g-matrix stays with its word: a tie in an \\mbox, a no-break span on the site, since a browser
+    breaks a line after inline math even before a no-break space."""
     if rows is None:
         spins = r"the restrictions of $%s$ and $%s$ of $%s$" % (restrictions[0], restrictions[1], parent)
         if levels:
@@ -1240,17 +1250,21 @@ def couplings_lead(D, levels, restrictions, parent, corep="corepresentation", ro
             rows = r"Every %s of $%s$ has dimension 1, so the rows are %s. " % (corep, D.sym, spins)
     return (D.define("head.coupling.level") + rows
             + D.define(*("head.coupling." + k.replace("-", ".") for k, _ in COUPLING_KINDS))
+            + D.define("index.coupling.rank")
             + r"A row gives the numbers of couplings of the level to a quantity of the electric (E), electric toroidal "
-              r"(ET), magnetic toroidal (MT) and magnetic (M) kinds at the ranks $%s = 0$ to 4. " % rank
-            + D.define("index.g.letter", "head.coupling.span", "head.coupling.rank")
-            + r"It also gives the operator span (\mbox{$\mathnormal{g}$~span}) and the \mbox{$\mathnormal{g}$-matrix} "
-              r"rank (\mbox{$\mathnormal{g}$~rank}) of its couplings of magnetic rank 1. "
+              r"(ET), magnetic toroidal (MT) and magnetic (M) kinds at the ranks $\ell = 0$ to 4. "
+            + CP.framing(D, "index.g.letter", "magnetic", "electric")
+            + CP.kp_note(D, odd=True)
+            + D.define("head.coupling.span", "head.coupling.rank")
+            + r"A row also gives the operator span (\mbox{$\mathnormal{g}$~span}) and the "
+              r"\mbox{$\mathnormal{g}$-matrix} rank (\mbox{$\mathnormal{g}$~rank}) of the level's couplings of "
+              r"magnetic rank 1. "
             + D.define("head.coupling.splits")
-            + r"The column splits lists the kinds and ranks $%s \le 2$ that split it in first order. " % rank
+            + r"The column splits lists the kinds and ranks $\ell \le 2$ that split the level in first order. "
             + D.define("head.coupling.parity")
             + r"The columns even and odd give the least rank at which a quantity even or odd under time reversal splits "
-              r"it (a dash for none up to rank 12). The record and its file of couplings hold every coupling and the "
-              r"series (\texttt{level\symbol{95}couplings}, \texttt{vector\symbol{95}series}).")
+              r"the level (a dash for none up to rank 12). The record and its file of couplings hold every coupling and "
+              r"the series (\texttt{level\symbol{95}couplings}, \texttt{vector\symbol{95}series}).")
 
 
 def section_level_couplings(D):
@@ -1273,7 +1287,7 @@ def section_level_couplings(D):
         return "$%s$" % D.corep_label(D.corep_by_irrep(e["level"]))
     lead = r"the corepresentations of section~\ref{s:irreps}" if big else None
     D.w(couplings_lead(D, lead, restrictions, r"\grp{O(3)1'}"))
-    couplings_table(D, couplings_rows(big + spins, label))
+    couplings_table(D, couplings_rows(big + spins, label, CP.series_by_level(D.stored)))
     if small:
         D.w(r"The %s %s of dimension 1 %s to a quantity only through the multipoles of section~\ref{s:multipoles}."
             % ("levels" if len(small) > 1 else "level", listed([label(e) for e in small]),

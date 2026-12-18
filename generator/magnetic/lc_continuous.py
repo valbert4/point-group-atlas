@@ -324,19 +324,18 @@ class Model:
 # ---------------------------------------------------------------- the rules for every index
 def symbols(model):
     """(index symbol, rank symbol) of a record's rules: the families' index (n in an axial group, J or j in a spherical
-    one) and the rank, J in an axial group and K in a spherical one, whose operators on D^(J) are the D^(K) (sections
-    37.4 and 49.4)."""
+    one) and the rank l of the quantity (sections 37.8 and 49.7), which the documents set as \\ell."""
     idx = sorted({model.symbol(e["family"]) for e in model.coreps if model.indexed(e["family"])})
     if len(idx) > 1:
         raise AssertionError("%s: the index symbols %s" % (model.stem, idx))
     i = idx[0] if idx else None
-    return i, ("K" if model.spherical else "J")
+    return i, "l"
 
 
 def atoms(model):
     """{name: test(n, l)} of the conditions of the rules (the grammar of section 37.8): the rank's parity and its
     bound by twice the index, strict below in an axial group (the weights 2n of the operators) and up to
-    twice the index in a spherical one (the ranks K <= 2J of the operators)."""
+    twice the index in a spherical one (the ranks l <= 2J of the operators)."""
     i, r = symbols(model)
     out = [("%s even" % r, lambda n, l: l % 2 == 0), ("%s odd" % r, lambda n, l: l % 2 == 1)]
     if i is not None:

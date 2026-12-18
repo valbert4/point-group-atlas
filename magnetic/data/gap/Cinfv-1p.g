@@ -415,16 +415,16 @@ o3m := rec(
     ],
     ("every_rank") := rec( ("electric") := "1", ("electric-toroidal") := "0" ),
     ("multipoles") := [
-      rec( ("J") := 0, ("kind") := "electric", ("multiplicity") := 1 ),
-      rec( ("J") := 1, ("kind") := "electric", ("multiplicity") := 1 ),
-      rec( ("J") := 2, ("kind") := "electric", ("multiplicity") := 1 ),
-      rec( ("J") := 3, ("kind") := "electric", ("multiplicity") := 1 ),
-      rec( ("J") := 4, ("kind") := "electric", ("multiplicity") := 1 ),
-      rec( ("J") := 0, ("kind") := "electric-toroidal", ("multiplicity") := 0 ),
-      rec( ("J") := 1, ("kind") := "electric-toroidal", ("multiplicity") := 0 ),
-      rec( ("J") := 2, ("kind") := "electric-toroidal", ("multiplicity") := 0 ),
-      rec( ("J") := 3, ("kind") := "electric-toroidal", ("multiplicity") := 0 ),
-      rec( ("J") := 4, ("kind") := "electric-toroidal", ("multiplicity") := 0 )
+      rec( ("kind") := "electric", ("l") := 0, ("multiplicity") := 1 ),
+      rec( ("kind") := "electric", ("l") := 1, ("multiplicity") := 1 ),
+      rec( ("kind") := "electric", ("l") := 2, ("multiplicity") := 1 ),
+      rec( ("kind") := "electric", ("l") := 3, ("multiplicity") := 1 ),
+      rec( ("kind") := "electric", ("l") := 4, ("multiplicity") := 1 ),
+      rec( ("kind") := "electric-toroidal", ("l") := 0, ("multiplicity") := 0 ),
+      rec( ("kind") := "electric-toroidal", ("l") := 1, ("multiplicity") := 0 ),
+      rec( ("kind") := "electric-toroidal", ("l") := 2, ("multiplicity") := 0 ),
+      rec( ("kind") := "electric-toroidal", ("l") := 3, ("multiplicity") := 0 ),
+      rec( ("kind") := "electric-toroidal", ("l") := 4, ("multiplicity") := 0 )
     ],
     ("rings") := rec(
       ("axial_even") := "rotation/Dinf#/invariants",
@@ -626,7 +626,7 @@ o3m := rec(
     ]
   ),
   ("level_couplings") := rec(
-    ("condition_grammar") := [ "always", "J even", "J odd", "J < 2n", "J >= 2n" ],
+    ("condition_grammar") := [ "always", "l even", "l odd", "l < 2n", "l >= 2n" ],
     ("families") := [
       rec(
         ("case") := "a",
@@ -658,12 +658,12 @@ o3m := rec(
         ("kramers") := true,
         ("rules") := rec(
           ("electric") := [
-            rec( ("condition") := "J < 2n", ("count") := 1 ),
-            rec( ("condition") := "J >= 2n", ("count") := 2 )
+            rec( ("condition") := "l < 2n", ("count") := 1 ),
+            rec( ("condition") := "l >= 2n", ("count") := 2 )
           ],
           ("electric-toroidal") := [
-            rec( ("condition") := "J < 2n", ("count") := 0 ),
-            rec( ("condition") := "J >= 2n", ("count") := 1 )
+            rec( ("condition") := "l < 2n", ("count") := 0 ),
+            rec( ("condition") := "l >= 2n", ("count") := 1 )
           ],
           ("magnetic") := [ rec( ("condition") := "always", ("count") := 1 ) ],
           ("magnetic-toroidal") := [ rec( ("condition") := "always", ("count") := 0 ) ]
@@ -956,7 +956,7 @@ o3m := rec(
         )
       )
     ],
-    ("symbols") := rec( ("index") := "n", ("rank") := "J" )
+    ("symbols") := rec( ("index") := "n", ("rank") := "l" )
   ),
   ("schema") := "point-group-atlas/magnetic/group-continuous/1",
   ("subduction_corepresentations") := rec(

@@ -298,7 +298,7 @@ def signs(M):
 
 
 def invariants(M, img):
-    """The rings of the four images, the multipoles of rank J <= 4 and the invariants in two
+    """The rings of the four images, the multipoles of rank l <= 4 and the invariants in two
     vectors of each pair of kinds (section 35.1)."""
     G = M.G
     rings = {k: (rot(s, "/invariants") if s else _null(OUTSIDE)) for k, s in img.items()}
@@ -309,7 +309,7 @@ def invariants(M, img):
         irrep = G.trivial if which == "trivial" else M.chi
         for l in range(5):
             parity = "g" if (l + shift) % 2 == 0 else "u"
-            poles.append({"kind": kind, "J": l, "multiplicity": rot(
+            poles.append({"kind": kind, "l": l, "multiplicity": rot(
                 G.stem, "/subduction_o3/parities/%s/table/%d/%s" % (parity, l, irrep))})
     return {"rings": rings, "multipoles": poles, "bases": rot(G.stem, "/subduction_basis"),
             "two_vectors": INV.block(M), "vector_pairs": INV.vector_pairs(M)}

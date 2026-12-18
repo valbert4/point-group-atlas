@@ -471,7 +471,7 @@ o3md = <|
     "vector_pairs" -> "magnetic/Dinfh-Dinf#/invariants/vector_pairs"
   |>,
   "level_couplings" -> <|
-    "condition_grammar" -> {"always", "J even", "J odd", "J < 2n", "J >= 2n"},
+    "condition_grammar" -> {"always", "l even", "l odd", "l < 2n", "l >= 2n"},
     "families" -> {
       <|
         "case" -> "a",
@@ -481,24 +481,24 @@ o3md = <|
         "kramers" -> True,
         "rules" -> <|
           "electric" -> {
-            <|"condition" -> "J even", "count" -> 1|>,
-            <|"condition" -> "J odd, J < 2n", "count" -> 1|>,
-            <|"condition" -> "J odd, J >= 2n", "count" -> 2|>
+            <|"condition" -> "l even", "count" -> 1|>,
+            <|"condition" -> "l odd, l < 2n", "count" -> 1|>,
+            <|"condition" -> "l odd, l >= 2n", "count" -> 2|>
           },
           "electric-toroidal" -> {
-            <|"condition" -> "J even, J < 2n", "count" -> 0|>,
-            <|"condition" -> "J even, J >= 2n", "count" -> 1|>,
-            <|"condition" -> "J odd", "count" -> 0|>
+            <|"condition" -> "l even, l < 2n", "count" -> 0|>,
+            <|"condition" -> "l even, l >= 2n", "count" -> 1|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           },
           "magnetic" -> {
-            <|"condition" -> "J even", "count" -> 1|>,
-            <|"condition" -> "J odd, J < 2n", "count" -> 1|>,
-            <|"condition" -> "J odd, J >= 2n", "count" -> 2|>
+            <|"condition" -> "l even", "count" -> 1|>,
+            <|"condition" -> "l odd, l < 2n", "count" -> 1|>,
+            <|"condition" -> "l odd, l >= 2n", "count" -> 2|>
           },
           "magnetic-toroidal" -> {
-            <|"condition" -> "J even, J < 2n", "count" -> 0|>,
-            <|"condition" -> "J even, J >= 2n", "count" -> 1|>,
-            <|"condition" -> "J odd", "count" -> 0|>
+            <|"condition" -> "l even, l < 2n", "count" -> 0|>,
+            <|"condition" -> "l even, l >= 2n", "count" -> 1|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           }
         |>
       |>
@@ -727,7 +727,7 @@ o3md = <|
         |>
       |>
     },
-    "symbols" -> <|"index" -> "n", "rank" -> "J"|>
+    "symbols" -> <|"index" -> "n", "rank" -> "l"|>
   |>,
   "level_operators" -> {
     <|

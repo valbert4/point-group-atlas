@@ -2816,7 +2816,7 @@ o3md = <|
     "vector_pairs" -> "magnetic/O3-1p#/invariants/vector_pairs"
   |>,
   "level_couplings" -> <|
-    "condition_grammar" -> {"always", "K even", "K odd", "K <= 2j", "K > 2j"},
+    "condition_grammar" -> {"always", "l even", "l odd", "l <= 2j", "l > 2j"},
     "families" -> {
       <|
         "case" -> "a",
@@ -2826,15 +2826,15 @@ o3md = <|
         "kramers" -> True,
         "rules" -> <|
           "electric" -> {
-            <|"condition" -> "K even, K <= 2j", "count" -> 1|>,
-            <|"condition" -> "K even, K > 2j", "count" -> 0|>,
-            <|"condition" -> "K odd", "count" -> 0|>
+            <|"condition" -> "l even, l <= 2j", "count" -> 1|>,
+            <|"condition" -> "l even, l > 2j", "count" -> 0|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           },
           "electric-toroidal" -> {<|"condition" -> "always", "count" -> 0|>},
           "magnetic" -> {
-            <|"condition" -> "K even", "count" -> 0|>,
-            <|"condition" -> "K odd, K <= 2j", "count" -> 1|>,
-            <|"condition" -> "K odd, K > 2j", "count" -> 0|>
+            <|"condition" -> "l even", "count" -> 0|>,
+            <|"condition" -> "l odd, l <= 2j", "count" -> 1|>,
+            <|"condition" -> "l odd, l > 2j", "count" -> 0|>
           },
           "magnetic-toroidal" -> {<|"condition" -> "always", "count" -> 0|>}
         |>
@@ -2847,15 +2847,15 @@ o3md = <|
         "kramers" -> True,
         "rules" -> <|
           "electric" -> {
-            <|"condition" -> "K even, K <= 2j", "count" -> 1|>,
-            <|"condition" -> "K even, K > 2j", "count" -> 0|>,
-            <|"condition" -> "K odd", "count" -> 0|>
+            <|"condition" -> "l even, l <= 2j", "count" -> 1|>,
+            <|"condition" -> "l even, l > 2j", "count" -> 0|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           },
           "electric-toroidal" -> {<|"condition" -> "always", "count" -> 0|>},
           "magnetic" -> {
-            <|"condition" -> "K even", "count" -> 0|>,
-            <|"condition" -> "K odd, K <= 2j", "count" -> 1|>,
-            <|"condition" -> "K odd, K > 2j", "count" -> 0|>
+            <|"condition" -> "l even", "count" -> 0|>,
+            <|"condition" -> "l odd, l <= 2j", "count" -> 1|>,
+            <|"condition" -> "l odd, l > 2j", "count" -> 0|>
           },
           "magnetic-toroidal" -> {<|"condition" -> "always", "count" -> 0|>}
         |>
@@ -3156,7 +3156,7 @@ o3md = <|
         |>
       |>
     },
-    "symbols" -> <|"index" -> "j", "rank" -> "K"|>
+    "symbols" -> <|"index" -> "j", "rank" -> "l"|>
   |>,
   "schema" -> "point-group-atlas/magnetic-double/group-continuous/1",
   "spin_orbitals" -> "double/Pinminus3#/spin_orbitals",

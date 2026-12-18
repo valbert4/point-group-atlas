@@ -2699,7 +2699,7 @@ o3md := rec(
     ("vector_pairs") := "magnetic/SO3-1p#/invariants/vector_pairs"
   ),
   ("level_couplings") := rec(
-    ("condition_grammar") := [ "always", "K even", "K odd", "K <= 2j", "K > 2j" ],
+    ("condition_grammar") := [ "always", "l even", "l odd", "l <= 2j", "l > 2j" ],
     ("families") := [
       rec(
         ("case") := "a",
@@ -2709,24 +2709,24 @@ o3md := rec(
         ("kramers") := true,
         ("rules") := rec(
           ("electric") := [
-            rec( ("condition") := "K even, K <= 2j", ("count") := 1 ),
-            rec( ("condition") := "K even, K > 2j", ("count") := 0 ),
-            rec( ("condition") := "K odd", ("count") := 0 )
+            rec( ("condition") := "l even, l <= 2j", ("count") := 1 ),
+            rec( ("condition") := "l even, l > 2j", ("count") := 0 ),
+            rec( ("condition") := "l odd", ("count") := 0 )
           ],
           ("electric-toroidal") := [
-            rec( ("condition") := "K even, K <= 2j", ("count") := 1 ),
-            rec( ("condition") := "K even, K > 2j", ("count") := 0 ),
-            rec( ("condition") := "K odd", ("count") := 0 )
+            rec( ("condition") := "l even, l <= 2j", ("count") := 1 ),
+            rec( ("condition") := "l even, l > 2j", ("count") := 0 ),
+            rec( ("condition") := "l odd", ("count") := 0 )
           ],
           ("magnetic") := [
-            rec( ("condition") := "K even", ("count") := 0 ),
-            rec( ("condition") := "K odd, K <= 2j", ("count") := 1 ),
-            rec( ("condition") := "K odd, K > 2j", ("count") := 0 )
+            rec( ("condition") := "l even", ("count") := 0 ),
+            rec( ("condition") := "l odd, l <= 2j", ("count") := 1 ),
+            rec( ("condition") := "l odd, l > 2j", ("count") := 0 )
           ],
           ("magnetic-toroidal") := [
-            rec( ("condition") := "K even", ("count") := 0 ),
-            rec( ("condition") := "K odd, K <= 2j", ("count") := 1 ),
-            rec( ("condition") := "K odd, K > 2j", ("count") := 0 )
+            rec( ("condition") := "l even", ("count") := 0 ),
+            rec( ("condition") := "l odd, l <= 2j", ("count") := 1 ),
+            rec( ("condition") := "l odd, l > 2j", ("count") := 0 )
           ]
         )
       )
@@ -2895,7 +2895,7 @@ o3md := rec(
         )
       )
     ],
-    ("symbols") := rec( ("index") := "j", ("rank") := "K" )
+    ("symbols") := rec( ("index") := "j", ("rank") := "l" )
   ),
   ("schema") := "point-group-atlas/magnetic-double/group-continuous/1",
   ("spin_orbitals") := "double/SU2#/spin_orbitals",

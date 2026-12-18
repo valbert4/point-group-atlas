@@ -2674,10 +2674,10 @@
   "level_couplings": {
     "condition_grammar": [
       "always",
-      "K even",
-      "K odd",
-      "K <= 2j",
-      "K > 2j"
+      "l even",
+      "l odd",
+      "l <= 2j",
+      "l > 2j"
     ],
     "families": [
       {
@@ -2687,21 +2687,21 @@
         "rules": {
           "axial": [
             {
-              "condition": "K <= 2j",
+              "condition": "l <= 2j",
               "count": 1
             },
             {
-              "condition": "K > 2j",
+              "condition": "l > 2j",
               "count": 0
             }
           ],
           "polar": [
             {
-              "condition": "K <= 2j",
+              "condition": "l <= 2j",
               "count": 1
             },
             {
-              "condition": "K > 2j",
+              "condition": "l > 2j",
               "count": 0
             }
           ]
@@ -3081,7 +3081,7 @@
     ],
     "symbols": {
       "index": "j",
-      "rank": "K"
+      "rank": "l"
     }
   },
   "orbit_space": "rotation/SO3#/orbit_space",

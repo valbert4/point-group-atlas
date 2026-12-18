@@ -1013,29 +1013,29 @@ $\jahn{V[V^{3}]}$ & $\irrJp{4}{+}$ & 1 & 9 & rational & $\chi^{(3)}_{1111} -\sig
 \needspace{183pt}
 \section{Couplings of a level}\label{s:level_couplings}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../CONVENTIONS.pdf\#conv.13.4}{13.4} and \href{../../CONVENTIONS.pdf\#conv.16.2}{16.2}.
-\leavevmode\label{n:head.couplings.family}\label{n:head.couplings.kind}\label{n:head.couplings.rule}\label{n:index.couplings.rank}A row of the first table is a family of irreps with a member of dimension 2 or more (family), and a kind of quantity, polar or axial (kind). It gives the number of couplings of each member to a quantity of that kind at every index $J$ and rank $K$ (rule): the numbers other than 0, each with its condition, and 0 at every other index and rank (\texttt{rules}).
+\leavevmode\label{n:head.couplings.family}\label{n:head.couplings.kind}\label{n:head.couplings.rule}\label{n:index.couplings.rank}A row of the first table is a family of irreps with a member of dimension 2 or more (family), and a kind of quantity, polar or axial (kind). It gives the number of couplings of each member to a quantity of that kind at every index $J$ and rank $\ell$ (rule): the numbers other than 0, each with its condition, and 0 at every other index and rank (\texttt{rules}).
 {\small\begin{longtable}{@{}lll@{}}\toprule
 family & kind & rule\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
-$\irrJp{J}{+}$ & polar & 1 for $K$ even and $K \le 2J$\\*
-$\irrJp{J}{+}$ & axial & 1 for $K$ odd and $K \le 2J$\\*
-$\irrJp{J}{-}$ & polar & 1 for $K$ even and $K \le 2J$\\*
-$\irrJp{J}{-}$ & axial & 1 for $K$ odd and $K \le 2J$\\
+$\irrJp{J}{+}$ & polar & 1 for $\ell$ even and $\ell \le 2J$\\*
+$\irrJp{J}{+}$ & axial & 1 for $\ell$ odd and $\ell \le 2J$\\*
+$\irrJp{J}{-}$ & polar & 1 for $\ell$ even and $\ell \le 2J$\\*
+$\irrJp{J}{-}$ & axial & 1 for $\ell$ odd and $\ell \le 2J$\\
 \bottomrule\end{longtable}}
-\leavevmode\label{n:head.couplings.level}A row of the second table is a level: a member of dimension $d$ at least 2 and of index $J \le 4$. \label{n:head.couplings.polar}\label{n:head.couplings.axial}A row gives the numbers of couplings of the level to a polar quantity of rank $K$, of parity $(-1)^{K}$, and to an axial one, of parity $-(-1)^{K}$, at the ranks $K = 0$ to 4. \label{n:index.couplings.g}\label{n:head.couplings.span}\label{n:head.couplings.rank}It also gives the operator span (\mbox{$\mathnormal{g}$~span}) and the \mbox{$\mathnormal{g}$-matrix} rank (\mbox{$\mathnormal{g}$~rank}) of its couplings of axial rank 1. \label{n:head.couplings.splits}\label{n:head.couplings.first}The column splits lists the kinds and ranks $K \le 2$ that split it in first order, and the column first gives the least rank at which a quantity splits it (a dash for none up to rank 12). The record and its file of couplings hold every coupling and the series (\texttt{level\symbol{95}couplings}, \texttt{vector\symbol{95}series}).
-{\small\begin{longtable}{@{}lrllrrlr@{}}\toprule
-level & $d$ & polar & axial & \mbox{$\mathnormal{g}$ span} & \mbox{$\mathnormal{g}$ rank} & splits & first\\\midrule\endhead
+\leavevmode\label{n:head.couplings.level}A row of the second table is a level: a member of dimension $d$ at least 2 and of index $J \le 4$. \label{n:head.couplings.polar}\label{n:head.couplings.axial}A row gives the numbers of couplings of the level to a polar quantity of rank $\ell$, of parity $(-1)^{\ell}$, and to an axial one, of parity $-(-1)^{\ell}$, at the ranks $\ell = 0$ to 4. A count is the number of independent real constants in the most general term of that kind and rank in an effective Hamiltonian of the level. \label{n:index.couplings.g}For example, the axial couplings of rank 1 are the independent entries of the level's \mbox{$\mathnormal{g}$~tensor} (Zeeman effect), and the polar couplings of rank 1 are those of a linear Stark effect. The polar couplings of rank 2 are the quadrupole, strain and crystal-field terms. \label{n:operator.kp}The column $\mathbf{k}\cdot\mathbf{p}$ counts the independent terms of degree 0 to 4 in the wave vector of a $\mathbf{k}\cdot\mathbf{p}$ Hamiltonian of the level. Such a Hamiltonian applies at a point of this symmetry, such as a band extremum, a defect level or the center of the pseudo-Brillouin zone of a quasicrystal (the 8-, 10-, 12-fold and icosahedral groups). \label{n:head.couplings.span}\label{n:head.couplings.rank}A row also gives the operator span (\mbox{$\mathnormal{g}$~span}) and the \mbox{$\mathnormal{g}$-matrix} rank (\mbox{$\mathnormal{g}$~rank}) of the level's couplings of axial rank 1. \label{n:head.couplings.splits}\label{n:head.couplings.first}The column splits lists the kinds and ranks $\ell \le 2$ that split the level in first order. The column first gives the least rank at which a quantity splits the level (a dash for none up to rank 12). The record and its file of couplings hold every coupling and the series (\texttt{level\symbol{95}couplings}, \texttt{vector\symbol{95}series}).
+{\small\begin{longtable}{@{}lrlllrrlr@{}}\toprule
+level & $d$ & polar & axial & $\mathbf{k}\cdot\mathbf{p}$ & \mbox{$\mathnormal{g}$ span} & \mbox{$\mathnormal{g}$ rank} & splits & first\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
-$\irrJp{1}{+}$ & 3 & 1~0~1~0~0 & 0~1~0~0~0 & 3 & 3 & polar~2~axial~1 & 1\\*
-$\irrJp{2}{+}$ & 5 & 1~0~1~0~1 & 0~1~0~1~0 & 3 & 3 & polar~2~axial~1 & 1\\*
-$\irrJp{3}{+}$ & 7 & 1~0~1~0~1 & 0~1~0~1~0 & 3 & 3 & polar~2~axial~1 & 1\\*
-$\irrJp{4}{+}$ & 9 & 1~0~1~0~1 & 0~1~0~1~0 & 3 & 3 & polar~2~axial~1 & 1\\*
-$\irrJp{1}{-}$ & 3 & 1~0~1~0~0 & 0~1~0~0~0 & 3 & 3 & polar~2~axial~1 & 1\\*
-$\irrJp{2}{-}$ & 5 & 1~0~1~0~1 & 0~1~0~1~0 & 3 & 3 & polar~2~axial~1 & 1\\*
-$\irrJp{3}{-}$ & 7 & 1~0~1~0~1 & 0~1~0~1~0 & 3 & 3 & polar~2~axial~1 & 1\\*
-$\irrJp{4}{-}$ & 9 & 1~0~1~0~1 & 0~1~0~1~0 & 3 & 3 & polar~2~axial~1 & 1\\
+$\irrJp{1}{+}$ & 3 & 1~0~1~0~0 & 0~1~0~0~0 & 1~0~2~0~2 & 3 & 3 & polar~2~axial~1 & 1\\*
+$\irrJp{2}{+}$ & 5 & 1~0~1~0~1 & 0~1~0~1~0 & 1~0~2~0~3 & 3 & 3 & polar~2~axial~1 & 1\\*
+$\irrJp{3}{+}$ & 7 & 1~0~1~0~1 & 0~1~0~1~0 & 1~0~2~0~3 & 3 & 3 & polar~2~axial~1 & 1\\*
+$\irrJp{4}{+}$ & 9 & 1~0~1~0~1 & 0~1~0~1~0 & 1~0~2~0~3 & 3 & 3 & polar~2~axial~1 & 1\\*
+$\irrJp{1}{-}$ & 3 & 1~0~1~0~0 & 0~1~0~0~0 & 1~0~2~0~2 & 3 & 3 & polar~2~axial~1 & 1\\*
+$\irrJp{2}{-}$ & 5 & 1~0~1~0~1 & 0~1~0~1~0 & 1~0~2~0~3 & 3 & 3 & polar~2~axial~1 & 1\\*
+$\irrJp{3}{-}$ & 7 & 1~0~1~0~1 & 0~1~0~1~0 & 1~0~2~0~3 & 3 & 3 & polar~2~axial~1 & 1\\*
+$\irrJp{4}{-}$ & 9 & 1~0~1~0~1 & 0~1~0~1~0 & 1~0~2~0~3 & 3 & 3 & polar~2~axial~1 & 1\\
 \bottomrule\end{longtable}}
-The levels $\irrJp{0}{+}$ and $\irrJp{0}{-}$ have dimension 1 and couple to a quantity only through the identity. Their numbers of couplings at rank $J$ are the multiplicities $b_\Gamma(J, p)$ of the trivial irrep $\Gamma$ in section~\ref{s:subduction_o3}, with $p = (-1)^{J}$ for a polar and $p = -(-1)^{J}$ for an axial quantity.
+The levels $\irrJp{0}{+}$ and $\irrJp{0}{-}$ have dimension 1 and couple to a quantity only through the identity. Their numbers of couplings at rank $\ell$ are the multiplicities $b_\Gamma(\ell, p)$ of the trivial irrep $\Gamma$ in section~\ref{s:subduction_o3}, with $p = (-1)^{\ell}$ for a polar and $p = -(-1)^{\ell}$ for an axial quantity.
 \needspace{176pt}
 \needspace{103pt}
 \section{Invariant polynomials}\label{s:invariant_polynomials}

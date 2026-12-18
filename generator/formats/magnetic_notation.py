@@ -175,7 +175,7 @@ MAGNETIC = (
       r"rank 1", "rank", defined=("part:level_couplings", "conv:35.2")),
     S("index.g.letter", "index", r"\mathnormal{g}",
       r"the letter of the $\mathnormal{g}$ span and the $\mathnormal{g}$ rank of a level, as in its "
-      r"$\mathnormal{g}$-matrix", r"\mathnormal{g}", scope=("*|level_couplings|",),
+      r"$\mathnormal{g}$-matrix", r"\mathnormal{g}", scope=("*|level_couplings|", "conventions|conv:35.2|"),
       defined=("part:level_couplings", "conv:35.2"), index=True),
     H("head.coupling.splits", "head", "splits",
       "the kinds and the ranks up to 2 that split a level in first order, each kind by its letters and its ranks",
@@ -192,13 +192,24 @@ MAGNETIC = (
     S("operator.coupling", "operator", "H",
       r"a coupling of a level to a quantity, an invariant Hermitian operator", "H",
       scope=("conventions|conv:35|",), defined="conv:35.2", index=True),
-    S("operator.quantity.component", "operator", r"T^{(J)}_{m}",
-      r"the spherical component $m$ of a quantity of rank $J$, which transforms as the ket "
-      r"$\bigl\lvert{}^{J}_{\,m}\bigr\rangle$", r"T^{(*)}_{*}",
+    S("operator.quantity.component", "operator", r"T^{(\ell)}_{q}",
+      r"the spherical component $q$ of a quantity of rank $\ell$, which transforms as the ket "
+      r"$\bigl\lvert{}^{\ell}_{\,q}\bigr\rangle$", r"T^{(*)}_{*}",
       scope=("conventions|conv:35|",), defined="conv:35.2", index=True),
-    S("index.coupling.coefficient", "index", r"c_{\mu\nu m}",
-      r"the coefficient of $\lvert\mu\rangle\langle\nu\rvert \otimes T^{(J)}_{m}$ in a coupling", r"c_{*}",
-      r"c_{*}^{*}", scope=("conventions|conv:35|",), defined="conv:35.2", index=True),
+    # the rank l of a multipole (section 35.1) and of a quantity coupled to a level (section 35.2), also in the rules of
+    # the continuous groups (sections 37.6 and 37.8) and in the documents' sections Multipoles and Couplings of a level;
+    # the components q of a quantity (section 35.2)
+    S("index.coupling.rank", "index", r"\ell",
+      r"the rank of a multipole or of a quantity in the couplings of a level", r"\ell",
+      scope=("conventions|conv:35.1|", "conventions|conv:35.2|", "conventions|conv:37.6|", "conventions|conv:37.8|",
+             "*|multipoles|", "*|level_couplings|"),
+      defined=("part:multipoles", "part:level_couplings", "conv:35.1", "conv:35.2"), index=True),
+    S("index.coupling.component", "index", "q",
+      r"a spherical component of a quantity of rank $\ell$, from $\ell$ down to $-\ell$", "q",
+      scope=("conventions|conv:35.2|",), defined="conv:35.2", index=False),
+    S("index.coupling.coefficient", "index", r"c_{\mu\nu q}",
+      r"the coefficient of $\lvert\mu\rangle\langle\nu\rvert \otimes T^{(\ell)}_{q}$ in a coupling",
+      r"c_{*}", r"c_{*}^{*}", scope=("conventions|conv:35|",), defined="conv:35.2", index=True),
     S("index.coupling.value", "index", r"e\sqrt{r}",
       r"the stored value of a coefficient of a coupling, $e$ an exact value and $r = w/\mathcal{N}$, with $w$ its "
       r"weight", "e", "r", "w", r"e_{*}", r"e_{*}^{*}", scope=("conventions|conv:35|",), defined="conv:35.2",
@@ -333,6 +344,12 @@ REPLACE = {"function.timereversal": {"glyph": r"\varTheta", "forms": (r"\varThet
                                              r"the copies of the terms of its restriction",
                                   "forms": ("S", "S_{*}", "S^{\\dagger}", "S^{*}"),
                                   "defined": ("part:bases", "conv:14", "conv:33.1")},
+           # the weight of a component q of a quantity too (section 35.2)
+           "index.ketweight": {"forms": ("F_{m}", "F_{q}")},
+           # the column k.p of the couplings of a level, in a wave vector odd under time reversal (section 35.2)
+           "operator.kp": {"meaning": r"the $\mathbf{k}\cdot\mathbf{p}$ Hamiltonian of a level, a series in the wave "
+                                      r"vector $\mathbf{k}$, odd under time reversal, with $\mathbf{p}$ the momentum",
+                           "defined": ("part:level_couplings", "conv:35.2")},
            # the polynomial of an invariant in two vectors too (section 35.1)
            "head.polynomial": {"meaning": r"the polynomial in $x$, $y$, $z$ of a function or of an "
                                           r"invariant, or in the components of two vectors",
@@ -388,6 +405,8 @@ USED = (
     # the bases adapted to the representative (section 32.4)
     "index.ketcoefficient", "index.total", "index.factor.c", "index.multiplicity.copies", "head.vector", "head.case",
     "matrix.intertwiner", "arithmetic.factorial", "delimiter.bar", "vector.basis.symmetry",
+    # the column k.p of the couplings of a level (section 35.2)
+    "operator.kp", "arithmetic.dot",
 )
 
 

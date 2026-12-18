@@ -563,7 +563,11 @@ The invariant polynomials of the group are in `invariants`, which has these fiel
 ### 26.5 Couplings of a level
 
 The couplings of a spinor level are those of section 13.4, with the spinor irreps of section 23 and the restrictions of
-$`D^{(J,p)}`$ of the parent with $`p = +1`$ and $`J = 1/2`$ or $`3/2`$. The element $`\bar{\mathsfit{E}}`$ acts as $`+1`$
+$`D^{(J,p)}`$ of the parent with $`p = +1`$ and $`J = 1/2`$ or $`3/2`$. As in section 13.4, a count is the number of
+independent real constants in the most general term of its kind and rank in an effective Hamiltonian of the level.
+For example, the axial couplings of rank 1 are the independent entries of the level's $`\mathnormal{g}`$ tensor (Zeeman
+effect), and the polar couplings of rank 1 are those of a linear Stark effect. The polar couplings of rank 2 are the
+quadrupole, strain and crystal-field terms. The element $`\bar{\mathsfit{E}}`$ acts as $`+1`$
 on the operators on a spinor level, so these operators carry irreps of $`\mathsf{G}`$. Their copies of section 13.4 are
 copies in the record's products of two spinor irreps (section 24), and the copies in the quantity are the blocks of
 the record of $`\mathsf{G}`$.
@@ -800,11 +804,11 @@ $`N \le 12`$ for $`2J \le 41`$ at both parities and the irreps of the blocks of 
 ### 29.7 Couplings of a level
 
 The couplings of a spinor level of a continuous preimage are those of section 16.2, with the spinor families of
-section 29.2 and, in an axial group, the restrictions `"D(1/2)"` and `"D(3/2)"` of section 26.5. In `SU2` and `Pinminus3`
-these restrictions are members of the family, and the record holds the members of $`J \le 7/2`$. In these records the
-index of the family has the symbol `j`, so the bounds of section 37.8 read `"K <= 2j"` and `"K > 2j"`. A spinor member
-has the `alias` of section 49.7, such as `"Omega = 3/2"` in an axial group and `"J = 3/2"` in a spherical one. A
-document sets the rules and the table of section 16.2 in its part Spinors and tensors.
+section 29.2 and, in an axial group, the restrictions `"D(1/2)"` and `"D(3/2)"` of section 26.5. In `SU2` and
+`Pinminus3` these restrictions are members of the family, and the record holds the members of $`J \le 7/2`$. In these
+records the index of the family has the symbol `j`, so the bounds of section 37.8 read `"l <= 2j"` and `"l > 2j"`. A
+spinor member has the `alias` of section 49.7, such as `"Omega = 3/2"` in an axial group and `"J = 3/2"` in a
+spherical one. A document sets the rules and the table of section 16.2 in its part Spinors and tensors.
 
 ## Index of notation
 
@@ -985,6 +989,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`J`$ | the angular momentum of an irrep $`D^{(J,p)}`$ of $`\mathsf{Pin^{-}(3)}`$: $`J = 0, \tfrac{1}{2}, 1, \tfrac{3}{2}, \dots`$ | 25.1 |
 | $`J_1, J_2`$ | the angular momenta of the two factors of a product, or the indices of their families | 10 |
 | $`k`$ | the index of an element of the group (from 0), with $`k'`$ a second one | 9 |
+| $`\mathbf{k}\cdot\mathbf{p}`$ | the $`\mathbf{k}\cdot\mathbf{p}`$ Hamiltonian of a level, a series in the wave vector $`\mathbf{k}`$, with $`\mathbf{p}`$ the momentum | 13.4 |
 | $`k^{-1}`$ | the index of the inverse of an element | 0.1 |
 | $`\kappa`$ | the copy index of an irrep | 0.1 |
 | $`\ker`$ | the kernel of a representation, the elements that it maps to the identity | 0.1 |
@@ -992,6 +997,7 @@ This index lists the common notation of the documents and selected symbols of th
 | kind | the kind of a quantity, polar or axial, in the rules of a continuous group | 16.2 |
 | $`L`$ | the period in the family index $`n`$ of the restrictions to a finite subgroup | 16 |
 | $`\mathsf{L}(2N, 1)`$ | the lens space $`\mathsf{L}(2N, 1)`$, the space $`\mathsf{C_{\mathnormal{N}}}\backslash\mathsf{SO(3)}`$, or $`\mathsf{L}(N, 1)`$ for a cyclic subgroup of $`\mathsf{SU(2)}`$ of order $`N`$ | 21.3 |
+| $`\ell`$ | the rank of a quantity in the couplings of a level | 13.4 |
 | $`\Lambda`$ | an irrep of a subgroup | 12 |
 | $`\lambda`$ | a one-dimensional irrep | 9 |
 | $`\Lambda_m`$ | the irrep, or sum of two, of a subgroup on the ket $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$ or the pair $`\bigl\lvert{}^{J}_{\,\pm m}\bigr\rangle`$ | 16 |

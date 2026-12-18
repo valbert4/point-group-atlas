@@ -35,6 +35,7 @@ from . import latex as L
 from . import bw_bases as BB
 from . import md_spinors as MS
 from . import magnetic_latex as ML
+from . import couplings as CP
 from . import representations as R
 from .double_latex import follow, half_frac, record_of, target
 from .subgroups import gray_letter, lattice_diagram, row_gives, also_gives
@@ -1321,7 +1322,7 @@ def section_level_couplings(D):
         return "$%s$" % D.label(e["level"])
     lead = r"the spinor corepresentations of section~\ref{s:irreps}" if big else None
     D.w(ML.couplings_lead(D, lead, restrictions, r"\grp{Pin^{-}(3)1'}", "spinor corepresentation"))
-    ML.couplings_table(D, ML.couplings_rows(big + spins, label))
+    ML.couplings_table(D, ML.couplings_rows(big + spins, label, CP.series_by_level(D.stored)))
     if small:
         D.w(r"The spinor %s %s of dimension 1 %s to a quantity only through the multipoles of %s (the section "
             r"Multipoles of its document)." % (

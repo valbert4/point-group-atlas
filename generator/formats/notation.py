@@ -2069,7 +2069,8 @@ COUPLINGS = (
       r"rank 1", "rank", defined=("part:level_couplings", "conv:13.4")),
     S("index.couplings.g", "index", r"\mathnormal{g}",
       r"the letter of the $\mathnormal{g}$ span and the $\mathnormal{g}$ rank of a level, as in its "
-      r"$\mathnormal{g}$-matrix", r"\mathnormal{g}", scope=("*|level_couplings|",),
+      r"$\mathnormal{g}$-matrix", r"\mathnormal{g}",
+      scope=("*|level_couplings|", "conventions|conv:13.4|", "conventions|conv:26.5|"),
       defined=("part:level_couplings", "conv:13.4"), index=True),
     H("head.couplings.splits", "head", "splits",
       "the kinds and the ranks up to 2 that split a level in first order, each kind by its name and its ranks",
@@ -2092,10 +2093,14 @@ COUPLINGS = (
       scope="conventions|conv:2|", defined="conv:2"),
     S("local.vibration.number", "local", r"\nu_1", "a normal vibration of a molecule, by its number", r"\nu_{#}",
       scope="conventions|conv:6|", defined="conv:6"),
-    S("index.couplings.rank", "index", "K",
-      "the rank of a quantity in the rules of the couplings of a level of a spherical group, whose families have "
-      "the index $J$", "K", scope=("SO3,O3,SU2,Pinminus3|level_couplings|",),
-      defined=("part:level_couplings", "conv:16.2")),
+    S("index.couplings.rank", "index", r"\ell",
+      "the rank of a quantity in the couplings of a level", r"\ell",
+      scope=("*|level_couplings|", "conventions|conv:13.4|", "conventions|conv:16.2|"),
+      defined=("part:level_couplings", "conv:13.4"), index=True),
+    # the column k.p (section 13.4): the terms in the wave vector of a k.p Hamiltonian of a level
+    S("operator.kp", "operator", r"\mathbf{k}\cdot\mathbf{p}",
+      r"the $\mathbf{k}\cdot\mathbf{p}$ Hamiltonian of a level, a series in the wave vector $\mathbf{k}$, with "
+      r"$\mathbf{p}$ the momentum", r"\mathbf{k}", r"\mathbf{p}", defined=("part:level_couplings", "conv:13.4")),
     H("head.couplings.rule", "head", "rule",
       "the number of couplings of each member of a family to a quantity of a kind at every index and rank, by its "
       "conditions", "rule", defined=("part:level_couplings", "conv:16.2")),
@@ -2450,6 +2455,9 @@ def common_markdown(records=None):
 TWO_SENSES = (frozenset({"set.cell", "matrix.corep"}), frozenset({"index.family.N", "matrix.corep.n"}),
               frozenset({"angle.theta", "index.timereversal.sign"}),
               frozenset({"index.modulus.K", "operator.conjugation"}),
+              # the rank l of a quantity in the couplings of a level (section 13.4) and the parameter l of an axial
+              # irrep (section 9)
+              frozenset({"index.harmonic.k", "index.couplings.rank"}),
               frozenset({"index.generating.variable", "index.label.t"}),
               frozenset({"angle.psi", "angle.psi.half"}))
 

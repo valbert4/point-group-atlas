@@ -420,7 +420,7 @@ o3md = {
         'vector_pairs': 'magnetic/Dinf-Cinf#/invariants/vector_pairs'
     },
     'level_couplings': {
-        'condition_grammar': ['always', 'J even', 'J odd', 'J < 2n', 'J >= 2n'],
+        'condition_grammar': ['always', 'l even', 'l odd', 'l < 2n', 'l >= 2n'],
         'families': [
             {
                 'case': 'a',
@@ -429,10 +429,10 @@ o3md = {
                 'index': 'n',
                 'kramers': False,
                 'rules': {
-                    'electric': [{'condition': 'J even', 'count': 1}, {'condition': 'J odd', 'count': 0}],
-                    'electric-toroidal': [{'condition': 'J even', 'count': 1}, {'condition': 'J odd', 'count': 0}],
-                    'magnetic': [{'condition': 'J even', 'count': 0}, {'condition': 'J odd', 'count': 1}],
-                    'magnetic-toroidal': [{'condition': 'J even', 'count': 0}, {'condition': 'J odd', 'count': 1}]
+                    'electric': [{'condition': 'l even', 'count': 1}, {'condition': 'l odd', 'count': 0}],
+                    'electric-toroidal': [{'condition': 'l even', 'count': 1}, {'condition': 'l odd', 'count': 0}],
+                    'magnetic': [{'condition': 'l even', 'count': 0}, {'condition': 'l odd', 'count': 1}],
+                    'magnetic-toroidal': [{'condition': 'l even', 'count': 0}, {'condition': 'l odd', 'count': 1}]
                 }
             },
             {
@@ -442,10 +442,10 @@ o3md = {
                 'index': 'n',
                 'kramers': False,
                 'rules': {
-                    'electric': [{'condition': 'J even', 'count': 1}, {'condition': 'J odd', 'count': 0}],
-                    'electric-toroidal': [{'condition': 'J even', 'count': 1}, {'condition': 'J odd', 'count': 0}],
-                    'magnetic': [{'condition': 'J even', 'count': 0}, {'condition': 'J odd', 'count': 1}],
-                    'magnetic-toroidal': [{'condition': 'J even', 'count': 0}, {'condition': 'J odd', 'count': 1}]
+                    'electric': [{'condition': 'l even', 'count': 1}, {'condition': 'l odd', 'count': 0}],
+                    'electric-toroidal': [{'condition': 'l even', 'count': 1}, {'condition': 'l odd', 'count': 0}],
+                    'magnetic': [{'condition': 'l even', 'count': 0}, {'condition': 'l odd', 'count': 1}],
+                    'magnetic-toroidal': [{'condition': 'l even', 'count': 0}, {'condition': 'l odd', 'count': 1}]
                 }
             }
         ],
@@ -740,7 +740,7 @@ o3md = {
                 }
             }
         ],
-        'symbols': {'index': 'n', 'rank': 'J'}
+        'symbols': {'index': 'n', 'rank': 'l'}
     },
     'level_operators': [],
     'representative': {'component': 'c2p', 'turn': [0, 1]},

@@ -2731,7 +2731,7 @@ o3md := rec(
     ("vector_pairs") := "magnetic/O3-SO3#/invariants/vector_pairs"
   ),
   ("level_couplings") := rec(
-    ("condition_grammar") := [ "always", "K even", "K odd", "K <= 2j", "K > 2j" ],
+    ("condition_grammar") := [ "always", "l even", "l odd", "l <= 2j", "l > 2j" ],
     ("families") := [
       rec(
         ("case") := "a",
@@ -2741,13 +2741,13 @@ o3md := rec(
         ("kramers") := true,
         ("rules") := rec(
           ("electric") := [
-            rec( ("condition") := "K <= 2j", ("count") := 1 ),
-            rec( ("condition") := "K > 2j", ("count") := 0 )
+            rec( ("condition") := "l <= 2j", ("count") := 1 ),
+            rec( ("condition") := "l > 2j", ("count") := 0 )
           ],
           ("electric-toroidal") := [ rec( ("condition") := "always", ("count") := 0 ) ],
           ("magnetic") := [
-            rec( ("condition") := "K <= 2j", ("count") := 1 ),
-            rec( ("condition") := "K > 2j", ("count") := 0 )
+            rec( ("condition") := "l <= 2j", ("count") := 1 ),
+            rec( ("condition") := "l > 2j", ("count") := 0 )
           ],
           ("magnetic-toroidal") := [ rec( ("condition") := "always", ("count") := 0 ) ]
         )
@@ -2898,7 +2898,7 @@ o3md := rec(
         )
       )
     ],
-    ("symbols") := rec( ("index") := "j", ("rank") := "K" )
+    ("symbols") := rec( ("index") := "j", ("rank") := "l" )
   ),
   ("level_operators") := [
     rec(

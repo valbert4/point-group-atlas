@@ -6752,10 +6752,10 @@
   "level_couplings": {
     "condition_grammar": [
       "always",
-      "J even",
-      "J odd",
-      "J < 2n",
-      "J >= 2n"
+      "l even",
+      "l odd",
+      "l < 2n",
+      "l >= 2n"
     ],
     "families": [
       {
@@ -6763,21 +6763,21 @@
         "rules": {
           "axial": [
             {
-              "condition": "J even",
+              "condition": "l even",
               "count": 1
             },
             {
-              "condition": "J odd",
+              "condition": "l odd",
               "count": 0
             }
           ],
           "polar": [
             {
-              "condition": "J even",
+              "condition": "l even",
               "count": 1
             },
             {
-              "condition": "J odd",
+              "condition": "l odd",
               "count": 0
             }
           ]
@@ -6788,21 +6788,21 @@
         "rules": {
           "axial": [
             {
-              "condition": "J even",
+              "condition": "l even",
               "count": 1
             },
             {
-              "condition": "J odd",
+              "condition": "l odd",
               "count": 0
             }
           ],
           "polar": [
             {
-              "condition": "J even",
+              "condition": "l even",
               "count": 1
             },
             {
-              "condition": "J odd",
+              "condition": "l odd",
               "count": 0
             }
           ]
@@ -6815,21 +6815,21 @@
         "rules": {
           "axial": [
             {
-              "condition": "J < 2n",
+              "condition": "l < 2n",
               "count": 1
             },
             {
-              "condition": "J >= 2n",
+              "condition": "l >= 2n",
               "count": 2
             }
           ],
           "polar": [
             {
-              "condition": "J < 2n",
+              "condition": "l < 2n",
               "count": 1
             },
             {
-              "condition": "J >= 2n",
+              "condition": "l >= 2n",
               "count": 2
             }
           ]
@@ -7481,7 +7481,7 @@
     ],
     "symbols": {
       "index": "n",
-      "rank": "J"
+      "rank": "l"
     }
   },
   "orbifold": {

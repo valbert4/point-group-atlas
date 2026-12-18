@@ -1537,7 +1537,7 @@ o3d = <|
     "rule" -> "Lambda^n of the spinor level L, n = 0, ..., dim L: chi = e_n(g), n e_n = sum_{k=1}^{n} (-1)^(k-1) e_(n-k) chi_L(g^k); Lambda^(d-n)(L) = Lambda^n(L) (x) Lambda^d(L)"
   |>,
   "level_couplings" -> <|
-    "condition_grammar" -> {"always", "K even", "K odd", "K <= 2j", "K > 2j"},
+    "condition_grammar" -> {"always", "l even", "l odd", "l <= 2j", "l > 2j"},
     "families" -> {
       <|
         "family" -> "Dhalfg",
@@ -1545,14 +1545,14 @@ o3d = <|
         "index" -> "j",
         "rules" -> <|
           "axial" -> {
-            <|"condition" -> "K even", "count" -> 0|>,
-            <|"condition" -> "K odd, K <= 2j", "count" -> 1|>,
-            <|"condition" -> "K odd, K > 2j", "count" -> 0|>
+            <|"condition" -> "l even", "count" -> 0|>,
+            <|"condition" -> "l odd, l <= 2j", "count" -> 1|>,
+            <|"condition" -> "l odd, l > 2j", "count" -> 0|>
           },
           "polar" -> {
-            <|"condition" -> "K even, K <= 2j", "count" -> 1|>,
-            <|"condition" -> "K even, K > 2j", "count" -> 0|>,
-            <|"condition" -> "K odd", "count" -> 0|>
+            <|"condition" -> "l even, l <= 2j", "count" -> 1|>,
+            <|"condition" -> "l even, l > 2j", "count" -> 0|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           }
         |>
       |>,
@@ -1562,14 +1562,14 @@ o3d = <|
         "index" -> "j",
         "rules" -> <|
           "axial" -> {
-            <|"condition" -> "K even", "count" -> 0|>,
-            <|"condition" -> "K odd, K <= 2j", "count" -> 1|>,
-            <|"condition" -> "K odd, K > 2j", "count" -> 0|>
+            <|"condition" -> "l even", "count" -> 0|>,
+            <|"condition" -> "l odd, l <= 2j", "count" -> 1|>,
+            <|"condition" -> "l odd, l > 2j", "count" -> 0|>
           },
           "polar" -> {
-            <|"condition" -> "K even, K <= 2j", "count" -> 1|>,
-            <|"condition" -> "K even, K > 2j", "count" -> 0|>,
-            <|"condition" -> "K odd", "count" -> 0|>
+            <|"condition" -> "l even, l <= 2j", "count" -> 1|>,
+            <|"condition" -> "l even, l > 2j", "count" -> 0|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           }
         |>
       |>
@@ -1813,7 +1813,7 @@ o3d = <|
         |>
       |>
     },
-    "symbols" -> <|"index" -> "j", "rank" -> "K"|>
+    "symbols" -> <|"index" -> "j", "rank" -> "l"|>
   |>,
   "orbit_space" -> "rotation/O3#/orbit_space",
   "schema" -> "point-group-atlas/double/group-continuous/1",

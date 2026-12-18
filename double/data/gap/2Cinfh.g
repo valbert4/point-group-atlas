@@ -2142,7 +2142,7 @@ o3d := rec(
     ("rule") := "Lambda^n of the spinor level L, n = 0, ..., dim L: chi = e_n(g), n e_n = sum_{k=1}^{n} (-1)^(k-1) e_(n-k) chi_L(g^k); Lambda^(d-n)(L) = Lambda^n(L) (x) Lambda^d(L)"
   ),
   ("level_couplings") := rec(
-    ("condition_grammar") := [ "always", "J even", "J odd", "J < 2n", "J >= 2n" ],
+    ("condition_grammar") := [ "always", "l even", "l odd", "l < 2n", "l >= 2n" ],
     ("families") := [
       rec(
         ("family") := "1Ehg",
@@ -2150,12 +2150,12 @@ o3d := rec(
         ("index") := "n",
         ("rules") := rec(
           ("axial") := [
-            rec( ("condition") := "J even", ("count") := 0 ),
-            rec( ("condition") := "J odd", ("count") := 1 )
+            rec( ("condition") := "l even", ("count") := 0 ),
+            rec( ("condition") := "l odd", ("count") := 1 )
           ],
           ("polar") := [
-            rec( ("condition") := "J even", ("count") := 1 ),
-            rec( ("condition") := "J odd", ("count") := 0 )
+            rec( ("condition") := "l even", ("count") := 1 ),
+            rec( ("condition") := "l odd", ("count") := 0 )
           ]
         )
       ),
@@ -2165,12 +2165,12 @@ o3d := rec(
         ("index") := "n",
         ("rules") := rec(
           ("axial") := [
-            rec( ("condition") := "J even", ("count") := 0 ),
-            rec( ("condition") := "J odd", ("count") := 1 )
+            rec( ("condition") := "l even", ("count") := 0 ),
+            rec( ("condition") := "l odd", ("count") := 1 )
           ],
           ("polar") := [
-            rec( ("condition") := "J even", ("count") := 1 ),
-            rec( ("condition") := "J odd", ("count") := 0 )
+            rec( ("condition") := "l even", ("count") := 1 ),
+            rec( ("condition") := "l odd", ("count") := 0 )
           ]
         )
       ),
@@ -2180,12 +2180,12 @@ o3d := rec(
         ("index") := "n",
         ("rules") := rec(
           ("axial") := [
-            rec( ("condition") := "J even", ("count") := 0 ),
-            rec( ("condition") := "J odd", ("count") := 1 )
+            rec( ("condition") := "l even", ("count") := 0 ),
+            rec( ("condition") := "l odd", ("count") := 1 )
           ],
           ("polar") := [
-            rec( ("condition") := "J even", ("count") := 1 ),
-            rec( ("condition") := "J odd", ("count") := 0 )
+            rec( ("condition") := "l even", ("count") := 1 ),
+            rec( ("condition") := "l odd", ("count") := 0 )
           ]
         )
       ),
@@ -2195,12 +2195,12 @@ o3d := rec(
         ("index") := "n",
         ("rules") := rec(
           ("axial") := [
-            rec( ("condition") := "J even", ("count") := 0 ),
-            rec( ("condition") := "J odd", ("count") := 1 )
+            rec( ("condition") := "l even", ("count") := 0 ),
+            rec( ("condition") := "l odd", ("count") := 1 )
           ],
           ("polar") := [
-            rec( ("condition") := "J even", ("count") := 1 ),
-            rec( ("condition") := "J odd", ("count") := 0 )
+            rec( ("condition") := "l even", ("count") := 1 ),
+            rec( ("condition") := "l odd", ("count") := 0 )
           ]
         )
       )
@@ -2516,7 +2516,7 @@ o3d := rec(
         )
       )
     ],
-    ("symbols") := rec( ("index") := "n", ("rank") := "J" )
+    ("symbols") := rec( ("index") := "n", ("rank") := "l" )
   ),
   ("orbit_space") := "rotation/Cinfh#/orbit_space",
   ("schema") := "point-group-atlas/double/group-continuous/1",

@@ -476,27 +476,33 @@ $\jahn{aV[V^{3}]}$ & $\jahn{V[V^{3}]}$ & $\irr{a}_{2\ptag{g}}$ & the imaginary p
 \needspace{214pt}
 \section{Multipoles}\label{s:multipoles}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../CONVENTIONS.pdf\#conv.35.1}{35.1} and \href{../../CONVENTIONS.pdf\#conv.37.6}{37.6}.
-A row is a rank $J$, and the last row gives every rank (\texttt{every\symbol{95}rank}). \label{n:head.multipole.electric}\label{n:head.multipole.electric.toroidal}\label{n:head.multipole.magnetic.toroidal}\label{n:head.multipole.magnetic}A row gives the number of independent multipoles of each kind that $\grp{D_{\infty h}}(\grp{C_{\infty h}})$ allows. It is the multiplicity in $\irrJp{J}{p}$ of the trivial irrep of $\grp{D_{\infty h}}$ for the electric kinds and of $\chi$ for the magnetic kinds (the section Subduction from $\grp{O(3)}$ of the document of \href{../../../rotation/data/pdf/Dinfh.pdf}{$\grp{D_{\infty h}}$}).
+\leavevmode\label{n:index.coupling.rank}A row is a rank $\ell$, and the last row gives every rank (\texttt{every\symbol{95}rank}). \label{n:head.multipole.electric}\label{n:head.multipole.electric.toroidal}\label{n:head.multipole.magnetic.toroidal}\label{n:head.multipole.magnetic}A row gives the number of independent multipoles of each kind that $\grp{D_{\infty h}}(\grp{C_{\infty h}})$ allows. It is the multiplicity in $\irrJp{\ell}{p}$ of the trivial irrep of $\grp{D_{\infty h}}$ for the electric kinds and of $\chi$ for the magnetic kinds (the section Subduction from $\grp{O(3)}$ of the document of \href{../../../rotation/data/pdf/Dinfh.pdf}{$\grp{D_{\infty h}}$}).
 {\small\begin{longtable}{@{}rrrrr@{}}\toprule
-$J$ & electric & electric toroidal & magnetic toroidal & magnetic\\\midrule\endhead
+$\ell$ & electric & electric toroidal & magnetic toroidal & magnetic\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
 0 & 1 & 0 & 0 & 0\\*
 1 & 0 & 0 & 0 & 1\\*
 2 & 1 & 0 & 0 & 0\\*
 3 & 0 & 0 & 0 & 1\\*
 4 & 1 & 0 & 0 & 0\\*
-\grouprule{0pt}{\lightrulewidth} every & 1 for $J$ even & 0 & 0 & 1 for $J$ odd\\
+\grouprule{0pt}{\lightrulewidth} every & 1 for $\ell$ even & 0 & 0 & 1 for $\ell$ odd\\
 \bottomrule\end{longtable}}
-The electric entries at even $J$ and the magnetic entries at odd $J$ count the operators on a spin that $\grp{D_{\infty h}}(\grp{C_{\infty h}})$ allows (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.35.1}{35.1}).
+The electric entries at even $\ell$ and the magnetic entries at odd $\ell$ count the operators on a spin that $\grp{D_{\infty h}}(\grp{C_{\infty h}})$ allows (\href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, section \href{../../CONVENTIONS.pdf\#conv.35.1}{35.1}).
 \needspace{103pt}
 \section{Couplings of a level}\label{s:level_couplings}
 Conventions: \href{../../CONVENTIONS.pdf}{CONVENTIONS.pdf}, sections \href{../../CONVENTIONS.pdf\#conv.35.2}{35.2} and \href{../../CONVENTIONS.pdf\#conv.37.8}{37.8}.
-\leavevmode\label{n:head.coupling.level}Every corepresentation of $\grp{D_{\infty h}}(\grp{C_{\infty h}})$ has dimension 1, so the rows are the restrictions of $\irrJp{1}{+1}$ and $\irrJp{2}{+1}$ of $\grp{O(3)1'}$. \label{n:head.coupling.electric}\label{n:head.coupling.electric.toroidal}\label{n:head.coupling.magnetic.toroidal}\label{n:head.coupling.magnetic}A row gives the numbers of couplings of the level to a quantity of the electric (E), electric toroidal (ET), magnetic toroidal (MT) and magnetic (M) kinds at the ranks $J = 0$ to 4. \label{n:index.g.letter}\label{n:head.coupling.span}\label{n:head.coupling.rank}It also gives the operator span (\mbox{$\mathnormal{g}$~span}) and the \mbox{$\mathnormal{g}$-matrix} rank (\mbox{$\mathnormal{g}$~rank}) of its couplings of magnetic rank 1. \label{n:head.coupling.splits}The column splits lists the kinds and ranks $J \le 2$ that split it in first order. \label{n:head.coupling.parity}The columns even and odd give the least rank at which a quantity even or odd under time reversal splits it (a dash for none up to rank 12). The record and its file of couplings hold every coupling and the series (\texttt{level\symbol{95}couplings}, \texttt{vector\symbol{95}series}).
-{\small\begin{longtable}{@{}lrllllrrlrr@{}}\toprule
-level & $d$ & E & ET & MT & M & \mbox{$\mathnormal{g}$ span} & \mbox{$\mathnormal{g}$ rank} & splits & even & odd\\\midrule\endhead
+\leavevmode\label{n:head.coupling.level}Every corepresentation of $\grp{D_{\infty h}}(\grp{C_{\infty h}})$ has dimension 1, so the rows are the restrictions of $\irrJp{1}{+1}$ and $\irrJp{2}{+1}$ of $\grp{O(3)1'}$. \label{n:head.coupling.electric}\label{n:head.coupling.electric.toroidal}\label{n:head.coupling.magnetic.toroidal}\label{n:head.coupling.magnetic}A row gives the numbers of couplings of the level to a quantity of the electric (E), electric toroidal (ET), magnetic toroidal (MT) and magnetic (M) kinds at the ranks $\ell = 0$ to 4. A count is the number of independent real constants in the most general term of that kind and rank in an effective Hamiltonian of the level. \label{n:index.g.letter}For example, the magnetic couplings of rank 1 are the independent entries of the level's \mbox{$\mathnormal{g}$~tensor} (Zeeman effect), and the electric couplings of rank 1 are those of a linear Stark effect. The electric couplings of rank 2 are the quadrupole, strain and crystal-field terms. \label{n:operator.kp}The column $\mathbf{k}\cdot\mathbf{p}$ counts the independent terms of degree 0 to 4 in the wave vector, odd under time reversal, of a $\mathbf{k}\cdot\mathbf{p}$ Hamiltonian of the level. Such a Hamiltonian applies at a point of this symmetry, such as a band extremum, a defect level or the center of the pseudo-Brillouin zone of a quasicrystal (the 8-, 10-, 12-fold and icosahedral groups). \label{n:head.coupling.span}\label{n:head.coupling.rank}A row also gives the operator span (\mbox{$\mathnormal{g}$~span}) and the \mbox{$\mathnormal{g}$-matrix} rank (\mbox{$\mathnormal{g}$~rank}) of the level's couplings of magnetic rank 1. \label{n:head.coupling.splits}The column splits lists the kinds and ranks $\ell \le 2$ that split the level in first order. \label{n:head.coupling.parity}The columns even and odd give the least rank at which a quantity even or odd under time reversal splits the level (a dash for none up to rank 12). The record and its file of couplings hold every coupling and the series (\texttt{level\symbol{95}couplings}, \texttt{vector\symbol{95}series}).
+{\small\begin{longtable}{@{}lrlllll@{}}\toprule
+level & $d$ & E & ET & MT & M & $\mathbf{k}\cdot\mathbf{p}$\\\midrule\endhead
 \bottomrule\endfoot\endlastfoot
-$\irrJp{1}{+1}$ & 3 & 3~0~6~0~6 & 0~2~0~3~0 & 0~0~3~0~3 & 0~5~0~6~0 & 7 & 3 & E0,2~ET1~MT2~M1 & 0 & 1\\*
-$\irrJp{2}{+1}$ & 5 & 5~0~12~0~15 & 0~4~0~9~0 & 0~0~7~0~10 & 0~9~0~14~0 & 13 & 3 & E0,2~ET1~MT2~M1 & 0 & 1\\
+$\irrJp{1}{+1}$ & 3 & 3~0~6~0~6 & 0~2~0~3~0 & 0~0~3~0~3 & 0~5~0~6~0 & 3~0~9~0~15\\*
+$\irrJp{2}{+1}$ & 5 & 5~0~12~0~15 & 0~4~0~9~0 & 0~0~7~0~10 & 0~9~0~14~0 & 5~0~17~0~32\\
+\bottomrule\end{longtable}}
+{\small\begin{longtable}{@{}lrrlrr@{}}\toprule
+level & \mbox{$\mathnormal{g}$ span} & \mbox{$\mathnormal{g}$ rank} & splits & even & odd\\\midrule\endhead
+\bottomrule\endfoot\endlastfoot
+$\irrJp{1}{+1}$ & 7 & 3 & E0,2~ET1~MT2~M1 & 0 & 1\\*
+$\irrJp{2}{+1}$ & 13 & 3 & E0,2~ET1~MT2~M1 & 0 & 1\\
 \bottomrule\end{longtable}}
 The corepresentations $\irr{a}_{\ptag{g}}$ and $\irr{a}_{\ptag{u}}$ and the members of $\conjpair{1}\irr{e}_{n,\ptag{g}}$, $\conjpair{2}\irr{e}_{n,\ptag{g}}$, $\conjpair{1}\irr{e}_{n,\ptag{u}}$ and $\conjpair{2}\irr{e}_{n,\ptag{u}}$ have dimension 1 and couple to a quantity only through the multipoles of section~\ref{s:multipoles}.
 \needspace{103pt}

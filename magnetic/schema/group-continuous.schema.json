@@ -1437,13 +1437,13 @@
             "additionalProperties": false,
             "description": "See CONVENTIONS.md section 37.6.",
             "properties": {
-              "J": {
-                "description": "See CONVENTIONS.md section 37.6.",
-                "type": "integer"
-              },
               "kind": {
                 "description": "See CONVENTIONS.md section 37.6.",
                 "type": "string"
+              },
+              "l": {
+                "description": "See CONVENTIONS.md section 37.6.",
+                "type": "integer"
               },
               "multiplicity": {
                 "description": "See CONVENTIONS.md section 37.6.",
@@ -1451,8 +1451,8 @@
               }
             },
             "required": [
-              "J",
               "kind",
+              "l",
               "multiplicity"
             ],
             "type": "object"

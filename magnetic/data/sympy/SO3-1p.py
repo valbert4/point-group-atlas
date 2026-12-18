@@ -4109,18 +4109,18 @@ o3m = {
                 ]
             }
         ],
-        'every_rank': {'electric': '1 for J = 0', 'electric-toroidal': '1 for J = 0'},
+        'every_rank': {'electric': '1 for l = 0', 'electric-toroidal': '1 for l = 0'},
         'multipoles': [
-            {'J': 0, 'kind': 'electric', 'multiplicity': 1},
-            {'J': 1, 'kind': 'electric', 'multiplicity': 0},
-            {'J': 2, 'kind': 'electric', 'multiplicity': 0},
-            {'J': 3, 'kind': 'electric', 'multiplicity': 0},
-            {'J': 4, 'kind': 'electric', 'multiplicity': 0},
-            {'J': 0, 'kind': 'electric-toroidal', 'multiplicity': 1},
-            {'J': 1, 'kind': 'electric-toroidal', 'multiplicity': 0},
-            {'J': 2, 'kind': 'electric-toroidal', 'multiplicity': 0},
-            {'J': 3, 'kind': 'electric-toroidal', 'multiplicity': 0},
-            {'J': 4, 'kind': 'electric-toroidal', 'multiplicity': 0}
+            {'kind': 'electric', 'l': 0, 'multiplicity': 1},
+            {'kind': 'electric', 'l': 1, 'multiplicity': 0},
+            {'kind': 'electric', 'l': 2, 'multiplicity': 0},
+            {'kind': 'electric', 'l': 3, 'multiplicity': 0},
+            {'kind': 'electric', 'l': 4, 'multiplicity': 0},
+            {'kind': 'electric-toroidal', 'l': 0, 'multiplicity': 1},
+            {'kind': 'electric-toroidal', 'l': 1, 'multiplicity': 0},
+            {'kind': 'electric-toroidal', 'l': 2, 'multiplicity': 0},
+            {'kind': 'electric-toroidal', 'l': 3, 'multiplicity': 0},
+            {'kind': 'electric-toroidal', 'l': 4, 'multiplicity': 0}
         ],
         'rings': {
             'axial_even': 'rotation/SO3#/invariants',
@@ -4182,7 +4182,7 @@ o3m = {
         ]
     },
     'level_couplings': {
-        'condition_grammar': ['always', 'K even', 'K odd', 'K <= 2J', 'K > 2J'],
+        'condition_grammar': ['always', 'l even', 'l odd', 'l <= 2J', 'l > 2J'],
         'families': [
             {
                 'case': 'a',
@@ -4192,24 +4192,24 @@ o3m = {
                 'kramers': False,
                 'rules': {
                     'electric': [
-                        {'condition': 'K even, K <= 2J', 'count': 1},
-                        {'condition': 'K even, K > 2J', 'count': 0},
-                        {'condition': 'K odd', 'count': 0}
+                        {'condition': 'l even, l <= 2J', 'count': 1},
+                        {'condition': 'l even, l > 2J', 'count': 0},
+                        {'condition': 'l odd', 'count': 0}
                     ],
                     'electric-toroidal': [
-                        {'condition': 'K even, K <= 2J', 'count': 1},
-                        {'condition': 'K even, K > 2J', 'count': 0},
-                        {'condition': 'K odd', 'count': 0}
+                        {'condition': 'l even, l <= 2J', 'count': 1},
+                        {'condition': 'l even, l > 2J', 'count': 0},
+                        {'condition': 'l odd', 'count': 0}
                     ],
                     'magnetic': [
-                        {'condition': 'K even', 'count': 0},
-                        {'condition': 'K odd, K <= 2J', 'count': 1},
-                        {'condition': 'K odd, K > 2J', 'count': 0}
+                        {'condition': 'l even', 'count': 0},
+                        {'condition': 'l odd, l <= 2J', 'count': 1},
+                        {'condition': 'l odd, l > 2J', 'count': 0}
                     ],
                     'magnetic-toroidal': [
-                        {'condition': 'K even', 'count': 0},
-                        {'condition': 'K odd, K <= 2J', 'count': 1},
-                        {'condition': 'K odd, K > 2J', 'count': 0}
+                        {'condition': 'l even', 'count': 0},
+                        {'condition': 'l odd, l <= 2J', 'count': 1},
+                        {'condition': 'l odd, l > 2J', 'count': 0}
                     ]
                 }
             }
@@ -4414,7 +4414,7 @@ o3m = {
                 }
             }
         ],
-        'symbols': {'index': 'J', 'rank': 'K'}
+        'symbols': {'index': 'J', 'rank': 'l'}
     },
     'schema': 'point-group-atlas/magnetic/group-continuous/1',
     'subduction_corepresentations': {

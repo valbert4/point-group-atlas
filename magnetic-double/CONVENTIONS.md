@@ -218,10 +218,10 @@ indicator of $`\Lambda`$ is
 ```
 
 the sum over the antiunitary elements $`\mathsfit{b}`$ of the group, their squares taken by the law of section 40.2.
-It gives the case of $`\Lambda`$ as in section 32.1. In magnetic type II the indicator is $`\iota = -\nu_{\mathrm{FS}}`$
-(section 7), since $`\varTheta^2 = \bar{\mathsfit{E}}`$ acts on a spinor irrep as $`-1`$. Thus a pseudoreal spinor irrep
-of $`\mathsf{2G}`$ alone is of case (a), a real one is of case (b), and a complex one forms a corepresentation of case
-(c) with its complex conjugate.
+It gives the case of $`\Lambda`$ as in section 32.1 [DW62a], [BC72, eq. 7.3.51]. In magnetic type II the indicator is
+$`\iota = -\nu_{\mathrm{FS}}`$ (section 7), since $`\varTheta^2 = \bar{\mathsfit{E}}`$ acts on a spinor irrep as
+$`-1`$. Thus a pseudoreal spinor irrep of $`\mathsf{2G}`$ alone is of case (a), a real one is of case (b), and a
+complex one forms a corepresentation of case (c) with its complex conjugate.
 
 Among the 122 crystallographic groups of magnetic types I to III, a group has a spinor corepresentation of dimension
 greater than 1 exactly when it allows no magnetization [SGY+26, GCSL26]. The records give
@@ -349,7 +349,11 @@ antisymmetrized square, and one odd under it through the symmetrized square (sec
 ### 45.2 Couplings of a level
 
 The couplings of a spinor level are those of section 35.2, with the spinor corepresentations of section 42 and the
-restrictions of $`D^{(J,p)}`$ of the parent with $`p = +1`$ and $`J = 1/2`$ or $`3/2`$. Time reversal acts on the kets
+restrictions of $`D^{(J,p)}`$ of the parent with $`p = +1`$ and $`J = 1/2`$ or $`3/2`$. As in section 35.2, a count is
+the number of independent real constants in the most general term of its kind and rank in an effective Hamiltonian of
+the level. For example, the magnetic couplings of rank 1 are the independent entries of the level's
+$`\mathnormal{g}`$ tensor (Zeeman effect), and the electric couplings of rank 1 are those of a linear Stark effect.
+The electric couplings of rank 2 are the quadrupole, strain and crystal-field terms. Time reversal acts on the kets
 of these restrictions as in section 41.1. The element $`\bar{\mathsfit{E}}`$ acts as $`+1`$ on the operators on a
 spinor level, so they form a representation of $`\mathsf{M}`$ (section 45.1). In magnetic type II time reversal
 squares to $`-1`$ on a spinor level. A copy in the operators of section 35.2 thus has the time parity opposite to its
@@ -686,11 +690,11 @@ The field `subgroup_classes` has `classes`, the pointer to the closed subgroups 
 
 The couplings of a spinor level of a continuous group are those of section 37.8, with the spinor families of
 section 49.2 and, in an axial group, the restrictions `"D(1/2)"` and `"D(3/2)"` of section 45.2. Time reversal acts on
-their kets as in section 41.1. In $`\mathsf{SU(2)1'}`$, $`\mathsf{Pin^{-}(3)1'}`$ and $`\mathsf{Pin^{-}(3)}(\mathsf{SU(2)})`$
-these restrictions are members of the family, and the record holds the members of $`J \le 7/2`$. In these records the
-index of the family has the symbol `j`, so the bounds of section 37.8 read `"K <= 2j"` and `"K > 2j"`. The index of
-a spinor member is a half-integer, such as `"7/2"`. In magnetic type III a copy in the operators of a member of an axial group
-comes from the spinor family laws of section 49.5.
+their kets as in section 41.1. In $`\mathsf{SU(2)1'}`$, $`\mathsf{Pin^{-}(3)1'}`$ and
+$`\mathsf{Pin^{-}(3)}(\mathsf{SU(2)})`$ these restrictions are members of the family, and the record holds the members
+of $`J \le 7/2`$. In these records the index of the family has the symbol `j`, so the bounds of section 37.8 read
+`"l <= 2j"` and `"l > 2j"`. The index of a spinor member is a half-integer, such as `"7/2"`. In magnetic type III a
+copy in the operators of a member of an axial group comes from the spinor family laws of section 49.5.
 
 The records of the double point groups give a spinor family no alias. The `alias` of a spinor member is thus
 `"Omega = 3/2"` in an axial group and `"J = 3/2"` in a spherical one, with its index. A member of dimension 1 takes
@@ -835,9 +839,11 @@ This index lists the common notation of the documents and selected symbols of th
 | $`J_1, J_2`$ | the angular momenta of the two factors of a product, or the indices of their families | 10 |
 | $`K`$ | the complex conjugation | 42.2 |
 | $`k`$ | the index of an element of the group (from 0), with $`k'`$ a second one | 9 |
+| $`\mathbf{k}\cdot\mathbf{p}`$ | the $`\mathbf{k}\cdot\mathbf{p}`$ Hamiltonian of a level, a series in the wave vector $`\mathbf{k}`$, odd under time reversal, with $`\mathbf{p}`$ the momentum | 45.2 |
 | $`k^{-1}`$ | the index of the inverse of an element | 0.1 |
 | $`\kappa`$ | the copy index of an irrep or of a corepresentation | 0.1 |
 | kind | the kind of a quantity by its letters, E, ET, MT or M, in the rules of a continuous group | 49.7 |
+| $`\ell`$ | the rank of a quantity in the couplings of a level | 45.2 |
 | $`\Lambda`$ | an irrep of a subgroup | 12 |
 | $`\Lambda^{\mathsfit{a}}`$ | the conjugate irrep of a spinor irrep $`\Lambda`$, of matrices $`D^{\Lambda}(\mathsfit{a}\mathsfit{h}\mathsfit{a}^{-1})^{*}`$ | 42.1 |
 | level | a level of the group: a corepresentation of dimension at least 2, or the restriction of $`D^{(J,p)}`$ | 45.2 |

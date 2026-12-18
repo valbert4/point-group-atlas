@@ -473,32 +473,32 @@ o3m = <|
       |>
     },
     "every_rank" -> <|
-      "electric" -> "1 for J even",
-      "electric-toroidal" -> "1 for J even",
-      "magnetic" -> "1 for J odd",
-      "magnetic-toroidal" -> "1 for J odd"
+      "electric" -> "1 for l even",
+      "electric-toroidal" -> "1 for l even",
+      "magnetic" -> "1 for l odd",
+      "magnetic-toroidal" -> "1 for l odd"
     |>,
     "multipoles" -> {
-      <|"J" -> 0, "kind" -> "electric", "multiplicity" -> 1|>,
-      <|"J" -> 1, "kind" -> "electric", "multiplicity" -> 0|>,
-      <|"J" -> 2, "kind" -> "electric", "multiplicity" -> 1|>,
-      <|"J" -> 3, "kind" -> "electric", "multiplicity" -> 0|>,
-      <|"J" -> 4, "kind" -> "electric", "multiplicity" -> 1|>,
-      <|"J" -> 0, "kind" -> "electric-toroidal", "multiplicity" -> 1|>,
-      <|"J" -> 1, "kind" -> "electric-toroidal", "multiplicity" -> 0|>,
-      <|"J" -> 2, "kind" -> "electric-toroidal", "multiplicity" -> 1|>,
-      <|"J" -> 3, "kind" -> "electric-toroidal", "multiplicity" -> 0|>,
-      <|"J" -> 4, "kind" -> "electric-toroidal", "multiplicity" -> 1|>,
-      <|"J" -> 0, "kind" -> "magnetic-toroidal", "multiplicity" -> 0|>,
-      <|"J" -> 1, "kind" -> "magnetic-toroidal", "multiplicity" -> 1|>,
-      <|"J" -> 2, "kind" -> "magnetic-toroidal", "multiplicity" -> 0|>,
-      <|"J" -> 3, "kind" -> "magnetic-toroidal", "multiplicity" -> 1|>,
-      <|"J" -> 4, "kind" -> "magnetic-toroidal", "multiplicity" -> 0|>,
-      <|"J" -> 0, "kind" -> "magnetic", "multiplicity" -> 0|>,
-      <|"J" -> 1, "kind" -> "magnetic", "multiplicity" -> 1|>,
-      <|"J" -> 2, "kind" -> "magnetic", "multiplicity" -> 0|>,
-      <|"J" -> 3, "kind" -> "magnetic", "multiplicity" -> 1|>,
-      <|"J" -> 4, "kind" -> "magnetic", "multiplicity" -> 0|>
+      <|"kind" -> "electric", "l" -> 0, "multiplicity" -> 1|>,
+      <|"kind" -> "electric", "l" -> 1, "multiplicity" -> 0|>,
+      <|"kind" -> "electric", "l" -> 2, "multiplicity" -> 1|>,
+      <|"kind" -> "electric", "l" -> 3, "multiplicity" -> 0|>,
+      <|"kind" -> "electric", "l" -> 4, "multiplicity" -> 1|>,
+      <|"kind" -> "electric-toroidal", "l" -> 0, "multiplicity" -> 1|>,
+      <|"kind" -> "electric-toroidal", "l" -> 1, "multiplicity" -> 0|>,
+      <|"kind" -> "electric-toroidal", "l" -> 2, "multiplicity" -> 1|>,
+      <|"kind" -> "electric-toroidal", "l" -> 3, "multiplicity" -> 0|>,
+      <|"kind" -> "electric-toroidal", "l" -> 4, "multiplicity" -> 1|>,
+      <|"kind" -> "magnetic-toroidal", "l" -> 0, "multiplicity" -> 0|>,
+      <|"kind" -> "magnetic-toroidal", "l" -> 1, "multiplicity" -> 1|>,
+      <|"kind" -> "magnetic-toroidal", "l" -> 2, "multiplicity" -> 0|>,
+      <|"kind" -> "magnetic-toroidal", "l" -> 3, "multiplicity" -> 1|>,
+      <|"kind" -> "magnetic-toroidal", "l" -> 4, "multiplicity" -> 0|>,
+      <|"kind" -> "magnetic", "l" -> 0, "multiplicity" -> 0|>,
+      <|"kind" -> "magnetic", "l" -> 1, "multiplicity" -> 1|>,
+      <|"kind" -> "magnetic", "l" -> 2, "multiplicity" -> 0|>,
+      <|"kind" -> "magnetic", "l" -> 3, "multiplicity" -> 1|>,
+      <|"kind" -> "magnetic", "l" -> 4, "multiplicity" -> 0|>
     },
     "rings" -> <|
       "axial_even" -> "rotation/Dinf#/invariants",
@@ -695,7 +695,7 @@ o3m = <|
     }
   |>,
   "level_couplings" -> <|
-    "condition_grammar" -> {"always", "J even", "J odd", "J < 2n", "J >= 2n"},
+    "condition_grammar" -> {"always", "l even", "l odd", "l < 2n", "l >= 2n"},
     "families" -> {
       <|
         "case" -> "a",
@@ -703,20 +703,20 @@ o3m = <|
         "kramers" -> False,
         "rules" -> <|
           "electric" -> {
-            <|"condition" -> "J even", "count" -> 1|>,
-            <|"condition" -> "J odd", "count" -> 0|>
+            <|"condition" -> "l even", "count" -> 1|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           },
           "electric-toroidal" -> {
-            <|"condition" -> "J even", "count" -> 1|>,
-            <|"condition" -> "J odd", "count" -> 0|>
+            <|"condition" -> "l even", "count" -> 1|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           },
           "magnetic" -> {
-            <|"condition" -> "J even", "count" -> 0|>,
-            <|"condition" -> "J odd", "count" -> 1|>
+            <|"condition" -> "l even", "count" -> 0|>,
+            <|"condition" -> "l odd", "count" -> 1|>
           },
           "magnetic-toroidal" -> {
-            <|"condition" -> "J even", "count" -> 0|>,
-            <|"condition" -> "J odd", "count" -> 1|>
+            <|"condition" -> "l even", "count" -> 0|>,
+            <|"condition" -> "l odd", "count" -> 1|>
           }
         |>
       |>,
@@ -728,20 +728,20 @@ o3m = <|
         "kramers" -> False,
         "rules" -> <|
           "electric" -> {
-            <|"condition" -> "J even", "count" -> 1|>,
-            <|"condition" -> "J odd", "count" -> 0|>
+            <|"condition" -> "l even", "count" -> 1|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           },
           "electric-toroidal" -> {
-            <|"condition" -> "J even", "count" -> 1|>,
-            <|"condition" -> "J odd", "count" -> 0|>
+            <|"condition" -> "l even", "count" -> 1|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           },
           "magnetic" -> {
-            <|"condition" -> "J even", "count" -> 0|>,
-            <|"condition" -> "J odd", "count" -> 1|>
+            <|"condition" -> "l even", "count" -> 0|>,
+            <|"condition" -> "l odd", "count" -> 1|>
           },
           "magnetic-toroidal" -> {
-            <|"condition" -> "J even", "count" -> 0|>,
-            <|"condition" -> "J odd", "count" -> 1|>
+            <|"condition" -> "l even", "count" -> 0|>,
+            <|"condition" -> "l odd", "count" -> 1|>
           }
         |>
       |>,
@@ -753,20 +753,20 @@ o3m = <|
         "kramers" -> False,
         "rules" -> <|
           "electric" -> {
-            <|"condition" -> "J even", "count" -> 1|>,
-            <|"condition" -> "J odd", "count" -> 0|>
+            <|"condition" -> "l even", "count" -> 1|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           },
           "electric-toroidal" -> {
-            <|"condition" -> "J even", "count" -> 1|>,
-            <|"condition" -> "J odd", "count" -> 0|>
+            <|"condition" -> "l even", "count" -> 1|>,
+            <|"condition" -> "l odd", "count" -> 0|>
           },
           "magnetic" -> {
-            <|"condition" -> "J even", "count" -> 0|>,
-            <|"condition" -> "J odd", "count" -> 1|>
+            <|"condition" -> "l even", "count" -> 0|>,
+            <|"condition" -> "l odd", "count" -> 1|>
           },
           "magnetic-toroidal" -> {
-            <|"condition" -> "J even", "count" -> 0|>,
-            <|"condition" -> "J odd", "count" -> 1|>
+            <|"condition" -> "l even", "count" -> 0|>,
+            <|"condition" -> "l odd", "count" -> 1|>
           }
         |>
       |>
@@ -1079,7 +1079,7 @@ o3m = <|
         |>
       |>
     },
-    "symbols" -> <|"index" -> "n", "rank" -> "J"|>
+    "symbols" -> <|"index" -> "n", "rank" -> "l"|>
   |>,
   "level_operators" -> {},
   "orbit_space" -> <|

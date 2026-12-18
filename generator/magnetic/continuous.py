@@ -892,14 +892,14 @@ def level_operators(M, coreps):
 
 
 # ---------------------------------------------------------------- the invariants
-# The words of a multiplicity for every J, by its values at J = 0, 1, ..., 12.
-EVERY = (("0", lambda J: 0), ("1", lambda J: 1), ("1 for J even", lambda J: 1 - J % 2),
-         ("1 for J odd", lambda J: J % 2), ("1 for J = 0", lambda J: int(J == 0)))
+# The words of a multiplicity for every rank l, by its values at l = 0, 1, ..., 12.
+EVERY = (("0", lambda l: 0), ("1", lambda l: 1), ("1 for l even", lambda l: 1 - l % 2),
+         ("1 for l odd", lambda l: l % 2), ("1 for l = 0", lambda l: int(l == 0)))
 
 
 def multipoles(M):
-    """The multipoles of rank up to RANK_MAX and the rule of each kind for every rank (section
-    35.1), multiplicities of the trivial irrep and of chi of G in D^(J,p)."""
+    """The multipoles of rank l up to RANK_MAX and the rule of each kind for every rank (section
+    35.1), multiplicities of the trivial irrep and of chi of G in D^(l,p)."""
     G = M.G
     poles, rules = [], {}
     top = G.rec["subduction_o3"]["J_range"][1]
@@ -917,7 +917,7 @@ def multipoles(M):
         if len(words) != 1:
             raise AssertionError("%s: the multipoles %s: %s" % (G.stem, kind, values))
         rules[kind] = words[0]
-        poles += [{"kind": kind, "J": J, "multiplicity": values[J]} for J in range(RANK_MAX + 1)]
+        poles += [{"kind": kind, "l": J, "multiplicity": values[J]} for J in range(RANK_MAX + 1)]
     return poles, rules
 
 

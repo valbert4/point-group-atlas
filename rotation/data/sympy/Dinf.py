@@ -1843,20 +1843,20 @@ o3t = {
         ]
     },
     'level_couplings': {
-        'condition_grammar': ['always', 'J even', 'J odd', 'J < 2n', 'J >= 2n'],
+        'condition_grammar': ['always', 'l even', 'l odd', 'l < 2n', 'l >= 2n'],
         'families': [
             {
                 'family': 'A1',
                 'rules': {
-                    'axial': [{'condition': 'J even', 'count': 1}, {'condition': 'J odd', 'count': 0}],
-                    'polar': [{'condition': 'J even', 'count': 1}, {'condition': 'J odd', 'count': 0}]
+                    'axial': [{'condition': 'l even', 'count': 1}, {'condition': 'l odd', 'count': 0}],
+                    'polar': [{'condition': 'l even', 'count': 1}, {'condition': 'l odd', 'count': 0}]
                 }
             },
             {
                 'family': 'A2',
                 'rules': {
-                    'axial': [{'condition': 'J even', 'count': 1}, {'condition': 'J odd', 'count': 0}],
-                    'polar': [{'condition': 'J even', 'count': 1}, {'condition': 'J odd', 'count': 0}]
+                    'axial': [{'condition': 'l even', 'count': 1}, {'condition': 'l odd', 'count': 0}],
+                    'polar': [{'condition': 'l even', 'count': 1}, {'condition': 'l odd', 'count': 0}]
                 }
             },
             {
@@ -1864,8 +1864,8 @@ o3t = {
                 'from': '1',
                 'index': 'n',
                 'rules': {
-                    'axial': [{'condition': 'J < 2n', 'count': 1}, {'condition': 'J >= 2n', 'count': 2}],
-                    'polar': [{'condition': 'J < 2n', 'count': 1}, {'condition': 'J >= 2n', 'count': 2}]
+                    'axial': [{'condition': 'l < 2n', 'count': 1}, {'condition': 'l >= 2n', 'count': 2}],
+                    'polar': [{'condition': 'l < 2n', 'count': 1}, {'condition': 'l >= 2n', 'count': 2}]
                 }
             }
         ],
@@ -2042,7 +2042,7 @@ o3t = {
                 }
             }
         ],
-        'symbols': {'index': 'n', 'rank': 'J'}
+        'symbols': {'index': 'n', 'rank': 'l'}
     },
     'orbifold': {'reason': 'continuous-group', 'value': None},
     'orbit_space': {

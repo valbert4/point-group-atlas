@@ -7863,10 +7863,10 @@
   "level_couplings": {
     "condition_grammar": [
       "always",
-      "K even",
-      "K odd",
-      "K <= 2j",
-      "K > 2j"
+      "l even",
+      "l odd",
+      "l <= 2j",
+      "l > 2j"
     ],
     "families": [
       {
@@ -7876,29 +7876,29 @@
         "rules": {
           "axial": [
             {
-              "condition": "K even",
+              "condition": "l even",
               "count": 0
             },
             {
-              "condition": "K odd, K <= 2j",
+              "condition": "l odd, l <= 2j",
               "count": 1
             },
             {
-              "condition": "K odd, K > 2j",
+              "condition": "l odd, l > 2j",
               "count": 0
             }
           ],
           "polar": [
             {
-              "condition": "K even, K <= 2j",
+              "condition": "l even, l <= 2j",
               "count": 1
             },
             {
-              "condition": "K even, K > 2j",
+              "condition": "l even, l > 2j",
               "count": 0
             },
             {
-              "condition": "K odd",
+              "condition": "l odd",
               "count": 0
             }
           ]
@@ -7911,29 +7911,29 @@
         "rules": {
           "axial": [
             {
-              "condition": "K even",
+              "condition": "l even",
               "count": 0
             },
             {
-              "condition": "K odd, K <= 2j",
+              "condition": "l odd, l <= 2j",
               "count": 1
             },
             {
-              "condition": "K odd, K > 2j",
+              "condition": "l odd, l > 2j",
               "count": 0
             }
           ],
           "polar": [
             {
-              "condition": "K even, K <= 2j",
+              "condition": "l even, l <= 2j",
               "count": 1
             },
             {
-              "condition": "K even, K > 2j",
+              "condition": "l even, l > 2j",
               "count": 0
             },
             {
-              "condition": "K odd",
+              "condition": "l odd",
               "count": 0
             }
           ]
@@ -8655,7 +8655,7 @@
     ],
     "symbols": {
       "index": "j",
-      "rank": "K"
+      "rank": "l"
     }
   },
   "orbit_space": "rotation/O3#/orbit_space",

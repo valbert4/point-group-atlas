@@ -276376,7 +276376,7 @@ o3t := rec(
     ]
   ),
   ("level_couplings") := rec(
-    ("condition_grammar") := [ "always", "K even", "K odd", "K <= 2J", "K > 2J" ],
+    ("condition_grammar") := [ "always", "l even", "l odd", "l <= 2J", "l > 2J" ],
     ("families") := [
       rec(
         ("family") := "D",
@@ -276384,12 +276384,12 @@ o3t := rec(
         ("index") := "J",
         ("rules") := rec(
           ("axial") := [
-            rec( ("condition") := "K <= 2J", ("count") := 1 ),
-            rec( ("condition") := "K > 2J", ("count") := 0 )
+            rec( ("condition") := "l <= 2J", ("count") := 1 ),
+            rec( ("condition") := "l > 2J", ("count") := 0 )
           ],
           ("polar") := [
-            rec( ("condition") := "K <= 2J", ("count") := 1 ),
-            rec( ("condition") := "K > 2J", ("count") := 0 )
+            rec( ("condition") := "l <= 2J", ("count") := 1 ),
+            rec( ("condition") := "l > 2J", ("count") := 0 )
           ]
         )
       )
@@ -276535,7 +276535,7 @@ o3t := rec(
         )
       )
     ],
-    ("symbols") := rec( ("index") := "J", ("rank") := "K" )
+    ("symbols") := rec( ("index") := "J", ("rank") := "l" )
   ),
   ("orbifold") := rec( ("reason") := "continuous-group", ("value") := fail ),
   ("orbit_space") := rec(

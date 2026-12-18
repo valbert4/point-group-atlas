@@ -1159,10 +1159,10 @@
   "level_couplings": {
     "condition_grammar": [
       "always",
-      "J even",
-      "J odd",
-      "J < 2n",
-      "J >= 2n"
+      "l even",
+      "l odd",
+      "l < 2n",
+      "l >= 2n"
     ],
     "families": [
       {
@@ -2189,7 +2189,7 @@
     ],
     "symbols": {
       "index": "n",
-      "rank": "J"
+      "rank": "l"
     }
   },
   "level_operators": [],

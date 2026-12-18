@@ -218,7 +218,7 @@ multiplication table of $`\mathsf{G}`$ (section 4.1). The indicator of $`\Lambda
 ```
 
 the sum over $`\mathsf{G}`$ in magnetic type II, where it is the Frobenius–Schur indicator $`\nu_{\mathrm{FS}}`$
-of section 7. It gives the case of $`\Lambda`$ [DW62a]:
+of section 7. It gives the case of $`\Lambda`$ [DW62a], [BC72, eq. 7.3.51]:
 
 - Case (a), $`\iota = +1`$: $`\Lambda^{\mathsfit{a}}`$ is equivalent to $`\Lambda`$, and $`\Lambda`$ alone forms
   a corepresentation of the same dimension.
@@ -248,7 +248,7 @@ A corepresentation $`\mathcal{D}`$ is written in the order of operators: the pro
 $`\mathsfit{g}`$ first, then $`\mathsfit{h}`$, is $`\mathcal{D}(\mathsfit{h})\, \mathcal{D}(\mathsfit{g})`$. A
 unitary element acts by the transposes $`D^{\Lambda}(\mathsfit{h})^{\top}`$ of the matrices of section 9, and
 the representative by a unitary matrix times the complex conjugation $`K`$. In the cases (a) and (b) the matrix
-$`N`$ is unitary, with
+$`N`$ is unitary [BC72, eq. 7.3.52], with
 
 ```math
 D^{\Lambda}(\mathsfit{h})^{\top} N = N\, D^{\Lambda^{\mathsfit{a}}}(\mathsfit{h})^{\top} \quad \text{for every } \mathsfit{h} \in \mathsf{H}, \qquad N N^{*} = \iota\, D^{\Lambda}(\mathsfit{a}^2)^{\top}.
@@ -517,22 +517,22 @@ alone and in pairs. It has these fields:
 - `rings`: for each kind, the pointer to the field `invariants` (section 13.1) of the record of its image, or the
   null `outside-the-catalogue`. The frame of the image carries these invariants into the frame of the record of
   $`\mathsf{M}`$.
-- `multipoles`: one entry for each kind of multipole and each rank up to 4, with `kind`, `J` (the rank) and
+- `multipoles`: one entry for each kind of multipole and each rank up to 4, with `kind`, `l` (the rank $`\ell`$) and
   `multiplicity`, the pointer to its multiplicity in the field `subduction_o3` of $`\mathsf{G}`$ (section 11).
 - `bases`: the pointer to the symmetry-adapted bases of $`\mathsf{G}`$ (section 14), whose blocks give the forms
-  of the multipoles, each a hermitian operator. A multipole of parity $`-(-1)^{J}`$ that transforms as $`\Gamma`$
+  of the multipoles, each a hermitian operator. A multipole of parity $`-(-1)^{\ell}`$ that transforms as $`\Gamma`$
   takes the forms of the block of the product of $`\Gamma`$ and the determinant character (section 14.1, rule 6).
 - `two_vectors`: the invariants in a polar vector even under time reversal and an axial vector odd under time
   reversal, such as an electric polarization and a magnetization, with `kinds`, `counts` and `polynomials`.
 - `vector_pairs`: the invariants in the other nine pairs of kinds, each entry as `two_vectors`.
 
-A multipole of rank $`J`$ is a copy of an irrep of $`\mathsf{G}`$ in $`D^{(J,p)}`$ (section 11). Its kind fixes the
-irrep and the parity $`p`$:
+A multipole of rank $`\ell`$ is a copy of an irrep of $`\mathsf{G}`$ in $`D^{(\ell,p)}`$ (section 11). Its kind fixes
+the irrep and the parity $`p`$:
 
-- `electric`: the trivial irrep and $`p = (-1)^{J}`$.
-- `electric-toroidal`: the trivial irrep and $`p = -(-1)^{J}`$.
-- `magnetic-toroidal`: $`\chi`$ and $`p = (-1)^{J}`$.
-- `magnetic`: $`\chi`$ and $`p = -(-1)^{J}`$.
+- `electric`: the trivial irrep and $`p = (-1)^{\ell}`$.
+- `electric-toroidal`: the trivial irrep and $`p = -(-1)^{\ell}`$.
+- `magnetic-toroidal`: $`\chi`$ and $`p = (-1)^{\ell}`$.
+- `magnetic`: $`\chi`$ and $`p = -(-1)^{\ell}`$.
 
 A group of magnetic type II has the first two kinds only. The operators on a spin that $`\mathsf{M}`$ allows are
 the electric multipoles of even rank and the magnetic multipoles of odd rank.
@@ -560,24 +560,30 @@ names that pair.
 A level of $`\mathsf{M}`$ is a corepresentation $`\mathcal{D}`$ of $`\mathsf{M}`$ (section 32.2) of any dimension, or
 the restriction to $`\mathsf{M}`$ of $`D^{(J,p)}`$ (section 11) with $`p = +1`$ and $`J = 1`$ or 2. The kets of such a
 restriction are $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$, $`m = J, \dots, -J`$, with time reversal as in section 31.1.
-A quantity of rank $`J`$ has one of the four kinds of section 35.1, which fixes its parity $`p`$ and its time
-parity. The time parity is $`+1`$ for the two electric kinds and $`-1`$ for the two magnetic ones. The spherical
-components $`T^{(J)}_{m}`$ of the quantity transform as the kets of $`D^{(J,p)}`$, and time reversal takes
-$`T^{(J)}_{m}`$ to the time parity times $`(-1)^{m} T^{(J)}_{-m}`$. A coupling of a level to a quantity of rank $`J`$ is a Hermitian operator
+A quantity of rank $`\ell`$ has one of the four kinds of section 35.1, which fixes its parity $`p`$ and its time parity.
+The time parity is $`+1`$ for the two electric kinds and $`-1`$ for the two magnetic ones. The spherical components
+$`T^{(\ell)}_{q}`$ of the quantity, $`q = \ell, \dots, -\ell`$, transform as the kets of
+$`D^{(\ell,p)}`$, and time reversal takes $`T^{(\ell)}_{q}`$ to the time parity times
+$`(-1)^{q} T^{(\ell)}_{-q}`$. A coupling of a level to a quantity of rank $`\ell`$ is a Hermitian
+operator
 
 ```math
-H = \sum_{\mu,\nu,m} c_{\mu\nu m}\, \lvert\mu\rangle\langle\nu\rvert \otimes T^{(J)}_{m}, \qquad \sum_{\mu,\nu,m} \lvert c_{\mu\nu m}\rvert^{2} = 1,
+H = \sum_{\mu,\nu,q} c_{\mu\nu q}\, \lvert\mu\rangle\langle\nu\rvert \otimes T^{(\ell)}_{q}, \qquad \sum_{\mu,\nu,q} \lvert c_{\mu\nu q}\rvert^{2} = 1,
 ```
 
-invariant under $`\mathsf{M}`$, where $`\mu`$ and $`\nu`$ run over the partners of the level. Its coefficients
-satisfy $`c_{\nu\mu,-m} = (-1)^{m} c_{\mu\nu m}^{*}`$. The count of a kind and a rank is the number of linearly
-independent couplings, a sum of characters over the elements of $`\mathsf{M}`$.
+invariant under $`\mathsf{M}`$, where $`\mu`$ and $`\nu`$ run over the partners of the level. Its coefficients satisfy
+$`c_{\nu\mu,-q} = (-1)^{q} c_{\mu\nu q}^{*}`$. The count of a kind and a rank
+is the number of linearly independent couplings, a sum of characters over the elements of $`\mathsf{M}`$. A count is
+thus the number of independent real constants in the most general term of that kind and rank in an effective
+Hamiltonian of the level. For example, the magnetic couplings of rank 1 are the independent entries of the level's
+$`\mathnormal{g}`$ tensor (Zeeman effect), and the electric couplings of rank 1 are those of a linear Stark effect.
+The electric couplings of rank 2 are the quadrupole, strain and crystal-field terms.
 
 The elements act on the space of a level by the complex conjugate of $`\mathcal{D}`$, as where a function moves with
 the points (section 32.2). A unitary element $`\mathsfit{h}`$ thus takes an operator $`X`$ on the space to
 $`\mathcal{D}(\mathsfit{h})^{*} X\, \mathcal{D}(\mathsfit{h})^{\top}`$. An antiunitary element, of matrix $`U K`$ in
 $`\mathcal{D}`$ (section 38), takes $`X`$ to $`U^{*} X^{*} U^{\top}`$. In the same convention a unitary
-element of rotation part $`\mathsfit{R}`$ moves the components $`T^{(J)}_{m}`$ as the kets under
+element of rotation part $`\mathsfit{R}`$ moves the components $`T^{(\ell)}_{q}`$ as the kets under
 $`U(\mathsfit{R})`$ (section 4.3), times $`p`$ when it is improper. On a restriction, the complex conjugate of
 $`\mathcal{D}(\mathsfit{h})`$ is $`U(\mathsfit{R})`$, and that of $`\mathcal{D}(\varTheta)`$ is the matrix of
 time reversal of section 31.1. The partner law of the records (section 4.1) is the action of the inverses of the
@@ -587,31 +593,32 @@ The file `data/level_couplings/<M>.json.gz` of a record, gzipped as the bases fi
 couplings. It has the fields `schema`, `group` (the name of the record) and `levels`. Each level has `level` and
 `rows`, which gives for each kind the `couplings`, a list for each rank from 0 to 4. A coupling has `copy` (1, 2,
 ...), its labels and `c`, which maps the key of each nonzero coefficient, such as `"1,2,-1"`, to its value. In a key,
-$`\mu`$ and $`\nu`$ count from 1 in the order of the partners, and $`m`$ runs from $`J`$ down to $`-J`$. A value has
-the fields `e` and `r` of the amplitude $`e\sqrt{r}`$, as in the bases files. Here $`r = w/\mathcal{N}`$, with
-$`w`$ the weight $`F_m`$ of the component (section 14), times the weights of the kets $`\mu`$ and $`\nu`$ on a
-restriction. The sum $`\mathcal{N}`$ of $`\lvert e\rvert^{2} w`$ over the keys normalizes the coupling. Since
-$`r`$ is unchanged when $`\mu`$, $`\nu`$, $`m`$ become $`\nu`$, $`\mu`$, $`-m`$, the Hermiticity holds for $`e`$ alone,
-$`e_{\nu\mu,-m} = (-1)^{m} e_{\mu\nu m}^{*}`$. The file is listed in `index.json` with its size and digest.
+$`\mu`$ and $`\nu`$ count from 1 in the order of the partners, and $`q`$ runs from $`\ell`$ down to $`-\ell`$.
+A value has the fields `e` and `r` of the amplitude $`e\sqrt{r}`$, as in the bases files. Here $`r = w/\mathcal{N}`$,
+with $`w`$ the weight $`F_{q}`$ of the component (section 14), times the weights of the kets $`\mu`$ and
+$`\nu`$ on a restriction. The sum $`\mathcal{N}`$ of $`\lvert e\rvert^{2} w`$ over the keys normalizes the coupling.
+Since $`r`$ is unchanged when $`\mu`$, $`\nu`$, $`q`$ become $`\nu`$, $`\mu`$, $`-q`$, the
+Hermiticity holds for $`e`$ alone,
+$`e_{\nu\mu,-q} = (-1)^{q} e_{\mu\nu q}^{*}`$. The file is listed in
+`index.json` with its size and digest.
 
-In magnetic type II the couplings inherit the copies of the records. A corepresentation $`\Gamma`$ of
-$`\mathsf{M}`$ runs in the order of `corepresentations`, then its copies in the operators, then its copies in the
-quantity, with the labels `via` ($`\Gamma`$), `kappa_op` and `kappa_q`. A copy of $`\Gamma`$ in the operators is a
-copy of $`\Gamma`$ in $`\mathcal{D} \otimes \mathcal{D}`$ (section 38.1). Each of its columns is read as a matrix
-and multiplied on the right by $`U^{*}`$, where $`\mathcal{D}(\varTheta) = U K`$. Its time parity (`time_parity`)
-is its sign under the exchange of the two factors times the sign of $`\varTheta^{2}`$ on the level. A copy of
-$`\Gamma`$ in the quantity is a block of section 14 at $`J`$, adapted to time reversal. At the parity
-$`-(-1)^{J}`$ it is the block of volume I at that parity, built as in section 32.4. This block is that of rule 6 of
-section 14.1 for an axial or continuous $`\mathsf{G}`$ and that of section 14.3 otherwise. Two copies of the time parity of the kind give the coupling
-$`\sum_{\mu} A_{\mu} \otimes B_{\mu}^{\dagger}`$, normalized and multiplied by the factor `xi`, 1 or
-$`\mathrm{i}`$, that makes it Hermitian. Here $`A_{\mu}`$ and $`B_{\mu}`$ are the partners of the two copies. For a complex
-pair $`\Gamma`$ the sum $`X`$ runs over the partners of its first irrep, and the couplings are $`X + X^{\dagger}`$
-(`xi` 1) and then $`\mathrm{i}(X - X^{\dagger})`$ (`xi` i), each kept when it is nonzero. Both copies of a pair are
-adapted to time reversal by the matrix of the representative of section 32.2. Thus
-$`\varTheta X \varTheta^{-1} = X^{\dagger}`$ for two copies of equal time parity, and both couplings are invariant.
-On a restriction, the copies in the operators are the blocks at the ranks $`k = 0, \dots, 2J`$ applied to the unit
-tensor operators of $`D^{(J,p)}`$, of time parity $`(-1)^{k}`$. They are numbered by `kappa_op` in the order of
-$`k`$, then of the blocks.
+In magnetic type II the couplings inherit the copies of the records. A corepresentation $`\Gamma`$ of $`\mathsf{M}`$
+runs in the order of `corepresentations`, then its copies in the operators, then its copies in the quantity, with the
+labels `via` ($`\Gamma`$), `kappa_op` and `kappa_q`. A copy of $`\Gamma`$ in the operators is a copy of $`\Gamma`$ in
+$`\mathcal{D} \otimes \mathcal{D}`$ (section 38.1). Each of its columns is read as a matrix and multiplied on the
+right by $`U^{*}`$, where $`\mathcal{D}(\varTheta) = U K`$. Its time parity (`time_parity`) is its sign under the
+exchange of the two factors times the sign of $`\varTheta^{2}`$ on the level. A copy of $`\Gamma`$ in the quantity is
+a block of section 14 at $`\ell`$, adapted to time reversal. At the parity $`-(-1)^{\ell}`$ it is the block of volume
+I at that parity, built as in section 32.4. This block is that of rule 6 of section 14.1 for an axial or continuous
+$`\mathsf{G}`$ and that of section 14.3 otherwise. Two copies of the time parity of the kind give the coupling
+$`\sum_{\mu} A_{\mu} \otimes B_{\mu}^{\dagger}`$, normalized and multiplied by the factor `xi`, 1 or $`\mathrm{i}`$,
+that makes it Hermitian. Here $`A_{\mu}`$ and $`B_{\mu}`$ are the partners of the two copies. For a complex pair
+$`\Gamma`$ the sum $`X`$ runs over the partners of its first irrep, and the couplings are $`X + X^{\dagger}`$ (`xi` 1)
+and then $`\mathrm{i}(X - X^{\dagger})`$ (`xi` i), each kept when it is nonzero. Both copies of a pair are adapted to
+time reversal by the matrix of the representative of section 32.2. Thus $`\varTheta X \varTheta^{-1} = X^{\dagger}`$
+for two copies of equal time parity, and both couplings are invariant. On a restriction, the copies in the operators
+are the blocks at the ranks $`k = 0, \dots, 2J`$ applied to the unit tensor operators of $`D^{(J,p)}`$, of time parity
+$`(-1)^{k}`$. They are numbered by `kappa_op` in the order of $`k`$, then of the blocks.
 
 In magnetic type III the couplings follow the copies of section 32.4. A corepresentation $`\Gamma`$ of
 $`\mathsf{M}`$ runs in the order of `corepresentations`, except that the conjugate of an earlier corepresentation does
@@ -625,8 +632,8 @@ matrix $`Z`$ satisfies $`\mathcal{D}'(\mathsfit{h})^{\top} Z = Z\, \mathcal{D}(\
 $`\mathsfit{h} \in \mathsf{H}`$ and $`Z U_{1} = U^{*}_{2} Z^{*}`$. It takes the forms of section 33.1 on its row 1. On
 a restriction, the copies in the operators are the blocks of section 32.4 at the ranks $`k = 0, \dots, 2J`$, applied
 to the unit tensor operators as in magnetic type II. Their parity is $`+1`$, which is $`-(-1)^{k}`$ at odd $`k`$. A
-copy of $`\Gamma`$ in the quantity is a block of section 32.4 at the rank $`J`$ and the parity of the kind,
-$`-(-1)^{J}`$ for the kinds `electric-toroidal` and `magnetic`. Its row of kets is multiplied on the right by a unit
+copy of $`\Gamma`$ in the quantity is a block of section 32.4 at the rank $`\ell`$ and the parity of the kind,
+$`-(-1)^{\ell}`$ for the kinds `electric-toroidal` and `magnetic`. Its row of kets is multiplied on the right by a unit
 of the commutant of $`\Gamma`$. The units are 1 in case (a), 1 and the first matrix
 below in case (c) (`unit` `"1"` and `"i"`), and 1 and the three matrices below in case (b) (`"1"`, `"i"`, `"j"`,
 `"k"`). Each is written in blocks by the two irreps of $`\Gamma`$, an entry standing for that multiple of the
@@ -639,12 +646,13 @@ identity:
 ```
 
 Two such copies give the sum $`X = \sum_{\mu} A_{\mu} \otimes B_{\mu}^{\dagger}`$, where $`B_{\mu}^{\dagger}`$ is the
-adjoint of the operator $`B_{\mu}`$, the adjoint of $`T^{(J)}_{m}`$ being $`(-1)^{m} T^{(J)}_{-m}`$. The sum is
-invariant under $`\mathsf{H}`$, and the representative multiplies it by a sign. This sign is the time parity of the
-kind, times $`(-1)^{k}`$ for the unit tensor operators of rank $`k`$. The coupling is $`X + X^{\dagger}`$ for the sign
-$`+1`$ (`xi` 1) and $`\mathrm{i}(X - X^{\dagger})`$ for $`-1`$ (`xi` i), normalized. A coupling is kept when it is
-nonzero and independent of the couplings kept before it. Thus the couplings of a kind and a rank are as many as the
-count, and they span the invariant Hermitian tensors. A coupling of magnetic type III has no `time_parity`.
+adjoint of the operator $`B_{\mu}`$, the adjoint of $`T^{(\ell)}_{q}`$ being
+$`(-1)^{q} T^{(\ell)}_{-q}`$. The sum is invariant under $`\mathsf{H}`$, and the representative
+multiplies it by a sign. This sign is the time parity of the kind, times $`(-1)^{k}`$ for the unit tensor operators of
+rank $`k`$. The coupling is $`X + X^{\dagger}`$ for the sign $`+1`$ (`xi` 1) and $`\mathrm{i}(X - X^{\dagger})`$ for
+$`-1`$ (`xi` i), normalized. A coupling is kept when it is nonzero and independent of the couplings kept before it.
+Thus the couplings of a kind and a rank are as many as the count, and they span the invariant Hermitian tensors. A
+coupling of magnetic type III has no `time_parity`.
 
 The field `level_couplings` of a finite record has `file`, the name of the file, and `levels`. These are the
 corepresentations in the order of `corepresentations`, then the restrictions of $`D^{(1,+)}`$ and $`D^{(2,+)}`$. Each
@@ -688,8 +696,13 @@ chosen as for `series`. Its `bivariate` gives the counts in two vectors for the 
 section 35.1.
 
 A document sets in its section Couplings of a level the counts, `operator_span`, `g_matrix_rank`,
-`splits_first_order` and `first_rank_splitting` of each level of dimension at least 2 and of each restriction. A
-level of dimension 1 couples to a quantity only through the multipoles of the section Multipoles.
+`splits_first_order` and `first_rank_splitting` of each level of dimension at least 2 and of each restriction. The
+column $`\mathbf{k}\cdot\mathbf{p}`$ of that section gives the coefficients of degrees 0 to 4 of the series
+`polar_odd` of each such level. These coefficients count the independent terms of degree 0 to 4 in the wave vector,
+odd under time reversal, of a $`\mathbf{k}\cdot\mathbf{p}`$ Hamiltonian of the level. Such a Hamiltonian applies at
+a point of symmetry $`\mathsf{M}`$, such as a band extremum, a defect level or the center of the pseudo-Brillouin zone
+of a quasicrystal (the 8-, 10-, 12-fold and icosahedral groups). A level of dimension 1 couples to a quantity only
+through the multipoles of the section Multipoles.
 
 Continuous groups. The fields of a record of a continuous group follow section 37.8.
 
@@ -906,7 +919,7 @@ Each entry has these fields:
 ### 37.6 Multipoles and invariants
 
 An entry of `multipoles` (section 35.1) holds its `multiplicity` as a number. The field `every_rank` gives it for every
-rank, for each kind, as `"0"`, `"1"`, `"1 for J even"`, `"1 for J odd"` or `"1 for J = 0"`. The fields `two_vectors`
+rank, for each kind, as `"0"`, `"1"`, `"1 for l even"`, `"1 for l odd"` or `"1 for l = 0"`. The fields `two_vectors`
 and `vector_pairs` are as in section 35.1, their counts by Haar integrals.
 
 ### 37.7 Products and Clebsch–Gordan coefficients
@@ -945,28 +958,28 @@ integral, as in section 37.6.
 
 A rule gives the count of the members of a family for a kind at every index and rank. It lists pieces, each with a
 `condition` and the `count` at the indices and ranks that meet the condition, and every index and rank meets one
-condition. A condition is `"always"` or a conjunction of terms joined by `", "`. A term is the parity of the rank,
-such as `"J even"`, or a bound of the rank by twice the index. The bounds are `"J < 2n"` and `"J >= 2n"` in an axial
-group, and `"K <= 2J"` and `"K > 2J"` in a spherical one. There the index of a family is $`J`$, and the rank of the
-quantity is $`K`$, as in section 37.4. Each rule agrees with the Haar integrals at every rank up to 16 and every
-index up to 12 above the least.
+condition. A condition is `"always"` or a conjunction of terms joined by `", "`. A term is the parity of the rank `l`,
+such as `"l even"`, or a bound of the rank by twice the index. The bounds are `"l < 2n"` and `"l >= 2n"` in an axial
+group, and `"l <= 2J"` and `"l > 2J"` in a spherical one, where the index of a family is $`J`$. A document sets the
+rank `l` as $`\ell`$. Each rule agrees with the Haar integrals at every rank up to 16 and every index up to 12 above
+the least.
 
 The record holds the fields of a level of section 35.2 for each member of index at most 4, or of $`J \le 4`$ in a
 spherical group, and for each restriction. Its file holds their couplings at the ranks up to 4. The copy rules are
 those of section 35.2. In magnetic type II a copy in the operators of a member of an axial group is a copy of the
 family laws of `clebsch_gordan` at the member's index (section 37.7). A copy in the quantity is a block of
 section 14.1 at the parity of the quantity (rule 6). On a member of $`D^{(J)}`$, as on a restriction, the copy of
-$`D^{(K)}`$ in the operators is the unit tensor operator of rank $`K`$, and the kets form the copy in the quantity. In
-magnetic type III the copy rule is that of section 35.2. A copy in the operators of a member of an axial group is
-then a copy of the family laws of `clebsch_gordan` in the product of the member and its conjugate. A copy in the
-quantity is a block of section 32.4. On a member of $`D^{(J)}`$ the copies are those of magnetic type II times the
+$`D^{(\ell)}`$ in the operators is the unit tensor operator of rank $`\ell`$, and the kets form the copy in the
+quantity. In magnetic type III the copy rule is that of section 35.2. A copy in the operators of a member of an axial
+group is then a copy of the family laws of `clebsch_gordan` in the product of the member and its conjugate. A copy in
+the quantity is a block of section 32.4. On a member of $`D^{(J)}`$ the copies are those of magnetic type II times the
 splitting matrices of section 37.4.
 
 The field `level_couplings` of a continuous record has these fields:
 
 - `file`: the name of the file of the couplings, as in section 35.2.
 - `symbols`: the symbol `index` of the index of the families, `n` or `J`, and the symbol `rank` of the rank in the
-  conditions, `J` in an axial group and `K` in a spherical one.
+  conditions, `l`.
 - `condition_grammar`: `"always"` and the terms of the conditions.
 - `families`: the families of `corepresentations` in their order, each with `family`, `index` (its symbol), `from`
   (the least index) and `case`. The indices of a family step by 1 from `from`. Its `kramers` is that of a level of
@@ -1147,7 +1160,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsf{C_{\infty v}}`$ | $`\mathsf{C_{\infty}}`$ with the vertical mirrors | 3 |
 | $`C_{\Lambda}`$ | the first $`d_{\Lambda}`$ columns of a Clebsch–Gordan block $`C`$ of a corepresentation, those of its first irrep $`\Lambda`$ | 38 |
 | class | the class of an element, or a class | 0.1 |
-| $`c_{\mu\nu m}`$ | the coefficient of $`\lvert\mu\rangle\langle\nu\rvert \otimes T^{(J)}_{m}`$ in a coupling | 35.2 |
+| $`c_{\mu\nu q}`$ | the coefficient of $`\lvert\mu\rangle\langle\nu\rvert \otimes T^{(\ell)}_{q}`$ in a coupling | 35.2 |
 | $`\mathsf{C_{\mathnormal{N}}}`$ | the cyclic group of the $`N`$ rotations about $`z`$ | 3 |
 | $`\mathsf{C_{\mathnormal{N}h}}`$ | $`\mathsf{C_{\mathnormal{N}}}`$ with the horizontal mirror | 3 |
 | $`\mathsfit{C_{\mathnormal{n}}^{\mathnormal{k}}}`$ | the rotation by $`2\pi k/n`$ about an axis, written $`\mathsfit{C_{\mathnormal{n}}}`$ when $`k = 1`$ | 5 |
@@ -1225,8 +1238,10 @@ This index lists the common notation of the documents and selected symbols of th
 | $`J_1, J_2`$ | the angular momenta of the two factors of a product, or the indices of their families | 10 |
 | $`K`$ | the complex conjugation | 32.2 |
 | $`k`$ | the index of an element (from 0) | 9 |
+| $`\mathbf{k}\cdot\mathbf{p}`$ | the $`\mathbf{k}\cdot\mathbf{p}`$ Hamiltonian of a level, a series in the wave vector $`\mathbf{k}`$, odd under time reversal, with $`\mathbf{p}`$ the momentum | 35.2 |
 | $`\kappa`$ | the copy index of an irrep or of a corepresentation | 0.1 |
 | kind | the kind of a quantity by its letters, E, ET, MT or M, in the rules of a continuous group | 37.8 |
+| $`\ell`$ | the rank of a multipole or of a quantity in the couplings of a level | 35.1 |
 | $`\Lambda`$ | an irrep of a subgroup | 12 |
 | $`\Lambda^{\mathsfit{a}}`$ | the conjugate irrep of $`\Lambda`$, of matrices $`D^{\Lambda}(\mathsfit{a}\mathsfit{h}\mathsfit{a}^{-1})^{*}`$ | 32.1 |
 | level | a level of the group: a corepresentation of dimension at least 2, or the restriction of $`D^{(J,p)}`$ | 35.2 |
@@ -1292,7 +1307,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsf{T_{h}}`$ | $`\mathsf{T}`$ with the inversion | 3 |
 | $`\theta`$ | the sign of an element of the parent: $`+1`$ when it is unitary, $`-1`$ when it is antiunitary | 30.1 |
 | $`\varTheta`$ | time reversal | 30.1 |
-| $`T^{(J)}_{m}`$ | the spherical component $`m`$ of a quantity of rank $`J`$, which transforms as the ket $`\bigl\lvert{}^{J}_{\,m}\bigr\rangle`$ | 35.2 |
+| $`T^{(\ell)}_{q}`$ | the spherical component $`q`$ of a quantity of rank $`\ell`$, which transforms as the ket $`\bigl\lvert{}^{\ell}_{\,q}\bigr\rangle`$ | 35.2 |
 | $`\mathrm{tot}`$ | the normalization $`\sum_m \lvert e_m\rvert^2 F_m`$ of a basis vector | 14 |
 | type | the magnetic type of a subgroup, I, II or III | 36 |
 | $`U`$ | the unitary part of the matrix of the representative in a corepresentation, $`\mathcal{D}(\mathsfit{a}) = UK`$, with $`U_1`$ and $`U_2`$ those of two factors | 38 |

@@ -368,7 +368,7 @@ o3md := rec(
     ("vector_pairs") := "magnetic/Dinfh-Cinfv#/invariants/vector_pairs"
   ),
   ("level_couplings") := rec(
-    ("condition_grammar") := [ "always", "J even", "J odd", "J < 2n", "J >= 2n" ],
+    ("condition_grammar") := [ "always", "l even", "l odd", "l < 2n", "l >= 2n" ],
     ("families") := [
       rec(
         ("case") := "a",
@@ -378,24 +378,24 @@ o3md := rec(
         ("kramers") := true,
         ("rules") := rec(
           ("electric") := [
-            rec( ("condition") := "J even", ("count") := 1 ),
-            rec( ("condition") := "J odd, J < 2n", ("count") := 0 ),
-            rec( ("condition") := "J odd, J >= 2n", ("count") := 1 )
+            rec( ("condition") := "l even", ("count") := 1 ),
+            rec( ("condition") := "l odd, l < 2n", ("count") := 0 ),
+            rec( ("condition") := "l odd, l >= 2n", ("count") := 1 )
           ],
           ("electric-toroidal") := [
-            rec( ("condition") := "J even, J < 2n", ("count") := 1 ),
-            rec( ("condition") := "J even, J >= 2n", ("count") := 2 ),
-            rec( ("condition") := "J odd", ("count") := 0 )
+            rec( ("condition") := "l even, l < 2n", ("count") := 1 ),
+            rec( ("condition") := "l even, l >= 2n", ("count") := 2 ),
+            rec( ("condition") := "l odd", ("count") := 0 )
           ],
           ("magnetic") := [
-            rec( ("condition") := "J even", ("count") := 0 ),
-            rec( ("condition") := "J odd, J < 2n", ("count") := 1 ),
-            rec( ("condition") := "J odd, J >= 2n", ("count") := 2 )
+            rec( ("condition") := "l even", ("count") := 0 ),
+            rec( ("condition") := "l odd, l < 2n", ("count") := 1 ),
+            rec( ("condition") := "l odd, l >= 2n", ("count") := 2 )
           ],
           ("magnetic-toroidal") := [
-            rec( ("condition") := "J even, J < 2n", ("count") := 0 ),
-            rec( ("condition") := "J even, J >= 2n", ("count") := 1 ),
-            rec( ("condition") := "J odd", ("count") := 1 )
+            rec( ("condition") := "l even, l < 2n", ("count") := 0 ),
+            rec( ("condition") := "l even, l >= 2n", ("count") := 1 ),
+            rec( ("condition") := "l odd", ("count") := 1 )
           ]
         )
       )
@@ -624,7 +624,7 @@ o3md := rec(
         )
       )
     ],
-    ("symbols") := rec( ("index") := "n", ("rank") := "J" )
+    ("symbols") := rec( ("index") := "n", ("rank") := "l" )
   ),
   ("level_operators") := [
     rec(

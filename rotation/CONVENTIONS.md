@@ -2017,24 +2017,28 @@ $`\Sigma^+`$ along $`z`$ and $`\Pi`$ across it (section 16), $`\Sigma_{\mathrm{u
 
 ### 13.4 Couplings of a level
 
-A level of $`\mathsf{G}`$ is an irrep of $`\mathsf{G}`$ of any dimension, or the restriction to $`\mathsf{G}`$ of $`D^{(J,p)}`$
-(section 11) with $`p = +1`$ and $`J = 1`$ or 2. A coupling of a level to a quantity of rank $`J`$ is the invariant
-Hermitian operator of section 35.2, in a group without antiunitary elements. The four kinds of quantity of
-section 35.1 then merge in pairs. A quantity of rank $`J`$ is polar, of parity $`(-1)^{J}`$ like the electric and the
-magnetic toroidal kinds, or axial, of parity $`-(-1)^{J}`$ like the electric toroidal and the magnetic kinds. The count
-of a kind and a rank is the number of linearly independent couplings, a sum of characters over the elements of
-$`\mathsf{G}`$. Let the corepresentation of the level in the group of magnetic type II over $`\mathsf{G}`$ (section 30.1)
-have the case (a) (section 32.1). Each count is then the sum of the counts of the two merged kinds in the record of
-that group.
+A level of $`\mathsf{G}`$ is an irrep of $`\mathsf{G}`$ of any dimension, or the restriction to $`\mathsf{G}`$ of
+$`D^{(J,p)}`$ (section 11) with $`p = +1`$ and $`J = 1`$ or 2. A coupling of a level to a quantity of rank $`\ell`$ is
+the invariant Hermitian operator of section 35.2, in a group without antiunitary elements. The four kinds of quantity
+of section 35.1 then merge in pairs. A quantity of rank $`\ell`$ is polar, of parity $`(-1)^{\ell}`$ like the electric
+and the magnetic toroidal kinds, or axial, of parity $`-(-1)^{\ell}`$ like the electric toroidal and the magnetic
+kinds. The count of a kind and a rank is the number of linearly independent couplings, a sum of characters over the
+elements of $`\mathsf{G}`$. A count is thus the number of independent real constants in the most general term of that
+kind and rank in an effective Hamiltonian of the level. For example, the axial couplings of rank 1 are the independent
+entries of the level's $`\mathnormal{g}`$ tensor (Zeeman effect), and the polar couplings of rank 1 are those of a
+linear Stark effect. The polar couplings of rank 2 are the quadrupole, strain and crystal-field terms. Let the
+corepresentation of the level in the group of magnetic type II over $`\mathsf{G}`$ (section 30.1) have the case (a)
+(section 32.1). Each count is then the sum of the counts of the two merged kinds in the record of that group.
 
-The couplings inherit the copies of the record, as in magnetic type II without time reversal. They run over the
-irreps $`\Gamma`$ of $`\mathsf{G}`$ over $`\mathbb{R}`$ (section 6.4) in irrep order, then over the copies of $`\Gamma`$ in the
-operators, then over its copies in the quantity. The labels `via` (the id of $`\Gamma`$, or of the first irrep of a
-complex pair), `kappa_op` and `kappa_q` name them. A copy of $`\Gamma`$ in the operators on a level is a copy of
-$`\Gamma`$ in the product of the level and its conjugate irrep (section 10.3), the level itself when it is not complex.
-Each column of the copy is read as a matrix, the partners of the level down its rows. It is then multiplied on the
-right by the conjugate transpose of the block of the product into the trivial irrep, times $`\sqrt{d}`$. A copy of
-$`\Gamma`$ in the quantity is a block of section 14 at $`J`$, at the parity $`-(-1)^{J}`$ the block of section 35.2.
+The couplings inherit the copies of the record, as in magnetic type II without time reversal. They run over the irreps
+$`\Gamma`$ of $`\mathsf{G}`$ over $`\mathbb{R}`$ (section 6.4) in irrep order, then over the copies of $`\Gamma`$ in
+the operators, then over its copies in the quantity. The labels `via` (the id of $`\Gamma`$, or of the first irrep of
+a complex pair), `kappa_op` and `kappa_q` name them. A copy of $`\Gamma`$ in the operators on a level is a copy of
+$`\Gamma`$ in the product of the level and its conjugate irrep (section 10.3), the level itself when it is not
+complex. Each column of the copy is read as a matrix, the partners of the level down its rows. It is then multiplied
+on the right by the conjugate transpose of the block of the product into the trivial irrep, times $`\sqrt{d}`$. A copy
+of $`\Gamma`$ in the quantity is a block of section 14 at $`\ell`$, at the parity $`-(-1)^{\ell}`$ the block of
+section 35.2.
 
 Two copies give the sum $`X = \sum_\mu A_\mu \otimes B_\mu^\dagger`$ over the partners of $`\Gamma`$, or of the first
 irrep of a complex pair, where $`A_\mu`$ and $`B_\mu`$ are the partners of the two copies. The couplings are
@@ -2064,10 +2068,14 @@ also lists the counts in two vectors for the pairs `polar` and `polar`, `polar` 
 in section 35.2.
 
 A document sets in its section Couplings of a level the counts, `operator_span`, `g_matrix_rank`, `splits_first_order`
-and `first_rank_splitting` of each level of dimension at least 2 and of each restriction. A level of dimension 1
-couples to a quantity only through the identity. Its count at rank $`J`$ is thus the multiplicity $`b_\Gamma(J, p)`$
-(section 11) of the trivial irrep $`\Gamma`$, with $`p = (-1)^{J}`$ for a polar and $`p = -(-1)^{J}`$ for an axial
-quantity.
+and `first_rank_splitting` of each level of dimension at least 2 and of each restriction. The column
+$`\mathbf{k}\cdot\mathbf{p}`$ of that section gives the coefficients of degrees 0 to 4 of the series `polar` of each
+such level. These coefficients count the independent terms of degree 0 to 4 in the wave vector of a
+$`\mathbf{k}\cdot\mathbf{p}`$ Hamiltonian of the level. Such a Hamiltonian applies at a point of symmetry
+$`\mathsf{G}`$, such as a band extremum, a defect level or the center of the pseudo-Brillouin zone of a quasicrystal
+(the 8-, 10-, 12-fold and icosahedral groups). A level of dimension 1 couples to a quantity only through the identity.
+Its count at rank $`\ell`$ is thus the multiplicity $`b_\Gamma(\ell, p)`$ (section 11) of the trivial irrep
+$`\Gamma`$, with $`p = (-1)^{\ell}`$ for a polar and $`p = -(-1)^{\ell}`$ for an axial quantity.
 
 Continuous groups. The fields of a record of a continuous group follow section 16.2.
 
@@ -2776,7 +2784,8 @@ have the form of section 37.8, and `vector_series` lists those of section 13.4 f
 string, in place of the `corepresentation` of section 37.8.
 
 A document sets in its section Couplings of a level the rules of the families with a member of dimension 2 or more,
-one line for each family and kind. It sets the table of section 13.4 for these members and for the restrictions.
+one line for each family and kind. It sets the table of section 13.4 for these members and for the restrictions. The
+rules and the table name the rank $`\ell`$, which a condition of the record writes `l` (section 37.8).
 
 ## 17. Fundamental domains
 
@@ -3887,6 +3896,7 @@ This index lists the common notation of the documents and selected symbols of th
 | $`\mathsf{K}`$ | the group of all rotations (with $`\mathsf{SO(3)}`$) | 2 |
 | $`K`$ | the modulus of $`n_K(J, q)`$ and of `allowed_m` | 14 |
 | $`k`$ | the index of an element (from 0) | 9 |
+| $`\mathbf{k}\cdot\mathbf{p}`$ | the $`\mathbf{k}\cdot\mathbf{p}`$ Hamiltonian of a level, a series in the wave vector $`\mathbf{k}`$, with $`\mathbf{p}`$ the momentum | 13.4 |
 | $`k^{-1}`$ | the index of the inverse of an element | 0.1 |
 | $`\kappa`$ | the copy index of an irrep | 0.1 |
 | $`\ker`$ | the kernel of a representation, the elements that it maps to the identity | 0.1 |
@@ -3895,6 +3905,7 @@ This index lists the common notation of the documents and selected symbols of th
 | kind | the kind of a quantity, polar or axial, in the rules of a continuous group | 16.2 |
 | $`L`$ | the period in the family index $`n`$ of the restrictions to a finite subgroup | 16 |
 | $`\mathsf{L}(2N, 1)`$ | the lens space $`\mathsf{L}(2N, 1)`$, the space $`\mathsf{C_{\mathnormal{N}}}\backslash\mathsf{SO(3)}`$ | 17 |
+| $`\ell`$ | the rank of a quantity in the couplings of a level | 13.4 |
 | $`\ell`$ | the first parameter of a two-dimensional irrep of an axial group, the power of $`x \mp \mathrm{i}y`$ | 9 |
 | $`\Lambda`$ | an irrep of a subgroup | 12 |
 | $`\lambda`$ | a one-dimensional irrep | 9 |

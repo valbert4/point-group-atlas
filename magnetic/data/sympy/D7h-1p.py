@@ -1612,53 +1612,53 @@ o3m = {
         ],
         'multipoles': [
             {
-                'J': 0,
                 'kind': 'electric',
+                'l': 0,
                 'multiplicity': 'rotation/D7h#/subduction_o3/parities/g/table/0/A1p'
             },
             {
-                'J': 1,
                 'kind': 'electric',
+                'l': 1,
                 'multiplicity': 'rotation/D7h#/subduction_o3/parities/u/table/1/A1p'
             },
             {
-                'J': 2,
                 'kind': 'electric',
+                'l': 2,
                 'multiplicity': 'rotation/D7h#/subduction_o3/parities/g/table/2/A1p'
             },
             {
-                'J': 3,
                 'kind': 'electric',
+                'l': 3,
                 'multiplicity': 'rotation/D7h#/subduction_o3/parities/u/table/3/A1p'
             },
             {
-                'J': 4,
                 'kind': 'electric',
+                'l': 4,
                 'multiplicity': 'rotation/D7h#/subduction_o3/parities/g/table/4/A1p'
             },
             {
-                'J': 0,
                 'kind': 'electric-toroidal',
+                'l': 0,
                 'multiplicity': 'rotation/D7h#/subduction_o3/parities/u/table/0/A1p'
             },
             {
-                'J': 1,
                 'kind': 'electric-toroidal',
+                'l': 1,
                 'multiplicity': 'rotation/D7h#/subduction_o3/parities/g/table/1/A1p'
             },
             {
-                'J': 2,
                 'kind': 'electric-toroidal',
+                'l': 2,
                 'multiplicity': 'rotation/D7h#/subduction_o3/parities/u/table/2/A1p'
             },
             {
-                'J': 3,
                 'kind': 'electric-toroidal',
+                'l': 3,
                 'multiplicity': 'rotation/D7h#/subduction_o3/parities/g/table/3/A1p'
             },
             {
-                'J': 4,
                 'kind': 'electric-toroidal',
+                'l': 4,
                 'multiplicity': 'rotation/D7h#/subduction_o3/parities/u/table/4/A1p'
             }
         ],

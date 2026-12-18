@@ -977,12 +977,11 @@ def section_level_couplings(D):
     spins = (None if D.spherical else
              r"the restrictions of $%s$ and $%s$ of $%s$" % (restrictions[0], restrictions[1], parent))
     index = "J" if D.spherical else "n"
-    rank = "K" if D.spherical else "J"
 
     def label(f, n):
         return D.corep_tex(f, n)
 
-    MC.couplings_section(D, lc, label, spins, restrictions, parent, (index, rank),
+    MC.couplings_section(D, lc, label, spins, restrictions, parent, index,
                          r"the multipoles of %s (the section Multipoles of its document)." % magnetic_linked(D.M),
                          spinor="spinor ")
     D.w(MDL.vector_pairs_line(D))

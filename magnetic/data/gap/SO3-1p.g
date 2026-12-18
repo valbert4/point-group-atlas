@@ -4103,18 +4103,18 @@ o3m := rec(
         ]
       )
     ],
-    ("every_rank") := rec( ("electric") := "1 for J = 0", ("electric-toroidal") := "1 for J = 0" ),
+    ("every_rank") := rec( ("electric") := "1 for l = 0", ("electric-toroidal") := "1 for l = 0" ),
     ("multipoles") := [
-      rec( ("J") := 0, ("kind") := "electric", ("multiplicity") := 1 ),
-      rec( ("J") := 1, ("kind") := "electric", ("multiplicity") := 0 ),
-      rec( ("J") := 2, ("kind") := "electric", ("multiplicity") := 0 ),
-      rec( ("J") := 3, ("kind") := "electric", ("multiplicity") := 0 ),
-      rec( ("J") := 4, ("kind") := "electric", ("multiplicity") := 0 ),
-      rec( ("J") := 0, ("kind") := "electric-toroidal", ("multiplicity") := 1 ),
-      rec( ("J") := 1, ("kind") := "electric-toroidal", ("multiplicity") := 0 ),
-      rec( ("J") := 2, ("kind") := "electric-toroidal", ("multiplicity") := 0 ),
-      rec( ("J") := 3, ("kind") := "electric-toroidal", ("multiplicity") := 0 ),
-      rec( ("J") := 4, ("kind") := "electric-toroidal", ("multiplicity") := 0 )
+      rec( ("kind") := "electric", ("l") := 0, ("multiplicity") := 1 ),
+      rec( ("kind") := "electric", ("l") := 1, ("multiplicity") := 0 ),
+      rec( ("kind") := "electric", ("l") := 2, ("multiplicity") := 0 ),
+      rec( ("kind") := "electric", ("l") := 3, ("multiplicity") := 0 ),
+      rec( ("kind") := "electric", ("l") := 4, ("multiplicity") := 0 ),
+      rec( ("kind") := "electric-toroidal", ("l") := 0, ("multiplicity") := 1 ),
+      rec( ("kind") := "electric-toroidal", ("l") := 1, ("multiplicity") := 0 ),
+      rec( ("kind") := "electric-toroidal", ("l") := 2, ("multiplicity") := 0 ),
+      rec( ("kind") := "electric-toroidal", ("l") := 3, ("multiplicity") := 0 ),
+      rec( ("kind") := "electric-toroidal", ("l") := 4, ("multiplicity") := 0 )
     ],
     ("rings") := rec(
       ("axial_even") := "rotation/SO3#/invariants",
@@ -4176,7 +4176,7 @@ o3m := rec(
     ]
   ),
   ("level_couplings") := rec(
-    ("condition_grammar") := [ "always", "K even", "K odd", "K <= 2J", "K > 2J" ],
+    ("condition_grammar") := [ "always", "l even", "l odd", "l <= 2J", "l > 2J" ],
     ("families") := [
       rec(
         ("case") := "a",
@@ -4186,24 +4186,24 @@ o3m := rec(
         ("kramers") := false,
         ("rules") := rec(
           ("electric") := [
-            rec( ("condition") := "K even, K <= 2J", ("count") := 1 ),
-            rec( ("condition") := "K even, K > 2J", ("count") := 0 ),
-            rec( ("condition") := "K odd", ("count") := 0 )
+            rec( ("condition") := "l even, l <= 2J", ("count") := 1 ),
+            rec( ("condition") := "l even, l > 2J", ("count") := 0 ),
+            rec( ("condition") := "l odd", ("count") := 0 )
           ],
           ("electric-toroidal") := [
-            rec( ("condition") := "K even, K <= 2J", ("count") := 1 ),
-            rec( ("condition") := "K even, K > 2J", ("count") := 0 ),
-            rec( ("condition") := "K odd", ("count") := 0 )
+            rec( ("condition") := "l even, l <= 2J", ("count") := 1 ),
+            rec( ("condition") := "l even, l > 2J", ("count") := 0 ),
+            rec( ("condition") := "l odd", ("count") := 0 )
           ],
           ("magnetic") := [
-            rec( ("condition") := "K even", ("count") := 0 ),
-            rec( ("condition") := "K odd, K <= 2J", ("count") := 1 ),
-            rec( ("condition") := "K odd, K > 2J", ("count") := 0 )
+            rec( ("condition") := "l even", ("count") := 0 ),
+            rec( ("condition") := "l odd, l <= 2J", ("count") := 1 ),
+            rec( ("condition") := "l odd, l > 2J", ("count") := 0 )
           ],
           ("magnetic-toroidal") := [
-            rec( ("condition") := "K even", ("count") := 0 ),
-            rec( ("condition") := "K odd, K <= 2J", ("count") := 1 ),
-            rec( ("condition") := "K odd, K > 2J", ("count") := 0 )
+            rec( ("condition") := "l even", ("count") := 0 ),
+            rec( ("condition") := "l odd, l <= 2J", ("count") := 1 ),
+            rec( ("condition") := "l odd, l > 2J", ("count") := 0 )
           ]
         )
       )
@@ -4411,7 +4411,7 @@ o3m := rec(
         )
       )
     ],
-    ("symbols") := rec( ("index") := "J", ("rank") := "K" )
+    ("symbols") := rec( ("index") := "J", ("rank") := "l" )
   ),
   ("schema") := "point-group-atlas/magnetic/group-continuous/1",
   ("subduction_corepresentations") := rec(

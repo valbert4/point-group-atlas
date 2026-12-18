@@ -4735,110 +4735,110 @@
       }
     ],
     "every_rank": {
-      "electric": "1 for J = 0",
+      "electric": "1 for l = 0",
       "electric-toroidal": "0",
-      "magnetic": "1 for J = 0",
+      "magnetic": "1 for l = 0",
       "magnetic-toroidal": "0"
     },
     "multipoles": [
       {
-        "J": 0,
         "kind": "electric",
+        "l": 0,
         "multiplicity": 1
       },
       {
-        "J": 1,
         "kind": "electric",
+        "l": 1,
         "multiplicity": 0
       },
       {
-        "J": 2,
         "kind": "electric",
+        "l": 2,
         "multiplicity": 0
       },
       {
-        "J": 3,
         "kind": "electric",
+        "l": 3,
         "multiplicity": 0
       },
       {
-        "J": 4,
         "kind": "electric",
+        "l": 4,
         "multiplicity": 0
       },
       {
-        "J": 0,
         "kind": "electric-toroidal",
+        "l": 0,
         "multiplicity": 0
       },
       {
-        "J": 1,
         "kind": "electric-toroidal",
+        "l": 1,
         "multiplicity": 0
       },
       {
-        "J": 2,
         "kind": "electric-toroidal",
+        "l": 2,
         "multiplicity": 0
       },
       {
-        "J": 3,
         "kind": "electric-toroidal",
+        "l": 3,
         "multiplicity": 0
       },
       {
-        "J": 4,
         "kind": "electric-toroidal",
+        "l": 4,
         "multiplicity": 0
       },
       {
-        "J": 0,
         "kind": "magnetic-toroidal",
+        "l": 0,
         "multiplicity": 0
       },
       {
-        "J": 1,
         "kind": "magnetic-toroidal",
+        "l": 1,
         "multiplicity": 0
       },
       {
-        "J": 2,
         "kind": "magnetic-toroidal",
+        "l": 2,
         "multiplicity": 0
       },
       {
-        "J": 3,
         "kind": "magnetic-toroidal",
+        "l": 3,
         "multiplicity": 0
       },
       {
-        "J": 4,
         "kind": "magnetic-toroidal",
+        "l": 4,
         "multiplicity": 0
       },
       {
-        "J": 0,
         "kind": "magnetic",
+        "l": 0,
         "multiplicity": 1
       },
       {
-        "J": 1,
         "kind": "magnetic",
+        "l": 1,
         "multiplicity": 0
       },
       {
-        "J": 2,
         "kind": "magnetic",
+        "l": 2,
         "multiplicity": 0
       },
       {
-        "J": 3,
         "kind": "magnetic",
+        "l": 3,
         "multiplicity": 0
       },
       {
-        "J": 4,
         "kind": "magnetic",
+        "l": 4,
         "multiplicity": 0
       }
     ],
@@ -4934,10 +4934,10 @@
   "level_couplings": {
     "condition_grammar": [
       "always",
-      "K even",
-      "K odd",
-      "K <= 2J",
-      "K > 2J"
+      "l even",
+      "l odd",
+      "l <= 2J",
+      "l > 2J"
     ],
     "families": [
       {
@@ -4949,11 +4949,11 @@
         "rules": {
           "electric": [
             {
-              "condition": "K <= 2J",
+              "condition": "l <= 2J",
               "count": 1
             },
             {
-              "condition": "K > 2J",
+              "condition": "l > 2J",
               "count": 0
             }
           ],
@@ -4965,11 +4965,11 @@
           ],
           "magnetic": [
             {
-              "condition": "K <= 2J",
+              "condition": "l <= 2J",
               "count": 1
             },
             {
-              "condition": "K > 2J",
+              "condition": "l > 2J",
               "count": 0
             }
           ],
@@ -5590,7 +5590,7 @@
     ],
     "symbols": {
       "index": "J",
-      "rank": "K"
+      "rank": "l"
     }
   },
   "level_operators": [

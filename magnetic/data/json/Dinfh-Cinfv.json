@@ -1742,110 +1742,110 @@
       }
     ],
     "every_rank": {
-      "electric": "1 for J even",
+      "electric": "1 for l even",
       "electric-toroidal": "0",
       "magnetic": "0",
-      "magnetic-toroidal": "1 for J odd"
+      "magnetic-toroidal": "1 for l odd"
     },
     "multipoles": [
       {
-        "J": 0,
         "kind": "electric",
+        "l": 0,
         "multiplicity": 1
       },
       {
-        "J": 1,
         "kind": "electric",
+        "l": 1,
         "multiplicity": 0
       },
       {
-        "J": 2,
         "kind": "electric",
+        "l": 2,
         "multiplicity": 1
       },
       {
-        "J": 3,
         "kind": "electric",
+        "l": 3,
         "multiplicity": 0
       },
       {
-        "J": 4,
         "kind": "electric",
+        "l": 4,
         "multiplicity": 1
       },
       {
-        "J": 0,
         "kind": "electric-toroidal",
+        "l": 0,
         "multiplicity": 0
       },
       {
-        "J": 1,
         "kind": "electric-toroidal",
+        "l": 1,
         "multiplicity": 0
       },
       {
-        "J": 2,
         "kind": "electric-toroidal",
+        "l": 2,
         "multiplicity": 0
       },
       {
-        "J": 3,
         "kind": "electric-toroidal",
+        "l": 3,
         "multiplicity": 0
       },
       {
-        "J": 4,
         "kind": "electric-toroidal",
+        "l": 4,
         "multiplicity": 0
       },
       {
-        "J": 0,
         "kind": "magnetic-toroidal",
+        "l": 0,
         "multiplicity": 0
       },
       {
-        "J": 1,
         "kind": "magnetic-toroidal",
+        "l": 1,
         "multiplicity": 1
       },
       {
-        "J": 2,
         "kind": "magnetic-toroidal",
+        "l": 2,
         "multiplicity": 0
       },
       {
-        "J": 3,
         "kind": "magnetic-toroidal",
+        "l": 3,
         "multiplicity": 1
       },
       {
-        "J": 4,
         "kind": "magnetic-toroidal",
+        "l": 4,
         "multiplicity": 0
       },
       {
-        "J": 0,
         "kind": "magnetic",
+        "l": 0,
         "multiplicity": 0
       },
       {
-        "J": 1,
         "kind": "magnetic",
+        "l": 1,
         "multiplicity": 0
       },
       {
-        "J": 2,
         "kind": "magnetic",
+        "l": 2,
         "multiplicity": 0
       },
       {
-        "J": 3,
         "kind": "magnetic",
+        "l": 3,
         "multiplicity": 0
       },
       {
-        "J": 4,
         "kind": "magnetic",
+        "l": 4,
         "multiplicity": 0
       }
     ],
@@ -2565,10 +2565,10 @@
   "level_couplings": {
     "condition_grammar": [
       "always",
-      "J even",
-      "J odd",
-      "J < 2n",
-      "J >= 2n"
+      "l even",
+      "l odd",
+      "l < 2n",
+      "l >= 2n"
     ],
     "families": [
       {
@@ -2578,11 +2578,11 @@
         "rules": {
           "electric": [
             {
-              "condition": "J even",
+              "condition": "l even",
               "count": 1
             },
             {
-              "condition": "J odd",
+              "condition": "l odd",
               "count": 0
             }
           ],
@@ -2600,11 +2600,11 @@
           ],
           "magnetic-toroidal": [
             {
-              "condition": "J even",
+              "condition": "l even",
               "count": 0
             },
             {
-              "condition": "J odd",
+              "condition": "l odd",
               "count": 1
             }
           ]
@@ -2617,11 +2617,11 @@
         "rules": {
           "electric": [
             {
-              "condition": "J even",
+              "condition": "l even",
               "count": 1
             },
             {
-              "condition": "J odd",
+              "condition": "l odd",
               "count": 0
             }
           ],
@@ -2639,11 +2639,11 @@
           ],
           "magnetic-toroidal": [
             {
-              "condition": "J even",
+              "condition": "l even",
               "count": 0
             },
             {
-              "condition": "J odd",
+              "condition": "l odd",
               "count": 1
             }
           ]
@@ -2658,57 +2658,57 @@
         "rules": {
           "electric": [
             {
-              "condition": "J even, J < 2n",
+              "condition": "l even, l < 2n",
               "count": 1
             },
             {
-              "condition": "J even, J >= 2n",
+              "condition": "l even, l >= 2n",
               "count": 2
             },
             {
-              "condition": "J odd",
+              "condition": "l odd",
               "count": 0
             }
           ],
           "electric-toroidal": [
             {
-              "condition": "J even",
+              "condition": "l even",
               "count": 1
             },
             {
-              "condition": "J odd, J < 2n",
+              "condition": "l odd, l < 2n",
               "count": 0
             },
             {
-              "condition": "J odd, J >= 2n",
+              "condition": "l odd, l >= 2n",
               "count": 1
             }
           ],
           "magnetic": [
             {
-              "condition": "J even, J < 2n",
+              "condition": "l even, l < 2n",
               "count": 0
             },
             {
-              "condition": "J even, J >= 2n",
+              "condition": "l even, l >= 2n",
               "count": 1
             },
             {
-              "condition": "J odd",
+              "condition": "l odd",
               "count": 1
             }
           ],
           "magnetic-toroidal": [
             {
-              "condition": "J even",
+              "condition": "l even",
               "count": 0
             },
             {
-              "condition": "J odd, J < 2n",
+              "condition": "l odd, l < 2n",
               "count": 1
             },
             {
-              "condition": "J odd, J >= 2n",
+              "condition": "l odd, l >= 2n",
               "count": 2
             }
           ]
@@ -3754,7 +3754,7 @@
     ],
     "symbols": {
       "index": "n",
-      "rank": "J"
+      "rank": "l"
     }
   },
   "level_operators": [
