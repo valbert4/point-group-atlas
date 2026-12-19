@@ -1,0 +1,137 @@
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink'><symbol id='s' viewBox='-28.71 -43.654 28.831 35.634'>
+<g style='--f16:color-mix(in srgb,var(--solid-face) 16%,var(--solid-ground));--f17:color-mix(in srgb,var(--solid-face) 17%,var(--solid-ground));--f19:color-mix(in srgb,var(--solid-face) 19%,var(--solid-ground));--f25:color-mix(in srgb,var(--solid-face) 25%,var(--solid-ground));--f27:color-mix(in srgb,var(--solid-face) 27%,var(--solid-ground));--f30:color-mix(in srgb,var(--solid-face) 30%,var(--solid-ground));--f34:color-mix(in srgb,var(--solid-face) 34%,var(--solid-ground));--f36:color-mix(in srgb,var(--solid-face) 36%,var(--solid-ground));--f37:color-mix(in srgb,var(--solid-face) 37%,var(--solid-ground));--f47:color-mix(in srgb,var(--solid-face) 47%,var(--solid-ground));--i85:color-mix(in srgb,var(--solid-ink) 85%,var(--solid-ground))'>
+<g stroke-miterlimit='10' transform='translate(-14.294,-23.626)scale(0.996264,-0.996264)'>
+<g style='fill:var(--solid-ink);stroke:var(--solid-ink)'>
+<g stroke-width='0.4'>
+<g style='fill:var(--f36);stroke:var(--f36)'>
+<g fill-opacity='0.42'>
+<path d='M-2.219-.825L-1.11 19.803L14.17-3.073Z' stroke='none'/>
+</g>
+</g>
+<g style='fill:var(--f30);stroke:var(--f30)'>
+<g fill-opacity='0.42'>
+<path d='M-2.219-.825L-6.715 18.836L-1.11 19.803Z' stroke='none'/>
+</g>
+</g>
+<g style='fill:var(--f27);stroke:var(--f27)'>
+<g fill-opacity='0.42'>
+<path d='M-14.17-13.117L-6.715 18.836L-2.219-.825Z' stroke='none'/>
+</g>
+</g>
+<g style='fill:var(--f47);stroke:var(--f47)'>
+<g fill-opacity='0.42'>
+<path d='M14.17-3.073L2.219-15.364L-14.17-13.117L-2.219-.825Z' stroke='none'/>
+</g>
+</g>
+<g style='fill:var(--f34);stroke:var(--f34)'>
+<g fill-opacity='0.42'>
+<path d='M-1.11 19.803L6.715 13.515L14.17-3.073Z' stroke='none'/>
+</g>
+</g>
+<g style='fill:var(--f37);stroke:var(--f37)'>
+<g fill-opacity='0.42'>
+<path d='M14.17-3.073L6.715 13.515L2.219-15.364Z' stroke='none'/>
+</g>
+</g>
+<g style='fill:var(--f17);stroke:var(--f17)'>
+<g fill-opacity='0.42'>
+<path d='M1.11 12.547L6.715 13.515L-1.11 19.803L-6.715 18.836Z' stroke='none'/>
+</g>
+</g>
+<g style='fill:var(--f16);stroke:var(--f16)'>
+<g fill-opacity='0.42'>
+<path d='M1.11 12.547L-6.715 18.836L-14.17-13.117Z' stroke='none'/>
+</g>
+</g>
+<g style='fill:var(--f19);stroke:var(--f19)'>
+<g fill-opacity='0.42'>
+<path d='M2.219-15.364L1.11 12.547L-14.17-13.117Z' stroke='none'/>
+</g>
+</g>
+<g style='fill:var(--f25);stroke:var(--f25)'>
+<g fill-opacity='0.42'>
+<path d='M2.219-15.364L6.715 13.515L1.11 12.547Z' stroke='none'/>
+</g>
+</g>
+<g style='fill:var(--i85);stroke:var(--i85)'>
+<g stroke-width='0.6'>
+<g stroke-linecap='round'>
+<path d='M6.715 13.515L14.17-3.073' fill='none'/>
+</g>
+</g>
+</g>
+<g style='fill:var(--i85);stroke:var(--i85)'>
+<g stroke-width='0.6'>
+<g stroke-linecap='round'>
+<path d='M2.219-15.364L14.17-3.073' fill='none'/>
+</g>
+</g>
+</g>
+<g style='fill:var(--i85);stroke:var(--i85)'>
+<g stroke-width='0.6'>
+<g stroke-linecap='round'>
+<path d='M6.715 13.515L-1.11 19.803' fill='none'/>
+</g>
+</g>
+</g>
+<g style='fill:var(--i85);stroke:var(--i85)'>
+<g stroke-width='0.6'>
+<g stroke-linecap='round'>
+<path d='M-6.715 18.836L-1.11 19.803' fill='none'/>
+</g>
+</g>
+</g>
+<g style='fill:var(--i85);stroke:var(--i85)'>
+<g stroke-width='0.6'>
+<g stroke-linecap='round'>
+<path d='M-6.715 18.836L1.11 12.547' fill='none'/>
+</g>
+</g>
+</g>
+<g style='fill:var(--i85);stroke:var(--i85)'>
+<g stroke-width='0.6'>
+<g stroke-linecap='round'>
+<path d='M-6.715 18.836L-14.17-13.117' fill='none'/>
+</g>
+</g>
+</g>
+<g style='fill:var(--i85);stroke:var(--i85)'>
+<g stroke-width='0.6'>
+<g stroke-linecap='round'>
+<path d='M1.11 12.547L-14.17-13.117' fill='none'/>
+</g>
+</g>
+</g>
+<g style='fill:var(--i85);stroke:var(--i85)'>
+<g stroke-width='0.6'>
+<g stroke-linecap='round'>
+<path d='M2.219-15.364L-14.17-13.117' fill='none'/>
+</g>
+</g>
+</g>
+<g style='fill:var(--i85);stroke:var(--i85)'>
+<g stroke-width='0.6'>
+<g stroke-linecap='round'>
+<path d='M6.715 13.515L1.11 12.547' fill='none'/>
+</g>
+</g>
+</g>
+<g style='fill:var(--i85);stroke:var(--i85)'>
+<g stroke-width='0.6'>
+<g stroke-linecap='round'>
+<path d='M6.715 13.515L2.219-15.364' fill='none'/>
+</g>
+</g>
+</g>
+<g style='fill:var(--i85);stroke:var(--i85)'>
+<g stroke-width='0.6'>
+<g stroke-linecap='round'>
+<path d='M1.11 12.547L2.219-15.364' fill='none'/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</symbol></svg>
